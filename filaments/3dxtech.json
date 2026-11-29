@@ -423,7 +423,7 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
     },
     {
-      "name": "ezPC™ {color_name}",
+      "name": "{color_name}",
       "material": "PC",
       "density": 1.2,
       "weights": [
@@ -588,7 +588,7 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
     },
     {
-      "name": "CarbonX™ ezPC™ {color_name}",
+      "name": "CarbonX™ {color_name}",
       "material": "PC",
       "density": 1.36,
       "weights": [

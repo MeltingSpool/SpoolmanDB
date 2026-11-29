@@ -483,8 +483,8 @@
       ]
     },
     {
-      "name": "ABS FR {color_name}",
-      "material": "ABS+FR",
+      "name": "FR {color_name}",
+      "material": "ABS",
       "density": 1.04,
       "weights": [
         {
@@ -514,8 +514,8 @@
       ]
     },
     {
-      "name": "ABS ESD {color_name}",
-      "material": "ABS+ESD",
+      "name": "ESD {color_name}",
+      "material": "ABS",
       "density": 1.12,
       "weights": [
         {

@@ -1146,7 +1146,7 @@
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
     {
-      "name": "rPLA {color_name}",
+      "name": "R {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

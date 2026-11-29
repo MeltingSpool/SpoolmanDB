@@ -2,7 +2,7 @@
   "manufacturer": "RePLAy 3D",
   "filaments": [
     {
-      "name": "100% Recycled PLA {color_name}",
+      "name": "100% Recycled {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -40,7 +40,7 @@
       "country_of_origin": "CA"
     },
     {
-      "name": "100% Recycled ABS {color_name}",
+      "name": "100% Recycled {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [

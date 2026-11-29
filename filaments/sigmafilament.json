@@ -178,7 +178,7 @@
       ]
     },
     {
-      "name": "High Speed PLA {color_name}",
+      "name": "High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -288,7 +288,7 @@
       ]
     },
     {
-      "name": "Dual-Color Silk PLA {color_name}",
+      "name": "Dual-Color Silk {color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -331,7 +331,7 @@
       ]
     },
     {
-      "name": "Tri-Color Matte PLA {color_name}",
+      "name": "Tri-Color Matte {color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -400,7 +400,7 @@
       ]
     },
     {
-      "name": "Glow in the Dark PLA {color_name}",
+      "name": "Glow in the Dark {color_name}",
       "material": "PLA",
       "density": 1.4,
       "weights": [
@@ -436,7 +436,7 @@
       ]
     },
     {
-      "name": "Bamboo Wood PLA {color_name}",
+      "name": "Bamboo Wood {color_name}",
       "material": "PLA",
       "density": 1.22,
       "weights": [
@@ -458,7 +458,7 @@
       "fill": "wood"
     },
     {
-      "name": "Birch Wood PLA {color_name}",
+      "name": "Birch Wood {color_name}",
       "material": "PLA",
       "density": 1.22,
       "weights": [
@@ -479,7 +479,7 @@
       "fill": "wood"
     },
     {
-      "name": "Ebony Wood PLA {color_name}",
+      "name": "Ebony Wood {color_name}",
       "material": "PLA",
       "density": 1.22,
       "weights": [

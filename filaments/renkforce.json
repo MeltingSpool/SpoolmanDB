@@ -2,7 +2,7 @@
   "manufacturer": "Renkforce",
   "filaments": [
     {
-      "name": "ABS Heat Resistant {color_name}",
+      "name": "Heat Resistant {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [

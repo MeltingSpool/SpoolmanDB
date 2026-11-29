@@ -2073,8 +2073,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG-CF {color_name}",
-      "material": "PETG",
+      "name": "{color_name}",
+      "material": "PETG-CF",
       "density": 1.29,
       "weights": [
         {
@@ -2105,8 +2105,8 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PETG-GF {color_name}",
-      "material": "PETG",
+      "name": "{color_name}",
+      "material": "PETG-GF",
       "density": 1.29,
       "weights": [
         {

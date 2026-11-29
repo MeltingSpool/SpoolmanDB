@@ -224,7 +224,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Glow in the Dark PLA {color_name}",
+      "name": "Glow in the Dark {color_name}",
       "material": "PLA",
       "density": 1.24,
       "glow": true,

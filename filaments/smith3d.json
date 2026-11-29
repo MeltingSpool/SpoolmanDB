@@ -85,7 +85,7 @@
       "country_of_origin": "AU"
     },
     {
-      "name": "Silk Dual-color PLA {color_name}",
+      "name": "Silk Dual-color {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

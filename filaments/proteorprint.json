@@ -138,8 +138,8 @@
       ]
     },
     {
-      "name": "EVA+ {color_name}",
-      "material": "EVA",
+      "name": "{color_name}",
+      "material": "EVA+",
       "density": 0.95,
       "weights": [
         {
@@ -162,10 +162,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "f5e6c8",
-          "codes": [
-            "EVA+"
-          ]
+          "hex": "f5e6c8"
         },
         {
           "name": "Baby Blue",
@@ -186,8 +183,8 @@
       ]
     },
     {
-      "name": "CPX-PP {color_name}",
-      "material": "PP",
+      "name": "{color_name}",
+      "material": "CPX-PP",
       "density": 0.89,
       "weights": [
         {

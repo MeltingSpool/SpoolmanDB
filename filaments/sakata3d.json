@@ -1817,7 +1817,7 @@
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz"
     },
     {
-      "name": "PLA-M {color_name}",
+      "name": "M {color_name}",
       "material": "PLA",
       "density": 1.24,
       "extruder_temp_range": [
@@ -1996,7 +1996,7 @@
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz"
     },
     {
-      "name": "High Speed PLA {color_name}",
+      "name": "High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

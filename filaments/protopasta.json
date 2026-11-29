@@ -3179,7 +3179,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686"
     },
     {
-      "name": "Fiber HT Matte PLA {color_name}",
+      "name": "Fiber HT Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -3440,7 +3440,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686"
     },
     {
-      "name": "High Speed PLA {color_name}",
+      "name": "High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -3491,7 +3491,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686"
     },
     {
-      "name": "Iron Metal Composite PLA {color_name}",
+      "name": "Iron Metal Composite {color_name}",
       "material": "PLA",
       "density": 1.85,
       "weights": [
@@ -3640,7 +3640,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686"
     },
     {
-      "name": "Metal Composite PLA {color_name}",
+      "name": "Metal Composite {color_name}",
       "material": "PLA",
       "density": 2.3,
       "weights": [
@@ -11406,7 +11406,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686"
     },
     {
-      "name": "Stainless Steel Metal Composite PLA {color_name}",
+      "name": "Stainless Steel Metal Composite {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -11446,7 +11446,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Steel.pdf?v=1773099686"
     },
     {
-      "name": "Steel Metal Composite PLA {color_name}",
+      "name": "Steel Metal Composite {color_name}",
       "material": "PLA",
       "density": 2.3,
       "weights": [
@@ -11494,7 +11494,7 @@
       "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Steel.pdf?v=1773099686"
     },
     {
-      "name": "Still Colorful Recycled PLA {color_name}",
+      "name": "Still Colorful Recycled {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

@@ -1719,7 +1719,7 @@
       ]
     },
     {
-      "name": "Support for {color_name}",
+      "name": "Support {color_name}",
       "material": "ABS",
       "density": 1.16,
       "weights": [
@@ -1744,7 +1744,7 @@
       "tds_url": "https://wiki.bambulab.com/en/filament-guides"
     },
     {
-      "name": "Support for {color_name}",
+      "name": "Support {color_name}",
       "material": "PA",
       "density": 1.17,
       "weights": [

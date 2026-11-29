@@ -482,7 +482,7 @@
       "tds_url": "https://colorfabb.com"
     },
     {
-      "name": "Glow PHA {color_name}",
+      "name": "Glow {color_name}",
       "material": "PHA",
       "density": 1.24,
       "weights": [
@@ -644,7 +644,7 @@
       "tds_url": "https://colorfabb.com"
     },
     {
-      "name": "High Speed PLA {color_name}",
+      "name": "High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -766,7 +766,7 @@
       "tds_url": "https://colorfabb.com"
     },
     {
-      "name": "LW-HT PLA {color_name}",
+      "name": "LW-HT {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -875,72 +875,6 @@
       "tds_url": "https://colorfabb.com"
     },
     {
-      "name": "PHA {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blue grey",
-          "hex": "4D6383"
-        },
-        {
-          "name": "Blueish white",
-          "hex": "CCD6E2"
-        },
-        {
-          "name": "Dutch orange",
-          "hex": "FF9A14"
-        },
-        {
-          "name": "Fluorescent pink",
-          "hex": "E23288"
-        },
-        {
-          "name": "Intense green",
-          "hex": "9FEC41"
-        },
-        {
-          "name": "Mint turqoise",
-          "hex": "00B4BC"
-        },
-        {
-          "name": "Pale gold",
-          "hex": "D0BD93"
-        },
-        {
-          "name": "Shinning Silver",
-          "hex": "ABACB0"
-        },
-        {
-          "name": "Standard black",
-          "hex": "000000"
-        },
-        {
-          "name": "Standard white",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "NL",
-      "tds_url": "https://colorfabb.com"
-    },
-    {
       "name": "{color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -979,7 +913,7 @@
       "tds_url": "https://colorfabb.com"
     },
     {
-      "name": "r-Semi PLA {color_name}",
+      "name": "r-Semi {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

@@ -3470,8 +3470,8 @@
       "country_of_origin": "US"
     },
     {
-      "name": "PC PBT {color_name}",
-      "material": "PBT",
+      "name": "{color_name}",
+      "material": "PC-PBT",
       "density": 1.24,
       "weights": [
         {
@@ -3500,99 +3500,6 @@
       "country_of_origin": "US",
       "extruder_temp": 240,
       "bed_temp": 80
-    },
-    {
-      "name": "PC CF {color_name}",
-      "material": "PC",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 235
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "PBT Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
-      "country_of_origin": "US",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PC",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 235
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "PBT Black",
-          "hex": "000000"
-        },
-        {
-          "name": "PBT Red",
-          "hex": "E60000"
-        },
-        {
-          "name": "PBT Silver Metallic",
-          "hex": "949597"
-        },
-        {
-          "name": "PBT White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Polycarbonate Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Polycarbonate Natural",
-          "hex": "DFDFD3"
-        },
-        {
-          "name": "Polycarbonate White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Si Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
-      "country_of_origin": "US"
     },
     {
       "name": "{color_name}",
@@ -3633,7 +3540,7 @@
       "country_of_origin": "US"
     },
     {
-      "name": "PEI 1010 {color_name}",
+      "name": "1010 {color_name}",
       "material": "PEI",
       "density": 1.27,
       "weights": [
@@ -3661,37 +3568,6 @@
         160
       ],
       "country_of_origin": "US"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PETG-CF",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 235
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Carbon Fiber",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "US",
-      "fill": "carbon fiber"
     },
     {
       "name": "{color_name}",
@@ -3794,7 +3670,7 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf"
     },
     {
-      "name": "High Heat PLA {color_name}",
+      "name": "High Heat {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

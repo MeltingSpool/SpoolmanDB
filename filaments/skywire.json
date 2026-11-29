@@ -112,8 +112,8 @@
       ]
     },
     {
-      "name": "PLA+ {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA+",
       "density": 1.24,
       "weights": [
         {
