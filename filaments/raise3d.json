@@ -790,8 +790,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Industrial {color_name}",
-      "material": "PA12-CF+",
+      "name": "Industrial CF+ {color_name}",
+      "material": "PA12-CF",
       "density": 1.15,
       "weights": [
         {

@@ -48,7 +48,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PLA-ABS",
+      "material": "PLA+ABS",
       "density": 1.18,
       "weights": [
         {
@@ -81,7 +81,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PLA-TPU",
+      "material": "PLA+TPU",
       "density": 1.18,
       "weights": [
         {

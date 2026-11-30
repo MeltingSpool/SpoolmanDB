@@ -183,8 +183,8 @@
       ]
     },
     {
-      "name": "{color_name}",
-      "material": "CPX-PP",
+      "name": "CPX-PP {color_name}",
+      "material": "PP",
       "density": 0.89,
       "weights": [
         {

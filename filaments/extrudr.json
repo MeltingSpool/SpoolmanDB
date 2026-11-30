@@ -738,8 +738,8 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf"
     },
     {
-      "name": "{color_name}",
-      "material": "WOOD",
+      "name": "Wood {color_name}",
+      "material": "PLA",
       "density": 1.23,
       "weights": [
         {

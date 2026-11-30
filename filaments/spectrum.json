@@ -3138,7 +3138,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PETG/PTFE",
+      "material": "PETG+PTFE",
       "density": 1.27,
       "weights": [
         {

@@ -164,8 +164,8 @@
       ]
     },
     {
-      "name": "{color_name}",
-      "material": "PC-FR",
+      "name": "FR {color_name}",
+      "material": "PC",
       "density": 1.2,
       "weights": [
         {
@@ -377,7 +377,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "TPU-91A",
+      "material": "TPC-91A",
       "density": 1.2,
       "weights": [
         {
@@ -413,7 +413,7 @@
     },
     {
       "name": "ESD {color_name}",
-      "material": "TPU",
+      "material": "TPC-91A",
       "density": 1.2,
       "weights": [
         {
