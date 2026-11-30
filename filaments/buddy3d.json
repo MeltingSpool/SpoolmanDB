@@ -550,7 +550,7 @@
       "density": 1.04,
       "weights": [
         {
-          "weight": 750,
+          "weight": 750.0,
           "legacy_id_spool_type": "plastic"
         }
       ],
