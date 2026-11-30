@@ -1002,72 +1002,6 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "smart ™ {color_name}",
-      "material": "ABS",
-      "density": 1.04,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Bahama Yellow",
-          "hex": "E8BD00"
-        },
-        {
-          "name": "Coral",
-          "hex": "DFDFD3"
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "595959"
-        },
-        {
-          "name": "Deep Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Dragon Red",
-          "hex": "B7293E"
-        },
-        {
-          "name": "Forest Green",
-          "hex": "3D9441"
-        },
-        {
-          "name": "Lion Orange",
-          "hex": "FF7A33"
-        },
-        {
-          "name": "Pacific Blue",
-          "hex": "0078BF"
-        },
-        {
-          "name": "Polar White",
-          "hex": "E3E0D3"
-        },
-        {
-          "name": "Silver Star",
-          "hex": "808080"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "PL"
-    },
-    {
       "name": "FR V0 {color_name}",
       "material": "ABS",
       "density": 1.17,
@@ -1296,10 +1230,13 @@
         }
       ],
       "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 90,
+      "bed_temp": 100,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_smart_abs.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_smart_abs.pdf"
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_smart_abs.pdf",
+      "extruder_temp_range": [
+        230,
+        255
+      ]
     },
     {
       "name": "{color_name}",
@@ -2266,76 +2203,9 @@
       "density": 1.28,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "PL",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PCTG-GF10",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Natural",
-          "hex": "DFDFD3"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "PL",
-      "fill": "glass fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PCTG-CF10",
-      "density": 1.28,
-      "weights": [
-        {
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 150
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -2355,6 +2225,35 @@
     },
     {
       "name": "{color_name}",
+      "material": "PCTG-CF10",
+      "density": 1.28,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "101010"
+        }
+      ],
+      "country_of_origin": "PL",
+      "bed_temp": 80,
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_pctg_cf10.pdf",
+      "fill": "carbon fiber",
+      "extruder_temp_range": [
+        250,
+        270
+      ]
+    },
+    {
+      "name": "{color_name}",
       "material": "PCTG-GF10",
       "density": 1.31,
       "weights": [
@@ -2362,11 +2261,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 150
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -2384,6 +2278,36 @@
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_pctg_gf10.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_msds_spectrum_pctg_gf10.pdf",
       "fill": "glass fiber"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PCTG-GF10",
+      "density": 1.31,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "CAC1BA"
+        }
+      ],
+      "country_of_origin": "PL",
+      "bed_temp": 80,
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_pctg_gf10.pdf",
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_msds_spectrum_pctg_gf10.pdf",
+      "fill": "glass fiber",
+      "extruder_temp_range": [
+        250,
+        270
+      ]
     },
     {
       "name": "Premium {color_name}",
@@ -2541,10 +2465,6 @@
           "hex": "000000"
         },
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
           "name": "Blue",
           "hex": "3292B2"
         },
@@ -2617,204 +2537,6 @@
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_glow_in_the_dark.pdf"
     },
     {
-      "name": "FR V0 {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Natural",
-          "hex": "E9D1C1"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "PL",
-      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_frv0.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_frv0.pdf"
-    },
-    {
-      "name": "Glitter {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Aurora Gold",
-          "hex": "686751"
-        },
-        {
-          "name": "Stardust Blue",
-          "hex": "436176"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "PL",
-      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_glitter.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_petg_glitter.pdf"
-    },
-    {
-      "name": "HT100 {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Clear",
-          "hex": "E4E7E5"
-        },
-        {
-          "name": "Iron Grey",
-          "hex": "6A6C6E"
-        },
-        {
-          "name": "Obsidian Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Pure White",
-          "hex": "EFEFEF"
-        },
-        {
-          "name": "Silver Steel",
-          "hex": "808080"
-        },
-        {
-          "name": "Traffic Red",
-          "hex": "EC0000"
-        },
-        {
-          "name": "Transparent Blue",
-          "hex": "0066D9",
-          "translucent": true
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "PL",
-      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_ht100.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_ht100.pdf"
-    },
-    {
-      "name": "Matte {color_name}",
-      "material": "PETG",
-      "density": 1.35,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Bloody Red",
-          "hex": "FF4F4D"
-        },
-        {
-          "name": "Brown Uniform",
-          "hex": "8E7B63"
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "808080"
-        },
-        {
-          "name": "Deep Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Desert Storm",
-          "hex": "CCB2A1"
-        },
-        {
-          "name": "Lion Orange",
-          "hex": "FF9A14"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "0078BF"
-        },
-        {
-          "name": "Olive Green",
-          "hex": "737254"
-        },
-        {
-          "name": "Polar White",
-          "hex": "EFEFEF"
-        },
-        {
-          "name": "Sand Khaki",
-          "hex": "E2C077"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "PL",
-      "finish": "matte",
-      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_matt.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_matt.pdf"
-    },
-    {
       "name": "Premium {color_name}",
       "material": "PETG",
       "density": 1.27,
@@ -2830,42 +2552,8 @@
       ],
       "colors": [
         {
-          "name": "Anthracite Grey",
-          "hex": "616469"
-        },
-        {
-          "name": "Arctic White",
-          "hex": "EFEFEF",
-          "codes": [
-            "80057"
-          ],
-          "eans": [
-            "5903175657619"
-          ]
-        },
-        {
           "name": "Bahama Yellow",
           "hex": "FADB24"
-        },
-        {
-          "name": "Beige",
-          "hex": "D8BA64",
-          "codes": [
-            "80599"
-          ],
-          "eans": [
-            "5903175653895"
-          ]
-        },
-        {
-          "name": "Bloody Red",
-          "hex": "EC0000",
-          "codes": [
-            "80059"
-          ],
-          "eans": [
-            "5903175657596"
-          ]
         },
         {
           "name": "Chocolate Brown",
@@ -2878,77 +2566,6 @@
           ]
         },
         {
-          "name": "Dark Grey",
-          "hex": "6A6C6E",
-          "codes": [
-            "80310"
-          ],
-          "eans": [
-            "5903175652102"
-          ]
-        },
-        {
-          "name": "Deep Black",
-          "hex": "000000",
-          "codes": [
-            "80056"
-          ],
-          "eans": [
-            "5903175657602"
-          ]
-        },
-        {
-          "name": "Glassy",
-          "hex": "E4E7E5",
-          "codes": [
-            "80054"
-          ],
-          "eans": [
-            "5903175657695"
-          ]
-        },
-        {
-          "name": "Iceland Blue",
-          "hex": "82E3EC",
-          "translucent": true,
-          "codes": [
-            "80733"
-          ],
-          "eans": [
-            "5903175655219"
-          ]
-        },
-        {
-          "name": "Light Grey",
-          "hex": "D6D7D8",
-          "codes": [
-            "80600"
-          ],
-          "eans": [
-            "5903175653901"
-          ]
-        },
-        {
-          "name": "Lime Green",
-          "hex": "B3DF3A",
-          "codes": [
-            "80131"
-          ],
-          "eans": [
-            "5903175657565"
-          ]
-        },
-        {
-          "name": "Lion Orange",
-          "hex": "FA8423",
-          "codes": [
-            "80058"
-          ],
-          "eans": [
-            "5903175657626"
-          ]
-        },
-        {
           "name": "Mint Green",
           "hex": "06924D",
           "codes": [
@@ -2956,87 +2573,6 @@
           ],
           "eans": [
             "5903175653871"
-          ]
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "0353BA",
-          "codes": [
-            "80309"
-          ],
-          "eans": [
-            "5903175652119"
-          ]
-        },
-        {
-          "name": "Olive Green",
-          "hex": "737254",
-          "codes": [
-            "80603"
-          ],
-          "eans": [
-            "5903175653932"
-          ]
-        },
-        {
-          "name": "Pacific Blue",
-          "hex": "0099E6",
-          "codes": [
-            "80061"
-          ],
-          "eans": [
-            "5903175657589"
-          ]
-        },
-        {
-          "name": "Pearl Gold",
-          "hex": "A78403",
-          "codes": [
-            "80602"
-          ],
-          "eans": [
-            "5903175653925"
-          ]
-        },
-        {
-          "name": "Pink",
-          "hex": "FF5786",
-          "codes": [
-            "80539"
-          ],
-          "eans": [
-            "5903175653031"
-          ]
-        },
-        {
-          "name": "Signal Yellow",
-          "hex": "E8BD00",
-          "codes": [
-            "80604"
-          ],
-          "eans": [
-            "5903175653949"
-          ]
-        },
-        {
-          "name": "Silver Star",
-          "hex": "616469",
-          "codes": [
-            "80062"
-          ],
-          "eans": [
-            "5903175657633"
-          ]
-        },
-        {
-          "name": "Transparent Black",
-          "hex": "000000",
-          "translucent": true,
-          "codes": [
-            "80473"
-          ],
-          "eans": [
-            "5903175657688"
           ]
         },
         {
@@ -3059,17 +2595,6 @@
           ],
           "eans": [
             "5903175657671"
-          ]
-        },
-        {
-          "name": "Transparent Red",
-          "hex": "AC1A17",
-          "translucent": true,
-          "codes": [
-            "80050"
-          ],
-          "eans": [
-            "5903175657640"
           ]
         },
         {
@@ -3177,11 +2702,6 @@
           "spool_weight": 150
         },
         {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        },
-        {
           "weight": 2000,
           "spool_type": "cardboard",
           "spool_weight": 320
@@ -3203,6 +2723,38 @@
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_carbon.pdf"
     },
     {
+      "name": "{color_name}",
+      "material": "PETG-CF",
+      "density": 1.32,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "13161D"
+        }
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_tds_spectrum_petg_carbon.pdf",
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_carbon.pdf",
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
       "name": "FR V0 {color_name}",
       "material": "PETG",
       "density": 1.26,
@@ -3210,11 +2762,6 @@
         {
           "weight": 750,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -3236,6 +2783,72 @@
       "bed_temp": 80,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_frv0.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_frv0.pdf"
+    },
+    {
+      "name": "FR V0 {color_name}",
+      "material": "PETG",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "514B3F"
+        },
+        {
+          "name": "Natural",
+          "hex": "F1EBDD"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 235,
+      "bed_temp": 80,
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_frv0.pdf",
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_frv0.pdf"
+    },
+    {
+      "name": "FR V0 {color_name}",
+      "material": "PETG",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "514B3F"
+        },
+        {
+          "name": "Natural",
+          "hex": "F1EBDD"
+        }
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_frv0.pdf",
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_frv0.pdf",
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
     },
     {
       "name": "FX120 {color_name}",
@@ -3301,10 +2914,16 @@
         }
       ],
       "country_of_origin": "PL",
-      "extruder_temp": 235,
-      "bed_temp": 80,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_glitter.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_petg_glitter.pdf"
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_petg_glitter.pdf",
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
     },
     {
       "name": "Glow in the Dark {color_name}",
@@ -3350,11 +2969,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 150
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -3395,6 +3009,62 @@
       "bed_temp": 80,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_ht100.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_ht100.pdf"
+    },
+    {
+      "name": "HT100 {color_name}",
+      "material": "PETG",
+      "density": 1.18,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Clear",
+          "hex": "F8FAF9"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "5C6668"
+        },
+        {
+          "name": "Obsidian Black",
+          "hex": "181818"
+        },
+        {
+          "name": "Pure White",
+          "hex": "C8C8C6"
+        },
+        {
+          "name": "Silver Steel",
+          "hex": "4A4947"
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "B21A26"
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "072B89"
+        }
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_ht100.pdf",
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_ht100.pdf",
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ]
     },
     {
       "name": "Matte {color_name}",
@@ -3453,21 +3123,22 @@
         }
       ],
       "country_of_origin": "PL",
-      "extruder_temp": 235,
-      "bed_temp": 80,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_matt.pdf",
-      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_matt.pdf"
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_matt.pdf",
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
     },
     {
       "name": "Premium {color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 180
-        },
         {
           "weight": 2000,
           "spool_type": "cardboard",
@@ -3572,6 +3243,114 @@
       "bed_temp": 80,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_premium.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_premium.pdf"
+    },
+    {
+      "name": "Premium {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Anthracite Grey",
+          "hex": "5C6D75"
+        },
+        {
+          "name": "Arctic White",
+          "hex": "E1EBED"
+        },
+        {
+          "name": "Beige",
+          "hex": "EAC993"
+        },
+        {
+          "name": "Bloody Red",
+          "hex": "B8040D"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "97A29E"
+        },
+        {
+          "name": "Deep Black",
+          "hex": "232426"
+        },
+        {
+          "name": "Glassy",
+          "hex": "C8D1D6"
+        },
+        {
+          "name": "Iceland Blue",
+          "hex": "BFDFEA"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "CED0CB"
+        },
+        {
+          "name": "Lime Green",
+          "hex": "B3F205"
+        },
+        {
+          "name": "Lion Orange",
+          "hex": "FFA010"
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "063682"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "4C543F"
+        },
+        {
+          "name": "Pacific Blue",
+          "hex": "0085CE"
+        },
+        {
+          "name": "Pearl Gold",
+          "hex": "775B36"
+        },
+        {
+          "name": "Pink",
+          "hex": "D10576"
+        },
+        {
+          "name": "Signal Yellow",
+          "hex": "FAB704"
+        },
+        {
+          "name": "Silver Star",
+          "hex": "B8B6B7"
+        },
+        {
+          "name": "Transparent Black",
+          "hex": "000002"
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "460104"
+        }
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_premium.pdf",
+      "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_premium.pdf",
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
     },
     {
       "name": "Premium High Speed {color_name}",

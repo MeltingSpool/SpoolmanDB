@@ -100,16 +100,42 @@
           ]
         },
         {
+          "name": "Hyper Dark Yellow (Luminous)",
+          "hex": "FADB24"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        260
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "AE",
+      "colors": [
+        {
           "name": "Hyper Black",
           "hex": "000000"
         },
         {
           "name": "Hyper Dark Orange (Luminous)",
           "hex": "FF8E24"
-        },
-        {
-          "name": "Hyper Dark Yellow (Luminous)",
-          "hex": "FADB24"
         },
         {
           "name": "Hyper Natural White",
@@ -403,26 +429,44 @@
       "country_of_origin": "AE",
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "HB120200"
-          ]
-        },
-        {
-          "name": "Dark Orange (Luminous)",
-          "hex": "ff4500",
-          "glow": true,
-          "codes": [
-            "HB120702"
-          ]
-        },
-        {
           "name": "Dark Yellow Luminous",
           "hex": "ffff33",
           "glow": true,
           "codes": [
             "HB120402"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hyper {color_name}",
+      "material": "ABS",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        265,
+        270
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "AE",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "HB120200"
           ]
         },
         {
@@ -440,14 +484,6 @@
           ]
         },
         {
-          "name": "Red (Luminous)",
-          "hex": "ff1744",
-          "glow": true,
-          "codes": [
-            "HB120301"
-          ]
-        },
-        {
           "name": "White",
           "hex": "ffffff",
           "codes": [
@@ -455,6 +491,47 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Hyper {color_name}",
+      "material": "ABS",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        265,
+        270
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "AE",
+      "colors": [
+        {
+          "name": "Dark Orange (Luminous)",
+          "hex": "ff4500",
+          "codes": [
+            "HB120702"
+          ]
+        },
+        {
+          "name": "Red (Luminous)",
+          "hex": "ff1744",
+          "codes": [
+            "HB120301"
+          ]
+        }
+      ],
+      "glow": true
     },
     {
       "name": "Hyper {color_name}",

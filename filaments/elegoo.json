@@ -1667,15 +1667,13 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_weight": 175,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 165
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 40,
       "colors": [
         {
           "name": "Black",
@@ -1706,7 +1704,15 @@
           "hex": "e9e9e7"
         }
       ],
-      "country_of_origin": "CN"
+      "country_of_origin": "CN",
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        60
+      ]
     },
     {
       "name": "{color_name}",
@@ -6692,60 +6698,6 @@
       "bed_temp_range": [
         30,
         45
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-95A",
-      "density": 1.16,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "2240AF"
-        },
-        {
-          "name": "Green",
-          "hex": "08E327"
-        },
-        {
-          "name": "Grey",
-          "hex": "8F949B"
-        },
-        {
-          "name": "Red",
-          "hex": "EA140E"
-        },
-        {
-          "name": "Translucent",
-          "hex": "F5F5F5"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
       ],
       "country_of_origin": "CN"
     }
