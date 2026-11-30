@@ -634,3 +634,75 @@ def test_automatic_reason(old, new, historical, expected):
     else:
         with pytest.raises(ValueError):
             reviewed_cleanup.automatic_reason(old, new, historical)
+
+
+# --- Reinstatement: a survivor renamed back to the name of its retired twin ---
+
+TWIN = "acme_pla_flexgray_1000_175_p"
+TWIN_KEY = "acme.json::Acme::Flex {color_name}::Flex Gray::PLA::1000::1.75::plastic::False"
+
+
+@pytest.fixture
+def twin(repo):
+    """main retired "Flex Gray" in favor of "PLA Flex Gray"; the cleanup renames the survivor back."""
+    before = BEFORE[:4] + [group("PLA Flex {color_name}", ["Gray"])]
+    write_source(repo, before)
+    write_registry(repo, {
+        TWIN: {**existing(P.format("plaflexgray"), "x", "x"), "retired_key": TWIN_KEY},
+        "acme_pla_acmeflexgray_1000_175_p": existing(P.format("plaflexgray"), "Acme Flex {color_name}", "Acme Flex Gray"),
+    })
+    sync_baseline(repo)
+    commit(repo)
+    assert baseline_errors(repo) == []
+    write_source(repo, AFTER)
+    return repo
+
+
+TWIN_DECISIONS = {**DECISIONS, "pairs": {**DECISIONS["pairs"], P.format("plaflexgray"): TWIN}}
+
+
+def test_exact_twin_is_reinstated(twin, capsys):
+    assert run(twin, TWIN_DECISIONS, "--apply") == 0
+    assert "1 reinstated" in capsys.readouterr().out
+    after = registry(twin)
+    assert TWIN not in after
+    assert after[P.format("plaflexgray")]["replaced_by"] == TWIN
+    assert after["acme_pla_acmeflexgray_1000_175_p"]["replaced_by"] == TWIN   # other aliases follow
+    assert load_cleanup(AUDIT, twin)["additions"] == []
+    assert verify(twin) == 0 and baseline_errors(twin) == []
+    commit(twin)
+    assert baseline_errors(twin) == []
+
+
+@pytest.mark.parametrize("groups", [
+    AFTER[:3] + [group("{color_name}", ["Flex Gray"])],                                        # same ID, other template
+    AFTER[:3] + [group("Flex {color_name}", ["Gray"], weights=[{"weight": 1000.0, "spool_type": "plastic"}])],
+])
+def test_retired_id_under_another_key_is_a_reuse(twin, capsys, groups):
+    write_source(twin, groups)
+    before = registry(twin)
+    assert run(twin, TWIN_DECISIONS, "--apply") == 1
+    assert "back under a different identity key" in capsys.readouterr().err
+    assert registry(twin) == before
+
+
+def test_ci_rejects_a_deleted_entry_without_its_exact_record(twin, capsys):
+    assert run(twin, TWIN_DECISIONS, "--apply") == 0
+    edit(twin, "contracts/retired_ids.json", lambda r: r["retired"].pop("acme_pla_acmeflexgray_1000_175_p"))
+    assert verify(twin) == 1
+    assert "acme_pla_acmeflexgray_1000_175_p: existing retirement removed" in capsys.readouterr().err
+    assert baseline_errors(twin)
+
+
+def test_scope_check_compares_the_exact_key():
+    entry = e("new", "duplicate", "exact", URL)
+    assert reviewed_cleanup.reinstated({"a": entry}, {"a": ("exact", {})}) == {"a"}
+    assert reviewed_cleanup.reinstated({"a": entry}, {"a": ("exact ", {})}) == set()
+    assert reviewed_cleanup.reinstated({"a": entry}, {}) == set()
+
+
+def test_ci_rejects_keeping_the_entry_of_a_reinstated_id(twin):
+    before = registry(twin)
+    assert run(twin, TWIN_DECISIONS, "--apply") == 0
+    edit(twin, "contracts/retired_ids.json", lambda r: r["retired"].update({TWIN: before[TWIN]}))
+    assert baseline_errors(twin) and verify(twin) == 1

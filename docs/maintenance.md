@@ -137,6 +137,8 @@ python scripts/reviewed_cleanup.py ... --apply
 
 `pairs` must pass an automatic rule: a rename, a reclassification, or a duplicate of an existing record. The tool never chooses a pair. A rule proves that a pair is *consistent*, not that it is the *right* product, so check pairs against the source diff. Existing retirements are re-pointed, and become `null` when their target is removed.
 
+A cleanup may rename a record back to the name of a twin that was retired in its favor. The retired ID then returns: the tool deletes its registry entry, but only when the record's identity key is byte-identical to the `retired_key`, including details such as `750.0` against `750` or which words are in the template. Anything else is a reuse of a retired ID and fails.
+
 The generated audit also lists every other difference from the base: new products (`additions`), changed keys of surviving IDs (`rekeys`) and changed fields (`changes`). Review those lists; listing a change does not make it right. CI compares the change with the trusted base through `rename_migration.py --verify` and fails on anything missing or stale. One change uses exactly one new audit, and a merged audit can never be edited.
 
 ### Naming and production-lot evidence
