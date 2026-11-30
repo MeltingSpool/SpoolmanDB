@@ -64794,6 +64794,390 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Silk_PLA_-TDS.pdf"
     },
     {
+      "name": "Silk Dual-Color {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black Blue",
+          "hex": "16085B",
+          "codes": [
+            "DLZ-US-SL-SILKDC-BK+BL-1KG",
+            "DLZ-EU-SL-SILKDC-BK+BL-1KG",
+            "DLZ-AU-SL-SILKDC-BK+BL-1KG",
+            "DLZ-CA-SL-SILKDC-BK+BL-1KG"
+          ]
+        },
+        {
+          "name": "Black Gold",
+          "hex": "6B6D34",
+          "codes": [
+            "DLZ-US-SL-SILKDC-BK+GD-1KG",
+            "DLZ-EU-SL-SILKDC-BK+GD-1KG",
+            "DLZ-AU-SL-SILKDC-BK+GD-1KG",
+            "DLZ-CA-SL-SILKDC-BK+GD-1KG"
+          ]
+        },
+        {
+          "name": "Black Green",
+          "hex": "184635",
+          "codes": [
+            "DLZ-US-SL-SILKDC-BK+GN-1KG",
+            "DLZ-EU-SL-SILKDC-BK+GN-1KG",
+            "DLZ-AU-SL-SILKDC-BK+GN-1KG",
+            "DLZ-CA-SL-SILKDC-BK+GN-1KG"
+          ]
+        },
+        {
+          "name": "Black Purple",
+          "hex": "390A57",
+          "codes": [
+            "DLZ-US-SL-SILKDC-BK+PP-1KG",
+            "DLZ-EU-SL-SILKDC-BK+PP-1KG",
+            "DLZ-AU-SL-SILKDC-BK+PP-1KG",
+            "DLZ-CA-SL-SILKDC-BK+PP-1KG"
+          ]
+        },
+        {
+          "name": "Black White",
+          "hex": "7F7F7F",
+          "codes": [
+            "DLZ-US-SL-SILKDC-BK+WT-1KG",
+            "DLZ-EU-SL-SILKDC-BK+WT-1KG"
+          ]
+        },
+        {
+          "name": "Blue Green",
+          "hex": "56C2C3",
+          "codes": [
+            "DLZ-US-SL-SILKDC-BL+GN-1KG",
+            "DLZ-EU-SL-SILKDC-BL+GN-1KG"
+          ]
+        },
+        {
+          "name": "Green Purple",
+          "hex": "725F7C",
+          "codes": [
+            "DLZ-US-SL-SILKDC-GN+PP-1KG"
+          ]
+        },
+        {
+          "name": "Pink Gold",
+          "hex": "FEA781",
+          "codes": [
+            "DLZ-US-SL-SILKDC-PK+GD-1KG",
+            "DLZ-EU-SL-SILKDC-PK+GD-1KG",
+            "DLZ-AU-SL-SILKDC-PK+GD-1KG",
+            "DLZ-CA-SL-SILKDC-PK+GD-1KG"
+          ]
+        },
+        {
+          "name": "Red Blue",
+          "hex": "6A2E8A",
+          "codes": [
+            "DLZ-US-SL-SILKDC-RD+BL-1KG",
+            "DLZ-EU-SL-SILKDC-RD+BL-1KG",
+            "DLZ-AU-SL-SILKDC-RD+BL-1KG",
+            "DLZ-CA-SL-SILKDC-RD+BL-1KG"
+          ]
+        },
+        {
+          "name": "Red Gold",
+          "hex": "F97E49",
+          "codes": [
+            "DLZ-US-SL-SILKDC-RD+GD-1KG",
+            "DLZ-EU-SL-SILKDC-RD+GD-1KG",
+            "DLZ-AU-SL-SILKDC-RD+GD-1KG",
+            "DLZ-CA-SL-SILKDC-RD+GD-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Silk_PLA_Dual_Color-TDS.pdf"
+    },
+    {
+      "name": "Silk Four-Color {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black Gray Red Yellow",
+          "hex": "906345",
+          "codes": [
+            "DLZ-US-SL-SILKFC-BK+GY+RD+YL-1KG",
+            "DLZ-EU-SL-SILKFC-BK+GY+RD+YL-1KG",
+            "DLZ-AU-SL-SILKFC-BK+GY+RD+YL-1KG",
+            "DLZ-CA-SL-SILKFC-BK+GY+RD+YL-1KG"
+          ]
+        },
+        {
+          "name": "Blue Purple Orange Yellow",
+          "hex": "9A7161",
+          "codes": [
+            "DLZ-US-SL-SILKFC-BL+PP+OR+YL-1KG",
+            "DLZ-EU-SL-SILKFC-BL+PP+OR+YL-1KG",
+            "DLZ-AU-SL-SILKFC-BL+PP+OR+YL-1KG",
+            "DLZ-CA-SL-SILKFC-BL+PP+OR+YL-1KG"
+          ]
+        },
+        {
+          "name": "Blue Purple Red Gold",
+          "hex": "9B4A4F",
+          "codes": [
+            "DLZ-US-SL-SILKFC-BL+PP+RD+GD-1KG",
+            "DLZ-EU-SL-SILKFC-BL+PP+RD+GD-1KG",
+            "DLZ-AU-SL-SILKFC-BL+PP+RD+GD-1KG",
+            "DLZ-CA-SL-SILKFC-BL+PP+RD+GD-1KG"
+          ]
+        },
+        {
+          "name": "Red Yellow Green Black",
+          "hex": "8A7955",
+          "codes": [
+            "DLZ-US-SL-SILKFC-RD+YL+GN+BK-1KG",
+            "DLZ-EU-SL-SILKFC-RD+YL+GN+BK-1KG",
+            "DLZ-AU-SL-SILKFC-RD+YL+GN+BK-1KG",
+            "DLZ-CA-SL-SILKFC-RD+YL+GN+BK-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55
+    },
+    {
+      "name": "Silk Rainbow {color_name}",
+      "material": "PLA+",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "01",
+          "hex": "E5CFC9"
+        },
+        {
+          "name": "02",
+          "hex": "D4C2D8"
+        },
+        {
+          "name": "03",
+          "hex": "E9DFEF"
+        },
+        {
+          "name": "04",
+          "hex": "E6DFE0"
+        },
+        {
+          "name": "05",
+          "hex": "F2E8E1"
+        },
+        {
+          "name": "06",
+          "hex": "CFD5D3"
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Silk_PLA_Rainbow-TDS.pdf"
+    },
+    {
+      "name": "Silk Tri-Color {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black Gold Purple",
+          "hex": "8E6676",
+          "codes": [
+            "DLZ-US-SL-SILKTC-BK+GD+PP-1KG",
+            "DLZ-EU-SL-SILKTC-BK+GD+PP-1KG"
+          ]
+        },
+        {
+          "name": "Blue Green Purple",
+          "hex": "5B5E60",
+          "codes": [
+            "DLZ-US-SL-SILKTC-BL+GN+PP-1KG",
+            "DLZ-EU-SL-SILKTC-BL+GN+PP-1KG",
+            "DLZ-AU-SL-SILKTC-BL+GN+PP-1KG",
+            "DLZ-CA-SL-SILKTC-BL+GN+PP-1KG"
+          ]
+        },
+        {
+          "name": "Orange Blue Green",
+          "hex": "667371",
+          "codes": [
+            "DLZ-US-SL-SILKTC-OR+BL+GN-1KG",
+            "DLZ-EU-SL-SILKTC-OR+BL+GN-1KG"
+          ]
+        },
+        {
+          "name": "Red Yellow Blue",
+          "hex": "8E6676",
+          "codes": [
+            "DLZ-US-SL-SILKTC-RD+YL+BL-1KG",
+            "DLZ-EU-SL-SILKTC-RD+YL+BL-1KG"
+          ]
+        },
+        {
+          "name": "Red Yellow Green",
+          "hex": "C0AC7C",
+          "codes": [
+            "DLZ-US-SL-SILKTC-RD+YL+GN-1KG",
+            "DLZ-EU-SL-SILKTC-RD+YL+GN-1KG",
+            "DLZ-AU-SL-SILKTC-RD+YL+GN-1KG",
+            "DLZ-CA-SL-SILKTC-RD+YL+GN-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Silk_PLA_Tri-Color-TDS.pdf"
+    },
+    {
       "name": "Temperature Color Change {color_name}",
       "material": "PLA",
       "density": 1.26,
