@@ -769,7 +769,7 @@
           ]
         },
         {
-          "name": "Fluorescent Green",
+          "name": "Fluorescent Green - Semi-transparent",
           "hex": "808080",
           "codes": [
             "200712"
@@ -777,7 +777,7 @@
           "translucent": true
         },
         {
-          "name": "Fluorescent Orange",
+          "name": "Fluorescent Orange - Semi-transparent",
           "hex": "808080",
           "codes": [
             "200710"
@@ -785,7 +785,7 @@
           "translucent": true
         },
         {
-          "name": "Fluorescent Yellow",
+          "name": "Fluorescent Yellow - Semi-transparent",
           "hex": "808080",
           "codes": [
             "200711"
@@ -793,7 +793,7 @@
           "translucent": true
         },
         {
-          "name": "Fluorescent Yellow",
+          "name": "Fluorescent Yellow - Solid Color",
           "hex": "808080",
           "codes": [
             "200716"

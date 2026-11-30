@@ -114,7 +114,7 @@
       "tds_url": "https://prusament.com/materials/"
     },
     {
-      "name": "{color_name}",
+      "name": "Blend {color_name}",
       "material": "PC-CF",
       "density": 1.22,
       "weights": [
@@ -292,7 +292,67 @@
           "weight": 800.0,
           "spool_weight": 193.0,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 260,
+      "extruder_temp_range": [
+        250,
+        270
+      ],
+      "bed_temp": 110,
+      "bed_temp_range": [
+        105,
+        115
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "DFDFD3"
         },
+        {
+          "name": "Lipstick Red",
+          "hex": "D02F37"
+        },
+        {
+          "name": "Signal White",
+          "hex": "E3DFD9"
+        },
+        {
+          "name": "Prusa Orange",
+          "hex": "EA5E1A"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "24292A"
+        },
+        {
+          "name": "Galaxy Black",
+          "hex": "3D3E3D"
+        },
+        {
+          "name": "Prusa Pro Green",
+          "hex": "5AECCB"
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "3B4468"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "636B2F"
+        }
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/"
+    },
+    {
+      "name": "{color_name} (NFC)",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
         {
           "weight": 800.0,
           "spool_weight": 280.0,
@@ -751,7 +811,7 @@
           "hex": "FF6600"
         },
         {
-          "name": "Prusa Galaxy Black",
+          "name": "Prusa Galaxy Black (NFC)",
           "hex": "3D3E3D"
         },
         {
@@ -759,7 +819,7 @@
           "hex": "00FA9A"
         },
         {
-          "name": "Prusa Orange",
+          "name": "Prusa Orange (NFC)",
           "hex": "EB5405"
         },
         {

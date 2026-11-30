@@ -755,7 +755,7 @@
       "finish": "matte"
     },
     {
-      "name": "{color_name}",
+      "name": "Flexible {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [
