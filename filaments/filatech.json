@@ -98,7 +98,33 @@
           "codes": [
             "AB120402"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        260
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "AE",
+      "colors": [
         {
           "name": "Hyper Dark Yellow (Luminous)",
           "hex": "FADB24"

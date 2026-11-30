@@ -108,10 +108,6 @@
         {
           "weight": 1000,
           "spool_type": "plastic"
-        },
-        {
-          "weight": 1290,
-          "spool_type": "plastic"
         }
       ],
       "diameters": [
@@ -147,16 +143,8 @@
           "hex": "2366bc"
         },
         {
-          "name": "Ender PLA Grey",
-          "hex": "7a7a7a"
-        },
-        {
-          "name": "Ender PLA Red",
-          "hex": "c80404"
-        },
-        {
           "name": "Red",
-          "hex": "ee1717"
+          "hex": "DE3530"
         },
         {
           "name": "White",

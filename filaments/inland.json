@@ -757,10 +757,6 @@
           "hex": "111111"
         },
         {
-          "name": "Blue",
-          "hex": "1A4FB3"
-        },
-        {
           "name": "Blue Marble",
           "hex": "00FCFF"
         },
@@ -823,10 +819,6 @@
         {
           "name": "Green",
           "hex": "1B8A3B"
-        },
-        {
-          "name": "Inland Blue",
-          "hex": "1A4FB3"
         },
         {
           "name": "Khaki",
@@ -947,6 +939,34 @@
         {
           "name": "True Red",
           "hex": "C62828"
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 150,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 215,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "0000FF"
+        },
+        {
+          "name": "Inland Blue",
+          "hex": "0AC0F5"
         }
       ],
       "country_of_origin": "US"

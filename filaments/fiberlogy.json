@@ -219,36 +219,6 @@
           ]
         },
         {
-          "name": "Easy Blue Transparent",
-          "hex": "0378D0",
-          "translucent": true
-        },
-        {
-          "name": "Easy Navy Blue Transparent",
-          "hex": "09048E",
-          "translucent": true
-        },
-        {
-          "name": "Easy Pure Transparent",
-          "hex": "E4E7E5",
-          "translucent": true
-        },
-        {
-          "name": "Easy Transparent Burgundy",
-          "hex": "861D2B",
-          "translucent": true
-        },
-        {
-          "name": "Easy Transparent Light Green",
-          "hex": "91C500",
-          "translucent": true
-        },
-        {
-          "name": "Easy Transparent Orange",
-          "hex": "E03F26",
-          "translucent": true
-        },
-        {
           "name": "ESD",
           "hex": "000000"
         },
@@ -379,26 +349,6 @@
           "eans": [
             "5902560993851"
           ]
-        },
-        {
-          "name": "Easy - Pure Transparent",
-          "hex": "E4E7E5",
-          "translucent": true
-        },
-        {
-          "name": "Easy - Transparent Burgundy",
-          "hex": "861D2B",
-          "translucent": true
-        },
-        {
-          "name": "Easy - Transparent Light Green",
-          "hex": "91C500",
-          "translucent": true
-        },
-        {
-          "name": "Easy - Transparent Orange",
-          "hex": "E03F26",
-          "translucent": true
         },
         {
           "name": "PLUS Grey",

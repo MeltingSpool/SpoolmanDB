@@ -25,10 +25,6 @@
       ],
       "colors": [
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Natural",
           "hex": "fdf5e6",
           "translucent": true
@@ -757,10 +753,6 @@
           "hex": "AA7942"
         },
         {
-          "name": "Gray",
-          "hex": "919191"
-        },
-        {
           "name": "New Pink",
           "hex": "FF40FF"
         },
@@ -779,6 +771,29 @@
         {
           "name": "Transparent",
           "hex": "FFFFFF"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Gray",
+          "hex": "919191"
         }
       ],
       "country_of_origin": "PL",
