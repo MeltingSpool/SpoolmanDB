@@ -91,6 +91,16 @@ def field_changes(base_records, head_records, new_entries):
     return {pid: sorted(fields) for pid, fields in changes.items() if fields}
 
 
+def reinstated(before, head_records):
+    """Retired IDs whose exact record is back, so their entry may be deleted.
+
+    A cleanup can rename a survivor to the name its retired twin had. Only the
+    byte-identical identity key counts; any other record under that ID is a reuse.
+    """
+    return {old_id for old_id, entry in before.items()
+            if old_id in head_records and head_records[old_id][0] == entry["retired_key"]}
+
+
 def rekeyed(base_records, head_records):
     return {pid: [base_records[pid][0], head_records[pid][0]]
             for pid in base_records.keys() & head_records.keys() if base_records[pid][0] != head_records[pid][0]}
@@ -105,7 +115,8 @@ def verify_cleanup_scope(base_records, base_registry, head_records, head_registr
     for old_id, previous in before.items():
         entry = after.get(old_id)
         if entry is None:
-            errors.append(f"registry {old_id}: existing retirement removed")
+            if old_id not in reinstated(before, head_records):
+                errors.append(f"registry {old_id}: existing retirement removed")
             continue
         changed = sorted(f for f in previous.keys() | entry.keys() if previous.get(f) != entry.get(f))
         if not changed:
@@ -271,8 +282,13 @@ def build(base_records, base_registry, head_records, decisions, ref, source, aud
             retired[old_id] = {"replaced_by": None, "reason": "removed", "ref": audit_ref, "source": source,
                                "retired_key": base_records[old_id][0]}
     before = base_registry["retired"]
+    back = reinstated(before, head_records)
+    problems += [f"{old_id}: retired ID is back under a different identity key"
+                 for old_id in sorted(before.keys() & head_records.keys() - back)]
+    for old_id in back:
+        del retired[old_id]
     new = {old_id: entry for old_id, entry in retired.items() if old_id not in before}
-    for old_id in before:
+    for old_id in before.keys() - back:
         hop = new.get(before[old_id]["replaced_by"])
         if hop is not None:
             retired[old_id]["replaced_by"] = hop["replaced_by"]
@@ -352,9 +368,11 @@ def main(argv=None, root=ROOT):
         return 1
     new = Counter(entry["reason"] for old_id, entry in registry["retired"].items()
                   if old_id not in base_registry["retired"])
-    moved = sum(registry["retired"][pid] != entry for pid, entry in base_registry["retired"].items())
+    kept = {pid: entry for pid, entry in base_registry["retired"].items() if pid in registry["retired"]}
+    moved = sum(registry["retired"][pid] != entry for pid, entry in kept.items())
     print(", ".join(f"{count} {reason}" for reason, count in sorted(new.items())) +
-          f"; {moved} existing retirement(s) re-pointed; {len(audit['additions'])} additions, "
+          f"; {moved} existing retirement(s) re-pointed, {len(base_registry['retired']) - len(kept)} reinstated; "
+          f"{len(audit['additions'])} additions, "
           f"{len(audit['rekeys'])} rekeys, {len(audit['changes'])} records with other changes")
     if not args.apply:
         print("Validated. Dry run only; re-run with --apply to write changes.")
