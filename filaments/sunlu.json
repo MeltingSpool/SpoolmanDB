@@ -152,10 +152,6 @@
           "hex": "FF0000"
         },
         {
-          "name": "Blue",
-          "hex": "0000FF"
-        },
-        {
           "name": "Orange",
           "hex": "F25602"
         },
@@ -54556,10 +54552,6 @@
             "DLZ-AU-SL-PLA+-BK-1KG",
             "DLZ-CA-SL-PLA+-BK-1KG"
           ]
-        },
-        {
-          "name": "Blue",
-          "hex": "0066D9"
         },
         {
           "name": "Bluegrey",
