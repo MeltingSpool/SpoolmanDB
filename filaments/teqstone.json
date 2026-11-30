@@ -915,16 +915,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
           "name": "Green",
           "hex": "00AA00"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
