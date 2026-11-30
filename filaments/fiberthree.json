@@ -2,7 +2,7 @@
   "manufacturer": "FiberThree",
   "filaments": [
     {
-      "name": "Pure Pro {color_name}",
+      "name": "F3 Pure Pro {color_name}",
       "material": "PA",
       "density": 1.2,
       "weights": [
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "name": "Pro {color_name}",
+      "name": "F3 Pro {color_name}",
       "material": "PA-CF",
       "density": 1.25,
       "weights": [
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "name": "Pro {color_name}",
+      "name": "F3 Pro {color_name}",
       "material": "PA-GF",
       "density": 1.27,
       "weights": [
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "name": "Pro {color_name}",
+      "name": "F3 Pro {color_name}",
       "material": "PA-GF30",
       "density": 1.35,
       "weights": [
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "name": "ESD Safe {color_name}",
+      "name": "F3 ESD Safe {color_name}",
       "material": "PA",
       "density": 1.2,
       "weights": [
@@ -184,7 +184,7 @@
       ]
     },
     {
-      "name": "Lite {color_name}",
+      "name": "F3 Lite {color_name}",
       "material": "PA12-CF",
       "density": 1.01,
       "weights": [
@@ -214,7 +214,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Pure Lite {color_name}",
+      "name": "F3 Pure Lite {color_name}",
       "material": "PA12",
       "density": 1.01,
       "weights": [
@@ -243,7 +243,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "PA6-CF",
       "density": 1.25,
       "weights": [
@@ -273,7 +273,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "ESD {color_name}",
+      "name": "F3 ESD {color_name}",
       "material": "PA6",
       "density": 1.2,
       "weights": [
@@ -302,7 +302,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "PA6-GF",
       "density": 1.27,
       "weights": [
@@ -332,7 +332,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "PA6-GF30",
       "density": 1.27,
       "weights": [
@@ -370,7 +370,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "Ortho {color_name}",
+      "name": "F3 Ortho {color_name}",
       "material": "PA6",
       "density": 1.2,
       "weights": [
@@ -399,7 +399,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "Pure {color_name}",
+      "name": "F3 Pure {color_name}",
       "material": "PA6",
       "density": 1.2,
       "weights": [
@@ -428,7 +428,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "150 {color_name}",
+      "name": "F3 150 {color_name}",
       "material": "PC-CF",
       "density": 1.2,
       "weights": [
@@ -458,7 +458,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "PLA-GF",
       "density": 1.24,
       "weights": [
@@ -488,7 +488,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "PP-GF25",
       "density": 0.9,
       "weights": [
@@ -518,7 +518,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "TPU-80A",
       "density": 1.21,
       "weights": [
@@ -547,7 +547,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "{color_name}",
+      "name": "F3 {color_name}",
       "material": "TPU-98A",
       "density": 1.21,
       "weights": [

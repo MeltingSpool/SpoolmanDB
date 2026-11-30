@@ -130,7 +130,7 @@
       ]
     },
     {
-      "name": "{color_name}",
+      "name": "FilaCarbon {color_name}",
       "material": "PLA-CF",
       "density": 1.14,
       "weights": [

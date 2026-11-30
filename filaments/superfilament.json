@@ -2,7 +2,7 @@
   "manufacturer": "Super-Filament",
   "filaments": [
     {
-      "name": "PRO {color_name}",
+      "name": "PRO Standard {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

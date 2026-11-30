@@ -502,7 +502,7 @@
       "sds_url": "https://www.formfutura.com/web/content/256629?download=true"
     },
     {
-      "name": "Pro {color_name}",
+      "name": "ABSpro {color_name}",
       "material": "ABS",
       "density": 1.05,
       "weights": [
@@ -640,7 +640,7 @@
       "sds_url": "https://www.formfutura.com/web/content/256507?download=true"
     },
     {
-      "name": "Pro Flame Retardant {color_name}",
+      "name": "ABSpro Flame Retardant {color_name}",
       "material": "ABS",
       "density": 1.17,
       "weights": [

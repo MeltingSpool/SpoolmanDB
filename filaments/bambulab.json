@@ -3992,7 +3992,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "HT {color_name}",
+      "name": "PAHT {color_name}",
       "material": "PA6-CF",
       "density": 1.06,
       "weights": [

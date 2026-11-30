@@ -2,7 +2,7 @@
   "manufacturer": "3D AURA",
   "filaments": [
     {
-      "name": "{color_name}",
+      "name": "PRO {color_name}",
       "material": "PLA+",
       "density": 1.24,
       "weights": [
@@ -284,7 +284,7 @@
       ]
     },
     {
-      "name": "{color_name}",
+      "name": "UV Resistant {color_name}",
       "material": "ASA",
       "density": 1.05,
       "weights": [

@@ -1309,7 +1309,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "{color_name}",
+      "name": "PAHT {color_name}",
       "material": "PA-CF",
       "density": 1.2,
       "weights": [
@@ -1340,7 +1340,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Ultra {color_name}",
+      "name": "UltraPA {color_name}",
       "material": "PA-CF25",
       "density": 1.23,
       "weights": [
@@ -1406,7 +1406,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "Ultra {color_name}",
+      "name": "UltraPA {color_name}",
       "material": "PA",
       "density": 1.21,
       "weights": [

@@ -141,7 +141,7 @@
       ]
     },
     {
-      "name": "{color_name}",
+      "name": "Flex45 {color_name}",
       "material": "TPU-45A",
       "density": 1.15,
       "weights": [
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "name": "{color_name}",
+      "name": "Flex60 {color_name}",
       "material": "TPU-60A",
       "density": 1.25,
       "weights": [
@@ -444,7 +444,7 @@
       ]
     },
     {
-      "name": "HT {color_name}",
+      "name": "PAHT {color_name}",
       "material": "PA-CF15",
       "density": 1.18,
       "weights": [

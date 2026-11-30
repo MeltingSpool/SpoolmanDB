@@ -27870,7 +27870,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "{color_name}",
+      "name": "APLA {color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
