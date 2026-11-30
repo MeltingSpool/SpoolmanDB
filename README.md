@@ -44,22 +44,22 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 
 ## Current snapshot
 
-* **Published records**: 52,187
+* **Published records**: 51,390
 
 <!-- readme-snapshot:start -->
 | Source | Count |
 | --- | ---: |
-| Manufacturer source files | 492 |
-| Material definitions | 157 |
-| Source filament objects | 12,381 |
-| Color entries | 35,620 |
-| Compiled filament variants | 52,187 |
-| Source filaments with country of origin | 9,716 |
-| Source filaments with TDS/product links | 5,696 |
-| Source filaments with SDS links | 1,851 |
-| Manufacturer product code/ID entries | 12,715 |
-| EAN/GTIN entries | 2,749 |
-| ASEAN manufacturer coverage | 24 brands / 147 source filaments |
+| Manufacturer source files | 491 |
+| Material definitions | 197 |
+| Source filament objects | 10,990 |
+| Color entries | 34,915 |
+| Compiled filament variants | 51,390 |
+| Source filaments with country of origin | 8,323 |
+| Source filaments with TDS/product links | 5,233 |
+| Source filaments with SDS links | 1,745 |
+| Manufacturer product code/ID entries | 12,691 |
+| EAN/GTIN entries | 2,645 |
+| ASEAN manufacturer coverage | 24 brands / 148 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
 
@@ -67,14 +67,14 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,777 |
-| `spool_type: cardboard` | 3,154 |
+| `spool_type: plastic` | 8,929 |
+| `spool_type: cardboard` | 2,642 |
 | `spool_type: metal` | 0 |
-| `spool_type: refill` (legacy) | 256 |
-| `spool_type: unknow` (legacy) | 26 |
+| `spool_type: refill` (legacy) | 235 |
+| `spool_type: unknow` (legacy) | 16 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 312 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 278 |
+| `spool_type` omitted | 330 |
+| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 268 |
 <!-- readme-snapshot:end -->
 
 Counts describe repository source data. The live site reflects the latest deployed main commit; a draft branch is not deployed. ASEAN counts use the [curated brand registry](scripts/asean_manufacturers.json), not manufacturing origin.
