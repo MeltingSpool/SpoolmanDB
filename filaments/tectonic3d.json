@@ -712,7 +712,7 @@
         {
           "name": "Natural",
           "hex": "DFDFD3"
-        },
+        }
       ],
       "country_of_origin": "NL",
       "extruder_temp": 235,

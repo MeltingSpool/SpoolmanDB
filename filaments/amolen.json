@@ -936,7 +936,7 @@
         {
           "name": "Sand Beige",
           "hex": "D2D9B9"
-        },
+        }
       ],
       "extruder_temp_range": [
         190,

@@ -2804,7 +2804,7 @@
         {
           "weight": 250,
           "spool_type": "cardboard"
-        },
+        }
       ],
       "diameters": [
         1.75
