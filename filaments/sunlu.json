@@ -285,7 +285,10 @@
         },
         {
           "name": "Beige",
-          "hex": "F0E0D6"
+          "hex": "F0E0D6",
+          "codes": [
+            "DLZ-EU-SL-PLA+-SK-1KG"
+          ]
         },
         {
           "name": "Cherry Red",
@@ -54699,7 +54702,10 @@
       "colors": [
         {
           "name": "Beige",
-          "hex": "F0E0D6"
+          "hex": "F0E0D6",
+          "codes": [
+            "DLZ-EU-SL-PLA+-SK-1KG"
+          ]
         },
         {
           "name": "Black",
@@ -54908,7 +54914,10 @@
       "colors": [
         {
           "name": "Beige",
-          "hex": "F0E0D6"
+          "hex": "F0E0D6",
+          "codes": [
+            "DLZ-EU-SL-PLA+-SK-1KG"
+          ]
         },
         {
           "name": "Black",
@@ -55146,23 +55155,6 @@
       ],
       "colors": [
         {
-          "name": "Beige(Skin)",
-          "hex": "F0E0D6",
-          "codes": [
-            "DLZ-EU-SL-PLA+-SK-1KG"
-          ]
-        },
-        {
-          "name": "Blue(Klein Blue)",
-          "hex": "1729AB",
-          "codes": [
-            "DLZ-US-SL-PLA+-BL-1KG",
-            "DLZ-EU-SL-PLA+-KB-1KG",
-            "DLZ-AU-SL-PLA+-BL-1KG",
-            "DLZ-CA-SL-PLA+-BL-1KG"
-          ]
-        },
-        {
           "name": "Bone White",
           "hex": "EEE7D4",
           "codes": [
@@ -55199,18 +55191,26 @@
         },
         {
           "name": "Klein Blue",
-          "hex": "1729AB"
+          "hex": "1729AB",
+          "codes": [
+            "DLZ-US-SL-PLA+-BL-1KG",
+            "DLZ-EU-SL-PLA+-KB-1KG",
+            "DLZ-AU-SL-PLA+-BL-1KG",
+            "DLZ-CA-SL-PLA+-BL-1KG"
+          ]
         },
         {
           "name": "Lavender Purple",
-          "hex": "685BC7"
+          "hex": "685BC7",
+          "codes": [
+            "DLZ-US-SL-PLA+-PP-1KG",
+            "DLZ-EU-SL-PLA+-LP-1KG",
+            "DLZ-AU-SL-PLA+-PP-1KG",
+            "DLZ-CA-SL-PLA+-PP-1KG"
+          ]
         },
         {
           "name": "Magenta",
-          "hex": "C52E79"
-        },
-        {
-          "name": "Magenta(Fuchsia)",
           "hex": "C52E79",
           "codes": [
             "DLZ-EU-SL-PLA+-FS-1KG"
@@ -55230,10 +55230,6 @@
         },
         {
           "name": "Oak",
-          "hex": "C2B29A"
-        },
-        {
-          "name": "Oak(Wood)",
           "hex": "C2B29A",
           "codes": [
             "DLZ-US-SL-PLA+-OK-1KG",
@@ -55251,16 +55247,6 @@
         {
           "name": "Pure Yellow",
           "hex": "FBE200"
-        },
-        {
-          "name": "Purple(Lavender Purple)",
-          "hex": "685BC7",
-          "codes": [
-            "DLZ-US-SL-PLA+-PP-1KG",
-            "DLZ-EU-SL-PLA+-LP-1KG",
-            "DLZ-AU-SL-PLA+-PP-1KG",
-            "DLZ-CA-SL-PLA+-PP-1KG"
-          ]
         },
         {
           "name": "Roasted Chestnut",
