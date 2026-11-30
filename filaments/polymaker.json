@@ -4547,7 +4547,7 @@
       "weights": [
         {
           "weight": 1000.0,
-          "spool_weight": 145.0,
+          "spool_weight": 145,
           "spool_type": "cardboard"
         }
       ],
@@ -4577,7 +4577,7 @@
         },
         {
           "name": "Grey",
-          "hex": "9991a4"
+          "hex": "9199A4"
         },
         {
           "name": "Natural",
@@ -4586,6 +4586,49 @@
       ],
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+    },
+    {
+      "name": "Panchroma™ Translucent {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Cyan",
+          "hex": "08abfb"
+        },
+        {
+          "name": "Magenta",
+          "hex": "d93b90"
+        },
+        {
+          "name": "Yellow",
+          "hex": "f9ed3d"
+        },
+        {
+          "name": "Grey",
+          "hex": "9199A4"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "translucent": true
     },
     {
       "name": "Panchroma™ Marble (Formerly PolyTerra™ Marble) {color_name}",
@@ -5106,7 +5149,7 @@
       "weights": [
         {
           "weight": 1000.0,
-          "spool_weight": 140.0,
+          "spool_weight": 145,
           "spool_type": "cardboard"
         }
       ],
@@ -5148,6 +5191,44 @@
           "name": "Red",
           "hex": "FE2D42"
         }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+    },
+    {
+      "name": "Panchroma™ Neon {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Pink",
+          "hex": "FF3670"
+        },
+        {
+          "name": "Green",
+          "hex": "00F263"
+        },
+        {
+          "name": "Yellow",
+          "hex": "E5DB2E"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
       ],
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
@@ -7483,57 +7564,6 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Neon Panchroma {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Green",
-          "hex": "9AEE6C"
-        },
-        {
-          "name": "Magenta",
-          "hex": "F2306E"
-        },
-        {
-          "name": "Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Pink",
-          "hex": "EB0075"
-        },
-        {
-          "name": "Red",
-          "hex": "FF4F4D"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFD342"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
       "name": "Panchroma Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
@@ -7703,34 +7733,6 @@
         {
           "name": "Uv Shift Natural To Orange",
           "hex": "F6A25C"
-        },
-        {
-          "name": "Neon Pink",
-          "hex": "ff3670"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "00f263"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "e5db2e"
-        },
-        {
-          "name": "Translucent Cyan",
-          "hex": "08abfb"
-        },
-        {
-          "name": "Translucent Magenta",
-          "hex": "d93b90"
-        },
-        {
-          "name": "Translucent Yellow",
-          "hex": "f9ed3d"
-        },
-        {
-          "name": "Translucent Grey",
-          "hex": "9199a4"
         },
         {
           "name": "Gold",
@@ -8310,57 +8312,6 @@
         {
           "name": "Purple Pink Translucent",
           "hex": "FF5786",
-          "translucent": true
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Translucent Panchroma {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Cyan",
-          "hex": "08ABFB",
-          "translucent": true
-        },
-        {
-          "name": "Grey",
-          "hex": "9F9F9F",
-          "translucent": true
-        },
-        {
-          "name": "Magenta",
-          "hex": "F2306E",
-          "translucent": true
-        },
-        {
-          "name": "Natural",
-          "hex": "F2EFE9"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFD342",
           "translucent": true
         }
       ],
