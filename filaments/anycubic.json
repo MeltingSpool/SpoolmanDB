@@ -1355,8 +1355,8 @@
       "bed_temp": 30
     },
     {
-      "name": "Plus {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA+",
       "density": 1.21,
       "weights": [
         {
@@ -1373,52 +1373,16 @@
           "hex": "D4B996"
         },
         {
-          "name": "Black",
-          "hex": "212721"
-        },
-        {
-          "name": "Blue",
-          "hex": "003594"
-        },
-        {
           "name": "Brown",
           "hex": "927968"
-        },
-        {
-          "name": "Green",
-          "hex": "009639"
-        },
-        {
-          "name": "Grey",
-          "hex": "B1B3B3"
         },
         {
           "name": "Interstellar Violet",
           "hex": "5B618F"
         },
         {
-          "name": "Light Blue",
-          "hex": "ADD8E6"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF7F32"
-        },
-        {
           "name": "Peach Pink",
           "hex": "FFC196"
-        },
-        {
-          "name": "Purple",
-          "hex": "6A6DCD"
-        },
-        {
-          "name": "Red",
-          "hex": "E10600"
-        },
-        {
-          "name": "Silver",
-          "hex": "8A8D8F"
         },
         {
           "name": "Spring Leaf",
@@ -1435,10 +1399,6 @@
         {
           "name": "Vibrant Yellow",
           "hex": "F3E500"
-        },
-        {
-          "name": "White",
-          "hex": "EFF0F1"
         }
       ],
       "country_of_origin": "CN",

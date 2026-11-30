@@ -698,7 +698,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PLA",
+      "material": "PLA+",
       "density": 1.23,
       "weights": [
         {
@@ -711,24 +711,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "2C55A9"
-        },
-        {
           "name": "Red",
           "hex": "D72E1E"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "F8D737"
         }
       ],
       "country_of_origin": "CZ",

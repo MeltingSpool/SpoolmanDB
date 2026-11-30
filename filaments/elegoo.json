@@ -1351,15 +1351,24 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "SPUK-EL-3D-PP01"
+          ]
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "codes": [
+            "SPUK-EL-3D-PP02"
+          ]
         },
         {
           "name": "Grey",
-          "hex": "b5b7b8"
+          "hex": "b5b7b8",
+          "codes": [
+            "SPUK-EL-3D-PP03"
+          ]
         },
         {
           "name": "Blue",
@@ -1367,39 +1376,66 @@
         },
         {
           "name": "Red",
-          "hex": "ea140e"
+          "hex": "ea140e",
+          "codes": [
+            "SPUK-EL-3D-PP06"
+          ]
         },
         {
           "name": "Orange",
-          "hex": "fd7c18"
+          "hex": "fd7c18",
+          "codes": [
+            "SPUK-EL-3D-PP08N"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "fef406"
+          "hex": "fef406",
+          "codes": [
+            "SPUK-EL-3D-PP07"
+          ]
         },
         {
           "name": "Sky Blue",
-          "hex": "27b2d0"
+          "hex": "27b2d0",
+          "codes": [
+            "SPUK-EL-PP-101"
+          ]
         },
         {
           "name": "Space Grey",
-          "hex": "5d5d5d"
+          "hex": "5d5d5d",
+          "codes": [
+            "SPUK-EL-PP-103"
+          ]
         },
         {
           "name": "Purple",
-          "hex": "603ba0"
+          "hex": "603ba0",
+          "codes": [
+            "SPUK-EL-PP-106"
+          ]
         },
         {
           "name": "Sea Green",
-          "hex": "1abc83"
+          "hex": "1abc83",
+          "codes": [
+            "SPUK-EL-PP-102"
+          ]
         },
         {
           "name": "Wood Color",
-          "hex": "b19870"
+          "hex": "b19870",
+          "codes": [
+            "SPUK-EL-PP-108"
+          ]
         },
         {
           "name": "Brown",
-          "hex": "9e6a4b"
+          "hex": "9e6a4b",
+          "codes": [
+            "SPUK-EL-PP-109"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -5976,8 +6012,8 @@
       "finish": "matte"
     },
     {
-      "name": "Plus {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA+",
       "density": 1.3,
       "weights": [
         {
@@ -6007,6 +6043,52 @@
           ]
         },
         {
+          "name": "Dark Blue",
+          "hex": "2240AF"
+        },
+        {
+          "name": "Neon Green",
+          "hex": "08E327"
+        },
+        {
+          "name": "Pink",
+          "hex": "F9B0BD",
+          "codes": [
+            "SPUK-EL-PP-105"
+          ]
+        },
+        {
+          "name": "Translucent",
+          "hex": "F5F5F5",
+          "codes": [
+            "SPUK-EL-PP-104"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "extruder_temp": 205,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "cardboard",
+          "spool_weight": 90
+        },
+        {
+          "weight": 5000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
           "name": "Black",
           "hex": "000000",
           "codes": [
@@ -6021,10 +6103,6 @@
           ]
         },
         {
-          "name": "Dark Blue",
-          "hex": "2240AF"
-        },
-        {
           "name": "Grey",
           "hex": "8F949B",
           "codes": [
@@ -6032,21 +6110,10 @@
           ]
         },
         {
-          "name": "Neon Green",
-          "hex": "08E327"
-        },
-        {
           "name": "Orange",
           "hex": "FD7C18",
           "codes": [
             "SPUK-EL-3D-PP08N"
-          ]
-        },
-        {
-          "name": "Pink",
-          "hex": "F9B0BD",
-          "codes": [
-            "SPUK-EL-PP-105"
           ]
         },
         {
@@ -6082,13 +6149,6 @@
           "hex": "7E7E7E",
           "codes": [
             "SPUK-EL-PP-103"
-          ]
-        },
-        {
-          "name": "Translucent",
-          "hex": "F5F5F5",
-          "codes": [
-            "SPUK-EL-PP-104"
           ]
         },
         {

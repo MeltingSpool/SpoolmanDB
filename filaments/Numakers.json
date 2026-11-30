@@ -600,7 +600,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PLA",
+      "material": "PLA+",
       "density": 1.24,
       "weights": [
         {
@@ -613,105 +613,8 @@
       ],
       "colors": [
         {
-          "name": "Army Green",
-          "hex": "50533C"
-        },
-        {
-          "name": "Atomic Pink",
-          "hex": "D8A0A6"
-        },
-        {
-          "name": "Bahama Yellow",
-          "hex": "FBCA2F"
-        },
-        {
-          "name": "Chocolate Brown",
-          "hex": "4C291E"
-        },
-        {
           "name": "Cool White",
           "hex": "F5F5F0"
-        },
-        {
-          "name": "Dark Gray",
-          "hex": "505050"
-        },
-        {
-          "name": "Fluorescent Green",
-          "hex": "39FF14"
-        },
-        {
-          "name": "Fluorescent Orange",
-          "hex": "FF5F1F"
-        },
-        {
-          "name": "Fluorescent Yellow",
-          "hex": "CCFF00"
-        },
-        {
-          "name": "Forest Green",
-          "hex": "008351"
-        },
-        {
-          "name": "Lagoon Blue",
-          "hex": "048B8C"
-        },
-        {
-          "name": "Lemon Yellow",
-          "hex": "F9A800"
-        },
-        {
-          "name": "Light Blue",
-          "hex": "007CB0"
-        },
-        {
-          "name": "Light Gray",
-          "hex": "C0C0C0"
-        },
-        {
-          "name": "Midnight Gray",
-          "hex": "2F2F2F"
-        },
-        {
-          "name": "Military Khaki",
-          "hex": "BDB76B"
-        },
-        {
-          "name": "Nuclear Red",
-          "hex": "FF0000"
-        },
-        {
-          "name": "Outrageous Orange",
-          "hex": "FF6600"
-        },
-        {
-          "name": "Pitch Black",
-          "hex": "0E0E10"
-        },
-        {
-          "name": "Pure White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Royal Blue",
-          "hex": "00387B"
-        },
-        {
-          "name": "Rust Copper",
-          "hex": "B7410E"
-        },
-        {
-          "name": "Simply Silver",
-          "hex": "C0C0C0"
-        },
-        {
-          "name": "Thanos Purple",
-          "hex": "6843B4"
-        },
-        {
-          "name": "Transparent",
-          "hex": "F4FAFC",
-          "translucent": true
         }
       ],
       "extruder_temp_range": [
