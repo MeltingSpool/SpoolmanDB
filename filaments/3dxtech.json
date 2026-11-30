@@ -1207,7 +1207,7 @@
     {
       "name": "{color_name}",
       "material": "ABS",
-      "density": 1.04,
+      "density": 1.05,
       "weights": [
         {
           "weight": 1000,
@@ -1237,7 +1237,7 @@
     {
       "name": "{color_name}",
       "material": "ABS",
-      "density": 1.04,
+      "density": 1.05,
       "weights": [
         {
           "weight": 1000,

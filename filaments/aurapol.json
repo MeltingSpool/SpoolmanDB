@@ -587,7 +587,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.223,
       "weights": [
         {
           "weight": 1000,
