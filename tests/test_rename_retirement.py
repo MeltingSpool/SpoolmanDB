@@ -48,7 +48,7 @@ def test_duplicate_reason_still_requires_existing_record():
 
 
 def test_unknown_reason_rejected():
-    errors, _, _ = check({"version": 1, "retired": {OLD: entry(reason="cleanup")}})
+    errors, _, _ = check({"version": 1, "retired": {OLD: entry(reason="unknown")}})
     assert "invalid reason" in " ".join(errors)
 
 
@@ -1327,12 +1327,14 @@ def reclassify(*extra):
                            "PETG-CF", "--ref", REVIEW, "--source", "b" * 40, "--base-ref", "HEAD", *extra])
 
 
-def test_reclassify_refuses_to_strand_an_existing_retirement(repo, capsys):
-    root, _ = repo
-    before = snapshot(root)
-    assert reclassify("--apply") == 1
-    assert "which this change reclassifies" in capsys.readouterr().err
-    assert snapshot(root) == before
+def test_reclassify_re_points_an_existing_retirement(repo):
+    root, dup_id = repo
+    before = json.loads((root / "contracts" / "retired_ids.json").read_text())["retired"][dup_id]
+    assert reclassify("--apply") == 0
+    retired = json.loads((root / "contracts" / "retired_ids.json").read_text())["retired"]
+    hop = retired[before["replaced_by"]]
+    assert hop["reason"] == "reclassification"
+    assert retired[dup_id] == {**before, "replaced_by": hop["replaced_by"]}
 
 
 def test_apply_reclassification_with_keep_passes_checks(repo, capsys):

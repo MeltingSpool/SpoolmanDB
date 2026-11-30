@@ -37,9 +37,9 @@ See [the source schema](../filaments.schema.json), [the compiled schema](../fila
 
 Historical public IDs and their enrolled identity keys in `contracts/compiled_id_baseline.json` must not change, disappear or be rekeyed during ordinary maintenance. New identities are allowed only for verified additions. Metadata corrections must preserve identity. Do not use a breaking-baseline override to deliver ordinary maintenance.
 
-There are three removal exceptions, both recorded in `contracts/retired_ids.json` and checked against a trusted starting commit: an exact, owner-approved true-duplicate migration backed by a reviewed brand audit (`reason: "duplicate"`), an owner-approved naming migration (`reason: "rename"`, see below), and an owner-approved material reclassification (`reason: "reclassification"`, see below). This is an **intentional breaking migration**: retired entries disappear from the published catalog. Existing Spoolman spools retain their local imported data; Spoolman does not consume the registry or redirect stored external IDs. Publish no separate compatibility catalog. The tooling commit starts with an empty registry and retires nothing.
+There are four removal exceptions, all recorded in `contracts/retired_ids.json` and checked against a trusted starting commit: an exact, owner-approved true-duplicate migration backed by a reviewed brand audit (`reason: "duplicate"`), an owner-approved naming migration (`reason: "rename"`, see below), an owner-approved material reclassification (`reason: "reclassification"`, see below), and an owner-approved reviewed cleanup (`reason: "cleanup"` or `"removed"`, see below). This is an **intentional breaking migration**: retired entries disappear from the published catalog. Existing Spoolman spools retain their local imported data; Spoolman does not consume the registry or redirect stored external IDs. Publish no separate compatibility catalog. The tooling commit starts with an empty registry and retires nothing.
 
-Each registry entry stores `replaced_by`, `reason` (`"duplicate"`, `"rename"` or `"reclassification"`), `ref`, `source` (evidence URL or commit SHA), and `retired_key` (the byte-identical original baseline key). For `duplicate`, the replacement must already exist and match physical identity, including normalized ordered line and color tokens. No chains, cycles, invented historical IDs or Black-to-White mappings are allowed. Later target retirement must re-point existing entries to the final survivor without altering their original key/evidence.
+Each registry entry stores `replaced_by`, `reason` (`"duplicate"`, `"rename"`, `"reclassification"`, `"cleanup"` or `"removed"`), `ref`, `source` (evidence URL or commit SHA), and `retired_key` (the byte-identical original baseline key). `replaced_by` is `null` for a removed ID, and for an older entry whose replacement was later removed, so anything reading the published registry must handle entries without a replacement. For `duplicate`, the replacement must already exist and match physical identity, including normalized ordered line and color tokens. No chains, cycles, invented historical IDs or Black-to-White mappings are allowed. Later target retirement must re-point existing entries to the final survivor without altering their original key/evidence.
 
 Rollback permits **exact reinstatement only**: deleting a registry entry must restore its original ID under its byte-identical `retired_key` and re-enroll that mapping in the same commit. A different key, missing re-enrollment or registry deletion without reinstatement fails validation. Use normal commits/reverts, never history rewriting.
 
@@ -109,7 +109,35 @@ python scripts/rename_migration.py --file AzureFilm.json \
     --ref AUDIT_OR_ISSUE --source EVIDENCE_URL_OR_SHA --base-ref STARTING_MAIN_SHA
 ```
 
-Leave colours whose detail is not confirmed on their current material and ID with `--keep TEMPLATE COLOR`. To send groups that share a template and material to different codes, run the helper once per code and `--keep` the other colours. Renames and reclassifications can be combined in one run; each retirement records its own reason. An existing retirement that points at a reclassified ID cannot follow it, because its own identity check would no longer match; the helper refuses that case, so `--keep` that colour until the retirement is resolved.
+Leave colours whose detail is not confirmed on their current material and ID with `--keep TEMPLATE COLOR`. To send groups that share a template and material to different codes, run the helper once per code and `--keep` the other colours. Renames and reclassifications can be combined in one run; each retirement records its own reason. An existing retirement that points at a reclassified ID is re-pointed like one that points at a renamed ID. Its rule (for example, same physical identity) was proven against the intermediate record. That record's key stays in the registry, so the check proves the rule against it again and then requires the intermediate entry to reach the current record by its own proof. Proofs never loop: two entries cannot vouch for each other. Only an entry already on the trusted base may use this; a new entry must satisfy its own rule directly.
+
+### Reviewed cleanups
+
+Some changes are right but cannot be proven by a rule: merging two names of one product, correcting a material (`PLA` → `PLA+`), moving a product to another file, or removing one that never existed. A reviewed cleanup records these together with ordinary renames in one change. Use it only when the other migrations do not fit, and keep the evidence policy: the audit explains each decision, and a missing source is a reason to leave the record alone.
+
+- `cleanup` maps an exact old key to an exact new key. The replacement may be new or existing, and several IDs may share one. The audit must declare every key part that changes (`file`, `manufacturer`, `material`, `color`, `spool_type`, `is_refill`). A color that cannot be read from the key counts as changed. Weight and diameter can never change: that is another product.
+- `removed` retires an ID without a replacement.
+
+Make the data edits first, then list a decision for every removed ID in a JSON file outside the repository directories:
+
+```json
+{"approved": true,
+ "notes": {"plus": "The manufacturer lists it as PLA+: https://..."},
+ "pairs": {"OLD_ID": "NEW_ID"},
+ "cleanup": {"OLD_ID": ["NEW_ID", "plus"]},
+ "removed": {"OLD_ID": "NOTE_CODE"}}
+```
+
+```bash
+python scripts/reviewed_cleanup.py --base-ref STARTING_MAIN_SHA --decisions decisions.json \
+    --audit docs/audits/DATE-NAME.json --ref PR_URL --source SHA_OR_URL
+# After review, write the audit, registry and baseline
+python scripts/reviewed_cleanup.py ... --apply
+```
+
+`pairs` must pass an automatic rule: a rename, a reclassification, or a duplicate of an existing record. The tool never chooses a pair. A rule proves that a pair is *consistent*, not that it is the *right* product, so check pairs against the source diff. Existing retirements are re-pointed, and become `null` when their target is removed.
+
+The generated audit also lists every other difference from the base: new products (`additions`), changed keys of surviving IDs (`rekeys`) and changed fields (`changes`). Review those lists; listing a change does not make it right. CI compares the change with the trusted base through `rename_migration.py --verify` and fails on anything missing or stale. One change uses exactly one new audit, and a merged audit can never be edited.
 
 ### Naming and production-lot evidence
 
