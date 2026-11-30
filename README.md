@@ -44,18 +44,18 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 
 ## Current snapshot
 
-* **Published records**: 52,168
+* **Published records**: 52,187
 
 <!-- readme-snapshot:start -->
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 492 |
 | Material definitions | 157 |
-| Source filament objects | 12,380 |
-| Color entries | 35,601 |
-| Compiled filament variants | 52,168 |
-| Source filaments with country of origin | 9,715 |
-| Source filaments with TDS/product links | 5,695 |
+| Source filament objects | 12,381 |
+| Color entries | 35,620 |
+| Compiled filament variants | 52,187 |
+| Source filaments with country of origin | 9,716 |
+| Source filaments with TDS/product links | 5,696 |
 | Source filaments with SDS links | 1,851 |
 | Manufacturer product code/ID entries | 12,715 |
 | EAN/GTIN entries | 2,749 |
@@ -67,7 +67,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,776 |
+| `spool_type: plastic` | 9,777 |
 | `spool_type: cardboard` | 3,154 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
