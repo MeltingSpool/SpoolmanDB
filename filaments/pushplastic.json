@@ -3471,7 +3471,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PC-PBT",
+      "material": "PC+PBT",
       "density": 1.24,
       "weights": [
         {

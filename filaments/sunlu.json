@@ -12038,7 +12038,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PC-ABS",
+      "material": "PC+ABS",
       "density": 1.04,
       "weights": [
         {

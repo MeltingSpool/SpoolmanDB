@@ -17,7 +17,7 @@
     "extruder_temp": 240,
     "bed_temp": 100
   },
-    {
+  {
     "material": "ABS+",
     "density": 1.06,
     "extruder_temp": 240,
@@ -37,7 +37,7 @@
   },
   {
     "material": "PC",
-    "density": 1.3
+    "density": 1.2
   },
   {
     "material": "PC+ABS",
@@ -116,24 +116,8 @@
     "density": 1.1
   },
   {
-    "material": "PP",
-    "density": 0.9
-  },
-  {
-    "material": "PC",
-    "density": 1.2
-  },
-  {
-    "material": "TPU",
-    "density": 1.21
-  },
-  {
     "material": "TPE",
     "density": 1.15
-  },
-  {
-    "material": "POM",
-    "density": 1.4
   },
   {
     "material": "PEI",
@@ -290,14 +274,6 @@
   {
     "material": "PBT",
     "density": 1.31
-  },
-  {
-    "material": "PC+ABS",
-    "density": 1.19
-  },
-  {
-    "material": "PC+PBT",
-    "density": 1.2
   },
   {
     "material": "PC+PBT-CF",

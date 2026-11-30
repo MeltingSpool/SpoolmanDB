@@ -2986,7 +2986,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PC-ABS",
+      "material": "PC+ABS",
       "density": 1.1,
       "weights": [
         {
@@ -3038,7 +3038,7 @@
     },
     {
       "name": "{color_name}",
-      "material": "PC-PBT",
+      "material": "PC+PBT",
       "density": 1.2,
       "weights": [
         {
