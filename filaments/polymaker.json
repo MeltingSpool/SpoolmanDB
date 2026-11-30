@@ -3,7 +3,7 @@
   "filaments": [
     {
       "name": "Fiberon™ {color_name}",
-      "material": "PA12-CF20",
+      "material": "PA12-CF10",
       "density": 1.06,
       "weights": [
         {

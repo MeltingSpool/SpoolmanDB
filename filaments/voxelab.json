@@ -2,8 +2,8 @@
   "manufacturer": "Voxelab",
   "filaments": [
     {
-      "name": "{color_name}",
-      "material": "ABS+",
+      "name": "Pro {color_name}",
+      "material": "ABS",
       "density": 1.04,
       "weights": [
         {
