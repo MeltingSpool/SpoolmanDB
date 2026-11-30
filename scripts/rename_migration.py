@@ -80,7 +80,10 @@ from scripts.compile_id_baseline import (  # noqa: E402
 from scripts.duplicate_catalog import (
     catalog_records, reclassification_identity, refines_material, corrected_rename_identity, corrected_rename_pair, manufacturer_spelling, rename_identity,
 )  # noqa: E402
-from scripts.retired_ids import MIGRATION_REASONS, load_contract, prior_hop_matches, reviewed_bindings, valid_source  # noqa: E402
+from scripts.retired_ids import (  # noqa: E402
+    MIGRATION_REASONS, REVIEWED_REASONS, load_contract, prior_hop_matches, reviewed_bindings, valid_source,
+)
+from scripts.reviewed_cleanup import is_cleanup, verify_main as verify_cleanup  # noqa: E402
 
 REGISTRY_PATH = ROOT / "contracts" / "retired_ids.json"
 # The only compiled fields a rename may change; a reclassification may also change the material.
@@ -310,17 +313,12 @@ def plan(root, filename, renames, base_manifest, previous_file=None, manufacture
 def build_registry(registry, pairs, ref, source):
     """New registry with one rename or reclassification entry per pair; existing
     entries pointing at a renamed ID are re-pointed to its replacement (A -> B,
-    B -> C gives A -> C). An existing retirement cannot follow a material change:
-    its own identity check would no longer match, so that is reported."""
+    B -> C gives A -> C). Across a material change, A's rule is still proven against
+    B's retired key (``scripts/retired_ids.py::follows_hop``)."""
     registry = copy.deepcopy(registry)
     retired = registry["retired"]
     mapping = {old_id: new_id for old_id, new_id, _old_key, _new_key in pairs}
     problems = [f"{old_id}: already retired" for old_id in mapping if old_id in retired]
-    reclassified = {old_id for old_id, _new_id, old_key, new_key in pairs
-                    if reason_for(old_key, new_key) == "reclassification"}
-    problems += [f"{old_id}: existing retirement points at {entry['replaced_by']}, which this change reclassifies; "
-                 "keep that colour with --keep and resolve the retirement first"
-                 for old_id, entry in retired.items() if entry["replaced_by"] in reclassified]
     repointed = []
     for old_id, entry in retired.items():
         target = mapping.get(entry["replaced_by"])
@@ -561,12 +559,15 @@ def verify_main(base_ref, if_renames=False):
     # previously approved correction. Compare to Git's trusted base before
     # taking the no-new-renames shortcut.
     refs = {entry["ref"] for old_id, entry in base_registry["retired"].items()
-            if entry.get("reason") == "rename" and old_id in head_registry["retired"]
+            if entry.get("reason") in {"rename"} | REVIEWED_REASONS
+            and (old_id in head_registry["retired"] or entry["reason"] in REVIEWED_REASONS)
             and entry.get("ref", "").startswith("docs/audits/") and entry["ref"].endswith(".json")}
     if refs and subprocess.run(["git", "--literal-pathspecs", "diff", "--quiet", base_ref, "--", *sorted(refs)],
                                cwd=ROOT).returncode:
         print("ERROR: historical rename audit differs from trusted base", file=sys.stderr)
         return 1
+    if is_cleanup(base_registry, head_registry):
+        return verify_cleanup(ROOT, base_ref, base_registry, head_registry)
     if if_renames and not any(entry.get("reason") in MIGRATION_REASONS
                               for old_id, entry in head_registry["retired"].items()
                               if old_id not in base_registry["retired"]):
