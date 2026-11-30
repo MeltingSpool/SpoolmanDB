@@ -1034,8 +1034,8 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
     },
     {
-      "name": "CarbonX™ ezPC™ Carbon Fiber {color_name}",
-      "material": "PC",
+      "name": "CarbonX™ ezPC™ {color_name}",
+      "material": "PC-CF",
       "density": 1.36,
       "weights": [
         {
@@ -1420,8 +1420,8 @@
       "country_of_origin": "US"
     },
     {
-      "name": "CarbonX {color_name}",
-      "material": "PA12",
+      "name": "CarbonX™ {color_name}",
+      "material": "PA12-CF",
       "density": 1.01,
       "weights": [
         {
