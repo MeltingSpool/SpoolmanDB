@@ -653,7 +653,7 @@
     },
     {
       "name": "Hyper {color_name}",
-      "material": "PLA",
+      "material": "PLA+",
       "density": 1.23,
       "weights": [
         {

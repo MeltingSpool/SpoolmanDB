@@ -536,7 +536,7 @@
     },
     {
       "name": "Bright Space {color_name}",
-      "material": "PLA",
+      "material": "PLA+",
       "density": 1.25,
       "weights": [
         {
