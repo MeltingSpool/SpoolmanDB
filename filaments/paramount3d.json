@@ -994,36 +994,6 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "{color_name}",
-      "material": "PETG-CF",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blac)",
-          "hex": "262727"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "US",
-      "fill": "carbon fiber"
-    },
-    {
       "name": "Flex {color_name}",
       "material": "PLA",
       "density": 1.24,
