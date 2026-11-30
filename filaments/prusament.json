@@ -1601,7 +1601,7 @@
     {
       "name": "{color_name}",
       "material": "TPU-95A",
-      "density": 1.22,
+      "density": 1.25,
       "weights": [
         {
           "weight": 500,

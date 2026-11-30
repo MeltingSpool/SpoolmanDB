@@ -112,7 +112,7 @@
     {
       "name": "{color_name}",
       "material": "PLA+",
-      "density": 1.24,
+      "density": 1.21,
       "weights": [
         {
           "weight": 1000.0,
@@ -761,7 +761,7 @@
     {
       "name": "{color_name}",
       "material": "TPU-95A",
-      "density": 1.23,
+      "density": 1.21,
       "weights": [
         {
           "weight": 1000.0,
@@ -1945,7 +1945,7 @@
     {
       "name": "{color_name} Wood",
       "material": "PLA",
-      "density": 1.25,
+      "density": 1.17,
       "weights": [
         {
           "weight": 1000.0,
@@ -54663,7 +54663,7 @@
     {
       "name": "{color_name}",
       "material": "PLA+",
-      "density": 1.26,
+      "density": 1.21,
       "weights": [
         {
           "weight": 250,
@@ -54900,7 +54900,7 @@
     {
       "name": "{color_name}",
       "material": "PLA+",
-      "density": 1.26,
+      "density": 1.21,
       "weights": [
         {
           "weight": 1000,
@@ -55112,7 +55112,7 @@
     {
       "name": "{color_name}",
       "material": "PLA+",
-      "density": 1.26,
+      "density": 1.21,
       "weights": [
         {
           "weight": 250,
@@ -55588,7 +55588,7 @@
     {
       "name": "{color_name}",
       "material": "PLA-CF",
-      "density": 1.24,
+      "density": 1.23,
       "weights": [
         {
           "weight": 250,
@@ -55640,7 +55640,7 @@
     {
       "name": "{color_name}",
       "material": "PLA-CF",
-      "density": 1.24,
+      "density": 1.23,
       "weights": [
         {
           "weight": 1000,
@@ -65759,7 +65759,7 @@
     {
       "name": "Wood {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.17,
       "weights": [
         {
           "weight": 250,
@@ -65835,7 +65835,7 @@
     {
       "name": "Wood {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.17,
       "weights": [
         {
           "weight": 250,
@@ -65886,7 +65886,7 @@
     {
       "name": "Wood {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.17,
       "weights": [
         {
           "weight": 1000,
@@ -66268,7 +66268,7 @@
     {
       "name": "{color_name}",
       "material": "TPU-95A",
-      "density": 1.07,
+      "density": 1.21,
       "weights": [
         {
           "weight": 250,
@@ -66337,7 +66337,7 @@
     {
       "name": "{color_name}",
       "material": "TPU-95A",
-      "density": 1.07,
+      "density": 1.21,
       "weights": [
         {
           "weight": 1000,
@@ -66385,7 +66385,7 @@
     {
       "name": "{color_name}",
       "material": "TPU-95A",
-      "density": 1.07,
+      "density": 1.21,
       "weights": [
         {
           "weight": 250,
@@ -66432,10 +66432,6 @@
           "hex": "05AA3D"
         },
         {
-          "name": "Sunny Orange",
-          "hex": "ED7334"
-        },
-        {
           "name": "Pink",
           "hex": "FFC0CB"
         },
@@ -66454,6 +66450,99 @@
         {
           "name": "Yellow",
           "hex": "FFC347"
+        }
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 45,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
+        }
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 45,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
+        }
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 45,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
         }
       ],
       "extruder_temp": 220,

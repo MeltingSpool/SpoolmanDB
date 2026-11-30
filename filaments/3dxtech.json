@@ -1565,7 +1565,7 @@
     {
       "name": "OBSIDIAN {color_name}",
       "material": "PA6-GF",
-      "density": 1.14,
+      "density": 1.22,
       "weights": [
         {
           "weight": 1000,
