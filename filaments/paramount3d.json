@@ -954,7 +954,7 @@
           "codes": [
             "BCF810031560561"
           ],
-          "hex": "808080"
+          "hex": "5C5B59"
         }
       ],
       "bed_temp_range": [
@@ -1010,10 +1010,6 @@
         {
           "name": "Blac)",
           "hex": "262727"
-        },
-        {
-          "name": "Steampunk",
-          "hex": "5C5B59"
         }
       ],
       "extruder_temp_range": [

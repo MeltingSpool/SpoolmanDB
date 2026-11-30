@@ -693,36 +693,6 @@
       "country_of_origin": "CZ",
       "colors": [
         {
-          "name": "BICOLOR METALLIC PET G GREEN BROWN",
-          "codes": [
-            "205"
-          ],
-          "eans": [
-            "8594196452054"
-          ],
-          "hex": "8b4513"
-        },
-        {
-          "name": "BICOLOR METALLIC PET G VIOLET SILVER",
-          "codes": [
-            "206"
-          ],
-          "eans": [
-            "8594196452061"
-          ],
-          "hex": "c0c0c0"
-        },
-        {
-          "name": "BICOLOR METALLIC PET G VIOLET SPARKLE",
-          "codes": [
-            "204"
-          ],
-          "eans": [
-            "8594196452047"
-          ],
-          "hex": "8a2be2"
-        },
-        {
           "name": "PET G COLOR CHANGE",
           "codes": [
             "935"
@@ -875,6 +845,70 @@
           "name": "Yellow Glass",
           "hex": "F2DE00",
           "translucent": true
+        }
+      ],
+      "finish": "glossy"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 2500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 3000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "CZ",
+      "colors": [
+        {
+          "name": "BICOLOR METALLIC PET G GREEN BROWN",
+          "codes": [
+            "205"
+          ],
+          "eans": [
+            "8594196452054"
+          ],
+          "hex": "8b4513"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SILVER",
+          "codes": [
+            "206"
+          ],
+          "eans": [
+            "8594196452061"
+          ],
+          "hex": "c0c0c0"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SPARKLE",
+          "codes": [
+            "204"
+          ],
+          "eans": [
+            "8594196452047"
+          ],
+          "hex": "8a2be2"
         }
       ],
       "finish": "glossy"
@@ -17283,44 +17317,6 @@
       ],
       "country_of_origin": "CZ",
       "fill": "carbon fiber"
-    },
-    {
-      "name": "Bicolor Metallic PETG {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 175
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "GREEN BROWN",
-          "hex": "705939"
-        },
-        {
-          "name": "VIOLET SILVER",
-          "hex": "4E486A"
-        },
-        {
-          "name": "VIOLET SPARKLE",
-          "hex": "4E486A"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "CZ"
     },
     {
       "name": "{color_name}",

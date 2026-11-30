@@ -297,14 +297,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        65,
-        80
-      ],
       "country_of_origin": "SK",
       "colors": [
         {
@@ -316,7 +308,15 @@
         }
       ],
       "fill": "carbon fiber",
-      "finish": "matte"
+      "finish": "matte",
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ]
     },
     {
       "name": "Blaster {color_name}",
@@ -719,14 +719,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
       "country_of_origin": "SK",
       "colors": [
         {
@@ -738,38 +730,15 @@
         }
       ],
       "fill": "carbon fiber",
-      "finish": "matte"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PETG-CF",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 212
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
+      "finish": "matte",
       "extruder_temp_range": [
-        220,
-        250
+        230,
+        260
       ],
       "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "SK",
-      "fill": "carbon fiber"
+        50,
+        70
+      ]
     },
     {
       "name": "Blaster {color_name}",
@@ -850,37 +819,6 @@
         70
       ],
       "country_of_origin": "SK"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA-CF",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 212
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "24292A"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "SK",
-      "fill": "carbon fiber"
     },
     {
       "name": "{color_name}",

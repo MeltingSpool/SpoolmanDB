@@ -105,7 +105,7 @@
     {
       "name": "{color_name}",
       "material": "PETG",
-      "density": 1.27,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000.0,
@@ -125,16 +125,43 @@
           "codes": [
             "B0106003"
           ]
-        },
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 175,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "B0107001"
+            "B0107001",
+            "B0106001"
           ]
         }
       ],
-      "country_of_origin": "CN"
+      "country_of_origin": "CN",
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        75,
+        80
+      ]
     },
     {
       "name": "{color_name}",
@@ -744,13 +771,6 @@
         1.75
       ],
       "colors": [
-        {
-          "name": "Black",
-          "hex": "3A4045",
-          "codes": [
-            "B0106001"
-          ]
-        },
         {
           "name": "Blue",
           "hex": "0690F5",
