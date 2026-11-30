@@ -127,53 +127,157 @@
       "bed_temp": 60,
       "colors": [
         {
+          "name": "Fuchsia",
+          "hex": "B63ED4"
+        }
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 189
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "colors": [
+        {
           "name": "Transparent Green",
-          "translucent": true,
-          "hex": "16BA36"
-        },
+          "hex": "16BA36",
+          "codes": [
+            "DLZ-EU-SL-PLA+-TPGN-1KG",
+            "DLZ-US-SL-PLA+-TPGN-1KG"
+          ]
+        }
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_-TDS.pdf",
+      "translucent": true
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 189
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "DLZ-AU-SL-PLA+-BK-1KG",
+            "DLZ-CA-SL-PLA+-BK-1KG",
+            "DLZ-EU-SL-PLA+-BK-1KG",
+            "DLZ-US-SL-PLA+-BK-1KG"
+          ]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-AU-SL-PLA+-WT-1KG",
+            "DLZ-CA-SL-PLA+-WT-1KG",
+            "DLZ-EU-SL-PLA+-WT-1KG",
+            "DLZ-US-SL-PLA+-WT-1KG"
+          ]
         },
         {
           "name": "Sky Blue",
-          "hex": "69E2FF"
+          "hex": "69E2FF",
+          "codes": [
+            "DLZ-EU-SL-PLA+-SB-1KG",
+            "DLZ-US-SL-PLA+-SB-1KG"
+          ]
         },
         {
           "name": "Sakura Pink",
-          "hex": "F6C7B3"
+          "hex": "F6C7B3",
+          "codes": [
+            "DLZ-AU-SL-PLA+-SP-1KG",
+            "DLZ-EU-SL-PLA+-SP-1KG",
+            "DLZ-US-SL-PLA+-SP-1KG"
+          ]
         },
         {
           "name": "Red",
-          "hex": "FF0000"
+          "hex": "BC2726",
+          "codes": [
+            "DLZ-AU-SL-PLA+-RD-1KG",
+            "DLZ-CA-SL-PLA+-RD-1KG",
+            "DLZ-EU-SL-PLA+-RD-1KG",
+            "DLZ-US-SL-PLA+-RD-1KG"
+          ]
         },
         {
           "name": "Orange",
-          "hex": "F25602"
+          "hex": "F25602",
+          "codes": [
+            "DLZ-AU-SL-PLA+-OR-1KG",
+            "DLZ-CA-SL-PLA+-OR-1KG",
+            "DLZ-EU-SL-PLA+-OR-1KG",
+            "DLZ-US-SL-PLA+-OR-1KG"
+          ]
         },
         {
           "name": "Green",
-          "hex": "5FC50D"
+          "hex": "1DAA27",
+          "codes": [
+            "DLZ-AU-SL-PLA+-GN-1KG",
+            "DLZ-CA-SL-PLA+-GN-1KG",
+            "DLZ-EU-SL-PLA+-GN-1KG",
+            "DLZ-US-SL-PLA+-GN-1KG"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "F6FA00"
+          "hex": "FFF13F",
+          "codes": [
+            "DLZ-AU-SL-PLA+-YL-1KG",
+            "DLZ-CA-SL-PLA+-YL-1KG",
+            "DLZ-EU-SL-PLA+-YL-1KG",
+            "DLZ-US-SL-PLA+-YL-1KG"
+          ]
         },
         {
           "name": "Purple",
-          "hex": "942192"
+          "hex": "685BC7"
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "75787B",
+          "codes": [
+            "DLZ-AU-SL-PLA+-GY-1KG",
+            "DLZ-CA-SL-PLA+-GY-1KG",
+            "DLZ-EU-SL-PLA+-GY-1KG",
+            "DLZ-US-SL-PLA+-GY-1KG"
+          ]
         },
         {
           "name": "Mint Green",
-          "hex": "0CCEB4"
+          "hex": "0CCEB4",
+          "codes": [
+            "DLZ-AU-SL-PLA+-MG-1KG",
+            "DLZ-EU-SL-PLA+-MG-1KG",
+            "DLZ-US-SL-PLA+-MG-1KG"
+          ]
         },
         {
           "name": "Blue Grey",
@@ -181,27 +285,32 @@
         },
         {
           "name": "Beige",
-          "hex": "FFE8DB"
+          "hex": "F0E0D6"
         },
         {
           "name": "Cherry Red",
-          "hex": "E63034"
+          "hex": "E63034",
+          "codes": [
+            "DLZ-AU-SL-PLA+-CR-1KG",
+            "DLZ-CA-SL-PLA+-CR-1KG",
+            "DLZ-EU-SL-PLA+-CR-1KG",
+            "DLZ-US-SL-PLA+-CR-1KG"
+          ]
         },
         {
           "name": "Chocolate",
-          "hex": "563835"
+          "hex": "563835",
+          "codes": [
+            "DLZ-US-SL-PLA+-CC-1KG"
+          ]
         },
         {
           "name": "Cyan",
-          "hex": "39D0F1"
+          "hex": "00A3E0"
         },
         {
           "name": "Coffee",
           "hex": "715E3E"
-        },
-        {
-          "name": "Fuchsia",
-          "hex": "B63ED4"
         },
         {
           "name": "Gold",
@@ -209,11 +318,20 @@
         },
         {
           "name": "Grass Green",
-          "hex": "328169"
+          "hex": "328169",
+          "codes": [
+            "DLZ-EU-SL-PLA+-GG-1KG"
+          ]
         },
         {
           "name": "Lemon Yellow",
-          "hex": "E6E55F"
+          "hex": "E6E55F",
+          "codes": [
+            "DLZ-AU-SL-PLA+-LY-1KG",
+            "DLZ-CA-SL-PLA+-LY-1KG",
+            "DLZ-EU-SL-PLA+-LY-1KG",
+            "DLZ-US-SL-PLA+-LY-1KG"
+          ]
         },
         {
           "name": "Light Gold",
@@ -225,14 +343,25 @@
         },
         {
           "name": "Silver",
-          "hex": "9299A9"
+          "hex": "9299A9",
+          "codes": [
+            "DLZ-AU-SL-PLA+-SV-1KG",
+            "DLZ-CA-SL-PLA+-SV-1KG",
+            "DLZ-EU-SL-PLA+-SV-1KG",
+            "DLZ-US-SL-PLA+-SV-1KG"
+          ]
         },
         {
           "name": "Sunny Orange",
-          "hex": "FC743A"
+          "hex": "FC743A",
+          "codes": [
+            "DLZ-AU-SL-PLA+-SO-1KG",
+            "DLZ-EU-SL-PLA+-SO-1KG",
+            "DLZ-US-SL-PLA+-SO-1KG"
+          ]
         }
       ],
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_-TDS.pdf"
     },
     {
       "name": "{color_name}",
@@ -644,27 +773,59 @@
       "bed_temp": 55,
       "colors": [
         {
-          "name": "Grey",
-          "hex": "6C6C6C"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Red",
-          "hex": "C51E25"
-        },
-        {
           "name": "Orange",
           "hex": "FB6D23"
         }
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 55,
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "75787b"
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-AU-SL-TPU-BK-1KG",
+            "DLZ-CA-SL-TPU-BK-1KG",
+            "DLZ-EU-SL-TPU-BK-1KG",
+            "DLZ-US-SL-TPU-BK-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-AU-SL-TPU-WT-1KG",
+            "DLZ-CA-SL-TPU-WT-1KG",
+            "DLZ-EU-SL-TPU-WT-1KG",
+            "DLZ-US-SL-TPU-WT-1KG"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "bc2726"
+        }
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
     },
     {
       "name": "Transparent {color_name}",
@@ -1820,10 +1981,6 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "Wood",
-          "hex": "cfaf94"
-        },
-        {
           "name": "Cherry",
           "hex": "6c4f4c"
         },
@@ -1834,6 +1991,37 @@
         {
           "name": "Walnut",
           "hex": "564e44"
+        }
+      ],
+      "fill": "wood",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+    },
+    {
+      "name": "{color_name} Wood",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 189
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Wood",
+          "hex": "997d73",
+          "codes": [
+            "DLZ-AU-SL-OWOOD-WD-1KG",
+            "DLZ-CA-SL-OWOOD-WD-1KG",
+            "DLZ-EU-SL-OWOOD-WD-1KG",
+            "DLZ-US-SL-OWOOD-WD-1KG"
+          ]
         }
       ],
       "fill": "wood",
@@ -27968,12 +28156,12 @@
     {
       "name": "{color_name}",
       "material": "PLA-CF",
-      "density": 1.24,
+      "density": 1.23,
       "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
-          "spool_weight": 215
+          "spool_weight": 189
         }
       ],
       "diameters": [
@@ -27982,16 +28170,22 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "DLZ-AU-SL-PLACF-BK-1KG",
+            "DLZ-CA-SL-PLACF-BK-1KG",
+            "DLZ-EU-SL-PLACF-BK-1KG",
+            "DLZ-US-SL-PLACF-BK-1KG"
+          ]
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        215,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Carbon_Fiber-TDS.pdf",
       "fill": "carbon fiber"
@@ -54503,11 +54697,6 @@
           "spool_weight": 130
         },
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        },
-        {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 340
@@ -54537,13 +54726,6 @@
           "hex": "EAD8AB"
         },
         {
-          "name": "Beige(Skin)",
-          "hex": "EAD8AB",
-          "codes": [
-            "DLZ-EU-SL-PLA+-SK-1KG"
-          ]
-        },
-        {
           "name": "Black",
           "hex": "090909",
           "codes": [
@@ -54556,36 +54738,6 @@
         {
           "name": "Bluegrey",
           "hex": "6299DF"
-        },
-        {
-          "name": "Blue(Klein Blue)",
-          "hex": "282099",
-          "codes": [
-            "DLZ-US-SL-PLA+-BL-1KG",
-            "DLZ-EU-SL-PLA+-KB-1KG",
-            "DLZ-AU-SL-PLA+-BL-1KG",
-            "DLZ-CA-SL-PLA+-BL-1KG"
-          ]
-        },
-        {
-          "name": "Bone White",
-          "hex": "FFFFFF",
-          "codes": [
-            "DLZ-US-SL-PLA+-BWT-1KG",
-            "DLZ-EU-SL-PLA+-BWT-1KG"
-          ]
-        },
-        {
-          "name": "Ceramic",
-          "hex": "F4F9FF"
-        },
-        {
-          "name": "Ceramic White",
-          "hex": "F4F9FF",
-          "codes": [
-            "DLZ-US-SL-PLA+-CM-1KG",
-            "DLZ-EU-SL-PLA+-CM-1KG"
-          ]
         },
         {
           "name": "Cherry Red",
@@ -54609,27 +54761,12 @@
           "hex": "E7A662"
         },
         {
-          "name": "Coffee Brown",
-          "hex": "9A5630",
-          "codes": [
-            "DLZ-US-SL-PLA+-CBN-1KG",
-            "DLZ-EU-SL-PLA+-CBN-1KG"
-          ]
-        },
-        {
           "name": "Cyan",
           "hex": "65FDFD"
         },
         {
           "name": "Gold",
           "hex": "D39E11"
-        },
-        {
-          "name": "Gold(Light Gold)",
-          "hex": "D39E11",
-          "codes": [
-            "DLZ-US-SL-PLA+-GD-1KG"
-          ]
         },
         {
           "name": "GrassGreen",
@@ -54659,14 +54796,6 @@
           ]
         },
         {
-          "name": "Klein Blue",
-          "hex": "282099"
-        },
-        {
-          "name": "Lavender Purple",
-          "hex": "A80DD1"
-        },
-        {
           "name": "Lemon Yellow",
           "hex": "D8C55C",
           "codes": [
@@ -54681,55 +54810,12 @@
           "hex": "E3B145"
         },
         {
-          "name": "Magenta",
-          "hex": "A80DD1"
-        },
-        {
-          "name": "Magenta(Fuchsia)",
-          "hex": "A80DD1",
-          "codes": [
-            "DLZ-EU-SL-PLA+-FS-1KG"
-          ]
-        },
-        {
-          "name": "Midnight",
-          "hex": "191970",
-          "codes": [
-            "DLZ-US-SL-PLA+-MN-1KG",
-            "DLZ-EU-SL-PLA+-MN-1KG"
-          ]
-        },
-        {
-          "name": "Midnight Black",
-          "hex": "191970"
-        },
-        {
           "name": "Mint Green",
           "hex": "22BCA1",
           "codes": [
             "DLZ-US-SL-PLA+-MG-1KG",
             "DLZ-EU-SL-PLA+-MG-1KG",
             "DLZ-AU-SL-PLA+-MG-1KG"
-          ]
-        },
-        {
-          "name": "Oak",
-          "hex": "C7955A"
-        },
-        {
-          "name": "Oak(Wood)",
-          "hex": "C7955A",
-          "codes": [
-            "DLZ-US-SL-PLA+-OK-1KG",
-            "DLZ-EU-SL-PLA+-OK-1KG"
-          ]
-        },
-        {
-          "name": "Olive Green",
-          "hex": "808000",
-          "codes": [
-            "DLZ-US-SL-PLA+-OG-1KG",
-            "DLZ-EU-SL-PLA+-OG-1KG"
           ]
         },
         {
@@ -54747,22 +54833,8 @@
           "hex": "F297DA"
         },
         {
-          "name": "Pure Yellow",
-          "hex": "FBE200"
-        },
-        {
           "name": "Purple",
           "hex": "A67DFF"
-        },
-        {
-          "name": "Purple(Lavender Purple)",
-          "hex": "A80DD1",
-          "codes": [
-            "DLZ-US-SL-PLA+-PP-1KG",
-            "DLZ-EU-SL-PLA+-LP-1KG",
-            "DLZ-AU-SL-PLA+-PP-1KG",
-            "DLZ-CA-SL-PLA+-PP-1KG"
-          ]
         },
         {
           "name": "Red",
@@ -54772,18 +54844,6 @@
             "DLZ-EU-SL-PLA+-RD-1KG",
             "DLZ-AU-SL-PLA+-RD-1KG",
             "DLZ-CA-SL-PLA+-RD-1KG"
-          ]
-        },
-        {
-          "name": "Roasted Chestnut",
-          "hex": "3E2B2E"
-        },
-        {
-          "name": "Roasted Chesnut Black",
-          "hex": "9D8C7C",
-          "codes": [
-            "DLZ-US-SL-PLA+-RCN-1KG",
-            "DLZ-EU-SL-PLA+-RCN-1KG"
           ]
         },
         {
@@ -54823,6 +54883,422 @@
           ]
         },
         {
+          "name": "Transparent Green",
+          "hex": "4BDD4C",
+          "codes": [
+            "DLZ-US-SL-PLA+-TPGN-1KG",
+            "DLZ-EU-SL-PLA+-TPGN-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "EFEFEF",
+          "codes": [
+            "DLZ-US-SL-PLA+-WT-1KG",
+            "DLZ-EU-SL-PLA+-WT-1KG",
+            "DLZ-AU-SL-PLA+-WT-1KG",
+            "DLZ-CA-SL-PLA+-WT-1KG"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFC347",
+          "codes": [
+            "DLZ-US-SL-PLA+-YL-1KG",
+            "DLZ-EU-SL-PLA+-YL-1KG",
+            "DLZ-AU-SL-PLA+-YL-1KG",
+            "DLZ-CA-SL-PLA+-YL-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "EAD8AB"
+        },
+        {
+          "name": "Black",
+          "hex": "090909",
+          "codes": [
+            "DLZ-US-SL-PLA+-BK-1KG",
+            "DLZ-EU-SL-PLA+-BK-1KG",
+            "DLZ-AU-SL-PLA+-BK-1KG",
+            "DLZ-CA-SL-PLA+-BK-1KG"
+          ]
+        },
+        {
+          "name": "Bluegrey",
+          "hex": "6299DF"
+        },
+        {
+          "name": "Cherry Red",
+          "hex": "FE5953",
+          "codes": [
+            "DLZ-US-SL-PLA+-CR-1KG",
+            "DLZ-EU-SL-PLA+-CR-1KG",
+            "DLZ-AU-SL-PLA+-CR-1KG",
+            "DLZ-CA-SL-PLA+-CR-1KG"
+          ]
+        },
+        {
+          "name": "Chocolate",
+          "hex": "6C4336",
+          "codes": [
+            "DLZ-US-SL-PLA+-CC-1KG"
+          ]
+        },
+        {
+          "name": "Coffee",
+          "hex": "E7A662"
+        },
+        {
+          "name": "Cyan",
+          "hex": "65FDFD"
+        },
+        {
+          "name": "Gold",
+          "hex": "D39E11"
+        },
+        {
+          "name": "GrassGreen",
+          "hex": "00A594",
+          "codes": [
+            "DLZ-EU-SL-PLA+-GG-1KG"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "05AA3D",
+          "codes": [
+            "DLZ-US-SL-PLA+-GN-1KG",
+            "DLZ-EU-SL-PLA+-GN-1KG",
+            "DLZ-AU-SL-PLA+-GN-1KG",
+            "DLZ-CA-SL-PLA+-GN-1KG"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "4F5656",
+          "codes": [
+            "DLZ-US-SL-PLA+-GY-1KG",
+            "DLZ-EU-SL-PLA+-GY-1KG",
+            "DLZ-AU-SL-PLA+-GY-1KG",
+            "DLZ-CA-SL-PLA+-GY-1KG"
+          ]
+        },
+        {
+          "name": "Lemon Yellow",
+          "hex": "D8C55C",
+          "codes": [
+            "DLZ-US-SL-PLA+-LY-1KG",
+            "DLZ-EU-SL-PLA+-LY-1KG",
+            "DLZ-AU-SL-PLA+-LY-1KG",
+            "DLZ-CA-SL-PLA+-LY-1KG"
+          ]
+        },
+        {
+          "name": "Light Gold",
+          "hex": "E3B145"
+        },
+        {
+          "name": "Mint Green",
+          "hex": "22BCA1",
+          "codes": [
+            "DLZ-US-SL-PLA+-MG-1KG",
+            "DLZ-EU-SL-PLA+-MG-1KG",
+            "DLZ-AU-SL-PLA+-MG-1KG"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "E66501",
+          "codes": [
+            "DLZ-US-SL-PLA+-OR-1KG",
+            "DLZ-EU-SL-PLA+-OR-1KG",
+            "DLZ-AU-SL-PLA+-OR-1KG",
+            "DLZ-CA-SL-PLA+-OR-1KG"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "F297DA"
+        },
+        {
+          "name": "Purple",
+          "hex": "A67DFF"
+        },
+        {
+          "name": "Red",
+          "hex": "9F0D0F",
+          "codes": [
+            "DLZ-US-SL-PLA+-RD-1KG",
+            "DLZ-EU-SL-PLA+-RD-1KG",
+            "DLZ-AU-SL-PLA+-RD-1KG",
+            "DLZ-CA-SL-PLA+-RD-1KG"
+          ]
+        },
+        {
+          "name": "Sakura Pink",
+          "hex": "F7A3B0",
+          "codes": [
+            "DLZ-US-SL-PLA+-SP-1KG",
+            "DLZ-EU-SL-PLA+-SP-1KG",
+            "DLZ-AU-SL-PLA+-SP-1KG"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A4A7AC",
+          "codes": [
+            "DLZ-US-SL-PLA+-SV-1KG",
+            "DLZ-EU-SL-PLA+-SV-1KG",
+            "DLZ-AU-SL-PLA+-SV-1KG",
+            "DLZ-CA-SL-PLA+-SV-1KG"
+          ]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "2BB7E1",
+          "codes": [
+            "DLZ-US-SL-PLA+-SB-1KG",
+            "DLZ-EU-SL-PLA+-SB-1KG"
+          ]
+        },
+        {
+          "name": "Sunny Orange",
+          "hex": "FF8A00",
+          "codes": [
+            "DLZ-US-SL-PLA+-SO-1KG",
+            "DLZ-EU-SL-PLA+-SO-1KG",
+            "DLZ-AU-SL-PLA+-SO-1KG"
+          ]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "4BDD4C",
+          "codes": [
+            "DLZ-US-SL-PLA+-TPGN-1KG",
+            "DLZ-EU-SL-PLA+-TPGN-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "EFEFEF",
+          "codes": [
+            "DLZ-US-SL-PLA+-WT-1KG",
+            "DLZ-EU-SL-PLA+-WT-1KG",
+            "DLZ-AU-SL-PLA+-WT-1KG",
+            "DLZ-CA-SL-PLA+-WT-1KG"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFC347",
+          "codes": [
+            "DLZ-US-SL-PLA+-YL-1KG",
+            "DLZ-EU-SL-PLA+-YL-1KG",
+            "DLZ-AU-SL-PLA+-YL-1KG",
+            "DLZ-CA-SL-PLA+-YL-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        },
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Beige(Skin)",
+          "hex": "EAD8AB",
+          "codes": [
+            "DLZ-EU-SL-PLA+-SK-1KG"
+          ]
+        },
+        {
+          "name": "Blue(Klein Blue)",
+          "hex": "282099",
+          "codes": [
+            "DLZ-US-SL-PLA+-BL-1KG",
+            "DLZ-EU-SL-PLA+-KB-1KG",
+            "DLZ-AU-SL-PLA+-BL-1KG",
+            "DLZ-CA-SL-PLA+-BL-1KG"
+          ]
+        },
+        {
+          "name": "Bone White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-US-SL-PLA+-BWT-1KG",
+            "DLZ-EU-SL-PLA+-BWT-1KG"
+          ]
+        },
+        {
+          "name": "Ceramic",
+          "hex": "F4F9FF"
+        },
+        {
+          "name": "Ceramic White",
+          "hex": "F4F9FF",
+          "codes": [
+            "DLZ-US-SL-PLA+-CM-1KG",
+            "DLZ-EU-SL-PLA+-CM-1KG"
+          ]
+        },
+        {
+          "name": "Coffee Brown",
+          "hex": "9A5630",
+          "codes": [
+            "DLZ-US-SL-PLA+-CBN-1KG",
+            "DLZ-EU-SL-PLA+-CBN-1KG"
+          ]
+        },
+        {
+          "name": "Gold(Light Gold)",
+          "hex": "D39E11",
+          "codes": [
+            "DLZ-US-SL-PLA+-GD-1KG"
+          ]
+        },
+        {
+          "name": "Klein Blue",
+          "hex": "282099"
+        },
+        {
+          "name": "Lavender Purple",
+          "hex": "A80DD1"
+        },
+        {
+          "name": "Magenta",
+          "hex": "A80DD1"
+        },
+        {
+          "name": "Magenta(Fuchsia)",
+          "hex": "A80DD1",
+          "codes": [
+            "DLZ-EU-SL-PLA+-FS-1KG"
+          ]
+        },
+        {
+          "name": "Midnight",
+          "hex": "191970",
+          "codes": [
+            "DLZ-US-SL-PLA+-MN-1KG",
+            "DLZ-EU-SL-PLA+-MN-1KG"
+          ]
+        },
+        {
+          "name": "Midnight Black",
+          "hex": "191970"
+        },
+        {
+          "name": "Oak",
+          "hex": "C7955A"
+        },
+        {
+          "name": "Oak(Wood)",
+          "hex": "C7955A",
+          "codes": [
+            "DLZ-US-SL-PLA+-OK-1KG",
+            "DLZ-EU-SL-PLA+-OK-1KG"
+          ]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "808000",
+          "codes": [
+            "DLZ-US-SL-PLA+-OG-1KG",
+            "DLZ-EU-SL-PLA+-OG-1KG"
+          ]
+        },
+        {
+          "name": "Pure Yellow",
+          "hex": "FBE200"
+        },
+        {
+          "name": "Purple(Lavender Purple)",
+          "hex": "A80DD1",
+          "codes": [
+            "DLZ-US-SL-PLA+-PP-1KG",
+            "DLZ-EU-SL-PLA+-LP-1KG",
+            "DLZ-AU-SL-PLA+-PP-1KG",
+            "DLZ-CA-SL-PLA+-PP-1KG"
+          ]
+        },
+        {
+          "name": "Roasted Chestnut",
+          "hex": "3E2B2E"
+        },
+        {
+          "name": "Roasted Chesnut Black",
+          "hex": "9D8C7C",
+          "codes": [
+            "DLZ-US-SL-PLA+-RCN-1KG",
+            "DLZ-EU-SL-PLA+-RCN-1KG"
+          ]
+        },
+        {
           "name": "Transparent",
           "hex": "C9C7C3",
           "codes": [
@@ -54836,14 +55312,6 @@
           "codes": [
             "DLZ-US-SL-PLA+-TPBL-1KG",
             "DLZ-EU-SL-PLA+-TPBL-1KG"
-          ]
-        },
-        {
-          "name": "Transparent Green",
-          "hex": "4BDD4C",
-          "codes": [
-            "DLZ-US-SL-PLA+-TPGN-1KG",
-            "DLZ-EU-SL-PLA+-TPGN-1KG"
           ]
         },
         {
@@ -54890,28 +55358,8 @@
           ]
         },
         {
-          "name": "White",
-          "hex": "EFEFEF",
-          "codes": [
-            "DLZ-US-SL-PLA+-WT-1KG",
-            "DLZ-EU-SL-PLA+-WT-1KG",
-            "DLZ-AU-SL-PLA+-WT-1KG",
-            "DLZ-CA-SL-PLA+-WT-1KG"
-          ]
-        },
-        {
           "name": "Wood",
           "hex": "CAAC78"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFC347",
-          "codes": [
-            "DLZ-US-SL-PLA+-YL-1KG",
-            "DLZ-EU-SL-PLA+-YL-1KG",
-            "DLZ-AU-SL-PLA+-YL-1KG",
-            "DLZ-CA-SL-PLA+-YL-1KG"
-          ]
         }
       ],
       "extruder_temp": 210,
@@ -55191,11 +55639,6 @@
           "spool_weight": 130
         },
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        },
-        {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 340
@@ -55213,6 +55656,37 @@
       ],
       "diameters": [
         1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-PLACF-BK-1KG",
+            "DLZ-EU-SL-PLACF-BK-1KG",
+            "DLZ-AU-SL-PLACF-BK-1KG",
+            "DLZ-CA-SL-PLACF-BK-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Carbon_Fiber-TDS.pdf",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA-CF",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
         2.85
       ],
       "colors": [
@@ -65390,7 +65864,78 @@
             "DLZ-AU-SL-OWOOD-WL-1KG",
             "DLZ-CA-SL-OWOOD-WL-1KG"
           ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+    },
+    {
+      "name": "Wood {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
         },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Wood",
+          "hex": "B69B83",
+          "codes": [
+            "DLZ-US-SL-OWOOD-WD-1KG",
+            "DLZ-EU-SL-OWOOD-WD-1KG",
+            "DLZ-AU-SL-OWOOD-WD-1KG",
+            "DLZ-CA-SL-OWOOD-WD-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 55,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+    },
+    {
+      "name": "Wood {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
         {
           "name": "Wood",
           "hex": "B69B83",
@@ -65774,11 +66319,6 @@
           "spool_weight": 130
         },
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        },
-        {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 340
@@ -65810,6 +66350,118 @@
           ]
         },
         {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Red",
+          "hex": "F61F1F"
+        },
+        {
+          "name": "White",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-TPU-WT-1KG",
+            "DLZ-EU-SL-TPU-WT-1KG",
+            "DLZ-AU-SL-TPU-WT-1KG",
+            "DLZ-CA-SL-TPU-WT-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 45,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-TPU-BK-1KG",
+            "DLZ-EU-SL-TPU-BK-1KG",
+            "DLZ-AU-SL-TPU-BK-1KG",
+            "DLZ-CA-SL-TPU-BK-1KG"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Red",
+          "hex": "F61F1F"
+        },
+        {
+          "name": "White",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-TPU-WT-1KG",
+            "DLZ-EU-SL-TPU-WT-1KG",
+            "DLZ-AU-SL-TPU-WT-1KG",
+            "DLZ-CA-SL-TPU-WT-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 45,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
           "name": "Blue",
           "hex": "1825C8"
         },
@@ -65818,20 +66470,12 @@
           "hex": "05AA3D"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Orange",
           "hex": "FF6A14"
         },
         {
           "name": "Pink",
           "hex": "FFC0CB"
-        },
-        {
-          "name": "Red",
-          "hex": "F61F1F"
         },
         {
           "name": "Transparent",
@@ -65844,16 +66488,6 @@
         {
           "name": "Transparent Red",
           "hex": "CD001A"
-        },
-        {
-          "name": "White",
-          "hex": "000000",
-          "codes": [
-            "DLZ-US-SL-TPU-WT-1KG",
-            "DLZ-EU-SL-TPU-WT-1KG",
-            "DLZ-AU-SL-TPU-WT-1KG",
-            "DLZ-CA-SL-TPU-WT-1KG"
-          ]
         },
         {
           "name": "Yellow",

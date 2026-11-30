@@ -33,10 +33,6 @@
           "hex": "75787B"
         },
         {
-          "name": "LDO Blue",
-          "hex": "0086d6"
-        },
-        {
           "name": "Purple",
           "hex": "5F259F"
         },
@@ -59,6 +55,32 @@
         {
           "name": "Smoke Gray",
           "hex": "75787B"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 260,
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "colors": [
+        {
+          "name": "LDO Blue",
+          "hex": "0086d6"
         }
       ],
       "country_of_origin": "CN"
@@ -122,35 +144,6 @@
       ],
       "country_of_origin": "CN",
       "fill": "carbon fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "ABS",
-      "density": 1.06,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "LDO Blue",
-          "hex": "0086D6"
-        }
-      ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "CN"
     },
     {
       "name": "ASA-CF {color_name}",

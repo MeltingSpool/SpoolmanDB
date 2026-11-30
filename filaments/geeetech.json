@@ -277,6 +277,36 @@
           "hex": "daeb2e"
         },
         {
+          "name": "Dark Gray",
+          "hex": "484848"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS+",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 180.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        95,
+        110
+      ],
+      "colors": [
+        {
           "name": "Black",
           "hex": "000000"
         },
@@ -287,10 +317,6 @@
         {
           "name": "Brown",
           "hex": "b56b58"
-        },
-        {
-          "name": "Dark Gray",
-          "hex": "484848"
         },
         {
           "name": "Green",
@@ -354,60 +380,8 @@
           "hex": "7CFC00"
         },
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "2E56F1"
-        },
-        {
-          "name": "Brown",
-          "hex": "8B4513"
-        },
-        {
-          "name": "Green",
-          "hex": "228B22"
-        },
-        {
           "name": "Grey",
           "hex": "808080"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF8C00"
-        },
-        {
-          "name": "Pink",
-          "hex": "FF69B4"
-        },
-        {
-          "name": "Purple",
-          "hex": "800080"
-        },
-        {
-          "name": "Red",
-          "hex": "FF0000"
-        },
-        {
-          "name": "Silver",
-          "hex": "C0C0C0"
-        },
-        {
-          "name": "Skin",
-          "hex": "FFDBAC"
-        },
-        {
-          "name": "Water Blue",
-          "hex": "00BFFF"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFFF00"
         }
       ],
       "extruder_temp_range": [

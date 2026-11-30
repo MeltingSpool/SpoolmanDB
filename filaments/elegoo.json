@@ -1447,11 +1447,6 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_weight": 154,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 1000,
           "spool_type": "refill"
         }
       ],
@@ -1504,6 +1499,103 @@
         {
           "name": "Beige",
           "hex": "fee7bf"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "RAPID {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 154,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "SPUK-EL-RPP-01"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "SPUK-EL-RPP-02"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "b5b7b8",
+          "codes": [
+            "SPUK-EL-RPP-03"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "02e601",
+          "codes": [
+            "SPUK-EL-RPP-05"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "2240af",
+          "codes": [
+            "SPUK-EL-RPP-04"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ea140e",
+          "codes": [
+            "SPUK-EL-RPP-06"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "fef406",
+          "codes": [
+            "SPUK-EL-RPP-08"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "fd7c18",
+          "codes": [
+            "SPUK-EL-RPP-07"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "9f9f9f",
+          "codes": [
+            "SPUK-EL-RPP-09"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "9e6a4b",
+          "codes": [
+            "SPUK-EL-RPP-11"
+          ]
+        },
+        {
+          "name": "Beige",
+          "hex": "fee7bf",
+          "codes": [
+            "SPUK-EL-RPP-12"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -6371,11 +6463,6 @@
           "weight": 250,
           "spool_type": "cardboard",
           "spool_weight": 90
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
         },
         {
           "weight": 5000,

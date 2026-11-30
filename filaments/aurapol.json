@@ -63,7 +63,33 @@
         {
           "name": "L-EGO yellow",
           "hex": "ffff00"
-        },
+        }
+      ],
+      "country_of_origin": "CZ"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.223,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 250.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "colors": [
         {
           "name": "L-EGO green",
           "hex": "00ff00"
@@ -590,10 +616,6 @@
           "hex": "4C5051"
         },
         {
-          "name": "L-EGO Blue",
-          "hex": "0066D9"
-        },
-        {
           "name": "Body color",
           "hex": "D8CF8C"
         },
@@ -636,10 +658,6 @@
         {
           "name": "GRANDMA GRAY",
           "hex": "B4BAB0"
-        },
-        {
-          "name": "L-EGO Green",
-          "hex": "58C91B"
         },
         {
           "name": "Green pearl",

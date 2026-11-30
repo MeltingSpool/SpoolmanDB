@@ -201,13 +201,33 @@
       "density": 1.2,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 340.0,
-          "spool_type": "plastic"
-        },
-        {
           "weight": 2000.0,
           "spool_weight": 945.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 275,
+      "bed_temp": 100,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "country_of_origin": "US",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Obsidian™ {color_name}",
+      "material": "PA6-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
           "spool_type": "plastic"
         }
       ],
@@ -236,11 +256,6 @@
           "spool_type": "plastic"
         },
         {
-          "weight": 1000.0,
-          "spool_weight": 340.0,
-          "spool_type": "plastic"
-        },
-        {
           "weight": 2000.0,
           "spool_weight": 945.0,
           "spool_type": "plastic"
@@ -262,6 +277,56 @@
       "fill": "carbon fiber"
     },
     {
+      "name": "CarbonX™ {color_name}",
+      "material": "PA6-CF",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp": 255,
+      "bed_temp": 95,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "country_of_origin": "US",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "CarbonX™ {color_name}",
+      "material": "PA6-CF",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 255,
+      "bed_temp": 95,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "country_of_origin": "US",
+      "fill": "carbon fiber"
+    },
+    {
       "name": "{color_name}",
       "material": "ABS",
       "density": 1.05,
@@ -270,15 +335,9 @@
           "weight": 1000.0,
           "spool_weight": 340.0,
           "spool_type": "plastic"
-        },
-        {
-          "weight": 4000.0,
-          "spool_weight": 1000.0,
-          "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "extruder_temp": 230,
@@ -291,10 +350,6 @@
         {
           "name": "Dark Grey",
           "hex": "A9A9A9"
-        },
-        {
-          "name": "Glacier Grey",
-          "hex": "D3D3D3"
         },
         {
           "name": "White",
@@ -329,20 +384,119 @@
           "hex": "FFFF00"
         },
         {
-          "name": "Alpine Green",
-          "hex": "556B2F"
+          "name": "Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Reflex Blue",
+          "hex": "001489"
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 4000.0,
+          "spool_weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "extruder_temp": 230,
+      "bed_temp": 105,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "A9A9A9"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "800020"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Orange",
+          "hex": "FFA500"
+        },
+        {
+          "name": "Metallic Copper",
+          "hex": "B87333"
+        },
+        {
+          "name": "Metallic Gold",
+          "hex": "D4AF37"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFF00"
         },
         {
           "name": "Green",
           "hex": "008000"
         },
         {
-          "name": "Army Green",
-          "hex": "4B5320"
-        },
-        {
           "name": "Reflex Blue",
           "hex": "001489"
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 4000.0,
+          "spool_weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "extruder_temp": 230,
+      "bed_temp": 105,
+      "colors": [
+        {
+          "name": "Glacier Grey",
+          "hex": "D3D3D3"
+        },
+        {
+          "name": "Alpine Green",
+          "hex": "556B2F"
+        },
+        {
+          "name": "Army Green",
+          "hex": "4B5320"
         },
         {
           "name": "Ultra Blue",
@@ -350,6 +504,197 @@
         }
       ],
       "country_of_origin": "US"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 230,
+      "bed_temp": 105,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "A9A9A9"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "800020"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Orange",
+          "hex": "FFA500"
+        },
+        {
+          "name": "Metallic Copper",
+          "hex": "B87333"
+        },
+        {
+          "name": "Metallic Gold",
+          "hex": "D4AF37"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFF00"
+        },
+        {
+          "name": "Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Reflex Blue",
+          "hex": "001489"
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "3DXMAX™ {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp": 245,
+      "bed_temp": 100,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "A9A9A9"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Orange",
+          "hex": "FFA500"
+        },
+        {
+          "name": "Flat Dark Earth",
+          "hex": "8B4513"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFF00"
+        },
+        {
+          "name": "Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Reflex Blue",
+          "hex": "001489"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
+    },
+    {
+      "name": "3DXMAX™ {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 4000.0,
+          "spool_weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "extruder_temp": 245,
+      "bed_temp": 100,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "A9A9A9"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Orange",
+          "hex": "FFA500"
+        },
+        {
+          "name": "Flat Dark Earth",
+          "hex": "8B4513"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFF00"
+        },
+        {
+          "name": "Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Reflex Blue",
+          "hex": "001489"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
     },
     {
       "name": "3DXMAX™ {color_name}",
@@ -375,16 +720,37 @@
       "bed_temp": 100,
       "colors": [
         {
+          "name": "Light Grey",
+          "hex": "D3D3D3"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
+    },
+    {
+      "name": "3DXMAX™ {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 245,
+      "bed_temp": 100,
+      "colors": [
+        {
           "name": "Black",
           "hex": "000000"
         },
         {
           "name": "Dark Grey",
           "hex": "A9A9A9"
-        },
-        {
-          "name": "Light Grey",
-          "hex": "D3D3D3"
         },
         {
           "name": "White",
@@ -487,14 +853,6 @@
           "hex": "000000"
         },
         {
-          "name": "Natural",
-          "hex": "F5F5DC"
-        },
-        {
-          "name": "Red",
-          "hex": "FF0000"
-        },
-        {
           "name": "Orange",
           "hex": "FFA500"
         },
@@ -509,6 +867,94 @@
         {
           "name": "Clear",
           "hex": "00FFFFFF"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
+    },
+    {
+      "name": "3DXMAX™ {color_name}",
+      "material": "HIPS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp": 227,
+      "bed_temp": 105,
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
+    },
+    {
+      "name": "3DXMAX™ {color_name}",
+      "material": "HIPS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 4000.0,
+          "spool_weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "extruder_temp": 227,
+      "bed_temp": 105,
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PCABS_TDS_v3.pdf"
+    },
+    {
+      "name": "3DXMAX™ {color_name}",
+      "material": "HIPS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 227,
+      "bed_temp": 105,
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "F5F5DC"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
         }
       ],
       "country_of_origin": "US",
@@ -644,6 +1090,32 @@
           "hex": "FFFFFF"
         },
         {
+          "name": "O.D. Green",
+          "hex": "556B2F"
+        }
+      ],
+      "country_of_origin": "US",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/Obsidian_GF15_Nylon_V1.pdf",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Obsidian™ {color_name}",
+      "material": "PA6-GF",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 340.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 275,
+      "bed_temp": 100,
+      "colors": [
+        {
           "name": "Red",
           "hex": "FF0000"
         },
@@ -662,10 +1134,6 @@
         {
           "name": "Yellow",
           "hex": "FFFF00"
-        },
-        {
-          "name": "O.D. Green",
-          "hex": "556B2F"
         },
         {
           "name": "Blue",
@@ -752,56 +1220,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Burgundy",
-          "hex": "AA0101"
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "6A6C6E"
-        },
-        {
-          "name": "Green",
-          "hex": "41A840"
-        },
-        {
           "name": "Lightglacier Grey",
           "hex": "C3CCD5"
-        },
-        {
-          "name": "Metallic Copper",
-          "hex": "C06341"
-        },
-        {
-          "name": "Metallic Gold",
-          "hex": "DDB95D"
-        },
-        {
-          "name": "Natural",
-          "hex": "F2EFE9"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF5F2E"
-        },
-        {
-          "name": "Red",
-          "hex": "E20010"
-        },
-        {
-          "name": "Reflex Blue",
-          "hex": "2E56F1"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FBE200"
         }
       ],
       "extruder_temp_range": [
@@ -907,73 +1327,6 @@
       "fill": "glass fiber"
     },
     {
-      "name": "3DXMax {color_name}",
-      "material": "ASA",
-      "density": 1.07,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 340
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "55555E"
-        },
-        {
-          "name": "Flat Dark Earth",
-          "hex": "7B6B57"
-        },
-        {
-          "name": "Green",
-          "hex": "4E7642"
-        },
-        {
-          "name": "Natural",
-          "hex": "EADAC2"
-        },
-        {
-          "name": "Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Red",
-          "hex": "AA0101"
-        },
-        {
-          "name": "Reflex Blue",
-          "hex": "2E56F1"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FBE200"
-        }
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "US",
-      "tds_url": "https://support.rev1tech.com/portal/en/kb/articles/technical-data-sheet-3dxmax-asa-3d-printing-filament"
-    },
-    {
       "name": "{color_name}",
       "material": "ASA-CF",
       "density": 1.07,
@@ -1023,14 +1376,6 @@
         {
           "name": "Blue",
           "hex": "2E56F1"
-        },
-        {
-          "name": "Natural",
-          "hex": "F2EFE9"
-        },
-        {
-          "name": "Red",
-          "hex": "AA0101"
         }
       ],
       "extruder_temp_range": [
@@ -1167,41 +1512,6 @@
       "country_of_origin": "US"
     },
     {
-      "name": "{color_name}",
-      "material": "PA6-CF",
-      "density": 1.14,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 340
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "CarbonX Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Obsidian Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "country_of_origin": "US",
-      "fill": "carbon fiber"
-    },
-    {
       "name": "FIBREX™ {color_name}",
       "material": "PA6-GF30",
       "density": 1.14,
@@ -1268,14 +1578,6 @@
       ],
       "colors": [
         {
-          "name": "Blue",
-          "hex": "2E56F1"
-        },
-        {
-          "name": "Flat Dark Earth",
-          "hex": "90785E"
-        },
-        {
           "name": "Metallic Silver",
           "hex": "ABACB0"
         },
@@ -1284,24 +1586,8 @@
           "hex": "5D6844"
         },
         {
-          "name": "Orange",
-          "hex": "E03F26"
-        },
-        {
-          "name": "Red",
-          "hex": "B7293E"
-        },
-        {
-          "name": "Tactical Tan",
-          "hex": "C6AD74"
-        },
-        {
           "name": "White",
           "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFFB00"
         }
       ],
       "extruder_temp_range": [

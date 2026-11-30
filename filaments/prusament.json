@@ -203,8 +203,8 @@
       "weights": [
         {
           "weight": 500.0,
-          "spool_weight": 220.0,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220.0
         }
       ],
       "diameters": [
@@ -223,7 +223,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "fffcf4"
+          "hex": "F9F3E5"
         }
       ],
       "country_of_origin": "CZ",
@@ -420,22 +420,17 @@
       "weights": [
         {
           "weight": 1000.0,
-          "spool_weight": 193.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 219.0,
-          "spool_type": "plastic"
+          "spool_type": "cardboard",
+          "spool_weight": 193.0
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
+      "extruder_temp": 215,
       "extruder_temp_range": [
-        200,
-        220
+        205,
+        225
       ],
       "bed_temp": 50,
       "bed_temp_range": [
@@ -445,39 +440,39 @@
       "colors": [
         {
           "name": "Galaxy Black",
-          "hex": "3D3E3D"
+          "hex": "3D3E3C"
         },
         {
           "name": "Galaxy Silver",
-          "hex": "999AA0"
+          "hex": "999A9F"
         },
         {
           "name": "Lipstick Red",
-          "hex": "D02F37"
+          "hex": "D03036"
         },
         {
           "name": "Azure Blue",
-          "hex": "0082AD"
+          "hex": "0682AC"
         },
         {
           "name": "Pearl Mouse",
-          "hex": "A49D8E"
+          "hex": "A49D8D"
         },
         {
           "name": "Vanilla White",
-          "hex": "D9D4C6"
+          "hex": "D9D4C4"
         },
         {
           "name": "Gentleman's Grey",
-          "hex": "354047"
+          "hex": "354046"
         },
         {
           "name": "Army Green",
-          "hex": "5E6345"
+          "hex": "5E6344"
         },
         {
           "name": "Galaxy Purple",
-          "hex": "453A72"
+          "hex": "0F0939"
         },
         {
           "name": "Jet Black",
@@ -485,47 +480,218 @@
         },
         {
           "name": "Opal Green",
-          "hex": "065B4A"
+          "hex": "075B49"
         },
         {
           "name": "Prusa Orange",
-          "hex": "EA5E1A"
+          "hex": "FE6E31"
         },
         {
           "name": "Pineapple Yellow",
-          "hex": "EFD00B"
+          "hex": "EFD006"
         },
         {
           "name": "Gravity Grey",
-          "hex": "9FA4A8"
+          "hex": "9FA4A7"
         },
         {
           "name": "Simply Green",
-          "hex": "70A641"
+          "hex": "70A640"
         },
         {
           "name": "Marble Grey",
-          "hex": "B0B4B5"
+          "hex": "B0B4B4"
         },
         {
           "name": "Galaxy Green",
-          "hex": "42663A"
+          "hex": "426639"
         },
         {
           "name": "Pristine White",
-          "hex": "E6EAEF"
+          "hex": "E6EAED"
         },
         {
           "name": "Natural",
-          "hex": "DFDFD3"
-        },
-        {
-          "name": "Ms. Pink",
-          "hex": "E34A94"
+          "hex": "DFDFD3DD"
         },
         {
           "name": "Galaxy Red",
-          "hex": "D94A5A"
+          "hex": "DE0D0D"
+        }
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "cardboard",
+          "spool_weight": 193.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 225,
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp": 50,
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Ms. Pink",
+          "hex": "E34A93"
+        }
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000.0,
+          "spool_type": "plastic",
+          "spool_weight": 219.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 215,
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp": 50,
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Galaxy Black",
+          "hex": "3D3E3C"
+        },
+        {
+          "name": "Galaxy Silver",
+          "hex": "999A9F"
+        },
+        {
+          "name": "Lipstick Red",
+          "hex": "D03036"
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "0682AC"
+        },
+        {
+          "name": "Pearl Mouse",
+          "hex": "A49D8D"
+        },
+        {
+          "name": "Vanilla White",
+          "hex": "D9D4C4"
+        },
+        {
+          "name": "Gentleman's Grey",
+          "hex": "354046"
+        },
+        {
+          "name": "Army Green",
+          "hex": "5E6344"
+        },
+        {
+          "name": "Galaxy Purple",
+          "hex": "0F0939"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "24292A"
+        },
+        {
+          "name": "Opal Green",
+          "hex": "075B49"
+        },
+        {
+          "name": "Prusa Orange",
+          "hex": "FE6E31"
+        },
+        {
+          "name": "Pineapple Yellow",
+          "hex": "EFD006"
+        },
+        {
+          "name": "Gravity Grey",
+          "hex": "9FA4A7"
+        },
+        {
+          "name": "Simply Green",
+          "hex": "70A640"
+        },
+        {
+          "name": "Marble Grey",
+          "hex": "B0B4B4"
+        },
+        {
+          "name": "Galaxy Green",
+          "hex": "426639"
+        },
+        {
+          "name": "Pristine White",
+          "hex": "E6EAED"
+        },
+        {
+          "name": "Natural",
+          "hex": "DFDFD3DD"
+        },
+        {
+          "name": "Galaxy Red",
+          "hex": "DE0D0D"
+        }
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000.0,
+          "spool_type": "plastic",
+          "spool_weight": 219.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 225,
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp": 50,
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Ms. Pink",
+          "hex": "E34A93"
         }
       ],
       "country_of_origin": "CZ",
@@ -1026,14 +1192,6 @@
           "hex": "3F4647"
         },
         {
-          "name": "Army Green",
-          "hex": "5E6345"
-        },
-        {
-          "name": "Azure Blue",
-          "hex": "0082AD"
-        },
-        {
           "name": "Blood Red",
           "hex": "990303"
         },
@@ -1042,56 +1200,12 @@
           "hex": "6F9AAA"
         },
         {
-          "name": "Galaxy Black",
-          "hex": "3D3E3D"
-        },
-        {
-          "name": "Galaxy Green",
-          "hex": "42663A"
-        },
-        {
           "name": "Galaxy Grey",
           "hex": "B5B6B8"
         },
         {
-          "name": "Galaxy Purple",
-          "hex": "453A72"
-        },
-        {
-          "name": "Galaxy Red",
-          "hex": "B13941"
-        },
-        {
-          "name": "Galaxy Silver",
-          "hex": "999AA0"
-        },
-        {
-          "name": "Gentleman's Grey",
-          "hex": "354047"
-        },
-        {
-          "name": "Gravity Grey",
-          "hex": "9FA4A8"
-        },
-        {
-          "name": "Jet Black",
-          "hex": "393C3C"
-        },
-        {
           "name": "Lime Green",
           "hex": "A7B853"
-        },
-        {
-          "name": "Lipstick Red",
-          "hex": "BF2B2B"
-        },
-        {
-          "name": "Marble Grey",
-          "hex": "B0B4B5"
-        },
-        {
-          "name": "Ms. Pink",
-          "hex": "E34A94"
         },
         {
           "name": "My Silverness",
@@ -1106,10 +1220,6 @@
           "hex": "555846"
         },
         {
-          "name": "Natural",
-          "hex": "DEE2DA"
-        },
-        {
           "name": "Noctua Beige",
           "hex": "E7CEB4"
         },
@@ -1122,28 +1232,12 @@
           "hex": "CE9F2E"
         },
         {
-          "name": "Opal Green",
-          "hex": "065B4A"
-        },
-        {
-          "name": "Pearl Mouse",
-          "hex": "A49D8E"
-        },
-        {
           "name": "Pearl White",
           "hex": "D0D7D8"
         },
         {
-          "name": "Pineapple Yellow",
-          "hex": "EFD00B"
-        },
-        {
           "name": "Pistachio Green",
           "hex": "93A683"
-        },
-        {
-          "name": "Pristine White",
-          "hex": "E6EAEF"
         },
         {
           "name": "Prusa Galaxy Black",
@@ -1152,10 +1246,6 @@
         {
           "name": "Prusa Green",
           "hex": "00C389"
-        },
-        {
-          "name": "Prusa Orange",
-          "hex": "FE6E32"
         },
         {
           "name": "Prusa Pro Green",
@@ -1182,16 +1272,118 @@
           "hex": "00518F"
         },
         {
+          "name": "Viva La Bronze",
+          "hex": "B38E3F"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Army Green",
+          "hex": "5E6345"
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "0082AD"
+        },
+        {
+          "name": "Galaxy Black",
+          "hex": "3D3E3D"
+        },
+        {
+          "name": "Galaxy Green",
+          "hex": "42663A"
+        },
+        {
+          "name": "Galaxy Purple",
+          "hex": "453A72"
+        },
+        {
+          "name": "Galaxy Red",
+          "hex": "B13941"
+        },
+        {
+          "name": "Galaxy Silver",
+          "hex": "999AA0"
+        },
+        {
+          "name": "Gentleman's Grey",
+          "hex": "354047"
+        },
+        {
+          "name": "Gravity Grey",
+          "hex": "9FA4A8"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "393C3C"
+        },
+        {
+          "name": "Lipstick Red",
+          "hex": "BF2B2B"
+        },
+        {
+          "name": "Marble Grey",
+          "hex": "B0B4B5"
+        },
+        {
+          "name": "Ms. Pink",
+          "hex": "E34A94"
+        },
+        {
+          "name": "Natural",
+          "hex": "DEE2DA"
+        },
+        {
+          "name": "Opal Green",
+          "hex": "065B4A"
+        },
+        {
+          "name": "Pearl Mouse",
+          "hex": "A49D8E"
+        },
+        {
+          "name": "Pineapple Yellow",
+          "hex": "EFD00B"
+        },
+        {
+          "name": "Pristine White",
+          "hex": "E6EAEF"
+        },
+        {
+          "name": "Prusa Orange",
+          "hex": "FE6E32"
+        },
+        {
           "name": "Simply Green",
           "hex": "70A641"
         },
         {
           "name": "Vanilla White",
           "hex": "D9D4C6"
-        },
-        {
-          "name": "Viva La Bronze",
-          "hex": "B38E3F"
         }
       ],
       "extruder_temp_range": [
@@ -1424,10 +1616,6 @@
         {
           "name": "Jet Black",
           "hex": "232323"
-        },
-        {
-          "name": "Natural",
-          "hex": "E8DCC6"
         }
       ],
       "extruder_temp_range": [

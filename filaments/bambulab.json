@@ -2641,11 +2641,21 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "codes": [
+            "41100",
+            "41652562264179",
+            "42166898327688"
+          ]
         },
         {
           "name": "Gray",
-          "hex": "C6C6C6"
+          "hex": "C6C6C6",
+          "codes": [
+            "41102",
+            "41652562296947",
+            "42166898360456"
+          ]
         },
         {
           "name": "Yellow",
@@ -2653,11 +2663,21 @@
         },
         {
           "name": "Orange",
-          "hex": "F48438"
+          "hex": "F48438",
+          "codes": [
+            "41300",
+            "41652562133107",
+            "42166898163848"
+          ]
         },
         {
           "name": "Red",
-          "hex": "E83100"
+          "hex": "E83100",
+          "codes": [
+            "41200",
+            "41652562198643",
+            "42166898229384"
+          ]
         },
         {
           "name": "Green",
@@ -2665,11 +2685,21 @@
         },
         {
           "name": "Blue",
-          "hex": "0C3B95"
+          "hex": "0C3B95",
+          "codes": [
+            "41600",
+            "41826996617331",
+            "42414474821768"
+          ]
         },
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "41101",
+            "41652562329715",
+            "42166898393224"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3258,19 +3288,19 @@
       "colors": [
         {
           "name": "Frozen",
-          "multi_color_direction": "longitudinal",
           "hexes": [
             "FFFFFF",
             "40B6E4"
-          ]
+          ],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Blaze",
-          "multi_color_direction": "longitudinal",
           "hexes": [
             "F1AAA8",
             "D21B3C"
-          ]
+          ],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "White",
@@ -3332,7 +3362,12 @@
       "colors": [
         {
           "name": "White",
-          "hex": "EAEAE4"
+          "hex": "EAEAE4",
+          "codes": [
+            "41458900467827",
+            "41924135878792",
+            "72102"
+          ]
         },
         {
           "name": "Yellow",
@@ -3344,11 +3379,21 @@
         },
         {
           "name": "Blue",
-          "hex": "75AED8"
+          "hex": "75AED8",
+          "codes": [
+            "41458900303987",
+            "41924135714952",
+            "72600"
+          ]
         },
         {
           "name": "Orange",
-          "hex": "FF4800"
+          "hex": "FF4800",
+          "codes": [
+            "41458900336755",
+            "41924135747720",
+            "72200"
+          ]
         },
         {
           "name": "Brown",
@@ -3356,11 +3401,21 @@
         },
         {
           "name": "Gray",
-          "hex": "353533"
+          "hex": "353533",
+          "codes": [
+            "41458900500595",
+            "41924135911560",
+            "72103"
+          ]
         },
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "41458900533363",
+            "41924135944328",
+            "72104"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3376,7 +3431,35 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 270,
+      "bed_temp": 90,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "40936324661363",
+            "40936324726899",
+            "41270316564616",
+            "41270316630152",
+            "72100"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PA6-CF",
+      "density": 1.09,
+      "weights": [
         {
           "weight": 500,
           "spool_weight": 250,
@@ -3391,7 +3474,14 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "40936324661363",
+            "40936324726899",
+            "41270316564616",
+            "41270316630152",
+            "72100"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3447,28 +3537,77 @@
       "bed_temp": 75,
       "colors": [
         {
+          "name": "Indigue Blue",
+          "hex": "324585"
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG-CF",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 250,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 270,
+      "bed_temp": 75,
+      "colors": [
+        {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "31100",
+            "40741030461555",
+            "41065287811208",
+            "42831994126472",
+            "500513689900294146"
+          ]
         },
         {
           "name": "Titan Gray",
-          "hex": "565656"
+          "hex": "565656",
+          "codes": [
+            "31101",
+            "41045542699123",
+            "41392116465800"
+          ]
         },
         {
           "name": "Malachite Green",
-          "hex": "16b08e"
-        },
-        {
-          "name": "Indigue Blue",
-          "hex": "324585"
+          "hex": "16b08e",
+          "codes": [
+            "31500",
+            "40900182966387",
+            "41230658044040"
+          ]
         },
         {
           "name": "Violet Purple",
-          "hex": "583061"
+          "hex": "583061",
+          "codes": [
+            "31700",
+            "40900182868083",
+            "41230657945736"
+          ]
         },
         {
           "name": "Brick Red",
-          "hex": "9f332a"
+          "hex": "9f332a",
+          "codes": [
+            "31200",
+            "40900182900851",
+            "41230657978504"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3494,7 +3633,12 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "42935777525896",
+            "46101",
+            "514705417499500551"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3510,7 +3654,35 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 270,
+      "bed_temp": 90,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "40764093104243",
+            "40799945916531",
+            "41090354348168",
+            "41090354380936",
+            "71100"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PET-CF",
+      "density": 1.29,
+      "weights": [
         {
           "weight": 500,
           "spool_weight": 250,
@@ -3525,7 +3697,14 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "40764093104243",
+            "40799945916531",
+            "41090354348168",
+            "41090354380936",
+            "71100"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3555,9 +3734,9 @@
           "codes": [
             "14100",
             "40721571020915",
-            "500504888226279432",
             "41003202248840",
-            "42831855747208"
+            "42831855747208",
+            "500504888226279432"
           ]
         },
         {
@@ -3566,9 +3745,9 @@
           "codes": [
             "14101",
             "40828231581811",
-            "500504888226279426",
             "41145212108936",
-            "42831855714440"
+            "42831855714440",
+            "500504888226279426"
           ]
         },
         {
@@ -3648,96 +3827,6 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "{color_name}",
-      "material": "ABS-GF",
-      "density": 1.08,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "41101",
-            "41652562329715",
-            "42166898393224"
-          ]
-        },
-        {
-          "name": "Blue",
-          "hex": "0C3B95",
-          "codes": [
-            "41600",
-            "41826996617331",
-            "42414474821768"
-          ]
-        },
-        {
-          "name": "Gray",
-          "hex": "C6C6C6",
-          "codes": [
-            "41102",
-            "41652562296947",
-            "42166898360456"
-          ]
-        },
-        {
-          "name": "Green",
-          "hex": "61BF36"
-        },
-        {
-          "name": "Orange",
-          "hex": "F48438",
-          "codes": [
-            "41300",
-            "41652562133107",
-            "42166898163848"
-          ]
-        },
-        {
-          "name": "Red",
-          "hex": "E83100",
-          "codes": [
-            "41200",
-            "41652562198643",
-            "42166898229384"
-          ]
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "41100",
-            "41652562264179",
-            "42166898327688"
-          ]
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFE133"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides/abs-gf-tds",
-      "fill": "glass fiber"
-    },
-    {
       "name": "Aero {color_name}",
       "material": "ASA",
       "density": 0.99,
@@ -3765,37 +3854,6 @@
       "extruder_temp": 255,
       "bed_temp": 90,
       "tds_url": "https://wiki.bambulab.com/en/filament-guides/asa-tds"
-    },
-    {
-      "name": "{color_name}",
-      "material": "ASA-CF",
-      "density": 1.02,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "46101",
-            "514705417499500551",
-            "42935777525896"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 255,
-      "bed_temp": 90,
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides/asa-tds",
-      "fill": "carbon fiber"
     },
     {
       "name": "Matte {color_name}",
@@ -3863,135 +3921,6 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "{color_name}",
-      "material": "PA6-CF",
-      "density": 1.09,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        },
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "72100",
-            "40936324661363",
-            "40936324726899",
-            "41270316564616",
-            "41270316630152"
-          ]
-        }
-      ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PA6-GF",
-      "density": 1.14,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "72104",
-            "41458900533363",
-            "41924135944328"
-          ]
-        },
-        {
-          "name": "Blue",
-          "hex": "75AED8",
-          "codes": [
-            "72600",
-            "41458900303987",
-            "41924135714952"
-          ]
-        },
-        {
-          "name": "Brown",
-          "hex": "5B492F"
-        },
-        {
-          "name": "Gray",
-          "hex": "353533",
-          "codes": [
-            "72103",
-            "41458900500595",
-            "41924135911560"
-          ]
-        },
-        {
-          "name": "Lime",
-          "hex": "C5ED48"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF4800",
-          "codes": [
-            "72200",
-            "41458900336755",
-            "41924135747720"
-          ]
-        },
-        {
-          "name": "White",
-          "hex": "EAEAE4",
-          "codes": [
-            "72102",
-            "41458900467827",
-            "41924135878792"
-          ]
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFCE00"
-        }
-      ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
-      "fill": "glass fiber"
-    },
-    {
       "name": "PAHT {color_name}",
       "material": "PA6-CF",
       "density": 1.06,
@@ -4027,50 +3956,6 @@
       "extruder_temp": 300,
       "bed_temp": 110,
       "tds_url": "https://wiki.bambulab.com/en/filament-guides/paht-cf-tds",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PET-CF",
-      "density": 1.29,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        },
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "71100",
-            "40764093104243",
-            "40799945916531",
-            "41090354348168",
-            "41090354380936"
-          ]
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides/pet-cf-tds",
       "fill": "carbon fiber"
     },
     {
@@ -4166,59 +4051,12 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "31100",
-            "40741030461555",
-            "500513689900294146",
-            "41065287811208",
-            "42831994126472"
-          ]
-        },
-        {
-          "name": "Brick Red",
-          "hex": "9F332A",
-          "codes": [
-            "31200",
-            "40900182900851",
-            "41230657978504"
-          ]
-        },
-        {
           "name": "Indigo Blue",
           "hex": "324585",
           "codes": [
             "31600",
             "40900182933619",
             "41230658011272"
-          ]
-        },
-        {
-          "name": "Malachite Green",
-          "hex": "16B08E",
-          "codes": [
-            "31500",
-            "40900182966387",
-            "41230658044040"
-          ]
-        },
-        {
-          "name": "Titan Gray",
-          "hex": "565656",
-          "codes": [
-            "31101",
-            "41045542699123",
-            "41392116465800"
-          ]
-        },
-        {
-          "name": "Violet Purple",
-          "hex": "583061",
-          "codes": [
-            "31700",
-            "40900182868083",
-            "41230657945736"
           ]
         }
       ],
@@ -6115,62 +5953,6 @@
       "tds_url": "https://wiki.bambulab.com/en/filament-guides"
     },
     {
-      "name": "{color_name}",
-      "material": "PLA-CF",
-      "density": 1.22,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Burgundy Red",
-          "hex": "951E23"
-        },
-        {
-          "name": "Iris Purple",
-          "hex": "69398E"
-        },
-        {
-          "name": "Jeans Blue",
-          "hex": "6E88BC"
-        },
-        {
-          "name": "Lava Gray",
-          "hex": "4D5054"
-        },
-        {
-          "name": "Matcha Green",
-          "hex": "5C9748"
-        },
-        {
-          "name": "Royal Blue",
-          "hex": "2842AD"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
-      "fill": "carbon fiber"
-    },
-    {
       "name": "Silk Dual Color {color_name}",
       "material": "PLA",
       "density": 1.32,
@@ -6787,11 +6569,6 @@
         {
           "weight": 750,
           "spool_type": "plastic"
-        },
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
         }
       ],
       "diameters": [
@@ -6912,129 +6689,6 @@
       "extruder_temp": 220,
       "bed_temp": 50,
       "tds_url": "https://wiki.bambulab.com/en/filament-guides/support-for-pla-tds"
-    },
-    {
-      "name": "HF {color_name}",
-      "material": "TPU-95A",
-      "density": 1.22,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "101820"
-        },
-        {
-          "name": "Blue",
-          "hex": "0072CE"
-        },
-        {
-          "name": "Gray",
-          "hex": "898D8D"
-        },
-        {
-          "name": "Red",
-          "hex": "C8102E"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "F3E600"
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 225,
-      "bed_temp": 30,
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides"
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-85A",
-      "density": 1.18,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Light Cyan",
-          "hex": "C2EFE8"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "FA8423"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides"
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-90A",
-      "density": 1.18,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blaze",
-          "hex": "F1AAA8"
-        },
-        {
-          "name": "Frozen",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides"
     },
     {
       "name": "For AMS {color_name}",

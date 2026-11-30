@@ -19,32 +19,12 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFD800"
-        },
-        {
-          "name": "Violet",
-          "hex": "5F468A"
-        },
-        {
           "name": "Silver/Grey",
           "hex": "797979"
         },
         {
           "name": "Pink Panther",
           "hex": "D294A7"
-        },
-        {
-          "name": "Orange",
-          "hex": "F24D00"
         },
         {
           "name": "Mustard",
@@ -59,24 +39,8 @@
           "hex": "D4CF7E"
         },
         {
-          "name": "Light Pink",
-          "hex": "CFA27A"
-        },
-        {
-          "name": "Light Blue",
-          "hex": "7998C4"
-        },
-        {
           "name": "Ice Blue",
           "hex": "4A7B99"
-        },
-        {
-          "name": "Gold",
-          "hex": "9F8547"
-        },
-        {
-          "name": "Fuchsia",
-          "hex": "A74355"
         },
         {
           "name": "Fluorescent Yellow",
@@ -104,32 +68,12 @@
           "translucent": true
         },
         {
-          "name": "Brown",
-          "hex": "893A16"
-        },
-        {
-          "name": "Army Green",
-          "hex": "2D6F4C"
-        },
-        {
           "name": "Aquamarine",
           "hex": "6E947D"
         },
         {
-          "name": "Apple Green",
-          "hex": "74B649"
-        },
-        {
           "name": "Marble",
           "hex": "C2C4C7"
-        },
-        {
-          "name": "Blue",
-          "hex": "2A4498"
-        },
-        {
-          "name": "Red",
-          "hex": "AA0900"
         },
         {
           "name": "Bright Silver",
@@ -160,6 +104,82 @@
           "name": "Bright Black",
           "hex": "000000",
           "pattern": "sparkle"
+        }
+      ],
+      "country_of_origin": "AR"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic",
+          "spool_weight": 200.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFD800"
+        },
+        {
+          "name": "Violet",
+          "hex": "5F468A"
+        },
+        {
+          "name": "Orange",
+          "hex": "F24D00"
+        },
+        {
+          "name": "Light Pink",
+          "hex": "CFA27A"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "7998C4"
+        },
+        {
+          "name": "Gold",
+          "hex": "9F8547"
+        },
+        {
+          "name": "Fuchsia",
+          "hex": "A74355"
+        },
+        {
+          "name": "Brown",
+          "hex": "893A16"
+        },
+        {
+          "name": "Army Green",
+          "hex": "2D6F4C"
+        },
+        {
+          "name": "Apple Green",
+          "hex": "74B649"
+        },
+        {
+          "name": "Blue",
+          "hex": "2A4498"
+        },
+        {
+          "name": "Red",
+          "hex": "AA0900"
         }
       ],
       "country_of_origin": "AR"
@@ -583,10 +603,6 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic"
-        },
-        {
           "weight": 3500,
           "spool_type": "plastic"
         },
@@ -616,20 +632,8 @@
           "hex": "005BD3"
         },
         {
-          "name": "Bone white",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Bronze",
-          "hex": "CD7F32"
-        },
-        {
           "name": "Brown",
           "hex": "9A5630"
-        },
-        {
-          "name": "Crystal",
-          "hex": "F5F1D9"
         },
         {
           "name": "Fuchsia",
@@ -640,44 +644,20 @@
           "hex": "9C783C"
         },
         {
-          "name": "Khaki",
-          "hex": "CD9A14"
-        },
-        {
           "name": "Light Blue",
           "hex": "73ADED"
-        },
-        {
-          "name": "Light Brown",
-          "hex": "9C7D52"
         },
         {
           "name": "Light Pink",
           "hex": "FFC0CB"
         },
         {
-          "name": "Ocre",
-          "hex": "B78031"
-        },
-        {
-          "name": "Olive green",
-          "hex": "05AA3D"
-        },
-        {
           "name": "Orange",
           "hex": "FF8A00"
         },
         {
-          "name": "Pink Panter",
-          "hex": "DF8BA3"
-        },
-        {
           "name": "Red",
           "hex": "F61F1F"
-        },
-        {
-          "name": "Silver",
-          "hex": "D3D3D3"
         },
         {
           "name": "Violet",
@@ -690,6 +670,69 @@
         {
           "name": "Yellow",
           "hex": "FFE500"
+        }
+      ],
+      "country_of_origin": "ES",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 3500,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Bone white",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Bronze",
+          "hex": "CD7F32"
+        },
+        {
+          "name": "Crystal",
+          "hex": "F5F1D9"
+        },
+        {
+          "name": "Khaki",
+          "hex": "CD9A14"
+        },
+        {
+          "name": "Light Brown",
+          "hex": "9C7D52"
+        },
+        {
+          "name": "Ocre",
+          "hex": "B78031"
+        },
+        {
+          "name": "Olive green",
+          "hex": "05AA3D"
+        },
+        {
+          "name": "Pink Panter",
+          "hex": "DF8BA3"
+        },
+        {
+          "name": "Silver",
+          "hex": "D3D3D3"
         }
       ],
       "country_of_origin": "ES",
