@@ -7717,23 +7717,23 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "363538"
         },
         {
           "name": "Blue",
-          "hex": "0378D0"
+          "hex": "4999C9"
         },
         {
           "name": "Brass",
-          "hex": "998D58"
+          "hex": "968162"
         },
         {
           "name": "Bronze",
-          "hex": "B5522B"
+          "hex": "AF6B4C"
         },
         {
           "name": "Chrome",
-          "hex": "91C2CC"
+          "hex": "85898B"
         },
         {
           "name": "Creatrix Red",
@@ -7741,7 +7741,7 @@
         },
         {
           "name": "Dark Blue",
-          "hex": "0E21AE"
+          "hex": "23599A"
         },
         {
           "name": "Dual Aubergine Lime Magenta",
@@ -7781,27 +7781,27 @@
         },
         {
           "name": "Gold",
-          "hex": "E3B145"
+          "hex": "C49449"
         },
         {
           "name": "Green",
-          "hex": "26A648"
+          "hex": "55B687"
         },
         {
           "name": "Gunmetal Grey",
-          "hex": "828E88"
+          "hex": "676B6A"
         },
         {
           "name": "Light Blue",
-          "hex": "36DBE7"
+          "hex": "4CC1CB"
         },
         {
           "name": "Lime",
-          "hex": "91C500"
+          "hex": "C4CF4C"
         },
         {
           "name": "Magenta",
-          "hex": "C80181"
+          "hex": "AA538E"
         },
         {
           "name": "Metallic Blue",
@@ -7809,11 +7809,11 @@
         },
         {
           "name": "Orange",
-          "hex": "F97429"
+          "hex": "EB6232"
         },
         {
           "name": "Peridot Green",
-          "hex": "849662"
+          "hex": "7F865B"
         },
         {
           "name": "Pezriwinkle",
@@ -7825,31 +7825,31 @@
         },
         {
           "name": "Purple",
-          "hex": "6C47B2"
+          "hex": "786BB0"
         },
         {
           "name": "Quartz Pink",
-          "hex": "FFCCCD"
+          "hex": "DBBBBB"
         },
         {
           "name": "Rose",
-          "hex": "FF0078"
+          "hex": "CF6076"
         },
         {
           "name": "Rose Gold",
-          "hex": "D2AFB5"
+          "hex": "CBB0B1"
         },
         {
           "name": "Silver",
-          "hex": "A8B0BD"
+          "hex": "BCC2C8"
         },
         {
           "name": "White",
-          "hex": "E6EAEF"
+          "hex": "DFE4E4"
         },
         {
           "name": "Yellow",
-          "hex": "FFFB00"
+          "hex": "EEC810"
         }
       ],
       "extruder_temp_range": [
