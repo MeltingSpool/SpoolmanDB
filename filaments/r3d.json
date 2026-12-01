@@ -231,8 +231,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 240,
-      "bed_temp": 80,
       "colors": [
         {
           "name": "Black",
@@ -248,7 +246,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_HS.pdf?v=1782901661"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_HS.pdf?v=1782901661",
+      "extruder_temp_range": [
+        220,
+        230
+      ],
+      "bed_temp_range": [
+        65,
+        75
+      ]
     },
     {
       "name": "Marble {color_name}",
@@ -455,8 +461,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 240,
-      "bed_temp": 80,
       "colors": [
         {
           "name": "Bambu Green",
@@ -592,7 +596,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025",
+      "extruder_temp_range": [
+        220,
+        230
+      ],
+      "bed_temp_range": [
+        65,
+        75
+      ]
     },
     {
       "name": "Sparkle {color_name}",
@@ -1024,7 +1036,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
       "bed_temp": 50,
       "colors": [
         {
@@ -1096,7 +1107,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA.pdf?v=1782982490"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA.pdf?v=1782982490",
+      "extruder_temp_range": [
+        225,
+        235
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ]
     },
     {
       "name": "Rainbow {color_name}",
