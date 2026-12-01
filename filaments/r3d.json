@@ -248,7 +248,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_HS.pdf?v=1782901661"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_HS.pdf?v=1782901661",
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ]
     },
     {
       "name": "Marble {color_name}",
@@ -592,7 +600,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025",
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ]
     },
     {
       "name": "Sparkle {color_name}",
@@ -665,7 +681,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Transparent.pdf?v=1782803664"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Transparent.pdf?v=1782803664",
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ]
     },
     {
       "name": "Fluorescent {color_name}",
@@ -1008,7 +1032,7 @@
     {
       "name": "Basic {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000.0,
@@ -1025,7 +1049,6 @@
         1.75
       ],
       "extruder_temp": 210,
-      "bed_temp": 50,
       "colors": [
         {
           "name": "Black",
@@ -1096,7 +1119,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA.pdf?v=1782982490"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA.pdf?v=1782982490",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Rainbow {color_name}",

@@ -187,7 +187,7 @@
     {
       "name": "{color_name}",
       "material": "PETG",
-      "density": 1.27,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000.0,
