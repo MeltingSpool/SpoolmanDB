@@ -5,9 +5,118 @@
   "notes": {
     "pri": "Sunlu names these colors Pri-, with the hexes on its High Speed Matte PLA page",
     "wood": "Sunlu PLA Wood color and line name written once, as on its product page",
-    "dup": "Duplicate of the 1 kg, 1.75 mm PLA Wood record of the same color"
+    "dup": "Duplicate of the 1 kg, 1.75 mm PLA Wood record of the same color",
+    "apla": "Sunlu lists only Olive Green for APLA; same product"
   },
   "mappings": {
+    "sunlu_pla_apladarkgreen(olivergreen)_1000_175_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::1000::1.75::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_1000_175_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_1000_285_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::1000::2.85::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_1000_285_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::1000::2.85::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_2000_175_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::2000::1.75::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_2000_175_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::2000::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_2000_285_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::2000::2.85::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_2000_285_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::2000::2.85::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_250_175_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::250::1.75::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_250_175_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::250::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_250_285_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::250::2.85::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_250_285_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::250::2.85::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_3000_175_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::3000::1.75::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_3000_175_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::3000::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_3000_285_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::3000::2.85::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_3000_285_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::3000::2.85::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_5000_175_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::5000::1.75::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_5000_175_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::5000::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_5000_285_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::5000::2.85::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_5000_285_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::5000::2.85::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_500_175_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::500::1.75::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_500_175_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::500::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
+    "sunlu_pla_apladarkgreen(olivergreen)_500_285_p": {
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::500::2.85::plastic::False",
+      "replaced_by": "sunlu_pla_aplaolivegreen_500_285_p",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::500::2.85::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "apla"
+    },
     "sunlu_pla_highspeedmattecmykcyan_1000_175_p": {
       "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Cyan::PLA::1000::1.75::plastic::False",
       "replaced_by": "sunlu_pla_highspeedmattepri-cyan_1000_175_p",
@@ -689,90 +798,6 @@
       "extruder_temp",
       "extruder_temp_range"
     ],
-    "sunlu_pla_apladarkgreen(olivergreen)_1000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_1000_285_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_2000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_2000_285_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_250_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_250_285_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_3000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_3000_285_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_5000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_5000_285_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_500_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
-    "sunlu_pla_apladarkgreen(olivergreen)_500_285_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "density",
-      "extruder_temp",
-      "extruder_temp_range"
-    ],
     "sunlu_pla_aplagrey_1000_175_p": [
       "bed_temp",
       "bed_temp_range",
@@ -968,6 +993,7 @@
     "sunlu_pla_aplaolivegreen_1000_175_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -976,6 +1002,7 @@
     "sunlu_pla_aplaolivegreen_1000_285_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -984,6 +1011,7 @@
     "sunlu_pla_aplaolivegreen_2000_175_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -992,6 +1020,7 @@
     "sunlu_pla_aplaolivegreen_2000_285_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1000,6 +1029,7 @@
     "sunlu_pla_aplaolivegreen_250_175_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1008,6 +1038,7 @@
     "sunlu_pla_aplaolivegreen_250_285_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1016,6 +1047,7 @@
     "sunlu_pla_aplaolivegreen_3000_175_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1024,6 +1056,7 @@
     "sunlu_pla_aplaolivegreen_3000_285_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1032,6 +1065,7 @@
     "sunlu_pla_aplaolivegreen_5000_175_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1040,6 +1074,7 @@
     "sunlu_pla_aplaolivegreen_5000_285_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1048,6 +1083,7 @@
     "sunlu_pla_aplaolivegreen_500_175_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1056,6 +1092,7 @@
     "sunlu_pla_aplaolivegreen_500_285_p": [
       "bed_temp",
       "bed_temp_range",
+      "codes",
       "color_hex",
       "density",
       "extruder_temp",
@@ -1470,6 +1507,17 @@
       "extruder_temp",
       "extruder_temp_range",
       "fill"
+    ],
+    "sunlu_tpu-95a_transparentgreen_1000_175_p": [
+      "color_hex",
+      "density"
+    ],
+    "sunlu_tpu-95a_transparentorange_1000_175_p": [
+      "density"
+    ],
+    "sunlu_tpu-95a_transparentwhite_1000_175_p": [
+      "color_hex",
+      "density"
     ]
   }
 }

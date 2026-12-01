@@ -841,7 +841,7 @@
     {
       "name": "Transparent {color_name}",
       "material": "TPU-95A",
-      "density": 1.23,
+      "density": 1.21,
       "weights": [
         {
           "weight": 1000.0,
@@ -852,17 +852,15 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 220,
-      "bed_temp": 55,
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
+          "hex": "F4F9FF",
           "translucent": true
         },
         {
           "name": "Green",
-          "hex": "03BC4F",
+          "hex": "00BB31",
           "translucent": true
         },
         {
@@ -871,7 +869,9 @@
           "translucent": true
         }
       ],
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf",
+      "extruder_temp": 220,
+      "bed_temp": 55
     },
     {
       "name": "{color_name}",
@@ -28255,16 +28255,6 @@
           ]
         },
         {
-          "name": "Dark Green(Oliver Green)",
-          "hex": "BAB86C",
-          "codes": [
-            "DLZ-US-SL-APLA-DG-1KG",
-            "DLZ-EU-SL-APLA-DG-1KG",
-            "DLZ-AU-SL-APLA-DG-1KG",
-            "DLZ-CA-SL-APLA-DG-1KG"
-          ]
-        },
-        {
           "name": "Grey",
           "hex": "63666A",
           "codes": [
@@ -28286,7 +28276,13 @@
         },
         {
           "name": "Olive Green",
-          "hex": "5A6D3D"
+          "hex": "5A6D3D",
+          "codes": [
+            "DLZ-US-SL-APLA-DG-1KG",
+            "DLZ-EU-SL-APLA-DG-1KG",
+            "DLZ-AU-SL-APLA-DG-1KG",
+            "DLZ-CA-SL-APLA-DG-1KG"
+          ]
         }
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/APLA-TDS.pdf",
