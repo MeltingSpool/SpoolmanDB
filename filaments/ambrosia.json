@@ -2086,11 +2086,13 @@
         },
         {
           "name": "Soft Lavender",
-          "hex": "D1C1D9"
+          "hex": "D1C1D9",
+          "finish": "matte"
         },
         {
           "name": "Soft Turquoise",
-          "hex": "89C9CF"
+          "hex": "89C9CF",
+          "finish": "matte"
         },
         {
           "name": "Super Blue",
@@ -2106,7 +2108,8 @@
         },
         {
           "name": "Velvet Black",
-          "hex": "000000"
+          "hex": "000000",
+          "finish": "matte"
         },
         {
           "name": "Voron Red",
