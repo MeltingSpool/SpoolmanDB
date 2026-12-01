@@ -65129,6 +65129,7 @@
         {
           "name": "Black",
           "hex": "000000",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-BK-1KG",
             "DLZ-EU-SL-SILK-BK-1KG",
@@ -65139,6 +65140,7 @@
         {
           "name": "Blue",
           "hex": "005BD3",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-BL-1KG",
             "DLZ-EU-SL-SILK-BL-1KG",
@@ -65148,6 +65150,7 @@
         {
           "name": "Brass",
           "hex": "ED9B33",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-BS-1KG",
             "DLZ-EU-SL-SILK-BS-1KG"
@@ -65156,6 +65159,7 @@
         {
           "name": "Bronze",
           "hex": "6DB576",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-BZ-1KG",
             "DLZ-EU-SL-SILK-BZ-1KG"
@@ -65163,11 +65167,13 @@
         },
         {
           "name": "Candy Dandy",
-          "hex": "D25B73"
+          "hex": "D25B73",
+          "finish": "glossy"
         },
         {
           "name": "Green",
           "hex": "05AA3D",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-GN-1KG",
             "DLZ-EU-SL-SILK-GN-1KG"
@@ -65176,6 +65182,7 @@
         {
           "name": "Grey",
           "hex": "808080",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-GY-1KG",
             "DLZ-EU-SL-SILK-GY-1KG",
@@ -65185,6 +65192,7 @@
         {
           "name": "Light Gold",
           "hex": "F0B323",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-LG-1KG",
             "DLZ-EU-SL-SILK-LG-1KG",
@@ -65195,6 +65203,7 @@
         {
           "name": "Pink",
           "hex": "FFC0CB",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-PK-1KG",
             "DLZ-EU-SL-SILK-PK-1KG"
@@ -65211,6 +65220,7 @@
         {
           "name": "Red",
           "hex": "F61F1F",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-RD-1KG",
             "DLZ-EU-SL-SILK-RD-1KG",
@@ -65220,6 +65230,7 @@
         {
           "name": "Red Copper",
           "hex": "C26E60",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-RC-1KG",
             "DLZ-EU-SL-SILK-RC-1KG",
@@ -65229,6 +65240,7 @@
         {
           "name": "Silver",
           "hex": "D3D3D3",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-SV-1KG",
             "DLZ-EU-SL-SILK-SV-1KG",
@@ -65243,6 +65255,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-WT-1KG",
             "DLZ-EU-SL-SILK-WT-1KG",
@@ -65253,6 +65266,7 @@
         {
           "name": "Yellow",
           "hex": "F8E600",
+          "finish": "glossy",
           "codes": [
             "DLZ-US-SL-SILK-YL-1KG",
             "DLZ-EU-SL-SILK-YL-1KG"

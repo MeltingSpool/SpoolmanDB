@@ -3479,6 +3479,7 @@
         {
           "name": "Shimmer Bronze",
           "hex": "99A45F",
+          "finish": "glossy",
           "codes": [
             "VSA090007"
           ]
@@ -3486,6 +3487,7 @@
         {
           "name": "Shimmer Dark Green",
           "hex": "008059",
+          "finish": "glossy",
           "codes": [
             "VSA090005"
           ]
@@ -3493,6 +3495,7 @@
         {
           "name": "Shimmer Purple",
           "hex": "906482",
+          "finish": "glossy",
           "codes": [
             "VSA090008"
           ]
@@ -3500,6 +3503,7 @@
         {
           "name": "Shimmer Silver Green",
           "hex": "9ECB86",
+          "finish": "glossy",
           "codes": [
             "VSA090006"
           ]

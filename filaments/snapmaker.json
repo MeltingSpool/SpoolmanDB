@@ -602,27 +602,33 @@
       "colors": [
         {
           "name": "Gold",
-          "hex": "D4AF37"
+          "hex": "D4AF37",
+          "finish": "glossy"
         },
         {
           "name": "Silver",
-          "hex": "C0C0C0"
+          "hex": "C0C0C0",
+          "finish": "glossy"
         },
         {
           "name": "Copper",
-          "hex": "B87333"
+          "hex": "B87333",
+          "finish": "glossy"
         },
         {
           "name": "Garnet Red",
-          "hex": "78131D"
+          "hex": "78131D",
+          "finish": "glossy"
         },
         {
           "name": "Pearl Pink",
-          "hex": "E8C2C8"
+          "hex": "E8C2C8",
+          "finish": "glossy"
         },
         {
           "name": "Sapphire Blue",
-          "hex": "0F52BA"
+          "hex": "0F52BA",
+          "finish": "glossy"
         }
       ],
       "country_of_origin": "CN"
