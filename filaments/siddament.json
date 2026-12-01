@@ -239,7 +239,7 @@
         },
         {
           "name": "Electric Green",
-          "hex": "515234",
+          "hex": "69D050",
           "glow": true
         },
         {
@@ -1001,8 +1001,8 @@
         1.75
       ],
       "extruder_temp_range": [
-        240,
-        260
+        230,
+        250
       ],
       "bed_temp": 70,
       "finish": "matte",
