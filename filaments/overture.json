@@ -3362,12 +3362,12 @@
     {
       "name": "Easy {color_name}",
       "material": "PLA",
-      "density": 1.16,
+      "density": 1.2,
       "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 173
+          "spool_weight": 155
         }
       ],
       "diameters": [
@@ -3558,7 +3558,7 @@
         {
           "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 173
+          "spool_weight": 155
         }
       ],
       "diameters": [
