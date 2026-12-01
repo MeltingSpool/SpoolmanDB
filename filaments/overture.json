@@ -1865,7 +1865,7 @@
         },
         {
           "name": "Rock White",
-          "hex": "F5F5F4",
+          "hex": "FFFFFF",
           "pattern": "marble"
         },
         {
@@ -1888,17 +1888,17 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "0933a5",
+          "hex": "09048E",
           "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "29b646",
+          "hex": "019A45",
           "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "FF0000",
+          "hex": "CE333E",
           "translucent": true
         },
         {
@@ -1944,28 +1944,28 @@
         },
         {
           "name": "Grass Green",
-          "hex": "e2f641"
+          "hex": "B1FF0A"
         },
         {
           "name": "Translucent Red",
-          "hex": "FF0000",
+          "hex": "C00000",
           "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "db8134"
+          "hex": "FF8B47"
         },
         {
           "name": "Pink",
-          "hex": "f0bae9"
+          "hex": "FFA3C6"
         },
         {
           "name": "Gray",
-          "hex": "a3afa9"
+          "hex": "CDCFD5"
         },
         {
           "name": "Translucent Blue",
-          "hex": "0000FF",
+          "hex": "386DFF",
           "translucent": true
         }
       ]
@@ -2416,7 +2416,7 @@
         },
         {
           "name": "Rock White",
-          "hex": "F5F5F4"
+          "hex": "FFFFFF"
         },
         {
           "name": "Space Gray",
@@ -2437,17 +2437,17 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "272357",
+          "hex": "09048E",
           "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "079743",
+          "hex": "019A45",
           "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "A32F2D",
+          "hex": "CE333E",
           "translucent": true
         },
         {
@@ -2563,7 +2563,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0E21AE"
+          "hex": "034E89"
         }
       ],
       "extruder_temp_range": [
@@ -2675,7 +2675,7 @@
       "colors": [
         {
           "name": "Grass Green",
-          "hex": "61C680"
+          "hex": "C4D802"
         }
       ],
       "extruder_temp_range": [
@@ -2703,7 +2703,7 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "089A45"
+          "hex": "38AF69"
         }
       ],
       "extruder_temp_range": [
@@ -2731,7 +2731,7 @@
       "colors": [
         {
           "name": "Light Gray",
-          "hex": "949A9E"
+          "hex": "D5D8DD"
         }
       ],
       "extruder_temp_range": [
@@ -2871,7 +2871,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "E72F1D"
+          "hex": "FF0000"
         }
       ],
       "extruder_temp_range": [
@@ -2899,7 +2899,7 @@
       "colors": [
         {
           "name": "Rock White",
-          "hex": "EDF0F2"
+          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
@@ -2927,7 +2927,7 @@
       "colors": [
         {
           "name": "Space Gray",
-          "hex": "7A838E"
+          "hex": "76797D"
         }
       ],
       "extruder_temp_range": [
@@ -2983,7 +2983,7 @@
       "colors": [
         {
           "name": "Starry Blue",
-          "hex": "492972"
+          "hex": "142B4B"
         }
       ],
       "extruder_temp_range": [
@@ -3069,7 +3069,7 @@
       "colors": [
         {
           "name": "Transparent Green",
-          "hex": "089A45",
+          "hex": "019A45",
           "translucent": true
         }
       ],
@@ -3098,7 +3098,7 @@
       "colors": [
         {
           "name": "Transparent Red",
-          "hex": "B7293E",
+          "hex": "CE333E",
           "translucent": true
         }
       ],
@@ -3216,11 +3216,11 @@
         },
         {
           "name": "Light Gray",
-          "hex": "BDC8C8"
+          "hex": "AFAEAB"
         },
         {
           "name": "Neon Green",
-          "hex": "9FEC41"
+          "hex": "C0D904"
         },
         {
           "name": "Orange",
@@ -3228,15 +3228,15 @@
         },
         {
           "name": "White",
-          "hex": "F0EBE5"
+          "hex": "EDD5B7"
         },
         {
           "name": "Wood",
-          "hex": "CAAC78"
+          "hex": "E6C49E"
         },
         {
           "name": "Yellow",
-          "hex": "F3C102"
+          "hex": "F5C001"
         }
       ],
       "extruder_temp_range": [
@@ -3362,12 +3362,12 @@
     {
       "name": "Easy {color_name}",
       "material": "PLA",
-      "density": 1.16,
+      "density": 1.2,
       "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 173
+          "spool_weight": 155
         }
       ],
       "diameters": [
@@ -3404,7 +3404,7 @@
         },
         {
           "name": "Digital Blue",
-          "hex": "0066D9",
+          "hex": "0696EF",
           "codes": [
             "VFPDBL11-010088"
           ]
@@ -3478,7 +3478,7 @@
         },
         {
           "name": "Shimmer Bronze",
-          "hex": "99A45F",
+          "hex": "81BA6D",
           "finish": "glossy",
           "codes": [
             "VSA090007"
@@ -3558,7 +3558,7 @@
         {
           "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 173
+          "spool_weight": 155
         }
       ],
       "diameters": [
@@ -3567,7 +3567,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "5FBCDD",
+          "hex": "5EB7D4",
           "glow": true
         },
         {
@@ -3582,7 +3582,7 @@
         },
         {
           "name": "Yellow",
-          "hex": "EBFF57",
+          "hex": "EBFF6B",
           "glow": true
         }
       ],
@@ -5185,7 +5185,7 @@
       "colors": [
         {
           "name": "Haze Gray",
-          "hex": "7591A4",
+          "hex": "C3D2DA",
           "codes": [
             "VSA110010"
           ]
@@ -5263,7 +5263,7 @@
       "colors": [
         {
           "name": "Mist Gray",
-          "hex": "CACCCB",
+          "hex": "F2F3EC",
           "codes": [
             "VSA110007"
           ]
@@ -5289,7 +5289,7 @@
       "colors": [
         {
           "name": "Moonlight Gray",
-          "hex": "BEC3CB",
+          "hex": "E4E6E7",
           "codes": [
             "VSA110008"
           ]
@@ -5315,7 +5315,7 @@
       "colors": [
         {
           "name": "Muted Gray",
-          "hex": "929292",
+          "hex": "CED2D4",
           "codes": [
             "VSA110009"
           ]
@@ -5497,21 +5497,21 @@
       "colors": [
         {
           "name": "Army Green",
-          "hex": "868958",
+          "hex": "8A8850",
           "codes": [
             "OVS-VFBAGN11-010163"
           ]
         },
         {
           "name": "Black",
-          "hex": "000000",
+          "hex": "0D110E",
           "codes": [
             "VFBBLA17511"
           ]
         },
         {
           "name": "Bronze",
-          "hex": "693721",
+          "hex": "704515",
           "codes": [
             "VSA070010"
           ]
@@ -5525,7 +5525,7 @@
         },
         {
           "name": "Champagne",
-          "hex": "C0C4BB",
+          "hex": "F4F4EA",
           "codes": [
             "VSA070012"
           ]
@@ -5539,14 +5539,14 @@
         },
         {
           "name": "Copper",
-          "hex": "C9774B",
+          "hex": "BB8330",
           "codes": [
             "VSA070009"
           ]
         },
         {
           "name": "Dark Blue",
-          "hex": "2941BD",
+          "hex": "003B80",
           "codes": [
             "VFBBLE17511"
           ]
@@ -5560,14 +5560,14 @@
         },
         {
           "name": "Fresh Red",
-          "hex": "F00C00",
+          "hex": "F00000",
           "codes": [
             "VFBFRE11-010040"
           ]
         },
         {
           "name": "Gray Blue",
-          "hex": "97B2D2",
+          "hex": "8FBBC1",
           "codes": [
             "VFBGBU11-010050"
           ]
@@ -5595,7 +5595,7 @@
         },
         {
           "name": "Light Gray",
-          "hex": "94A7B7",
+          "hex": "74777D",
           "codes": [
             "VFBLGR17511"
           ]
@@ -5609,7 +5609,7 @@
         },
         {
           "name": "Moonlight Silver",
-          "hex": "ABACB0",
+          "hex": "D5DCDD",
           "codes": [
             "VSA070011"
           ]
@@ -5623,7 +5623,7 @@
         },
         {
           "name": "Orange",
-          "hex": "FA8423",
+          "hex": "FF852E",
           "codes": [
             "VFBORG17511"
           ]
@@ -5665,7 +5665,7 @@
         },
         {
           "name": "Space Gray",
-          "hex": "737282",
+          "hex": "969BA2",
           "codes": [
             "VFBSGR17511"
           ]
@@ -5679,14 +5679,14 @@
         },
         {
           "name": "White",
-          "hex": "FFFFFF",
+          "hex": "E8E4DF",
           "codes": [
             "VFBWTE17511"
           ]
         },
         {
           "name": "Wine",
-          "hex": "861D2B",
+          "hex": "800020",
           "codes": [
             "VSA070004"
           ]
@@ -5732,14 +5732,14 @@
         },
         {
           "name": "Dark Blue",
-          "hex": "0E21AE",
+          "hex": "183681",
           "codes": [
             "OVS-VFBDBU11-010171"
           ]
         },
         {
           "name": "Green",
-          "hex": "0CCF81",
+          "hex": "00D17A",
           "codes": [
             "OVS-VFBGRN11-010169"
           ]
@@ -5753,7 +5753,7 @@
         },
         {
           "name": "Light Gray",
-          "hex": "BDC8C8",
+          "hex": "BAC8C9",
           "codes": [
             "OVS-VFBLGR11-010166"
           ]
@@ -5767,14 +5767,14 @@
         },
         {
           "name": "Pink",
-          "hex": "E71280",
+          "hex": "FF5786",
           "codes": [
             "OVS-VFBPNK11-010175"
           ]
         },
         {
           "name": "Purple",
-          "hex": "8D65C7",
+          "hex": "8761C1",
           "codes": [
             "OVS-VFBPUR11-010170"
           ]
@@ -5899,23 +5899,23 @@
         },
         {
           "name": "Grass Green",
-          "hex": "61C680"
+          "hex": "B1FF0A"
         },
         {
           "name": "Gray",
-          "hex": "959FA1"
+          "hex": "CDCFD5"
         },
         {
           "name": "Luminous Pink",
-          "hex": "E65FE2"
+          "hex": "DCDCE4"
         },
         {
           "name": "Neon Magenta",
-          "hex": "FD3DB5"
+          "hex": "FB23AF"
         },
         {
           "name": "Neon Yellow",
-          "hex": "E2FF4D"
+          "hex": "FEF71D"
         },
         {
           "name": "Orange",
@@ -5923,30 +5923,30 @@
         },
         {
           "name": "Pastel Rose",
-          "hex": "CD9F8B"
+          "hex": "F5D0B7"
         },
         {
           "name": "Pink",
-          "hex": "F092B3"
+          "hex": "FFA3C6"
         },
         {
           "name": "Translucent Blue",
-          "hex": "0353BA",
+          "hex": "386DFF",
           "translucent": true
         },
         {
           "name": "Translucent Green",
-          "hex": "089A45",
+          "hex": "00E691",
           "translucent": true
         },
         {
           "name": "Translucent Orange",
-          "hex": "E0493E",
+          "hex": "FA4616",
           "translucent": true
         },
         {
           "name": "Translucent Purple",
-          "hex": "583061",
+          "hex": "8014C8",
           "translucent": true
         },
         {
@@ -6098,7 +6098,7 @@
         },
         {
           "name": "Neon Red",
-          "hex": "FF3F28",
+          "hex": "FF3F38",
           "codes": [
             "VSD010004"
           ]

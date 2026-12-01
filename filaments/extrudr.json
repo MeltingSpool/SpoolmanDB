@@ -2468,12 +2468,12 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "1E1E1E",
+          "hex": "000000",
           "finish": "matte"
         },
         {
           "name": "Anthracite",
-          "hex": "293133",
+          "hex": "383E42",
           "finish": "matte"
         },
         {
@@ -2483,97 +2483,97 @@
         },
         {
           "name": "Silver",
-          "hex": "A5A5A5",
+          "hex": "C4C5C6",
           "finish": "matte"
         },
         {
           "name": "Grey",
-          "hex": "CAC4B0",
+          "hex": "C6C5BA",
           "finish": "matte"
         },
         {
           "name": "Military Green",
-          "hex": "424632",
+          "hex": "5F7059",
           "finish": "matte"
         },
         {
           "name": "Emerald Green",
-          "hex": "287233",
+          "hex": "289438",
           "finish": "matte"
         },
         {
           "name": "Signal Green",
-          "hex": "008F39",
+          "hex": "47DF92",
           "finish": "matte"
         },
         {
           "name": "Turquoise",
-          "hex": "3F888F",
+          "hex": "40B2BE",
           "finish": "matte"
         },
         {
           "name": "Blue Steel",
-          "hex": "1E213D",
+          "hex": "14487C",
           "finish": "matte"
         },
         {
           "name": "Navy Blue",
-          "hex": "1D1E33",
+          "hex": "4B4EA2",
           "finish": "matte"
         },
         {
           "name": "Light Blue",
-          "hex": "3B83BD",
+          "hex": "008FDF",
           "finish": "matte"
         },
         {
           "name": "Epic Purple",
-          "hex": "4A192C",
+          "hex": "6633CC",
           "finish": "matte"
         },
         {
           "name": "Purple",
-          "hex": "924E7D",
+          "hex": "BC50A6",
           "finish": "matte"
         },
         {
           "name": "Hellfire Red",
-          "hex": "F80000",
+          "hex": "C05447",
           "finish": "matte"
         },
         {
           "name": "Neon Orange",
-          "hex": "FF2301",
+          "hex": "FF871A",
           "finish": "matte"
         },
         {
           "name": "Orange",
-          "hex": "F54021",
+          "hex": "F6A351",
           "finish": "matte"
         },
         {
           "name": "Yellow",
-          "hex": "FAD201",
+          "hex": "F4D719",
           "finish": "matte"
         },
         {
           "name": "Neon Yellow",
-          "hex": "FFFF00",
+          "hex": "F1F02D",
           "finish": "matte"
         },
         {
           "name": "Brown",
-          "hex": "59351F",
+          "hex": "85654D",
           "finish": "matte"
         },
         {
           "name": "Military Beige",
-          "hex": "C2B078",
+          "hex": "C4B09E",
           "finish": "matte"
         },
         {
           "name": "White",
-          "hex": "F4F4F4",
+          "hex": "FFFFFF",
           "finish": "matte"
         }
       ],

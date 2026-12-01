@@ -12136,7 +12136,7 @@
     {
       "name": "FR {color_name}",
       "material": "ABS",
-      "density": 1.1,
+      "density": 1.15,
       "weights": [
         {
           "weight": 250,
@@ -12186,11 +12186,19 @@
         },
         {
           "name": "Natural",
-          "hex": "F2EBDD"
+          "hex": "F6F2E8"
         }
       ],
       "extruder_temp": 240,
-      "bed_temp": 100
+      "bed_temp": 100,
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ]
     },
     {
       "name": "High Speed {color_name}",
@@ -12281,7 +12289,7 @@
     {
       "name": "{color_name}",
       "material": "PC+ABS",
-      "density": 1.04,
+      "density": 1.081,
       "weights": [
         {
           "weight": 250,
@@ -12331,7 +12339,7 @@
         },
         {
           "name": "White",
-          "hex": "FFFFFF",
+          "hex": "F9F8F4",
           "codes": [
             "DLZ-AU-SL-PCABS-WT-1KG",
             "DLZ-CA-SL-PCABS-WT-1KG",
@@ -12340,9 +12348,16 @@
           ]
         }
       ],
-      "extruder_temp": 255,
       "bed_temp": 100,
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PC-ABS-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PC-ABS-TDS.pdf",
+      "extruder_temp_range": [
+        260,
+        280
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ]
     },
     {
       "name": "{color_name}",
@@ -12451,7 +12466,7 @@
     {
       "name": "{color_name}",
       "material": "PA12-CF",
-      "density": 1.04,
+      "density": 1.08,
       "weights": [
         {
           "weight": 250,
@@ -12501,9 +12516,16 @@
         }
       ],
       "extruder_temp": 265,
-      "bed_temp": 110,
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PA12-CF-TDS.pdf",
-      "fill": "carbon fiber"
+      "fill": "carbon fiber",
+      "extruder_temp_range": [
+        260,
+        280
+      ],
+      "bed_temp_range": [
+        60,
+        70
+      ]
     },
     {
       "name": "Easy {color_name}",
@@ -12577,7 +12599,7 @@
     {
       "name": "{color_name}",
       "material": "PA6-CF",
-      "density": 1.04,
+      "density": 1.12,
       "weights": [
         {
           "weight": 250,
@@ -12627,12 +12649,12 @@
         }
       ],
       "extruder_temp_range": [
-        250,
+        270,
         290
       ],
       "bed_temp_range": [
-        80,
-        100
+        50,
+        70
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PA6-CF-TDS.pdf",
       "fill": "carbon fiber"
@@ -12846,7 +12868,7 @@
     {
       "name": "{color_name}",
       "material": "PEEK",
-      "density": 1.08,
+      "density": 1.1965,
       "weights": [
         {
           "weight": 250,
@@ -12886,7 +12908,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "F2EBDD",
+          "hex": "C8BCA5",
           "codes": [
             "DLZ-AU-SL-PEEK-BS-1KG",
             "DLZ-CA-SL-PEEK-BS-1KG",
@@ -12895,7 +12917,14 @@
         }
       ],
       "extruder_temp": 420,
-      "bed_temp": 130
+      "extruder_temp_range": [
+        390,
+        420
+      ],
+      "bed_temp_range": [
+        110,
+        120
+      ]
     },
     {
       "name": "High Speed {color_name}",
@@ -27947,7 +27976,7 @@
     {
       "name": "{color_name}",
       "material": "PETG-CF",
-      "density": 1.24,
+      "density": 1.23,
       "weights": [
         {
           "weight": 250,
@@ -27996,10 +28025,16 @@
           ]
         }
       ],
-      "extruder_temp": 235,
-      "bed_temp": 75,
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG_Carbon_Fiber-TDS.pdf",
-      "fill": "carbon fiber"
+      "fill": "carbon fiber",
+      "extruder_temp_range": [
+        240,
+        250
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ]
     },
     {
       "name": "Glow In The Dark {color_name}",
@@ -28411,7 +28446,7 @@
     {
       "name": "High Speed {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.28,
       "weights": [
         {
           "weight": 250,
@@ -28465,7 +28500,7 @@
         },
         {
           "name": "Blue(Klein Blue)",
-          "hex": "005BD3",
+          "hex": "1729AB",
           "codes": [
             "DLZ-US-SL-HSPLA-BL-1KG",
             "DLZ-EU-SL-HSPLA-BL-1KG",
@@ -28475,7 +28510,7 @@
         },
         {
           "name": "Green",
-          "hex": "05AA3D",
+          "hex": "1DAA27",
           "codes": [
             "DLZ-US-SL-HSPLA-GN-1KG",
             "DLZ-EU-SL-HSPLA-GN-1KG",
@@ -28485,7 +28520,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "75787B",
           "codes": [
             "DLZ-US-SL-HSPLA-GY-1KG",
             "DLZ-EU-SL-HSPLA-GY-1KG",
@@ -28494,25 +28529,113 @@
           ]
         },
         {
-          "name": "Marble Bone Beige",
-          "hex": "EFEFEF"
+          "name": "Olive Green",
+          "hex": "5A6D3D",
+          "codes": [
+            "DLZ-US-SL-HSPLA-OG-1KG",
+            "DLZ-EU-SL-HSPLA-OG-1KG"
+          ]
         },
         {
-          "name": "Marble Cement Grey",
-          "hex": "ACB1BA"
+          "name": "Orange",
+          "hex": "FF8A00",
+          "codes": [
+            "DLZ-US-SL-HSPLA-OR-1KG",
+            "DLZ-EU-SL-HSPLA-OR-1KG",
+            "DLZ-AU-SL-HSPLA-OR-1KG",
+            "DLZ-CA-SL-HSPLA-OR-1KG"
+          ]
         },
         {
-          "name": "Marble Cool White",
-          "hex": "EFEFEF"
+          "name": "Pink",
+          "hex": "FF89C0",
+          "codes": [
+            "DLZ-US-SL-HSPLA-PK-1KG",
+            "DLZ-EU-SL-HSPLA-PK-1KG"
+          ]
         },
         {
-          "name": "Marble Light Cyan",
-          "hex": "D7EDE6"
+          "name": "Red",
+          "hex": "BC2726",
+          "codes": [
+            "DLZ-US-SL-HSPLA-RD-1KG",
+            "DLZ-EU-SL-HSPLA-RD-1KG",
+            "DLZ-AU-SL-HSPLA-RD-1KG",
+            "DLZ-CA-SL-HSPLA-RD-1KG"
+          ]
         },
         {
-          "name": "Marble Light Grey",
-          "hex": "E0E0DC"
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-US-SL-HSPLA-WT-1KG",
+            "DLZ-EU-SL-HSPLA-WT-1KG",
+            "DLZ-AU-SL-HSPLA-WT-1KG",
+            "DLZ-CA-SL-HSPLA-WT-1KG"
+          ]
         },
+        {
+          "name": "Yellow",
+          "hex": "FFF13F",
+          "codes": [
+            "DLZ-US-SL-HSPLA-YL-1KG",
+            "DLZ-EU-SL-HSPLA-YL-1KG",
+            "DLZ-AU-SL-HSPLA-YL-1KG",
+            "DLZ-CA-SL-HSPLA-YL-1KG"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_PLA-TDS.pdf"
+    },
+    {
+      "name": "High Speed {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
         {
           "name": "Meta Apple Green",
           "hex": "84D18B"
@@ -28576,62 +28699,6 @@
         {
           "name": "Meta White",
           "hex": "FFFFFF"
-        },
-        {
-          "name": "Olive Green",
-          "hex": "BAB86C",
-          "codes": [
-            "DLZ-US-SL-HSPLA-OG-1KG",
-            "DLZ-EU-SL-HSPLA-OG-1KG"
-          ]
-        },
-        {
-          "name": "Orange",
-          "hex": "FF8A00",
-          "codes": [
-            "DLZ-US-SL-HSPLA-OR-1KG",
-            "DLZ-EU-SL-HSPLA-OR-1KG",
-            "DLZ-AU-SL-HSPLA-OR-1KG",
-            "DLZ-CA-SL-HSPLA-OR-1KG"
-          ]
-        },
-        {
-          "name": "Pink",
-          "hex": "FFC0CB",
-          "codes": [
-            "DLZ-US-SL-HSPLA-PK-1KG",
-            "DLZ-EU-SL-HSPLA-PK-1KG"
-          ]
-        },
-        {
-          "name": "Red",
-          "hex": "F61F1F",
-          "codes": [
-            "DLZ-US-SL-HSPLA-RD-1KG",
-            "DLZ-EU-SL-HSPLA-RD-1KG",
-            "DLZ-AU-SL-HSPLA-RD-1KG",
-            "DLZ-CA-SL-HSPLA-RD-1KG"
-          ]
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "DLZ-US-SL-HSPLA-WT-1KG",
-            "DLZ-EU-SL-HSPLA-WT-1KG",
-            "DLZ-AU-SL-HSPLA-WT-1KG",
-            "DLZ-CA-SL-HSPLA-WT-1KG"
-          ]
-        },
-        {
-          "name": "Yellow",
-          "hex": "F7EA48",
-          "codes": [
-            "DLZ-US-SL-HSPLA-YL-1KG",
-            "DLZ-EU-SL-HSPLA-YL-1KG",
-            "DLZ-AU-SL-HSPLA-YL-1KG",
-            "DLZ-CA-SL-HSPLA-YL-1KG"
-          ]
         }
       ],
       "extruder_temp_range": [
@@ -28641,6 +28708,78 @@
       "bed_temp_range": [
         50,
         70
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_PLA-TDS.pdf"
+    },
+    {
+      "name": "High Speed {color_name}",
+      "material": "PLA",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic",
+          "spool_weight": 80
+        },
+        {
+          "weight": 500,
+          "spool_type": "plastic",
+          "spool_weight": 130
+        },
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 340
+        },
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 480
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 700
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Marble Bone Beige",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Marble Cement Grey",
+          "hex": "ACB1BA"
+        },
+        {
+          "name": "Marble Cool White",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Marble Light Cyan",
+          "hex": "D7EDE6"
+        },
+        {
+          "name": "Marble Light Grey",
+          "hex": "E0E0DC"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        260
+      ],
+      "bed_temp_range": [
+        50,
+        60
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_PLA-TDS.pdf"
     },
@@ -56109,7 +56248,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56133,12 +56272,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56146,7 +56285,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56170,12 +56309,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56183,7 +56322,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56197,16 +56336,16 @@
       "colors": [
         {
           "name": "Bone White",
-          "hex": "E3E0D3"
+          "hex": "EEE7D4"
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56214,7 +56353,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56238,12 +56377,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56251,7 +56390,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56265,7 +56404,7 @@
       "colors": [
         {
           "name": "Clay",
-          "hex": "8B8372",
+          "hex": "978F81",
           "codes": [
             "DLZ-AU-SL-PLAYG-CA-1KG",
             "DLZ-CA-SL-PLAYG-CA-1KG",
@@ -56275,12 +56414,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56288,7 +56427,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56302,7 +56441,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "6A6C6E",
+          "hex": "75787B",
           "codes": [
             "DLZ-US-SL-PLAYG-GY-1KG",
             "DLZ-EU-SL-PLAYG-GY-1KG",
@@ -56312,12 +56451,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56325,7 +56464,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56339,7 +56478,7 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "08AA3D",
+          "hex": "1DAA27",
           "codes": [
             "DLZ-AU-SL-PLAYG-GN-1KG",
             "DLZ-CA-SL-PLAYG-GN-1KG",
@@ -56349,12 +56488,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56362,7 +56501,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56386,12 +56525,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56399,7 +56538,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56417,12 +56556,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56430,7 +56569,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56444,7 +56583,7 @@
       "colors": [
         {
           "name": "Olive Green",
-          "hex": "BAB86C",
+          "hex": "5A6D3D",
           "codes": [
             "DLZ-AU-SL-PLAYG-OG-1KG",
             "DLZ-CA-SL-PLAYG-OG-1KG",
@@ -56454,12 +56593,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56467,7 +56606,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56485,12 +56624,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56498,7 +56637,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56512,7 +56651,7 @@
       "colors": [
         {
           "name": "Pink",
-          "hex": "FFC0CB",
+          "hex": "E684B4",
           "codes": [
             "DLZ-AU-SL-PLAYG-PK-1KG",
             "DLZ-CA-SL-PLAYG-PK-1KG",
@@ -56522,12 +56661,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56535,7 +56674,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56557,12 +56696,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56570,7 +56709,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56592,12 +56731,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56605,7 +56744,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56619,7 +56758,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "F61F1F",
+          "hex": "BC2726",
           "codes": [
             "DLZ-US-SL-PLAYG-RD-1KG",
             "DLZ-EU-SL-PLAYG-RD-1KG",
@@ -56629,12 +56768,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
@@ -56642,7 +56781,7 @@
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.31,
       "weights": [
         {
           "weight": 1000,
@@ -56666,12 +56805,12 @@
         }
       ],
       "extruder_temp_range": [
-        190,
-        230
+        205,
+        245
       ],
       "bed_temp_range": [
         50,
-        70
+        60
       ],
       "finish": "matte",
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"

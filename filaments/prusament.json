@@ -355,7 +355,7 @@
       "weights": [
         {
           "weight": 800.0,
-          "spool_weight": 280.0,
+          "spool_weight": 278,
           "spool_type": "plastic"
         }
       ],
