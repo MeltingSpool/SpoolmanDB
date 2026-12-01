@@ -38,76 +38,76 @@
         },
         {
           "name": "Anthracite Grey",
-          "hex": "3F4647"
+          "hex": "3F4646"
         },
         {
           "name": "Galaxy Black",
-          "hex": "3D3E3D"
+          "hex": "494546"
         },
         {
           "name": "Urban Grey",
-          "hex": "999596"
+          "hex": "95908C"
         },
         {
           "name": "Chalky Blue",
-          "hex": "6F9AAA"
+          "hex": "6F9AA9"
         },
         {
           "name": "Jungle Green",
-          "hex": "007249"
+          "hex": "007248"
         },
         {
           "name": "Neon Green Transparent",
-          "hex": "A6EC5F",
+          "hex": "A6EC5E",
           "translucent": true
         },
         {
           "name": "Ocean Blue",
-          "hex": "194C55"
+          "hex": "1A4C54"
         },
         {
           "name": "Pistachio Green",
-          "hex": "93A683"
+          "hex": "93A682"
         },
         {
           "name": "Terracotta Light",
-          "hex": "B87F6A"
+          "hex": "B87F69"
         },
         {
           "name": "Yellow Gold",
-          "hex": "9A8524"
+          "hex": "9A8523"
         },
         {
           "name": "Jet Black",
-          "hex": "24292A"
+          "hex": "292B2B"
         },
         {
           "name": "Prusa Orange",
-          "hex": "EA5E1A"
+          "hex": "EB5403"
         },
         {
           "name": "Signal White",
-          "hex": "E3DFD9"
+          "hex": "E5E0E1"
         },
         {
           "name": "Lipstick Red",
-          "hex": "D02F37"
+          "hex": "BB2E32"
         },
         {
           "name": "Mango Yellow",
-          "hex": "F2B70A"
+          "hex": "F2B706"
         },
         {
           "name": "Ultramarine Blue",
-          "hex": "2B3B61"
+          "hex": "2B3B60"
         },
         {
           "name": "Carmine Red",
-          "hex": "B54230"
+          "hex": "B5422F"
         },
         {
           "name": "Clear",
-          "hex": "dcdcdc"
+          "hex": "E4E7E3"
         }
       ],
       "country_of_origin": "CZ",
@@ -178,7 +178,7 @@
         },
         {
           "name": "Prusa Orange",
-          "hex": "EA5E1A"
+          "hex": "EA5E19"
         },
         {
           "name": "Prusa Pro Green",
@@ -186,11 +186,11 @@
         },
         {
           "name": "Natural",
-          "hex": "DFDFD3"
+          "hex": "DFDFD1"
         },
         {
           "name": "Urban Grey",
-          "hex": "999596"
+          "hex": "999595"
         }
       ],
       "country_of_origin": "CZ",
@@ -256,12 +256,12 @@
       "colors": [
         {
           "name": "Dark Blue",
-          "hex": "0A4EA5",
+          "hex": "0A4DA5",
           "translucent": true
         },
         {
           "name": "Bright Green",
-          "hex": "C3D65F",
+          "hex": "96D35F",
           "translucent": true
         },
         {
@@ -271,7 +271,7 @@
         },
         {
           "name": "Smoky Black",
-          "hex": "B4B4B4",
+          "hex": "ADADAD",
           "translucent": true
         },
         {
@@ -310,39 +310,39 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "DFDFD3"
+          "hex": "D6D6CB"
         },
         {
           "name": "Lipstick Red",
-          "hex": "D02F37"
+          "hex": "D03036"
         },
         {
           "name": "Signal White",
-          "hex": "E3DFD9"
+          "hex": "E3DFD7"
         },
         {
           "name": "Prusa Orange",
-          "hex": "EA5E1A"
+          "hex": "F55927"
         },
         {
           "name": "Jet Black",
-          "hex": "24292A"
+          "hex": "292824"
         },
         {
           "name": "Galaxy Black",
-          "hex": "3D3E3D"
+          "hex": "3E413E"
         },
         {
           "name": "Prusa Pro Green",
-          "hex": "5AECCB"
+          "hex": "00FA9A"
         },
         {
           "name": "Sapphire Blue",
-          "hex": "3B4468"
+          "hex": "3B4467"
         },
         {
           "name": "Olive Green",
-          "hex": "636B2F"
+          "hex": "617512"
         }
       ],
       "country_of_origin": "CZ",
@@ -375,39 +375,39 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "DFDFD3"
+          "hex": "D6D6CB"
         },
         {
           "name": "Lipstick Red",
-          "hex": "D02F37"
+          "hex": "D03036"
         },
         {
           "name": "Signal White",
-          "hex": "E3DFD9"
+          "hex": "E3DFD7"
         },
         {
           "name": "Prusa Orange",
-          "hex": "EA5E1A"
+          "hex": "F55927"
         },
         {
           "name": "Jet Black",
-          "hex": "24292A"
+          "hex": "292824"
         },
         {
           "name": "Galaxy Black",
-          "hex": "3D3E3D"
+          "hex": "3E413E"
         },
         {
           "name": "Prusa Pro Green",
-          "hex": "5AECCB"
+          "hex": "00FA9A"
         },
         {
           "name": "Sapphire Blue",
-          "hex": "3B4468"
+          "hex": "3B4467"
         },
         {
           "name": "Olive Green",
-          "hex": "636B2F"
+          "hex": "617512"
         }
       ],
       "country_of_origin": "CZ",
@@ -721,19 +721,19 @@
         },
         {
           "name": "Lipstick Red",
-          "hex": "D02F37"
+          "hex": "D03036"
         },
         {
           "name": "Natural",
-          "hex": "D6D6CD"
+          "hex": "D6D6CB"
         },
         {
           "name": "Olive Green",
-          "hex": "72794F"
+          "hex": "617512"
         },
         {
           "name": "Prusa Galaxy Black",
-          "hex": "2F2F2F"
+          "hex": "3E413E"
         },
         {
           "name": "Prusa Green",
@@ -741,19 +741,19 @@
         },
         {
           "name": "Prusa Orange",
-          "hex": "F55928"
+          "hex": "F55927"
         },
         {
           "name": "Prusa Pro Green",
-          "hex": "7BDDBD"
+          "hex": "00FA9A"
         },
         {
           "name": "Sapphire Blue",
-          "hex": "3B4468"
+          "hex": "3B4467"
         },
         {
           "name": "Signal White",
-          "hex": "E3DFD9"
+          "hex": "E3DFD7"
         }
       ],
       "extruder_temp_range": [
@@ -865,7 +865,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "2B2B2B"
+          "hex": "262727"
         },
         {
           "name": "Blend Carbon Fiber Black",
@@ -929,7 +929,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "3B353A"
+          "hex": "3B3539"
         }
       ],
       "extruder_temp_range": [
@@ -969,7 +969,7 @@
         },
         {
           "name": "Neon Green",
-          "hex": "A6EC5F",
+          "hex": "A6EC5E",
           "translucent": true
         },
         {
@@ -978,7 +978,7 @@
         },
         {
           "name": "Prusa Galaxy Black (NFC)",
-          "hex": "3D3E3D"
+          "hex": "494546"
         },
         {
           "name": "Prusa Green",
@@ -986,11 +986,11 @@
         },
         {
           "name": "Prusa Orange (NFC)",
-          "hex": "EB5405"
+          "hex": "EB5403"
         },
         {
           "name": "Prusa Orange Transparent",
-          "hex": "F17231",
+          "hex": "F17230",
           "translucent": true
         },
         {
@@ -1012,7 +1012,7 @@
         },
         {
           "name": "Tungsten 75%",
-          "hex": "545252"
+          "hex": "545251"
         }
       ],
       "extruder_temp_range": [
@@ -1042,7 +1042,7 @@
       "colors": [
         {
           "name": "Grey",
-          "hex": "2D2D2D"
+          "hex": "272E29"
         }
       ],
       "country_of_origin": "CZ",
@@ -1066,11 +1066,11 @@
       "colors": [
         {
           "name": "Jet Black",
-          "hex": "24292A"
+          "hex": "363331"
         },
         {
           "name": "Natural",
-          "hex": "DFDFD3"
+          "hex": "DEE2D8"
         }
       ],
       "country_of_origin": "CZ",
@@ -1098,31 +1098,31 @@
       "colors": [
         {
           "name": "Lime Green",
-          "hex": "A7B853"
+          "hex": "A7B852"
         },
         {
           "name": "Ms. Pink",
-          "hex": "E34A94"
+          "hex": "E34A93"
         },
         {
           "name": "My Silverness",
-          "hex": "AEB8C1"
+          "hex": "AEB8C0"
         },
         {
           "name": "Oh My Gold",
-          "hex": "CE9F2E"
+          "hex": "CE9F2D"
         },
         {
           "name": "Pearl White",
-          "hex": "D0D7D8"
+          "hex": "D0D7D6"
         },
         {
           "name": "Royal Blue",
-          "hex": "00518F"
+          "hex": "04518E"
         },
         {
           "name": "Viva La Bronze",
-          "hex": "B38E3F"
+          "hex": "B38E3E"
         }
       ],
       "extruder_temp_range": [
@@ -1205,11 +1205,11 @@
         },
         {
           "name": "Lime Green",
-          "hex": "A7B853"
+          "hex": "A7B852"
         },
         {
           "name": "My Silverness",
-          "hex": "AEB8C1"
+          "hex": "AEB8C0"
         },
         {
           "name": "Mystic Brown",
@@ -1217,7 +1217,7 @@
         },
         {
           "name": "Mystic Green",
-          "hex": "555846"
+          "hex": "555845"
         },
         {
           "name": "Noctua Beige",
@@ -1229,11 +1229,11 @@
         },
         {
           "name": "Oh My Gold",
-          "hex": "CE9F2E"
+          "hex": "CE9F2D"
         },
         {
           "name": "Pearl White",
-          "hex": "D0D7D8"
+          "hex": "D0D7D6"
         },
         {
           "name": "Pistachio Green",
@@ -1241,7 +1241,7 @@
         },
         {
           "name": "Prusa Galaxy Black",
-          "hex": "3D3E3D"
+          "hex": "3D3E3C"
         },
         {
           "name": "Prusa Green",
@@ -1249,7 +1249,7 @@
         },
         {
           "name": "Prusa Pro Green",
-          "hex": "85E2C3"
+          "hex": "00C389"
         },
         {
           "name": "r Algae Pigment",
@@ -1269,11 +1269,11 @@
         },
         {
           "name": "Royal Blue",
-          "hex": "00518F"
+          "hex": "04518E"
         },
         {
           "name": "Viva La Bronze",
-          "hex": "B38E3F"
+          "hex": "B38E3E"
         }
       ],
       "extruder_temp_range": [
@@ -1303,23 +1303,23 @@
       "colors": [
         {
           "name": "Army Green",
-          "hex": "5E6345"
+          "hex": "5E6344"
         },
         {
           "name": "Azure Blue",
-          "hex": "0082AD"
+          "hex": "0682AC"
         },
         {
           "name": "Galaxy Black",
-          "hex": "3D3E3D"
+          "hex": "3D3E3C"
         },
         {
           "name": "Galaxy Green",
-          "hex": "42663A"
+          "hex": "426639"
         },
         {
           "name": "Galaxy Purple",
-          "hex": "453A72"
+          "hex": "0F0939"
         },
         {
           "name": "Galaxy Red",
@@ -1327,31 +1327,31 @@
         },
         {
           "name": "Galaxy Silver",
-          "hex": "999AA0"
+          "hex": "999A9F"
         },
         {
           "name": "Gentleman's Grey",
-          "hex": "354047"
+          "hex": "354046"
         },
         {
           "name": "Gravity Grey",
-          "hex": "9FA4A8"
+          "hex": "9FA4A7"
         },
         {
           "name": "Jet Black",
-          "hex": "393C3C"
+          "hex": "24292A"
         },
         {
           "name": "Lipstick Red",
-          "hex": "BF2B2B"
+          "hex": "D03036"
         },
         {
           "name": "Marble Grey",
-          "hex": "B0B4B5"
+          "hex": "B0B4B4"
         },
         {
           "name": "Ms. Pink",
-          "hex": "E34A94"
+          "hex": "E34A93"
         },
         {
           "name": "Natural",
@@ -1359,31 +1359,31 @@
         },
         {
           "name": "Opal Green",
-          "hex": "065B4A"
+          "hex": "075B49"
         },
         {
           "name": "Pearl Mouse",
-          "hex": "A49D8E"
+          "hex": "A49D8D"
         },
         {
           "name": "Pineapple Yellow",
-          "hex": "EFD00B"
+          "hex": "EFD006"
         },
         {
           "name": "Pristine White",
-          "hex": "E6EAEF"
+          "hex": "E6EAED"
         },
         {
           "name": "Prusa Orange",
-          "hex": "FE6E32"
+          "hex": "FE6E31"
         },
         {
           "name": "Simply Green",
-          "hex": "70A641"
+          "hex": "70A640"
         },
         {
           "name": "Vanilla White",
-          "hex": "D9D4C6"
+          "hex": "D9D4C4"
         }
       ],
       "extruder_temp_range": [
@@ -1445,15 +1445,15 @@
       "colors": [
         {
           "name": "Chocolate Brown",
-          "hex": "866C56"
+          "hex": "543C27"
         },
         {
           "name": "Linden Light",
-          "hex": "F4D3AE"
+          "hex": "DFBF9F"
         },
         {
           "name": "Pastel Brown",
-          "hex": "826857"
+          "hex": "916E47"
         }
       ],
       "country_of_origin": "CZ",
@@ -1477,7 +1477,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "333333"
+          "hex": "292929"
         }
       ],
       "extruder_temp_range": [
@@ -1508,7 +1508,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "CFD1C0"
+          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
@@ -1540,20 +1540,20 @@
       "colors": [
         {
           "name": "Bright Green",
-          "hex": "51CC00"
+          "hex": "96D35F"
         },
         {
           "name": "Bright Green Transparent",
-          "hex": "D3DE5F",
+          "hex": "96D35F",
           "translucent": true
         },
         {
           "name": "Dark Blue",
-          "hex": "2941BD"
+          "hex": "0A4DA5"
         },
         {
           "name": "Dark Blue Transparent",
-          "hex": "0061C0",
+          "hex": "0A4DA5",
           "translucent": true
         },
         {
@@ -1567,11 +1567,11 @@
         },
         {
           "name": "Natural",
-          "hex": "FFFFFF"
+          "hex": "DFDFD3"
         },
         {
           "name": "Natural Transparent",
-          "hex": "E3E4DF",
+          "hex": "DFDFD3",
           "translucent": true
         },
         {
@@ -1585,11 +1585,11 @@
         },
         {
           "name": "Smoky Black",
-          "hex": "7B7B7B"
+          "hex": "ADADAD"
         },
         {
           "name": "Smoky Black Transparent",
-          "hex": "BDBFBC",
+          "hex": "ADADAD",
           "translucent": true
         }
       ],
