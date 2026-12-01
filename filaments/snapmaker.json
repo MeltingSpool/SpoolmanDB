@@ -845,7 +845,7 @@
     {
       "name": "{color_name}",
       "material": "PVA",
-      "density": 1.37,
+      "density": 1.22,
       "weights": [
         {
           "weight": 500
@@ -865,7 +865,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "E5E5E5"
+          "hex": "FCF0B2"
         }
       ]
     },
