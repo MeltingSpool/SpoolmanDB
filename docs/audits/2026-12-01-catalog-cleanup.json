@@ -68,7 +68,8 @@
     "removed-63": "Removed, no reliable source: refill not offered at this size by Fiberlogy; retailer listings only",
     "removed-64": "Removed: Fiberlogy does not sell this product at 850 g",
     "removed-65": "Removed: The weight is the gross weight of a spool that is listed at its net weight",
-    "removed-66": "Removed: Not a single filament product: test entry, bundle, pack or unnamed color"
+    "removed-66": "Removed: Not a single filament product: test entry, bundle, pack or unnamed color",
+    "change-67": "Material corrected to PLA: the manufacturer describes a plant-based PLA with hemp fibres"
   },
   "mappings": {
     "123-3d_pctg_transparenttransparentred_1000_175_p": {
@@ -1006,10 +1007,12 @@
     },
     "3d4makers_abs_hempplafilamentnatural_750_175_p": {
       "key": "3d4makers.json::3D4Makers::Hemp PLA Filament {color_name}::Hemp PLA Filament Natural::ABS::750::1.75::plastic::False",
-      "replaced_by": "3d4makers_abs_hempplanatural_750_175_p",
-      "new_key": "3d4makers.json::3D4Makers::Hemp PLA {color_name}::Hemp PLA Natural::ABS::750::1.75::plastic::False",
-      "changes": [],
-      "note": "change-03"
+      "replaced_by": "3d4makers_pla_hempnatural_750_175_p",
+      "new_key": "3d4makers.json::3D4Makers::Hemp {color_name}::Hemp Natural::PLA::750::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-67"
     },
     "3d4makers_asa_asafilamentblack_2300_175_p": {
       "key": "3d4makers.json::3D4Makers::ASA Filament {color_name}::ASA Filament Black::ASA::2300::1.75::plastic::False",
@@ -47339,6 +47342,9 @@
     ],
     "123-3d_pla_silkrainbowrosered+skyblue+green_1000_175_p": [
       "name"
+    ],
+    "3d4makers_pla_hempnatural_750_175_p": [
+      "density"
     ],
     "3de_petg_premiumfluorescentgreen-semi-transparent_1000_175_p": [
       "translucent"

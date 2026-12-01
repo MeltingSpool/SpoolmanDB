@@ -28618,7 +28618,7 @@
       "retired_key": "3d4makers.json::3D4Makers::ABS Kevlar Filament {color_name}::ABS Kevlar Filament Black::ABS::750::1.75::plastic::False"
     },
     "3d4makers_abs_hempplafilamentnatural_750_175_p": {
-      "replaced_by": "3d4makers_abs_hempplanatural_750_175_p",
+      "replaced_by": "3d4makers_pla_hempnatural_750_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",

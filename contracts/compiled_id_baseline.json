@@ -227,7 +227,7 @@
     "3d4makers.json::3D4Makers::Facilan™ Ortho {color_name}::Facilan™ Ortho Natural::PCL::2300::1.75::plastic::False": "3d4makers_pcl_facilanorthonatural_2300_175_p",
     "3d4makers.json::3D4Makers::Facilan™ Ortho {color_name}::Facilan™ Ortho Natural::PCL::500::1.75::plastic::False": "3d4makers_pcl_facilanorthonatural_500_175_p",
     "3d4makers.json::3D4Makers::Facilan™ Ortho {color_name}::Facilan™ Ortho Natural::PCL::750::1.75::plastic::False": "3d4makers_pcl_facilanorthonatural_750_175_p",
-    "3d4makers.json::3D4Makers::Hemp PLA {color_name}::Hemp PLA Natural::ABS::750::1.75::plastic::False": "3d4makers_abs_hempplanatural_750_175_p",
+    "3d4makers.json::3D4Makers::Hemp {color_name}::Hemp Natural::PLA::750::1.75::plastic::False": "3d4makers_pla_hempnatural_750_175_p",
     "3d4makers.json::3D4Makers::Kevlar {color_name}::Kevlar Black::ABS::750::1.75::plastic::False": "3d4makers_abs_kevlarblack_750_175_p",
     "3d4makers.json::3D4Makers::Luvocom® 3F 50082 NT {color_name}::Luvocom® 3F 50082 NT Natural::PEEK::1000::1.75::plastic::False": "3d4makers_peek_luvocom3f50082ntnatural_1000_175_p",
     "3d4makers.json::3D4Makers::Luvocom® 3F 50082 NT {color_name}::Luvocom® 3F 50082 NT Natural::PEEK::2000::1.75::plastic::False": "3d4makers_peek_luvocom3f50082ntnatural_2000_175_p",

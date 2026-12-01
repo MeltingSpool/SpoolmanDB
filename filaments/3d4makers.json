@@ -244,9 +244,9 @@
       "bed_temp": 100
     },
     {
-      "name": "Hemp PLA {color_name}",
-      "material": "ABS",
-      "density": 1.04,
+      "name": "Hemp {color_name}",
+      "material": "PLA",
+      "density": 1.24,
       "weights": [
         {
           "weight": 750,
