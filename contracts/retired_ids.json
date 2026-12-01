@@ -41526,686 +41526,686 @@
       "retired_key": "3dgenius.json::3Dgenius::PLA Silk {color_name}::PLA Silk Rose Red + Sky Blue + Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgblue_1000_175_p": {
-      "replaced_by": "3dhojor_petg_blue_1000_175_p",
+      "replaced_by": "3dhojor_petg_blue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Blue::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetggreen_1000_175_p": {
-      "replaced_by": "3dhojor_petg_green_1000_175_p",
+      "replaced_by": "3dhojor_petg_green_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Green::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgnatural_1000_175_p": {
-      "replaced_by": "3dhojor_petg_natural_1000_175_p",
+      "replaced_by": "3dhojor_petg_natural_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Natural::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgorange_1000_175_p": {
-      "replaced_by": "3dhojor_petg_orange_1000_175_p",
+      "replaced_by": "3dhojor_petg_orange_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Orange::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgsolidblack_1000_175_p": {
-      "replaced_by": "3dhojor_petg_solidblack_1000_175_p",
+      "replaced_by": "3dhojor_petg_solidblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Solid Black::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgsolidblue_1000_175_p": {
-      "replaced_by": "3dhojor_petg_solidblue_1000_175_p",
+      "replaced_by": "3dhojor_petg_solidblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Solid Blue::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgsolidgrey_1000_175_p": {
-      "replaced_by": "3dhojor_petg_solidgrey_1000_175_p",
+      "replaced_by": "3dhojor_petg_solidgrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Solid Grey::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgsolidred_1000_175_p": {
-      "replaced_by": "3dhojor_petg_solidred_1000_175_p",
+      "replaced_by": "3dhojor_petg_solidred_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Solid Red::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgsolidsilver_1000_175_p": {
-      "replaced_by": "3dhojor_petg_solidsilver_1000_175_p",
+      "replaced_by": "3dhojor_petg_solidsilver_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Solid Silver::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_petg_petgpetgsolidwhite_1000_175_p": {
-      "replaced_by": "3dhojor_petg_solidwhite_1000_175_p",
+      "replaced_by": "3dhojor_petg_solidwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PETG {color_name}::PETG PETG Solid White::PETG::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprobeige_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_probeige_1000_175_p",
+      "replaced_by": "3dhojor_pla+_probeige_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Beige::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaproblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_problack_1000_175_p",
+      "replaced_by": "3dhojor_pla+_problack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Black::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaproblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_problue_1000_175_p",
+      "replaced_by": "3dhojor_pla+_problue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Blue::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprobonewhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_probonewhite_1000_175_p",
+      "replaced_by": "3dhojor_pla+_probonewhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Bone White::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprobrown_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_probrown_1000_175_p",
+      "replaced_by": "3dhojor_pla+_probrown_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Brown::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprocoldwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_procoldwhite_1000_175_p",
+      "replaced_by": "3dhojor_pla+_procoldwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Cold White::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprogreen_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_progreen_1000_175_p",
+      "replaced_by": "3dhojor_pla+_progreen_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Green::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprogrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_progrey_1000_175_p",
+      "replaced_by": "3dhojor_pla+_progrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Grey::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprolightblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_prolightblue_1000_175_p",
+      "replaced_by": "3dhojor_pla+_prolightblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Light Blue::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaproorange_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_proorange_1000_175_p",
+      "replaced_by": "3dhojor_pla+_proorange_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Orange::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplapropeakgreen_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_propeakgreen_1000_175_p",
+      "replaced_by": "3dhojor_pla+_propeakgreen_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Peak Green::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplapropink_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_propink_1000_175_p",
+      "replaced_by": "3dhojor_pla+_propink_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Pink::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplapropurple_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_propurple_1000_175_p",
+      "replaced_by": "3dhojor_pla+_propurple_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Purple::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprored_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_prored_1000_175_p",
+      "replaced_by": "3dhojor_pla+_prored_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Red::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaprosilver_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_prosilver_1000_175_p",
+      "replaced_by": "3dhojor_pla+_prosilver_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Silver::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla+_plaproplaproyellow_1000_175_p": {
-      "replaced_by": "3dhojor_pla+_proyellow_1000_175_p",
+      "replaced_by": "3dhojor_pla+_proyellow_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Pro {color_name}::PLA Pro PLA Pro Yellow::PLA+::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicblack_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Black::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicblue_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Blue::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasiccoldwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basiccoldwhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_basiccoldwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Cold White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicfireenginered_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicfireenginered_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicfireenginered_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Fire Engine Red::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicgreen_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicgreen_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicgreen_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicgrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicgrey_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicgrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Grey::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasiclightblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basiclightblue_1000_175_p",
+      "replaced_by": "3dhojor_pla_basiclightblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Light Blue::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasiclightgray_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basiclightgray_1000_175_p",
+      "replaced_by": "3dhojor_pla_basiclightgray_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Light Gray::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicorange_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicorange_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicorange_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Orange::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicpink_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicpink_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicpink_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Pink::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicpurple_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicpurple_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicpurple_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Purple::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicsilver_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicsilver_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicsilver_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic Silver::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_basicplabasicwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_basicwhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_basicwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Basic PLA {color_name}::Basic PLA Basic White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowflame_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowflame_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowflame_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Flame::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowgalaxy_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowgalaxy_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowgalaxy_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Galaxy::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowglacier_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowglacier_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowglacier_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Glacier::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowlateautumn_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowlateautumn_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowlateautumn_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Late Autumn::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowmapleleaf_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowmapleleaf_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowmapleleaf_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Maple Leaf::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbownebulae_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbownebulae_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbownebulae_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Nebulae::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowprairie_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowprairie_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowprairie_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Prairie::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_crystalrainbowplacrystalrainbowwheatfield_1000_175_p": {
-      "replaced_by": "3dhojor_pla_crystalrainbowwheatfield_1000_175_p",
+      "replaced_by": "3dhojor_pla_crystalrainbowwheatfield_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow PLA {color_name}::Crystal Rainbow PLA Crystal Rainbow Wheat Field::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattealmondyellow_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattealmondyellow_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattealmondyellow_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Almond Yellow::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattedarkgrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattedarkgrey_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattedarkgrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Dark Grey::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattedeepblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattedeepblack_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattedeepblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Deep Black::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattelightblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattelightblue_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattelightblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Light Blue::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattelightkhaki_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattelightkhaki_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattelightkhaki_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Light Khaki::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattemilkywhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattemilkywhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattemilkywhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Milky White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattemintgreen_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattemintgreen_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattemintgreen_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Mint Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattemorandipurple_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattemorandipurple_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattemorandipurple_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Morandi Purple::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattepeachpink_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattepeachpink_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattepeachpink_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Peach Pink::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_matteplamattetangerine_1000_175_p": {
-      "replaced_by": "3dhojor_pla_mattetangerine_1000_175_p",
+      "replaced_by": "3dhojor_pla_mattetangerine_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Matte PLA {color_name}::Matte PLA Matte Tangerine::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplablue_1000_175_p": {
-      "replaced_by": "3dhojor_pla_liteblue_1000_175_p",
+      "replaced_by": "3dhojor_pla_liteblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Blue::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplafireenginered_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litefireenginered_1000_175_p",
+      "replaced_by": "3dhojor_pla_litefireenginered_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Fire Engine Red::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplagreen_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litegreen_1000_175_p",
+      "replaced_by": "3dhojor_pla_litegreen_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplaliteblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla_liteliteblack_1000_175_p",
+      "replaced_by": "3dhojor_pla_liteliteblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Lite Black::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplalitecoldwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litelitecoldwhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_litelitecoldwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Lite Cold White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplalitegrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litelitegrey_1000_175_p",
+      "replaced_by": "3dhojor_pla_litelitegrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Lite Grey::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplared_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litered_1000_175_p",
+      "replaced_by": "3dhojor_pla_litered_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Red::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplaveryperi_1000_175_p": {
-      "replaced_by": "3dhojor_pla_liteveryperi_1000_175_p",
+      "replaced_by": "3dhojor_pla_liteveryperi_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Very Peri::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplawhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litewhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_litewhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplayellow_1000_175_p": {
-      "replaced_by": "3dhojor_pla_liteyellow_1000_175_p",
+      "replaced_by": "3dhojor_pla_liteyellow_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Yellow::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidblack_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid Black::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidblue_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid Blue::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidgrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidgrey_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidgrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid Grey::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidorange_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidorange_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidorange_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid Orange::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidred_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidred_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidred_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid Red::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidwhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_rapidplarapidyellow_1000_175_p": {
-      "replaced_by": "3dhojor_pla_rapidyellow_1000_175_p",
+      "replaced_by": "3dhojor_pla_rapidyellow_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Rapid PLA {color_name}::Rapid PLA Rapid Yellow::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkblue_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkblue_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkblue_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Blue::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkbronze_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkbronze_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkbronze_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Bronze::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkcopper_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkcopper_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkcopper_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Copper::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkgold_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkgold_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkgold_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Gold::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkgreen_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkgreen_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkgreen_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkpink_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkpink_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkpink_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Pink::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkpurple_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkpurple_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkpurple_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Purple::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkred_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkred_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkred_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Red::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilksilver_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silksilver_1000_175_p",
+      "replaced_by": "3dhojor_pla_silksilver_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk Silver::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkplasilkwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkwhite_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk PLA {color_name}::Silk PLA Silk White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowbloodorange_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowbloodorange_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowbloodorange_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Blood Orange::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowcoralreef_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowcoralreef_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowcoralreef_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Coral Reef::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowfieryrose_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowfieryrose_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowfieryrose_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Fiery Rose::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowivy_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowivy_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowivy_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Ivy::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowlavender_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowlavender_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowlavender_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Lavender::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowmacaron_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowmacaron_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowmacaron_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Macaron::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_silkrainbowplasilkrainbowtulipa_1000_175_p": {
-      "replaced_by": "3dhojor_pla_silkrainbowtulipa_1000_175_p",
+      "replaced_by": "3dhojor_pla_silkrainbowtulipa_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow PLA {color_name}::Silk Rainbow PLA Silk Rainbow Tulipa::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_woodplawoodplanatural_1000_175_p": {
-      "replaced_by": "3dhojor_pla_woodnatural_1000_175_p",
+      "replaced_by": "3dhojor_pla_woodnatural_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::Wood PLA {color_name}::Wood PLA Wood PLA Natural::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_tpu_tpu95ablack_1000_175_p": {
-      "replaced_by": "3dhojor_tpu-95a_black_1000_175_p",
+      "replaced_by": "3dhojor_tpu-95a_black_1000_175_c",
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::TPU 95A {color_name}::TPU 95A Black::TPU::1000::1.75::plastic::False"
     },
     "3dhojor_tpu_tpu95aclear_1000_175_p": {
-      "replaced_by": "3dhojor_tpu-95a_clear_1000_175_p",
+      "replaced_by": "3dhojor_tpu-95a_clear_1000_175_c",
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::TPU 95A {color_name}::TPU 95A Clear::TPU::1000::1.75::plastic::False"
     },
     "3dhojor_tpu_tpu95agrey_1000_175_p": {
-      "replaced_by": "3dhojor_tpu-95a_grey_1000_175_p",
+      "replaced_by": "3dhojor_tpu-95a_grey_1000_175_c",
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::TPU 95A {color_name}::TPU 95A Grey::TPU::1000::1.75::plastic::False"
     },
     "3dhojor_tpu_tpu95atransparentblue_1000_175_p": {
-      "replaced_by": "3dhojor_tpu-95a_transparentblue_1000_175_p",
+      "replaced_by": "3dhojor_tpu-95a_transparentblue_1000_175_c",
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::TPU 95A {color_name}::TPU 95A Transparent Blue::TPU::1000::1.75::plastic::False"
     },
     "3dhojor_tpu_tpu95atransparentred_1000_175_p": {
-      "replaced_by": "3dhojor_tpu-95a_transparentred_1000_175_p",
+      "replaced_by": "3dhojor_tpu-95a_transparentred_1000_175_c",
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::TPU 95A {color_name}::TPU 95A Transparent Red::TPU::1000::1.75::plastic::False"
     },
     "3dhojor_tpu_tpu95awhite_1000_175_p": {
-      "replaced_by": "3dhojor_tpu-95a_white_1000_175_p",
+      "replaced_by": "3dhojor_tpu-95a_white_1000_175_c",
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -314909,6 +314909,832 @@
       "ref": "docs/audits/2026-12-01-kingroon.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "kingroon.json::Kingroon::Basic {color_name}::Basic Yellow::PETG::1000::1.75::None::False"
+    },
+    "3dhojor_petg_blue_1000_175_p": {
+      "replaced_by": "3dhojor_petg_blue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Blue::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_green_1000_175_p": {
+      "replaced_by": "3dhojor_petg_green_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Green::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_natural_1000_175_p": {
+      "replaced_by": "3dhojor_petg_natural_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Natural::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_orange_1000_175_p": {
+      "replaced_by": "3dhojor_petg_orange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Orange::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_solidblack_1000_175_p": {
+      "replaced_by": "3dhojor_petg_solidblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Solid Black::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_solidblue_1000_175_p": {
+      "replaced_by": "3dhojor_petg_solidblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Solid Blue::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_solidgrey_1000_175_p": {
+      "replaced_by": "3dhojor_petg_solidgrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Solid Grey::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_solidred_1000_175_p": {
+      "replaced_by": "3dhojor_petg_solidred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Solid Red::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_solidsilver_1000_175_p": {
+      "replaced_by": "3dhojor_petg_solidsilver_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Solid Silver::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_petg_solidwhite_1000_175_p": {
+      "replaced_by": "3dhojor_petg_solidwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Solid White::PETG::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_probeige_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_probeige_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Beige::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_problack_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_problack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Black::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_problue_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_problue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Blue::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_probonewhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_probonewhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Bone White::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_probrown_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_probrown_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Brown::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_procoldwhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_procoldwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Cold White::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_progreen_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_progreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Green::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_progrey_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_progrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Grey::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_prolightblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_prolightblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Light Blue::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_proorange_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_proorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Orange::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_propeakgreen_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_propeakgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Peak Green::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_propink_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_propink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Pink::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_propurple_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_propurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Purple::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_prored_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_prored_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Red::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_prosilver_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_prosilver_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Silver::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla+_proyellow_1000_175_p": {
+      "replaced_by": "3dhojor_pla+_proyellow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Pro {color_name}::Pro Yellow::PLA+::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicblack_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Black::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basiccoldwhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basiccoldwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Cold White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicfireenginered_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicfireenginered_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Fire Engine Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicgreen_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicgrey_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicgrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Grey::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basiclightblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basiclightblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Light Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basiclightgray_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basiclightgray_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Light Gray::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicorange_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Orange::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicpink_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicpink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Pink::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicpurple_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicpurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Purple::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicsilver_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicsilver_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic Silver::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_basicwhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_basicwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Basic {color_name}::Basic White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowflame_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowflame_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Flame::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowgalaxy_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowgalaxy_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Galaxy::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowglacier_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowglacier_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Glacier::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowlateautumn_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowlateautumn_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Late Autumn::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowmapleleaf_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowmapleleaf_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Maple Leaf::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbownebulae_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbownebulae_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Nebulae::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowprairie_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowprairie_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Prairie::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_crystalrainbowwheatfield_1000_175_p": {
+      "replaced_by": "3dhojor_pla_crystalrainbowwheatfield_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Crystal Rainbow {color_name}::Crystal Rainbow Wheat Field::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_liteblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_liteblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_litefireenginered_1000_175_p": {
+      "replaced_by": "3dhojor_pla_litefireenginered_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Fire Engine Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_litegreen_1000_175_p": {
+      "replaced_by": "3dhojor_pla_litegreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_liteliteblack_1000_175_p": {
+      "replaced_by": "3dhojor_pla_liteliteblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Black::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_litelitecoldwhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_litelitecoldwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Cold White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_litelitegrey_1000_175_p": {
+      "replaced_by": "3dhojor_pla_litelitegrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_litered_1000_175_p": {
+      "replaced_by": "3dhojor_pla_litered_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_liteveryperi_1000_175_p": {
+      "replaced_by": "3dhojor_pla_liteveryperi_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Very Peri::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_litewhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_litewhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_liteyellow_1000_175_p": {
+      "replaced_by": "3dhojor_pla_liteyellow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattealmondyellow_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattealmondyellow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Almond Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattedarkgrey_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattedarkgrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Dark Grey::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattedeepblack_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattedeepblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Deep Black::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattelightblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattelightblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Light Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattelightkhaki_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattelightkhaki_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Light Khaki::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattemilkywhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattemilkywhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Milky White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattemintgreen_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattemintgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Mint Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattemorandipurple_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattemorandipurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Morandi Purple::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattepeachpink_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattepeachpink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Peach Pink::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_mattetangerine_1000_175_p": {
+      "replaced_by": "3dhojor_pla_mattetangerine_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Matte {color_name}::Matte Tangerine::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidblack_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid Black::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidgrey_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidgrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid Grey::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidorange_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid Orange::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidred_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidwhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_rapidyellow_1000_175_p": {
+      "replaced_by": "3dhojor_pla_rapidyellow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Rapid {color_name}::Rapid Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkblue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkbronze_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkbronze_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Bronze::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkcopper_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkcopper_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Copper::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkgold_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkgold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Gold::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkgreen_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblack&gold_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblack&gold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Black & Gold::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblack&green_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblack&green_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Black & Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblack&purple_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblack&purple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Black & Purple::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblack&red_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblack&red_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Black & Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblue&green_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblue&green_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Blue & Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblue&purple_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblue&purple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Blue & Purple::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualblue&silver_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualblue&silver_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Blue & Silver::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualgold&silver_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualgold&silver_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Gold & Silver::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualpurple&gold_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualpurple&gold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Purple & Gold::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualpurple&green_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualpurple&green_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Purple & Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualred&blue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualred&blue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Red & Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualred&gold_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualred&gold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Red & Gold::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmagicdualred&green_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmagicdualred&green_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Magic Dual {color_name}::Silk Magic Dual Red & Green::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictriblack-red-gold_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictriblack-red-gold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Black-Red-Gold::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictriblue-green-orange_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictriblue-green-orange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Blue-Green-Orange::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictriblue-purple-red_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictriblue-purple-red_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Blue-Purple-Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictrigold-silver-copper_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictrigold-silver-copper_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Gold-Silver-Copper::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictrired-gold-purple_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictrired-gold-purple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Red-Gold-Purple::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictrired-green-blue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictrired-green-blue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Red-Green-Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkmystictrired-yellow-blue_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkmystictrired-yellow-blue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Mystic Tri {color_name}::Silk Mystic Tri Red-Yellow-Blue::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkpink_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkpink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Pink::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkpurple_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkpurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Purple::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowbloodorange_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowbloodorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Blood Orange::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowcoralreef_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowcoralreef_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Coral Reef::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowfieryrose_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowfieryrose_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Fiery Rose::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowivy_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowivy_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Ivy::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowlavender_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowlavender_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Lavender::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowmacaron_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowmacaron_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Macaron::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkrainbowtulipa_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkrainbowtulipa_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk Rainbow {color_name}::Silk Rainbow Tulipa::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkred_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Red::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silksilver_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silksilver_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk Silver::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_silkwhite_1000_175_p": {
+      "replaced_by": "3dhojor_pla_silkwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Silk {color_name}::Silk White::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_pla_woodnatural_1000_175_p": {
+      "replaced_by": "3dhojor_pla_woodnatural_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Wood {color_name}::Wood Natural::PLA::1000::1.75::plastic::False"
+    },
+    "3dhojor_tpu-95a_black_1000_175_p": {
+      "replaced_by": "3dhojor_tpu-95a_black_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Black::TPU-95A::1000::1.75::plastic::False"
+    },
+    "3dhojor_tpu-95a_clear_1000_175_p": {
+      "replaced_by": "3dhojor_tpu-95a_clear_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Clear::TPU-95A::1000::1.75::plastic::False"
+    },
+    "3dhojor_tpu-95a_grey_1000_175_p": {
+      "replaced_by": "3dhojor_tpu-95a_grey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Grey::TPU-95A::1000::1.75::plastic::False"
+    },
+    "3dhojor_tpu-95a_transparentblue_1000_175_p": {
+      "replaced_by": "3dhojor_tpu-95a_transparentblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Transparent Blue::TPU-95A::1000::1.75::plastic::False"
+    },
+    "3dhojor_tpu-95a_transparentred_1000_175_p": {
+      "replaced_by": "3dhojor_tpu-95a_transparentred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::Transparent Red::TPU-95A::1000::1.75::plastic::False"
+    },
+    "3dhojor_tpu-95a_white_1000_175_p": {
+      "replaced_by": "3dhojor_tpu-95a_white_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-3dhojor.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::{color_name}::White::TPU-95A::1000::1.75::plastic::False"
     }
   }
 }
