@@ -147,7 +147,7 @@ jobs:
       cancel-in-progress: true
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -170,6 +170,17 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: public/
+      # The artifact listing can lag behind the upload, and the deployment then
+      # fails with 'No artifacts named "github-pages" were found'. Re-running the
+      # job by hand uploads a second artifact, which fails too, so retry in place.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Wait before retrying the deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Retry the deployment
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
