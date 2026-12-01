@@ -1,6 +1,7 @@
 """Semantic data integrity checks for SpoolmanDB source files."""
 
 import json
+import re
 from pathlib import Path
 from typing import Dict, List, Tuple
 
@@ -18,6 +19,12 @@ ISO_3166_1_ALPHA_2 = frozenset(
     SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR
     TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW
     """.split()
+)
+
+# A filler is not a polymer, with or without a loading (CF, GF15, 15% Carbon Fiber).
+FILLER_ONLY = re.compile(
+    r"(?:\d+(?:\.\d+)?\s*%\s*)?(?:cf|gf|(?:carbon|glass)[ -]?fib(?:er|re))(?:[ -]?\d+(?:\.\d+)?\s*%?)?",
+    re.IGNORECASE,
 )
 
 
@@ -56,6 +63,10 @@ def check_source_data_semantics(
         errors.append(f"Failed to load materials from {materials_path}: {exc}")
         return errors, warnings
 
+    for mat in sorted(valid_materials):
+        if FILLER_ONLY.fullmatch(mat.strip()):
+            errors.append(f"{materials_path.name}: '{mat}' is a filler, not a material; use a polymer such as PETG-{mat}")
+
     mfr_to_file: Dict[str, str] = {}
     gtin_locations: Dict[str, List[Tuple[str, str, str, str, str]]] = {}
 
@@ -87,7 +98,11 @@ def check_source_data_semantics(
             fil_name = fil.get("name", "<unnamed>")
 
             mat = fil.get("material")
-            if mat and mat not in valid_materials and mat.lower() not in valid_materials_lower:
+            if mat and FILLER_ONLY.fullmatch(mat.strip()):
+                errors.append(
+                    f"{fname}: manufacturer '{mfr}', filament '{fil_name}' uses '{mat}' without a base polymer"
+                )
+            elif mat and mat not in valid_materials and mat.lower() not in valid_materials_lower:
                 errors.append(
                     f"{fname}: manufacturer '{mfr}', filament '{fil_name}' references unknown material '{mat}'"
                 )

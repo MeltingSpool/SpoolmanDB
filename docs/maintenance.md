@@ -93,7 +93,7 @@ Two things are never part of a rename migration:
 
 ### Material reclassifications
 
-A `reclassification` entry retires an ID whose group moved from a generic material code to a more specific one for the same physical product (agreed in Icezaza2543/SpoolmanDB-Community#86). Generic codes such as `TPU` and `CF` stay valid; a record moves only when product-specific evidence confirms the detail the new code adds:
+A `reclassification` entry retires an ID whose group moved from a generic material code to a more specific one for the same physical product (agreed in Icezaza2543/SpoolmanDB-Community#86). Generic codes such as `TPU` stay valid (a filler alone, such as `CF` or `GF`, does not); a record moves only when product-specific evidence confirms the detail the new code adds:
 - a hardness (`TPU` → `TPU-85A`) needs a confirmed Shore hardness for that product;
 - a base polymer (`CF` → `PETG-CF`, `PC` → `PC+ABS`) needs a confirmed base polymer. A fiber percentage is not required.
 

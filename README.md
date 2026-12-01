@@ -50,7 +50,7 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 491 |
-| Material definitions | 197 |
+| Material definitions | 196 |
 | Source filament objects | 11,008 |
 | Color entries | 34,918 |
 | Compiled filament variants | 51,372 |
