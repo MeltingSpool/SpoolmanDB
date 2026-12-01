@@ -394,60 +394,60 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "141515"
         },
         {
           "name": "Blue",
-          "hex": "0353BA"
+          "hex": "1F64BB"
         },
         {
           "name": "Brown",
-          "hex": "E5B7A0"
+          "hex": "C38552"
         },
         {
           "name": "Gray",
-          "hex": "9C9D9D"
+          "hex": "797979"
         },
         {
           "name": "Green",
-          "hex": "5AEB90"
+          "hex": "01B378"
         },
         {
           "name": "Orange",
-          "hex": "FFB031"
+          "hex": "CB8B21"
         },
         {
           "name": "Pink",
-          "hex": "F09BB5"
+          "hex": "CFA4A0"
         },
         {
           "name": "Purple",
-          "hex": "BE2ED6"
+          "hex": "692F94"
         },
         {
           "name": "Red",
-          "hex": "C01616"
+          "hex": "C01F0E"
         },
         {
           "name": "Silver",
-          "hex": "6F727E"
+          "hex": "5B6063"
         },
         {
           "name": "Skin",
-          "hex": "F3CEA6"
+          "hex": "CCAC8A"
         },
         {
           "name": "Transparent",
-          "hex": "F5F5F5",
+          "hex": "FFFFFF",
           "translucent": true
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "DDDDDD"
         },
         {
           "name": "Yellow",
-          "hex": "E2FF4D"
+          "hex": "DCC72F"
         }
       ],
       "extruder_temp_range": [
