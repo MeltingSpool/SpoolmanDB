@@ -683,7 +683,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Transparent Blue",
@@ -965,7 +966,8 @@
         },
         {
           "name": "Rapid Transparent",
-          "hex": "DFDFD3"
+          "hex": "DFDFD3",
+          "translucent": true
         },
         {
           "name": "Rapid Yellow",
@@ -1113,7 +1115,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Transparent Blue",

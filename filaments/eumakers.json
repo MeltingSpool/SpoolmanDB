@@ -1702,7 +1702,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "F2ECE9"
+          "hex": "F2ECE9",
+          "translucent": true
         },
         {
           "name": "Travertine Effect",
@@ -2031,7 +2032,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "F9F3E5"
+          "hex": "F9F3E5",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

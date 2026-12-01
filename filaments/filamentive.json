@@ -164,7 +164,8 @@
         },
         {
           "name": "Natural Transparent",
-          "hex": "F9F3E5"
+          "hex": "F9F3E5",
+          "translucent": true
         },
         {
           "name": "Orange",

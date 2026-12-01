@@ -157,7 +157,8 @@
       "colors": [
         {
           "name": "Transparent Red",
-          "hex": "c52600"
+          "hex": "c52600",
+          "translucent": true
         },
         {
           "name": "White",

@@ -1364,6 +1364,7 @@
         {
           "name": "Natural/Transparent",
           "hex": "DFDFD3",
+          "translucent": true,
           "codes": [
             "55317"
           ]

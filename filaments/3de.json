@@ -134,6 +134,7 @@
         {
           "name": "Transparent",
           "hex": "808080",
+          "translucent": true,
           "codes": [
             "201112"
           ]
@@ -465,6 +466,7 @@
         {
           "name": "Transparent",
           "hex": "808080",
+          "translucent": true,
           "codes": [
             "200903",
             "250903"
@@ -894,6 +896,7 @@
         {
           "name": "Transparent",
           "hex": "808080",
+          "translucent": true,
           "codes": [
             "200792",
             "200704"
@@ -2605,6 +2608,7 @@
         {
           "name": "Transparent Red",
           "hex": "c8102e",
+          "translucent": true,
           "codes": [
             "200503"
           ]

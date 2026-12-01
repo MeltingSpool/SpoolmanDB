@@ -392,7 +392,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL"
@@ -588,7 +589,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "White",
@@ -715,7 +717,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "White",
@@ -770,7 +773,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL",
@@ -1111,7 +1115,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "White",

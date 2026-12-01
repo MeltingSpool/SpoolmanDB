@@ -84,7 +84,8 @@
         {
           "name": "Transparent Glitter Purple",
           "hex": "dbaeef",
-          "pattern": "sparkle"
+          "pattern": "sparkle",
+          "translucent": true
         }
       ],
       "pattern": "sparkle",
@@ -207,27 +208,33 @@
         },
         {
           "name": "Transparent Blue Green",
-          "hex": "00b8ae"
+          "hex": "00b8ae",
+          "translucent": true
         },
         {
           "name": "Transparent Light Orange Green",
-          "hex": "f8bf5e"
+          "hex": "f8bf5e",
+          "translucent": true
         },
         {
           "name": "Transparent Purple Blue",
-          "hex": "c0c9e4"
+          "hex": "c0c9e4",
+          "translucent": true
         },
         {
           "name": "Transparent Red Blue Green",
-          "hex": "db8f95"
+          "hex": "db8f95",
+          "translucent": true
         },
         {
           "name": "Transparent Rose Red Light Blue",
-          "hex": "fa8de9"
+          "hex": "fa8de9",
+          "translucent": true
         },
         {
           "name": "Transparent Rose Red Orange",
-          "hex": "fc994f"
+          "hex": "fc994f",
+          "translucent": true
         },
         {
           "name": "White Purple Blue",
@@ -273,7 +280,8 @@
       "colors": [
         {
           "name": "Transparent Purple Blue",
-          "hex": "941990"
+          "hex": "941990",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -680,7 +688,8 @@
         },
         {
           "name": "transparent Rainbow",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -1263,7 +1272,8 @@
       "colors": [
         {
           "name": "Transparent Light Orange Green",
-          "hex": "ffba3a"
+          "hex": "ffba3a",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

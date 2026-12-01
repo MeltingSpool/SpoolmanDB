@@ -629,6 +629,7 @@
         {
           "name": "Transparent",
           "hex": "BFBCAF",
+          "translucent": true,
           "codes": [
             "B0131003"
           ]
@@ -4214,6 +4215,7 @@
         {
           "name": "Transparent",
           "hex": "928F94",
+          "translucent": true,
           "codes": [
             "B0107061"
           ]
@@ -4221,6 +4223,7 @@
         {
           "name": "Transparent Blue",
           "hex": "1140B2",
+          "translucent": true,
           "codes": [
             "B0107063"
           ]
@@ -4228,6 +4231,7 @@
         {
           "name": "Transparent Red",
           "hex": "D33740",
+          "translucent": true,
           "codes": [
             "B0107062"
           ]
@@ -4276,6 +4280,7 @@
         {
           "name": "transparent",
           "hex": "D2D2D2",
+          "translucent": true,
           "codes": [
             "G0106004"
           ]
@@ -4283,6 +4288,7 @@
         {
           "name": "transparent blue",
           "hex": "3C93F3",
+          "translucent": true,
           "codes": [
             "G0106005"
           ]
@@ -4290,6 +4296,7 @@
         {
           "name": "transparent red",
           "hex": "E92429",
+          "translucent": true,
           "codes": [
             "G0106006"
           ]

@@ -236,7 +236,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "c5c7c9"
+          "hex": "c5c7c9",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -741,7 +742,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "c5c7c9"
+          "hex": "c5c7c9",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

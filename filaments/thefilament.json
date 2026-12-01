@@ -651,6 +651,7 @@
         {
           "name": "Transparent Blue",
           "hex": "0000FF",
+          "translucent": true,
           "codes": [
             "TF-24027"
           ],
@@ -661,6 +662,7 @@
         {
           "name": "Transparent Red",
           "hex": "FF0000",
+          "translucent": true,
           "codes": [
             "TF-24028"
           ],
@@ -802,11 +804,13 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "288CE1"
+          "hex": "288CE1",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "D2303B"
+          "hex": "D2303B",
+          "translucent": true
         }
       ],
       "finish": "glossy"

@@ -301,6 +301,7 @@
         {
           "name": "Transparent",
           "hex": "808080",
+          "translucent": true,
           "codes": [
             "[S]5.11.19134A01"
           ],

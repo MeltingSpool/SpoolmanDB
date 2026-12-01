@@ -29,7 +29,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -58,7 +59,8 @@
       "colors": [
         {
           "name": "Transparent Red",
-          "hex": "c5111a"
+          "hex": "c5111a",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -99,7 +101,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

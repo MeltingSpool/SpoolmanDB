@@ -1034,7 +1034,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "EAECF5"
+          "hex": "EAECF5",
+          "translucent": true
         },
         {
           "name": "Transparent black",

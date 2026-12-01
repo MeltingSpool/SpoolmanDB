@@ -41,7 +41,8 @@
         },
         {
           "name": "Transparent White",
-          "hex": "ebebeb"
+          "hex": "ebebeb",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -70,7 +71,8 @@
       "colors": [
         {
           "name": "Transparent White",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

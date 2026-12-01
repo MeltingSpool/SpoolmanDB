@@ -787,7 +787,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "DBDBDB"
+          "hex": "DBDBDB",
+          "translucent": true
         },
         {
           "name": "White",

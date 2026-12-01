@@ -38,7 +38,8 @@
         },
         {
           "name": "Transparent Green",
-          "hex": "00ff00"
+          "hex": "00ff00",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL"
@@ -2176,19 +2177,23 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "0B144F"
+          "hex": "0B144F",
+          "translucent": true
         },
         {
           "name": "Transparent Orange",
-          "hex": "EA3918"
+          "hex": "EA3918",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "8B3945"
+          "hex": "8B3945",
+          "translucent": true
         },
         {
           "name": "Transparent Yellow",
-          "hex": "F5A534"
+          "hex": "F5A534",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL",
@@ -3001,7 +3006,8 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "072B89"
+          "hex": "072B89",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL",
@@ -3051,7 +3057,8 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "072B89"
+          "hex": "072B89",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL",
@@ -3231,11 +3238,13 @@
         },
         {
           "name": "Transparent Black",
-          "hex": "000002"
+          "hex": "000002",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "460104"
+          "hex": "460104",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL",
@@ -3436,6 +3445,7 @@
         {
           "name": "Transparent Black",
           "hex": "000002",
+          "translucent": true,
           "codes": [
             "80473"
           ],
@@ -3446,6 +3456,7 @@
         {
           "name": "Transparent Red",
           "hex": "460104",
+          "translucent": true,
           "codes": [
             "80050"
           ],
@@ -4332,7 +4343,8 @@
         },
         {
           "name": "Neon Transparent",
-          "hex": "DFDFD3"
+          "hex": "DFDFD3",
+          "translucent": true
         },
         {
           "name": "Pacific Blue",
@@ -5565,7 +5577,8 @@
         },
         {
           "name": "Neon Transparent",
-          "hex": "0150D3"
+          "hex": "0150D3",
+          "translucent": true
         },
         {
           "name": "Pacific Blue",

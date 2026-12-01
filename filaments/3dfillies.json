@@ -168,7 +168,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "afa796"
+          "hex": "afa796",
+          "translucent": true
         },
         {
           "name": "White",

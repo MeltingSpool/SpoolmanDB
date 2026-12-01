@@ -252,6 +252,7 @@
         {
           "name": "Transparent",
           "hex": "ffffff",
+          "translucent": true,
           "codes": [
             "winkle-petg-filament-175-mm-transparent-0300-kg"
           ]
@@ -285,7 +286,8 @@
         },
         {
           "name": "Prototype Transparent",
-          "hex": "F2ECE9"
+          "hex": "F2ECE9",
+          "translucent": true
         }
       ]
     },
@@ -643,6 +645,7 @@
         {
           "name": "Transparent",
           "hex": "ffffff",
+          "translucent": true,
           "codes": [
             "hd-winkle-pla-filament-175-mm-transparent-0300-kg"
           ]
@@ -1051,6 +1054,7 @@
         {
           "name": "Transparent",
           "hex": "ffffff",
+          "translucent": true,
           "codes": [
             "pla-850-winkle-filament-175-mm-1-kg-transparent"
           ]
@@ -2210,7 +2214,8 @@
         },
         {
           "name": "Prototype Transparent",
-          "hex": "F2ECE9"
+          "hex": "F2ECE9",
+          "translucent": true
         },
         {
           "name": "Royal Blue",
@@ -2222,7 +2227,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "F2ECE9"
+          "hex": "F2ECE9",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

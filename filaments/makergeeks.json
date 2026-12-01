@@ -91,15 +91,18 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "001ca8"
+          "hex": "001ca8",
+          "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "167e01"
+          "hex": "167e01",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "952828"
+          "hex": "952828",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"
@@ -157,7 +160,8 @@
       "colors": [
         {
           "name": "HD Clear Glass (transparent)",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         },
         {
           "name": "HD Red Glass",

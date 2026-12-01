@@ -1339,6 +1339,7 @@
         {
           "name": "Transparent",
           "hex": "ffffff",
+          "translucent": true,
           "codes": [
             "PETGX-0000-175-750-3D4M"
           ]

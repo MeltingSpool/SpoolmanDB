@@ -1344,7 +1344,8 @@
         },
         {
           "name": "Hyper Natural Transparent",
-          "hex": "DFDFD3"
+          "hex": "DFDFD3",
+          "translucent": true
         },
         {
           "name": "Hyper Natural White",

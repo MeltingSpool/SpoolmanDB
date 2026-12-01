@@ -793,7 +793,7 @@
       ],
       "extruder_temp_range": [
         200,
-        220
+        230
       ],
       "bed_temp_range": [
         25,

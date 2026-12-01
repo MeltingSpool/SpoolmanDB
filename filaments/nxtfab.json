@@ -45,15 +45,18 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Transparent Purple",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "White",

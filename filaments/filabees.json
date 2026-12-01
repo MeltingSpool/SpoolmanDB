@@ -117,7 +117,8 @@
       "colors": [
         {
           "name": "Transparent Yellow",
-          "hex": "fed874"
+          "hex": "fed874",
+          "translucent": true
         }
       ],
       "country_of_origin": "IL"

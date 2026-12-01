@@ -134,7 +134,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "Sand Gold",
@@ -508,7 +509,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "White",
@@ -852,7 +854,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "White",
@@ -1056,7 +1059,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "White",

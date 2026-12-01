@@ -33,7 +33,8 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "1854de"
+          "hex": "1854de",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

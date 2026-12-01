@@ -90,7 +90,8 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "04529f"
+          "hex": "04529f",
+          "translucent": true
         },
         {
           "name": "Yellow",

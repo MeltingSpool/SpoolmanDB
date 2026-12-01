@@ -120,7 +120,8 @@
         },
         {
           "name": "Sonderfarbe (Pink leicht Transparent)",
-          "hex": "fdd2fe"
+          "hex": "fdd2fe",
+          "translucent": true
         },
         {
           "name": "yellow",

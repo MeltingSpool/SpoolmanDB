@@ -171,7 +171,8 @@
         },
         {
           "name": "Transparent Glitter Red",
-          "hex": "e32400"
+          "hex": "e32400",
+          "translucent": true
         },
         {
           "name": "Violet",
@@ -302,11 +303,13 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "002e7a"
+          "hex": "002e7a",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "b3002d"
+          "hex": "b3002d",
+          "translucent": true
         },
         {
           "name": "Violet Transparant",

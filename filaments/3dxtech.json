@@ -2479,7 +2479,8 @@
         },
         {
           "name": "Master Reels Natural Transparent",
-          "hex": "EADAC2"
+          "hex": "EADAC2",
+          "translucent": true
         },
         {
           "name": "Master Reels Red",
@@ -2491,7 +2492,8 @@
         },
         {
           "name": "Natural-transparent",
-          "hex": "F2EFE9"
+          "hex": "F2EFE9",
+          "translucent": true
         },
         {
           "name": "Orange",
