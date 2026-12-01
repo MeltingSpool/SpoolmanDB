@@ -472,6 +472,10 @@
     "density": 1.203
   },
   {
+    "material": "TPU-68D",
+    "density": 1.21
+  },
+  {
     "material": "TPU-72D",
     "density": 1.25
   },

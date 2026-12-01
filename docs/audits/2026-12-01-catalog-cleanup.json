@@ -18083,6 +18083,24 @@
       "changes": [],
       "note": "change-03"
     },
+    "jayo_pla_pla+black_1100_175_p": {
+      "key": "jayo.json::JAYO::PLA+ {color_name}::PLA+ Black::PLA::1100::1.75::plastic::False",
+      "replaced_by": "jayo_pla+_black_1100_175_p",
+      "new_key": "jayo.json::JAYO::{color_name}::Black::PLA+::1100::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-04"
+    },
+    "jayo_pla_pla+white_1100_175_p": {
+      "key": "jayo.json::JAYO::PLA+ {color_name}::PLA+ White::PLA::1100::1.75::plastic::False",
+      "replaced_by": "jayo_pla+_white_1100_175_p",
+      "new_key": "jayo.json::JAYO::{color_name}::White::PLA+::1100::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-04"
+    },
     "kimya_tpu_tpc-91ablack_750_175_p": {
       "key": "kimya.json::Kimya::TPC-91A {color_name}::TPC-91A Black::TPU::750::1.75::plastic::False",
       "replaced_by": "kimya_tpc-91a_black_750_175_p",
@@ -18169,8 +18187,8 @@
     },
     "likesilk_asa+plus_asa+plusgreen_1000_175_p": {
       "key": "likesilk.json::Likesilk::ASA+PLUS {color_name}::ASA+PLUS Green::ASA+PLUS::1000::1.75::plastic::False",
-      "replaced_by": "likesilk_asa+_asa+green_1000_175_p",
-      "new_key": "likesilk.json::Likesilk::ASA+ {color_name}::ASA+ Green::ASA+::1000::1.75::plastic::False",
+      "replaced_by": "likesilk_asa+_green_1000_175_p",
+      "new_key": "likesilk.json::Likesilk::{color_name}::Green::ASA+::1000::1.75::plastic::False",
       "changes": [
         "material"
       ],
@@ -18374,6 +18392,15 @@
       "new_key": "markforged.json::Markforged::FS {color_name}::FS White::PA::912::1.75::plastic::False",
       "changes": [],
       "note": "change-03"
+    },
+    "material4print_petg_petgpetgtiefschwarz_1000_175_p": {
+      "key": "material4print.json::Material4Print::PETG {color_name}::PETG PETG Tiefschwarz::PETG::1000::1.75::plastic::False",
+      "replaced_by": "material4print_petg_tiefschwarz_1000_175_p",
+      "new_key": "material4print.json::Material4Print::{color_name}::Tiefschwarz::PETG::1000::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "change-02"
     },
     "matter3d_petg+plus_hfblack_1000_175_p": {
       "key": "matter3d.json::Matter3D::Hf {color_name}::Hf Black::PETG+PLUS::1000::1.75::plastic::False",
@@ -24717,6 +24744,16 @@
       "key": "smartmaterials3d.json::Smart Materials 3D::TPU CF {color_name}::TPU CF INNOVATEFIL® CF Natural (Black)::TPU::1000::1.75::plastic::False",
       "replaced_by": "smartmaterials3d_tpu-cf_innovatefilblack_1000_175_p",
       "new_key": "smartmaterials3d.json::Smart Materials 3D::INNOVATEFIL® {color_name}::INNOVATEFIL® Black::TPU-CF::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-05"
+    },
+    "smartmaterials_tpu_95aflex93atrueback_1000_175_p": {
+      "key": "smartmaterials.json::SmartMaterials::95A {color_name}::95A FLEX 93A True Back::TPU::1000::1.75::plastic::False",
+      "replaced_by": "smartmaterials_tpu-93a_trueblack_1000_175_p",
+      "new_key": "smartmaterials.json::SmartMaterials::{color_name}::True Black::TPU-93A::1000::1.75::plastic::False",
       "changes": [
         "color",
         "material"
@@ -47459,6 +47496,10 @@
       "generic.json::Generic::Hf {color_name}::Hf Christmas Green::PLA::1000::1.75::plastic::False",
       "generic.json::Generic::HF {color_name}::HF Christmas Green::PLA::1000::1.75::plastic::False"
     ],
+    "likesilk_pla_colorchangeuvluminousgreen_1000_175_p": [
+      "likesilk.json::Likesilk::Color Change Uv {color_name}::Color Change Uv LUMINOUS GREEN::PLA::1000::1.75::plastic::False",
+      "likesilk.json::Likesilk::Color Change UV {color_name}::Color Change UV LUMINOUS GREEN::PLA::1000::1.75::plastic::False"
+    ],
     "n-fillar_pet_rpetamber_1000_175_c": [
       "n-fillar.json::N-Fillar::rPET {color_name}::rPET Amber::PET::1000::1.75::cardboard::False",
       "nfillar.json::N-Fillar::rPET {color_name}::rPET Amber::PET::1000::1.75::cardboard::False"
@@ -48883,21 +48924,24 @@
       "bed_temp_range",
       "extruder_temp",
       "extruder_temp_range",
-      "spool_weight"
+      "spool_weight",
+      "translucent"
     ],
     "eryone_petg_transparent_1000_175_c": [
       "bed_temp",
       "bed_temp_range",
       "extruder_temp",
       "extruder_temp_range",
-      "spool_weight"
+      "spool_weight",
+      "translucent"
     ],
     "eryone_petg_transred_1000_175_c": [
       "bed_temp",
       "bed_temp_range",
       "extruder_temp",
       "extruder_temp_range",
-      "spool_weight"
+      "spool_weight",
+      "translucent"
     ],
     "eryone_petg_white_1000_175_c": [
       "bed_temp",
@@ -48923,6 +48967,12 @@
     "eryone_pla_silkgold_1000_175_c": [
       "bed_temp_range",
       "extruder_temp_range"
+    ],
+    "eryone_pla_transparent_1000_175_c": [
+      "translucent"
+    ],
+    "eryone_pla_transparent_3000_175_c": [
+      "translucent"
     ],
     "eryone_tpu_black_500_175_c": [
       "density",
@@ -49674,6 +49724,9 @@
       "color_hex",
       "extruder_temp",
       "spool_weight"
+    ],
+    "likesilk_pla_colorchangeuvluminousgreen_1000_175_p": [
+      "name"
     ],
     "matterhackers_abs_blackseries_1000_175_p": [
       "country_of_origin",

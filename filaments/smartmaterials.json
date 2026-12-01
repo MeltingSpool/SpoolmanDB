@@ -3,7 +3,7 @@
   "filaments": [
     {
       "name": "{color_name}",
-      "material": "TPU-95A",
+      "material": "TPU-93A",
       "density": 1.21,
       "weights": [
         {
@@ -24,7 +24,7 @@
       ],
       "colors": [
         {
-          "name": "FLEX 93A True Back",
+          "name": "True Black",
           "hex": "000000"
         }
       ],

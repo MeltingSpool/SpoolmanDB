@@ -50,9 +50,9 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 491 |
-| Material definitions | 193 |
+| Material definitions | 194 |
 | Source filament objects | 11,011 |
-| Color entries | 34,936 |
+| Color entries | 34,933 |
 | Compiled filament variants | 51,388 |
 | Source filaments with country of origin | 8,343 |
 | Source filaments with TDS/product links | 5,237 |
@@ -73,7 +73,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type: refill` (legacy) | 235 |
 | `spool_type: unknow` (legacy) | 16 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 337 |
+| `spool_type` omitted | 339 |
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 275 |
 <!-- readme-snapshot:end -->
 

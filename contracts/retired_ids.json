@@ -49638,6 +49638,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dsolutech.json::3D Solutech::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False"
     },
+    "3dsolutech_tpu_95anaturalclear_1000_175_p": {
+      "replaced_by": "3dsolutech_tpu-95a_naturalclear_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "3dsolutech.json::3D Solutech::95A {color_name}::95A Natural Clear::TPU::1000::1.75::plastic::False"
+    },
     "3dsolutech_tpu_flexiblerealwhite_1000_175_p": {
       "replaced_by": "3dsolutech_tpu_realwhite_1000_175_p",
       "reason": "cleanup",
@@ -63974,6 +63981,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "ampertec.json::Ampertec::PLA {color_name}::PLA Yellow Gold::PLA::2000::1.75::plastic::False"
     },
+    "ampertec_tpu_95ablue_1000_175_p": {
+      "replaced_by": "ampertec_tpu-95a_blue_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "ampertec.json::Ampertec::95A {color_name}::95A Blue::TPU::1000::1.75::plastic::False"
+    },
     "ampertec_tpu_tpugrey_500_175_p": {
       "replaced_by": "ampertec_tpu_grey_500_175_p",
       "reason": "rename",
@@ -73445,6 +73459,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "basf.json::BASF::PLA {color_name}::PLA White 20070::PLA::750::1.75::plastic::False"
     },
+    "basf_tpu_95ablack_1000_175_p": {
+      "replaced_by": "basf_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "basf.json::BASF::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
     "basf_tpu_tpublack45d_750_175_p": {
       "replaced_by": "basf_tpu_black45d_750_175_p",
       "reason": "rename",
@@ -74236,6 +74257,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "bavariafilaments.json::Bavaria Filaments::PLA {color_name}::PLA Weiß::PLA::1000::1.75::cardboard::False"
     },
+    "bavariafilaments_tpu_95apearlthanegrey_1000_175_c": {
+      "replaced_by": "bavariafilaments_tpu-95a_pearlthanegrey_1000_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bavariafilaments.json::Bavaria Filaments::95A {color_name}::95A Pearlthane Grey::TPU::1000::1.75::cardboard::False"
+    },
     "bblife_pla_plasilkacidblue_1000_175_p": {
       "replaced_by": "bblife_pla_silkacidblue_1000_175_p",
       "reason": "rename",
@@ -74698,12 +74726,110 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "bestfilament.json::Bestfilament::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False"
     },
+    "bestfilament_tpu_95ablack_1000_175_p": {
+      "replaced_by": "bestfilament_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bestfilament.json::Bestfilament::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "bestfilament_tpu_95awhite_1000_175_p": {
+      "replaced_by": "bestfilament_tpu-95a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bestfilament.json::Bestfilament::95A {color_name}::95A White::TPU::1000::1.75::plastic::False"
+    },
     "bestfilament_tpu_flexibledarkgray_1000_175_p": {
       "replaced_by": "bestfilament_tpu_darkgray_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "bestfilament.json::Bestfilament::Flexible {color_name}::Flexible Dark Gray::TPU::1000::1.75::plastic::False"
+    },
+    "bigrep_abs_absblack_4500_285_n": {
+      "replaced_by": "bigrep_abs_black_4500_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::ABS {color_name}::ABS Black::ABS::4500::2.85::None::False"
+    },
+    "bigrep_abs_abswhite_4500_285_n": {
+      "replaced_by": "bigrep_abs_white_4500_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::ABS {color_name}::ABS White::ABS::4500::2.85::None::False"
+    },
+    "bigrep_abs_abswhite_8000_285_n": {
+      "replaced_by": "bigrep_abs_white_8000_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::ABS {color_name}::ABS White::ABS::8000::2.85::None::False"
+    },
+    "bigrep_bvoh_bvohnature_2500_285_n": {
+      "replaced_by": "bigrep_bvoh_nature_2500_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::BVOH {color_name}::BVOH Nature::BVOH::2500::2.85::None::False"
+    },
+    "bigrep_bvoh_bvohnature_4500_285_n": {
+      "replaced_by": "bigrep_bvoh_nature_4500_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::BVOH {color_name}::BVOH Nature::BVOH::4500::2.85::None::False"
+    },
+    "bigrep_pa12-cf_pa12cfblack_2000_285_n": {
+      "replaced_by": "bigrep_pa12-cf_black_2000_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::PA12 CF {color_name}::PA12 CF Black::PA12-CF::2000::2.85::None::False"
+    },
+    "bigrep_pa12-cf_pa12cfblack_5000_285_n": {
+      "replaced_by": "bigrep_pa12-cf_black_5000_285_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::PA12 CF {color_name}::PA12 CF Black::PA12-CF::5000::2.85::None::False"
+    },
+    "bigrep_tpu_tpu98ablack_4500_285_n": {
+      "replaced_by": "bigrep_tpu-98a_black_4500_285_n",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::TPU 98A {color_name}::TPU 98A Black::TPU::4500::2.85::None::False"
+    },
+    "bigrep_tpu_tpu98ablack_8000_285_n": {
+      "replaced_by": "bigrep_tpu-98a_black_8000_285_n",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::TPU 98A {color_name}::TPU 98A Black::TPU::8000::2.85::None::False"
+    },
+    "bigrep_tpu_tpu98aclear_4500_285_n": {
+      "replaced_by": "bigrep_tpu-98a_clear_4500_285_n",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::TPU 98A {color_name}::TPU 98A Clear::TPU::4500::2.85::None::False"
+    },
+    "bigrep_tpu_tpu98aclear_8000_285_n": {
+      "replaced_by": "bigrep_tpu-98a_clear_8000_285_n",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::TPU 98A {color_name}::TPU 98A Clear::TPU::8000::2.85::None::False"
+    },
+    "bigrep_tpu_tpu98ared_8000_285_n": {
+      "replaced_by": "bigrep_tpu-98a_red_8000_285_n",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "bigrep.json::BigRep::TPU 98A {color_name}::TPU 98A Red::TPU::8000::2.85::None::False"
     },
     "bing3d_pc_pcblack_1000_175_p": {
       "replaced_by": "bing3d_pc_black_1000_175_p",
@@ -88054,6 +88180,20 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "dremc.json::DREMC::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False"
     },
+    "dremc_tpu_95ablack_1000_175_p": {
+      "replaced_by": "dremc_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "dremc.json::DREMC::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "dremc_tpu_95awhite_1000_175_p": {
+      "replaced_by": "dremc_tpu-95a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "dremc.json::DREMC::95A {color_name}::95A White::TPU::1000::1.75::plastic::False"
+    },
     "dremel_nylon_nylonblack_750_175_p": {
       "replaced_by": "dremel_pa_black_750_175_p",
       "reason": "cleanup",
@@ -91225,6 +91365,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "enotepad.json::Enotepad::PLA {color_name}::PLA Twinkling Black::PLA::1000::1.75::plastic::False"
     },
+    "enotepad_tpu_95anatural_1000_175_p": {
+      "replaced_by": "enotepad_tpu-95a_natural_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "enotepad.json::Enotepad::95A {color_name}::95A Natural::TPU::1000::1.75::plastic::False"
+    },
     "enotepad_tpu_tpublack_1000_175_p": {
       "replaced_by": "enotepad_tpu_black_1000_175_p",
       "reason": "rename",
@@ -92876,6 +93023,27 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "eono.json::eono::PVB {color_name}::PVB Grey::PVB::1000::1.75::plastic::False"
+    },
+    "eono_tpu_85ablack_1000_175_p": {
+      "replaced_by": "eono_tpu-85a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "eono.json::eono::85A {color_name}::85A Black::TPU::1000::1.75::plastic::False"
+    },
+    "eono_tpu_95ablack_1000_175_p": {
+      "replaced_by": "eono_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "eono.json::eono::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "eono_tpu_95awhite_1000_175_p": {
+      "replaced_by": "eono_tpu-95a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "eono.json::eono::95A {color_name}::95A White::TPU::1000::1.75::plastic::False"
     },
     "eono_tpu_tpublackconductive_1000_175_p": {
       "replaced_by": "eono_tpu_blackconductive_1000_175_p",
@@ -152237,6 +152405,41 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "hp3df.json::HP 3DF::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic::False"
     },
+    "hunanyasin_petg_purplepetg_1000_175_p": {
+      "replaced_by": "hunanyasin_petg_purple_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "hunanyasin.json::HuNan Yasin::{color_name} PETG::Purple PETG::PETG::1000::1.75::plastic::False"
+    },
+    "hunanyasin_petg_redpetg_1000_175_p": {
+      "replaced_by": "hunanyasin_petg_red_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "hunanyasin.json::HuNan Yasin::{color_name} PETG::Red PETG::PETG::1000::1.75::plastic::False"
+    },
+    "hunanyasin_petg_whitepetg_1000_175_p": {
+      "replaced_by": "hunanyasin_petg_white_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "hunanyasin.json::HuNan Yasin::{color_name} PETG::White PETG::PETG::1000::1.75::plastic::False"
+    },
+    "hunanyasin_petg_yellowpetg_1000_175_p": {
+      "replaced_by": "hunanyasin_petg_yellow_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "hunanyasin.json::HuNan Yasin::{color_name} PETG::Yellow PETG::PETG::1000::1.75::plastic::False"
+    },
+    "hunanyasin_tpu-95a_whitetpu-95a_1000_175_p": {
+      "replaced_by": "hunanyasin_tpu-95a_white_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "hunanyasin.json::HuNan Yasin::{color_name} TPU-95A::White TPU-95A::TPU-95A::1000::1.75::plastic::False"
+    },
     "hzst3d_petg_petgblack_1000_175_p": {
       "replaced_by": "hzst3d_petg_black_1000_175_p",
       "reason": "rename",
@@ -157907,6 +158110,20 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "jayo.json::JAYO::Matte PLA {color_name}::Matte PLA White::PLA::1000::1.75::plastic::False"
     },
+    "jayo_pla_pla+black_1100_175_p": {
+      "replaced_by": "jayo_pla+_black_1100_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "jayo.json::JAYO::PLA+ {color_name}::PLA+ Black::PLA::1100::1.75::plastic::False"
+    },
+    "jayo_pla_pla+white_1100_175_p": {
+      "replaced_by": "jayo_pla+_white_1100_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "jayo.json::JAYO::PLA+ {color_name}::PLA+ White::PLA::1100::1.75::plastic::False"
+    },
     "jayo_pla_plablack_1000_175_p": {
       "replaced_by": "jayo_pla_black_1000_175_p",
       "reason": "rename",
@@ -158572,6 +158789,69 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "justmaker.json::JUSTMAKER::PLA {color_name}::PLA yellow::PLA::1000::1.75::plastic::False"
     },
+    "justmaker_tpu_64darmygreen_1000_175_p": {
+      "replaced_by": "justmaker_tpu-64d_armygreen_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::64D {color_name}::64D Army Green::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_64dpantone2735c_1000_175_p": {
+      "replaced_by": "justmaker_tpu-64d_pantone2735c_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::64D {color_name}::64D Pantone 2735c::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_64drattanpurple2655c_1000_175_p": {
+      "replaced_by": "justmaker_tpu-64d_rattanpurple2655c_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::64D {color_name}::64D Rattan Purple 2655c::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_64dshypink_1000_175_p": {
+      "replaced_by": "justmaker_tpu-64d_shypink_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::64D {color_name}::64D Shy Pink::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_64dtransparentwhite_1000_175_p": {
+      "replaced_by": "justmaker_tpu-64d_transparentwhite_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::64D {color_name}::64D Transparent White::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_68dtransparentwhite_1000_175_p": {
+      "replaced_by": "justmaker_tpu-68d_transparentwhite_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::68D {color_name}::68D Transparent White::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_95ablack_1000_175_p": {
+      "replaced_by": "justmaker_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_95awhite_1000_175_p": {
+      "replaced_by": "justmaker_tpu-95a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::95A {color_name}::95A White::TPU::1000::1.75::plastic::False"
+    },
+    "justmaker_tpu_95ayellow_1000_175_p": {
+      "replaced_by": "justmaker_tpu-95a_yellow_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "justmaker.json::JUSTMAKER::95A {color_name}::95A Yellow::TPU::1000::1.75::plastic::False"
+    },
     "kaaber_pla_plablack_1000_175_p": {
       "replaced_by": "kaaber_pla_black_1000_175_p",
       "reason": "rename",
@@ -158676,6 +158956,13 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "kaisertech.json::Kaisertech::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False"
+    },
+    "kaisertech_tpu_95ablau_1000_175_p": {
+      "replaced_by": "kaisertech_tpu-95a_blau_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "kaisertech.json::Kaisertech::95A {color_name}::95A Blau::TPU::1000::1.75::plastic::False"
     },
     "kaisertech_tpu_tpulila_1000_175_p": {
       "replaced_by": "kaisertech_tpu_lila_1000_175_p",
@@ -159033,6 +159320,13 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "keleidi.json::KELEIDI::PLA Silk {color_name}::PLA Silk SPARKLING BLUE::PLA::1000::1.75::plastic::False"
+    },
+    "keleidi_tpu_95atransparent_1000_175_p": {
+      "replaced_by": "keleidi_tpu-95a_transparent_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "keleidi.json::KELEIDI::95A {color_name}::95A Transparent::TPU::1000::1.75::plastic::False"
     },
     "kexcelled_abs_kexcelledabsk5black_1000_175_p": {
       "replaced_by": "kexcelled_abs_k5black_1000_175_p",
@@ -161450,7 +161744,7 @@
       "retired_key": "likesilk.json::Likesilk::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False"
     },
     "likesilk_asa+plus_asa+plusgreen_1000_175_p": {
-      "replaced_by": "likesilk_asa+_asa+green_1000_175_p",
+      "replaced_by": "likesilk_asa+_green_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -161581,6 +161875,20 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "likesilk.json::Likesilk::PLA {color_name}::PLA Wood::PLA::1000::1.75::plastic::False"
+    },
+    "likesilk_tpu_95ablack_1000_175_p": {
+      "replaced_by": "likesilk_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "likesilk.json::Likesilk::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "likesilk_tpu_95aorange_1000_175_p": {
+      "replaced_by": "likesilk_tpu-95a_orange_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "likesilk.json::Likesilk::95A {color_name}::95A Orange::TPU::1000::1.75::plastic::False"
     },
     "livingdewise_abs-cf_abs-cfcarbonblack_1000_175_u": {
       "replaced_by": "livingdewise_abs-cf_carbonblack_1000_175_u",
@@ -161861,6 +162169,27 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "lotactree.json::Lotactree::PLA Silk {color_name}::PLA Silk RAINBOW (candy)::PLA::1000::1.75::plastic::False"
+    },
+    "lotactree_tpu_95ablack_1000_175_p": {
+      "replaced_by": "lotactree_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "lotactree.json::Lotactree::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "lotactree_tpu_95ablue_1000_175_p": {
+      "replaced_by": "lotactree_tpu-95a_blue_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "lotactree.json::Lotactree::95A {color_name}::95A Blue::TPU::1000::1.75::plastic::False"
+    },
+    "lotactree_tpu_95awhite_1000_175_p": {
+      "replaced_by": "lotactree_tpu-95a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "lotactree.json::Lotactree::95A {color_name}::95A White::TPU::1000::1.75::plastic::False"
     },
     "lovoon_pla_multicolormulticolorred/purple/gold_1000_175_p": {
       "replaced_by": "lovoon_pla_multicolorred/purple/gold_1000_175_p",
@@ -163100,6 +163429,216 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "marswork.json::MarsWork::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "material4print_asa_asatelegrau4_1000_175_p": {
+      "replaced_by": "material4print_asa_telegrau4_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::ASA {color_name}::ASA Telegrau 4::ASA::1000::1.75::plastic::False"
+    },
+    "material4print_petg_petgpetgtiefschwarz_1000_175_p": {
+      "replaced_by": "material4print_petg_tiefschwarz_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PETG {color_name}::PETG PETG Tiefschwarz::PETG::1000::1.75::plastic::False"
+    },
+    "material4print_petg_petgsignalred_1000_175_p": {
+      "replaced_by": "material4print_petg_signalred_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PETG {color_name}::PETG Signal red::PETG::1000::1.75::plastic::False"
+    },
+    "material4print_petg_petgsignalrot_1000_175_p": {
+      "replaced_by": "material4print_petg_signalrot_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PETG {color_name}::PETG Signalrot::PETG::1000::1.75::plastic::False"
+    },
+    "material4print_petg_petgsignalwei_1000_175_p": {
+      "replaced_by": "material4print_petg_signalwei_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PETG {color_name}::PETG Signalweiß::PETG::1000::1.75::plastic::False"
+    },
+    "material4print_petg_petgstaub-grau_1000_175_p": {
+      "replaced_by": "material4print_petg_staub-grau_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PETG {color_name}::PETG Staub-Grau::PETG::1000::1.75::plastic::False"
+    },
+    "material4print_petg_petgtransparent_1000_175_p": {
+      "replaced_by": "material4print_petg_transparent_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False"
+    },
+    "material4print_pla_plaanthracitesilver_750_175_p": {
+      "replaced_by": "material4print_pla_anthracitesilver_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Anthracite Silver::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plabrightgreen(leuchtgrn)_750_175_p": {
+      "replaced_by": "material4print_pla_brightgreen(leuchtgrn)_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Bright Green (Leuchtgrün)::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plabrightorange(leuchtorange)_750_175_p": {
+      "replaced_by": "material4print_pla_brightorange(leuchtorange)_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Bright Orange (Leuchtorange)::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plabrightred(leuchtrot)_750_175_p": {
+      "replaced_by": "material4print_pla_brightred(leuchtrot)_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Bright Red (Leuchtrot)::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_pladeepblack(tiefschwarz)_750_175_p": {
+      "replaced_by": "material4print_pla_deepblack(tiefschwarz)_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Deep Black (Tiefschwarz)::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_pladustygray_750_175_p": {
+      "replaced_by": "material4print_pla_dustygray_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Dusty gray::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plagipsycolor_750_175_p": {
+      "replaced_by": "material4print_pla_gipsycolor_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Gipsy Color::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plagrayaluminium_750_175_p": {
+      "replaced_by": "material4print_pla_grayaluminium_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Gray aluminium::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plairongray_750_175_p": {
+      "replaced_by": "material4print_pla_irongray_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Iron gray::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plaivory_750_175_p": {
+      "replaced_by": "material4print_pla_ivory_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Ivory::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_planatural/clear_750_175_p": {
+      "replaced_by": "material4print_pla_natural/clear_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Natural/Clear::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plaperlblue_750_175_p": {
+      "replaced_by": "material4print_pla_perlblue_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Perl Blue::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plaperlviolett_750_175_p": {
+      "replaced_by": "material4print_pla_perlviolett_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Perlviolett::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plapurered(reinrot)_750_175_p": {
+      "replaced_by": "material4print_pla_purered(reinrot)_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Pure Red (Reinrot)::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plared_750_175_p": {
+      "replaced_by": "material4print_pla_red_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Red::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plasignalblue_750_175_p": {
+      "replaced_by": "material4print_pla_signalblue_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Signal Blue::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plasignalwhite_750_175_p": {
+      "replaced_by": "material4print_pla_signalwhite_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Signal White::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_plaskyblue(himmelblau)_750_175_p": {
+      "replaced_by": "material4print_pla_skyblue(himmelblau)_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Sky Blue (Himmelblau)::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_platelemagenta_750_175_p": {
+      "replaced_by": "material4print_pla_telemagenta_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Telemagenta::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_platrafficyellow_750_175_p": {
+      "replaced_by": "material4print_pla_trafficyellow_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Traffic Yellow::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pla_playellowgreen_750_175_p": {
+      "replaced_by": "material4print_pla_yellowgreen_750_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PLA {color_name}::PLA Yellow green::PLA::750::1.75::plastic::False"
+    },
+    "material4print_pmma_pmmatransp._1000_175_p": {
+      "replaced_by": "material4print_pmma_transp._1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PMMA {color_name}::PMMA Transp.::PMMA::1000::1.75::plastic::False"
+    },
+    "material4print_pmma_pmmatransparent_1000_175_p": {
+      "replaced_by": "material4print_pmma_transparent_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "material4print.json::Material4Print::PMMA {color_name}::PMMA Transparent::PMMA::1000::1.75::plastic::False"
     },
     "matter3d_asa_asaproblack_1000_175_p": {
       "replaced_by": "matter3d_asa_problack_1000_175_p",
@@ -166734,6 +167273,20 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "nanocaddo.json::Nanocaddo::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False"
     },
+    "nanovia_abs-cf_abscfblack_500_175_p": {
+      "replaced_by": "nanovia_abs-cf_black_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nanovia.json::Nanovia::ABS CF {color_name}::ABS CF Black::ABS-CF::500::1.75::plastic::False"
+    },
+    "nanovia_abs-cf_abscfblack_500_285_p": {
+      "replaced_by": "nanovia_abs-cf_black_500_285_p",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nanovia.json::Nanovia::ABS CF {color_name}::ABS CF Black::ABS-CF::500::2.85::plastic::False"
+    },
     "nanovia_asa_asablack_2000_175_n": {
       "replaced_by": "nanovia_asa_black_2000_175_n",
       "reason": "rename",
@@ -167538,6 +168091,13 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "national3d.json::National3d::ABS Premium {color_name}::ABS Premium VERDE KAWASAKI::ABS::1000::1.75::plastic::False"
+    },
+    "national3d_tpu_95apreto_1000_175_p": {
+      "replaced_by": "national3d_tpu-95a_preto_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "national3d.json::National3d::95A {color_name}::95A PRETO::TPU::1000::1.75::plastic::False"
     },
     "nebula_abs_absartglowingglowingblue_1000_175_p": {
       "replaced_by": "nebula_abs_artglowingglowingblue_1000_175_p",
@@ -176751,6 +177311,27 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "nevsbye.json::NevsBye::PLA Silk {color_name}::PLA Silk Silver::PLA::1000::1.75::plastic::False"
     },
+    "nevsbye_tpu_95ablue_1000_175_p": {
+      "replaced_by": "nevsbye_tpu-95a_blue_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nevsbye.json::NevsBye::95A {color_name}::95A Blue::TPU::1000::1.75::plastic::False"
+    },
+    "nevsbye_tpu_95agrey_1000_175_p": {
+      "replaced_by": "nevsbye_tpu-95a_grey_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nevsbye.json::NevsBye::95A {color_name}::95A Grey::TPU::1000::1.75::plastic::False"
+    },
+    "nevsbye_tpu_95atransparentblue_1000_175_p": {
+      "replaced_by": "nevsbye_tpu-95a_transparentblue_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nevsbye.json::NevsBye::95A {color_name}::95A Transparent Blue::TPU::1000::1.75::plastic::False"
+    },
     "nexaforge_petg_petgblack_1000_175_p": {
       "replaced_by": "nexaforge_petg_black_1000_175_p",
       "reason": "rename",
@@ -177065,6 +177646,34 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "nobrand.json::No Brand::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "nobrand_tpu_95ablue_1000_175_p": {
+      "replaced_by": "nobrand_tpu-95a_blue_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nobrand.json::No Brand::95A {color_name}::95A Blue::TPU::1000::1.75::plastic::False"
+    },
+    "nobrand_tpu_95agreen_1000_175_p": {
+      "replaced_by": "nobrand_tpu-95a_green_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nobrand.json::No Brand::95A {color_name}::95A Green::TPU::1000::1.75::plastic::False"
+    },
+    "nobrand_tpu_95awhite_1000_175_p": {
+      "replaced_by": "nobrand_tpu-95a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nobrand.json::No Brand::95A {color_name}::95A White::TPU::1000::1.75::plastic::False"
+    },
+    "nobrand_tpu_95ayellow_1000_175_p": {
+      "replaced_by": "nobrand_tpu-95a_yellow_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "nobrand.json::No Brand::95A {color_name}::95A Yellow::TPU::1000::1.75::plastic::False"
     },
     "nobufil_abs_absxaluminumgray_1000_175_c": {
       "replaced_by": "nobufil_abs_xaluminumgray_1000_175_c",
@@ -177527,6 +178136,20 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "nobufil.json::Nobufil::PLA CF {color_name}::PLA CF x CF Black::PLA::1000::1.75::cardboard::False"
+    },
+    "noctuo_abs+esd_absesdblack_250_175_n": {
+      "replaced_by": "noctuo_abs+esd_black_250_175_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "noctuo.json::NOCTUO::ABS ESD {color_name}::ABS ESD Black::ABS+ESD::250::1.75::None::False"
+    },
+    "noctuo_abs+esd_absesdblack_750_175_n": {
+      "replaced_by": "noctuo_abs+esd_black_750_175_n",
+      "reason": "rename",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "noctuo.json::NOCTUO::ABS ESD {color_name}::ABS ESD Black::ABS+ESD::750::1.75::None::False"
     },
     "noctuo_abs_absmatblack_250_175_n": {
       "replaced_by": "noctuo_abs_matblack_250_175_n",
@@ -182833,6 +183456,20 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "pinrui.json::PINRUI::PLA Silk {color_name}::PLA Silk Olive Green::PLA::1000::1.75::plastic::False"
+    },
+    "pinrui_tpu_95acyan_1000_175_p": {
+      "replaced_by": "pinrui_tpu-95a_cyan_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "pinrui.json::PINRUI::95A {color_name}::95A Cyan::TPU::1000::1.75::plastic::False"
+    },
+    "pinrui_tpu_95atransparent_1000_175_p": {
+      "replaced_by": "pinrui_tpu-95a_transparent_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "pinrui.json::PINRUI::95A {color_name}::95A Transparent::TPU::1000::1.75::plastic::False"
     },
     "pinrui_tpu_flexibletransparentred_1000_175_p": {
       "replaced_by": "pinrui_tpu_transparentred_1000_175_p",
@@ -188293,6 +188930,111 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "priline3d.json::PRILINE 3D::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_95ablack_1000_175_p": {
+      "replaced_by": "priline3d_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_95apurple_1000_175_p": {
+      "replaced_by": "priline3d_tpu-95a_purple_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::95A {color_name}::95A Purple::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_95atranslucentblue_1000_175_p": {
+      "replaced_by": "priline3d_tpu-95a_translucentblue_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::95A {color_name}::95A Translucent Blue::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98ablack_1000_175_p": {
+      "replaced_by": "priline3d_tpu-98a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Black::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98ablack_100_175_p": {
+      "replaced_by": "priline3d_tpu-98a_black_100_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Black::TPU::100::1.75::plastic::False"
+    },
+    "priline3d_tpu_98acyan_1000_175_p": {
+      "replaced_by": "priline3d_tpu-98a_cyan_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Cyan::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98acyan_100_175_p": {
+      "replaced_by": "priline3d_tpu-98a_cyan_100_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Cyan::TPU::100::1.75::plastic::False"
+    },
+    "priline3d_tpu_98agrey_1000_175_p": {
+      "replaced_by": "priline3d_tpu-98a_grey_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Grey::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98agrey_100_175_p": {
+      "replaced_by": "priline3d_tpu-98a_grey_100_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Grey::TPU::100::1.75::plastic::False"
+    },
+    "priline3d_tpu_98anavy_1000_175_p": {
+      "replaced_by": "priline3d_tpu-98a_navy_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Navy::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98anavy_100_175_p": {
+      "replaced_by": "priline3d_tpu-98a_navy_100_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Navy::TPU::100::1.75::plastic::False"
+    },
+    "priline3d_tpu_98aorange_1000_175_p": {
+      "replaced_by": "priline3d_tpu-98a_orange_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Orange::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98aorange_100_175_p": {
+      "replaced_by": "priline3d_tpu-98a_orange_100_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A Orange::TPU::100::1.75::plastic::False"
+    },
+    "priline3d_tpu_98awhite_1000_175_p": {
+      "replaced_by": "priline3d_tpu-98a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A White::TPU::1000::1.75::plastic::False"
+    },
+    "priline3d_tpu_98awhite_100_175_p": {
+      "replaced_by": "priline3d_tpu-98a_white_100_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "priline3d.json::PRILINE 3D::98A {color_name}::98A White::TPU::100::1.75::plastic::False"
     },
     "priline3d_tpu_tpublack_1000_175_p": {
       "replaced_by": "priline3d_tpu_black_1000_175_p",
@@ -194348,6 +195090,13 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "printomax.json::Printomax::PLA+ {color_name}::PLA+ yellow::PLA+::1000::1.75::plastic::False"
+    },
+    "printomax_tpu_95ablack_1000_175_p": {
+      "replaced_by": "printomax_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "printomax.json::Printomax::95A {color_name}::95A BLACK::TPU::1000::1.75::plastic::False"
     },
     "printonion_abs-cf_cfcarbonfiberblack_1000_175_p": {
       "replaced_by": "printonion_abs-cf_carbonfiberblack_1000_175_p",
@@ -206473,6 +207222,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "purefil.json::PureFil::PLA {color_name}::PLA Transparent::PLA::1000::1.75::plastic::False"
     },
+    "purefil_tpu_95ajetblack_1000_175_p": {
+      "replaced_by": "purefil_tpu-95a_jetblack_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "purefil.json::PureFil::95A {color_name}::95A Jet Black::TPU::1000::1.75::plastic::False"
+    },
     "pushplastic_abs_absarmygreen_1000_175_p": {
       "replaced_by": "pushplastic_abs_armygreen_1000_175_p",
       "reason": "rename",
@@ -215209,6 +215965,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "safilament.json::SA Filament::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False"
     },
+    "safilament_tpu_98ablack_1000_175_p": {
+      "replaced_by": "safilament_tpu-98a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "safilament.json::SA Filament::98A {color_name}::98A Black::TPU::1000::1.75::plastic::False"
+    },
     "sainsmart_abs_absblack_1000_175_p": {
       "replaced_by": "sainsmart_abs_black_1000_175_p",
       "reason": "rename",
@@ -222531,6 +223294,55 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf Black::PPA-CF::1000::1.75::plastic::False"
     },
+    "sirayatech_tpu_64dblack_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-64d_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::64D {color_name}::64D Black::TPU::1000::1.75::plastic::False"
+    },
+    "sirayatech_tpu_64dwhite_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-64d_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::64D {color_name}::64D White::TPU::1000::1.75::plastic::False"
+    },
+    "sirayatech_tpu_85ablack_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-85a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::85A {color_name}::85A Black::TPU::1000::1.75::plastic::False"
+    },
+    "sirayatech_tpu_85aclear_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-85a_clear_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::85A {color_name}::85A Clear::TPU::1000::1.75::plastic::False"
+    },
+    "sirayatech_tpu_85agreen_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-85a_green_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::85A {color_name}::85A Green::TPU::1000::1.75::plastic::False"
+    },
+    "sirayatech_tpu_85awhite_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-85a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::85A {color_name}::85A White::TPU::1000::1.75::plastic::False"
+    },
+    "sirayatech_tpu_95ablack_1000_175_p": {
+      "replaced_by": "sirayatech_tpu-95a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "sirayatech.json::Siraya Tech::95A {color_name}::95A Black::TPU::1000::1.75::plastic::False"
+    },
     "skywire_petg_petgblack_1000_175_p": {
       "replaced_by": "skywire_petg_black_1000_175_p",
       "reason": "cleanup",
@@ -224784,6 +225596,20 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "smartmaterials.json::SmartMaterials::PLA {color_name}::PLA Wisteria (Violet)::PLA::1000::1.75::plastic::False"
+    },
+    "smartmaterials_tpu_95aflex93atrueback_1000_175_p": {
+      "replaced_by": "smartmaterials_tpu-93a_trueblack_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "smartmaterials.json::SmartMaterials::95A {color_name}::95A FLEX 93A True Back::TPU::1000::1.75::plastic::False"
+    },
+    "smartmaterials_tpu_98atrueblack_1000_175_p": {
+      "replaced_by": "smartmaterials_tpu-98a_trueblack_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "smartmaterials.json::SmartMaterials::98A {color_name}::98A True Black::TPU::1000::1.75::plastic::False"
     },
     "smartprint_abs_absblack_1000_175_p": {
       "replaced_by": "smartprint_abs_black_1000_175_p",
@@ -286469,6 +287295,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "tecor.json::TECOR::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic::False"
     },
+    "tecsonar_tpu_85ablack_1000_175_p": {
+      "replaced_by": "tecsonar_tpu-85a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "tecsonar.json::TECSONAR::85A {color_name}::85A Black::TPU::1000::1.75::plastic::False"
+    },
     "tectonic3d_abs_auraabsblack_1000_175_p": {
       "replaced_by": "tectonic3d_abs_aurablack_1000_175_p",
       "reason": "rename",
@@ -298698,6 +299531,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "yoyi.json::YOYI::PLA {color_name}::PLA Sky Blue::PLA::400::1.75::plastic::False"
     },
+    "yoyi_tpu_95ablack_800_175_p": {
+      "replaced_by": "yoyi_tpu-95a_black_800_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "yoyi.json::YOYI::95A {color_name}::95A Black::TPU::800::1.75::plastic::False"
+    },
     "yoyi_tpu_flexiblepink_1000_175_p": {
       "replaced_by": "yoyi_tpu_pink_1000_175_p",
       "reason": "cleanup",
@@ -298900,6 +299740,20 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "yuaneang.json::Yuaneang::PLA {color_name}::PLA YELLOW::PLA::1000::1.75::plastic::False"
+    },
+    "yuaneang_tpu_85ablack_1000_175_p": {
+      "replaced_by": "yuaneang_tpu-85a_black_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "yuaneang.json::Yuaneang::85A {color_name}::85A Black::TPU::1000::1.75::plastic::False"
+    },
+    "yuaneang_tpu_85awhite_1000_175_p": {
+      "replaced_by": "yuaneang_tpu-85a_white_1000_175_p",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "yuaneang.json::Yuaneang::85A {color_name}::85A White::TPU::1000::1.75::plastic::False"
     },
     "yumi_petg_petgblack_1000_175_p": {
       "replaced_by": "yumi_petg_black_1000_175_p",
