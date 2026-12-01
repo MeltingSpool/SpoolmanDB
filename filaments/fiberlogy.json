@@ -219,10 +219,6 @@
           ]
         },
         {
-          "name": "ESD",
-          "hex": "000000"
-        },
-        {
           "name": "Graphite",
           "hex": "53565A",
           "codes": [
@@ -305,10 +301,6 @@
           "eans": [
             "5902560993936"
           ]
-        },
-        {
-          "name": "R Anthracite",
-          "hex": "26272B"
         },
         {
           "name": "Red",
@@ -402,7 +394,7 @@
     {
       "name": "{color_name}",
       "material": "ABS+",
-      "density": 1.03,
+      "density": 1.05,
       "weights": [
         {
           "weight": 850,
@@ -569,7 +561,7 @@
     {
       "name": "R {color_name}",
       "material": "ABS",
-      "density": 1.04,
+      "density": 1.05,
       "weights": [
         {
           "weight": 750,
