@@ -255446,28 +255446,28 @@
       "retired_key": "sunlu.json::Sunlu::High Speed Matte PLA - {color_name}::High Speed Matte PLA - Chocolate::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_highspeedmattepla-cmykcyan_1000_175_p": {
-      "replaced_by": "sunlu_pla_highspeedmattecmykcyan_1000_175_p",
+      "replaced_by": "sunlu_pla_highspeedmattepri-cyan_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::High Speed Matte PLA - {color_name}::High Speed Matte PLA - CMYK Cyan::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_highspeedmattepla-cmykmagenta_1000_175_p": {
-      "replaced_by": "sunlu_pla_highspeedmattecmykmagenta_1000_175_p",
+      "replaced_by": "sunlu_pla_highspeedmattepri-magenta_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::High Speed Matte PLA - {color_name}::High Speed Matte PLA - CMYK Magenta::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_highspeedmattepla-cmykwhite_1000_175_p": {
-      "replaced_by": "sunlu_pla_highspeedmattecmykwhite_1000_175_p",
+      "replaced_by": "sunlu_pla_highspeedmattepri-white_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::High Speed Matte PLA - {color_name}::High Speed Matte PLA - CMYK White::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_highspeedmattepla-cmykyellow_1000_175_p": {
-      "replaced_by": "sunlu_pla_highspeedmattecmykyellow_1000_175_p",
+      "replaced_by": "sunlu_pla_highspeedmattepri-yellow_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -279057,84 +279057,84 @@
       "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA White::PLA::500::2.85::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_1000_175_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_1000_175_p",
+      "replaced_by": "sunlu_pla_cherrywood_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_1000_285_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_1000_285_p",
+      "replaced_by": "sunlu_pla_cherrywood_1000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::1000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_2000_175_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_2000_175_p",
+      "replaced_by": "sunlu_pla_cherrywood_2000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::2000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_2000_285_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_2000_285_p",
+      "replaced_by": "sunlu_pla_cherrywood_2000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::2000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_250_175_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_250_175_p",
+      "replaced_by": "sunlu_pla_cherrywood_250_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::250::1.75::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_250_285_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_250_285_p",
+      "replaced_by": "sunlu_pla_cherrywood_250_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::250::2.85::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_3000_175_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_3000_175_p",
+      "replaced_by": "sunlu_pla_cherrywood_3000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::3000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_3000_285_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_3000_285_p",
+      "replaced_by": "sunlu_pla_cherrywood_3000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::3000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_5000_175_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_5000_175_p",
+      "replaced_by": "sunlu_pla_cherrywood_5000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::5000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_5000_285_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_5000_285_p",
+      "replaced_by": "sunlu_pla_cherrywood_5000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::5000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_500_175_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_500_175_p",
+      "replaced_by": "sunlu_pla_cherrywood_500_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Cherry Wood::PLA::500::1.75::plastic::False"
     },
     "sunlu_pla_plawoodcherrywood_500_285_p": {
-      "replaced_by": "sunlu_pla_woodcherrywood_500_285_p",
+      "replaced_by": "sunlu_pla_cherrywood_500_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -279239,252 +279239,252 @@
       "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Wood Color::PLA::500::2.85::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_1000_175_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_1000_175_p",
+      "replaced_by": "sunlu_pla_maplewood_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_1000_285_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_1000_285_p",
+      "replaced_by": "sunlu_pla_maplewood_1000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::1000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_2000_175_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_2000_175_p",
+      "replaced_by": "sunlu_pla_maplewood_2000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::2000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_2000_285_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_2000_285_p",
+      "replaced_by": "sunlu_pla_maplewood_2000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::2000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_250_175_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_250_175_p",
+      "replaced_by": "sunlu_pla_maplewood_250_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::250::1.75::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_250_285_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_250_285_p",
+      "replaced_by": "sunlu_pla_maplewood_250_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::250::2.85::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_3000_175_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_3000_175_p",
+      "replaced_by": "sunlu_pla_maplewood_3000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::3000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_3000_285_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_3000_285_p",
+      "replaced_by": "sunlu_pla_maplewood_3000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::3000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_5000_175_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_5000_175_p",
+      "replaced_by": "sunlu_pla_maplewood_5000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::5000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_5000_285_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_5000_285_p",
+      "replaced_by": "sunlu_pla_maplewood_5000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::5000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_500_175_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_500_175_p",
+      "replaced_by": "sunlu_pla_maplewood_500_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::500::1.75::plastic::False"
     },
     "sunlu_pla_plawoodmaplewood_500_285_p": {
-      "replaced_by": "sunlu_pla_woodmaplewood_500_285_p",
+      "replaced_by": "sunlu_pla_maplewood_500_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Maple Wood::PLA::500::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_1000_175_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_1000_175_p",
+      "replaced_by": "sunlu_pla_walnutwood_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_1000_285_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_1000_285_p",
+      "replaced_by": "sunlu_pla_walnutwood_1000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::1000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_2000_175_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_2000_175_p",
+      "replaced_by": "sunlu_pla_walnutwood_2000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::2000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_2000_285_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_2000_285_p",
+      "replaced_by": "sunlu_pla_walnutwood_2000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::2000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_250_175_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_250_175_p",
+      "replaced_by": "sunlu_pla_walnutwood_250_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::250::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_250_285_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_250_285_p",
+      "replaced_by": "sunlu_pla_walnutwood_250_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::250::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_3000_175_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_3000_175_p",
+      "replaced_by": "sunlu_pla_walnutwood_3000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::3000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_3000_285_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_3000_285_p",
+      "replaced_by": "sunlu_pla_walnutwood_3000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::3000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_5000_175_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_5000_175_p",
+      "replaced_by": "sunlu_pla_walnutwood_5000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::5000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_5000_285_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_5000_285_p",
+      "replaced_by": "sunlu_pla_walnutwood_5000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::5000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_500_175_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_500_175_p",
+      "replaced_by": "sunlu_pla_walnutwood_500_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::500::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwalnut_500_285_p": {
-      "replaced_by": "sunlu_pla_woodwalnut_500_285_p",
+      "replaced_by": "sunlu_pla_walnutwood_500_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Walnut::PLA::500::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwood_1000_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_1000_175_p",
+      "replaced_by": "sunlu_pla_wood_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwood_1000_285_p": {
-      "replaced_by": "sunlu_pla_woodwood_1000_285_p",
+      "replaced_by": "sunlu_pla_wood_1000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::1000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwood_2000_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_2000_175_p",
+      "replaced_by": "sunlu_pla_wood_2000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::2000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwood_2000_285_p": {
-      "replaced_by": "sunlu_pla_woodwood_2000_285_p",
+      "replaced_by": "sunlu_pla_wood_2000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::2000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwood_250_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_250_175_p",
+      "replaced_by": "sunlu_pla_wood_250_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::250::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwood_250_285_p": {
-      "replaced_by": "sunlu_pla_woodwood_250_285_p",
+      "replaced_by": "sunlu_pla_wood_250_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::250::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwood_3000_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_3000_175_p",
+      "replaced_by": "sunlu_pla_wood_3000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::3000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwood_3000_285_p": {
-      "replaced_by": "sunlu_pla_woodwood_3000_285_p",
+      "replaced_by": "sunlu_pla_wood_3000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::3000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwood_5000_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_5000_175_p",
+      "replaced_by": "sunlu_pla_wood_5000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::5000::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwood_5000_285_p": {
-      "replaced_by": "sunlu_pla_woodwood_5000_285_p",
+      "replaced_by": "sunlu_pla_wood_5000_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::5000::2.85::plastic::False"
     },
     "sunlu_pla_plawoodwood_500_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_500_175_p",
+      "replaced_by": "sunlu_pla_wood_500_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "sunlu.json::Sunlu::PLA Wood {color_name}::PLA Wood Wood::PLA::500::1.75::plastic::False"
     },
     "sunlu_pla_plawoodwood_500_285_p": {
-      "replaced_by": "sunlu_pla_woodwood_500_285_p",
+      "replaced_by": "sunlu_pla_wood_500_285_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -286113,7 +286113,7 @@
       "retired_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::WOOD::1000.0::1.75::plastic::False"
     },
     "sunlu_wood_woodwood_1000_175_p": {
-      "replaced_by": "sunlu_pla_woodwood_1000_175_p",
+      "replaced_by": "sunlu_pla_wood_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -314391,6 +314391,370 @@
       "ref": "docs/audits/2026-12-01-doubled-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "protopasta.json::Protopasta::{color_name} Translucent::Silver Smoke Translucent Translucent::PLA::500::2.85::cardboard::False"
+    },
+    "sunlu_pla_highspeedmattecmykcyan_1000_175_p": {
+      "replaced_by": "sunlu_pla_highspeedmattepri-cyan_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Cyan::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_highspeedmattecmykmagenta_1000_175_p": {
+      "replaced_by": "sunlu_pla_highspeedmattepri-magenta_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Magenta::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_highspeedmattecmykwhite_1000_175_p": {
+      "replaced_by": "sunlu_pla_highspeedmattepri-white_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK White::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_highspeedmattecmykyellow_1000_175_p": {
+      "replaced_by": "sunlu_pla_highspeedmattepri-yellow_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_1000_175_p": {
+      "replaced_by": "sunlu_pla_cherrywood_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_1000_285_p": {
+      "replaced_by": "sunlu_pla_cherrywood_1000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::1000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_2000_175_p": {
+      "replaced_by": "sunlu_pla_cherrywood_2000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::2000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_2000_285_p": {
+      "replaced_by": "sunlu_pla_cherrywood_2000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::2000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_250_175_p": {
+      "replaced_by": "sunlu_pla_cherrywood_250_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::250::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_250_285_p": {
+      "replaced_by": "sunlu_pla_cherrywood_250_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::250::2.85::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_3000_175_p": {
+      "replaced_by": "sunlu_pla_cherrywood_3000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::3000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_3000_285_p": {
+      "replaced_by": "sunlu_pla_cherrywood_3000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::3000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_5000_175_p": {
+      "replaced_by": "sunlu_pla_cherrywood_5000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::5000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_5000_285_p": {
+      "replaced_by": "sunlu_pla_cherrywood_5000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::5000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_500_175_p": {
+      "replaced_by": "sunlu_pla_cherrywood_500_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::500::1.75::plastic::False"
+    },
+    "sunlu_pla_woodcherrywood_500_285_p": {
+      "replaced_by": "sunlu_pla_cherrywood_500_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::500::2.85::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_1000_175_p": {
+      "replaced_by": "sunlu_pla_maplewood_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_1000_285_p": {
+      "replaced_by": "sunlu_pla_maplewood_1000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::1000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_2000_175_p": {
+      "replaced_by": "sunlu_pla_maplewood_2000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::2000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_2000_285_p": {
+      "replaced_by": "sunlu_pla_maplewood_2000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::2000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_250_175_p": {
+      "replaced_by": "sunlu_pla_maplewood_250_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::250::1.75::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_250_285_p": {
+      "replaced_by": "sunlu_pla_maplewood_250_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::250::2.85::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_3000_175_p": {
+      "replaced_by": "sunlu_pla_maplewood_3000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::3000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_3000_285_p": {
+      "replaced_by": "sunlu_pla_maplewood_3000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::3000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_5000_175_p": {
+      "replaced_by": "sunlu_pla_maplewood_5000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::5000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_5000_285_p": {
+      "replaced_by": "sunlu_pla_maplewood_5000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::5000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_500_175_p": {
+      "replaced_by": "sunlu_pla_maplewood_500_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::500::1.75::plastic::False"
+    },
+    "sunlu_pla_woodmaplewood_500_285_p": {
+      "replaced_by": "sunlu_pla_maplewood_500_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::500::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_1000_175_p": {
+      "replaced_by": "sunlu_pla_walnutwood_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_1000_285_p": {
+      "replaced_by": "sunlu_pla_walnutwood_1000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::1000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_2000_175_p": {
+      "replaced_by": "sunlu_pla_walnutwood_2000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::2000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_2000_285_p": {
+      "replaced_by": "sunlu_pla_walnutwood_2000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::2000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_250_175_p": {
+      "replaced_by": "sunlu_pla_walnutwood_250_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::250::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_250_285_p": {
+      "replaced_by": "sunlu_pla_walnutwood_250_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::250::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_3000_175_p": {
+      "replaced_by": "sunlu_pla_walnutwood_3000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::3000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_3000_285_p": {
+      "replaced_by": "sunlu_pla_walnutwood_3000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::3000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_5000_175_p": {
+      "replaced_by": "sunlu_pla_walnutwood_5000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::5000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_5000_285_p": {
+      "replaced_by": "sunlu_pla_walnutwood_5000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::5000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_500_175_p": {
+      "replaced_by": "sunlu_pla_walnutwood_500_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::500::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwalnut_500_285_p": {
+      "replaced_by": "sunlu_pla_walnutwood_500_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::500::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwood_1000_175_p": {
+      "replaced_by": "sunlu_pla_wood_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::{color_name} Wood::Wood Wood::PLA::1000.0::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwood_1000_285_p": {
+      "replaced_by": "sunlu_pla_wood_1000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::1000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwood_2000_175_p": {
+      "replaced_by": "sunlu_pla_wood_2000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::2000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwood_2000_285_p": {
+      "replaced_by": "sunlu_pla_wood_2000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::2000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwood_250_175_p": {
+      "replaced_by": "sunlu_pla_wood_250_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::250::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwood_250_285_p": {
+      "replaced_by": "sunlu_pla_wood_250_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::250::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwood_3000_175_p": {
+      "replaced_by": "sunlu_pla_wood_3000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::3000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwood_3000_285_p": {
+      "replaced_by": "sunlu_pla_wood_3000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::3000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwood_5000_175_p": {
+      "replaced_by": "sunlu_pla_wood_5000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::5000::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwood_5000_285_p": {
+      "replaced_by": "sunlu_pla_wood_5000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::5000::2.85::plastic::False"
+    },
+    "sunlu_pla_woodwood_500_175_p": {
+      "replaced_by": "sunlu_pla_wood_500_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::500::1.75::plastic::False"
+    },
+    "sunlu_pla_woodwood_500_285_p": {
+      "replaced_by": "sunlu_pla_wood_500_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-sunlu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::500::2.85::plastic::False"
     }
   }
 }
