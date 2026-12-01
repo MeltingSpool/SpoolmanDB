@@ -1632,7 +1632,7 @@
         270
       ],
       "bed_temp_range": [
-        90,
+        80,
         100
       ]
     },
@@ -1662,7 +1662,7 @@
         270
       ],
       "bed_temp_range": [
-        90,
+        80,
         100
       ]
     },
@@ -1808,7 +1808,7 @@
         270
       ],
       "bed_temp_range": [
-        90,
+        80,
         100
       ],
       "country_of_origin": "CN"
@@ -1838,7 +1838,7 @@
         270
       ],
       "bed_temp_range": [
-        90,
+        80,
         100
       ],
       "country_of_origin": "CN"
@@ -1868,7 +1868,7 @@
         270
       ],
       "bed_temp_range": [
-        90,
+        80,
         100
       ],
       "country_of_origin": "CN"
@@ -1898,7 +1898,7 @@
         270
       ],
       "bed_temp_range": [
-        90,
+        80,
         100
       ],
       "country_of_origin": "CN"
