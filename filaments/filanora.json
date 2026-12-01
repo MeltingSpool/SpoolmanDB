@@ -256,8 +256,8 @@
       "bed_temp": 60
     },
     {
-      "name": "Filacorn PLA Plus {color_name}",
-      "material": "PLA",
+      "name": "Filacorn {color_name}",
+      "material": "PLA+",
       "density": 1.24,
       "weights": [
         {
@@ -294,8 +294,8 @@
       "bed_temp": 60
     },
     {
-      "name": "Filacorn PLA BIO Plus {color_name}",
-      "material": "PLA",
+      "name": "Filacorn BIO {color_name}",
+      "material": "PLA+",
       "density": 1.24,
       "weights": [
         {

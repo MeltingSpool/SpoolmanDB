@@ -4536,59 +4536,6 @@
     },
     {
       "name": "{color_name}",
-      "material": "TPU-85A",
-      "density": 1.12,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 164,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 230,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "85A TRANSPARENT",
-          "hex": "EBEEEF",
-          "translucent": true
-        },
-        {
-          "name": "85A WHITE",
-          "hex": "EDF6F2"
-        },
-        {
-          "name": "85A NEON YELLOW",
-          "hex": "D1DD5E"
-        },
-        {
-          "name": "85A NEON ORANGE",
-          "hex": "EAA150"
-        },
-        {
-          "name": "85A RED",
-          "hex": "BC3635"
-        },
-        {
-          "name": "85A NEON GREEN",
-          "hex": "7CBA56"
-        },
-        {
-          "name": "85A BLUE",
-          "hex": "4059A6"
-        },
-        {
-          "name": "85A BLACK",
-          "hex": "101313"
-        }
-      ],
-      "country_of_origin": "SI"
-    },
-    {
-      "name": "{color_name}",
       "material": "TPU-98A",
       "density": 1.16,
       "weights": [
@@ -4605,36 +4552,36 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "98A TRANSPARENT",
+          "name": "Transparent",
           "hex": "EBEEEF",
           "translucent": true
         },
         {
-          "name": "98A WHITE",
+          "name": "White",
           "hex": "EDF6F2"
         },
         {
-          "name": "98A NEON YELLOW",
+          "name": "Neon Yellow",
           "hex": "D1DD5E"
         },
         {
-          "name": "98A NEON ORANGE",
+          "name": "Neon Orange",
           "hex": "EAA150"
         },
         {
-          "name": "98A RED",
+          "name": "Red",
           "hex": "BC3635"
         },
         {
-          "name": "98A NEON GREEN",
+          "name": "Neon Green",
           "hex": "7CBA56"
         },
         {
-          "name": "98A BLUE",
+          "name": "Blue",
           "hex": "4059A6"
         },
         {
-          "name": "98A BLACK",
+          "name": "Black",
           "hex": "101313"
         }
       ],

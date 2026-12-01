@@ -429,9 +429,9 @@
       ]
     },
     {
-      "name": "PEBA 90A {color_name}",
-      "material": "TPU-90A",
-      "density": 1.185,
+      "name": "{color_name}",
+      "material": "PEBA-90A",
+      "density": 1.01,
       "weights": [
         {
           "weight": 1000,
