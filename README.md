@@ -50,15 +50,15 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 491 |
-| Material definitions | 197 |
+| Material definitions | 191 |
 | Source filament objects | 11,016 |
 | Color entries | 34,945 |
 | Compiled filament variants | 51,401 |
 | Source filaments with country of origin | 8,348 |
 | Source filaments with TDS/product links | 5,240 |
 | Source filaments with SDS links | 1,754 |
-| Manufacturer product code/ID entries | 12,705 |
-| EAN/GTIN entries | 2,660 |
+| Manufacturer product code/ID entries | 12,742 |
+| EAN/GTIN entries | 2,702 |
 | ASEAN manufacturer coverage | 24 brands / 148 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.

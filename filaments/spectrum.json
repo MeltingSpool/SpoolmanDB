@@ -3265,79 +3265,193 @@
         },
         {
           "name": "Arctic White",
-          "hex": "E1EBED"
+          "hex": "E1EBED",
+          "codes": [
+            "80057"
+          ],
+          "eans": [
+            "5903175657619"
+          ]
         },
         {
           "name": "Beige",
-          "hex": "EAC993"
+          "hex": "EAC993",
+          "codes": [
+            "80599"
+          ],
+          "eans": [
+            "5903175653895"
+          ]
         },
         {
           "name": "Bloody Red",
-          "hex": "B8040D"
+          "hex": "B8040D",
+          "codes": [
+            "80059"
+          ],
+          "eans": [
+            "5903175657596"
+          ]
         },
         {
           "name": "Dark Grey",
-          "hex": "97A29E"
+          "hex": "97A29E",
+          "codes": [
+            "80310"
+          ],
+          "eans": [
+            "5903175652102"
+          ]
         },
         {
           "name": "Deep Black",
-          "hex": "232426"
+          "hex": "232426",
+          "codes": [
+            "80056"
+          ],
+          "eans": [
+            "5903175657602"
+          ]
         },
         {
           "name": "Glassy",
-          "hex": "C8D1D6"
+          "hex": "C8D1D6",
+          "codes": [
+            "80054"
+          ],
+          "eans": [
+            "5903175657695"
+          ]
         },
         {
           "name": "Iceland Blue",
-          "hex": "BFDFEA"
+          "hex": "BFDFEA",
+          "codes": [
+            "80733"
+          ],
+          "eans": [
+            "5903175655219"
+          ]
         },
         {
           "name": "Light Grey",
-          "hex": "CED0CB"
+          "hex": "CED0CB",
+          "codes": [
+            "80600"
+          ],
+          "eans": [
+            "5903175653901"
+          ]
         },
         {
           "name": "Lime Green",
-          "hex": "B3F205"
+          "hex": "B3F205",
+          "codes": [
+            "80131"
+          ],
+          "eans": [
+            "5903175657565"
+          ]
         },
         {
           "name": "Lion Orange",
-          "hex": "FFA010"
+          "hex": "FFA010",
+          "codes": [
+            "80058"
+          ],
+          "eans": [
+            "5903175657626"
+          ]
         },
         {
           "name": "Navy Blue",
-          "hex": "063682"
+          "hex": "063682",
+          "codes": [
+            "80309"
+          ],
+          "eans": [
+            "5903175652119"
+          ]
         },
         {
           "name": "Olive Green",
-          "hex": "4C543F"
+          "hex": "4C543F",
+          "codes": [
+            "80603"
+          ],
+          "eans": [
+            "5903175653932"
+          ]
         },
         {
           "name": "Pacific Blue",
-          "hex": "0085CE"
+          "hex": "0085CE",
+          "codes": [
+            "80061"
+          ],
+          "eans": [
+            "5903175657589"
+          ]
         },
         {
           "name": "Pearl Gold",
-          "hex": "775B36"
+          "hex": "775B36",
+          "codes": [
+            "80602"
+          ],
+          "eans": [
+            "5903175653925"
+          ]
         },
         {
           "name": "Pink",
-          "hex": "D10576"
+          "hex": "D10576",
+          "codes": [
+            "80539"
+          ],
+          "eans": [
+            "5903175653031"
+          ]
         },
         {
           "name": "Signal Yellow",
-          "hex": "FAB704"
+          "hex": "FAB704",
+          "codes": [
+            "80604"
+          ],
+          "eans": [
+            "5903175653949"
+          ]
         },
         {
           "name": "Silver Star",
-          "hex": "B8B6B7"
+          "hex": "B8B6B7",
+          "codes": [
+            "80062"
+          ],
+          "eans": [
+            "5903175657633"
+          ]
         },
         {
           "name": "Transparent Black",
-          "hex": "000002"
+          "hex": "000002",
+          "codes": [
+            "80473"
+          ],
+          "eans": [
+            "5903175657688"
+          ]
         },
         {
           "name": "Transparent Red",
-          "hex": "460104"
+          "hex": "460104",
+          "codes": [
+            "80050"
+          ],
+          "eans": [
+            "5903175657640"
+          ]
         }
       ],
       "country_of_origin": "PL",
