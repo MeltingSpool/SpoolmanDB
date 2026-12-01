@@ -72,10 +72,6 @@
     "density": 1.18
   },
   {
-    "material": "FPE",
-    "density": 2.16
-  },
-  {
     "material": "PVDF",
     "density": 1.78
   },
@@ -102,14 +98,6 @@
   {
     "material": "ABS-T",
     "density": 1.08
-  },
-  {
-    "material": "TPE-32D",
-    "density": 1.1
-  },
-  {
-    "material": "TPE-88A",
-    "density": 0.89
   },
   {
     "material": "PVB",
@@ -564,10 +552,6 @@
     "density": 1.2
   },
   {
-    "material": "PA-CF25",
-    "density": 1.23
-  },
-  {
     "material": "PA-CF30",
     "density": 1.14
   },
@@ -610,10 +594,6 @@
   {
     "material": "PAHT-CF",
     "density": 1.2
-  },
-  {
-    "material": "PAHT-GF",
-    "density": 1.27
   },
   {
     "material": "PCTG-CF",
@@ -758,10 +738,6 @@
   {
     "material": "TPU-60D",
     "density": 1.21
-  },
-  {
-    "material": "TPU-68D",
-    "density": 1.18
   },
   {
     "material": "TPU-70A",
