@@ -955,8 +955,7 @@
         },
         {
           "weight": 2000,
-          "spool_type": "plastic",
-          "spool_weight": 380
+          "spool_type": "plastic"
         }
       ],
       "diameters": [
@@ -1179,8 +1178,7 @@
         },
         {
           "weight": 2000,
-          "spool_type": "plastic",
-          "spool_weight": 380
+          "spool_type": "plastic"
         }
       ],
       "diameters": [
@@ -1530,8 +1528,7 @@
       "weights": [
         {
           "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 175
+          "spool_type": "plastic"
         }
       ],
       "diameters": [
