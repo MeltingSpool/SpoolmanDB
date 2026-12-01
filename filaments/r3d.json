@@ -29,7 +29,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/ABS.pdf?v=1782727070"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/ABS.pdf?v=1782727070",
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        95,
+        110
+      ]
     },
     {
       "name": "High Speed {color_name}",
@@ -109,8 +117,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 250,
-      "bed_temp": 90,
       "colors": [
         {
           "name": "Ash Gray",
@@ -118,7 +124,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/ASA.pdf?v=1782984347"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/ASA.pdf?v=1782984347",
+      "extruder_temp_range": [
+        255,
+        285
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ]
     },
     {
       "name": "{color_name}",
@@ -152,7 +166,7 @@
     {
       "name": "{color_name}",
       "material": "PEBA",
-      "density": 1.04,
+      "density": 1.2,
       "weights": [
         {
           "weight": 1000.0,
@@ -169,7 +183,6 @@
         1.75
       ],
       "extruder_temp": 240,
-      "bed_temp": 80,
       "colors": [
         {
           "name": "Lemon green",
@@ -181,7 +194,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PEBA_90A.pdf?v=1782728213"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PEBA_90A.pdf?v=1782728213",
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        65
+      ]
     },
     {
       "name": "Fluorescent {color_name}",
@@ -261,7 +282,7 @@
     {
       "name": "Marble {color_name}",
       "material": "PETG",
-      "density": 1.27,
+      "density": 1.28,
       "weights": [
         {
           "weight": 1000.0,
@@ -303,7 +324,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Marble.pdf?v=1782974831"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Marble.pdf?v=1782974831",
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ]
     },
     {
       "name": "Matte {color_name}",
@@ -325,7 +354,6 @@
         1.75
       ],
       "extruder_temp": 240,
-      "bed_temp": 80,
       "finish": "matte",
       "colors": [
         {
@@ -442,7 +470,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Matte.pdf?v=1782963781"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Matte.pdf?v=1782963781",
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ]
     },
     {
       "name": "{color_name}",
@@ -727,7 +763,7 @@
     {
       "name": "Glow {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000.0,
@@ -744,7 +780,6 @@
         1.75
       ],
       "extruder_temp": 210,
-      "bed_temp": 50,
       "glow": true,
       "colors": [
         {
@@ -763,7 +798,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Glow.pdf?v=1782879587"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Glow.pdf?v=1782879587",
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "High Speed Marble {color_name}",
@@ -874,7 +917,7 @@
     {
       "name": "Marble {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000.0,
@@ -891,7 +934,6 @@
         1.75
       ],
       "extruder_temp": 210,
-      "bed_temp": 50,
       "pattern": "marble",
       "colors": [
         {
@@ -900,12 +942,20 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Marble_a24b7bcf-491d-4a42-95f2-8d652f94890f.pdf?v=1782894694"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Marble_a24b7bcf-491d-4a42-95f2-8d652f94890f.pdf?v=1782894694",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.33,
       "weights": [
         {
           "weight": 1000.0,
@@ -922,7 +972,6 @@
         1.75
       ],
       "extruder_temp": 210,
-      "bed_temp": 50,
       "finish": "matte",
       "colors": [
         {
@@ -1027,7 +1076,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Matte_Youth_fc0f5dc9-5d27-42f7-b89d-fe23518fd967.pdf?v=1782980982"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Matte_Youth_fc0f5dc9-5d27-42f7-b89d-fe23518fd967.pdf?v=1782980982",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Basic {color_name}",
@@ -1263,7 +1320,7 @@
     {
       "name": "Silk {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.29,
       "weights": [
         {
           "weight": 1000.0,
@@ -1279,8 +1336,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
       "colors": [
         {
           "name": "Cherry Blossoms",
@@ -1336,7 +1391,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Silk_9d525d80-ee39-4244-abb2-0d1a986990bf.pdf?v=1782987118"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Silk_9d525d80-ee39-4244-abb2-0d1a986990bf.pdf?v=1782987118",
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Silk Tri-Color {color_name}",
@@ -1433,7 +1496,7 @@
     {
       "name": "Translucent {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000.0,
@@ -1450,7 +1513,6 @@
         1.75
       ],
       "extruder_temp": 210,
-      "bed_temp": 50,
       "translucent": true,
       "colors": [
         {
@@ -1465,12 +1527,20 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Translucent_Youth.pdf?v=1782986323"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Translucent_Youth.pdf?v=1782986323",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "UV Color Change {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000.0,
@@ -1487,7 +1557,6 @@
         1.75
       ],
       "extruder_temp": 210,
-      "bed_temp": 50,
       "colors": [
         {
           "name": "Blue to Pink",
@@ -1495,12 +1564,20 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_UV-Change.pdf?v=1782812515"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_UV-Change.pdf?v=1782812515",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Pro High Speed Matte {color_name}",
       "material": "PLA+",
-      "density": 1.24,
+      "density": 1.33,
       "weights": [
         {
           "weight": 1000.0,
@@ -1534,12 +1611,20 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_HS_PRO_Matte.pdf?v=1782887698"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_HS_PRO_Matte.pdf?v=1782887698",
+      "extruder_temp_range": [
+        215,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Pro High Speed {color_name}",
       "material": "PLA+",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000.0,
@@ -1588,7 +1673,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/HS_PLA_PRO_e70e59cb-607b-4909-bcd1-933c8822285f.pdf?v=1782893537"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/HS_PLA_PRO_e70e59cb-607b-4909-bcd1-933c8822285f.pdf?v=1782893537",
+      "extruder_temp_range": [
+        205,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "Pro Matte {color_name}",
@@ -1623,7 +1716,7 @@
     {
       "name": "Pro {color_name}",
       "material": "PLA+",
-      "density": 1.24,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000.0,
@@ -1652,7 +1745,15 @@
         }
       ],
       "country_of_origin": "UA",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_PRO_96afe685-0ca3-4641-a32a-2d0d46b6e564.pdf?v=1782977520"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_PRO_96afe685-0ca3-4641-a32a-2d0d46b6e564.pdf?v=1782977520",
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
     },
     {
       "name": "{color_name}",
@@ -1690,7 +1791,7 @@
     {
       "name": "{color_name}",
       "material": "PETG-GF",
-      "density": 1.3,
+      "density": 1.28,
       "weights": [
         {
           "weight": 1000.0,
@@ -1702,11 +1803,11 @@
       ],
       "fill": "glass fiber",
       "extruder_temp_range": [
-        220,
-        260
+        250,
+        270
       ],
       "bed_temp_range": [
-        65,
+        70,
         90
       ],
       "country_of_origin": "CN",
