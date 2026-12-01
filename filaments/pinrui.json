@@ -334,7 +334,8 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "7de147"
+          "hex": "7de147",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

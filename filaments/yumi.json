@@ -207,7 +207,8 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "c0c0c0"
+          "hex": "c0c0c0",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

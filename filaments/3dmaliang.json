@@ -252,7 +252,8 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "2457c7"
+          "hex": "2457c7",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -281,7 +282,8 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -310,7 +312,8 @@
       "colors": [
         {
           "name": "Flash Rainbow Candy",
-          "hex": "d6ecf2"
+          "hex": "d6ecf2",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

@@ -635,7 +635,8 @@
       "colors": [
         {
           "name": "bLACK",
-          "hex": "000000"
+          "hex": "000000",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

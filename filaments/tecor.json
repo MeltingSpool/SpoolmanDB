@@ -815,11 +815,13 @@
       "colors": [
         {
           "name": "Pink",
-          "hex": "e8b0d1"
+          "hex": "e8b0d1",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "b50e20"
+          "hex": "b50e20",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -849,7 +851,8 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "ffffc5"
+          "hex": "ffffc5",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -879,7 +882,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -909,11 +913,13 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "f0f2f5"
+          "hex": "f0f2f5",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "e01b24"
+          "hex": "e01b24",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

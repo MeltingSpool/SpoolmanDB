@@ -4035,38 +4035,46 @@
         },
         {
           "name": "Translucent Brown",
-          "hex": "C9A381"
+          "hex": "C9A381",
+          "translucent": true
         },
         {
           "name": "Translucent Gray",
-          "hex": "8E8E8E"
+          "hex": "8E8E8E",
+          "translucent": true
         },
         {
           "name": "Translucent Light Blue",
           "hex": "61B0FF",
+          "translucent": true,
           "codes": [
             "32600"
           ]
         },
         {
           "name": "Translucent Olive",
-          "hex": "748C45"
+          "hex": "748C45",
+          "translucent": true
         },
         {
           "name": "Translucent Orange",
-          "hex": "FF911A"
+          "hex": "FF911A",
+          "translucent": true
         },
         {
           "name": "Translucent Pink",
-          "hex": "F9C1BD"
+          "hex": "F9C1BD",
+          "translucent": true
         },
         {
           "name": "Translucent Purple",
-          "hex": "D6ABFF"
+          "hex": "D6ABFF",
+          "translucent": true
         },
         {
           "name": "Translucent Teal",
           "hex": "77EDD7",
+          "translucent": true,
           "codes": [
             "32501"
           ]

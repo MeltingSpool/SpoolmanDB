@@ -409,11 +409,13 @@
         },
         {
           "name": "Orange",
-          "hex": "bcd453"
+          "hex": "bcd453",
+          "translucent": true
         },
         {
           "name": "Rot",
-          "hex": "9b001a"
+          "hex": "9b001a",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

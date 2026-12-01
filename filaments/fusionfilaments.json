@@ -464,7 +464,8 @@
       "colors": [
         {
           "name": "Plutonic Purple",
-          "hex": "2215e6"
+          "hex": "2215e6",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"

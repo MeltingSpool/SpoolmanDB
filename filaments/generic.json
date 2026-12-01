@@ -1739,31 +1739,38 @@
       "colors": [
         {
           "name": "Antrovirens",
-          "hex": "007575"
+          "hex": "007575",
+          "translucent": true
         },
         {
           "name": "Blue",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Clear",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Purple",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Rose Gelb",
-          "hex": "eed273"
+          "hex": "eed273",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -1793,11 +1800,13 @@
       "colors": [
         {
           "name": "Light Blue",
-          "hex": "46c1fa"
+          "hex": "46c1fa",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "e77d04"
+          "hex": "e77d04",
+          "translucent": true
         },
         {
           "name": "Transparent",
@@ -1806,11 +1815,13 @@
         },
         {
           "name": "UV Green",
-          "hex": "8c9527"
+          "hex": "8c9527",
+          "translucent": true
         },
         {
           "name": "violet transluent",
-          "hex": "fb14ff"
+          "hex": "fb14ff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -1840,7 +1851,8 @@
       "colors": [
         {
           "name": "Purple 95A",
-          "hex": "bc5bc2"
+          "hex": "bc5bc2",
+          "translucent": true
         },
         {
           "name": "Transparent Green",
@@ -1875,7 +1887,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -1905,7 +1918,8 @@
       "colors": [
         {
           "name": "clear",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

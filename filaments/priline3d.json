@@ -33,7 +33,8 @@
         },
         {
           "name": "Translucent Blue",
-          "hex": "122daf"
+          "hex": "122daf",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

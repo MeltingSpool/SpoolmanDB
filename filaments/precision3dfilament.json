@@ -126,7 +126,8 @@
         },
         {
           "name": "Natural Clear [Translucent]",
-          "hex": "D9D8DE"
+          "hex": "D9D8DE",
+          "translucent": true
         },
         {
           "name": "Powder Blue",
@@ -196,7 +197,8 @@
         {
           "name": "In The Dark [Translucent]",
           "hex": "06B100",
-          "glow": true
+          "glow": true,
+          "translucent": true
         }
       ]
     }

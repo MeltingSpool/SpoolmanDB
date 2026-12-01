@@ -83,11 +83,13 @@
       "colors": [
         {
           "name": "Translucent Purple",
-          "hex": "543559"
+          "hex": "543559",
+          "translucent": true
         },
         {
           "name": "Translucent Red",
-          "hex": "c3413d"
+          "hex": "c3413d",
+          "translucent": true
         },
         {
           "name": "Transparent Blue",
@@ -255,7 +257,8 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "008cf0"
+          "hex": "008cf0",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"
@@ -284,15 +287,18 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0006c2"
+          "hex": "0006c2",
+          "translucent": true
         },
         {
           "name": "Gray Matter",
-          "hex": "545454"
+          "hex": "545454",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "116600"
+          "hex": "116600",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"

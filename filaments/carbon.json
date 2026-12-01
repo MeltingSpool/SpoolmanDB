@@ -238,7 +238,8 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "e1e8ef"
+          "hex": "e1e8ef",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"

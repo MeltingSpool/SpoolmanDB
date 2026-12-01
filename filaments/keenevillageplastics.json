@@ -284,27 +284,33 @@
       "colors": [
         {
           "name": "Black Sparkle",
-          "hex": "2d2926"
+          "hex": "2d2926",
+          "translucent": true
         },
         {
           "name": "Blue",
-          "hex": "b2b2b2"
+          "hex": "b2b2b2",
+          "translucent": true
         },
         {
           "name": "Deep Blue",
-          "hex": "241160"
+          "hex": "241160",
+          "translucent": true
         },
         {
           "name": "Deep Red",
-          "hex": "8a252d"
+          "hex": "8a252d",
+          "translucent": true
         },
         {
           "name": "Purple",
-          "hex": "3f1f46"
+          "hex": "3f1f46",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "ba2328"
+          "hex": "ba2328",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"
@@ -333,7 +339,8 @@
       "colors": [
         {
           "name": "Yellow Edge Glow",
-          "hex": "c9c10a"
+          "hex": "c9c10a",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"

@@ -584,7 +584,8 @@
       "colors": [
         {
           "name": "Crystal Clear Jelly",
-          "hex": "c9bbee"
+          "hex": "c9bbee",
+          "translucent": true
         }
       ],
       "country_of_origin": "AU"
@@ -613,7 +614,8 @@
       "colors": [
         {
           "name": "Crystal Gradient",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "AU"
@@ -642,7 +644,8 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "ff7607"
+          "hex": "ff7607",
+          "translucent": true
         }
       ],
       "country_of_origin": "AU"

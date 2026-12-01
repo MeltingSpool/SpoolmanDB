@@ -123,15 +123,18 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "5bb8fb"
+          "hex": "5bb8fb",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "c60101"
+          "hex": "c60101",
+          "translucent": true
         },
         {
           "name": "Warm tangerine",
-          "hex": "f36435"
+          "hex": "f36435",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -160,7 +163,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

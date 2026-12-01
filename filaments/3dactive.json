@@ -236,11 +236,13 @@
       "colors": [
         {
           "name": "No-color",
-          "hex": "adadad"
+          "hex": "adadad",
+          "translucent": true
         },
         {
           "name": "Yellow",
-          "hex": "f8e730"
+          "hex": "f8e730",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

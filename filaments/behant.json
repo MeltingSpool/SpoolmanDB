@@ -328,15 +328,18 @@
       "colors": [
         {
           "name": "Clear Blue",
-          "hex": "0000e8"
+          "hex": "0000e8",
+          "translucent": true
         },
         {
           "name": "Clear Yellow",
-          "hex": "ffff62"
+          "hex": "ffff62",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "ff6a00"
+          "hex": "ff6a00",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -369,11 +372,13 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

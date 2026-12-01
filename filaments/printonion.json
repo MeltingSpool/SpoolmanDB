@@ -670,7 +670,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "ebebeb"
+          "hex": "ebebeb",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -699,7 +700,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "fafafa"
+          "hex": "fafafa",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

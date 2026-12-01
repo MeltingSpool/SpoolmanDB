@@ -5051,7 +5051,8 @@
       "colors": [
         {
           "name": "Translucent blue",
-          "hex": "11809C"
+          "hex": "11809C",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5075,7 +5076,8 @@
       "colors": [
         {
           "name": "Translucent dark blue",
-          "hex": "2B699C"
+          "hex": "2B699C",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5099,7 +5101,8 @@
       "colors": [
         {
           "name": "Translucent green",
-          "hex": "18DA46"
+          "hex": "18DA46",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5123,7 +5126,8 @@
       "colors": [
         {
           "name": "Translucent purple",
-          "hex": "8D76C6"
+          "hex": "8D76C6",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5147,7 +5151,8 @@
       "colors": [
         {
           "name": "Translucent yellow",
-          "hex": "D5E731"
+          "hex": "D5E731",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5425,7 +5430,8 @@
       "colors": [
         {
           "name": "Translucent blue",
-          "hex": "11809C"
+          "hex": "11809C",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5448,7 +5454,8 @@
       "colors": [
         {
           "name": "Translucent dark blue",
-          "hex": "2B699C"
+          "hex": "2B699C",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5471,7 +5478,8 @@
       "colors": [
         {
           "name": "Translucent green",
-          "hex": "18DA46"
+          "hex": "18DA46",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5494,7 +5502,8 @@
       "colors": [
         {
           "name": "Translucent purple",
-          "hex": "8D76C6"
+          "hex": "8D76C6",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",
@@ -5517,7 +5526,8 @@
       "colors": [
         {
           "name": "Translucent yellow",
-          "hex": "D5E731"
+          "hex": "D5E731",
+          "translucent": true
         }
       ],
       "country_of_origin": "SI",

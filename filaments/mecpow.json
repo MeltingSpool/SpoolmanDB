@@ -123,35 +123,43 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "1825e2"
+          "hex": "1825e2",
+          "translucent": true
         },
         {
           "name": "Cyan",
-          "hex": "78eaf2"
+          "hex": "78eaf2",
+          "translucent": true
         },
         {
           "name": "Light Blue",
-          "hex": "505ae7"
+          "hex": "505ae7",
+          "translucent": true
         },
         {
           "name": "Light Pink",
-          "hex": "fda0f5"
+          "hex": "fda0f5",
+          "translucent": true
         },
         {
           "name": "Light Purple",
-          "hex": "b061ff"
+          "hex": "b061ff",
+          "translucent": true
         },
         {
           "name": "Pink",
-          "hex": "e811c5"
+          "hex": "e811c5",
+          "translucent": true
         },
         {
           "name": "Smoke Grey",
-          "hex": "8b9198"
+          "hex": "8b9198",
+          "translucent": true
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

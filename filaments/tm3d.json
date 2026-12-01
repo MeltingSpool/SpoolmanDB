@@ -485,15 +485,18 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0012b3"
+          "hex": "0012b3",
+          "translucent": true
         },
         {
           "name": "Fluo Orange",
-          "hex": "ed8833"
+          "hex": "ed8833",
+          "translucent": true
         },
         {
           "name": "Yellow",
-          "hex": "f9ea4e"
+          "hex": "f9ea4e",
+          "translucent": true
         }
       ],
       "country_of_origin": "RU"
@@ -522,7 +525,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "RU"

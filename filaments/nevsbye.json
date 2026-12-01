@@ -388,7 +388,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "d6d6d6"
+          "hex": "d6d6d6",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

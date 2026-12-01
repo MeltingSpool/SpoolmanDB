@@ -545,11 +545,13 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "08aa29"
+          "hex": "08aa29",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "ff8000"
+          "hex": "ff8000",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -578,7 +580,8 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "ff0000"
+          "hex": "ff0000",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

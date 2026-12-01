@@ -655,7 +655,8 @@
       "colors": [
         {
           "name": "Translucent",
-          "hex": "e9e9e7"
+          "hex": "e9e9e7",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN",
@@ -1702,7 +1703,8 @@
         },
         {
           "name": "Translucent",
-          "hex": "e9e9e7"
+          "hex": "e9e9e7",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN",
@@ -1953,7 +1955,8 @@
         },
         {
           "name": "Translucent",
-          "hex": "F5F5F5"
+          "hex": "F5F5F5",
+          "translucent": true
         },
         {
           "name": "White",
@@ -3287,7 +3290,8 @@
       "colors": [
         {
           "name": "Translucent",
-          "hex": "F5F5F5"
+          "hex": "F5F5F5",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -5163,7 +5167,8 @@
       "colors": [
         {
           "name": "Translucent",
-          "hex": "F5F5F5"
+          "hex": "F5F5F5",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -6159,6 +6164,7 @@
         {
           "name": "Translucent",
           "hex": "F5F5F5",
+          "translucent": true,
           "codes": [
             "SPUK-EL-PP-104"
           ]

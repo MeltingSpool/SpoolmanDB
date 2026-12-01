@@ -929,7 +929,8 @@
         },
         {
           "name": "Clear Translucent MH Build Series",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Jet Gray Series",
@@ -971,7 +972,8 @@
         },
         {
           "name": "Translucent Clear Series",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Translucent Green MH Build Series",
@@ -1205,7 +1207,8 @@
         },
         {
           "name": "Natural Translucent Series",
-          "hex": "F2EFE9"
+          "hex": "F2EFE9",
+          "translucent": true
         },
         {
           "name": "Orange MH Build Series",
@@ -1596,7 +1599,8 @@
       "colors": [
         {
           "name": "Natural Translucent Series (Thermoplastic Polyurethane)",
-          "hex": "F2EFE9"
+          "hex": "F2EFE9",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

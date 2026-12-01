@@ -2040,7 +2040,8 @@
         },
         {
           "name": "Translucent",
-          "hex": "DFDFD3"
+          "hex": "DFDFD3",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

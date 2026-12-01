@@ -535,19 +535,23 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "010464"
+          "hex": "010464",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "038F45"
+          "hex": "038F45",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "D23C43"
+          "hex": "D23C43",
+          "translucent": true
         },
         {
           "name": "Yellow",
-          "hex": "D87C11"
+          "hex": "D87C11",
+          "translucent": true
         }
       ],
       "country_of_origin": "ES",

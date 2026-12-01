@@ -384,15 +384,18 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0000ff"
+          "hex": "0000ff",
+          "translucent": true
         },
         {
           "name": "Clear",
-          "hex": "f0f2f5"
+          "hex": "f0f2f5",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "ff0000"
+          "hex": "ff0000",
+          "translucent": true
         }
       ],
       "country_of_origin": "NL"

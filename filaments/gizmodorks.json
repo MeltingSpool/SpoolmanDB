@@ -1373,7 +1373,8 @@
         },
         {
           "name": "Orange (Translucent)",
-          "hex": "F67405"
+          "hex": "F67405",
+          "translucent": true
         },
         {
           "name": "Pink",
