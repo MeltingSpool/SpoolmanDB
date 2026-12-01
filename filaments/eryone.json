@@ -4327,6 +4327,60 @@
       "country_of_origin": "CN",
       "extruder_temp": 205,
       "bed_temp": 30
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 267
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Marble",
+          "hex": "C1C7CC",
+          "codes": [
+            "B0105001"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "extruder_temp": 205,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 500.0,
+          "spool_weight": 120,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "B0107001"
+          ]
+        }
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "country_of_origin": "CN"
     }
   ]
 }

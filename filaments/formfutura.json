@@ -4535,6 +4535,77 @@
         60
       ],
       "country_of_origin": "NL"
+    },
+    {
+      "name": "EasyFil ABS - Glow in the Dark {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Green",
+          "hex": "A8C9A6",
+          "glow": true,
+          "codes": [
+            "EABG-175GREN-00750"
+          ],
+          "eans": [
+            "8718924471326"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256509?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256510?download=true"
+    },
+    {
+      "name": "Premium ABS Medical {color_name}",
+      "material": "ABS",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "E5DCA4"
+        }
+      ],
+      "extruder_temp_range": [
+        235,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/306558?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/306588?download=true"
     }
   ]
 }

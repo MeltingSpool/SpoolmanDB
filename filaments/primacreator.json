@@ -2102,6 +2102,66 @@
         60
       ],
       "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-85A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "0E21AE"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
     }
   ]
 }

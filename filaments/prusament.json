@@ -1628,6 +1628,37 @@
       ],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-tpu/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 370
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Recycled",
+          "hex": "0D210C"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
     }
   ]
 }

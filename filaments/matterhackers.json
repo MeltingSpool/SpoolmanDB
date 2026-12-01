@@ -1666,6 +1666,38 @@
         60
       ],
       "country_of_origin": "US"
+    },
+    {
+      "name": "MH Build Series PLA {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "Tan",
+          "hex": "E6BA83"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        25,
+        55
+      ]
     }
   ]
 }

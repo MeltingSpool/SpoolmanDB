@@ -8590,6 +8590,270 @@
       "finish": "matte",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_MATTFLEX40D_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_MATTFLEX40D_SDS_EN.pdf"
+    },
+    {
+      "name": "ESD {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "53565A",
+          "eans": [
+            "5902560993882"
+          ]
+        },
+        {
+          "name": "Gray",
+          "hex": "BBBCBC",
+          "eans": [
+            "5902560993813"
+          ]
+        },
+        {
+          "name": "Light Green",
+          "hex": "A7D500",
+          "eans": [
+            "5902560993929"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
+    },
+    {
+      "name": "ESD {color_name}",
+      "material": "PETG",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "country_of_origin": "PL"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 850,
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "53565A",
+          "codes": [
+            "REF-ABS-GRAPHITE"
+          ],
+          "eans": [
+            "5902560997828"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "REF-ABS-WHITE"
+          ],
+          "eans": [
+            "5902560997804"
+          ]
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 257,
+      "bed_temp": 100,
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
+    },
+    {
+      "name": "Easy {color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 850,
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Light Green Transparent",
+          "hex": "A7D500",
+          "codes": [
+            "REF-EPET-LGREENTR"
+          ],
+          "eans": [
+            "5902560995459"
+          ]
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 240,
+      "bed_temp": 80,
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPETG_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPETG_SDS_EN.pdf"
+    },
+    {
+      "name": "Easy {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 850,
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "0092BC",
+          "codes": [
+            "REF-EASY-BLUE"
+          ],
+          "eans": [
+            "5902560992243"
+          ]
+        },
+        {
+          "name": "Gray",
+          "hex": "BBBCBC",
+          "codes": [
+            "REF-EASY-GRAY"
+          ],
+          "eans": [
+            "5902560992229"
+          ]
+        },
+        {
+          "name": "Light Green",
+          "hex": "A7D500",
+          "codes": [
+            "REF-EASY-LGREEN"
+          ],
+          "eans": [
+            "5902560992250"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF6900",
+          "codes": [
+            "REF-EASY-ORANGE"
+          ],
+          "eans": [
+            "5902560992267"
+          ]
+        },
+        {
+          "name": "Vertigo",
+          "hex": "282828",
+          "codes": [
+            "REF-EASY-VERTIGO"
+          ],
+          "eans": [
+            "5902560992281"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "REF-EASY-WHITE"
+          ],
+          "eans": [
+            "5902560992236"
+          ]
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 215,
+      "bed_temp": 60,
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPLA_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPLA_SDS_EN.pdf"
     }
   ]
 }

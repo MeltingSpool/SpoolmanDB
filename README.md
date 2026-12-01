@@ -44,21 +44,21 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 
 ## Current snapshot
 
-* **Published records**: 51,358
+* **Published records**: 51,406
 
 <!-- readme-snapshot:start -->
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 491 |
 | Material definitions | 197 |
-| Source filament objects | 10,993 |
-| Color entries | 34,901 |
-| Compiled filament variants | 51,358 |
-| Source filaments with country of origin | 8,326 |
-| Source filaments with TDS/product links | 5,233 |
-| Source filaments with SDS links | 1,745 |
-| Manufacturer product code/ID entries | 12,691 |
-| EAN/GTIN entries | 2,645 |
+| Source filament objects | 11,016 |
+| Color entries | 34,949 |
+| Compiled filament variants | 51,406 |
+| Source filaments with country of origin | 8,348 |
+| Source filaments with TDS/product links | 5,243 |
+| Source filaments with SDS links | 1,754 |
+| Manufacturer product code/ID entries | 12,703 |
+| EAN/GTIN entries | 2,658 |
 | ASEAN manufacturer coverage | 24 brands / 148 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
@@ -67,14 +67,14 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 8,931 |
-| `spool_type: cardboard` | 2,640 |
+| `spool_type: plastic` | 8,939 |
+| `spool_type: cardboard` | 2,651 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 235 |
 | `spool_type: unknow` (legacy) | 16 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 330 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 268 |
+| `spool_type` omitted | 334 |
+| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 272 |
 <!-- readme-snapshot:end -->
 
 Counts describe repository source data. The live site reflects the latest deployed main commit; a draft branch is not deployed. ASEAN counts use the [curated brand registry](scripts/asean_manufacturers.json), not manufacturing origin.

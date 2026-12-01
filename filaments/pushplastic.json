@@ -3773,6 +3773,48 @@
         60
       ],
       "country_of_origin": "US"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PC+PBT",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 235
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Red",
+          "hex": "E60000"
+        },
+        {
+          "name": "Silver Metallic",
+          "hex": "949597"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        300
+      ],
+      "bed_temp_range": [
+        100,
+        120
+      ],
+      "country_of_origin": "US"
     }
   ]
 }
