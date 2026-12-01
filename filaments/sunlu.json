@@ -841,7 +841,7 @@
     {
       "name": "Transparent {color_name}",
       "material": "TPU-95A",
-      "density": 1.23,
+      "density": 1.21,
       "weights": [
         {
           "weight": 1000.0,
@@ -852,17 +852,15 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 220,
-      "bed_temp": 55,
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
+          "hex": "F4F9FF",
           "translucent": true
         },
         {
           "name": "Green",
-          "hex": "03BC4F",
+          "hex": "00BB31",
           "translucent": true
         },
         {
@@ -871,7 +869,9 @@
           "translucent": true
         }
       ],
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf",
+      "extruder_temp": 220,
+      "bed_temp": 55
     },
     {
       "name": "{color_name}",
@@ -1811,20 +1811,20 @@
           ]
         },
         {
-          "name": "CMYK Cyan",
-          "hex": "88bfff"
+          "name": "Pri-Cyan",
+          "hex": "00A4E1"
         },
         {
-          "name": "CMYK Magenta",
-          "hex": "da63c4"
+          "name": "Pri-Magenta",
+          "hex": "D5419E"
         },
         {
-          "name": "CMYK White",
-          "hex": "ffffff"
+          "name": "Pri-White",
+          "hex": "F9FDFF"
         },
         {
-          "name": "CMYK Yellow",
-          "hex": "fef966"
+          "name": "Pri-Yellow",
+          "hex": "F0EA02"
         }
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_Matte_PLA-TDS.pdf"
@@ -2028,52 +2028,72 @@
       "weights": [
         {
           "weight": 1000.0,
-          "spool_weight": 130,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 60,
       "colors": [
         {
           "name": "Cherry",
-          "hex": "6c4f4c"
+          "hex": "AC7575",
+          "codes": [
+            "DLZ-US-SL-OWOOD-CW-1KG",
+            "DLZ-EU-SL-OWOOD-CW-1KG",
+            "DLZ-AU-SL-OWOOD-CW-1KG",
+            "DLZ-CA-SL-OWOOD-CW-1KG"
+          ]
         },
         {
           "name": "Maple",
-          "hex": "c7aa8d"
+          "hex": "DBB690",
+          "codes": [
+            "DLZ-US-SL-OWOOD-MW-1KG",
+            "DLZ-EU-SL-OWOOD-MW-1KG",
+            "DLZ-AU-SL-OWOOD-MW-1KG",
+            "DLZ-CA-SL-OWOOD-MW-1KG"
+          ]
         },
         {
           "name": "Walnut",
-          "hex": "564e44"
+          "hex": "58473F",
+          "codes": [
+            "DLZ-US-SL-OWOOD-WL-1KG",
+            "DLZ-EU-SL-OWOOD-WL-1KG",
+            "DLZ-AU-SL-OWOOD-WL-1KG",
+            "DLZ-CA-SL-OWOOD-WL-1KG"
+          ]
         }
       ],
       "fill": "wood",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf",
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ]
     },
     {
-      "name": "{color_name} Wood",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.17,
       "weights": [
         {
           "weight": 1000.0,
-          "spool_type": "plastic",
-          "spool_weight": 189
+          "spool_type": "plastic"
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 60,
       "colors": [
         {
           "name": "Wood",
-          "hex": "997d73",
+          "hex": "AA876E",
           "codes": [
             "DLZ-AU-SL-OWOOD-WD-1KG",
             "DLZ-CA-SL-OWOOD-WD-1KG",
@@ -2083,7 +2103,15 @@
         }
       ],
       "fill": "wood",
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf",
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ]
     },
     {
       "name": "Silk Dual Color {color_name}",
@@ -28168,7 +28196,7 @@
     {
       "name": "APLA {color_name}",
       "material": "PLA",
-      "density": 1.26,
+      "density": 1.23,
       "weights": [
         {
           "weight": 250,
@@ -28208,7 +28236,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
+          "hex": "1F2123",
           "codes": [
             "DLZ-US-SL-APLA-BK-1KG",
             "DLZ-EU-SL-APLA-BK-1KG",
@@ -28218,7 +28246,7 @@
         },
         {
           "name": "Cream White",
-          "hex": "000000",
+          "hex": "EEE7D4",
           "codes": [
             "DLZ-US-SL-APLA-CW-1KG",
             "DLZ-EU-SL-APLA-CW-1KG",
@@ -28227,18 +28255,8 @@
           ]
         },
         {
-          "name": "Dark Green(Oliver Green)",
-          "hex": "BAB86C",
-          "codes": [
-            "DLZ-US-SL-APLA-DG-1KG",
-            "DLZ-EU-SL-APLA-DG-1KG",
-            "DLZ-AU-SL-APLA-DG-1KG",
-            "DLZ-CA-SL-APLA-DG-1KG"
-          ]
-        },
-        {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "63666A",
           "codes": [
             "DLZ-US-SL-APLA-GY-1KG",
             "DLZ-EU-SL-APLA-GY-1KG",
@@ -28248,7 +28266,7 @@
         },
         {
           "name": "Light Blue",
-          "hex": "A1E1EA",
+          "hex": "AEEAFF",
           "codes": [
             "DLZ-US-SL-APLA-LB-1KG",
             "DLZ-EU-SL-APLA-LB-1KG",
@@ -28258,12 +28276,24 @@
         },
         {
           "name": "Olive Green",
-          "hex": "BAB86C"
+          "hex": "5A6D3D",
+          "codes": [
+            "DLZ-US-SL-APLA-DG-1KG",
+            "DLZ-EU-SL-APLA-DG-1KG",
+            "DLZ-AU-SL-APLA-DG-1KG",
+            "DLZ-CA-SL-APLA-DG-1KG"
+          ]
         }
       ],
-      "extruder_temp": 210,
-      "bed_temp": 55,
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/APLA-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/APLA-TDS.pdf",
+      "extruder_temp_range": [
+        205,
+        245
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ]
     },
     {
       "name": "{color_name}",
@@ -66094,7 +66124,7 @@
       ]
     },
     {
-      "name": "Wood {color_name}",
+      "name": "{color_name} Wood",
       "material": "PLA",
       "density": 1.17,
       "weights": [
@@ -66107,11 +66137,6 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 130
-        },
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
         },
         {
           "weight": 2000,
@@ -66135,8 +66160,8 @@
       ],
       "colors": [
         {
-          "name": "Cherry Wood",
-          "hex": "896662",
+          "name": "Cherry",
+          "hex": "AC7575",
           "codes": [
             "DLZ-US-SL-OWOOD-CW-1KG",
             "DLZ-EU-SL-OWOOD-CW-1KG",
@@ -66145,8 +66170,8 @@
           ]
         },
         {
-          "name": "Maple Wood",
-          "hex": "D1B597",
+          "name": "Maple",
+          "hex": "DBB690",
           "codes": [
             "DLZ-US-SL-OWOOD-MW-1KG",
             "DLZ-EU-SL-OWOOD-MW-1KG",
@@ -66156,7 +66181,7 @@
         },
         {
           "name": "Walnut",
-          "hex": "5A4741",
+          "hex": "58473F",
           "codes": [
             "DLZ-US-SL-OWOOD-WL-1KG",
             "DLZ-EU-SL-OWOOD-WL-1KG",
@@ -66165,12 +66190,76 @@
           ]
         }
       ],
-      "extruder_temp": 210,
-      "bed_temp": 55,
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf",
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "fill": "wood"
     },
     {
-      "name": "Wood {color_name}",
+      "name": "{color_name} Wood",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Cherry",
+          "hex": "AC7575",
+          "codes": [
+            "DLZ-US-SL-OWOOD-CW-1KG",
+            "DLZ-EU-SL-OWOOD-CW-1KG",
+            "DLZ-AU-SL-OWOOD-CW-1KG",
+            "DLZ-CA-SL-OWOOD-CW-1KG"
+          ]
+        },
+        {
+          "name": "Maple",
+          "hex": "DBB690",
+          "codes": [
+            "DLZ-US-SL-OWOOD-MW-1KG",
+            "DLZ-EU-SL-OWOOD-MW-1KG",
+            "DLZ-AU-SL-OWOOD-MW-1KG",
+            "DLZ-CA-SL-OWOOD-MW-1KG"
+          ]
+        },
+        {
+          "name": "Walnut",
+          "hex": "58473F",
+          "codes": [
+            "DLZ-US-SL-OWOOD-WL-1KG",
+            "DLZ-EU-SL-OWOOD-WL-1KG",
+            "DLZ-AU-SL-OWOOD-WL-1KG",
+            "DLZ-CA-SL-OWOOD-WL-1KG"
+          ]
+        }
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf",
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "fill": "wood"
+    },
+    {
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.17,
       "weights": [
@@ -66207,21 +66296,28 @@
       "colors": [
         {
           "name": "Wood",
-          "hex": "B69B83",
+          "hex": "AA876E",
           "codes": [
-            "DLZ-US-SL-OWOOD-WD-1KG",
-            "DLZ-EU-SL-OWOOD-WD-1KG",
             "DLZ-AU-SL-OWOOD-WD-1KG",
-            "DLZ-CA-SL-OWOOD-WD-1KG"
+            "DLZ-CA-SL-OWOOD-WD-1KG",
+            "DLZ-EU-SL-OWOOD-WD-1KG",
+            "DLZ-US-SL-OWOOD-WD-1KG"
           ]
         }
       ],
-      "extruder_temp": 210,
-      "bed_temp": 55,
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf",
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "fill": "wood"
     },
     {
-      "name": "Wood {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.17,
       "weights": [
@@ -66237,18 +66333,25 @@
       "colors": [
         {
           "name": "Wood",
-          "hex": "B69B83",
+          "hex": "AA876E",
           "codes": [
-            "DLZ-US-SL-OWOOD-WD-1KG",
-            "DLZ-EU-SL-OWOOD-WD-1KG",
             "DLZ-AU-SL-OWOOD-WD-1KG",
-            "DLZ-CA-SL-OWOOD-WD-1KG"
+            "DLZ-CA-SL-OWOOD-WD-1KG",
+            "DLZ-EU-SL-OWOOD-WD-1KG",
+            "DLZ-US-SL-OWOOD-WD-1KG"
           ]
         }
       ],
-      "extruder_temp": 210,
-      "bed_temp": 55,
-      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/Wood-TDS.pdf",
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "fill": "wood"
     },
     {
       "name": "{color_name}",
@@ -70004,6 +70107,567 @@
         60
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU_SILK-TDS.pdf"
+    },
+    {
+      "name": "Silk 2.0 {color_name}",
+      "material": "PLA+",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        205,
+        235
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "finish": "glossy",
+      "tds_url": "https://media.sunlu.com/prod/20260916/56889371789540318047.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Violet",
+          "hex": "753BBD"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Copper Red",
+          "hex": "A55F49"
+        },
+        {
+          "name": "Silver",
+          "hex": "919CAC"
+        },
+        {
+          "name": "Titanium Steel",
+          "hex": "8C8B89"
+        },
+        {
+          "name": "Light Gilded Gold",
+          "hex": "AC906A"
+        },
+        {
+          "name": "Gold",
+          "hex": "F1BE48"
+        },
+        {
+          "name": "Metallic Green",
+          "hex": "679A6F"
+        },
+        {
+          "name": "Glossy Lake Cyan",
+          "hex": "009CA6"
+        },
+        {
+          "name": "Shiny Blue",
+          "hex": "0072CE"
+        },
+        {
+          "name": "Vivid Rose",
+          "hex": "E31C79"
+        },
+        {
+          "name": "Luxury Bright Red",
+          "hex": "D6001C"
+        },
+        {
+          "name": "Satin Glow Orange",
+          "hex": "FF6720"
+        },
+        {
+          "name": "Soft Satin Pink",
+          "hex": "F8B5C4"
+        },
+        {
+          "name": "Streamer Blue",
+          "hex": "A7C6ED"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Lite {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        240
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260423/bbf6d99b-179f-4eee-a7d6-505d125658cd.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "63666A"
+        },
+        {
+          "name": "Black",
+          "hex": "1F2123"
+        },
+        {
+          "name": "Cherry Red",
+          "hex": "DF484F"
+        },
+        {
+          "name": "Sunny Orange",
+          "hex": "FF8C54"
+        },
+        {
+          "name": "Lemon Yellow",
+          "hex": "F2F0A1"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "5A6D3D"
+        },
+        {
+          "name": "Mint Green",
+          "hex": "00C7B1"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "AEEAFF"
+        },
+        {
+          "name": "Sakura Pink",
+          "hex": "FFE0E8"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "906557"
+        },
+        {
+          "name": "Pri-Magenta",
+          "hex": "D5419E"
+        },
+        {
+          "name": "Pri-White",
+          "hex": "F9FDFF"
+        },
+        {
+          "name": "Pri-Cyan",
+          "hex": "00A4E1"
+        },
+        {
+          "name": "Pri-Yellow",
+          "hex": "F0EA02"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFF9"
+        }
+      ]
+    },
+    {
+      "name": "Transparent {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        240
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260327/dd80f61e-08b6-4ca9-a2a5-ca7e93c8d5ee.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Mist Black",
+          "hex": "000000",
+          "translucent": true
+        },
+        {
+          "name": "Strawberry Jam",
+          "hex": "F87272",
+          "translucent": true
+        },
+        {
+          "name": "Orange Juice",
+          "hex": "FFC867",
+          "translucent": true
+        },
+        {
+          "name": "Mint Ice",
+          "hex": "7ECDB6",
+          "translucent": true
+        },
+        {
+          "name": "Ocean Haze",
+          "hex": "75AABE",
+          "translucent": true
+        },
+        {
+          "name": "Grape Jelly",
+          "hex": "C5B5E4",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "name": "High Speed {color_name}",
+      "material": "PLA",
+      "density": 1.28,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260330/b129fd4c-7d50-46be-874e-84e0bb6ff1ae.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "4CCBFE"
+        },
+        {
+          "name": "Coral Pink",
+          "hex": "FF8674"
+        },
+        {
+          "name": "Jelly Green",
+          "hex": "72DBD4"
+        },
+        {
+          "name": "Lavender Purple",
+          "hex": "685BC7"
+        },
+        {
+          "name": "Mocha Mousse",
+          "hex": "A47B67"
+        }
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.31,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        205,
+        245
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "finish": "matte",
+      "tds_url": "https://media.sunlu.com/prod/20260330/b42c1ff4-b3d1-42e4-82a3-b85523647407.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Yellow",
+          "hex": "FFF13F"
+        },
+        {
+          "name": "Oak",
+          "hex": "C2B29A"
+        },
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
+        },
+        {
+          "name": "Sprout Green",
+          "hex": "DDF650"
+        },
+        {
+          "name": "Ocean Blue",
+          "hex": "A6D4E8"
+        },
+        {
+          "name": "Klein Blue",
+          "hex": "1729AB"
+        },
+        {
+          "name": "Lavender Purple",
+          "hex": "685BC7"
+        }
+      ]
+    },
+    {
+      "name": "Silk {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "finish": "glossy",
+      "tds_url": "https://media.sunlu.com/prod/20260330/91c03fbc-a5c0-4711-b3ae-10d0efd19f27.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "FF7F32"
+        },
+        {
+          "name": "Black Jade",
+          "hex": "3D493E"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ASA",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 189
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260330/7d61617c-7540-4ae2-88d3-a0d206e5d801.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Yellow",
+          "hex": "FFF13F"
+        },
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
+        },
+        {
+          "name": "Mocha Mousse",
+          "hex": "A47B67"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-90A",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260330/c7dd1bd8-a2c5-4908-bc1c-479ca23cbd3b.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "75787B"
+        },
+        {
+          "name": "Sunny Orange",
+          "hex": "ED7334"
+        },
+        {
+          "name": "Azure",
+          "hex": "008BE4"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Azure",
+          "hex": "008BE4"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Transparent Blue",
+          "hex": "0072CE",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "name": "2.0 {color_name}",
+      "material": "PP",
+      "density": 1.01,
+      "weights": [
+        {
+          "weight": 800,
+          "spool_type": "plastic",
+          "spool_weight": 189
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp": 40,
+      "tds_url": "https://media.sunlu.com/prod/20260916/25182761789529093884.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Lightweight {color_name}",
+      "material": "PLA",
+      "density": 0.84,
+      "weights": [
+        {
+          "weight": 800,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        180,
+        200
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "tds_url": "https://media.sunlu.com/prod/20260413/23d648ce-7d03-45e3-a5db-ff13dda26c5d.pdf?filename=TDS",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ]
     }
   ]
 }
