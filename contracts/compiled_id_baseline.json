@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 51513,
+  "count": 51521,
   "manifest": {
     "1233d.json::123-3D::Chameleon {color_name}::Chameleon Green - Blue::PLA::1000::1.75::plastic::False": "123-3d_pla_chameleongreen-blue_1000_175_p",
     "1233d.json::123-3D::Chameleon {color_name}::Chameleon Paars-Roze::PLA::1000::1.75::plastic::False": "123-3d_pla_chameleonpaars-roze_1000_175_p",
@@ -39350,6 +39350,14 @@
     "siddament.json::Siddament::{color_name} V2::Tool Blue V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_toolbluev2_1000_175_p",
     "siddament.json::Siddament::{color_name} V2::Tool Green V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_toolgreenv2_1000_175_p",
     "siddament.json::Siddament::{color_name} V2::Tool Red V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_toolredv2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Black V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentblackv2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Blood Red V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentbloodredv2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Dark Blue V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentdarkbluev2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Green V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentgreenv2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Orange V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentorangev2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Purple V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentpurplev2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Storm Grey V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentstormgreyv2_1000_175_p",
+    "siddament.json::Siddament::{color_name} V2::Translucent Yellow V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_translucentyellowv2_1000_175_p",
     "siddament.json::Siddament::{color_name} V2::Yellow V2::PETG::1000.0::1.75::plastic::False": "siddament_petg_yellowv2_1000_175_p",
     "siddament.json::Siddament::{color_name}::Aquatic Blue::PETG::1000.0::1.75::plastic::False": "siddament_petg_aquaticblue_1000_175_p",
     "siddament.json::Siddament::{color_name}::Arctic Teal::ABS::1000.0::1.75::plastic::False": "siddament_abs_arcticteal_1000_175_p",

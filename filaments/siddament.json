@@ -471,6 +471,46 @@
         {
           "name": "Hot Pink",
           "hex": "FF007F"
+        },
+        {
+          "name": "Translucent Black",
+          "hex": "1C1C1C",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Yellow",
+          "hex": "FFFF00",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "81B36D",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Blood Red",
+          "hex": "861A22",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Dark Blue",
+          "hex": "193153",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Storm Grey",
+          "hex": "A1A1A0",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Purple",
+          "hex": "193153",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Orange",
+          "hex": "FF4B11",
+          "translucent": true
         }
       ]
     },
