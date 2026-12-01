@@ -341,10 +341,6 @@
           "eans": [
             "5902560993851"
           ]
-        },
-        {
-          "name": "PLUS Grey",
-          "hex": "C5C5BF"
         }
       ],
       "extruder_temp_range": [
@@ -8846,6 +8842,64 @@
       "bed_temp": 60,
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPLA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPLA_SDS_EN.pdf"
+    },
+    {
+      "name": "R {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750,
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "0E100D",
+          "codes": [
+            "REF-RABS-ANTHRACITE"
+          ],
+          "eans": [
+            "5902560998207"
+          ]
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 257,
+      "bed_temp": 100
+    },
+    {
+      "name": "R {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 850,
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "0E100D",
+          "codes": [
+            "REF-RPLA-ANTHRACITE"
+          ],
+          "eans": [
+            "5902560998214"
+          ]
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 215,
+      "bed_temp": 60
     }
   ]
 }

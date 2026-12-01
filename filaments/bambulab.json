@@ -3512,7 +3512,14 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "70100",
+            "40764105293939",
+            "40764105326707",
+            "41009450483848",
+            "41009510711432"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -3886,76 +3893,6 @@
       "country_of_origin": "CN",
       "finish": "matte",
       "tds_url": "https://wiki.bambulab.com/en/filament-guides/asa-tds",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PA12-CF",
-      "density": 1.01,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "PAHT-CF Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "PAHT {color_name}",
-      "material": "PA6-CF",
-      "density": 1.06,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        },
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "70100",
-            "40764105293939",
-            "40764105326707",
-            "41009450483848",
-            "41009510711432"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 300,
-      "bed_temp": 110,
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides/paht-cf-tds",
       "fill": "carbon fiber"
     },
     {
@@ -6689,37 +6626,6 @@
       "extruder_temp": 220,
       "bed_temp": 50,
       "tds_url": "https://wiki.bambulab.com/en/filament-guides/support-for-pla-tds"
-    },
-    {
-      "name": "For AMS {color_name}",
-      "material": "TPU-68D",
-      "density": 1.18,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "FFFB00"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.bambulab.com/en/filament-guides"
     },
     {
       "name": "Pure {color_name}",

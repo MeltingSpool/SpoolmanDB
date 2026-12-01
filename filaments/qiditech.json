@@ -470,7 +470,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PFR {color_name}",
+      "name": "FR {color_name}",
       "material": "PC+ABS",
       "density": 1.08,
       "weights": [
@@ -1279,7 +1279,7 @@
     },
     {
       "name": "PAHT {color_name}",
-      "material": "PA-CF",
+      "material": "PPA-CF",
       "density": 1.2,
       "weights": [
         {
@@ -1310,7 +1310,7 @@
     },
     {
       "name": "UltraPA {color_name}",
-      "material": "PA-CF25",
+      "material": "PPA-CF25",
       "density": 1.23,
       "weights": [
         {
@@ -1340,8 +1340,8 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "{color_name}",
-      "material": "PAHT-GF",
+      "name": "PAHT {color_name}",
+      "material": "PPA-GF",
       "density": 1.27,
       "weights": [
         {
@@ -1376,7 +1376,7 @@
     },
     {
       "name": "UltraPA {color_name}",
-      "material": "PA",
+      "material": "PPA",
       "density": 1.21,
       "weights": [
         {

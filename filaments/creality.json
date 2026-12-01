@@ -544,7 +544,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "CR {color_name}",
+      "name": "CR Carbon {color_name}",
       "material": "PLA",
       "density": 1.25,
       "weights": [

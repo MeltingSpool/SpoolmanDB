@@ -842,9 +842,35 @@
         {
           "name": "Footwearology edition Mint",
           "hex": "C5D5C1"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "ES"
+    },
+    {
+      "name": "Reciflex {color_name}",
+      "material": "TPU-98A",
+      "density": 1.21,
+      "weights": [
         {
-          "name": "Reciflex Black",
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 240
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
           "hex": "000000"
         }
       ],
