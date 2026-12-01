@@ -8,1293 +8,15 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
         1.75
       ],
       "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Black",
-          "codes": [
-            "HJ-Hyper PLA-175B1-DE",
-            "HJ-Hyper PLA-175B1-US"
-          ],
-          "hex": "1a1a1a"
-        },
-        {
-          "name": "Blue",
-          "codes": [
-            "HJ-Hyper PLA-175U1-DE",
-            "HJ-Hyper PLA-175U1-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Cold White",
-          "codes": [
-            "HJ-Hyper PLA-175CW1-DE",
-            "HJ-Hyper PLA-175CW1-US"
-          ],
-          "hex": "f0f4f8"
-        },
-        {
-          "name": "Fire Engine Red",
-          "codes": [
-            "HJ-Hyper PLA-175FR1-DE",
-            "HJ-Hyper PLA-175FR1-US"
-          ],
-          "hex": "ce2029"
-        },
-        {
-          "name": "Green",
-          "codes": [
-            "HJ-Hyper PLA-175G1-DE",
-            "HJ-Hyper PLA-175G1-US"
-          ],
-          "hex": "2e7d32"
-        },
-        {
-          "name": "Grey",
-          "codes": [
-            "HJ-Hyper PLA-175H1-DE",
-            "HJ-Hyper PLA-175H1-US"
-          ],
-          "hex": "808080"
-        },
-        {
-          "name": "Light Blue",
-          "codes": [
-            "HJ-Hyper PLA-175LU1-DE",
-            "HJ-Hyper PLA-175LU1-US"
-          ],
-          "hex": "87ceeb"
-        },
-        {
-          "name": "Light Gray",
-          "codes": [
-            "HJ-Hyper PLA-175LH1-DE",
-            "HJ-Hyper PLA-175LH1-US"
-          ],
-          "hex": "b0b0b0"
-        },
-        {
-          "name": "Orange",
-          "codes": [
-            "HJ-Hyper PLA-175O1-DE",
-            "HJ-Hyper PLA-175O1-US"
-          ],
-          "hex": "ff8c00"
-        },
-        {
-          "name": "Pink",
-          "codes": [
-            "HJ-Hyper PLA-175P1-DE",
-            "HJ-Hyper PLA-175P1-US"
-          ],
-          "hex": "ff69b4"
-        },
-        {
-          "name": "Purple",
-          "codes": [
-            "HJ-Hyper PLA-175Z1-DE",
-            "HJ-Hyper PLA-175Z1-US"
-          ],
-          "hex": "800080"
-        },
-        {
-          "name": "Silver",
-          "codes": [
-            "HJ-Hyper PLA-175S1-DE",
-            "HJ-Hyper PLA-175S1-US"
-          ],
-          "hex": "c0c0c0"
-        },
-        {
-          "name": "White",
-          "codes": [
-            "HJ-Hyper PLA-175W1-DE",
-            "HJ-Hyper PLA-175W1-US"
-          ],
-          "hex": "f5f5f5"
-        }
-      ]
-    },
-    {
-      "name": "Crystal Rainbow {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Flame",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175FL1-US"
-          ],
-          "hexes": [
-            "ff4500",
-            "ff6b35",
-            "ffd700",
-            "ff8c00"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Galaxy",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175GA1-US"
-          ],
-          "hexes": [
-            "1a1a2e",
-            "4a148c",
-            "1565c0",
-            "ffd700"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Glacier",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175TBW1-US"
-          ],
-          "hexes": [
-            "a8d8ea",
-            "81d4fa",
-            "b3e5fc",
-            "e1f5fe"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Late Autumn",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175LA1-US"
-          ],
-          "hexes": [
-            "d35400",
-            "e67e22",
-            "f1c40f",
-            "8b4513"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Maple Leaf",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175MF1-US"
-          ],
-          "hexes": [
-            "c0392b",
-            "e74c3c",
-            "f39c12",
-            "d35400"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Nebulae",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175TBP1-US"
-          ],
-          "hexes": [
-            "4b0082",
-            "8e24aa",
-            "3949ab",
-            "e040fb"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Prairie",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175TBG1-US"
-          ],
-          "hexes": [
-            "7cb342",
-            "aed581",
-            "fff176",
-            "81c784"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Wheat Field",
-          "codes": [
-            "HJ-PLA-CrystalRainbow-175WF1-US"
-          ],
-          "hexes": [
-            "f4d03f",
-            "f9e79f",
-            "f5b041",
-            "d4ac0d"
-          ],
-          "multi_color_direction": "longitudinal"
-        }
-      ],
-      "finish": "glossy",
-      "multi_color_direction": "longitudinal"
-    },
-    {
-      "name": "Matte {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Almond Yellow",
-          "codes": [
-            "HJ-Matte PLA-175Y1KG-DE",
-            "HJ-Matte PLA-175Y1KG-US"
-          ],
-          "hex": "efdecd"
-        },
-        {
-          "name": "Dark Grey",
-          "codes": [
-            "HJ-Matte PLA-175DH1KG-DE",
-            "HJ-Matte PLA-175DH1KG-US"
-          ],
-          "hex": "4a4a4a"
-        },
-        {
-          "name": "Deep Black",
-          "codes": [
-            "HJ-Matte PLA-175DP1KG-DE",
-            "HJ-Matte PLA-175DP1KG-US"
-          ],
-          "hex": "1a1a1a"
-        },
-        {
-          "name": "Light Blue",
-          "codes": [
-            "HJ-Matte PLA-175LU1KG-DE",
-            "HJ-Matte PLA-175LU1KG-US"
-          ],
-          "hex": "87ceeb"
-        },
-        {
-          "name": "Light Khaki",
-          "codes": [
-            "HJ-Matte PLA-175LK1KG-DE",
-            "HJ-Matte PLA-175LK1KG-US"
-          ],
-          "hex": "808080"
-        },
-        {
-          "name": "Milky White",
-          "codes": [
-            "HJ-Matte PLA-175NW1KG-DE",
-            "HJ-Matte PLA-175NW1KG-US"
-          ],
-          "hex": "faf8f5"
-        },
-        {
-          "name": "Mint Green",
-          "codes": [
-            "HJ-Matte PLA-175MG1KG-DE",
-            "HJ-Matte PLA-175MG1KG-US"
-          ],
-          "hex": "98ff98"
-        },
-        {
-          "name": "Morandi Purple",
-          "codes": [
-            "HJ-Matte PLA-175Z1KG-DE",
-            "HJ-Matte PLA-175Z1KG-US"
-          ],
-          "hex": "9b8ec4"
-        },
-        {
-          "name": "Peach Pink",
-          "codes": [
-            "HJ-Matte PLA-175P1KG-DE",
-            "HJ-Matte PLA-175P1KG-US"
-          ],
-          "hex": "ff69b4"
-        },
-        {
-          "name": "Tangerine",
-          "codes": [
-            "HJ-Matte PLA-175O1KG-DE",
-            "HJ-Matte PLA-175O1KG-US"
-          ],
-          "hex": "808080"
-        }
-      ],
-      "finish": "matte"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Blue",
-          "codes": [
-            "HJ-PETG-175SU1KG-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Green",
-          "codes": [
-            "HJ-PETG-175G1KG-US"
-          ],
-          "hex": "2e7d32"
-        },
-        {
-          "name": "Natural",
-          "codes": [
-            "HJ-PETG-175SN1KG-US"
-          ],
-          "hex": "d4c4a8"
-        },
-        {
-          "name": "Orange",
-          "codes": [
-            "HJ-PETG-175SO1KG-US"
-          ],
-          "hex": "ff8c00"
-        },
-        {
-          "name": "Solid Black",
-          "codes": [
-            "HJ-PETG-175SB1KG-US-001"
-          ],
-          "hex": "1a1a1a"
-        },
-        {
-          "name": "Solid Blue",
-          "codes": [
-            "HJ-PETG-175U1KG-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Solid Grey",
-          "codes": [
-            "HJ-PETG-175SH1KG-US-001"
-          ],
-          "hex": "808080"
-        },
-        {
-          "name": "Solid Red",
-          "codes": [
-            "HJ-PETG-175SR1KG-US"
-          ],
-          "hex": "c41e2a"
-        },
-        {
-          "name": "Solid Silver",
-          "codes": [
-            "HJ-PETG-175SS1KG-US"
-          ],
-          "hex": "c0c0c0"
-        },
-        {
-          "name": "Solid White",
-          "codes": [
-            "HJ-PETG-175SW1KG-US-001"
-          ],
-          "hex": "f5f5f5"
-        }
-      ]
-    },
-    {
-      "name": "Lite {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Blue",
-          "codes": [
-            "HJ-PLA Lite-175U1KG-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Fire Engine Red",
-          "codes": [
-            "HJ-PLA Lite-175FR1KG-US"
-          ],
-          "hex": "ce2029"
-        },
-        {
-          "name": "Green",
-          "codes": [
-            "HJ-PLA Lite-175G1KG-US"
-          ],
-          "hex": "2e7d32"
-        },
-        {
-          "name": "Lite Black",
-          "codes": [
-            "HJ-PLA Lite-175B1KG-US"
-          ],
-          "hex": "1a1a1a"
-        },
-        {
-          "name": "Lite Cold White",
-          "codes": [
-            "HJ-PLA Lite-175CW1KG-US"
-          ],
-          "hex": "f5f5f5"
-        },
-        {
-          "name": "Lite Grey",
-          "codes": [
-            "HJ-PLA Lite-175H1KG-US"
-          ],
-          "hex": "808080"
-        },
-        {
-          "name": "Red",
-          "codes": [
-            "HJ-PLA Lite-175R1KG-US"
-          ],
-          "hex": "c41e2a"
-        },
-        {
-          "name": "Very Peri",
-          "codes": [
-            "HJ-PLA Lite-175F1KG-US"
-          ],
-          "hex": "6667ab"
-        },
-        {
-          "name": "White",
-          "codes": [
-            "HJ-PLA Lite-175W1KG-US"
-          ],
-          "hex": "f5f5f5"
-        },
-        {
-          "name": "Yellow",
-          "codes": [
-            "HJ-PLA Lite-175Y1KG-US"
-          ],
-          "hex": "ffd700"
-        }
-      ]
-    },
-    {
-      "name": "Pro {color_name}",
-      "material": "PLA+",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Beige",
-          "codes": [
-            "HJ-PLA Pro-175BG1-US"
-          ],
-          "hex": "d4b896"
-        },
-        {
-          "name": "Black",
-          "codes": [
-            "HJ-PLA Pro-175B1KG -DE",
-            "HJ-PLA Pro-175B1KG -US"
-          ],
-          "hex": "1a1a1a"
-        },
-        {
-          "name": "Blue",
-          "codes": [
-            "HJ-PLA Pro-175U1KG -DE",
-            "HJ-PLA Pro-175U1KG -US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Bone White",
-          "codes": [
-            "HJ-PLA Pro-175BW1"
-          ],
-          "hex": "f5f5f5"
-        },
-        {
-          "name": "Brown",
-          "codes": [
-            "HJ-PLA Pro-175C1",
-            "HJ-PLA Pro-175C1-DE"
-          ],
-          "hex": "8b4513"
-        },
-        {
-          "name": "Cold White",
-          "codes": [
-            "HJ-PLA Pro-175W1KG -DE",
-            "HJ-PLA Pro-175W1KG -US"
-          ],
-          "hex": "f5f5f5"
-        },
-        {
-          "name": "Green",
-          "codes": [
-            "HJ-PLA Pro-175G1-US"
-          ],
-          "hex": "2e7d32"
-        },
-        {
-          "name": "Grey",
-          "codes": [
-            "HJ-PLA Pro-175H1KG -DE",
-            "HJ-PLA Pro-175H1KG -US"
-          ],
-          "hex": "808080"
-        },
-        {
-          "name": "Light Blue",
-          "codes": [
-            "HJ-PLA Pro-175D1-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Orange",
-          "codes": [
-            "HJ-PLA Pro-175O1-DE",
-            "HJ-PLA Pro-175O1-US"
-          ],
-          "hex": "ff8c00"
-        },
-        {
-          "name": "Peak Green",
-          "codes": [
-            "HJ-PLA Pro-175V1"
-          ],
-          "hex": "2e7d32"
-        },
-        {
-          "name": "Pink",
-          "codes": [
-            "HJ-PLA Pro-175P1-DE",
-            "HJ-PLA Pro-175P1-US"
-          ],
-          "hex": "ff69b4"
-        },
-        {
-          "name": "Purple",
-          "codes": [
-            "HJ-PLA Pro-175Z1-US"
-          ],
-          "hex": "800080"
-        },
-        {
-          "name": "Red",
-          "codes": [
-            "HJ-PLA Pro-175R1KG -DE",
-            "HJ-PLA Pro-175R1KG -US"
-          ],
-          "hex": "c41e2a"
-        },
-        {
-          "name": "Silver",
-          "codes": [
-            "HJ-PLA Pro-175S1-US",
-            "HJ-PLA Pro-175S1KG -US"
-          ],
-          "hex": "c0c0c0"
-        },
-        {
-          "name": "Yellow",
-          "codes": [
-            "HJ-PLA Pro-175Y1-DE",
-            "HJ-PLA Pro-175Y1-US"
-          ],
-          "hex": "ffd700"
-        }
-      ]
-    },
-    {
-      "name": "Rapid {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Black",
-          "codes": [
-            "HJ-PLA HS-175B1KG-US"
-          ],
-          "hex": "1a1a1a"
-        },
-        {
-          "name": "Blue",
-          "codes": [
-            "HJ-PLA HS-175U1KG-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Grey",
-          "codes": [
-            "HJ-PLA HS-175H1KG-US"
-          ],
-          "hex": "808080"
-        },
-        {
-          "name": "Orange",
-          "codes": [
-            "HJ-PLA HS-175O1KG-US"
-          ],
-          "hex": "ff8c00"
-        },
-        {
-          "name": "Red",
-          "codes": [
-            "HJ-PLA HS-175R1KG-US"
-          ],
-          "hex": "c41e2a"
-        },
-        {
-          "name": "White",
-          "codes": [
-            "HJ-PLA HS-175W1KG-US"
-          ],
-          "hex": "f5f5f5"
-        },
-        {
-          "name": "Yellow",
-          "codes": [
-            "HJ-PLA HS-175Y1KG-US"
-          ],
-          "hex": "ffd700"
-        }
-      ]
-    },
-    {
-      "name": "Silk Magic Dual {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Black & Gold",
-          "codes": [
-            "HJ-PLA-SilkMagic-175BG1-US"
-          ],
-          "hexes": [
-            "1a1a1a",
-            "ffd700"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Black & Green",
-          "codes": [
-            "HJ-PLA-SilkMagic-175BE1-US"
-          ],
-          "hexes": [
-            "1a1a1a",
-            "2e7d32"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Black & Purple",
-          "codes": [
-            "HJ-PLA-SilkMagic-175BP1-US"
-          ],
-          "hexes": [
-            "1a1a1a",
-            "800080"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Black & Red",
-          "codes": [
-            "HJ-PLA-SilkMagic-175BR1-US"
-          ],
-          "hexes": [
-            "1a1a1a",
-            "c41e2a"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue & Green",
-          "codes": [
-            "HJ-PLA-SilkMagic-175LG1-US"
-          ],
-          "hexes": [
-            "1e3a8a",
-            "2e7d32"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue & Purple",
-          "codes": [
-            "HJ-PLA-SilkMagic-175LP1-US"
-          ],
-          "hexes": [
-            "1e3a8a",
-            "800080"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue & Silver",
-          "codes": [
-            "HJ-PLA-SilkMagic-175LS1-US"
-          ],
-          "hexes": [
-            "1e3a8a",
-            "c0c0c0"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Gold & Silver",
-          "codes": [
-            "HJ-PLA-SilkMagic-175GS1-US"
-          ],
-          "hexes": [
-            "ffd700",
-            "c0c0c0"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Purple & Gold",
-          "codes": [
-            "HJ-PLA-SilkMagic-175PD1-US"
-          ],
-          "hexes": [
-            "800080",
-            "ffd700"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Purple & Green",
-          "codes": [
-            "HJ-PLA-SilkMagic-175PG1-US"
-          ],
-          "hexes": [
-            "800080",
-            "2e7d32"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red & Blue",
-          "codes": [
-            "HJ-PLA-SilkMagic-175RL1-US"
-          ],
-          "hexes": [
-            "c41e2a",
-            "1e3a8a"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red & Gold",
-          "codes": [
-            "HJ-PLA-SilkMagic-175RG1-US"
-          ],
-          "hexes": [
-            "c41e2a",
-            "ffd700"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red & Green",
-          "codes": [
-            "HJ-PLA-SilkMagic-175RE1-US"
-          ],
-          "hexes": [
-            "c41e2a",
-            "2e7d32"
-          ],
-          "multi_color_direction": "coaxial"
-        }
-      ],
-      "finish": "glossy",
-      "multi_color_direction": "coaxial"
-    },
-    {
-      "name": "Silk Mystic Tri {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Black-Red-Gold",
-          "codes": [
-            "HJ-PLA-SilkMystic-175BRG1-US"
-          ],
-          "hexes": [
-            "1a1a1a",
-            "c41e2a",
-            "ffd700"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue-Green-Orange",
-          "codes": [
-            "HJ-PLA-SilkMystic-175LOG1-US"
-          ],
-          "hexes": [
-            "1e3a8a",
-            "2e7d32",
-            "ff8c00"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue-Purple-Red",
-          "codes": [
-            "HJ-PLA-SilkMystic-175LPR1-US"
-          ],
-          "hexes": [
-            "1e3a8a",
-            "800080",
-            "c41e2a"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Gold-Silver-Copper",
-          "codes": [
-            "HJ-PLA-SilkMystic-175GSO1-US"
-          ],
-          "hexes": [
-            "ffd700",
-            "c0c0c0",
-            "b87333"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red-Gold-Purple",
-          "codes": [
-            "HJ-PLA-SilkMystic-175RGP1-US"
-          ],
-          "hexes": [
-            "c41e2a",
-            "ffd700",
-            "800080"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red-Green-Blue",
-          "codes": [
-            "HJ-PLA-SilkMystic-175RGL1-US"
-          ],
-          "hexes": [
-            "c41e2a",
-            "2e7d32",
-            "1e3a8a"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red-Yellow-Blue",
-          "codes": [
-            "HJ-PLA-SilkMystic-175RYB1-US"
-          ],
-          "hexes": [
-            "c41e2a",
-            "ffd700",
-            "1e3a8a"
-          ],
-          "multi_color_direction": "coaxial"
-        }
-      ],
-      "finish": "glossy",
-      "multi_color_direction": "coaxial"
-    },
-    {
-      "name": "Silk {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Blue",
-          "codes": [
-            "HJ-Silk PLA-175U1-DE",
-            "HJ-Silk PLA-175U1-US"
-          ],
-          "hex": "1e3a8a"
-        },
-        {
-          "name": "Bronze",
-          "codes": [
-            "HJ-Silk PLA-175BR1-DE",
-            "HJ-Silk PLA-175BR1-US"
-          ],
-          "hex": "cd7f32"
-        },
-        {
-          "name": "Copper",
-          "codes": [
-            "HJ-Silk PLA-175CO1KG-DE-001",
-            "HJ-Silk PLA-175CO1KG-US-001"
-          ],
-          "hex": "b87333"
-        },
-        {
-          "name": "Gold",
-          "codes": [
-            "HJ-Silk PLA-175J1KG-US-001"
-          ],
-          "hex": "ffd700"
-        },
-        {
-          "name": "Green",
-          "codes": [
-            "HJ-Silk PLA-175G1-DE",
-            "HJ-Silk PLA-175G1-US"
-          ],
-          "hex": "2e7d32"
-        },
-        {
-          "name": "Pink",
-          "codes": [
-            "HJ-Silk PLA-175P1-US"
-          ],
-          "hex": "ff69b4"
-        },
-        {
-          "name": "Purple",
-          "codes": [
-            "HJ-Silk PLA-175Z1-US"
-          ],
-          "hex": "800080"
-        },
-        {
-          "name": "Red",
-          "codes": [
-            "HJ-Silk PLA-175R1-US"
-          ],
-          "hex": "c41e2a"
-        },
-        {
-          "name": "Silver",
-          "codes": [
-            "HJ-Silk PLA-175S1KG-DE-001",
-            "HJ-Silk PLA-175S1KG-US-001"
-          ],
-          "hex": "c0c0c0"
-        },
-        {
-          "name": "White",
-          "codes": [
-            "HJ-Silk PLA-175W1-US"
-          ],
-          "hex": "f5f5f5"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "Silk Rainbow {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "country_of_origin": "CN",
-      "colors": [
-        {
-          "name": "Blood Orange",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175BN1-US"
-          ],
-          "hexes": [
-            "ff4500",
-            "ff6347",
-            "ff8c00",
-            "dc143c"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Coral Reef",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175CF1-US"
-          ],
-          "hexes": [
-            "ff7f50",
-            "ff6347",
-            "ffa07a",
-            "20b2aa"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Fiery Rose",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175LS1-US"
-          ],
-          "hexes": [
-            "ff0000",
-            "ff8800",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "8b00ff"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Ivy",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175IV1-US"
-          ],
-          "hexes": [
-            "228b22",
-            "32cd32",
-            "90ee90",
-            "006400"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Lavender",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175LD1-US"
-          ],
-          "hexes": [
-            "e6e6fa",
-            "d8bfd8",
-            "b19cd9",
-            "9370db"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Macaron",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175RBA1-US"
-          ],
-          "hexes": [
-            "ffb7c5",
-            "b5ead7",
-            "c7ceea",
-            "ffdac1"
-          ],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Tulipa",
-          "codes": [
-            "HJ-PLA-SilkRainbow-175TU1-US"
-          ],
-          "hexes": [
-            "ff6b8a",
-            "ff1493",
-            "ff69b4",
-            "db7093"
-          ],
-          "multi_color_direction": "longitudinal"
-        }
-      ],
-      "finish": "glossy",
-      "multi_color_direction": "longitudinal"
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-95A",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
+        210,
         230
       ],
       "bed_temp_range": [
@@ -1306,16 +28,1282 @@
         {
           "name": "Black",
           "codes": [
+            "HJ-Hyper PLA-175B1-DE",
+            "HJ-Hyper PLA-175B1-US"
+          ],
+          "hex": "111111"
+        },
+        {
+          "name": "Blue",
+          "codes": [
+            "HJ-Hyper PLA-175U1-DE",
+            "HJ-Hyper PLA-175U1-US"
+          ],
+          "hex": "1B4A94"
+        },
+        {
+          "name": "Cold White",
+          "codes": [
+            "HJ-Hyper PLA-175CW1-DE",
+            "HJ-Hyper PLA-175CW1-US"
+          ],
+          "hex": "D8DDE5"
+        },
+        {
+          "name": "Fire Engine Red",
+          "codes": [
+            "HJ-Hyper PLA-175FR1-DE",
+            "HJ-Hyper PLA-175FR1-US"
+          ],
+          "hex": "83282D"
+        },
+        {
+          "name": "Green",
+          "codes": [
+            "HJ-Hyper PLA-175G1-DE",
+            "HJ-Hyper PLA-175G1-US"
+          ],
+          "hex": "19912E"
+        },
+        {
+          "name": "Grey",
+          "codes": [
+            "HJ-Hyper PLA-175H1-DE",
+            "HJ-Hyper PLA-175H1-US"
+          ],
+          "hex": "495760"
+        },
+        {
+          "name": "Light Blue",
+          "codes": [
+            "HJ-Hyper PLA-175LU1-DE",
+            "HJ-Hyper PLA-175LU1-US"
+          ],
+          "hex": "7CBBF8"
+        },
+        {
+          "name": "Light Gray",
+          "codes": [
+            "HJ-Hyper PLA-175LH1-DE",
+            "HJ-Hyper PLA-175LH1-US"
+          ],
+          "hex": "567484"
+        },
+        {
+          "name": "Orange",
+          "codes": [
+            "HJ-Hyper PLA-175O1-DE",
+            "HJ-Hyper PLA-175O1-US"
+          ],
+          "hex": "F8632A"
+        },
+        {
+          "name": "Pink",
+          "codes": [
+            "HJ-Hyper PLA-175P1-DE",
+            "HJ-Hyper PLA-175P1-US"
+          ],
+          "hex": "FF5E6B"
+        },
+        {
+          "name": "Purple",
+          "codes": [
+            "HJ-Hyper PLA-175Z1-DE",
+            "HJ-Hyper PLA-175Z1-US"
+          ],
+          "hex": "C72F8C"
+        },
+        {
+          "name": "Silver",
+          "codes": [
+            "HJ-Hyper PLA-175S1-DE",
+            "HJ-Hyper PLA-175S1-US"
+          ],
+          "hex": "B1B0AE"
+        },
+        {
+          "name": "White",
+          "codes": [
+            "HJ-Hyper PLA-175W1-DE",
+            "HJ-Hyper PLA-175W1-US"
+          ],
+          "hex": "E3E0DC"
+        }
+      ]
+    },
+    {
+      "name": "Crystal Rainbow {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        220
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Flame",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175FL1-US"
+          ],
+          "hexes": [
+            "DF6360",
+            "F69875"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Galaxy",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175GA1-US"
+          ],
+          "hexes": [
+            "4D9CA1",
+            "948149"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Glacier",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175TBW1-US"
+          ],
+          "hexes": [
+            "32C0E4",
+            "C5EDF7"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Late Autumn",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175LA1-US"
+          ],
+          "hexes": [
+            "982316",
+            "E0861F",
+            "302438"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Maple Leaf",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175MF1-US"
+          ],
+          "hexes": [
+            "F1545E",
+            "EBA744",
+            "37806C"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Nebulae",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175TBP1-US"
+          ],
+          "hexes": [
+            "515FF4",
+            "571F60"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Prairie",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175TBG1-US"
+          ],
+          "hexes": [
+            "24D2D3",
+            "4BE5A5"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Wheat Field",
+          "codes": [
+            "HJ-PLA-CrystalRainbow-175WF1-US"
+          ],
+          "hexes": [
+            "F9AD29",
+            "73C749"
+          ],
+          "multi_color_direction": "longitudinal"
+        }
+      ],
+      "finish": "glossy",
+      "multi_color_direction": "longitudinal"
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Almond Yellow",
+          "codes": [
+            "HJ-Matte PLA-175Y1KG-DE",
+            "HJ-Matte PLA-175Y1KG-US"
+          ],
+          "hex": "FFF08C"
+        },
+        {
+          "name": "Dark Grey",
+          "codes": [
+            "HJ-Matte PLA-175DH1KG-DE",
+            "HJ-Matte PLA-175DH1KG-US"
+          ],
+          "hex": "4D5969"
+        },
+        {
+          "name": "Deep Black",
+          "codes": [
+            "HJ-Matte PLA-175DP1KG-DE",
+            "HJ-Matte PLA-175DP1KG-US"
+          ],
+          "hex": "000000"
+        },
+        {
+          "name": "Light Blue",
+          "codes": [
+            "HJ-Matte PLA-175LU1KG-DE",
+            "HJ-Matte PLA-175LU1KG-US"
+          ],
+          "hex": "3CD0F9"
+        },
+        {
+          "name": "Light Khaki",
+          "codes": [
+            "HJ-Matte PLA-175LK1KG-DE",
+            "HJ-Matte PLA-175LK1KG-US"
+          ],
+          "hex": "E3DDCA"
+        },
+        {
+          "name": "Milky White",
+          "codes": [
+            "HJ-Matte PLA-175NW1KG-DE",
+            "HJ-Matte PLA-175NW1KG-US"
+          ],
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Mint Green",
+          "codes": [
+            "HJ-Matte PLA-175MG1KG-DE",
+            "HJ-Matte PLA-175MG1KG-US"
+          ],
+          "hex": "A7E9C6"
+        },
+        {
+          "name": "Morandi Purple",
+          "codes": [
+            "HJ-Matte PLA-175Z1KG-DE",
+            "HJ-Matte PLA-175Z1KG-US"
+          ],
+          "hex": "C26367"
+        },
+        {
+          "name": "Peach Pink",
+          "codes": [
+            "HJ-Matte PLA-175P1KG-DE",
+            "HJ-Matte PLA-175P1KG-US"
+          ],
+          "hex": "FFC0CB"
+        },
+        {
+          "name": "Tangerine",
+          "codes": [
+            "HJ-Matte PLA-175O1KG-DE",
+            "HJ-Matte PLA-175O1KG-US"
+          ],
+          "hex": "FF8900"
+        }
+      ],
+      "finish": "matte"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        270
+      ],
+      "bed_temp_range": [
+        75,
+        90
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "codes": [
+            "HJ-PETG-175SU1KG-US"
+          ],
+          "hex": "000CBF"
+        },
+        {
+          "name": "Green",
+          "codes": [
+            "HJ-PETG-175G1KG-US"
+          ],
+          "hex": "10D059"
+        },
+        {
+          "name": "Natural",
+          "codes": [
+            "HJ-PETG-175SN1KG-US"
+          ],
+          "hex": "E1D9E8"
+        },
+        {
+          "name": "Orange",
+          "codes": [
+            "HJ-PETG-175SO1KG-US"
+          ],
+          "hex": "FE7B04"
+        },
+        {
+          "name": "Solid Black",
+          "codes": [
+            "HJ-PETG-175SB1KG-US-001"
+          ],
+          "hex": "171719"
+        },
+        {
+          "name": "Solid Blue",
+          "codes": [
+            "HJ-PETG-175U1KG-US"
+          ],
+          "hex": "1A3373"
+        },
+        {
+          "name": "Solid Grey",
+          "codes": [
+            "HJ-PETG-175SH1KG-US-001"
+          ],
+          "hex": "707588"
+        },
+        {
+          "name": "Solid Red",
+          "codes": [
+            "HJ-PETG-175SR1KG-US"
+          ],
+          "hex": "FD5958"
+        },
+        {
+          "name": "Solid Silver",
+          "codes": [
+            "HJ-PETG-175SS1KG-US"
+          ],
+          "hex": "D6DBDE"
+        },
+        {
+          "name": "Solid White",
+          "codes": [
+            "HJ-PETG-175SW1KG-US-001"
+          ],
+          "hex": "FCFAFF"
+        }
+      ]
+    },
+    {
+      "name": "Lite {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "codes": [
+            "HJ-PLA Lite-175U1KG-US"
+          ],
+          "hex": "1E3E93"
+        },
+        {
+          "name": "Fire Engine Red",
+          "codes": [
+            "HJ-PLA Lite-175FR1KG-US"
+          ],
+          "hex": "93181D"
+        },
+        {
+          "name": "Green",
+          "codes": [
+            "HJ-PLA Lite-175G1KG-US"
+          ],
+          "hex": "0E2B31"
+        },
+        {
+          "name": "Lite Black",
+          "codes": [
+            "HJ-PLA Lite-175B1KG-US"
+          ],
+          "hex": "111112"
+        },
+        {
+          "name": "Lite Cold White",
+          "codes": [
+            "HJ-PLA Lite-175CW1KG-US"
+          ],
+          "hex": "F5F5F8"
+        },
+        {
+          "name": "Lite Grey",
+          "codes": [
+            "HJ-PLA Lite-175H1KG-US"
+          ],
+          "hex": "888889"
+        },
+        {
+          "name": "Red",
+          "codes": [
+            "HJ-PLA Lite-175R1KG-US"
+          ],
+          "hex": "FF443B"
+        },
+        {
+          "name": "Very Peri",
+          "codes": [
+            "HJ-PLA Lite-175F1KG-US"
+          ],
+          "hex": "6A74CB"
+        },
+        {
+          "name": "White",
+          "codes": [
+            "HJ-PLA Lite-175W1KG-US"
+          ],
+          "hex": "FBEDE6"
+        },
+        {
+          "name": "Yellow",
+          "codes": [
+            "HJ-PLA Lite-175Y1KG-US"
+          ],
+          "hex": "FEEC01"
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "PLA+",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Beige",
+          "codes": [
+            "HJ-PLA Pro-175BG1-US"
+          ],
+          "hex": "F1D0B3"
+        },
+        {
+          "name": "Black",
+          "codes": [
+            "HJ-PLA Pro-175B1KG -DE",
+            "HJ-PLA Pro-175B1KG -US"
+          ],
+          "hex": "111112"
+        },
+        {
+          "name": "Blue",
+          "codes": [
+            "HJ-PLA Pro-175U1KG -DE",
+            "HJ-PLA Pro-175U1KG -US"
+          ],
+          "hex": "0259FA"
+        },
+        {
+          "name": "Bone White",
+          "codes": [
+            "HJ-PLA Pro-175BW1"
+          ],
+          "hex": "D8C9A2"
+        },
+        {
+          "name": "Brown",
+          "codes": [
+            "HJ-PLA Pro-175C1",
+            "HJ-PLA Pro-175C1-DE"
+          ],
+          "hex": "4D2E1A"
+        },
+        {
+          "name": "Cold White",
+          "codes": [
+            "HJ-PLA Pro-175W1KG -DE",
+            "HJ-PLA Pro-175W1KG -US"
+          ],
+          "hex": "F5F5F7"
+        },
+        {
+          "name": "Green",
+          "codes": [
+            "HJ-PLA Pro-175G1-US"
+          ],
+          "hex": "11454B"
+        },
+        {
+          "name": "Grey",
+          "codes": [
+            "HJ-PLA Pro-175H1KG -DE",
+            "HJ-PLA Pro-175H1KG -US"
+          ],
+          "hex": "6B7084"
+        },
+        {
+          "name": "Light Blue",
+          "codes": [
+            "HJ-PLA Pro-175D1-US"
+          ],
+          "hex": "3CD0F9"
+        },
+        {
+          "name": "Orange",
+          "codes": [
+            "HJ-PLA Pro-175O1-DE",
+            "HJ-PLA Pro-175O1-US"
+          ],
+          "hex": "FF7D31"
+        },
+        {
+          "name": "Peak Green",
+          "codes": [
+            "HJ-PLA Pro-175V1"
+          ],
+          "hex": "4BCB42"
+        },
+        {
+          "name": "Pink",
+          "codes": [
+            "HJ-PLA Pro-175P1-DE",
+            "HJ-PLA Pro-175P1-US"
+          ],
+          "hex": "FC737D"
+        },
+        {
+          "name": "Purple",
+          "codes": [
+            "HJ-PLA Pro-175Z1-US"
+          ],
+          "hex": "843C9F"
+        },
+        {
+          "name": "Red",
+          "codes": [
+            "HJ-PLA Pro-175R1KG -DE",
+            "HJ-PLA Pro-175R1KG -US"
+          ],
+          "hex": "D62F36"
+        },
+        {
+          "name": "Silver",
+          "codes": [
+            "HJ-PLA Pro-175S1-US",
+            "HJ-PLA Pro-175S1KG -US"
+          ],
+          "hex": "D3D3D3"
+        },
+        {
+          "name": "Yellow",
+          "codes": [
+            "HJ-PLA Pro-175Y1-DE",
+            "HJ-PLA Pro-175Y1-US"
+          ],
+          "hex": "FEE300"
+        }
+      ]
+    },
+    {
+      "name": "Rapid {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "codes": [
+            "HJ-PLA HS-175B1KG-US"
+          ],
+          "hex": "191A1C"
+        },
+        {
+          "name": "Blue",
+          "codes": [
+            "HJ-PLA HS-175U1KG-US"
+          ],
+          "hex": "043A86"
+        },
+        {
+          "name": "Grey",
+          "codes": [
+            "HJ-PLA HS-175H1KG-US"
+          ],
+          "hex": "A09DA6"
+        },
+        {
+          "name": "Orange",
+          "codes": [
+            "HJ-PLA HS-175O1KG-US"
+          ],
+          "hex": "FE6E37"
+        },
+        {
+          "name": "Red",
+          "codes": [
+            "HJ-PLA HS-175R1KG-US"
+          ],
+          "hex": "F8211E"
+        },
+        {
+          "name": "White",
+          "codes": [
+            "HJ-PLA HS-175W1KG-US"
+          ],
+          "hex": "ECEBE7"
+        },
+        {
+          "name": "Yellow",
+          "codes": [
+            "HJ-PLA HS-175Y1KG-US"
+          ],
+          "hex": "FEBF24"
+        }
+      ]
+    },
+    {
+      "name": "Silk Magic Dual {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        220
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black & Gold",
+          "codes": [
+            "HJ-PLA-SilkMagic-175BG1-US"
+          ],
+          "hexes": [
+            "080808",
+            "FDAE49"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Black & Green",
+          "codes": [
+            "HJ-PLA-SilkMagic-175BE1-US"
+          ],
+          "hexes": [
+            "080808",
+            "00DFA3"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Black & Purple",
+          "codes": [
+            "HJ-PLA-SilkMagic-175BP1-US"
+          ],
+          "hexes": [
+            "080808",
+            "953ECD"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Black & Red",
+          "codes": [
+            "HJ-PLA-SilkMagic-175BR1-US"
+          ],
+          "hexes": [
+            "FB323A",
+            "292927"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Blue & Green",
+          "codes": [
+            "HJ-PLA-SilkMagic-175LG1-US"
+          ],
+          "hexes": [
+            "0038BF",
+            "116D48"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Blue & Purple",
+          "codes": [
+            "HJ-PLA-SilkMagic-175LP1-US"
+          ],
+          "hexes": [
+            "2B6EF1",
+            "9C37D3"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Blue & Silver",
+          "codes": [
+            "HJ-PLA-SilkMagic-175LS1-US"
+          ],
+          "hexes": [
+            "0C51C6",
+            "E3EAF4"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Gold & Silver",
+          "codes": [
+            "HJ-PLA-SilkMagic-175GS1-US"
+          ],
+          "hexes": [
+            "FECC5D",
+            "E3EAF4"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Purple & Gold",
+          "codes": [
+            "HJ-PLA-SilkMagic-175PD1-US"
+          ],
+          "hexes": [
+            "9C37D3",
+            "FCD35D"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Purple & Green",
+          "codes": [
+            "HJ-PLA-SilkMagic-175PG1-US"
+          ],
+          "hexes": [
+            "CB329C",
+            "00905C"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Red & Blue",
+          "codes": [
+            "HJ-PLA-SilkMagic-175RL1-US"
+          ],
+          "hexes": [
+            "E135A1",
+            "49B8EF"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Red & Gold",
+          "codes": [
+            "HJ-PLA-SilkMagic-175RG1-US"
+          ],
+          "hexes": [
+            "FE2B34",
+            "FFC255"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Red & Green",
+          "codes": [
+            "HJ-PLA-SilkMagic-175RE1-US"
+          ],
+          "hexes": [
+            "F33267",
+            "40CF4F"
+          ],
+          "multi_color_direction": "coaxial"
+        }
+      ],
+      "finish": "glossy",
+      "multi_color_direction": "coaxial"
+    },
+    {
+      "name": "Silk Mystic Tri {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        220
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black-Red-Gold",
+          "codes": [
+            "HJ-PLA-SilkMystic-175BRG1-US"
+          ],
+          "hexes": [
+            "313234",
+            "EA4857",
+            "FECC5D"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Blue-Green-Orange",
+          "codes": [
+            "HJ-PLA-SilkMystic-175LOG1-US"
+          ],
+          "hexes": [
+            "1A52E7",
+            "54FD88",
+            "FF8B64"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Blue-Purple-Red",
+          "codes": [
+            "HJ-PLA-SilkMystic-175LPR1-US"
+          ],
+          "hexes": [
+            "2976D6",
+            "983AD8",
+            "DA5292"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Gold-Silver-Copper",
+          "codes": [
+            "HJ-PLA-SilkMystic-175GSO1-US"
+          ],
+          "hexes": [
+            "FECC5D",
+            "E3EAF4",
+            "BD5C4C"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Red-Gold-Purple",
+          "codes": [
+            "HJ-PLA-SilkMystic-175RGP1-US"
+          ],
+          "hexes": [
+            "FC5078",
+            "FEC957",
+            "833DAD"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Red-Green-Blue",
+          "codes": [
+            "HJ-PLA-SilkMystic-175RGL1-US"
+          ],
+          "hexes": [
+            "DB43A5",
+            "138456",
+            "2572D0"
+          ],
+          "multi_color_direction": "coaxial"
+        },
+        {
+          "name": "Red-Yellow-Blue",
+          "codes": [
+            "HJ-PLA-SilkMystic-175RYB1-US"
+          ],
+          "hexes": [
+            "FC5078",
+            "FCF366",
+            "2B7DD1"
+          ],
+          "multi_color_direction": "coaxial"
+        }
+      ],
+      "finish": "glossy",
+      "multi_color_direction": "coaxial"
+    },
+    {
+      "name": "Silk {color_name}",
+      "material": "PLA",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "codes": [
+            "HJ-Silk PLA-175U1-DE",
+            "HJ-Silk PLA-175U1-US"
+          ],
+          "hex": "035FF0"
+        },
+        {
+          "name": "Bronze",
+          "codes": [
+            "HJ-Silk PLA-175BR1-DE",
+            "HJ-Silk PLA-175BR1-US"
+          ],
+          "hex": "5C532F"
+        },
+        {
+          "name": "Copper",
+          "codes": [
+            "HJ-Silk PLA-175CO1KG-DE-001",
+            "HJ-Silk PLA-175CO1KG-US-001"
+          ],
+          "hex": "DC7D49"
+        },
+        {
+          "name": "Gold",
+          "codes": [
+            "HJ-Silk PLA-175J1KG-US-001"
+          ],
+          "hex": "FEBE26"
+        },
+        {
+          "name": "Green",
+          "codes": [
+            "HJ-Silk PLA-175G1-DE",
+            "HJ-Silk PLA-175G1-US"
+          ],
+          "hex": "1BE11A"
+        },
+        {
+          "name": "Pink",
+          "codes": [
+            "HJ-Silk PLA-175P1-US"
+          ],
+          "hex": "F0B5C2"
+        },
+        {
+          "name": "Purple",
+          "codes": [
+            "HJ-Silk PLA-175Z1-US"
+          ],
+          "hex": "854193"
+        },
+        {
+          "name": "Red",
+          "codes": [
+            "HJ-Silk PLA-175R1-US"
+          ],
+          "hex": "BB1210"
+        },
+        {
+          "name": "Silver",
+          "codes": [
+            "HJ-Silk PLA-175S1KG-DE-001",
+            "HJ-Silk PLA-175S1KG-US-001"
+          ],
+          "hex": "E8E4E4"
+        },
+        {
+          "name": "White",
+          "codes": [
+            "HJ-Silk PLA-175W1-US"
+          ],
+          "hex": "E5E7EB"
+        }
+      ],
+      "finish": "glossy"
+    },
+    {
+      "name": "Silk Rainbow {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blood Orange",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175BN1-US"
+          ],
+          "hexes": [
+            "D64132",
+            "FF7939",
+            "D2A64D"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Coral Reef",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175CF1-US"
+          ],
+          "hexes": [
+            "EEDA6A",
+            "216F73",
+            "9D5583"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Fiery Rose",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175LS1-US"
+          ],
+          "hexes": [
+            "E21F18",
+            "FD6A1A"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Ivy",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175IV1-US"
+          ],
+          "hexes": [
+            "FAD867",
+            "85B84F",
+            "2A7087"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Lavender",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175LD1-US"
+          ],
+          "hexes": [
+            "85B5D9",
+            "BF9AD8",
+            "C5A165"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Macaron",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175RBA1-US"
+          ],
+          "hexes": [
+            "96D7CB",
+            "F6A6A6",
+            "E3D75F"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Tulipa",
+          "codes": [
+            "HJ-PLA-SilkRainbow-175TU1-US"
+          ],
+          "hexes": [
+            "D33E37",
+            "779861",
+            "FCC187"
+          ],
+          "multi_color_direction": "longitudinal"
+        }
+      ],
+      "finish": "glossy",
+      "multi_color_direction": "longitudinal"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "codes": [
             "HJ-TPU-95A175B1"
           ],
-          "hex": "1a1a1a"
+          "hex": "000000"
         },
         {
           "name": "Clear",
           "codes": [
             "HJ-TPU-95A175N1"
           ],
-          "hex": "ffffff",
+          "hex": "E7E6E4",
           "translucent": true
         },
         {
@@ -1323,14 +1311,14 @@
           "codes": [
             "HJ-TPU-95A175H1"
           ],
-          "hex": "808080"
+          "hex": "A0A4A7"
         },
         {
           "name": "Transparent Blue",
           "codes": [
             "HJ-TPU-95A175GU1"
           ],
-          "hex": "6eb5ff",
+          "hex": "1094E7",
           "translucent": true
         },
         {
@@ -1338,7 +1326,7 @@
           "codes": [
             "HJ-TPU-95A175GR1"
           ],
-          "hex": "ff6b6b",
+          "hex": "D21112",
           "translucent": true
         },
         {
@@ -1346,7 +1334,7 @@
           "codes": [
             "HJ-TPU-95A175W1"
           ],
-          "hex": "f5f5f5"
+          "hex": "FFFFFF"
         }
       ]
     },
@@ -1357,14 +1345,15 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
         1.75
       ],
       "extruder_temp_range": [
-        190,
+        210,
         220
       ],
       "bed_temp_range": [
@@ -1378,10 +1367,244 @@
           "codes": [
             "HJ-Wood PLA-175N1"
           ],
-          "hex": "c4a574"
+          "hex": "F0DBA6"
         }
       ],
       "fill": "wood"
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "PLA+",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Lilac",
+          "hex": "ECB0EF"
+        },
+        {
+          "name": "Baby Blue",
+          "hex": "C5F4FF"
+        }
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "finish": "matte",
+      "colors": [
+        {
+          "name": "Strawberry Red",
+          "hex": "FE6371"
+        },
+        {
+          "name": "Morandi Green",
+          "hex": "144D5C"
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "DE3135"
+        },
+        {
+          "name": "Brown",
+          "hex": "8C6B67"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "748265"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Transparent Orange",
+          "hex": "FE9202",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Pink",
+          "hex": "FE7F96",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "EBF205",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "6AE740",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Purple",
+          "hex": "9E2081",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS+",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        95,
+        110
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "EEEBE5"
+        },
+        {
+          "name": "Grey",
+          "hex": "606A83"
+        },
+        {
+          "name": "Red",
+          "hex": "FC6F61"
+        },
+        {
+          "name": "Green",
+          "hex": "39B3B8"
+        },
+        {
+          "name": "Clear",
+          "hex": "E2E2E4"
+        },
+        {
+          "name": "Brown",
+          "hex": "604340"
+        },
+        {
+          "name": "Blue",
+          "hex": "3160AE"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA-CF",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 168.7,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CN",
+      "fill": "carbon fiber",
+      "finish": "matte",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "363538"
+        },
+        {
+          "name": "Brown",
+          "hex": "626255"
+        },
+        {
+          "name": "Green",
+          "hex": "5C6E64"
+        },
+        {
+          "name": "Red",
+          "hex": "735851"
+        },
+        {
+          "name": "Purple",
+          "hex": "5E566B"
+        }
+      ]
     }
   ]
 }
