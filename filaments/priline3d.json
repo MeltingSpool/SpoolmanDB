@@ -2,8 +2,8 @@
   "manufacturer": "PRILINE 3D",
   "filaments": [
     {
-      "name": "95A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-95A",
       "density": 1.21,
       "weights": [
         {
@@ -39,8 +39,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "98A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-98A",
       "density": 1.24,
       "weights": [
         {

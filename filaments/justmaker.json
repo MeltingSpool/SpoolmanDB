@@ -2,8 +2,8 @@
   "manufacturer": "JUSTMAKER",
   "filaments": [
     {
-      "name": "64D {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-64D",
       "density": 1.24,
       "weights": [
         {
@@ -47,8 +47,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "68D {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-68D",
       "density": 1.21,
       "weights": [
         {
@@ -76,8 +76,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "95A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-95A",
       "density": 1.24,
       "weights": [
         {

@@ -2,7 +2,7 @@
   "manufacturer": "NOCTUO",
   "filaments": [
     {
-      "name": "ABS ESD {color_name}",
+      "name": "{color_name}",
       "material": "ABS+ESD",
       "density": 1.12,
       "weights": [

@@ -2,8 +2,8 @@
   "manufacturer": "SA Filament",
   "filaments": [
     {
-      "name": "98A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-98A",
       "density": 1.21,
       "weights": [
         {

@@ -316,7 +316,7 @@
       "country_of_origin": "FR"
     },
     {
-      "name": "ABS CF {color_name}",
+      "name": "{color_name}",
       "material": "ABS-CF",
       "density": 1.05,
       "weights": [

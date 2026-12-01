@@ -32,7 +32,7 @@
       ]
     },
     {
-      "name": "BVOH {color_name}",
+      "name": "{color_name}",
       "material": "BVOH",
       "density": 1.14,
       "weights": [
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.08,
       "weights": [
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.08,
       "weights": [
@@ -218,7 +218,7 @@
       ]
     },
     {
-      "name": "PA12 CF {color_name}",
+      "name": "{color_name}",
       "material": "PA12-CF",
       "density": 1.07,
       "fill": "carbon fiber",
@@ -249,8 +249,8 @@
       ]
     },
     {
-      "name": "TPU 98A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-98A",
       "density": 1.18,
       "weights": [
         {
@@ -281,8 +281,8 @@
       ]
     },
     {
-      "name": "TPU 98A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-98A",
       "density": 1.18,
       "weights": [
         {
