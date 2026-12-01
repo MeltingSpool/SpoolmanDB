@@ -357,7 +357,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "D9D8DE"
+          "hex": "D9D8DE",
+          "translucent": true
         },
         {
           "name": "White",
@@ -437,7 +438,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "F5F5F5"
+          "hex": "F5F5F5",
+          "translucent": true
         },
         {
           "name": "White",

@@ -4555,7 +4555,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "D9D9DA"
+          "hex": "D9D9DA",
+          "translucent": true
         },
         {
           "name": "Black",

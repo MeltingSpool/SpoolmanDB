@@ -54,7 +54,8 @@
       "colors": [
         {
           "name": "Blau transparent",
-          "hex": "2d8ae6"
+          "hex": "2d8ae6",
+          "translucent": true
         },
         {
           "name": "Jet black",
@@ -143,7 +144,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "d1d1d1"
+          "hex": "d1d1d1",
+          "translucent": true
         }
       ],
       "country_of_origin": "CH"

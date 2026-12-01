@@ -379,7 +379,8 @@
       "colors": [
         {
           "name": "Polished Glass (Transparent)",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

@@ -128,7 +128,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "f4f0ed"
+          "hex": "f4f0ed",
+          "translucent": true
         },
         {
           "name": "White",

@@ -523,6 +523,7 @@
         {
           "name": "Transparent",
           "hex": "FFFFFF",
+          "translucent": true,
           "codes": [
             "RF-4511200"
           ],

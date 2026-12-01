@@ -90,7 +90,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         },
         {
           "name": "Black",
@@ -456,7 +457,8 @@
         {
           "name": "Transparent Sea Blue",
           "hex": "0606ff",
-          "pattern": "sparkle"
+          "pattern": "sparkle",
+          "translucent": true
         },
         {
           "name": "Twinkling Clear",
@@ -928,7 +930,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "d0c9d2"
+          "hex": "d0c9d2",
+          "translucent": true
         },
         {
           "name": "Turquoise",
@@ -1240,7 +1243,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "White",
@@ -1661,7 +1665,8 @@
         {
           "name": "Transparent Purple",
           "hex": "6d56a4",
-          "pattern": "sparkle"
+          "pattern": "sparkle",
+          "translucent": true
         }
       ],
       "pattern": "sparkle",
@@ -1796,7 +1801,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "fdffff"
+          "hex": "fdffff",
+          "translucent": true
         },
         {
           "name": "UV Green",
@@ -1838,7 +1844,8 @@
         },
         {
           "name": "Transparent Green",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

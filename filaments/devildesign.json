@@ -2333,7 +2333,8 @@
       "colors": [
         {
           "name": "BRIGHT GREEN TRANSPARENT",
-          "hex": "70FA00"
+          "hex": "70FA00",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -3327,7 +3328,8 @@
       "colors": [
         {
           "name": "TRANSPARENT",
-          "hex": "D9D8DE"
+          "hex": "D9D8DE",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -3852,7 +3854,8 @@
       "colors": [
         {
           "name": "BRIGHT GREEN TRANSPARENT",
-          "hex": "70FA00"
+          "hex": "70FA00",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -4879,7 +4882,8 @@
       "colors": [
         {
           "name": "TRANSPARENT",
-          "hex": "D9D8DE"
+          "hex": "D9D8DE",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -5307,7 +5311,8 @@
       "colors": [
         {
           "name": "BRIGHT GREEN TRANSPARENT",
-          "hex": "70FA00"
+          "hex": "70FA00",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -6301,7 +6306,8 @@
       "colors": [
         {
           "name": "TRANSPARENT",
-          "hex": "D9D8DE"
+          "hex": "D9D8DE",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

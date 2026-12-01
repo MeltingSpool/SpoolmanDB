@@ -97,7 +97,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "f6f6f6"
+          "hex": "f6f6f6",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

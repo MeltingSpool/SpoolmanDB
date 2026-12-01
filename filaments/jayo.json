@@ -60,7 +60,8 @@
         },
         {
           "name": "White Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "Gold Silk",

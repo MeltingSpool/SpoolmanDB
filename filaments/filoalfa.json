@@ -1311,19 +1311,23 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "75aadb"
+          "hex": "75aadb",
+          "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "5bbf21"
+          "hex": "5bbf21",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "f95e59"
+          "hex": "f95e59",
+          "translucent": true
         },
         {
           "name": "Transparent Yellow",
-          "hex": "f2ed6d"
+          "hex": "f2ed6d",
+          "translucent": true
         },
         {
           "name": "Yellow",
@@ -1488,15 +1492,18 @@
         },
         {
           "name": "Transparent Azur",
-          "hex": "bfd1e5"
+          "hex": "bfd1e5",
+          "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "5bbf21"
+          "hex": "5bbf21",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "f95e59"
+          "hex": "f95e59",
+          "translucent": true
         },
         {
           "name": "Verde foliage",
@@ -1728,7 +1735,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "d8e8f0"
+          "hex": "d8e8f0",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

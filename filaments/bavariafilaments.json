@@ -246,7 +246,8 @@
         },
         {
           "name": "Clear / Transparent",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         },
         {
           "name": "Dunkelblau",

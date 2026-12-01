@@ -495,11 +495,13 @@
       "colors": [
         {
           "name": "Blue Transparent",
-          "hex": "0092BC"
+          "hex": "0092BC",
+          "translucent": true
         },
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
+          "translucent": true,
           "codes": [
             "EABS-BURGUNDYTR-175-075"
           ],
@@ -510,6 +512,7 @@
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
+          "translucent": true,
           "codes": [
             "EABS-LGREENTR-175-075"
           ],
@@ -520,6 +523,7 @@
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
+          "translucent": true,
           "codes": [
             "EABS-NBLUETR-175-075"
           ],
@@ -530,6 +534,7 @@
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
+          "translucent": true,
           "codes": [
             "EABS-ORANGETR-175-075"
           ],
@@ -540,6 +545,7 @@
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
+          "translucent": true,
           "codes": [
             "EABS-PURETR-175-075"
           ],
@@ -1253,6 +1259,7 @@
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
+          "translucent": true,
           "codes": [
             "CPE-HT-PURETR-175-075"
           ],
@@ -1905,6 +1912,7 @@
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
+          "translucent": true,
           "codes": [
             "PCTG-BURGUNDYTR-175-075"
           ],
@@ -2053,6 +2061,7 @@
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
+          "translucent": true,
           "codes": [
             "PCTG-LGREENTR-175-075"
           ],
@@ -2090,6 +2099,7 @@
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
+          "translucent": true,
           "codes": [
             "PCTG-NBLUETR-175-075"
           ],
@@ -2201,6 +2211,7 @@
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
+          "translucent": true,
           "codes": [
             "PCTG-ORANGETR-175-075"
           ],
@@ -2238,6 +2249,7 @@
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
+          "translucent": true,
           "codes": [
             "PCTG-PURETR-175-075"
           ],
@@ -2463,6 +2475,7 @@
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
+          "translucent": true,
           "codes": [
             "PCTG-BURGUNDYTR-175-075"
           ],
@@ -2615,6 +2628,7 @@
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
+          "translucent": true,
           "codes": [
             "PCTG-LGREENTR-175-075"
           ],
@@ -2653,6 +2667,7 @@
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
+          "translucent": true,
           "codes": [
             "PCTG-NBLUETR-175-075"
           ],
@@ -2767,6 +2782,7 @@
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
+          "translucent": true,
           "codes": [
             "PCTG-ORANGETR-175-075"
           ],
@@ -2805,6 +2821,7 @@
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
+          "translucent": true,
           "codes": [
             "PCTG-PURETR-175-075"
           ],
@@ -3084,6 +3101,7 @@
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
+          "translucent": true,
           "codes": [
             "EPET-BURGUNDYTR-175-085"
           ],
@@ -3114,6 +3132,7 @@
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
+          "translucent": true,
           "codes": [
             "EPET-LGREENTR-175-085"
           ],
@@ -3124,6 +3143,7 @@
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
+          "translucent": true,
           "codes": [
             "EPET-NBLUETR-175-085"
           ],
@@ -3154,6 +3174,7 @@
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
+          "translucent": true,
           "codes": [
             "EPET-ORANGETR-175-085"
           ],
@@ -3164,6 +3185,7 @@
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
+          "translucent": true,
           "codes": [
             "EPET-PURETR-175-085"
           ],
@@ -3428,7 +3450,8 @@
         },
         {
           "name": "Burgundy Transparent",
-          "hex": "971B2F"
+          "hex": "971B2F",
+          "translucent": true
         },
         {
           "name": "Graphite",
@@ -3440,11 +3463,13 @@
         },
         {
           "name": "Light Green Transparent",
-          "hex": "A7D500"
+          "hex": "A7D500",
+          "translucent": true
         },
         {
           "name": "Navy Blue Transparent",
-          "hex": "10069F"
+          "hex": "10069F",
+          "translucent": true
         },
         {
           "name": "Onyx",
@@ -3456,11 +3481,13 @@
         },
         {
           "name": "Orange Transparent",
-          "hex": "FF6900"
+          "hex": "FF6900",
+          "translucent": true
         },
         {
           "name": "Pure Transparent",
-          "hex": "F2F2F2"
+          "hex": "F2F2F2",
+          "translucent": true
         },
         {
           "name": "Red",
@@ -8748,6 +8775,7 @@
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
+          "translucent": true,
           "codes": [
             "REF-EPET-LGREENTR"
           ],

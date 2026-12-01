@@ -420,7 +420,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "DCD6D3"
+          "hex": "DCD6D3",
+          "translucent": true
         },
         {
           "name": "White",
@@ -491,7 +492,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Transparent Blue",
@@ -1112,7 +1114,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "D9DAD1"
+          "hex": "D9DAD1",
+          "translucent": true
         },
         {
           "name": "White",
@@ -1139,7 +1142,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "D8DDDF"
+          "hex": "D8DDDF",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN",

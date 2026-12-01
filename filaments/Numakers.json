@@ -118,7 +118,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "F5F5F5"
+          "hex": "F5F5F5",
+          "translucent": true
         },
         {
           "name": "Lavendar Violet",

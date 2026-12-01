@@ -41,7 +41,8 @@
         },
         {
           "name": "Transparent blue-white",
-          "hex": "57b9ff"
+          "hex": "57b9ff",
+          "translucent": true
         }
       ],
       "country_of_origin": "AU"
@@ -670,7 +671,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "AU"

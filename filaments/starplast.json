@@ -41,7 +41,8 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "4f8ac4"
+          "hex": "4f8ac4",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL"

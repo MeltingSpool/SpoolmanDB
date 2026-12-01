@@ -269,7 +269,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Yellow",

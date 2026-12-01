@@ -679,7 +679,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "EFEFEF"
+          "hex": "EFEFEF",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -879,7 +880,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Violet",

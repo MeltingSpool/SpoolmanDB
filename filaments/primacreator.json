@@ -147,7 +147,8 @@
         },
         {
           "name": "Transparent Blue",
-          "hex": "0000FF80"
+          "hex": "0000FF80",
+          "translucent": true
         },
         {
           "name": "Solid Red",

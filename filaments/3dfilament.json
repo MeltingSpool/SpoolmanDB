@@ -404,7 +404,8 @@
       "colors": [
         {
           "name": "Azur trans",
-          "hex": "00736c"
+          "hex": "00736c",
+          "translucent": true
         },
         {
           "name": "Orange",

@@ -1890,6 +1890,7 @@
         {
           "name": "Transparent Red",
           "hex": "982a2b",
+          "translucent": true,
           "codes": [
             "ETPU-95A175GR1A"
           ]
@@ -1897,6 +1898,7 @@
         {
           "name": "Transparent Yellow",
           "hex": "e5e002",
+          "translucent": true,
           "codes": [
             "ETPU-95A175GY1A"
           ]
@@ -1904,6 +1906,7 @@
         {
           "name": "Transparent Green",
           "hex": "02b31a",
+          "translucent": true,
           "codes": [
             "ETPU-95A175GG1A"
           ]
@@ -1918,6 +1921,7 @@
         {
           "name": "Transparent Pink",
           "hex": "d53857",
+          "translucent": true,
           "codes": [
             "ETPU-95A175GP1A"
           ]
@@ -1925,6 +1929,7 @@
         {
           "name": "Transparent Orange",
           "hex": "ff8126",
+          "translucent": true,
           "codes": [
             "ETPU-95A175GO1A"
           ]
@@ -1932,6 +1937,7 @@
         {
           "name": "Transparent Purple",
           "hex": "851d4e",
+          "translucent": true,
           "codes": [
             "ETPU-95A175GZ1A"
           ]

@@ -127,7 +127,8 @@
       "colors": [
         {
           "name": "Trans. Red",
-          "hex": "ff0000"
+          "hex": "ff0000",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

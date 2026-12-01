@@ -445,7 +445,8 @@
         },
         {
           "name": "Transparent / 38-7986-7",
-          "hex": "cdc9be"
+          "hex": "cdc9be",
+          "translucent": true
         },
         {
           "name": "White",

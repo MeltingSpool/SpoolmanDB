@@ -87,7 +87,8 @@
         },
         {
           "name": "Transparent Yellow",
-          "hex": "e0e25a"
+          "hex": "e0e25a",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"

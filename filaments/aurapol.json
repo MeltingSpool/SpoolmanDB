@@ -54,7 +54,8 @@
         },
         {
           "name": "Raspberry partially transparent",
-          "hex": "ff2060"
+          "hex": "ff2060",
+          "translucent": true
         },
         {
           "name": "leaf green",
@@ -134,7 +135,8 @@
         },
         {
           "name": "Natural transparent",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         },
         {
           "name": "Signal Grey",
@@ -416,7 +418,8 @@
         },
         {
           "name": "Ultramarine Blue Transparent",
-          "hex": "0066D9"
+          "hex": "0066D9",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -649,7 +652,8 @@
         },
         {
           "name": "Fuchsia dream partially transparent",
-          "hex": "F300EA"
+          "hex": "F300EA",
+          "translucent": true
         },
         {
           "name": "Galaxy Black",
@@ -670,7 +674,8 @@
         },
         {
           "name": "Lavender field partially transparent",
-          "hex": "B894E2"
+          "hex": "B894E2",
+          "translucent": true
         },
         {
           "name": "Light Blush",
@@ -682,7 +687,8 @@
         },
         {
           "name": "Lilac mist partially transparent",
-          "hex": "988DE7"
+          "hex": "988DE7",
+          "translucent": true
         },
         {
           "name": "Machine Blue",

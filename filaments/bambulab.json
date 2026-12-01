@@ -2930,6 +2930,7 @@
         {
           "name": "Transparent",
           "hex": "FFFFFF",
+          "translucent": true,
           "codes": [
             "60103",
             "40821570895987",

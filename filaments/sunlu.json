@@ -13179,6 +13179,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -14468,6 +14469,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -15757,6 +15759,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -17046,6 +17049,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -18269,6 +18273,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -19066,6 +19071,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -20355,6 +20361,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -21644,6 +21651,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -22933,6 +22941,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -24222,6 +24231,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -25511,6 +25521,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -26800,6 +26811,7 @@
         {
           "name": "Clear(Transparent)",
           "hex": "D6D5D0",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PETG-TP-1KG",
             "DLZ-EU-SL-PETG-TP-1KG",
@@ -30470,7 +30482,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -32339,7 +32352,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -34208,7 +34222,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -36077,7 +36092,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -37804,7 +37820,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -39637,7 +39654,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -41506,7 +41524,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -43375,7 +43394,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -45244,7 +45264,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -47113,7 +47134,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -48982,7 +49004,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -50851,7 +50874,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -52670,7 +52694,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -54484,7 +54509,8 @@
       "colors": [
         {
           "name": "Transparent(Clear)",
-          "hex": "B9B8B2"
+          "hex": "B9B8B2",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -54867,6 +54893,7 @@
         {
           "name": "Transparent Green",
           "hex": "4BDD4C",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPGN-1KG",
             "DLZ-EU-SL-PLA+-TPGN-1KG"
@@ -55079,6 +55106,7 @@
         {
           "name": "Transparent Green",
           "hex": "4BDD4C",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPGN-1KG",
             "DLZ-EU-SL-PLA+-TPGN-1KG"
@@ -55263,6 +55291,7 @@
         {
           "name": "Transparent",
           "hex": "C9C7C3",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TP-1KG",
             "DLZ-EU-SL-PLA+-TP-1KG"
@@ -55271,6 +55300,7 @@
         {
           "name": "Transparent Blue",
           "hex": "2664E1",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPBL-1KG",
             "DLZ-EU-SL-PLA+-TPBL-1KG"
@@ -55279,6 +55309,7 @@
         {
           "name": "Transparent Orange",
           "hex": "FC9978",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPOR-1KG",
             "DLZ-EU-SL-PLA+-TPOR-1KG"
@@ -55287,6 +55318,7 @@
         {
           "name": "Transparent Purple",
           "hex": "D591F9",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPPP-1KG",
             "DLZ-EU-SL-PLA+-TPP2-1KG"
@@ -55295,6 +55327,7 @@
         {
           "name": "Transparent Red",
           "hex": "FD6B67",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPRD-1KG",
             "DLZ-EU-SL-PLA+-TPRD-1KG"
@@ -55303,6 +55336,7 @@
         {
           "name": "Transparent Yellow",
           "hex": "ECC82A",
+          "translucent": true,
           "codes": [
             "DLZ-US-SL-PLA+-TPYL-1KG",
             "DLZ-EU-SL-PLA+-TY2-1KG"
@@ -55310,7 +55344,8 @@
         },
         {
           "name": "Transparent(Clear)",
-          "hex": "C9C7C3"
+          "hex": "C9C7C3",
+          "translucent": true
         },
         {
           "name": "Vivid Yellow",
@@ -66005,7 +66040,8 @@
       "colors": [
         {
           "name": "Transparent Yellow",
-          "hex": "F5EBB4"
+          "hex": "F5EBB4",
+          "translucent": true
         }
       ],
       "extruder_temp": 205,
@@ -66059,23 +66095,28 @@
         },
         {
           "name": "Transparent",
-          "hex": "F7FBFC"
+          "hex": "F7FBFC",
+          "translucent": true
         },
         {
           "name": "Transparent Black",
-          "hex": "000000"
+          "hex": "000000",
+          "translucent": true
         },
         {
           "name": "Transparent Blue",
-          "hex": "2149D9"
+          "hex": "2149D9",
+          "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "2DC43D"
+          "hex": "2DC43D",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "CD001A"
+          "hex": "CD001A",
+          "translucent": true
         },
         {
           "name": "White",
@@ -66437,15 +66478,18 @@
         },
         {
           "name": "Transparent",
-          "hex": "F7FBFC"
+          "hex": "F7FBFC",
+          "translucent": true
         },
         {
           "name": "Transparent Purple",
-          "hex": "772583"
+          "hex": "772583",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "CD001A"
+          "hex": "CD001A",
+          "translucent": true
         },
         {
           "name": "Yellow",

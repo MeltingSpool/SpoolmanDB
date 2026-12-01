@@ -44,7 +44,8 @@
       "colors": [
         {
           "name": "Transparent",
-          "hex": "00000000"
+          "hex": "00000000",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

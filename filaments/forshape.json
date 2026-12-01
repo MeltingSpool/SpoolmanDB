@@ -140,7 +140,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "FR"

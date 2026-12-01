@@ -2432,19 +2432,23 @@
         },
         {
           "name": "Transparent",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "Transparent Blue",
-          "hex": "272357"
+          "hex": "272357",
+          "translucent": true
         },
         {
           "name": "Transparent Green",
-          "hex": "079743"
+          "hex": "079743",
+          "translucent": true
         },
         {
           "name": "Transparent Red",
-          "hex": "A32F2D"
+          "hex": "A32F2D",
+          "translucent": true
         },
         {
           "name": "White",
@@ -6119,7 +6123,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "F5F5F4"
+          "hex": "F5F5F4",
+          "translucent": true
         },
         {
           "name": "White",

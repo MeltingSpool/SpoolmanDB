@@ -191,7 +191,8 @@
         },
         {
           "name": "Transparent",
-          "hex": "bfbfbf"
+          "hex": "bfbfbf",
+          "translucent": true
         },
         {
           "name": "White",
