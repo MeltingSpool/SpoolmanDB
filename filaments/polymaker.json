@@ -7857,8 +7857,8 @@
         230
       ],
       "bed_temp_range": [
-        50,
-        70
+        25,
+        60
       ],
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
