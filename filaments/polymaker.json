@@ -6229,7 +6229,7 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Metallic Polylite Silk ABS {color_name}",
+      "name": "Metallic Polylite Silk {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -6264,7 +6264,7 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Panchroma CPE {color_name}",
+      "name": "Panchroma {color_name}",
       "material": "CPE",
       "density": 1.25,
       "weights": [
@@ -6399,7 +6399,7 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Polymide Copa PA6 {color_name}",
+      "name": "Polymide Copa {color_name}",
       "material": "PA6",
       "density": 1.14,
       "weights": [
@@ -7997,8 +7997,8 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Polylite PLA CF {color_name}",
-      "material": "PLA",
+      "name": "Polylite {color_name}",
+      "material": "PLA-CF",
       "density": 1.24,
       "weights": [
         {
@@ -8288,33 +8288,7 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "PVA PolyDissolve S1 {color_name}",
-      "material": "PVA",
-      "density": 1.13,
-      "weights": [
-        {
-          "weight": 750,
-          "spool_type": "cardboard",
-          "spool_weight": 125
-        }
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "colors": [
-        {
-          "name": "Natural",
-          "hex": "EADAC2"
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 52,
-      "tds_url": "https://wiki.polymaker.com/en/PolyDissolve_S1_TDS"
-    },
-    {
-      "name": "PVA PolySupport for PA12 {color_name}",
+      "name": "PolySupport for PA12 {color_name}",
       "material": "PVA",
       "density": 1.29,
       "weights": [
@@ -8396,7 +8370,7 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Polysmooth PVB {color_name}",
+      "name": "Polysmooth {color_name}",
       "material": "PVB",
       "density": 1.08,
       "weights": [
@@ -8434,116 +8408,6 @@
       "bed_temp_range": [
         50,
         75
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Polyflex 95 Hf High Speed TPU {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Clear",
-          "hex": "E4E7E5"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Polyflex TPU {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "™ 90 Black",
-          "hex": "000000"
-        },
-        {
-          "name": "™ 90 Clear",
-          "hex": "E4E7E5"
-        },
-        {
-          "name": "™ 90 Grey",
-          "hex": "A2AAAD"
-        },
-        {
-          "name": "™ 90 Polymaker Teal",
-          "hex": "00B4BC"
-        },
-        {
-          "name": "™ 90 White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "™ 95 Black",
-          "hex": "000000"
-        },
-        {
-          "name": "™ 95 Blue",
-          "hex": "0378D0"
-        },
-        {
-          "name": "™ 95 Orange",
-          "hex": "F97429"
-        },
-        {
-          "name": "™ 95 Red",
-          "hex": "E20010"
-        },
-        {
-          "name": "™ 95 White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "™ 95 Yellow",
-          "hex": "F3C102"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
       ],
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"

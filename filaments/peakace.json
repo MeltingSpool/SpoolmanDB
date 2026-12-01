@@ -72,7 +72,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "ABS Clear",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [

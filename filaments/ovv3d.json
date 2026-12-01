@@ -140,7 +140,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Silk PLA Dual {color_name}",
+      "name": "Silk Dual {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -249,7 +249,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Silk PLA Tri {color_name}",
+      "name": "Silk Tri {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -320,7 +320,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Matte PLA Tri {color_name}",
+      "name": "Matte Tri {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

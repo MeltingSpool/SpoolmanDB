@@ -180,7 +180,7 @@
       ]
     },
     {
-      "name": "Smooth TPU 95A {color_name}",
+      "name": "Smooth {color_name}",
       "material": "TPU-95A",
       "density": 1.2,
       "weights": [

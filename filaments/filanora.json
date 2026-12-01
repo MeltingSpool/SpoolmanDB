@@ -175,7 +175,7 @@
       ]
     },
     {
-      "name": "Filacorn PLA BIO {color_name}",
+      "name": "Filacorn BIO {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -227,7 +227,7 @@
       "bed_temp": 60
     },
     {
-      "name": "Filacorn PLA BIO Flex {color_name}",
+      "name": "Filacorn BIO Flex {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -323,7 +323,7 @@
       "bed_temp": 60
     },
     {
-      "name": "Filacorn PLA Xtra {color_name}",
+      "name": "Filacorn Xtra {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -352,7 +352,7 @@
       "bed_temp": 60
     },
     {
-      "name": "Filacorn PLA Silk {color_name}",
+      "name": "Filacorn Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -474,7 +474,7 @@
       "bed_temp": 75
     },
     {
-      "name": "Filatech PETG Food Safe {color_name}",
+      "name": "Filatech Food Safe {color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -573,7 +573,7 @@
       ]
     },
     {
-      "name": "Filatech ASA {color_name}",
+      "name": "Filatech {color_name}",
       "material": "ASA",
       "density": 1.07,
       "weights": [
@@ -607,7 +607,7 @@
       "bed_temp": 90
     },
     {
-      "name": "Filatech PA6 {color_name}",
+      "name": "Filatech {color_name}",
       "material": "PA6",
       "density": 1.14,
       "weights": [
@@ -640,7 +640,7 @@
       "bed_temp": 100
     },
     {
-      "name": "Filatech PA12 {color_name}",
+      "name": "Filatech {color_name}",
       "material": "PA12",
       "density": 1.01,
       "weights": [
@@ -673,7 +673,7 @@
       "bed_temp": 110
     },
     {
-      "name": "Filatech PC {color_name}",
+      "name": "Filatech {color_name}",
       "material": "PC",
       "density": 1.2,
       "weights": [
@@ -701,7 +701,7 @@
       "bed_temp": 100
     },
     {
-      "name": "Filatech TPU {color_name}",
+      "name": "Filatech {color_name}",
       "material": "TPU",
       "density": 1.2,
       "weights": [
@@ -735,7 +735,7 @@
       "bed_temp": 45
     },
     {
-      "name": "Filatech HIPS {color_name}",
+      "name": "Filatech {color_name}",
       "material": "HIPS",
       "density": 1.04,
       "weights": [
@@ -763,7 +763,7 @@
       "bed_temp": 100
     },
     {
-      "name": "Filatech PVA {color_name}",
+      "name": "Filatech {color_name}",
       "material": "PVA",
       "density": 1.23,
       "weights": [

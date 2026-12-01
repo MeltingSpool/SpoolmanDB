@@ -157,7 +157,7 @@
       ]
     },
     {
-      "name": "HIPS Matte {color_name}",
+      "name": "Matte {color_name}",
       "material": "HIPS",
       "density": 1.03,
       "weights": [

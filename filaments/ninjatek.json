@@ -223,7 +223,7 @@
       "country_of_origin": "US"
     },
     {
-      "name": "Chinchilla TPU {color_name}",
+      "name": "Chinchilla {color_name}",
       "material": "TPU",
       "density": 1.13,
       "finish": "matte",
@@ -262,7 +262,7 @@
       "country_of_origin": "US"
     },
     {
-      "name": "Edge TPU {color_name}",
+      "name": "Edge {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [
@@ -295,7 +295,7 @@
       "country_of_origin": "US"
     },
     {
-      "name": "Glow TPU {color_name}",
+      "name": "Glow {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [

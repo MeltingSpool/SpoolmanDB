@@ -1912,8 +1912,8 @@
       ]
     },
     {
-      "name": "High Speed 95A {color_name}",
-      "material": "TPU",
+      "name": "High Speed {color_name}",
+      "material": "TPU-95A",
       "density": 1.19,
       "finish": "glossy",
       "weights": [
@@ -2215,7 +2215,7 @@
       "bed_temp": 100
     },
     {
-      "name": "ASA Basic {color_name}",
+      "name": "Basic {color_name}",
       "material": "ASA",
       "density": 1.05,
       "weights": [
@@ -2290,7 +2290,7 @@
       "bed_temp": 90
     },
     {
-      "name": "PC Professional {color_name}",
+      "name": "Professional {color_name}",
       "material": "PC",
       "density": 1.2,
       "weights": [
@@ -5871,7 +5871,7 @@
       ]
     },
     {
-      "name": "High Speed TPU {color_name}",
+      "name": "High Speed {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [
@@ -5965,7 +5965,7 @@
       ]
     },
     {
-      "name": "Luminous High Speed Glow TPU {color_name}",
+      "name": "Luminous High Speed Glow {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [

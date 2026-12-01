@@ -1317,7 +1317,7 @@
       "country_of_origin": "HK"
     },
     {
-      "name": "High Speed Matte PLA {color_name}",
+      "name": "High Speed Matte {color_name}",
       "material": "PLA",
       "density": 1.36,
       "weights": [

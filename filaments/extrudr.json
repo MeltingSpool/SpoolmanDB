@@ -3310,7 +3310,7 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-abs-TDS-en.pdf"
     },
     {
-      "name": "DuraPro ASA {color_name}",
+      "name": "DuraPro {color_name}",
       "material": "ASA",
       "density": 1.07,
       "weights": [
@@ -3385,7 +3385,7 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf"
     },
     {
-      "name": "DuraPro Matte ASA {color_name}",
+      "name": "DuraPro Matte {color_name}",
       "material": "ASA",
       "density": 1.07,
       "weights": [
@@ -3421,8 +3421,8 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf"
     },
     {
-      "name": "DuraPro CF PA12 {color_name}",
-      "material": "PA12",
+      "name": "DuraPro {color_name}",
+      "material": "PA12-CF",
       "density": 1.01,
       "weights": [
         {
@@ -3453,7 +3453,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "DuraPro PA12 {color_name}",
+      "name": "DuraPro {color_name}",
       "material": "PA12",
       "density": 1.01,
       "weights": [
@@ -3493,8 +3493,8 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-TDS-en.pdf"
     },
     {
-      "name": "DuraPro PBT PC {color_name}",
-      "material": "PC",
+      "name": "DuraPro {color_name}",
+      "material": "PC+PBT",
       "density": 1.2,
       "weights": [
         {
@@ -4117,8 +4117,8 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/wood-TDS-en.pdf"
     },
     {
-      "name": "FLEX Hard CF TPU {color_name}",
-      "material": "TPU",
+      "name": "FLEX Hard {color_name}",
+      "material": "TPU-CF",
       "density": 1.21,
       "weights": [
         {
@@ -4149,7 +4149,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "FLEX Hard TPU {color_name}",
+      "name": "FLEX Hard {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [
@@ -4189,7 +4189,7 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-hard-TDS-en.pdf"
     },
     {
-      "name": "FLEX Medium TPU {color_name}",
+      "name": "FLEX Medium {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [
@@ -4261,7 +4261,7 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf"
     },
     {
-      "name": "FLEX Semisoft TPU {color_name}",
+      "name": "FLEX Semisoft {color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [

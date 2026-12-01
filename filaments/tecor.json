@@ -48,8 +48,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "95A Hf {color_name}",
-      "material": "TPU",
+      "name": "HF {color_name}",
+      "material": "TPU-95A",
       "density": 1.21,
       "weights": [
         {

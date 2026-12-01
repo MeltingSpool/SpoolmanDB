@@ -253,7 +253,7 @@
       "country_of_origin": "AT"
     },
     {
-      "name": "X Astro ABS {color_name}",
+      "name": "X Astro {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -302,7 +302,7 @@
       "country_of_origin": "AT"
     },
     {
-      "name": "X Candy ABS {color_name}",
+      "name": "X Candy {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -352,7 +352,7 @@
       "country_of_origin": "AT"
     },
     {
-      "name": "X Industrial ABS {color_name}",
+      "name": "X Industrial {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -425,7 +425,7 @@
       "country_of_origin": "AT"
     },
     {
-      "name": "X Matt Matte ABS {color_name}",
+      "name": "X Matt Matte {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -471,7 +471,7 @@
       "finish": "matte"
     },
     {
-      "name": "X Neon ABS {color_name}",
+      "name": "X Neon {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -537,8 +537,8 @@
       "country_of_origin": "AT"
     },
     {
-      "name": "X CF CF ASA {color_name}",
-      "material": "ASA",
+      "name": "X {color_name}",
+      "material": "ASA-CF",
       "density": 1.07,
       "weights": [
         {
@@ -659,8 +659,8 @@
       "country_of_origin": "AT"
     },
     {
-      "name": "PCTG CF {color_name}",
-      "material": "PCTG",
+      "name": "{color_name}",
+      "material": "PCTG-CF",
       "density": 1.23,
       "weights": [
         {

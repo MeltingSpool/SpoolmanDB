@@ -19091,8 +19091,8 @@
       "country_of_origin": "FR"
     },
     {
-      "name": "88A TPE {color_name}",
-      "material": "TPE",
+      "name": "{color_name}",
+      "material": "TPE-88A",
       "density": 1.17,
       "weights": [
         {
@@ -19124,8 +19124,8 @@
       "country_of_origin": "FR"
     },
     {
-      "name": "95A TPU {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-95A",
       "density": 1.21,
       "weights": [
         {
@@ -19173,8 +19173,8 @@
       "country_of_origin": "FR"
     },
     {
-      "name": "98A TPU {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-98A",
       "density": 1.21,
       "weights": [
         {

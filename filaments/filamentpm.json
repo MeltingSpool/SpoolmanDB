@@ -369,8 +369,8 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "ASA CF {color_name}",
-      "material": "ASA",
+      "name": "{color_name}",
+      "material": "ASA-CF",
       "density": 1.07,
       "weights": [
         {
@@ -400,8 +400,8 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "CPE CF {color_name}",
-      "material": "CPE",
+      "name": "{color_name}",
+      "material": "CPE-CF",
       "density": 1.25,
       "weights": [
         {
@@ -561,7 +561,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "Extrafill HIPS {color_name}",
+      "name": "Extrafill {color_name}",
       "material": "HIPS",
       "density": 1.04,
       "weights": [
@@ -603,7 +603,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "Matte HIPS {color_name}",
+      "name": "Matte {color_name}",
       "material": "HIPS",
       "density": 1.04,
       "weights": [
@@ -1135,7 +1135,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "Army Edition PLA {color_name}",
+      "name": "Army Edition {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1169,7 +1169,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "Crystal Clear PLA {color_name}",
+      "name": "Crystal Clear {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1534,7 +1534,7 @@
       "finish": "matte"
     },
     {
-      "name": "Pastel Edition PLA {color_name}",
+      "name": "Pastel Edition {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1820,7 +1820,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "Skin Edition PLA {color_name}",
+      "name": "Skin Edition {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
