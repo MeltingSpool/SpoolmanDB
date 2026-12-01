@@ -3305,7 +3305,7 @@
       "country_of_origin": "NL"
     },
     {
-      "name": "EasyFil e Matte PLA {color_name}",
+      "name": "EasyFil ePLA Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -3389,7 +3389,13 @@
         {
           "name": "Green",
           "hex": "00C26B",
-          "glow": true
+          "glow": true,
+          "codes": [
+            "EPLG-175GREN-00750"
+          ],
+          "eans": [
+            "8718924471005"
+          ]
         }
       ],
       "extruder_temp_range": [
@@ -3563,47 +3569,6 @@
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256560?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256559?download=true"
-    },
-    {
-      "name": "EasyFil PLA - Glow in the Dark {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 750,
-          "spool_type": "cardboard",
-          "spool_weight": 160
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "EasyFil PLA – Glow in the Dark",
-          "hex": "00C26B",
-          "glow": true,
-          "codes": [
-            "EPLG-175GREN-00750"
-          ],
-          "eans": [
-            "8718924471005"
-          ]
-        }
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
-      "country_of_origin": "NL"
     },
     {
       "name": "High Gloss {color_name}",
@@ -4102,7 +4067,7 @@
       "sds_url": "https://www.formfutura.com/web/content/256614?download=true"
     },
     {
-      "name": "ReForm r PLA {color_name}",
+      "name": "ReForm rPLA {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

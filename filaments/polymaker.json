@@ -8314,7 +8314,7 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "PVA PolySupport for {color_name}",
+      "name": "PolySupport {color_name}",
       "material": "PVA",
       "density": 1.22,
       "weights": [
