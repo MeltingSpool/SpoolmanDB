@@ -284,6 +284,13 @@ def assert_reviewed_gtin_warnings(root, warnings):
         for field, memberships in global_bindings.items():
             for value in record.get(field) or []:
                 memberships.setdefault(value, []).append(record["id"])
+    # A historical audit keeps the IDs of its time, so follow each one to the record it became.
+    retired = json.loads((root / "contracts/retired_ids.json").read_text(encoding="utf-8"))["retired"]
+
+    def current(ids):
+        resolved = [retired[pid]["replaced_by"] if pid in retired else pid for pid in ids]
+        return sorted({pid for pid in resolved if pid is not None})
+
     approved_values = set()
     audited_brands = set()
     for path in sorted((root / "docs/audits").glob("2026-10-04-*-owner-closure.json")):
@@ -299,7 +306,7 @@ def assert_reviewed_gtin_warnings(root, warnings):
         reviewed_values = set(contract["eans"]) | set(contract["eans_refill"])
         for value in reviewed_values:
             for field in global_bindings:
-                assert sorted(global_bindings[field].get(value, [])) == contract[field].get(value, [])
+                assert sorted(global_bindings[field].get(value, [])) == current(contract[field].get(value, []))
         approved_values.update(reviewed_values)
     for warning in warnings:
         match = re.match(r"Duplicate GTIN '([0-9]+)'", warning)
