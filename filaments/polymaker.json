@@ -589,8 +589,8 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "PolyFlex™ TPU90 {color_name}",
-      "material": "TPU",
+      "name": "PolyFlex™ {color_name}",
+      "material": "TPU-90A",
       "density": 1.21,
       "weights": [
         {
@@ -677,8 +677,8 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "PolyFlex™ TPU95 {color_name}",
-      "material": "TPU",
+      "name": "PolyFlex™ {color_name}",
+      "material": "TPU-95A",
       "density": 1.22,
       "weights": [
         {
@@ -777,8 +777,8 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "PolyFlex™ TPU95-HF {color_name}",
-      "material": "TPU",
+      "name": "PolyFlex™ HF {color_name}",
+      "material": "TPU-95A",
       "density": 1.16,
       "weights": [
         {

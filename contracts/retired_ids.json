@@ -304045,6 +304045,202 @@
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "xingtongzhilian.json::Xingtongzhilian::Multicolor Multicolor {color_name}::Multicolor Multicolor Purple - Blue::PETG+PLUS::1000::1.75::plastic::False"
+    },
+    "polymaker_tpu_polyflextpu90black_750_175_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexblack_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Black::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90black_750_285_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexblack_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Black::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90clear_750_175_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexclear_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Clear::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90clear_750_285_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexclear_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Clear::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90grey_750_175_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexgrey_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Grey::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90grey_750_285_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexgrey_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Grey::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90polymakerteal_750_175_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexpolymakerteal_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Polymaker Teal::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90polymakerteal_750_285_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexpolymakerteal_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 Polymaker Teal::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90white_750_175_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexwhite_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 White::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu90white_750_285_c": {
+      "replaced_by": "polymaker_tpu-90a_polyflexwhite_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU90 {color_name}::PolyFlex™ TPU90 White::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95-hfblack_1000_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexhfblack_1000_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95-HF {color_name}::PolyFlex™ TPU95-HF Black::TPU::1000.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95-hfblack_1000_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexhfblack_1000_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95-HF {color_name}::PolyFlex™ TPU95-HF Black::TPU::1000.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95-hfclear_1000_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexhfclear_1000_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95-HF {color_name}::PolyFlex™ TPU95-HF Clear::TPU::1000.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95-hfclear_1000_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexhfclear_1000_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95-HF {color_name}::PolyFlex™ TPU95-HF Clear::TPU::1000.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95-hfwhite_1000_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexhfwhite_1000_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95-HF {color_name}::PolyFlex™ TPU95-HF White::TPU::1000.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95-hfwhite_1000_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexhfwhite_1000_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95-HF {color_name}::PolyFlex™ TPU95-HF White::TPU::1000.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95black_750_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexblack_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Black::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95black_750_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexblack_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Black::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95blue_750_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexblue_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Blue::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95blue_750_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexblue_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Blue::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95orange_750_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexorange_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Orange::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95orange_750_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexorange_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Orange::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95red_750_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexred_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Red::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95red_750_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexred_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Red::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95white_750_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexwhite_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 White::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95white_750_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexwhite_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 White::TPU::750.0::2.85::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95yellow_750_175_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexyellow_750_175_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Yellow::TPU::750.0::1.75::cardboard::False"
+    },
+    "polymaker_tpu_polyflextpu95yellow_750_285_c": {
+      "replaced_by": "polymaker_tpu-95a_polyflexyellow_750_285_c",
+      "reason": "reclassification",
+      "ref": "https://github.com/MeltingSpool/SpoolmanDB/issues/5",
+      "source": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "retired_key": "polymaker.json::Polymaker::PolyFlex™ TPU95 {color_name}::PolyFlex™ TPU95 Yellow::TPU::750.0::2.85::cardboard::False"
     }
   }
 }
