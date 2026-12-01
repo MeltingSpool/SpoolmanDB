@@ -1315,10 +1315,6 @@
         {
           "name": "LUVOCOM 3F PAHT CF 9891 Black",
           "hex": "000000"
-        },
-        {
-          "name": "STYX -CF15 Black",
-          "hex": "000000"
         }
       ],
       "extruder_temp_range": [

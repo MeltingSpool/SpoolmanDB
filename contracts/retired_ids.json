@@ -52970,26 +52970,12 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dxtech.json::3DXTECH::ABS 3DXTech {color_name}::ABS 3DXTech Yellow::ABS::1000::1.75::plastic::False"
     },
-    "3dxtech_abs_abscfcarbonx+cf_1000_175_p": {
-      "replaced_by": "3dxtech_abs-cf_carbonx+cf_1000_175_p",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "3dxtech.json::3DXTECH::ABS CF {color_name}::ABS CF CarbonX +CF::ABS::1000::1.75::plastic::False"
-    },
     "3dxtech_abs_absfirewirefr-black_1000_175_p": {
       "replaced_by": "3dxtech_abs_firewirefr-black_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dxtech.json::3DXTECH::ABS {color_name}::ABS Firewire FR- Black::ABS::1000::1.75::plastic::False"
-    },
-    "3dxtech_abs_absgffibrex+gfblack_1000_175_p": {
-      "replaced_by": "3dxtech_abs-gf_fibrex+gfblack_1000_175_p",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "3dxtech.json::3DXTECH::ABS GF {color_name}::ABS GF FibreX +GF Black::ABS::1000::1.75::plastic::False"
     },
     "3dxtech_abs_carbonxcarbonfiberblack_2000_175_p": {
       "replaced_by": "3dxtech_abs-cf_carbonxblack_2000_175_p",
@@ -53102,13 +53088,6 @@
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dxtech.json::3DXTECH::ASA 3DXMax {color_name}::ASA 3DXMax Yellow::ASA::1000::1.75::plastic::False"
-    },
-    "3dxtech_asa_asacfcarbonx+cf_1000_175_p": {
-      "replaced_by": "3dxtech_asa-cf_carbonx+cf_1000_175_p",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "3dxtech.json::3DXTECH::ASA CF {color_name}::ASA CF CarbonX +CF::ASA::1000::1.75::plastic::False"
     },
     "3dxtech_asa_carbonxcarbonfiberblack_2000_175_p": {
       "replaced_by": "3dxtech_asa-cf_carbonxblack_2000_175_p",
@@ -62111,13 +62090,6 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "amolen.json::Amolen::Glow PLA {color_name}::Glow PLA Purple::PLA::1000::1.75::None::False"
-    },
-    "amolen_pla_glowplarainbow10m-neonnightfall_1000_175_p": {
-      "replaced_by": "amolen_pla_glowrainbow10m-neonnightfall_1000_175_p",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "amolen.json::Amolen::Glow PLA {color_name}::Glow PLA Rainbow 10m -Neon Nightfall::PLA::1000::1.75::None::False"
     },
     "amolen_pla_glowplarainbow10m_1000_175_p": {
       "replaced_by": "amolen_pla_glowrainbow10m_1000_175_p",
@@ -134038,9 +134010,9 @@
       "retired_key": "formfutura.json::Formfutura::PA6 CF {color_name}::PA6 CF LUVOCOM 3F PAHT CF 9891 Black::PA6::1000::1.75::cardboard::False"
     },
     "formfutura_pa6_pa6cfstyx-cf15black_1000_175_c": {
-      "replaced_by": "formfutura_pa6-cf_styx-cf15black_1000_175_c",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "formfutura_pa6_styxpa6-cf15black_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "formfutura.json::Formfutura::PA6 CF {color_name}::PA6 CF STYX -CF15 Black::PA6::1000::1.75::cardboard::False"
     },
@@ -183143,44 +183115,44 @@
       "retired_key": "polarfilament.json::Polar Filament::PLA {color_name}::PLA Spaceship Steel::PLA::1000::1.75::cardboard::False"
     },
     "polarfilament_tpu_tpucandyredflexible-60d_1000_175_c": {
-      "replaced_by": "polarfilament_tpu_candyredflexible-60d_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polarfilament_tpu-60d_flexiblecandyred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Candy Red Flexible -60D::TPU::1000::1.75::cardboard::False"
     },
     "polarfilament_tpu_tpuclassicblackflexible-60d_1000_175_c": {
-      "replaced_by": "polarfilament_tpu_classicblackflexible-60d_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polarfilament_tpu-60d_flexibleclassicblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Classic Black Flexible -60D::TPU::1000::1.75::cardboard::False"
     },
     "polarfilament_tpu_tpulightblueflexible-60d_1000_175_c": {
-      "replaced_by": "polarfilament_tpu_lightblueflexible-60d_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polarfilament_tpu-60d_flexiblelightblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Light Blue Flexible -60D::TPU::1000::1.75::cardboard::False"
     },
     "polarfilament_tpu_tpunaturalflexible-60d_1000_175_c": {
-      "replaced_by": "polarfilament_tpu_naturalflexible-60d_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polarfilament_tpu-60d_flexiblenatural_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Natural Flexible -60D::TPU::1000::1.75::cardboard::False"
     },
     "polarfilament_tpu_tpushamrockflexible-60d_1000_175_c": {
-      "replaced_by": "polarfilament_tpu_shamrockflexible-60d_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polarfilament_tpu-60d_flexibleshamrock_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Shamrock Flexible -60D::TPU::1000::1.75::cardboard::False"
     },
     "polarfilament_tpu_tpuvividorangeflexible-60d_1000_175_c": {
-      "replaced_by": "polarfilament_tpu_vividorangeflexible-60d_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polarfilament_tpu-60d_flexiblevividorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Vivid Orange Flexible -60D::TPU::1000::1.75::cardboard::False"
     },
@@ -183352,26 +183324,12 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polyalchemy.json::Polyalchemy::Elixir PLA {color_name}::Elixir PLA Silver::PLA::750::1.75::plastic::False"
     },
-    "polymaker_pa12_pa12cffiberon-cf10black_1000_175_c": {
-      "replaced_by": "polymaker_pa12-cf_fiberon-cf10black_1000_175_c",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PA12 CF {color_name}::PA12 CF Fiberon™ -CF10 Black::PA12::1000::1.75::cardboard::False"
-    },
     "polymaker_pa6_pa6cffiberon-cf20black_1000_175_c": {
-      "replaced_by": "polymaker_pa6-cf_fiberon-cf20black_1000_175_c",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polymaker_pa6-cf20_fiberonblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polymaker.json::Polymaker::PA6 CF {color_name}::PA6 CF Fiberon™ -CF20 Black::PA6::1000::1.75::cardboard::False"
-    },
-    "polymaker_pa6_pa6gffiberon-gf25grey_1000_175_c": {
-      "replaced_by": "polymaker_pa6-gf_fiberon-gf25grey_1000_175_c",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PA6 GF {color_name}::PA6 GF Fiberon™ -GF25 Grey::PA6::1000::1.75::cardboard::False"
     },
     "polymaker_pa_fiberonpa12-cf10black_500_175_c": {
       "replaced_by": "polymaker_pa12-cf10_fiberonblack_500_175_c",
@@ -183520,6 +183478,13 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polymaker.json::Polymaker::Fiberon™ PET-CF17 {color_name}::Fiberon™ PET-CF17 Black::PET-CF::500.0::1.75::cardboard::False"
     },
+    "polymaker_pet_petcffiberon-cf17black_1000_175_c": {
+      "replaced_by": "polymaker_pet-cf17_fiberonblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PET CF {color_name}::PET CF Fiberon™ -CF17 Black::PET::1000::1.75::cardboard::False"
+    },
     "polymaker_petg_fiberonpetg-esdblack_2000_175_c": {
       "replaced_by": "polymaker_petg_fiberonesdblack_2000_175_c",
       "reason": "rename",
@@ -183631,13 +183596,6 @@
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Blue::PETG::5000::2.85::plastic::False"
-    },
-    "polymaker_petg_petgcffiberon-rcf08black_1000_175_c": {
-      "replaced_by": "polymaker_petg-cf_fiberon-rcf08black_1000_175_c",
-      "reason": "reclassification",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PETG CF {color_name}::PETG CF Fiberon™ -rCF08 Black::PETG::1000::1.75::cardboard::False"
     },
     "polymaker_petg_petgdarkblue_1000_175_c": {
       "replaced_by": "polymaker_petg_darkblue_1000_175_c",
@@ -183850,46 +183808,18 @@
       "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Electric Blue::PETG::5000::2.85::plastic::False"
     },
     "polymaker_petg_petgfiberon-esdblack_1000_175_c": {
-      "replaced_by": "polymaker_petg_fiberon-esdblack_1000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polymaker_petg_fiberonesdblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::1000::1.75::cardboard::False"
     },
-    "polymaker_petg_petgfiberon-esdblack_1000_285_c": {
-      "replaced_by": "polymaker_petg_fiberon-esdblack_1000_285_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::1000::2.85::cardboard::False"
-    },
     "polymaker_petg_petgfiberon-esdblack_3000_175_c": {
-      "replaced_by": "polymaker_petg_fiberon-esdblack_3000_175_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "replaced_by": "polymaker_petg_fiberonesdblack_3000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::3000::1.75::cardboard::False"
-    },
-    "polymaker_petg_petgfiberon-esdblack_3000_285_c": {
-      "replaced_by": "polymaker_petg_fiberon-esdblack_3000_285_c",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::3000::2.85::cardboard::False"
-    },
-    "polymaker_petg_petgfiberon-esdblack_5000_175_p": {
-      "replaced_by": "polymaker_petg_fiberon-esdblack_5000_175_p",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::5000::1.75::plastic::False"
-    },
-    "polymaker_petg_petgfiberon-esdblack_5000_285_p": {
-      "replaced_by": "polymaker_petg_fiberon-esdblack_5000_285_p",
-      "reason": "rename",
-      "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
-      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::5000::2.85::plastic::False"
     },
     "polymaker_petg_petggreen_1000_175_c": {
       "replaced_by": "polymaker_petg_green_1000_175_c",
@@ -300735,6 +300665,27 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dprinterfilament.json::3D Printer Filament::Multicolor Multicolor {color_name}::Multicolor Multicolor Transparent Multicolor::PLA::1000::1.75::plastic::False"
     },
+    "3dxtech_abs_abscfcarbonx+cf_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "3dxtech.json::3DXTECH::ABS CF {color_name}::ABS CF CarbonX +CF::ABS::1000::1.75::plastic::False"
+    },
+    "3dxtech_abs_absgffibrex+gfblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "3dxtech.json::3DXTECH::ABS GF {color_name}::ABS GF FibreX +GF Black::ABS::1000::1.75::plastic::False"
+    },
+    "3dxtech_asa_asacfcarbonx+cf_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "3dxtech.json::3DXTECH::ASA CF {color_name}::ASA CF CarbonX +CF::ASA::1000::1.75::plastic::False"
+    },
     "3dxtech_pc_carbonxcfpcez+cf_1000_175_p": {
       "replaced_by": null,
       "reason": "removed",
@@ -300755,6 +300706,13 @@
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dxtech.json::3DXTECH::PETG {color_name}::PETG Filament::PETG::1000::1.75::plastic::False"
+    },
+    "amolen_pla_glowplarainbow10m-neonnightfall_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "amolen.json::Amolen::Glow PLA {color_name}::Glow PLA Rainbow 10m -Neon Nightfall::PLA::1000::1.75::None::False"
     },
     "colorfabb_pla_phaplabluegrey_1000_175_c": {
       "replaced_by": null,
@@ -301434,6 +301392,62 @@
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "paramount3d.json::Paramount 3D::PA6 CF {color_name}::PA6 CF Nylon Carbon Fiber::PA6::1000::1.75::plastic::False"
+    },
+    "polymaker_pa12_pa12cffiberon-cf10black_1000_175_c": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PA12 CF {color_name}::PA12 CF Fiberon™ -CF10 Black::PA12::1000::1.75::cardboard::False"
+    },
+    "polymaker_pa6_pa6gffiberon-gf25grey_1000_175_c": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PA6 GF {color_name}::PA6 GF Fiberon™ -GF25 Grey::PA6::1000::1.75::cardboard::False"
+    },
+    "polymaker_petg_petgcffiberon-rcf08black_1000_175_c": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PETG CF {color_name}::PETG CF Fiberon™ -rCF08 Black::PETG::1000::1.75::cardboard::False"
+    },
+    "polymaker_petg_petgfiberon-esdblack_1000_285_c": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::1000::2.85::cardboard::False"
+    },
+    "polymaker_petg_petgfiberon-esdblack_3000_285_c": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::3000::2.85::cardboard::False"
+    },
+    "polymaker_petg_petgfiberon-esdblack_5000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::5000::1.75::plastic::False"
+    },
+    "polymaker_petg_petgfiberon-esdblack_5000_285_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::5000::2.85::plastic::False"
+    },
+    "polymaker_pps_ppscffiberon-cf10black_1000_175_c": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
+      "retired_key": "polymaker.json::Polymaker::PPS CF {color_name}::PPS CF Fiberon™ -CF10 Black::PPS::1000::1.75::cardboard::False"
     },
     "printedsolid_pla_bicolormagicsilkplablack-bronze_1000_175_p": {
       "replaced_by": null,

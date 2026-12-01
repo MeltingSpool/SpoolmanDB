@@ -69,7 +69,12 @@
     "removed-64": "Removed: Fiberlogy does not sell this product at 850 g",
     "removed-65": "Removed: The weight is the gross weight of a spool that is listed at its net weight",
     "removed-66": "Removed: Not a single filament product: test entry, bundle, pack or unnamed color",
-    "change-67": "Material corrected to PLA: the manufacturer describes a plant-based PLA with hemp fibres"
+    "change-67": "Material corrected to PLA: the manufacturer describes a plant-based PLA with hemp fibres",
+    "change-68": "Name cut off or garbled in the old record; restored with what the manufacturer publishes",
+    "removed-69": "Removed: Polymaker does not sell this Fiberon material in this size",
+    "removed-70": "Removed: the manufacturer sells this product in 750 g or 2 kg only",
+    "removed-71": "Removed: not in the official shop, and the name says 10 m on a 1 kg record",
+    "merge-72": "Merged into the existing STYX PA6-CF15 Black record: same product with a cut-off name"
   },
   "mappings": {
     "123-3d_pctg_transparenttransparentred_1000_175_p": {
@@ -16460,6 +16465,15 @@
       ],
       "note": "change-22"
     },
+    "formfutura_pa6_pa6cfstyx-cf15black_1000_175_c": {
+      "key": "formfutura.json::Formfutura::PA6 CF {color_name}::PA6 CF STYX -CF15 Black::PA6::1000::1.75::cardboard::False",
+      "replaced_by": "formfutura_pa6_styxpa6-cf15black_1000_175_c",
+      "new_key": "formfutura.json::Formfutura::STYX PA6-CF15 {color_name}::STYX PA6-CF15 Black::PA6::1000::1.75::cardboard::False",
+      "changes": [
+        "color"
+      ],
+      "note": "merge-72"
+    },
     "geeetech_abs_abs+applegreen_1000_175_p": {
       "key": "geeetech.json::GEEETECH::ABS+ {color_name}::ABS+ Apple Green::ABS::1000::1.75::plastic::False",
       "replaced_by": "geeetech_abs+_applegreen_1000_175_p",
@@ -20183,6 +20197,76 @@
       ],
       "note": "change-02"
     },
+    "polarfilament_tpu_tpucandyredflexible-60d_1000_175_c": {
+      "key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Candy Red Flexible -60D::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polarfilament_tpu-60d_flexiblecandyred_1000_175_c",
+      "new_key": "polarfilament.json::Polar Filament::Flexible {color_name}::Flexible Candy Red::TPU-60D::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polarfilament_tpu_tpuclassicblackflexible-60d_1000_175_c": {
+      "key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Classic Black Flexible -60D::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polarfilament_tpu-60d_flexibleclassicblack_1000_175_c",
+      "new_key": "polarfilament.json::Polar Filament::Flexible {color_name}::Flexible Classic Black::TPU-60D::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polarfilament_tpu_tpulightblueflexible-60d_1000_175_c": {
+      "key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Light Blue Flexible -60D::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polarfilament_tpu-60d_flexiblelightblue_1000_175_c",
+      "new_key": "polarfilament.json::Polar Filament::Flexible {color_name}::Flexible Light Blue::TPU-60D::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polarfilament_tpu_tpunaturalflexible-60d_1000_175_c": {
+      "key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Natural Flexible -60D::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polarfilament_tpu-60d_flexiblenatural_1000_175_c",
+      "new_key": "polarfilament.json::Polar Filament::Flexible {color_name}::Flexible Natural::TPU-60D::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polarfilament_tpu_tpushamrockflexible-60d_1000_175_c": {
+      "key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Shamrock Flexible -60D::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polarfilament_tpu-60d_flexibleshamrock_1000_175_c",
+      "new_key": "polarfilament.json::Polar Filament::Flexible {color_name}::Flexible Shamrock::TPU-60D::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polarfilament_tpu_tpuvividorangeflexible-60d_1000_175_c": {
+      "key": "polarfilament.json::Polar Filament::TPU {color_name}::TPU Vivid Orange Flexible -60D::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polarfilament_tpu-60d_flexiblevividorange_1000_175_c",
+      "new_key": "polarfilament.json::Polar Filament::Flexible {color_name}::Flexible Vivid Orange::TPU-60D::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polymaker_pa6_pa6cffiberon-cf20black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PA6 CF {color_name}::PA6 CF Fiberon™ -CF20 Black::PA6::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pa6-cf20_fiberonblack_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Black::PA6-CF20::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
     "polymaker_pa_fiberonpa12-cf10black_500_175_c": {
       "key": "polymaker.json::Polymaker::Fiberon™ PA12-CF10 {color_name}::Fiberon™ PA12-CF10 Black::PA::500.0::1.75::cardboard::False",
       "replaced_by": "polymaker_pa12-cf10_fiberonblack_500_175_c",
@@ -20281,6 +20365,34 @@
         "material"
       ],
       "note": "change-04"
+    },
+    "polymaker_pet_petcffiberon-cf17black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PET CF {color_name}::PET CF Fiberon™ -CF17 Black::PET::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-cf17_fiberonblack_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Black::PET-CF17::1000::1.75::cardboard::False",
+      "changes": [
+        "color",
+        "material"
+      ],
+      "note": "change-68"
+    },
+    "polymaker_petg_petgfiberon-esdblack_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_petg_fiberonesdblack_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ ESD {color_name}::Fiberon™ ESD Black::PETG::1000::1.75::cardboard::False",
+      "changes": [
+        "color"
+      ],
+      "note": "change-68"
+    },
+    "polymaker_petg_petgfiberon-esdblack_3000_175_c": {
+      "key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::3000::1.75::cardboard::False",
+      "replaced_by": "polymaker_petg_fiberonesdblack_3000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ ESD {color_name}::Fiberon™ ESD Black::PETG::3000::1.75::cardboard::False",
+      "changes": [
+        "color"
+      ],
+      "note": "change-68"
     },
     "polymaker_pla_neonpanchromaplagreen_1000_175_c": {
       "key": "polymaker.json::Polymaker::Neon Panchroma PLA {color_name}::Neon Panchroma PLA Green::PLA::1000::1.75::cardboard::False",
@@ -45527,6 +45639,18 @@
       "key": "3dprinterfilament.json::3D Printer Filament::Multicolor Multicolor {color_name}::Multicolor Multicolor Transparent Multicolor::PLA::1000::1.75::plastic::False",
       "note": "removed-38"
     },
+    "3dxtech_abs_abscfcarbonx+cf_1000_175_p": {
+      "key": "3dxtech.json::3DXTECH::ABS CF {color_name}::ABS CF CarbonX +CF::ABS::1000::1.75::plastic::False",
+      "note": "removed-70"
+    },
+    "3dxtech_abs_absgffibrex+gfblack_1000_175_p": {
+      "key": "3dxtech.json::3DXTECH::ABS GF {color_name}::ABS GF FibreX +GF Black::ABS::1000::1.75::plastic::False",
+      "note": "removed-70"
+    },
+    "3dxtech_asa_asacfcarbonx+cf_1000_175_p": {
+      "key": "3dxtech.json::3DXTECH::ASA CF {color_name}::ASA CF CarbonX +CF::ASA::1000::1.75::plastic::False",
+      "note": "removed-70"
+    },
     "3dxtech_pc_carbonxcfpcez+cf_1000_175_p": {
       "key": "3dxtech.json::3DXTECH::Carbonx CF PC {color_name}::Carbonx CF PC ez+CF::PC::1000::1.75::plastic::False",
       "note": "removed-39"
@@ -45538,6 +45662,10 @@
     "3dxtech_petg_petgfilament_1000_175_p": {
       "key": "3dxtech.json::3DXTECH::PETG {color_name}::PETG Filament::PETG::1000::1.75::plastic::False",
       "note": "removed-40"
+    },
+    "amolen_pla_glowplarainbow10m-neonnightfall_1000_175_p": {
+      "key": "amolen.json::Amolen::Glow PLA {color_name}::Glow PLA Rainbow 10m -Neon Nightfall::PLA::1000::1.75::None::False",
+      "note": "removed-71"
     },
     "colorfabb_pla_phaplabluegrey_1000_175_c": {
       "key": "colorfabb.json::colorFabb::PHA PLA {color_name}::PHA PLA Blue grey::PLA::1000::1.75::cardboard::False",
@@ -45926,6 +46054,38 @@
     "paramount3d_pa6_pa6cfnyloncarbonfiber_1000_175_p": {
       "key": "paramount3d.json::Paramount 3D::PA6 CF {color_name}::PA6 CF Nylon Carbon Fiber::PA6::1000::1.75::plastic::False",
       "note": "removed-38"
+    },
+    "polymaker_pa12_pa12cffiberon-cf10black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PA12 CF {color_name}::PA12 CF Fiberon™ -CF10 Black::PA12::1000::1.75::cardboard::False",
+      "note": "removed-69"
+    },
+    "polymaker_pa6_pa6gffiberon-gf25grey_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PA6 GF {color_name}::PA6 GF Fiberon™ -GF25 Grey::PA6::1000::1.75::cardboard::False",
+      "note": "removed-69"
+    },
+    "polymaker_petg_petgcffiberon-rcf08black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PETG CF {color_name}::PETG CF Fiberon™ -rCF08 Black::PETG::1000::1.75::cardboard::False",
+      "note": "removed-69"
+    },
+    "polymaker_petg_petgfiberon-esdblack_1000_285_c": {
+      "key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::1000::2.85::cardboard::False",
+      "note": "removed-69"
+    },
+    "polymaker_petg_petgfiberon-esdblack_3000_285_c": {
+      "key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::3000::2.85::cardboard::False",
+      "note": "removed-69"
+    },
+    "polymaker_petg_petgfiberon-esdblack_5000_175_p": {
+      "key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::5000::1.75::plastic::False",
+      "note": "removed-69"
+    },
+    "polymaker_petg_petgfiberon-esdblack_5000_285_p": {
+      "key": "polymaker.json::Polymaker::PETG {color_name}::PETG Fiberon™ -ESD Black::PETG::5000::2.85::plastic::False",
+      "note": "removed-69"
+    },
+    "polymaker_pps_ppscffiberon-cf10black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::PPS CF {color_name}::PPS CF Fiberon™ -CF10 Black::PPS::1000::1.75::cardboard::False",
+      "note": "removed-69"
     },
     "printedsolid_pla_bicolormagicsilkplablack-bronze_1000_175_p": {
       "key": "printedsolid.json::Printed Solid::Bicolor Magic Silk PLA {color_name}::Bicolor Magic Silk PLA Black-Bronze::PLA::1000::1.75::plastic::False",
@@ -49472,6 +49632,11 @@
       "color_hex",
       "extruder_temp_range"
     ],
+    "polymaker_pa6-cf20_fiberonblack_1000_175_c": [
+      "bed_temp_range",
+      "density",
+      "extruder_temp_range"
+    ],
     "polymaker_pa_polymidecopablack_750_175_c": [
       "name"
     ],
@@ -49483,6 +49648,21 @@
     ],
     "polymaker_pc_polymaxpc-frwhite_1000_175_c": [
       "name"
+    ],
+    "polymaker_pet-cf17_fiberonblack_1000_175_c": [
+      "bed_temp_range",
+      "density",
+      "extruder_temp_range"
+    ],
+    "polymaker_petg_fiberonesdblack_1000_175_c": [
+      "bed_temp_range",
+      "density",
+      "extruder_temp_range"
+    ],
+    "polymaker_petg_fiberonesdblack_3000_175_c": [
+      "bed_temp_range",
+      "density",
+      "extruder_temp_range"
     ],
     "polymaker_pla_panchromaneongreen_1000_175_c": [
       "bed_temp_range",

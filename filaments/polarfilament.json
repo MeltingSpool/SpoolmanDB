@@ -491,8 +491,8 @@
       "country_of_origin": "US"
     },
     {
-      "name": "{color_name}",
-      "material": "TPU",
+      "name": "Flexible {color_name}",
+      "material": "TPU-60D",
       "density": 1.21,
       "weights": [
         {
@@ -505,28 +505,28 @@
       ],
       "colors": [
         {
-          "name": "Candy Red Flexible -60D",
+          "name": "Candy Red",
           "hex": "E60000"
         },
         {
-          "name": "Classic Black Flexible -60D",
+          "name": "Classic Black",
           "hex": "000000"
         },
         {
-          "name": "Light Blue Flexible -60D",
+          "name": "Light Blue",
           "hex": "0378D0"
         },
         {
-          "name": "Natural Flexible -60D",
+          "name": "Natural",
           "hex": "DFDFD3",
           "translucent": true
         },
         {
-          "name": "Shamrock Flexible -60D",
+          "name": "Shamrock",
           "hex": "144F3B"
         },
         {
-          "name": "Vivid Orange Flexible -60D",
+          "name": "Vivid Orange",
           "hex": "FF5F2E"
         }
       ],
