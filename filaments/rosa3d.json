@@ -323,7 +323,7 @@
     },
     {
       "name": "BioWOOD {color_name}",
-      "material": "BioWOOD",
+      "material": "PLA",
       "density": 1.26,
       "weights": [
         {

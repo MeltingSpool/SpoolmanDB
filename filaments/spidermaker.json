@@ -2,7 +2,7 @@
   "manufacturer": "SpiderMaker",
   "filaments": [
     {
-      "name": "Matte PLA {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -116,8 +116,8 @@
       ]
     },
     {
-      "name": "PA-CF20 {color_name}",
-      "material": "PA-CF",
+      "name": "{color_name}",
+      "material": "PA-CF20",
       "density": 1.2,
       "weights": [
         {
@@ -147,7 +147,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Impact PC Alloy {color_name}",
+      "name": "Impact Alloy {color_name}",
       "material": "PC",
       "density": 1.25,
       "weights": [

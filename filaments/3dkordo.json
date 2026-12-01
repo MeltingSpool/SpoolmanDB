@@ -2,7 +2,7 @@
   "manufacturer": "3DKordo",
   "filaments": [
     {
-      "name": "Cf {color_name}",
+      "name": "{color_name}",
       "material": "PA12-CF",
       "density": 1.08,
       "weights": [
@@ -24,7 +24,7 @@
       ],
       "colors": [
         {
-          "name": "black",
+          "name": "Black",
           "hex": "000000"
         }
       ],
@@ -58,7 +58,7 @@
           "hex": "a5a5a5"
         },
         {
-          "name": "azure blue silver",
+          "name": "Azure Blue Silver",
           "hex": "4b9cd3"
         },
         {
@@ -66,15 +66,15 @@
           "hex": "000000"
         },
         {
-          "name": "Blue Pantone 3005c",
+          "name": "Blue Pantone 3005C",
           "hex": "002e7a"
         },
         {
-          "name": "brown beige",
+          "name": "Brown Beige",
           "hex": "af804f"
         },
         {
-          "name": "brown Pantone 478c",
+          "name": "Brown Pantone 478C",
           "hex": "583400"
         },
         {
@@ -82,47 +82,47 @@
           "hex": "831100"
         },
         {
-          "name": "copper metallic",
+          "name": "Copper Metallic",
           "hex": "b87333"
         },
         {
-          "name": "dark green",
+          "name": "Dark Green",
           "hex": "004d00"
         },
         {
-          "name": "dark green brocade",
+          "name": "Dark Green Brocade",
           "hex": "2c4f32"
         },
         {
-          "name": "Dark grey",
+          "name": "Dark Grey",
           "hex": "444444"
         },
         {
-          "name": "glitter black",
+          "name": "Glitter Black",
           "hex": "000000"
         },
         {
-          "name": "golden yellow",
+          "name": "Golden Yellow",
           "hex": "ffd700"
         },
         {
-          "name": "gray ral 7005",
+          "name": "Gray Ral 7005",
           "hex": "606060"
         },
         {
-          "name": "green",
+          "name": "Green",
           "hex": "00a859"
         },
         {
-          "name": "iron grey",
+          "name": "Iron Grey",
           "hex": "464a4d"
         },
         {
-          "name": "light blue",
+          "name": "Light Blue",
           "hex": "0061ff"
         },
         {
-          "name": "lime green (roybi)",
+          "name": "Lime Green (Roybi)",
           "hex": "e4ef65"
         },
         {
@@ -130,11 +130,11 @@
           "hex": "20603d"
         },
         {
-          "name": "olive",
+          "name": "Olive",
           "hex": "263e0f"
         },
         {
-          "name": "orange",
+          "name": "Orange",
           "hex": "f05a28"
         },
         {
@@ -142,7 +142,7 @@
           "hex": "f54021"
         },
         {
-          "name": "perl blue",
+          "name": "Perl Blue",
           "hex": "7293b5"
         },
         {
@@ -150,11 +150,11 @@
           "hex": "669c35"
         },
         {
-          "name": "pink",
+          "name": "Pink",
           "hex": "ff3eb5"
         },
         {
-          "name": "reafific red ral3020",
+          "name": "Reafific Red Ral3020",
           "hex": "b51a00"
         },
         {
@@ -162,11 +162,11 @@
           "hex": "f4a900"
         },
         {
-          "name": "Silk venetain rose",
+          "name": "Silk Venetain Rose",
           "hex": "7b219f"
         },
         {
-          "name": "trafik red",
+          "name": "Trafik Red",
           "hex": "e32400"
         },
         {
@@ -174,7 +174,7 @@
           "hex": "e32400"
         },
         {
-          "name": "violet",
+          "name": "Violet",
           "hex": "6638b6"
         },
         {
@@ -219,7 +219,7 @@
           "hex": "368e55"
         },
         {
-          "name": "silver",
+          "name": "Silver",
           "hex": "878892"
         }
       ],
@@ -252,7 +252,7 @@
           "hex": "000000"
         },
         {
-          "name": "white",
+          "name": "White",
           "hex": "ffffff"
         }
       ],
@@ -281,11 +281,11 @@
       ],
       "colors": [
         {
-          "name": "black Matt",
+          "name": "Black Matte",
           "hex": "0a0a0a"
         },
         {
-          "name": "burgundy",
+          "name": "Burgundy",
           "hex": "a52a2a"
         },
         {
@@ -309,11 +309,11 @@
           "hex": "b3002d"
         },
         {
-          "name": "violet transparant",
+          "name": "Violet Transparant",
           "hex": "61177c"
         },
         {
-          "name": "water blue Matt",
+          "name": "Water Blue Matt",
           "hex": "007577"
         },
         {
@@ -346,7 +346,7 @@
       ],
       "colors": [
         {
-          "name": "white",
+          "name": "White",
           "hex": "ffffff"
         }
       ],

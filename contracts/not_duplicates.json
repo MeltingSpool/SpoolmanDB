@@ -1,14 +1,23 @@
 {
   "version": 1,
   "groups": {
-    "dup-6321b0a86399b6b15f11f4dc4f1454071e35125f57ab956e45bdcdbacf2f3ef7": {
+    "dup-80cef9066d7e4018f21d5f9f953ea3cd8fb08fd033035f97d13333e2e9da99b9": {
       "ids": [
-        "overture_tpu_tpugray_1000_175_c",
-        "overture_tpu_tpugrey_1000_175_c"
+        "overture_tpu_gray_1000_175_c",
+        "overture_tpu_grey_1000_175_c"
       ],
-      "reason": "Owner decision OV083: TPU Gray/Grey are NOT duplicate; distinct HEX values {\"overture_tpu_tpugray_1000_175_c\": \"9F9F9F\", \"overture_tpu_tpugrey_1000_175_c\": \"E2E7E9\"}. Exact owner-reviewed swatch evidence; no general HEX identity rule.",
+      "reason": "Owner decision OV083: TPU Gray/Grey are NOT duplicate; distinct HEX values {\"overture_tpu_gray_1000_175_c\": \"9F9F9F\", \"overture_tpu_grey_1000_175_c\": \"E2E7E9\"}. Exact owner-reviewed swatch evidence; no general HEX identity rule. IDs updated after the name cleanup.",
       "ref": "docs/audits/2026-10-04-overture-owner-closure.json",
       "source": "8925b25a53388b569033b97ad10e74ceb648cd2b"
+    },
+    "dup-e0f2b5bb70a55cde2808aa8d306aebc41ce73fcbf0dc7fe9b51813f39bb056a5": {
+      "ids": [
+        "inland_pla_blue_1000_175_p",
+        "inland_pla_inlandblue_1000_175_p"
+      ],
+      "reason": "Donkie/SpoolmanDB lists Blue (0000FF) and Inland Blue (0AC0F5) as separate PLA colours.",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/inland.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550"
     }
   }
 }

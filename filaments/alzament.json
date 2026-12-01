@@ -2,7 +2,7 @@
   "manufacturer": "Alzament",
   "filaments": [
     {
-      "name": "PLA+ {color_name}",
+      "name": "{color_name}",
       "material": "PLA+",
       "density": 1.24,
       "weights": [
@@ -79,7 +79,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -141,7 +141,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -170,7 +170,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -199,7 +199,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -228,7 +228,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -257,7 +257,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -286,7 +286,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -315,7 +315,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -344,7 +344,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "finish": "glossy",
@@ -374,7 +374,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "finish": "glossy",
@@ -404,7 +404,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "finish": "glossy",
@@ -438,7 +438,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "finish": "glossy",
@@ -472,7 +472,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "finish": "glossy",
@@ -507,7 +507,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "finish": "glossy",
@@ -542,7 +542,7 @@
       "country_of_origin": "ES"
     },
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.05,
       "weights": [
@@ -585,8 +585,8 @@
       "bed_temp": 90
     },
     {
-      "name": "PETG-CF {color_name}",
-      "material": "PETG",
+      "name": "{color_name}",
+      "material": "PETG-CF",
       "density": 1.32,
       "weights": [
         {
@@ -609,7 +609,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PETG Hyper {color_name}",
+      "name": "Hyper {color_name}",
       "material": "PETG",
       "density": 1.2,
       "weights": [
@@ -652,8 +652,8 @@
       "bed_temp": 75
     },
     {
-      "name": "Hyper PLA+ {color_name}",
-      "material": "PLA",
+      "name": "Hyper {color_name}",
+      "material": "PLA+",
       "density": 1.23,
       "weights": [
         {
@@ -697,8 +697,8 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA+ {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA+",
       "density": 1.23,
       "weights": [
         {
@@ -711,24 +711,8 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "2C55A9"
-        },
-        {
           "name": "Red",
           "hex": "D72E1E"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "F8D737"
         }
       ],
       "country_of_origin": "CZ",
@@ -736,7 +720,7 @@
       "bed_temp": 60
     },
     {
-      "name": "PLA Basic {color_name}",
+      "name": "Basic {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -825,8 +809,8 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA-CF {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA-CF",
       "density": 1.22,
       "weights": [
         {
@@ -849,7 +833,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PLA Chameleon {color_name}",
+      "name": "Chameleon {color_name}",
       "material": "PLA",
       "density": 1.21,
       "weights": [
@@ -876,7 +860,7 @@
       "bed_temp": 60
     },
     {
-      "name": "PLA Matte {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.32,
       "weights": [
@@ -934,7 +918,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -963,7 +947,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -992,7 +976,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1021,7 +1005,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1050,7 +1034,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1079,7 +1063,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1108,7 +1092,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1137,7 +1121,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1166,7 +1150,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1195,7 +1179,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1224,7 +1208,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1253,7 +1237,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1282,7 +1266,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1311,7 +1295,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1340,7 +1324,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1369,7 +1353,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1398,7 +1382,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1427,7 +1411,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1456,7 +1440,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1485,7 +1469,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1514,7 +1498,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1543,7 +1527,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1572,7 +1556,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1601,7 +1585,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1630,7 +1614,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1659,7 +1643,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1688,7 +1672,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1717,7 +1701,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1746,7 +1730,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1775,7 +1759,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1804,7 +1788,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1833,7 +1817,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1862,7 +1846,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1891,7 +1875,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1920,7 +1904,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1949,7 +1933,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -1978,7 +1962,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2007,7 +1991,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2036,7 +2020,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2065,7 +2049,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2094,7 +2078,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2123,7 +2107,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2152,7 +2136,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2181,7 +2165,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2210,7 +2194,7 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "PLA Silk {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.19,
       "weights": [
@@ -2239,8 +2223,8 @@
       "country_of_origin": "CZ"
     },
     {
-      "name": "TPU 95A {color_name}",
-      "material": "TPU",
+      "name": "{color_name}",
+      "material": "TPU-95A",
       "density": 1.22,
       "weights": [
         {

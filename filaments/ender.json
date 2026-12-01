@@ -72,7 +72,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.24,
       "weights": [
@@ -101,29 +101,18 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1290,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 120
         }
       ],
       "diameters": [
         1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
       ],
       "colors": [
         {
@@ -144,33 +133,27 @@
         },
         {
           "name": "Blue",
-          "hex": "2366bc"
-        },
-        {
-          "name": "Ender PLA Grey",
-          "hex": "7a7a7a"
-        },
-        {
-          "name": "Ender PLA Red",
-          "hex": "c80404"
+          "hex": "2D8CD5"
         },
         {
           "name": "Red",
-          "hex": "ee1717"
+          "hex": "DE3530"
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "FFFFFF"
         },
         {
           "name": "Yellow",
           "hex": "f4f76e"
         }
       ],
-      "country_of_origin": "CN"
+      "country_of_origin": "CN",
+      "extruder_temp": 220,
+      "bed_temp": 55
     },
     {
-      "name": "PLA+ {color_name}",
+      "name": "{color_name}",
       "material": "PLA+",
       "density": 1.24,
       "weights": [

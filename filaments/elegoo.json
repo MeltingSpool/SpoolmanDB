@@ -1351,15 +1351,24 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "codes": [
+            "SPUK-EL-3D-PP01"
+          ]
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "codes": [
+            "SPUK-EL-3D-PP02"
+          ]
         },
         {
           "name": "Grey",
-          "hex": "b5b7b8"
+          "hex": "b5b7b8",
+          "codes": [
+            "SPUK-EL-3D-PP03"
+          ]
         },
         {
           "name": "Blue",
@@ -1367,39 +1376,66 @@
         },
         {
           "name": "Red",
-          "hex": "ea140e"
+          "hex": "ea140e",
+          "codes": [
+            "SPUK-EL-3D-PP06"
+          ]
         },
         {
           "name": "Orange",
-          "hex": "fd7c18"
+          "hex": "fd7c18",
+          "codes": [
+            "SPUK-EL-3D-PP08N"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "fef406"
+          "hex": "fef406",
+          "codes": [
+            "SPUK-EL-3D-PP07"
+          ]
         },
         {
           "name": "Sky Blue",
-          "hex": "27b2d0"
+          "hex": "27b2d0",
+          "codes": [
+            "SPUK-EL-PP-101"
+          ]
         },
         {
           "name": "Space Grey",
-          "hex": "5d5d5d"
+          "hex": "5d5d5d",
+          "codes": [
+            "SPUK-EL-PP-103"
+          ]
         },
         {
           "name": "Purple",
-          "hex": "603ba0"
+          "hex": "603ba0",
+          "codes": [
+            "SPUK-EL-PP-106"
+          ]
         },
         {
           "name": "Sea Green",
-          "hex": "1abc83"
+          "hex": "1abc83",
+          "codes": [
+            "SPUK-EL-PP-102"
+          ]
         },
         {
           "name": "Wood Color",
-          "hex": "b19870"
+          "hex": "b19870",
+          "codes": [
+            "SPUK-EL-PP-108"
+          ]
         },
         {
           "name": "Brown",
-          "hex": "9e6a4b"
+          "hex": "9e6a4b",
+          "codes": [
+            "SPUK-EL-PP-109"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -1407,13 +1443,8 @@
     {
       "name": "RAPID {color_name}",
       "material": "PLA+",
-      "density": 1.2,
+      "density": 1.23,
       "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 154,
-          "spool_type": "cardboard"
-        },
         {
           "weight": 1000,
           "spool_type": "refill"
@@ -1468,6 +1499,103 @@
         {
           "name": "Beige",
           "hex": "fee7bf"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "RAPID {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 154,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "SPUK-EL-RPP-01"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "SPUK-EL-RPP-02"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "b5b7b8",
+          "codes": [
+            "SPUK-EL-RPP-03"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "02e601",
+          "codes": [
+            "SPUK-EL-RPP-05"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "2240af",
+          "codes": [
+            "SPUK-EL-RPP-04"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ea140e",
+          "codes": [
+            "SPUK-EL-RPP-06"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "fef406",
+          "codes": [
+            "SPUK-EL-RPP-08"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "fd7c18",
+          "codes": [
+            "SPUK-EL-RPP-07"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "9f9f9f",
+          "codes": [
+            "SPUK-EL-RPP-09"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "9e6a4b",
+          "codes": [
+            "SPUK-EL-RPP-11"
+          ]
+        },
+        {
+          "name": "Beige",
+          "hex": "fee7bf",
+          "codes": [
+            "SPUK-EL-RPP-12"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -1539,15 +1667,13 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_weight": 175,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 165
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 40,
       "colors": [
         {
           "name": "Black",
@@ -1578,10 +1704,18 @@
           "hex": "e9e9e7"
         }
       ],
-      "country_of_origin": "CN"
+      "country_of_origin": "CN",
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        60
+      ]
     },
     {
-      "name": "ABS {color_name}",
+      "name": "{color_name}",
       "material": "ABS",
       "density": 1.05,
       "weights": [
@@ -1643,7 +1777,7 @@
       "bed_temp": 100
     },
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.09,
       "weights": [
@@ -1673,7 +1807,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.09,
       "weights": [
@@ -1703,7 +1837,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.09,
       "weights": [
@@ -1733,7 +1867,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.09,
       "weights": [
@@ -1788,7 +1922,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PC {color_name}",
+      "name": "{color_name}",
       "material": "PC",
       "density": 1.2,
       "weights": [
@@ -1833,7 +1967,7 @@
       "bed_temp": 100
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -1863,7 +1997,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -1893,7 +2027,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -1923,7 +2057,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -1953,7 +2087,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -1983,7 +2117,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -2013,7 +2147,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -2043,7 +2177,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
@@ -2073,8 +2207,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG-CF {color_name}",
-      "material": "PETG",
+      "name": "{color_name}",
+      "material": "PETG-CF",
       "density": 1.29,
       "weights": [
         {
@@ -2105,8 +2239,8 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PETG-GF {color_name}",
-      "material": "PETG",
+      "name": "{color_name}",
+      "material": "PETG-GF",
       "density": 1.29,
       "weights": [
         {
@@ -2141,7 +2275,7 @@
       "fill": "glass fiber"
     },
     {
-      "name": "Galaxy PLA {color_name}",
+      "name": "Galaxy {color_name}",
       "material": "PLA",
       "density": 1.21,
       "weights": [
@@ -2176,7 +2310,7 @@
       "bed_temp": 60
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2206,7 +2340,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2236,7 +2370,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2266,7 +2400,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2296,7 +2430,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2326,7 +2460,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2356,7 +2490,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2386,7 +2520,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2416,7 +2550,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2446,7 +2580,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2476,7 +2610,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2506,7 +2640,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2536,7 +2670,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2566,7 +2700,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2596,7 +2730,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2626,7 +2760,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2656,7 +2790,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2686,7 +2820,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2716,7 +2850,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2746,7 +2880,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2776,7 +2910,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2806,7 +2940,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2836,7 +2970,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2866,7 +3000,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2896,7 +3030,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2926,7 +3060,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2956,7 +3090,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -2986,7 +3120,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3016,7 +3150,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3046,7 +3180,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3076,7 +3210,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3106,7 +3240,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3136,7 +3270,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3166,7 +3300,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3196,7 +3330,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3226,7 +3360,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3256,7 +3390,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3286,7 +3420,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3316,7 +3450,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3346,7 +3480,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3376,7 +3510,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3406,7 +3540,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3436,7 +3570,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3466,7 +3600,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3496,7 +3630,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3526,7 +3660,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3556,7 +3690,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3586,7 +3720,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3616,7 +3750,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3646,7 +3780,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3676,7 +3810,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3706,7 +3840,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3736,7 +3870,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3766,7 +3900,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3795,7 +3929,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3824,7 +3958,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3853,7 +3987,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3882,7 +4016,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3911,7 +4045,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3940,7 +4074,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3969,7 +4103,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -3998,7 +4132,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4027,7 +4161,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4056,7 +4190,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4085,7 +4219,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4114,7 +4248,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4143,7 +4277,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4172,7 +4306,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4201,7 +4335,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4230,7 +4364,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4259,7 +4393,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4288,7 +4422,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4317,7 +4451,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4346,7 +4480,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4375,7 +4509,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4404,7 +4538,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4433,7 +4567,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4462,7 +4596,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4491,7 +4625,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4520,7 +4654,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4549,7 +4683,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4578,7 +4712,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4607,7 +4741,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4636,7 +4770,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4665,7 +4799,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4694,7 +4828,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4723,7 +4857,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4752,7 +4886,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4781,7 +4915,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4810,7 +4944,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4839,7 +4973,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4868,7 +5002,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4897,7 +5031,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4926,7 +5060,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4955,7 +5089,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -4984,7 +5118,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5013,7 +5147,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5042,7 +5176,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5071,7 +5205,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5100,7 +5234,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5129,7 +5263,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5158,7 +5292,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.26,
       "weights": [
@@ -5187,7 +5321,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA Basic {color_name}",
+      "name": "Basic {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -5264,7 +5398,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5298,7 +5432,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5329,7 +5463,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5360,7 +5494,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5391,7 +5525,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5425,7 +5559,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5459,7 +5593,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5490,7 +5624,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5521,7 +5655,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5555,7 +5689,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5589,7 +5723,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5620,7 +5754,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5654,7 +5788,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5688,7 +5822,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5722,7 +5856,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5756,7 +5890,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5790,7 +5924,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5821,7 +5955,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5852,7 +5986,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5883,7 +6017,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5914,7 +6048,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5945,7 +6079,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA MATTE {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
       "weights": [
@@ -5976,8 +6110,8 @@
       "finish": "matte"
     },
     {
-      "name": "PLA Plus {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA+",
       "density": 1.3,
       "weights": [
         {
@@ -6007,6 +6141,52 @@
           ]
         },
         {
+          "name": "Dark Blue",
+          "hex": "2240AF"
+        },
+        {
+          "name": "Neon Green",
+          "hex": "08E327"
+        },
+        {
+          "name": "Pink",
+          "hex": "F9B0BD",
+          "codes": [
+            "SPUK-EL-PP-105"
+          ]
+        },
+        {
+          "name": "Translucent",
+          "hex": "F5F5F5",
+          "codes": [
+            "SPUK-EL-PP-104"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "extruder_temp": 205,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "cardboard",
+          "spool_weight": 90
+        },
+        {
+          "weight": 5000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
           "name": "Black",
           "hex": "000000",
           "codes": [
@@ -6021,10 +6201,6 @@
           ]
         },
         {
-          "name": "Dark Blue",
-          "hex": "2240AF"
-        },
-        {
           "name": "Grey",
           "hex": "8F949B",
           "codes": [
@@ -6032,21 +6208,10 @@
           ]
         },
         {
-          "name": "Neon Green",
-          "hex": "08E327"
-        },
-        {
           "name": "Orange",
           "hex": "FD7C18",
           "codes": [
             "SPUK-EL-3D-PP08N"
-          ]
-        },
-        {
-          "name": "Pink",
-          "hex": "F9B0BD",
-          "codes": [
-            "SPUK-EL-PP-105"
           ]
         },
         {
@@ -6085,13 +6250,6 @@
           ]
         },
         {
-          "name": "Translucent",
-          "hex": "F5F5F5",
-          "codes": [
-            "SPUK-EL-PP-104"
-          ]
-        },
-        {
           "name": "White",
           "hex": "FFFFFF",
           "codes": [
@@ -6118,7 +6276,7 @@
       "bed_temp": 60
     },
     {
-      "name": "PLA PRO {color_name}",
+      "name": "PRO {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -6208,7 +6366,7 @@
       "bed_temp": 60
     },
     {
-      "name": "PLA Sparkle {color_name}",
+      "name": "Sparkle {color_name}",
       "material": "PLA",
       "density": 1.23,
       "weights": [
@@ -6259,7 +6417,7 @@
       "bed_temp": 60
     },
     {
-      "name": "PLA Wood {color_name}",
+      "name": "Wood {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -6303,14 +6461,18 @@
       "bed_temp": 60
     },
     {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
+      "name": "RAPID {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
       "weights": [
         {
           "weight": 250,
           "spool_type": "cardboard",
           "spool_weight": 90
+        },
+        {
+          "weight": 5000,
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -6323,340 +6485,70 @@
           "codes": [
             "SPUK-EL-RPP-12"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Black",
           "hex": "000000",
           "codes": [
             "SPUK-EL-RPP-01"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Blue",
           "hex": "2240AF",
           "codes": [
             "SPUK-EL-RPP-04"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Brown",
           "hex": "9E6A4B",
           "codes": [
             "SPUK-EL-RPP-11"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Green",
           "hex": "08E327",
           "codes": [
             "SPUK-EL-RPP-05"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Grey",
           "hex": "8F949B",
           "codes": [
             "SPUK-EL-RPP-03"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Orange",
           "hex": "FD7C18",
           "codes": [
             "SPUK-EL-RPP-07"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Red",
           "hex": "EA140E",
           "codes": [
             "SPUK-EL-RPP-06"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Silver",
           "hex": "9F9F9F",
           "codes": [
             "SPUK-EL-RPP-09"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "White",
           "hex": "FFFFFF",
           "codes": [
             "SPUK-EL-RPP-02"
           ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 250,
-          "spool_type": "cardboard",
-          "spool_weight": 90
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Yellow",
           "hex": "FBEC07",
@@ -6677,667 +6569,7 @@
       ]
     },
     {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "F4E0B8",
-          "codes": [
-            "SPUK-EL-RPP-12"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "SPUK-EL-RPP-01"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blue",
-          "hex": "2240AF",
-          "codes": [
-            "SPUK-EL-RPP-04"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Brown",
-          "hex": "9E6A4B",
-          "codes": [
-            "SPUK-EL-RPP-11"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Green",
-          "hex": "08E327",
-          "codes": [
-            "SPUK-EL-RPP-05"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Grey",
-          "hex": "8F949B",
-          "codes": [
-            "SPUK-EL-RPP-03"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Orange",
-          "hex": "FD7C18",
-          "codes": [
-            "SPUK-EL-RPP-07"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Red",
-          "hex": "EA140E",
-          "codes": [
-            "SPUK-EL-RPP-06"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Silver",
-          "hex": "9F9F9F",
-          "codes": [
-            "SPUK-EL-RPP-09"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "SPUK-EL-RPP-02"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Yellow",
-          "hex": "FBEC07",
-          "codes": [
-            "SPUK-EL-RPP-08"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 220,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "F4E0B8",
-          "codes": [
-            "SPUK-EL-RPP-12"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "SPUK-EL-RPP-01"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blue",
-          "hex": "2240AF",
-          "codes": [
-            "SPUK-EL-RPP-04"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Brown",
-          "hex": "9E6A4B",
-          "codes": [
-            "SPUK-EL-RPP-11"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Green",
-          "hex": "08E327",
-          "codes": [
-            "SPUK-EL-RPP-05"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Grey",
-          "hex": "8F949B",
-          "codes": [
-            "SPUK-EL-RPP-03"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Orange",
-          "hex": "FD7C18",
-          "codes": [
-            "SPUK-EL-RPP-07"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Red",
-          "hex": "EA140E",
-          "codes": [
-            "SPUK-EL-RPP-06"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Silver",
-          "hex": "9F9F9F",
-          "codes": [
-            "SPUK-EL-RPP-09"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "SPUK-EL-RPP-02"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "RAPID PLA Plus {color_name}",
-      "material": "PLA",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Yellow",
-          "hex": "FBEC07",
-          "codes": [
-            "SPUK-EL-RPP-08"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
-    },
-    {
-      "name": "Silk PLA {color_name}",
+      "name": "Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -7354,63 +6586,11 @@
         {
           "name": "Black Green",
           "hex": "668000"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Silk PLA {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Blue Purple",
           "hex": "0353BA"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Silk PLA {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
+        },
         {
           "name": "Yellow Purple",
           "hex": "E68080"
@@ -7427,8 +6607,8 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Rapid TPU 95A {color_name}",
-      "material": "TPU",
+      "name": "Rapid {color_name}",
+      "material": "TPU-95A",
       "density": 1.16,
       "weights": [
         {
@@ -7468,7 +6648,7 @@
       "bed_temp": 40
     },
     {
-      "name": "TPU 72D {color_name}",
+      "name": "{color_name}",
       "material": "TPU-72D",
       "density": 1.25,
       "weights": [
@@ -7518,60 +6698,6 @@
       "bed_temp_range": [
         30,
         45
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "TPU 95A {color_name}",
-      "material": "TPU",
-      "density": 1.16,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 154
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "2240AF"
-        },
-        {
-          "name": "Green",
-          "hex": "08E327"
-        },
-        {
-          "name": "Grey",
-          "hex": "8F949B"
-        },
-        {
-          "name": "Red",
-          "hex": "EA140E"
-        },
-        {
-          "name": "Translucent",
-          "hex": "F5F5F5"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
       ],
       "country_of_origin": "CN"
     }

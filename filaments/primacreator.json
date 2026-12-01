@@ -2,7 +2,7 @@
   "manufacturer": "PrimaCreator",
   "filaments": [
     {
-      "name": "EasyPrint PLA {color_name}",
+      "name": "EasyPrint {color_name}",
       "material": "PLA",
       "density": 1.25,
       "weights": [
@@ -110,7 +110,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "EasyPrint PETG {color_name}",
+      "name": "EasyPrint {color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -166,7 +166,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primaselect ABS {color_name}",
+      "name": "Primaselect {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -240,7 +240,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primaselect Glow ABS {color_name}",
+      "name": "Primaselect Glow {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -276,7 +276,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primavalue ABS {color_name}",
+      "name": "Primavalue {color_name}",
       "material": "ABS",
       "density": 1.04,
       "weights": [
@@ -326,7 +326,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.07,
       "weights": [
@@ -734,7 +734,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primaselect PETG {color_name}",
+      "name": "Primaselect {color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -829,7 +829,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primavalue PETG {color_name}",
+      "name": "Primavalue {color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -867,7 +867,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Easyprint Matte PLA {color_name}",
+      "name": "Easyprint Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -898,7 +898,7 @@
       "finish": "matte"
     },
     {
-      "name": "Flame Retardant PrimaSelect PLA {color_name}",
+      "name": "Flame Retardant PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -932,7 +932,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Gradient PrimaSelect PLA {color_name}",
+      "name": "Gradient PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -978,7 +978,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "High Speed PLA {color_name}",
+      "name": "High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1008,7 +1008,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Marble PrimaSelect PLA {color_name}",
+      "name": "Marble PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1062,7 +1062,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Metal Shine PrimaSelect PLA {color_name}",
+      "name": "Metal Shine PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1104,7 +1104,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Metal Shine Primaselect Silk PLA {color_name}",
+      "name": "Metal Shine Primaselect Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1154,7 +1154,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Pastel PrimaSelect PLA {color_name}",
+      "name": "Pastel PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1228,7 +1228,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1262,7 +1262,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primaselect PLA CF {color_name}",
+      "name": "Primaselect CF {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1305,7 +1305,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Primaselect Matte PLA {color_name}",
+      "name": "Primaselect Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1384,7 +1384,7 @@
       "finish": "matte"
     },
     {
-      "name": "Primaselect PLA {color_name}",
+      "name": "Primaselect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1546,7 +1546,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primavalue High Speed PLA {color_name}",
+      "name": "Primavalue High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1580,7 +1580,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primavalue Matte PLA {color_name}",
+      "name": "Primavalue Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1611,7 +1611,7 @@
       "finish": "matte"
     },
     {
-      "name": "Primavalue PLA {color_name}",
+      "name": "Primavalue {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1677,7 +1677,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Satin PrimaSelect PLA {color_name}",
+      "name": "Satin PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1779,7 +1779,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Sparkle PrimaSelect PLA {color_name}",
+      "name": "Sparkle PrimaSelect {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -1889,8 +1889,8 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "Primaselect TPU {color_name}",
-      "material": "TPU",
+      "name": "Primaselect {color_name}",
+      "material": "TPU-77D",
       "density": 1.21,
       "weights": [
         {
@@ -1904,76 +1904,146 @@
       ],
       "colors": [
         {
-          "name": "77D Black",
+          "name": "Black",
           "hex": "000000"
         },
         {
-          "name": "77D Red",
+          "name": "Red",
           "hex": "F00C00"
         },
         {
-          "name": "77D White",
+          "name": "White",
           "hex": "FFFFFF"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-80A",
+      "density": 1.21,
+      "weights": [
         {
-          "name": "80A Black",
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
           "hex": "000000"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-85A",
+      "density": 1.21,
+      "weights": [
         {
-          "name": "85A",
-          "hex": "000000"
-        },
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
-          "name": "85A Natural",
+          "name": "Natural",
           "hex": "F2EFE9"
         },
         {
-          "name": "85A Perfect Grey",
+          "name": "Perfect Grey",
           "hex": "3B3E3F"
         },
         {
-          "name": "85A White",
+          "name": "White",
           "hex": "FFFFFF"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
         {
-          "name": "95A",
-          "hex": "0E21AE"
-        },
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
-          "name": "95A Black",
+          "name": "Black",
           "hex": "000000"
         },
         {
-          "name": "95A Green",
+          "name": "Green",
           "hex": "41A840"
         },
         {
-          "name": "95A Grey",
+          "name": "Grey",
           "hex": "808080"
         },
         {
-          "name": "95A Orange",
+          "name": "Orange",
           "hex": "F67405"
         },
         {
-          "name": "95A Perfect Grey",
+          "name": "Perfect Grey",
           "hex": "55555E"
         },
         {
-          "name": "95A Red",
+          "name": "Red",
           "hex": "CB4726"
         },
         {
-          "name": "95A Transparent White",
+          "name": "Transparent White",
           "hex": "EFE8D8",
           "translucent": true
         },
         {
-          "name": "95A White",
+          "name": "White",
           "hex": "FFFFFF"
         },
         {
-          "name": "95A Yellow",
+          "name": "Yellow",
           "hex": "FBE200"
         }
       ],
@@ -1988,7 +2058,7 @@
       "country_of_origin": "SE"
     },
     {
-      "name": "TPU {color_name}",
+      "name": "{color_name}",
       "material": "TPU",
       "density": 1.21,
       "weights": [
@@ -2021,6 +2091,66 @@
         {
           "name": "95A Yellow",
           "hex": "E6B535"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-85A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "SE"
+    },
+    {
+      "name": "Primaselect {color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 195
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "0E21AE"
         }
       ],
       "extruder_temp_range": [

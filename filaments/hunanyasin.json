@@ -2,7 +2,7 @@
   "manufacturer": "HuNan Yasin",
   "filaments": [
     {
-      "name": "{color_name} PETG",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -44,7 +44,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "{color_name} TPU-95A",
+      "name": "{color_name}",
       "material": "TPU-95A",
       "density": 1.21,
       "weights": [

@@ -2,7 +2,7 @@
   "manufacturer": "Proteor Print",
   "filaments": [
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [
@@ -138,8 +138,8 @@
       ]
     },
     {
-      "name": "EVA+ {color_name}",
-      "material": "EVA",
+      "name": "{color_name}",
+      "material": "EVA+",
       "density": 0.95,
       "weights": [
         {
@@ -162,10 +162,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "f5e6c8",
-          "codes": [
-            "EVA+"
-          ]
+          "hex": "f5e6c8"
         },
         {
           "name": "Baby Blue",

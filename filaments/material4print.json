@@ -2,7 +2,7 @@
   "manufacturer": "Material4Print",
   "filaments": [
     {
-      "name": "ASA {color_name}",
+      "name": "{color_name}",
       "material": "ASA",
       "density": 1.24,
       "weights": [
@@ -31,7 +31,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "PETG {color_name}",
+      "name": "{color_name}",
       "material": "PETG",
       "density": 1.24,
       "weights": [
@@ -53,7 +53,7 @@
       ],
       "colors": [
         {
-          "name": "PETG Tiefschwarz",
+          "name": "Tiefschwarz",
           "hex": "000000"
         },
         {
@@ -80,7 +80,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -189,7 +189,7 @@
       "country_of_origin": "DE"
     },
     {
-      "name": "PMMA {color_name}",
+      "name": "{color_name}",
       "material": "PMMA",
       "density": 1.24,
       "weights": [
