@@ -179,28 +179,23 @@
         },
         {
           "name": "Vivid Cyan",
-          "hex": "00FFFF",
-          "glow": true
+          "hex": "00FFFF"
         },
         {
           "name": "Bright Purple",
-          "hex": "D200FF",
-          "glow": true
+          "hex": "D200FF"
         },
         {
           "name": "Fluro Lavender",
-          "hex": "CC99FF",
-          "glow": true
+          "hex": "CC99FF"
         },
         {
           "name": "Bright Turquoise",
-          "hex": "40E0D0",
-          "glow": true
+          "hex": "40E0D0"
         },
         {
           "name": "Ultra Violet",
-          "hex": "9400D3",
-          "glow": true
+          "hex": "9400D3"
         },
         {
           "name": "Translucent Dark Blue",
@@ -234,33 +229,27 @@
         },
         {
           "name": "Neon Yellow",
-          "hex": "DFFF00",
-          "glow": true
+          "hex": "DFFF00"
         },
         {
           "name": "Electric Green",
-          "hex": "69D050",
-          "glow": true
+          "hex": "69D050"
         },
         {
           "name": "Aquatic Blue",
-          "hex": "00CFFF",
-          "glow": true
+          "hex": "00CFFF"
         },
         {
           "name": "Hot Pink",
-          "hex": "FF007F",
-          "glow": true
+          "hex": "FF007F"
         },
         {
           "name": "Fluro Red",
-          "hex": "FF2200",
-          "glow": true
+          "hex": "FF2200"
         },
         {
           "name": "Bright Magenta",
-          "hex": "FF00CC",
-          "glow": true
+          "hex": "FF00CC"
         },
         {
           "name": "Translucent Black",
@@ -411,8 +400,7 @@
         },
         {
           "name": "Fluro Red",
-          "hex": "FF2200",
-          "glow": true
+          "hex": "FF2200"
         },
         {
           "name": "Burnt Grey",
@@ -440,8 +428,7 @@
         },
         {
           "name": "Electric Green",
-          "hex": "00DC62",
-          "glow": true
+          "hex": "00DC62"
         },
         {
           "name": "Peanut",
@@ -461,8 +448,7 @@
         },
         {
           "name": "Neon Yellow",
-          "hex": "BDC629",
-          "glow": true
+          "hex": "BDC629"
         },
         {
           "name": "Aquatic Blue",
