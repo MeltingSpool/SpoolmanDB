@@ -802,15 +802,18 @@
         },
         {
           "name": "TRANS Blue",
-          "hex": "024892"
+          "hex": "024892",
+          "translucent": true
         },
         {
           "name": "TRANS Red",
-          "hex": "93343B"
+          "hex": "93343B",
+          "translucent": true
         },
         {
           "name": "Transparent",
           "hex": "DBDADF",
+          "translucent": true,
           "codes": [
             "B0106004"
           ]
@@ -1111,6 +1114,7 @@
         {
           "name": "Transparent",
           "hex": "E0DED3",
+          "translucent": true,
           "codes": [
             "B0101009"
           ]
@@ -1347,6 +1351,7 @@
         {
           "name": "Transparent",
           "hex": "E0DED3",
+          "translucent": true,
           "codes": [
             "B0101009"
           ]
