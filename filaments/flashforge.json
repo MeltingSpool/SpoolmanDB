@@ -695,7 +695,7 @@
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PETG_HS_TDS_EN.pdf"
     },
     {
-      "name": "Gradient Rapid Chameleon PLA {color_name}",
+      "name": "Gradient Rapid Chameleon {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -731,7 +731,7 @@
       ]
     },
     {
-      "name": "High Speed PLA {color_name}",
+      "name": "High Speed {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -864,7 +864,7 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Rapid Chameleon PLA {color_name}",
+      "name": "Rapid Chameleon {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -913,7 +913,7 @@
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_Multicolor_TDS_EN.pdf"
     },
     {
-      "name": "Rapid Glow PLA {color_name}",
+      "name": "Rapid Glow {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

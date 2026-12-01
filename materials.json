@@ -108,6 +108,10 @@
     "density": 1.15
   },
   {
+    "material": "TPE-88A",
+    "density": 1.17
+  },
+  {
     "material": "PEI",
     "density": 1.27
   },
@@ -196,6 +200,10 @@
     "density": 1.25
   },
   {
+    "material": "CPE-CF",
+    "density": 1.25
+  },
+  {
     "material": "CPE+",
     "density": 1.27
   },
@@ -274,6 +282,10 @@
   {
     "material": "PC-CF",
     "density": 1.24
+  },
+  {
+    "material": "PC-CF10",
+    "density": 1.2
   },
   {
     "material": "PC-GF",

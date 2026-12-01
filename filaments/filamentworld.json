@@ -2933,7 +2933,7 @@
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
     },
     {
-      "name": "Metallic Silk PETG {color_name}",
+      "name": "Metallic Silk {color_name}",
       "material": "PETG",
       "density": 1.27,
       "weights": [

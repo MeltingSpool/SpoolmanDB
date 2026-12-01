@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "kind": "reviewed-cleanup",
+  "approved": true,
+  "notes": {
+    "dup-hf": "Duplicate of PolyFlex HF: same product and package",
+    "dup-s1": "Duplicate of PolyDissolve S1: same product and package",
+    "size": "Removed: Polymaker sells PolyFlex TPU90 and TPU95 at 0.75 kg only",
+    "mat": "Material corrected from the product name",
+    "name": "Product name cleaned up"
+  },
+  "mappings": {
+    "eolasprints_tpu_flexd53tpublack_1000_175_p": {
+      "key": "eolasprints.json::Eolas Prints::Flex D53 TPU {color_name}::Flex D53 TPU Black::TPU::1000::1.75::plastic::False",
+      "replaced_by": "eolasprints_tpu-53d_flexblack_1000_175_p",
+      "new_key": "eolasprints.json::Eolas Prints::Flex {color_name}::Flex Black::TPU-53D::1000::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "mat"
+    },
+    "eolasprints_tpu_flexd53tpugrey_1000_175_p": {
+      "key": "eolasprints.json::Eolas Prints::Flex D53 TPU {color_name}::Flex D53 TPU Grey::TPU::1000::1.75::plastic::False",
+      "replaced_by": "eolasprints_tpu-53d_flexgrey_1000_175_p",
+      "new_key": "eolasprints.json::Eolas Prints::Flex {color_name}::Flex Grey::TPU-53D::1000::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "mat"
+    },
+    "eolasprints_tpu_flexd53tpuwhite_1000_175_p": {
+      "key": "eolasprints.json::Eolas Prints::Flex D53 TPU {color_name}::Flex D53 TPU White::TPU::1000::1.75::plastic::False",
+      "replaced_by": "eolasprints_tpu-53d_flexwhite_1000_175_p",
+      "new_key": "eolasprints.json::Eolas Prints::Flex {color_name}::Flex White::TPU-53D::1000::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "mat"
+    },
+    "eolasprints_tpu_flexd60uvresistanttpublack_1000_175_p": {
+      "key": "eolasprints.json::Eolas Prints::Flex D60 UV Resistant TPU {color_name}::Flex D60 UV Resistant TPU Black::TPU::1000::1.75::plastic::False",
+      "replaced_by": "eolasprints_tpu-60d_flexuvresistantblack_1000_175_p",
+      "new_key": "eolasprints.json::Eolas Prints::Flex UV Resistant {color_name}::Flex UV Resistant Black::TPU-60D::1000::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "mat"
+    },
+    "eolasprints_tpu_flexd60uvresistanttpuwhite_1000_175_p": {
+      "key": "eolasprints.json::Eolas Prints::Flex D60 UV Resistant TPU {color_name}::Flex D60 UV Resistant TPU White::TPU::1000::1.75::plastic::False",
+      "replaced_by": "eolasprints_tpu-60d_flexuvresistantwhite_1000_175_p",
+      "new_key": "eolasprints.json::Eolas Prints::Flex UV Resistant {color_name}::Flex UV Resistant White::TPU-60D::1000::1.75::plastic::False",
+      "changes": [
+        "material"
+      ],
+      "note": "mat"
+    },
+    "peakace_abs_absclear_1000_175_p": {
+      "key": "peakace.json::PEAKACE::ABS Clear::ABS Clear::ABS::1000::1.75::plastic::False",
+      "replaced_by": "peakace_abs_clear_1000_175_p",
+      "new_key": "peakace.json::PEAKACE::{color_name}::Clear::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "color"
+      ],
+      "note": "name"
+    },
+    "polymaker_pva_pvapolydissolves1natural_750_175_c": {
+      "key": "polymaker.json::Polymaker::PVA PolyDissolve S1 {color_name}::PVA PolyDissolve S1 Natural::PVA::750::1.75::cardboard::False",
+      "replaced_by": "polymaker_pva_polydissolves1natural_750_175_c",
+      "new_key": "polymaker.json::Polymaker::PolyDissolve™ S1 {color_name}::PolyDissolve™ S1 Natural::PVA::750.0::1.75::cardboard::False",
+      "changes": [],
+      "note": "dup-s1"
+    },
+    "polymaker_pva_pvapolydissolves1natural_750_285_c": {
+      "key": "polymaker.json::Polymaker::PVA PolyDissolve S1 {color_name}::PVA PolyDissolve S1 Natural::PVA::750::2.85::cardboard::False",
+      "replaced_by": "polymaker_pva_polydissolves1natural_750_285_c",
+      "new_key": "polymaker.json::Polymaker::PolyDissolve™ S1 {color_name}::PolyDissolve™ S1 Natural::PVA::750.0::2.85::cardboard::False",
+      "changes": [],
+      "note": "dup-s1"
+    },
+    "polymaker_tpu_polyflex95hfhighspeedtpublack_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex 95 Hf High Speed TPU {color_name}::Polyflex 95 Hf High Speed TPU Black::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_tpu-95a_polyflexhfblack_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::PolyFlex™ HF {color_name}::PolyFlex™ HF Black::TPU-95A::1000.0::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "dup-hf"
+    },
+    "polymaker_tpu_polyflex95hfhighspeedtpuclear_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex 95 Hf High Speed TPU {color_name}::Polyflex 95 Hf High Speed TPU Clear::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_tpu-95a_polyflexhfclear_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::PolyFlex™ HF {color_name}::PolyFlex™ HF Clear::TPU-95A::1000.0::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "dup-hf"
+    },
+    "polymaker_tpu_polyflex95hfhighspeedtpuwhite_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex 95 Hf High Speed TPU {color_name}::Polyflex 95 Hf High Speed TPU White::TPU::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_tpu-95a_polyflexhfwhite_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::PolyFlex™ HF {color_name}::PolyFlex™ HF White::TPU-95A::1000.0::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "dup-hf"
+    }
+  },
+  "removals": {
+    "polymaker_tpu_polyflextpu90black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 90 Black::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu90clear_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 90 Clear::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu90grey_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 90 Grey::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu90polymakerteal_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 90 Polymaker Teal::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu90white_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 90 White::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu95black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 95 Black::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu95blue_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 95 Blue::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu95orange_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 95 Orange::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu95red_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 95 Red::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu95white_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 95 White::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    },
+    "polymaker_tpu_polyflextpu95yellow_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Polyflex TPU {color_name}::Polyflex TPU ™ 95 Yellow::TPU::1000::1.75::cardboard::False",
+      "note": "size"
+    }
+  },
+  "additions": [],
+  "rekeys": {},
+  "changes": {}
+}

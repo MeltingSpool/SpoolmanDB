@@ -67,7 +67,7 @@
       ]
     },
     {
-      "name": "Ecofila PLA Premium {color_name}",
+      "name": "Ecofila Premium {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "ECOFILA PLA LOCK {color_name}",
+      "name": "ECOFILA LOCK {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -287,7 +287,7 @@
       ]
     },
     {
-      "name": "ECOFILA PLA Silk {color_name}",
+      "name": "ECOFILA Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -350,7 +350,7 @@
       ]
     },
     {
-      "name": "ECOFILA PLA Bicolor {color_name}",
+      "name": "ECOFILA Bicolor {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -393,7 +393,7 @@
       ]
     },
     {
-      "name": "ECOFILA PLA Rainbow {color_name}",
+      "name": "ECOFILA Rainbow {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -428,7 +428,7 @@
       ]
     },
     {
-      "name": "ECOFILA PLA FLEX Plus {color_name}",
+      "name": "ECOFILA FLEX Plus {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [

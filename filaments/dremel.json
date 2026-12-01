@@ -273,7 +273,7 @@
       "country_of_origin": "US"
     },
     {
-      "name": "Digilab Eco PLA {color_name}",
+      "name": "Digilab Eco {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
