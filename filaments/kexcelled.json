@@ -130,6 +130,30 @@
         }
       ],
       "country_of_origin": "CN"
+    },
+    {
+      "name": "The K8 {color_name}",
+      "material": "TPU-64D",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 250
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        215,
+        235
+      ],
+      "colors": [
+        {
+          "name": "Transparent White",
+          "hex": "FFFFFF"
+        }
+      ]
     }
   ]
 }
