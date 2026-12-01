@@ -7415,14 +7415,14 @@
       "retired_key": "overture.json::Overture::PLA Rock {color_name}::PLA Rock Mars Red::PLA::1000::1.75::cardboard::False"
     },
     "overture_pla_plarockrockrainbow_1000_175_c": {
-      "replaced_by": "overture_pla_rockrockrainbow_1000_175_c",
+      "replaced_by": "overture_pla_rockrainbow_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-overture-duplicate-review.json",
       "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
       "retired_key": "overture.json::Overture::PLA Rock {color_name}::PLA Rock Rock Rainbow::PLA::1000::1.75::cardboard::False"
     },
     "overture_pla_plarockrockwhite_1000_175_c": {
-      "replaced_by": "overture_pla_rockrockwhite_1000_175_c",
+      "replaced_by": "overture_pla_rockwhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-overture-duplicate-review.json",
       "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
@@ -100074,42 +100074,42 @@
       "retired_key": "esun.json::eSun::PLA-lite {color_name}::PLA-lite YELLOW::PLA::1000::1.75::cardboard::False"
     },
     "esun_pla_pla-luminouscoredluminousblue_1000_175_c": {
-      "replaced_by": "esun_pla_luminouscoredluminousblue_1000_175_c",
+      "replaced_by": "esun_pla_coredluminousblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Blue::PLA::1000::1.75::cardboard::False"
     },
     "esun_pla_pla-luminouscoredluminousgreen_1000_175_c": {
-      "replaced_by": "esun_pla_luminouscoredluminousgreen_1000_175_c",
+      "replaced_by": "esun_pla_coredluminousgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Green::PLA::1000::1.75::cardboard::False"
     },
     "esun_pla_pla-luminouscoredluminousorange_1000_175_c": {
-      "replaced_by": "esun_pla_luminouscoredluminousorange_1000_175_c",
+      "replaced_by": "esun_pla_coredluminousorange_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Orange::PLA::1000::1.75::cardboard::False"
     },
     "esun_pla_pla-luminouscoredluminouspurple_1000_175_c": {
-      "replaced_by": "esun_pla_luminouscoredluminouspurple_1000_175_c",
+      "replaced_by": "esun_pla_coredluminouspurple_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Purple::PLA::1000::1.75::cardboard::False"
     },
     "esun_pla_pla-luminousluminousblue_1000_175_c": {
-      "replaced_by": "esun_pla_luminousluminousblue_1000_175_c",
+      "replaced_by": "esun_pla_luminousblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Luminous Blue::PLA::1000::1.75::cardboard::False"
     },
     "esun_pla_pla-luminousluminousgreen_1000_175_c": {
-      "replaced_by": "esun_pla_luminousluminousgreen_1000_175_c",
+      "replaced_by": "esun_pla_luminousgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -156165,14 +156165,14 @@
       "retired_key": "inland.json::Inland::Pla Silk Rainbow {color_name}::Pla Silk Rainbow Teal, Yellow::PLA::1000::1.75::cardboard::False"
     },
     "inland_pla_plasilksilkgold_1000_175_p": {
-      "replaced_by": "inland_pla_silksilkgold_1000_175_p",
+      "replaced_by": "inland_pla_silkgold_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "inland.json::Inland::PLA Silk {color_name}::PLA Silk Silk Gold::PLA::1000.0::1.75::plastic::False"
     },
     "inland_pla_plasilksilksilver_1000_175_p": {
-      "replaced_by": "inland_pla_silksilksilver_1000_175_p",
+      "replaced_by": "inland_pla_silksilver_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -181085,21 +181085,21 @@
       "retired_key": "overture.json::Overture::PLA {color_name}::PLA Yellow::PLA::1000::1.75::None::True"
     },
     "overture_pla_rockplarockrainbow_1000_175_c": {
-      "replaced_by": "overture_pla_rockrockrainbow_1000_175_c",
+      "replaced_by": "overture_pla_rockrainbow_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::Rock PLA {color_name}::Rock PLA Rock Rainbow::PLA::1000.0::1.75::cardboard::False"
     },
     "overture_pla_rockplarockwhite_1000_175_c": {
-      "replaced_by": "overture_pla_rockrockwhite_1000_175_c",
+      "replaced_by": "overture_pla_rockwhite_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::Rock PLA {color_name}::Rock PLA Rock White::PLA::1000.0::1.75::cardboard::False"
     },
     "overture_pla_silkplasilkpurple_1000_175_c": {
-      "replaced_by": "overture_pla_silksilkpurple_1000_175_c",
+      "replaced_by": "overture_pla_silkpurple_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -200734,7 +200734,7 @@
       "retired_key": "professionallab.json::Professional LAB::PLA Marble {color_name}::PLA Marble Concrete::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamarblemarble_1000_175_p": {
-      "replaced_by": "professionallab_pla_marblemarble_1000_175_p",
+      "replaced_by": "professionallab_pla_marble_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -201203,7 +201203,7 @@
       "retired_key": "professionallab.json::Professional LAB::PLA Wood {color_name}::PLA Wood Maple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plawoodwood_1000_175_p": {
-      "replaced_by": "professionallab_pla_woodwood_1000_175_p",
+      "replaced_by": "professionallab_pla_wood_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -314216,6 +314216,181 @@
       "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
       "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
       "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::5000.0::2.85::plastic::False"
+    },
+    "esun_pla_luminouscoredluminousblue_1000_175_c": {
+      "replaced_by": "esun_pla_coredluminousblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "esun.json::eSun::Luminous {color_name}::Luminous Cored Luminous Blue::PLA::1000::1.75::cardboard::False"
+    },
+    "esun_pla_luminouscoredluminousgreen_1000_175_c": {
+      "replaced_by": "esun_pla_coredluminousgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "esun.json::eSun::Luminous {color_name}::Luminous Cored Luminous Green::PLA::1000::1.75::cardboard::False"
+    },
+    "esun_pla_luminouscoredluminousorange_1000_175_c": {
+      "replaced_by": "esun_pla_coredluminousorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "esun.json::eSun::Luminous {color_name}::Luminous Cored Luminous Orange::PLA::1000::1.75::cardboard::False"
+    },
+    "esun_pla_luminouscoredluminouspurple_1000_175_c": {
+      "replaced_by": "esun_pla_coredluminouspurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "esun.json::eSun::Luminous {color_name}::Luminous Cored Luminous Purple::PLA::1000::1.75::cardboard::False"
+    },
+    "esun_pla_luminousluminousblue_1000_175_c": {
+      "replaced_by": "esun_pla_luminousblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "esun.json::eSun::Luminous {color_name}::Luminous Luminous Blue::PLA::1000::1.75::cardboard::False"
+    },
+    "esun_pla_luminousluminousgreen_1000_175_c": {
+      "replaced_by": "esun_pla_luminousgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "esun.json::eSun::Luminous {color_name}::Luminous Luminous Green::PLA::1000::1.75::cardboard::False"
+    },
+    "inland_pla_silksilkgold_1000_175_p": {
+      "replaced_by": "inland_pla_silkgold_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "inland.json::Inland::Silk {color_name}::Silk Silk Gold::PLA::1000.0::1.75::plastic::False"
+    },
+    "inland_pla_silksilksilver_1000_175_p": {
+      "replaced_by": "inland_pla_silksilver_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "inland.json::Inland::Silk {color_name}::Silk Silk Silver::PLA::1000.0::1.75::plastic::False"
+    },
+    "overture_pla_rockrockrainbow_1000_175_c": {
+      "replaced_by": "overture_pla_rockrainbow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "overture.json::Overture::Rock {color_name}::Rock Rock Rainbow::PLA::1000.0::1.75::cardboard::False"
+    },
+    "overture_pla_rockrockwhite_1000_175_c": {
+      "replaced_by": "overture_pla_rockwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "overture.json::Overture::Rock {color_name}::Rock Rock White::PLA::1000.0::1.75::cardboard::False"
+    },
+    "overture_pla_silksilkpurple_1000_175_c": {
+      "replaced_by": "overture_pla_silkpurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "overture.json::Overture::Silk {color_name}::Silk Silk Purple::PLA::1000.0::1.75::cardboard::False"
+    },
+    "professionallab_pla_marblemarble_1000_175_p": {
+      "replaced_by": "professionallab_pla_marble_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "professionallab.json::Professional LAB::Marble {color_name}::Marble Marble::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_woodwood_1000_175_p": {
+      "replaced_by": "professionallab_pla_wood_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "professionallab.json::Professional LAB::Wood {color_name}::Wood Wood::PLA::1000::1.75::plastic::False"
+    },
+    "protopasta_pla_iridescenticetranslucenttranslucent_500_285_c": {
+      "replaced_by": "protopasta_pla_iridescenticetranslucent_500_285_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::{color_name} Translucent::Iridescent Ice Translucent Translucent::PLA::500::2.85::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberblack_3000_175_c": {
+      "replaced_by": "protopasta_pla_mattefiberblack_3000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Black::PLA::3000::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberblack_500_175_c": {
+      "replaced_by": "protopasta_pla_mattefiberblack_500_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Black::PLA::500::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberblack_500_285_c": {
+      "replaced_by": "protopasta_pla_mattefiberblack_500_285_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Black::PLA::500::2.85::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberdaffodil_500_175_c": {
+      "replaced_by": "protopasta_pla_mattefiberdaffodil_500_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Daffodil::PLA::500::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefibergray_500_175_c": {
+      "replaced_by": "protopasta_pla_mattefibergray_500_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Gray::PLA::500::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefibermahogany_500_175_c": {
+      "replaced_by": "protopasta_pla_mattefibermahogany_500_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Mahogany::PLA::500::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberwalnut_500_175_c": {
+      "replaced_by": "protopasta_pla_mattefiberwalnut_500_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Walnut::PLA::500::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberwhite_3000_175_c": {
+      "replaced_by": "protopasta_pla_mattefiberwhite_3000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber White::PLA::3000::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberwhite_500_175_c": {
+      "replaced_by": "protopasta_pla_mattefiberwhite_500_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber White::PLA::500::1.75::cardboard::False"
+    },
+    "protopasta_pla_mattefibermattefiberwhite_500_285_c": {
+      "replaced_by": "protopasta_pla_mattefiberwhite_500_285_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber White::PLA::500::2.85::cardboard::False"
+    },
+    "protopasta_pla_silversmoketranslucenttranslucent_500_285_c": {
+      "replaced_by": "protopasta_pla_silversmoketranslucent_500_285_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-doubled-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "protopasta.json::Protopasta::{color_name} Translucent::Silver Smoke Translucent Translucent::PLA::500::2.85::cardboard::False"
     }
   }
 }

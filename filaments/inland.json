@@ -295,11 +295,11 @@
       "finish": "glossy",
       "colors": [
         {
-          "name": "Silk Silver",
+          "name": "Silver",
           "hex": "C0C0C0"
         },
         {
-          "name": "Silk Gold",
+          "name": "Gold",
           "hex": "FFD700"
         }
       ],

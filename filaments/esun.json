@@ -1352,6 +1352,42 @@
       "country_of_origin": "CN"
     },
     {
+      "name": "Cored Luminous {color_name}",
+      "material": "PLA",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 170,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "ff977f"
+        },
+        {
+          "name": "Purple",
+          "hex": "997abd"
+        },
+        {
+          "name": "Blue",
+          "hex": "2c95cc"
+        },
+        {
+          "name": "Green",
+          "hex": "3c4242"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
       "name": "Luminous {color_name}",
       "material": "PLA",
       "density": 1.2,
@@ -1369,30 +1405,14 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "Cored Luminous Orange",
-          "hex": "ff977f"
-        },
-        {
-          "name": "Cored Luminous Purple",
-          "hex": "997abd"
-        },
-        {
-          "name": "Cored Luminous Blue",
-          "hex": "2c95cc"
-        },
-        {
-          "name": "Cored Luminous Green",
-          "hex": "3c4242"
-        },
-        {
-          "name": "Luminous Green",
+          "name": "Green",
           "hex": "3c4242",
           "codes": [
             "PLA+175L1A"
           ]
         },
         {
-          "name": "Luminous Blue",
+          "name": "Blue",
           "hex": "2c95cc",
           "codes": [
             "PLA+175LU1A"

@@ -653,7 +653,27 @@
         {
           "name": "Concrete",
           "hex": "B0B0B0"
-        },
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Marble",
           "hex": "D6D6D6"
@@ -1013,7 +1033,27 @@
         {
           "name": "Maple",
           "hex": "EAD2A0"
-        },
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Wood",
           "hex": "B1874F"
