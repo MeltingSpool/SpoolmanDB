@@ -178,8 +178,8 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 255,
-      "bed_temp": 70,
+      "extruder_temp": 250,
+      "bed_temp": 80,
       "translucent": false,
       "glow": false,
       "finish": "glossy",
@@ -206,8 +206,8 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 255,
-      "bed_temp": 70,
+      "extruder_temp": 250,
+      "bed_temp": 80,
       "translucent": false,
       "glow": false,
       "finish": "glossy",
@@ -234,8 +234,8 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 255,
-      "bed_temp": 70,
+      "extruder_temp": 250,
+      "bed_temp": 80,
       "translucent": false,
       "glow": false,
       "finish": "glossy",
@@ -262,8 +262,8 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 255,
-      "bed_temp": 70,
+      "extruder_temp": 250,
+      "bed_temp": 80,
       "translucent": false,
       "glow": false,
       "finish": "glossy",
@@ -290,8 +290,8 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 255,
-      "bed_temp": 70,
+      "extruder_temp": 250,
+      "bed_temp": 80,
       "translucent": true,
       "glow": false,
       "finish": "glossy",
@@ -2987,16 +2987,10 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
       "country_of_origin": "US",
-      "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PETG_Colors.pdf?v=1773099686"
+      "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PETG_Colors.pdf?v=1773099686",
+      "extruder_temp": 250,
+      "bed_temp": 80
     },
     {
       "name": "Translucent {color_name}",
