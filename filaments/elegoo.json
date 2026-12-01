@@ -108,7 +108,11 @@
           ]
         }
       ],
-      "country_of_origin": "CN"
+      "country_of_origin": "CN",
+      "extruder_temp_range": [
+        220,
+        250
+      ]
     },
     {
       "name": "PRO {color_name}",
@@ -206,7 +210,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -227,7 +231,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -237,7 +241,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -258,7 +262,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -268,7 +272,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -289,7 +293,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -299,7 +303,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -320,7 +324,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -330,7 +334,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -351,7 +355,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -361,7 +365,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -382,7 +386,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -392,7 +396,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -413,7 +417,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -423,7 +427,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -444,7 +448,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -454,7 +458,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -475,7 +479,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -485,7 +489,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -506,7 +510,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -516,7 +520,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -537,7 +541,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -547,7 +551,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -568,7 +572,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -578,7 +582,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -599,7 +603,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -609,7 +613,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -630,7 +634,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -640,7 +644,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -662,7 +666,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -672,7 +676,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -693,7 +697,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -703,7 +707,7 @@
     {
       "name": "{color_name}",
       "material": "PLA",
-      "density": 1.2,
+      "density": 1.26,
       "weights": [
         {
           "weight": 1000,
@@ -724,7 +728,7 @@
       "country_of_origin": "CN",
       "extruder_temp_range": [
         190,
-        220
+        230
       ],
       "bed_temp_range": [
         50,
@@ -1782,7 +1786,7 @@
     {
       "name": "{color_name}",
       "material": "ASA",
-      "density": 1.09,
+      "density": 1.1,
       "weights": [
         {
           "weight": 1000,
@@ -1800,19 +1804,19 @@
         }
       ],
       "extruder_temp_range": [
-        235,
-        260
+        240,
+        270
       ],
       "bed_temp_range": [
         90,
-        110
+        100
       ],
       "country_of_origin": "CN"
     },
     {
       "name": "{color_name}",
       "material": "ASA",
-      "density": 1.09,
+      "density": 1.1,
       "weights": [
         {
           "weight": 1000,
@@ -1830,19 +1834,19 @@
         }
       ],
       "extruder_temp_range": [
-        235,
-        260
+        240,
+        270
       ],
       "bed_temp_range": [
         90,
-        110
+        100
       ],
       "country_of_origin": "CN"
     },
     {
       "name": "{color_name}",
       "material": "ASA",
-      "density": 1.09,
+      "density": 1.1,
       "weights": [
         {
           "weight": 1000,
@@ -1860,19 +1864,19 @@
         }
       ],
       "extruder_temp_range": [
-        235,
-        260
+        240,
+        270
       ],
       "bed_temp_range": [
         90,
-        110
+        100
       ],
       "country_of_origin": "CN"
     },
     {
       "name": "{color_name}",
       "material": "ASA",
-      "density": 1.09,
+      "density": 1.1,
       "weights": [
         {
           "weight": 1000,
@@ -1890,12 +1894,12 @@
         }
       ],
       "extruder_temp_range": [
-        235,
-        260
+        240,
+        270
       ],
       "bed_temp_range": [
         90,
-        110
+        100
       ],
       "country_of_origin": "CN"
     },
