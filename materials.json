@@ -188,10 +188,6 @@
     "density": 1.1
   },
   {
-    "material": "CF",
-    "density": 1.32
-  },
-  {
     "material": "COPE",
     "density": 1.2
   },
