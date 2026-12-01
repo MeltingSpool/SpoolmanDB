@@ -1656,7 +1656,53 @@
         {
           "name": "LUVOCOM 3F PAHT CF 9891 Black",
           "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        295
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256638?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/290165?download=true",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "STYX {color_name}",
+      "material": "PA6-CF15",
+      "density": 1.18,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
         },
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Black",
           "hex": "000000",
@@ -1682,8 +1728,8 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Styx PA6-GF30 {color_name}",
-      "material": "PA6",
+      "name": "STYX {color_name}",
+      "material": "PA6-GF30",
       "density": 1.34,
       "weights": [
         {

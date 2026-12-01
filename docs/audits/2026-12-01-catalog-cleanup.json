@@ -74,7 +74,8 @@
     "removed-69": "Removed: Polymaker does not sell this Fiberon material in this size",
     "removed-70": "Removed: the manufacturer sells this product in 750 g or 2 kg only",
     "removed-71": "Removed: not in the official shop, and the name says 10 m on a 1 kg record",
-    "merge-72": "Merged into the existing STYX PA6-CF15 Black record: same product with a cut-off name"
+    "merge-72": "Merged into the existing STYX PA6-CF15 Black record: same product with a cut-off name",
+    "change-73": "Material states the fibre content the manufacturer publishes; the code moved out of the product name"
   },
   "mappings": {
     "123-3d_pctg_transparenttransparentred_1000_175_p": {
@@ -16467,12 +16468,22 @@
     },
     "formfutura_pa6_pa6cfstyx-cf15black_1000_175_c": {
       "key": "formfutura.json::Formfutura::PA6 CF {color_name}::PA6 CF STYX -CF15 Black::PA6::1000::1.75::cardboard::False",
-      "replaced_by": "formfutura_pa6_styxpa6-cf15black_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::STYX PA6-CF15 {color_name}::STYX PA6-CF15 Black::PA6::1000::1.75::cardboard::False",
+      "replaced_by": "formfutura_pa6-cf15_styxblack_1000_175_c",
+      "new_key": "formfutura.json::Formfutura::STYX {color_name}::STYX Black::PA6-CF15::1000::1.75::cardboard::False",
       "changes": [
-        "color"
+        "color",
+        "material"
       ],
       "note": "merge-72"
+    },
+    "formfutura_pa6_styxpa6-cf15black_1000_175_c": {
+      "key": "formfutura.json::Formfutura::STYX PA6-CF15 {color_name}::STYX PA6-CF15 Black::PA6::1000::1.75::cardboard::False",
+      "replaced_by": "formfutura_pa6-cf15_styxblack_1000_175_c",
+      "new_key": "formfutura.json::Formfutura::STYX {color_name}::STYX Black::PA6-CF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
     },
     "geeetech_abs_abs+applegreen_1000_175_p": {
       "key": "geeetech.json::GEEETECH::ABS+ {color_name}::ABS+ Apple Green::ABS::1000::1.75::plastic::False",
@@ -20257,6 +20268,69 @@
       ],
       "note": "change-68"
     },
+    "polymaker_asa-cf_fiberonasa-cf08black_3000_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Black::ASA-CF::3000::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberonblack_3000_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Black::ASA-CF08::3000::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_asa-cf_fiberonasa-cf08black_500_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Black::ASA-CF::500::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberonblack_500_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Black::ASA-CF08::500::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_asa-cf_fiberonasa-cf08darkgrey_500_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Dark Grey::ASA-CF::500::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberondarkgrey_500_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Dark Grey::ASA-CF08::500::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_asa-cf_fiberonasa-cf08darkred_500_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Dark Red::ASA-CF::500::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberondarkred_500_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Dark Red::ASA-CF08::500::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_asa-cf_fiberonasa-cf08desertsand_500_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Desert Sand::ASA-CF::500::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberondesertsand_500_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Desert Sand::ASA-CF08::500::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_asa-cf_fiberonasa-cf08lightgrey_500_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Light Grey::ASA-CF::500::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberonlightgrey_500_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Light Grey::ASA-CF08::500::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_asa-cf_fiberonasa-cf08navyblue_500_175_n": {
+      "key": "polymaker.json::Polymaker::Fiberon™ ASA-CF08 {color_name}::Fiberon™ ASA-CF08 Navy Blue::ASA-CF::500::1.75::None::False",
+      "replaced_by": "polymaker_asa-cf08_fiberonnavyblue_500_175_n",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Navy Blue::ASA-CF08::500::1.75::None::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
     "polymaker_pa6_pa6cffiberon-cf20black_1000_175_c": {
       "key": "polymaker.json::Polymaker::PA6 CF {color_name}::PA6 CF Fiberon™ -CF20 Black::PA6::1000::1.75::cardboard::False",
       "replaced_by": "polymaker_pa6-cf20_fiberonblack_1000_175_c",
@@ -20365,6 +20439,69 @@
         "material"
       ],
       "note": "change-04"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15black_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 Black::PET-GF::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberonblack_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Black::PET-GF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15black_3000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 Black::PET-GF::3000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberonblack_3000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Black::PET-GF15::3000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15blue_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 Blue::PET-GF::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberonblue_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Blue::PET-GF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15darkgrey_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 Dark Grey::PET-GF::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberondarkgrey_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Dark Grey::PET-GF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15lightgrey_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 Light Grey::PET-GF::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberonlightgrey_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Light Grey::PET-GF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15red_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 Red::PET-GF::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberonred_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ Red::PET-GF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
+    },
+    "polymaker_pet-gf_fiberonpet-gf15white_1000_175_c": {
+      "key": "polymaker.json::Polymaker::Fiberon™ PET-GF15 {color_name}::Fiberon™ PET-GF15 White::PET-GF::1000::1.75::cardboard::False",
+      "replaced_by": "polymaker_pet-gf15_fiberonwhite_1000_175_c",
+      "new_key": "polymaker.json::Polymaker::Fiberon™ {color_name}::Fiberon™ White::PET-GF15::1000::1.75::cardboard::False",
+      "changes": [
+        "material"
+      ],
+      "note": "change-73"
     },
     "polymaker_pet_petcffiberon-cf17black_1000_175_c": {
       "key": "polymaker.json::Polymaker::PET CF {color_name}::PET CF Fiberon™ -CF17 Black::PET::1000::1.75::cardboard::False",
@@ -49293,6 +49430,15 @@
     ],
     "formfutura_abs_easyfilabs-glowinthedarkgreen_750_175_c": [
       "density"
+    ],
+    "formfutura_pa6-cf15_styxblack_1000_175_c": [
+      "bed_temp_range",
+      "codes",
+      "density",
+      "eans",
+      "extruder_temp_range",
+      "sds_url",
+      "tds_url"
     ],
     "fusion_asa_asaseismicred(engineering)_1000_175_p": [
       "name"

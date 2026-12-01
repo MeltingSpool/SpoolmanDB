@@ -8549,8 +8549,8 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Fiberon™ PET-GF15 {color_name}",
-      "material": "PET-GF",
+      "name": "Fiberon™ {color_name}",
+      "material": "PET-GF15",
       "density": 1.43,
       "weights": [
         {
@@ -8617,8 +8617,8 @@
       "fill": "glass fiber"
     },
     {
-      "name": "Fiberon™ PET-GF15 {color_name}",
-      "material": "PET-GF",
+      "name": "Fiberon™ {color_name}",
+      "material": "PET-GF15",
       "density": 1.43,
       "weights": [
         {
@@ -8650,8 +8650,8 @@
       "fill": "glass fiber"
     },
     {
-      "name": "Fiberon™ ASA-CF08 {color_name}",
-      "material": "ASA-CF",
+      "name": "Fiberon™ {color_name}",
+      "material": "ASA-CF08",
       "density": 1.09,
       "weights": [
         {
@@ -8718,8 +8718,8 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Fiberon™ ASA-CF08 {color_name}",
-      "material": "ASA-CF",
+      "name": "Fiberon™ {color_name}",
+      "material": "ASA-CF08",
       "density": 1.09,
       "weights": [
         {
