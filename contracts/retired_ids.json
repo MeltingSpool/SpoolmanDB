@@ -10313,7 +10313,7 @@
       "retired_key": "extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Light Blue::PLA::1000::1.75::plastic::False"
     },
     "extrudr_pla_planx2mattmetallicgrey_1000_175_p": {
-      "replaced_by": "extrudr_pla_nx2-matt-metallicgrey_1000_175_p",
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-extrudr-duplicate-review.json",
       "source": "fc58e8a03c627357fa6b2f7ec985681966df4b87",
@@ -314160,6 +314160,62 @@
       "ref": "docs/audits/2026-12-01-garbled-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/14",
       "retired_key": "polymaker.json::Polymaker::PVA PolySupport for {color_name}::PVA PolySupport for Natural::PVA::750::2.85::cardboard::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_10000_175_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_10000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::10000.0::1.75::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_10000_285_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_10000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::10000.0::2.85::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::1000.0::1.75::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_1000_285_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_1000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::1000.0::2.85::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_2500_175_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_2500_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::2500.0::1.75::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_2500_285_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_2500_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::2500.0::2.85::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_5000_175_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_5000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::5000.0::1.75::plastic::False"
+    },
+    "extrudr_pla_nx2-matt-metallicgrey_5000_285_p": {
+      "replaced_by": "extrudr_pla_nx2-matt-metallic_5000_285_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-01-extrudr-nx2-metallic.json",
+      "source": "https://extrudr.com/en/it/products/pla-nx2-matt/",
+      "retired_key": "extrudr.json::Extrudr::NX2-MATT - {color_name}::NX2-MATT - Metallic Grey::PLA::5000.0::2.85::plastic::False"
     }
   }
 }
