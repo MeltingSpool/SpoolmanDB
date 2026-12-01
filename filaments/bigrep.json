@@ -183,10 +183,6 @@
         {
           "name": "Black",
           "hex": "1B1B1B"
-        },
-        {
-          "name": "White",
-          "hex": "F4F4F4"
         }
       ]
     },
@@ -195,6 +191,9 @@
       "material": "ABS",
       "density": 1.08,
       "weights": [
+        {
+          "weight": 4500
+        },
         {
           "weight": 8000
         }
@@ -255,6 +254,9 @@
       "weights": [
         {
           "weight": 4500
+        },
+        {
+          "weight": 8000
         }
       ],
       "diameters": [
@@ -301,15 +303,6 @@
         60
       ],
       "colors": [
-        {
-          "name": "Black",
-          "hex": "1B1B1B"
-        },
-        {
-          "name": "Clear",
-          "hex": "FFFFFF",
-          "translucent": true
-        },
         {
           "name": "Red",
           "hex": "B82E33"
