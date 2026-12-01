@@ -591,7 +591,7 @@
     {
       "name": "PolyFlex™ TPU90 {color_name}",
       "material": "TPU",
-      "density": 1.12,
+      "density": 1.21,
       "weights": [
         {
           "weight": 750.0,
