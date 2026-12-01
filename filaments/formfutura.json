@@ -4539,7 +4539,7 @@
     {
       "name": "EasyFil ABS - Glow in the Dark {color_name}",
       "material": "ABS",
-      "density": 1.05,
+      "density": 1.03,
       "weights": [
         {
           "weight": 750,
