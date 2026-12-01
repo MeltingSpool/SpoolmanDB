@@ -1303,15 +1303,18 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "b5eb98"
+          "hex": "b5eb98",
+          "translucent": true
         },
         {
           "name": "Purple Blue",
-          "hex": "e1519e"
+          "hex": "e1519e",
+          "translucent": true
         },
         {
           "name": "Violet",
-          "hex": "c793fb"
+          "hex": "c793fb",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

@@ -351,7 +351,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

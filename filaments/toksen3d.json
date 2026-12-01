@@ -669,23 +669,28 @@
       "colors": [
         {
           "name": "Bamboo",
-          "hex": "6fe0a2"
+          "hex": "6fe0a2",
+          "translucent": true
         },
         {
           "name": "Dreamy Crystal",
-          "hex": "d9a3d5"
+          "hex": "d9a3d5",
+          "translucent": true
         },
         {
           "name": "Flame",
-          "hex": "ff5541"
+          "hex": "ff5541",
+          "translucent": true
         },
         {
           "name": "Peach",
-          "hex": "e3727a"
+          "hex": "e3727a",
+          "translucent": true
         },
         {
           "name": "Sky",
-          "hex": "75b6e0"
+          "hex": "75b6e0",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -714,7 +719,8 @@
       "colors": [
         {
           "name": "Sky Blue",
-          "hex": "8bb3da"
+          "hex": "8bb3da",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

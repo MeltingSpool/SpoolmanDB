@@ -202,19 +202,23 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "646464"
+          "hex": "646464",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "fcac65"
+          "hex": "fcac65",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "ff0000"
+          "hex": "ff0000",
+          "translucent": true
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "DE"

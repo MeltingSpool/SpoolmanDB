@@ -3020,7 +3020,8 @@
       "colors": [
         {
           "name": "Blood of My Enemies",
-          "hex": "A60217"
+          "hex": "A60217",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -6800,7 +6801,8 @@
       "colors": [
         {
           "name": "Iridescent Ice Clear Translucent HT",
-          "hex": "EAECF5"
+          "hex": "EAECF5",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [
@@ -9761,7 +9763,8 @@
       "colors": [
         {
           "name": "Iridescent Ice Clear Translucent HT",
-          "hex": "EAECF5"
+          "hex": "EAECF5",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

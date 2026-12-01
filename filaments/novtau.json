@@ -3596,15 +3596,18 @@
         },
         {
           "name": "Translucent Pink",
-          "hex": "E0479A"
+          "hex": "E0479A",
+          "translucent": true
         },
         {
           "name": "Translucent Yellow",
-          "hex": "BFD82D"
+          "hex": "BFD82D",
+          "translucent": true
         },
         {
           "name": "Translucent Orange",
-          "hex": "D76028"
+          "hex": "D76028",
+          "translucent": true
         },
         {
           "name": "Red",
@@ -3620,7 +3623,8 @@
         },
         {
           "name": "Translucent Blue",
-          "hex": "137AAF"
+          "hex": "137AAF",
+          "translucent": true
         },
         {
           "name": "Clear",
@@ -3671,15 +3675,18 @@
         },
         {
           "name": "Translucent Pink",
-          "hex": "E0479A"
+          "hex": "E0479A",
+          "translucent": true
         },
         {
           "name": "Translucent Yellow",
-          "hex": "BFD82D"
+          "hex": "BFD82D",
+          "translucent": true
         },
         {
           "name": "Translucent Orange",
-          "hex": "D76028"
+          "hex": "D76028",
+          "translucent": true
         },
         {
           "name": "Red",
@@ -3695,7 +3702,8 @@
         },
         {
           "name": "Translucent Blue",
-          "hex": "137AAF"
+          "hex": "137AAF",
+          "translucent": true
         },
         {
           "name": "Clear",
@@ -3802,7 +3810,8 @@
         },
         {
           "name": "Translucent Violet",
-          "hex": "5C4DB8"
+          "hex": "5C4DB8",
+          "translucent": true
         },
         {
           "name": "Caramel",
@@ -3810,47 +3819,58 @@
         },
         {
           "name": "Translucent Purple",
-          "hex": "B135A4"
+          "hex": "B135A4",
+          "translucent": true
         },
         {
           "name": "Translucent Gray",
-          "hex": "8D8D8D"
+          "hex": "8D8D8D",
+          "translucent": true
         },
         {
           "name": "Translucent Pink",
-          "hex": "F66BA8"
+          "hex": "F66BA8",
+          "translucent": true
         },
         {
           "name": "Translucent Blue",
-          "hex": "0F60D6"
+          "hex": "0F60D6",
+          "translucent": true
         },
         {
           "name": "Translucent Emerald",
-          "hex": "038F42"
+          "hex": "038F42",
+          "translucent": true
         },
         {
           "name": "Translucent Red",
-          "hex": "D7122B"
+          "hex": "D7122B",
+          "translucent": true
         },
         {
           "name": "Translucent Green",
-          "hex": "25D106"
+          "hex": "25D106",
+          "translucent": true
         },
         {
           "name": "Translucent Yellow",
-          "hex": "F7EF0D"
+          "hex": "F7EF0D",
+          "translucent": true
         },
         {
           "name": "Translucent Orange",
-          "hex": "FA992B"
+          "hex": "FA992B",
+          "translucent": true
         },
         {
           "name": "Translucent Teal",
-          "hex": "048CA6"
+          "hex": "048CA6",
+          "translucent": true
         },
         {
           "name": "Translucent Coral Orange",
-          "hex": "F95A50"
+          "hex": "F95A50",
+          "translucent": true
         }
       ]
     },

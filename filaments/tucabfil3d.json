@@ -251,7 +251,8 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "PT"

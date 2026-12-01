@@ -276,7 +276,8 @@
       "colors": [
         {
           "name": "Crystal",
-          "hex": "f9fafb"
+          "hex": "f9fafb",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

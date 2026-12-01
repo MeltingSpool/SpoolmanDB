@@ -825,15 +825,18 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "03BC4F"
+          "hex": "03BC4F",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "FB6D23"
+          "hex": "FB6D23",
+          "translucent": true
         }
       ],
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/TPU-TDS.pdf"
@@ -64914,19 +64917,23 @@
       "colors": [
         {
           "name": "01",
-          "hex": "ACA4A5"
+          "hex": "ACA4A5",
+          "translucent": true
         },
         {
           "name": "02",
-          "hex": "A8A1B9"
+          "hex": "A8A1B9",
+          "translucent": true
         },
         {
           "name": "03",
-          "hex": "B8A8C2"
+          "hex": "B8A8C2",
+          "translucent": true
         },
         {
           "name": "04",
-          "hex": "AAAAB0"
+          "hex": "AAAAB0",
+          "translucent": true
         }
       ],
       "extruder_temp": 210,
@@ -65686,15 +65693,18 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "2F6EF0"
+          "hex": "2F6EF0",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "43A844"
+          "hex": "43A844",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "B21E1F"
+          "hex": "B21E1F",
+          "translucent": true
         }
       ],
       "extruder_temp_range": [

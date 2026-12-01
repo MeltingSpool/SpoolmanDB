@@ -270,7 +270,8 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

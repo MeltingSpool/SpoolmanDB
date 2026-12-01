@@ -526,23 +526,28 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0056D6"
+          "hex": "0056D6",
+          "translucent": true
         },
         {
           "name": "Clear",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "669C35"
+          "hex": "669C35",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "B51A00"
+          "hex": "B51A00",
+          "translucent": true
         },
         {
           "name": "yellow",
-          "hex": "C4BC00"
+          "hex": "C4BC00",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL",

@@ -2046,7 +2046,8 @@
         },
         {
           "name": "Translucent",
-          "hex": "E4E7E5"
+          "hex": "E4E7E5",
+          "translucent": true
         },
         {
           "name": "Translucent Blue",

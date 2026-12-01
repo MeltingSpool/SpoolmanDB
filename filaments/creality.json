@@ -488,7 +488,8 @@
         },
         {
           "name": "Translucent Light Pink",
-          "hex": "FFDDEE"
+          "hex": "FFDDEE",
+          "translucent": true
         },
         {
           "name": "Transparent",

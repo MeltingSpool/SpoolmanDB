@@ -240,7 +240,8 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "d6d6d7"
+          "hex": "d6d6d7",
+          "translucent": true
         }
       ],
       "country_of_origin": "NL"

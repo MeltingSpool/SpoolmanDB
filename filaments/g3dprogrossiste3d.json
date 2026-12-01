@@ -277,11 +277,13 @@
       "colors": [
         {
           "name": "Translucent Green",
-          "hex": "147a00"
+          "hex": "147a00",
+          "translucent": true
         },
         {
           "name": "Translucide Bleu",
-          "hex": "003efa"
+          "hex": "003efa",
+          "translucent": true
         },
         {
           "name": "Transparent",

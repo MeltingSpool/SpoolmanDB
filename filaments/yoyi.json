@@ -166,7 +166,8 @@
         },
         {
           "name": "Translucent Clear",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -195,15 +196,18 @@
       "colors": [
         {
           "name": "Living Coral",
-          "hex": "e01b24"
+          "hex": "e01b24",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "e22400"
+          "hex": "e22400",
+          "translucent": true
         },
         {
           "name": "Translucence Yellow",
-          "hex": "fff995"
+          "hex": "fff995",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

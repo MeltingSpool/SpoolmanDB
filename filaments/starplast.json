@@ -226,7 +226,8 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "ff7800"
+          "hex": "ff7800",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL"
@@ -255,11 +256,13 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "00478f"
+          "hex": "00478f",
+          "translucent": true
         },
         {
           "name": "Ruby",
-          "hex": "9b111e"
+          "hex": "9b111e",
+          "translucent": true
         }
       ],
       "country_of_origin": "PL"

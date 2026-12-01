@@ -115,6 +115,7 @@
         {
           "name": "Translucent",
           "hex": "d8dfbb",
+          "translucent": true,
           "codes": [
             "80335"
           ],

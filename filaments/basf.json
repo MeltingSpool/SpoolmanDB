@@ -210,7 +210,8 @@
       "colors": [
         {
           "name": "Ice Blau",
-          "hex": "caf0fe"
+          "hex": "caf0fe",
+          "translucent": true
         }
       ],
       "country_of_origin": "DE"

@@ -456,7 +456,8 @@
       "colors": [
         {
           "name": "Jade Green",
-          "hex": "74efb6"
+          "hex": "74efb6",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

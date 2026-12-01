@@ -626,7 +626,8 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "f0f0f0"
+          "hex": "f0f0f0",
+          "translucent": true
         }
       ],
       "country_of_origin": "NL"
@@ -656,7 +657,8 @@
       "colors": [
         {
           "name": "Translucent",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "translucent": true
         }
       ],
       "country_of_origin": "NL"
@@ -686,11 +688,13 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "ff0000"
+          "hex": "ff0000",
+          "translucent": true
         }
       ],
       "country_of_origin": "NL"
@@ -720,7 +724,8 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "b80011"
+          "hex": "b80011",
+          "translucent": true
         }
       ],
       "country_of_origin": "NL"

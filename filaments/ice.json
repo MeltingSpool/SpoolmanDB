@@ -238,7 +238,8 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "27c480"
+          "hex": "27c480",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

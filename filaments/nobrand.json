@@ -315,7 +315,8 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0000ff"
+          "hex": "0000ff",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

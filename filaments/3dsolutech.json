@@ -310,23 +310,28 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "ff0000"
+          "hex": "ff0000",
+          "translucent": true
         },
         {
           "name": "See Through Aqua Blue",
-          "hex": "0095ff"
+          "hex": "0095ff",
+          "translucent": true
         },
         {
           "name": "See Through Orange",
-          "hex": "f77001"
+          "hex": "f77001",
+          "translucent": true
         },
         {
           "name": "See Through Purple",
-          "hex": "bc1a73"
+          "hex": "bc1a73",
+          "translucent": true
         },
         {
           "name": "See Through Red",
-          "hex": "be2829"
+          "hex": "be2829",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"
@@ -355,7 +360,8 @@
       "colors": [
         {
           "name": "See Thru Green",
-          "hex": "00ff40"
+          "hex": "00ff40",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"

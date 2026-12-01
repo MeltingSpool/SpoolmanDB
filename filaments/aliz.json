@@ -251,35 +251,43 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "80766e"
+          "hex": "80766e",
+          "translucent": true
         },
         {
           "name": "Blue",
-          "hex": "2486b9"
+          "hex": "2486b9",
+          "translucent": true
         },
         {
           "name": "Cyan",
-          "hex": "4b8f8c"
+          "hex": "4b8f8c",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "43b244"
+          "hex": "43b244",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "c1651a"
+          "hex": "c1651a",
+          "translucent": true
         },
         {
           "name": "Purple",
-          "hex": "8a4b9c"
+          "hex": "8a4b9c",
+          "translucent": true
         },
         {
           "name": "Tea",
-          "hex": "be7e4a"
+          "hex": "be7e4a",
+          "translucent": true
         },
         {
           "name": "Yellow",
-          "hex": "d2b42c"
+          "hex": "d2b42c",
+          "translucent": true
         }
       ],
       "country_of_origin": "HU"

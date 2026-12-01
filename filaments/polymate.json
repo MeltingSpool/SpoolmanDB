@@ -133,35 +133,43 @@
       "colors": [
         {
           "name": "Atrovirens",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Blue",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Green",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Orange",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Purple",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Red",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "White",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         },
         {
           "name": "Yellow",
-          "hex": "808080"
+          "hex": "808080",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"

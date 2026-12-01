@@ -293,7 +293,8 @@
         },
         {
           "name": "Translucent teal",
-          "hex": "008080"
+          "hex": "008080",
+          "translucent": true
         },
         {
           "name": "Violet",
@@ -367,31 +368,38 @@
       "colors": [
         {
           "name": "Translucent Blue",
-          "hex": "0502c5"
+          "hex": "0502c5",
+          "translucent": true
         },
         {
           "name": "Translucent Clear",
-          "hex": "c4c4c4"
+          "hex": "c4c4c4",
+          "translucent": true
         },
         {
           "name": "Translucent Green",
-          "hex": "009a44"
+          "hex": "009a44",
+          "translucent": true
         },
         {
           "name": "Translucent Orange",
-          "hex": "ff911a"
+          "hex": "ff911a",
+          "translucent": true
         },
         {
           "name": "Translucent Red",
-          "hex": "ff6a74"
+          "hex": "ff6a74",
+          "translucent": true
         },
         {
           "name": "Translucent Teal",
-          "hex": "2fbaa9"
+          "hex": "2fbaa9",
+          "translucent": true
         },
         {
           "name": "Translucent Yellow",
-          "hex": "ffeeaa"
+          "hex": "ffeeaa",
+          "translucent": true
         }
       ],
       "country_of_origin": "US"
