@@ -30,9 +30,9 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
         [{"material": "PLA"}, {"material": "PETG"}],
     )
     write_json(
-        tmp_path / "filaments" / "asean.json",
+        tmp_path / "filaments" / "manufacturer.json",
         {
-            "manufacturer": "ASEAN Brand",
+            "manufacturer": "Test Brand",
             "filaments": [
                 {
                     "name": "{color_name}",
@@ -87,10 +87,7 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
         },
     )
 
-    snapshot = collect_snapshot(
-        tmp_path,
-        asean_manufacturer_files=("asean.json",),
-    )
+    snapshot = collect_snapshot(tmp_path)
 
     assert snapshot.manufacturer_files == 2
     assert snapshot.material_definitions == 2
@@ -102,8 +99,6 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
     assert snapshot.sds_links == 1
     assert snapshot.product_codes == 3
     assert snapshot.ean_gtins == 2
-    assert snapshot.asean_manufacturers == 1
-    assert snapshot.asean_filaments == 1
     assert snapshot.effective_refills == 2
     assert snapshot.spool_counts == {
         "plastic": 1,
@@ -119,13 +114,10 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
 def test_replace_snapshot_block_preserves_crlf(tmp_path):
     write_json(tmp_path / "materials.json", [])
     write_json(
-        tmp_path / "filaments" / "asean.json",
-        {"manufacturer": "ASEAN Brand", "filaments": []},
+        tmp_path / "filaments" / "manufacturer.json",
+        {"manufacturer": "Test Brand", "filaments": []},
     )
-    snapshot = collect_snapshot(
-        tmp_path,
-        asean_manufacturer_files=("asean.json",),
-    )
+    snapshot = collect_snapshot(tmp_path)
     readme = (
         "# Test\r\n\r\n"
         f"{SNAPSHOT_START}\r\nstale\r\n{SNAPSHOT_END}\r\n"
@@ -141,13 +133,10 @@ def test_replace_snapshot_block_preserves_crlf(tmp_path):
 def test_replace_snapshot_block_uses_marker_line_ending(tmp_path):
     write_json(tmp_path / "materials.json", [])
     write_json(
-        tmp_path / "filaments" / "asean.json",
-        {"manufacturer": "ASEAN Brand", "filaments": []},
+        tmp_path / "filaments" / "manufacturer.json",
+        {"manufacturer": "Test Brand", "filaments": []},
     )
-    snapshot = collect_snapshot(
-        tmp_path,
-        asean_manufacturer_files=("asean.json",),
-    )
+    snapshot = collect_snapshot(tmp_path)
     readme = f"{SNAPSHOT_START}\nstale\n{SNAPSHOT_END}\nother\r\n"
 
     updated = replace_snapshot_block(readme, render_snapshot(snapshot))
@@ -174,20 +163,6 @@ def test_replace_published_records_preserves_line_ending():
 def test_replace_published_records_requires_exactly_one_line(readme):
     with pytest.raises(SnapshotError, match="exactly one"):
         replace_published_records(readme, 1)
-
-
-def test_collect_snapshot_rejects_duplicate_asean_files(tmp_path):
-    write_json(tmp_path / "materials.json", [])
-    write_json(
-        tmp_path / "filaments" / "asean.json",
-        {"manufacturer": "ASEAN Brand", "filaments": []},
-    )
-
-    with pytest.raises(SnapshotError, match="duplicates"):
-        collect_snapshot(
-            tmp_path,
-            asean_manufacturer_files=("asean.json", "asean.json"),
-        )
 
 
 @pytest.mark.parametrize(

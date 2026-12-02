@@ -46,7 +46,6 @@ materials.schema.json      Schema for material defaults
 scripts/
   compile_filaments.py      Compile source data into public JSON
   readme_snapshot.py        Generate/check README repository metrics
-  asean_manufacturers.json  Curated ASEAN brand-location registry
 public/                    GitHub Pages shell and deployed data target
 ```
 

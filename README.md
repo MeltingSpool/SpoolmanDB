@@ -59,7 +59,6 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Source filaments with SDS links | 1,755 |
 | Manufacturer product code/ID entries | 12,766 |
 | EAN/GTIN entries | 2,702 |
-| ASEAN manufacturer coverage | 24 brands / 148 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
 
@@ -77,7 +76,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 275 |
 <!-- readme-snapshot:end -->
 
-Counts describe repository source data. The live site reflects the latest deployed main commit; a draft branch is not deployed. ASEAN counts use the [curated brand registry](scripts/asean_manufacturers.json), not manufacturing origin.
+Counts describe repository source data. The live site reflects the latest deployed main commit; a draft branch is not deployed.
 
 ## Contribute
 

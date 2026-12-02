@@ -5,7 +5,6 @@ import sys
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,9 +18,6 @@ SNAPSHOT_START = "<!-- readme-snapshot:start -->"
 SNAPSHOT_END = "<!-- readme-snapshot:end -->"
 PUBLISHED_RECORDS_PREFIX = "* **Published records**: "
 
-# Curated brand-location registry. Never infer it from country_of_origin, which
-# records manufacturing origin and can differ from the manufacturer's location.
-ASEAN_MANUFACTURERS_PATH = Path("scripts") / "asean_manufacturers.json"
 SPOOL_TYPES = (
     "plastic",
     "cardboard",
@@ -49,8 +45,6 @@ class Snapshot:
     sds_links: int
     product_codes: int
     ean_gtins: int
-    asean_manufacturers: int
-    asean_filaments: int
     effective_refills: int
     spool_counts: dict[str, int]
 
@@ -62,17 +56,9 @@ def load_json(path: Path):
 
 def collect_snapshot(
     root: Path = ROOT,
-    *,
-    asean_manufacturer_files: Iterable[str] | None = None,
 ) -> Snapshot:
     filament_files = sorted((root / "filaments").glob("*.json"))
     materials = load_json(root / "materials.json")
-    if asean_manufacturer_files is None:
-        asean_manufacturer_files = load_json(root / ASEAN_MANUFACTURERS_PATH)
-    asean_files = tuple(asean_manufacturer_files)
-    if len(asean_files) != len(set(asean_files)):
-        raise SnapshotError("ASEAN manufacturer file list contains duplicates.")
-    source_by_filename: dict[str, list[dict]] = {}
 
     source_filaments = 0
     color_entries = 0
@@ -88,7 +74,6 @@ def collect_snapshot(
     for path in filament_files:
         data = load_json(path)
         filaments = data["filaments"]
-        source_by_filename[path.name] = filaments
         source_filaments += len(filaments)
         compiled_variants += sum(1 for _ in get_filaments_from_data(data))
 
@@ -118,11 +103,6 @@ def collect_snapshot(
                 ean_gtins += len(color.get("eans") or ())
                 ean_gtins += len(color.get("eans_refill") or ())
 
-    missing_asean_files = sorted(set(asean_files) - source_by_filename.keys())
-    if missing_asean_files:
-        names = ", ".join(missing_asean_files)
-        raise SnapshotError(f"ASEAN manufacturer files are missing: {names}")
-
     unexpected_spool_types = sorted(set(spool_counts) - set(SPOOL_TYPES))
     if unexpected_spool_types:
         names = ", ".join(unexpected_spool_types)
@@ -139,10 +119,6 @@ def collect_snapshot(
         sds_links=sds_links,
         product_codes=product_codes,
         ean_gtins=ean_gtins,
-        asean_manufacturers=len(asean_files),
-        asean_filaments=sum(
-            len(source_by_filename[filename]) for filename in asean_files
-        ),
         effective_refills=effective_refills,
         spool_counts={name: spool_counts[name] for name in SPOOL_TYPES},
     )
@@ -175,11 +151,6 @@ def render_snapshot(snapshot: Snapshot) -> str:
             f"{format_count(snapshot.product_codes)} |"
         ),
         f"| EAN/GTIN entries | {format_count(snapshot.ean_gtins)} |",
-        (
-            "| ASEAN manufacturer coverage | "
-            f"{format_count(snapshot.asean_manufacturers)} brands / "
-            f"{format_count(snapshot.asean_filaments)} source filaments |"
-        ),
         "",
         (
             "Counts in this block are generated from the current repository state. "
