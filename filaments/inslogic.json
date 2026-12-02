@@ -357,7 +357,7 @@
         {
           "weight": 1000,
           "spool_type": "plastic",
-          "spool_weight": 220
+          "spool_weight": 232
         }
       ],
       "diameters": [
@@ -387,16 +387,37 @@
         {
           "name": "Yellow",
           "hex": "F8E600"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "00A3E0"
+        },
+        {
+          "name": "Mint Green",
+          "hex": "11BBA9"
+        },
+        {
+          "name": "Orange",
+          "hex": "FF6A13"
+        },
+        {
+          "name": "Green",
+          "hex": "00B140"
+        },
+        {
+          "name": "Pink",
+          "hex": "E4007E"
         }
       ],
       "extruder_temp_range": [
-        220,
-        250
+        230,
+        270
       ],
       "bed_temp_range": [
-        70,
-        80
-      ]
+        60,
+        70
+      ],
+      "tds_url": "https://www.inslogic3d.com/products/petg-pro-filament"
     },
     {
       "name": "High Speed Marble {color_name}",
@@ -612,12 +633,12 @@
     {
       "name": "Pro {color_name}",
       "material": "PLA",
-      "density": 1.26,
+      "density": 1.2,
       "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
-          "spool_weight": 220
+          "spool_weight": 232
         }
       ],
       "diameters": [
@@ -663,16 +684,37 @@
         {
           "name": "Yellow",
           "hex": "F8E600"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "67823A"
+        },
+        {
+          "name": "Bone White",
+          "hex": "F1F0E8"
+        },
+        {
+          "name": "Pink",
+          "hex": "E684B4"
+        },
+        {
+          "name": "Wood Like",
+          "hex": "C2B29A"
+        },
+        {
+          "name": "Purple",
+          "hex": "685BC7"
         }
       ],
       "extruder_temp_range": [
-        190,
+        195,
         220
       ],
       "bed_temp_range": [
         50,
         60
-      ]
+      ],
+      "tds_url": "https://www.inslogic3d.com/products/pla-pro-filament"
     },
     {
       "name": "WoodFill {color_name}",
