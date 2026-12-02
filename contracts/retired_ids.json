@@ -317254,6 +317254,62 @@
       "ref": "docs/audits/2026-12-02-small-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::cardboard::False"
+    },
+    "bambulab_pla_aurorapurple(blue-purple)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcoloraurorapurple_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Aurora Purple (Blue-Purple)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_bluehawaii(blue-green)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorbluehawaii(blue-green)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Blue Hawaii (Blue-Green)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_dawnradiance_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolordawnradiance_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Dawn Radiance::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_gildedrose(pink-gold)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorgildedrose(pink-gold)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Gilded Rose (Pink-Gold)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_midnightblaze(blue-red)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolormidnightblaze(blue-red)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Midnight Blaze (Blue-Red)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_neoncity(blue-magenta)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorneoncity(blue-magenta)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Neon City (Blue-Magenta)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_southbeach_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorsouthbeach_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::South Beach::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_velveteclipse(black-red)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorvelveteclipse(black-red)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Velvet Eclipse (Black-Red)::PLA::1000::1.75::plastic::False"
     }
   }
 }
