@@ -8710,6 +8710,51 @@
       "country_of_origin": "SI",
       "extruder_temp": 220,
       "bed_temp": 45
+    },
+    {
+      "name": "Hyper Speed {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 250,
+      "bed_temp": 65,
+      "colors": [
+        {
+          "name": "Army Green",
+          "hex": "013C02"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG-CF",
+      "density": 1.4,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 250,
+      "bed_temp": 60,
+      "fill": "carbon fiber",
+      "colors": [
+        {
+          "name": "Onyx Black",
+          "hex": "2F2F2D"
+        }
+      ]
     }
   ]
 }

@@ -6823,6 +6823,65 @@
           "hex": "FFA06A"
         }
       ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PETG",
+      "density": 1.37,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 250,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        65,
+        75
+      ],
+      "finish": "matte",
+      "tds_url": "https://store.bblcdn.eu/s4/default/9c89daba69434080807ebff4024945fd/PETG_Matte.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Pink",
+          "hex": "FABBCB"
+        },
+        {
+          "name": "Violet",
+          "hex": "A7A4E0"
+        },
+        {
+          "name": "Baby Blue",
+          "hex": "B9D9EB"
+        },
+        {
+          "name": "Avocado Green",
+          "hex": "BCE194"
+        },
+        {
+          "name": "Lime",
+          "hex": "C0DF16"
+        },
+        {
+          "name": "Gray",
+          "hex": "7F7E83"
+        }
+      ]
     }
   ]
 }
