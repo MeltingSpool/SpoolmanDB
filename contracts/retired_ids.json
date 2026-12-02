@@ -7716,14 +7716,14 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Azure Blue::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plagalaxyblack_2000_175_p": {
-      "replaced_by": "prusament_pla_galaxyblack_2000_175_p",
+      "replaced_by": "prusament_pla_prusagalaxyblack_2000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-prusament-duplicate-review.json",
       "source": "4d5382a6105c6571187daff94a0964304c982bf3",
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Galaxy Black::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plagalaxyblack_1000_175_c": {
-      "replaced_by": "prusament_pla_galaxyblack_1000_175_c",
+      "replaced_by": "prusament_pla_prusagalaxyblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-prusament-duplicate-review.json",
       "source": "4d5382a6105c6571187daff94a0964304c982bf3",
@@ -7856,7 +7856,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Marble Grey::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_plams.pink_1000_175_c": {
-      "replaced_by": "prusament_pla_ms.pink_1000_175_c",
+      "replaced_by": "prusament_pla_blendms.pink_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-prusament-duplicate-review.json",
       "source": "4d5382a6105c6571187daff94a0964304c982bf3",
@@ -15724,7 +15724,7 @@
       "retired_key": "ambrosia.json::Ambrosia::Über ABS {color_name}::Über ABS White::ABS::1000::1.75::cardboard::False"
     },
     "prusament_pc-cf_pcblendcarbonfiberblack_800_175_p": {
-      "replaced_by": "prusament_pc-cf_blendblack_800_175_p",
+      "replaced_by": "prusament_pc-cf_black_800_175_p",
       "reason": "rename",
       "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
       "source": "772db6730b2adfd046be91d64914665268f1362e",
@@ -181106,133 +181106,133 @@
       "retired_key": "overture.json::Overture::Silk PLA {color_name}::Silk PLA Silk Purple::PLA::1000.0::1.75::cardboard::False"
     },
     "overture_tpu_tpublack_1000_175_c": {
-      "replaced_by": "overture_tpu_black_1000_175_c",
+      "replaced_by": "overture_tpu-95a_black_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Black::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpublue_1000_175_c": {
-      "replaced_by": "overture_tpu_blue_1000_175_c",
+      "replaced_by": "overture_tpu-95a_blue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Blue::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpubrightpink_1000_175_c": {
-      "replaced_by": "overture_tpu_brightpink_1000_175_c",
+      "replaced_by": "overture_tpu-95a_brightpink_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Bright Pink::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpubrown_1000_175_c": {
-      "replaced_by": "overture_tpu_brown_1000_175_c",
+      "replaced_by": "overture_tpu-95a_brown_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Brown::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpudigitalblue_1000_175_c": {
-      "replaced_by": "overture_tpu_digitalblue_1000_175_c",
+      "replaced_by": "overture_tpu-95a_digitalblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Digital Blue::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpugray_1000_175_c": {
-      "replaced_by": "overture_tpu_gray_1000_175_c",
+      "replaced_by": "overture_tpu-95a_gray_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpugreen_1000_175_c": {
-      "replaced_by": "overture_tpu_green_1000_175_c",
+      "replaced_by": "overture_tpu-95a_green_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Green::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpugrey_1000_175_c": {
-      "replaced_by": "overture_tpu_grey_1000_175_c",
+      "replaced_by": "overture_tpu-95a_grey_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpulightgreen_1000_175_c": {
-      "replaced_by": "overture_tpu_lightgreen_1000_175_c",
+      "replaced_by": "overture_tpu-95a_lightgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Light Green::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuneongreen_1000_175_c": {
-      "replaced_by": "overture_tpu_neongreen_1000_175_c",
+      "replaced_by": "overture_tpu-95a_neongreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Neon Green::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuneonorange_1000_175_c": {
-      "replaced_by": "overture_tpu_neonorange_1000_175_c",
+      "replaced_by": "overture_tpu-95a_neonorange_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Neon Orange::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuneonred_1000_175_c": {
-      "replaced_by": "overture_tpu_neonred_1000_175_c",
+      "replaced_by": "overture_tpu-95a_neonred_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Neon Red::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuorange_1000_175_c": {
-      "replaced_by": "overture_tpu_orange_1000_175_c",
+      "replaced_by": "overture_tpu-95a_orange_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Orange::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpupurple_1000_175_c": {
-      "replaced_by": "overture_tpu_purple_1000_175_c",
+      "replaced_by": "overture_tpu-95a_purple_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Purple::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpured_1000_175_c": {
-      "replaced_by": "overture_tpu_red_1000_175_c",
+      "replaced_by": "overture_tpu-95a_red_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Red::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuspacegrey_1000_175_c": {
-      "replaced_by": "overture_tpu_spacegrey_1000_175_c",
+      "replaced_by": "overture_tpu-95a_spacegrey_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Space Grey::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tputransparent_1000_175_c": {
-      "replaced_by": "overture_tpu_transparent_1000_175_c",
+      "replaced_by": "overture_tpu-95a_transparent_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU Transparent::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuwhite_1000_175_c": {
-      "replaced_by": "overture_tpu_white_1000_175_c",
+      "replaced_by": "overture_tpu-95a_white_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::TPU {color_name}::TPU White::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_tpuyellow_1000_175_c": {
-      "replaced_by": "overture_tpu_yellow_1000_175_c",
+      "replaced_by": "overture_tpu-95a_yellow_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -205823,14 +205823,14 @@
       "retired_key": "prusament.json::Prusament::ASA {color_name}::ASA Prusa Galaxy Black::ASA::850::1.75::plastic::False"
     },
     "prusament_asa_asaprusagreen_800_175_p": {
-      "replaced_by": "prusament_asa_prusagreen_800_175_p",
+      "replaced_by": "prusament_asa_prusaprogreen_800_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::ASA {color_name}::ASA Prusa Green::ASA::800::1.75::plastic::False"
     },
     "prusament_asa_asaprusagreen_850_175_p": {
-      "replaced_by": "prusament_asa_prusagreen_850_175_p",
+      "replaced_by": "prusament_asa_prusaprogreen_850_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206425,7 +206425,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Chalky Blue::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plagalaxyblack_970_175_p": {
-      "replaced_by": "prusament_pla_galaxyblack_970_175_p",
+      "replaced_by": "prusament_pla_prusagalaxyblack_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206502,7 +206502,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Jet Black::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plalimegreen_1000_175_c": {
-      "replaced_by": "prusament_pla_limegreen_1000_175_c",
+      "replaced_by": "prusament_pla_blendlimegreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206516,7 +206516,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Lime Green::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plalimegreen_970_175_p": {
-      "replaced_by": "prusament_pla_limegreen_970_175_p",
+      "replaced_by": "prusament_pla_blendlimegreen_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206537,14 +206537,14 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Marble Grey::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plams.pink_970_175_p": {
-      "replaced_by": "prusament_pla_ms.pink_970_175_p",
+      "replaced_by": "prusament_pla_blendms.pink_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Ms. Pink::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plamysilverness_1000_175_c": {
-      "replaced_by": "prusament_pla_mysilverness_1000_175_c",
+      "replaced_by": "prusament_pla_blendmysilverness_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206558,14 +206558,14 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA My Silverness::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plamysilverness_970_175_p": {
-      "replaced_by": "prusament_pla_mysilverness_970_175_p",
+      "replaced_by": "prusament_pla_blendmysilverness_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA My Silverness::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plamysticbrown_1000_175_c": {
-      "replaced_by": "prusament_pla_mysticbrown_1000_175_c",
+      "replaced_by": "prusament_pla_mysticpremiumbrown_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206586,7 +206586,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Mystic Brown::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plamysticgreen_1000_175_c": {
-      "replaced_by": "prusament_pla_mysticgreen_1000_175_c",
+      "replaced_by": "prusament_pla_mysticpremiumgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206656,7 +206656,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Noctua Brown::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plaohmygold_1000_175_c": {
-      "replaced_by": "prusament_pla_ohmygold_1000_175_c",
+      "replaced_by": "prusament_pla_blendohmygold_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206670,7 +206670,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Oh My Gold::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plaohmygold_970_175_p": {
-      "replaced_by": "prusament_pla_ohmygold_970_175_p",
+      "replaced_by": "prusament_pla_blendohmygold_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206691,7 +206691,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Pearl Mouse::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plapearlwhite_1000_175_c": {
-      "replaced_by": "prusament_pla_pearlwhite_1000_175_c",
+      "replaced_by": "prusament_pla_blendpearlwhite_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206705,7 +206705,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Pearl White::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plapearlwhite_970_175_p": {
-      "replaced_by": "prusament_pla_pearlwhite_970_175_p",
+      "replaced_by": "prusament_pla_blendpearlwhite_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206768,21 +206768,21 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Prusa Galaxy Black::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plaprusagreen_1000_175_c": {
-      "replaced_by": "prusament_pla_prusagreen_1000_175_c",
+      "replaced_by": "prusament_pla_prusaprogreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Prusa Green::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_plaprusagreen_2000_175_p": {
-      "replaced_by": "prusament_pla_prusagreen_2000_175_p",
+      "replaced_by": "prusament_pla_prusaprogreen_2000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Prusa Green::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plaprusagreen_970_175_p": {
-      "replaced_by": "prusament_pla_prusagreen_970_175_p",
+      "replaced_by": "prusament_pla_prusaprogreen_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206817,7 +206817,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Prusa Pro Green::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plaralgaepigment_1000_175_c": {
-      "replaced_by": "prusament_pla_ralgaepigment_1000_175_c",
+      "replaced_by": "prusament_pla_rplaalgae_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206838,7 +206838,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA r Algae Pigment::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plarcornpigment_1000_175_c": {
-      "replaced_by": "prusament_pla_rcornpigment_1000_175_c",
+      "replaced_by": "prusament_pla_rplacorn_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206873,7 +206873,7 @@
       "retired_key": "prusament.json::Prusament::PLA Recycled {color_name}::PLA Recycled PLA Recycled::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plaroyalblue_1000_175_c": {
-      "replaced_by": "prusament_pla_royalblue_1000_175_c",
+      "replaced_by": "prusament_pla_blendroyalblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206887,14 +206887,14 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Royal Blue::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plaroyalblue_970_175_p": {
-      "replaced_by": "prusament_pla_royalblue_970_175_p",
+      "replaced_by": "prusament_pla_blendroyalblue_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Royal Blue::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plarrisottopigment_1000_175_c": {
-      "replaced_by": "prusament_pla_rrisottopigment_1000_175_c",
+      "replaced_by": "prusament_pla_rplarisotto_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206915,7 +206915,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA r Risotto Pigment::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plarwinepigment_1000_175_c": {
-      "replaced_by": "prusament_pla_rwinepigment_1000_175_c",
+      "replaced_by": "prusament_pla_rplawine_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206950,7 +206950,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Vanilla White::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_plavivalabronze_1000_175_c": {
-      "replaced_by": "prusament_pla_vivalabronze_1000_175_c",
+      "replaced_by": "prusament_pla_blendvivalabronze_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206964,7 +206964,7 @@
       "retired_key": "prusament.json::Prusament::PLA {color_name}::PLA Viva La Bronze::PLA::2000::1.75::plastic::False"
     },
     "prusament_pla_plavivalabronze_970_175_p": {
-      "replaced_by": "prusament_pla_vivalabronze_970_175_p",
+      "replaced_by": "prusament_pla_blendvivalabronze_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -312783,140 +312783,140 @@
       "retired_key": "overture.json::Overture::High Speed 95A {color_name}::High Speed 95A White::TPU::1000.0::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpublack_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedblack_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedblack_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Black::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpuclear_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedclear_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedclear_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Clear::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpugrassgreen_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedgrassgreen_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedgrassgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Grass Green::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpugray_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedgray_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedgray_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Gray::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpuluminouspink_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedluminouspink_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedluminouspink_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Luminous Pink::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpuneonmagenta_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedneonmagenta_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedneonmagenta_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Neon Magenta::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpuneonyellow_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedneonyellow_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedneonyellow_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Neon Yellow::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpuorange_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedorange_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedorange_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Orange::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpupastelrose_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedpastelrose_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedpastelrose_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Pastel Rose::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpupink_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedpink_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedpink_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Pink::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtputranslucentblue_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedtranslucentblue_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Translucent Blue::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtputranslucentgreen_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedtranslucentgreen_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Translucent Green::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtputranslucentorange_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedtranslucentorange_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentorange_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Translucent Orange::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtputranslucentpurple_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedtranslucentpurple_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentpurple_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Translucent Purple::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtputranslucentred_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedtranslucentred_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentred_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU Translucent Red::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_highspeedtpuwhite_1000_175_c": {
-      "replaced_by": "overture_tpu_highspeedwhite_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedwhite_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::High Speed TPU {color_name}::High Speed TPU White::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_luminoushighspeedglowtpublue_1000_175_c": {
-      "replaced_by": "overture_tpu_luminoushighspeedglowblue_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedluminousblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::Luminous High Speed Glow TPU {color_name}::Luminous High Speed Glow TPU Blue::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_luminoushighspeedglowtpuelectricindigo_1000_175_c": {
-      "replaced_by": "overture_tpu_luminoushighspeedglowelectricindigo_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedluminouselectricindigo_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::Luminous High Speed Glow TPU {color_name}::Luminous High Speed Glow TPU Electric Indigo::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_luminoushighspeedglowtpugreen_1000_175_c": {
-      "replaced_by": "overture_tpu_luminoushighspeedglowgreen_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedluminousgreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "overture.json::Overture::Luminous High Speed Glow TPU {color_name}::Luminous High Speed Glow TPU Green::TPU::1000::1.75::cardboard::False"
     },
     "overture_tpu_luminoushighspeedglowtpuorange_1000_175_c": {
-      "replaced_by": "overture_tpu_luminoushighspeedgloworange_1000_175_c",
+      "replaced_by": "overture_tpu-95a_highspeedluminousorange_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -317254,6 +317254,538 @@
       "ref": "docs/audits/2026-12-02-small-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::cardboard::False"
+    },
+    "bambulab_pla_aurorapurple(blue-purple)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcoloraurorapurple_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Aurora Purple (Blue-Purple)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_bluehawaii(blue-green)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorbluehawaii(blue-green)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Blue Hawaii (Blue-Green)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_dawnradiance_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolordawnradiance_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Dawn Radiance::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_gildedrose(pink-gold)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorgildedrose(pink-gold)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Gilded Rose (Pink-Gold)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_midnightblaze(blue-red)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolormidnightblaze(blue-red)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Midnight Blaze (Blue-Red)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_neoncity(blue-magenta)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorneoncity(blue-magenta)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Neon City (Blue-Magenta)::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_southbeach_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorsouthbeach_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::South Beach::PLA::1000::1.75::plastic::False"
+    },
+    "bambulab_pla_velveteclipse(black-red)_1000_175_p": {
+      "replaced_by": "bambulab_pla_silkdualcolorvelveteclipse(black-red)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-bambu-silk-dual.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "bambulab.json::Bambu Lab::{color_name}::Velvet Eclipse (Black-Red)::PLA::1000::1.75::plastic::False"
+    },
+    "prusament_asa_prusagreen_800_175_p": {
+      "replaced_by": "prusament_asa_prusaprogreen_800_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Green::ASA::800::1.75::plastic::False"
+    },
+    "prusament_asa_prusagreen_850_175_p": {
+      "replaced_by": "prusament_asa_prusaprogreen_850_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Green::ASA::850::1.75::plastic::False"
+    },
+    "prusament_pc-cf_blendblack_800_175_p": {
+      "replaced_by": "prusament_pc-cf_black_800_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::Blend {color_name}::Blend Black::PC-CF::800.0::1.75::plastic::False"
+    },
+    "prusament_pla_galaxyblack_1000_175_c": {
+      "replaced_by": "prusament_pla_prusagalaxyblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Galaxy Black::PLA::1000.0::1.75::cardboard::False"
+    },
+    "prusament_pla_galaxyblack_2000_175_p": {
+      "replaced_by": "prusament_pla_prusagalaxyblack_2000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Galaxy Black::PLA::2000.0::1.75::plastic::False"
+    },
+    "prusament_pla_galaxyblack_970_175_p": {
+      "replaced_by": "prusament_pla_prusagalaxyblack_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Galaxy Black::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_limegreen_1000_175_c": {
+      "replaced_by": "prusament_pla_blendlimegreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Lime Green::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_limegreen_970_175_p": {
+      "replaced_by": "prusament_pla_blendlimegreen_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Lime Green::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_ms.pink_1000_175_c": {
+      "replaced_by": "prusament_pla_blendms.pink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Ms. Pink::PLA::1000.0::1.75::cardboard::False"
+    },
+    "prusament_pla_ms.pink_970_175_p": {
+      "replaced_by": "prusament_pla_blendms.pink_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Ms. Pink::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_mysilverness_1000_175_c": {
+      "replaced_by": "prusament_pla_blendmysilverness_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::My Silverness::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_mysilverness_970_175_p": {
+      "replaced_by": "prusament_pla_blendmysilverness_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::My Silverness::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_mysticbrown_1000_175_c": {
+      "replaced_by": "prusament_pla_mysticpremiumbrown_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Mystic Brown::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_mysticgreen_1000_175_c": {
+      "replaced_by": "prusament_pla_mysticpremiumgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Mystic Green::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_ohmygold_1000_175_c": {
+      "replaced_by": "prusament_pla_blendohmygold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Oh My Gold::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_ohmygold_970_175_p": {
+      "replaced_by": "prusament_pla_blendohmygold_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Oh My Gold::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_pearlwhite_1000_175_c": {
+      "replaced_by": "prusament_pla_blendpearlwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Pearl White::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_pearlwhite_970_175_p": {
+      "replaced_by": "prusament_pla_blendpearlwhite_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Pearl White::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_prusagreen_1000_175_c": {
+      "replaced_by": "prusament_pla_prusaprogreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Green::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_prusagreen_2000_175_p": {
+      "replaced_by": "prusament_pla_prusaprogreen_2000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Green::PLA::2000::1.75::plastic::False"
+    },
+    "prusament_pla_prusagreen_970_175_p": {
+      "replaced_by": "prusament_pla_prusaprogreen_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Green::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_ralgaepigment_1000_175_c": {
+      "replaced_by": "prusament_pla_rplaalgae_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::r Algae Pigment::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_rcornpigment_1000_175_c": {
+      "replaced_by": "prusament_pla_rplacorn_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::r Corn Pigment::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_royalblue_1000_175_c": {
+      "replaced_by": "prusament_pla_blendroyalblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Royal Blue::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_royalblue_970_175_p": {
+      "replaced_by": "prusament_pla_blendroyalblue_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Royal Blue::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_rrisottopigment_1000_175_c": {
+      "replaced_by": "prusament_pla_rplarisotto_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::r Risotto Pigment::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_rwinepigment_1000_175_c": {
+      "replaced_by": "prusament_pla_rplawine_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::r Wine Pigment::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_vivalabronze_1000_175_c": {
+      "replaced_by": "prusament_pla_blendvivalabronze_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Viva La Bronze::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_vivalabronze_970_175_p": {
+      "replaced_by": "prusament_pla_blendvivalabronze_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-duplicates.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "prusament.json::Prusament::{color_name}::Viva La Bronze::PLA::970::1.75::plastic::False"
+    },
+    "overture_tpu_black_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_black_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Black::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_blue_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_blue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Blue::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_brightpink_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_brightpink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Bright Pink::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_brown_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_brown_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Brown::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_digitalblue_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_digitalblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Digital Blue::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_gray_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_gray_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Gray::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_green_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_green_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Green::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_grey_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_grey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Grey::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedblack_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Black::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedclear_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedclear_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Clear::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedgrassgreen_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedgrassgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Grass Green::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedgray_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedgray_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Gray::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedluminouspink_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedluminouspink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Pink::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedneonmagenta_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedneonmagenta_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Magenta::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedneonyellow_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedneonyellow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Yellow::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedorange_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Orange::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedpastelrose_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedpastelrose_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Pastel Rose::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedpink_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedpink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Pink::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedtranslucentblue_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Blue::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedtranslucentgreen_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Green::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedtranslucentorange_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Orange::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedtranslucentpurple_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentpurple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Purple::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedtranslucentred_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedtranslucentred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Red::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_highspeedwhite_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::High Speed {color_name}::High Speed White::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_lightgreen_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_lightgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Light Green::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_luminoushighspeedglowblue_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedluminousblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Blue::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_luminoushighspeedglowelectricindigo_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedluminouselectricindigo_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Electric Indigo::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_luminoushighspeedglowgreen_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedluminousgreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Green::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_luminoushighspeedgloworange_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_highspeedluminousorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Orange::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_neongreen_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_neongreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Neon Green::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_neonorange_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_neonorange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Neon Orange::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_neonred_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_neonred_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Neon Red::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_orange_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_orange_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Orange::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_purple_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_purple_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Purple::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_red_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_red_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Red::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_spacegrey_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_spacegrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Space Grey::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_transparent_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_transparent_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Transparent::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_white_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_white_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::White::TPU::1000::1.75::cardboard::False"
+    },
+    "overture_tpu_yellow_1000_175_c": {
+      "replaced_by": "overture_tpu-95a_yellow_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-overture-tpu.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/50",
+      "retired_key": "overture.json::Overture::{color_name}::Yellow::TPU::1000::1.75::cardboard::False"
     },
     "dyair_pla_pla++black_1000_175_p": {
       "replaced_by": "dyair_pla_++black_1000_175_p",

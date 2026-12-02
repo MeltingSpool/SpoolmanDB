@@ -1903,8 +1903,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 35,
       "colors": [
         {
           "name": "Black",
@@ -1944,8 +1942,99 @@
           "name": "Translucent Blue",
           "hex": "386DFF",
           "translucent": true
+        },
+        {
+          "name": "Luminous Pink",
+          "hex": "DCDCE4",
+          "glow": true
+        },
+        {
+          "name": "Neon Magenta",
+          "hex": "FB23AF"
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FEF71D"
+        },
+        {
+          "name": "Pastel Rose",
+          "hex": "F5D0B7"
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "00E691",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Orange",
+          "hex": "FA4616",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Purple",
+          "hex": "8014C8",
+          "translucent": true
+        },
+        {
+          "name": "Luminous Blue",
+          "hex": "E9E7E7",
+          "glow": true
+        },
+        {
+          "name": "Luminous Electric Indigo",
+          "hex": "C3D3E0",
+          "glow": true
+        },
+        {
+          "name": "Luminous Green",
+          "hex": "ECF2E9",
+          "glow": true
+        },
+        {
+          "name": "Luminous Orange",
+          "hex": "E8E8E8",
+          "glow": true
         }
-      ]
+      ],
+      "extruder_temp_range": [
+        200,
+        240
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ],
+      "tds_url": "https://overture3d.com/cdn/shop/files/OVERTURE__HIGH_SPEED_TPU_TDS_EN_V5.1_112e83e3-da49-495b-bd52-96b491f2fc64.pdf"
+    },
+    {
+      "name": "High Speed {color_name}",
+      "material": "TPU-95A",
+      "density": 1.19,
+      "finish": "glossy",
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        200,
+        240
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ],
+      "tds_url": "https://overture3d.com/cdn/shop/files/OVERTURE__HIGH_SPEED_TPU_TDS_EN_V5.1_112e83e3-da49-495b-bd52-96b491f2fc64.pdf"
     },
     {
       "name": "{color_name}",
@@ -5852,148 +5941,9 @@
       ]
     },
     {
-      "name": "High Speed {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 173
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Clear",
-          "hex": "F5F5F4"
-        },
-        {
-          "name": "Grass Green",
-          "hex": "B1FF0A"
-        },
-        {
-          "name": "Gray",
-          "hex": "CDCFD5"
-        },
-        {
-          "name": "Luminous Pink",
-          "hex": "DCDCE4"
-        },
-        {
-          "name": "Neon Magenta",
-          "hex": "FB23AF"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "FEF71D"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF8B47"
-        },
-        {
-          "name": "Pastel Rose",
-          "hex": "F5D0B7"
-        },
-        {
-          "name": "Pink",
-          "hex": "FFA3C6"
-        },
-        {
-          "name": "Translucent Blue",
-          "hex": "386DFF",
-          "translucent": true
-        },
-        {
-          "name": "Translucent Green",
-          "hex": "00E691",
-          "translucent": true
-        },
-        {
-          "name": "Translucent Orange",
-          "hex": "FA4616",
-          "translucent": true
-        },
-        {
-          "name": "Translucent Purple",
-          "hex": "8014C8",
-          "translucent": true
-        },
-        {
-          "name": "Translucent Red",
-          "hex": "C00000",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ]
-    },
-    {
-      "name": "Luminous High Speed Glow {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 173
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blue",
-          "hex": "0099E6",
-          "glow": true
-        },
-        {
-          "name": "Electric Indigo",
-          "hex": "6711F2",
-          "glow": true
-        },
-        {
-          "name": "Green",
-          "hex": "00FA9A",
-          "glow": true
-        },
-        {
-          "name": "Orange",
-          "hex": "FFAE62",
-          "glow": true
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ]
-    },
-    {
       "name": "{color_name}",
-      "material": "TPU",
-      "density": 1.27,
+      "material": "TPU-95A",
+      "density": 1.22,
       "weights": [
         {
           "weight": 1000,
@@ -6121,9 +6071,39 @@
         240
       ],
       "bed_temp_range": [
-        30,
-        60
-      ]
+        35,
+        50
+      ],
+      "tds_url": "https://overture3d.com/cdn/shop/files/OVERTURE_TPU_95A_2.0_TDS_EN.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        50
+      ],
+      "tds_url": "https://overture3d.com/cdn/shop/files/OVERTURE_TPU_95A_2.0_TDS_EN.pdf"
     },
     {
       "name": "{color_name}",

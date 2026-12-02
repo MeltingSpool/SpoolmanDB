@@ -114,40 +114,6 @@
       "tds_url": "https://prusament.com/materials/"
     },
     {
-      "name": "Blend {color_name}",
-      "material": "PC-CF",
-      "density": 1.22,
-      "weights": [
-        {
-          "weight": 800.0,
-          "spool_weight": 200.0,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 285,
-      "extruder_temp_range": [
-        275,
-        295
-      ],
-      "bed_temp": 110,
-      "bed_temp_range": [
-        100,
-        120
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "262727"
-        }
-      ],
-      "country_of_origin": "CZ",
-      "tds_url": "https://prusament.com/materials/prusament-pc-blend/",
-      "fill": "carbon fiber"
-    },
-    {
       "name": "{color_name}",
       "material": "PC",
       "density": 1.22,
@@ -439,10 +405,6 @@
       ],
       "colors": [
         {
-          "name": "Galaxy Black",
-          "hex": "3D3E3C"
-        },
-        {
           "name": "Galaxy Silver",
           "hex": "999A9F"
         },
@@ -528,39 +490,6 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_type": "cardboard",
-          "spool_weight": 193.0
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 225,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp": 50,
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Ms. Pink",
-          "hex": "E34A93"
-        }
-      ],
-      "country_of_origin": "CZ",
-      "tds_url": "https://prusament.com/materials/"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
           "weight": 2000.0,
           "spool_type": "plastic",
           "spool_weight": 219.0
@@ -580,10 +509,6 @@
         60
       ],
       "colors": [
-        {
-          "name": "Galaxy Black",
-          "hex": "3D3E3C"
-        },
         {
           "name": "Galaxy Silver",
           "hex": "999A9F"
@@ -734,10 +659,6 @@
         {
           "name": "Prusa Galaxy Black",
           "hex": "3E413E"
-        },
-        {
-          "name": "Prusa Green",
-          "hex": "00FA9A"
         },
         {
           "name": "Prusa Orange",
@@ -1234,36 +1155,12 @@
           "hex": "B5B6B8"
         },
         {
-          "name": "Lime Green",
-          "hex": "A7B852"
-        },
-        {
-          "name": "My Silverness",
-          "hex": "AEB8C0"
-        },
-        {
-          "name": "Mystic Brown",
-          "hex": "482E31"
-        },
-        {
-          "name": "Mystic Green",
-          "hex": "555845"
-        },
-        {
           "name": "Noctua Beige",
           "hex": "E7CEB4"
         },
         {
           "name": "Noctua Brown",
           "hex": "653525"
-        },
-        {
-          "name": "Oh My Gold",
-          "hex": "CE9F2D"
-        },
-        {
-          "name": "Pearl White",
-          "hex": "D0D7D6"
         },
         {
           "name": "Pistachio Green",
@@ -1274,33 +1171,389 @@
           "hex": "3D3E3C"
         },
         {
-          "name": "Prusa Green",
-          "hex": "00C389"
-        },
-        {
           "name": "Prusa Pro Green",
           "hex": "00C389"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Lime Green",
+          "hex": "A7B852"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "My Silverness",
+          "hex": "AEB8C0"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
         },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Mystic Brown",
+          "hex": "482E31"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Mystic Green",
+          "hex": "555845"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Oh My Gold",
+          "hex": "CE9F2D"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Pearl White",
+          "hex": "D0D7D6"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "r Algae Pigment",
           "hex": "674B42"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
         },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "r Corn Pigment",
           "hex": "B37B47"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
         },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "r Risotto Pigment",
           "hex": "CCC9C0"
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 970,
+          "spool_type": "plastic"
         },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "r Wine Pigment",
           "hex": "5E4940"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Royal Blue",
           "hex": "04518E"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        205,
+        225
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-pla/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Viva La Bronze",
           "hex": "B38E3E"
@@ -1340,10 +1593,6 @@
           "hex": "0682AC"
         },
         {
-          "name": "Galaxy Black",
-          "hex": "3D3E3C"
-        },
-        {
           "name": "Galaxy Green",
           "hex": "426639"
         },
@@ -1378,10 +1627,6 @@
         {
           "name": "Marble Grey",
           "hex": "B0B4B4"
-        },
-        {
-          "name": "Ms. Pink",
-          "hex": "E34A93"
         },
         {
           "name": "Natural",
@@ -1447,11 +1692,15 @@
         },
         {
           "name": "Corn",
-          "hex": "CCC9C0"
+          "hex": "B37B46"
         },
         {
           "name": "Wine",
           "hex": "5E4940"
+        },
+        {
+          "name": "Risotto",
+          "hex": "CCC9BF"
         }
       ],
       "country_of_origin": "CZ",
