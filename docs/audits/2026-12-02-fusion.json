@@ -1,0 +1,1209 @@
+{
+  "version": 1,
+  "kind": "reviewed-cleanup",
+  "approved": true,
+  "notes": {
+    "dup": "Fusion Filaments is the same brand as Fusion; same line and color",
+    "move": "Fusion Filaments is the same brand as Fusion; color moved to the Fusion line",
+    "abs20": "\"2 0\" is ABS 2.0, which the Fusion chart lists as glossy: the Gloss line",
+    "absplain": "Sold as Gloss and Matte; old temperatures match ABS 2.0 (Gloss)",
+    "htpla": "Sold only as HTPLA+",
+    "radium": "Fusion sells this color as HTPLA+ Radium Green 2.0",
+    "freedom": "Freedom was a name for the plain PLA color",
+    "pctg": "Fusion PCTG: no density, temperatures or colors from the manufacturer"
+  },
+  "mappings": {
+    "fusionfilaments_abs_20carbonrodblack_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glosscarbonrodblack_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "abs20"
+    },
+    "fusionfilaments_abs_20interstellaremerald_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "abs20"
+    },
+    "fusionfilaments_abs_20ionizedcobaltblack_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glossionizedcobaltblack_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "abs20"
+    },
+    "fusionfilaments_abs_20plutonicpurple_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Plutonic Purple::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glossplutonicpurple_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Plutonic Purple::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "abs20"
+    },
+    "fusionfilaments_abs_20seismicred_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Seismic Red::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glossseismicred_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Seismic Red::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "abs20"
+    },
+    "fusionfilaments_abs_coldfusionblue_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Cold Fusion Blue::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glosscoldfusionblue_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Cold Fusion Blue::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "absplain"
+    },
+    "fusionfilaments_abs_highglossalphaparticleorange_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::High Gloss {color_name}::High Gloss Alpha Particle Orange::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glossalphaparticleorange_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Alpha Particle Orange::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_interstellaremerald_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "absplain"
+    },
+    "fusionfilaments_abs_mattecarbonrodblack_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_mattecarbonrodblack_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_mattecosmicrayblue_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_mattecosmicrayblue_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_matteelectrolyticdeuterium_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_matteelectrolyticdeuterium_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_matteinterstellaremerald_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_matteinterstellaremerald_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_matteionizedcobaltblack_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_matteionizedcobaltblack_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_mattenanotubegrey_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_mattenanotubegrey_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_mattereddwarf_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_mattereddwarf_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_matteseismicred_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_matteseismicred_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_mattethoriumthilver_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_mattethoriumthilver_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_abs_mattetritiumgreen_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic::False",
+      "replaced_by": "fusion_abs_mattetritiumgreen_1000_175_p",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_ht+pla_htplutonicpurple_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Plutonic Purple::HT+PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_htpla+plutonicpurple_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Plutonic Purple::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer",
+        "material"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_ht+pla_htradioactiveorange_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::HT+PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_htpla+radioactiveorange_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radioactive Orange::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer",
+        "material"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pet_htcarbonrodblack_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Carbon Rod Black::PET::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pet_htpet+carbonrodblack_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Carbon Rod Black::PET::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pet_htnatural_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Natural::PET::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pet_htpet+natural_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Natural::PET::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pet_htradiatedfog_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pet_htpet+radiatedfog_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Radiated Fog::PET::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "move"
+    },
+    "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_htpla+radiumgreen2.0_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radium Green 2.0::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "file",
+        "manufacturer",
+        "material"
+      ],
+      "note": "radium"
+    },
+    "fusionfilaments_pla_black(freedom)_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_black_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Black::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "file",
+        "manufacturer"
+      ],
+      "note": "freedom"
+    },
+    "fusionfilaments_pla_breakfastblue_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_breakfastblue_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pla_bubblegum_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Bubblegum::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_bubblegum_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Bubblegum::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pla_chocolate_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_chocolate_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Chocolate::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "move"
+    },
+    "fusionfilaments_pla_desertsand_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_desertsand_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "move"
+    },
+    "fusionfilaments_pla_green_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Green::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_green_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Green::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pla_htradioactiveorange_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_htpla+radioactiveorange_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radioactive Orange::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pla_moondust_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Moondust::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_moondust_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Moondust::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pla_odgreen_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_odgreen_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::OD Green::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "move"
+    },
+    "fusionfilaments_pla_purple(freedom)_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_purple_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Purple::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "file",
+        "manufacturer"
+      ],
+      "note": "freedom"
+    },
+    "fusionfilaments_pla_red_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Red::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_red_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::Red::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "dup"
+    },
+    "fusionfilaments_pla_sparkletritiumgreen_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Sparkle {color_name}::Sparkle Tritium Green::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_htpla+tritiumgreen_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Tritium Green::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "htpla"
+    },
+    "fusionfilaments_pla_translucentplutonicpurple_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Translucent {color_name}::Translucent Plutonic Purple::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_htpla+plutonicpurple_1000_175_p",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Plutonic Purple::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "file",
+        "manufacturer"
+      ],
+      "note": "htpla"
+    },
+    "fusionfilaments_pla_white(freedom)_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False",
+      "replaced_by": "fusion_pla_white_1000_175_p",
+      "new_key": "fusion.json::Fusion::{color_name}::White::PLA::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "file",
+        "manufacturer"
+      ],
+      "note": "freedom"
+    }
+  },
+  "removals": {
+    "fusionfilaments_pctg_geomagneticmauve_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Geomagnetic Mauve::PCTG::1000::1.75::plastic::False",
+      "note": "pctg"
+    },
+    "fusionfilaments_pctg_heavywaterblue_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Heavy Water Blue::PCTG::1000::1.75::plastic::False",
+      "note": "pctg"
+    },
+    "fusionfilaments_pctg_natural_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Natural::PCTG::1000::1.75::plastic::False",
+      "note": "pctg"
+    }
+  },
+  "additions": [],
+  "rekeys": {},
+  "changes": {
+    "fusion_abs_glossalphaparticleorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosscarbonrodblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosscoldfusionblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosscosmicmagnetismgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosscosmicrayblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosselectrolyticdeuterium_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossgeomagneticmauve_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossheavywaterblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossinterstellaremerald_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossionizedcobaltblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossmushroomcloudgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossmystery_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossnanotubegrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossnatural_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossneutrongreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossplutonicpurple_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossradioactiveorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossradiumgreen2.0_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossreddwarf_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossseismicred_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosssunfirehelix_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossthoriumthilver_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glosstritiumgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_glossuraniumyellow_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattealphaparticleorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattecarbonrodblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattecoldfusionblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattecosmicmagnetismgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattecosmicrayblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteectoplasmgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteelectricpineapple_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteelectrolyticdeuterium_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattegeomagneticmauve_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteheavywaterblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteinterstellaremerald_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteionizedcobaltblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattemushroomcloudgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattemystery_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattenanotubegrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattenatural_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteplutonicpurple_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteprotonpink_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteradioactiveorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteradiumgreen2.0_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattereddwarf_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matterigidgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteseismicred_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattesunfirehelix_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattethoriumthilver_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_mattetritiumgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_abs_matteuraniumyellow_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp"
+    ],
+    "fusion_asa_carbonrodblack(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_coldfusionblue(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_cosmicrayblue(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_electrolyticdeuterium(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_geomagneticmauve(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_heavywaterblue(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_interstellaremerald(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_ionizedcobaltblack(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_mushroomcloudgrey(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_mystery(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_nanotubegrey(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_plutonicpurple(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_radioactiveorange(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_radiumgreen2.0(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_reddwarf(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_seismicred(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_sievertsilver(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_tritiumgreen(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_asa_uraniumyellow(engineering)_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+carbonrodblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+coldfusionblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+cosmicrayblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+criticalmassgold_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+electrolyticdeuterium_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+gatekeeperorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+geomagneticmauve_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+heavywaterblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+interstellaremerald_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+ionizedcobaltblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+mushroomcloudgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+mystery_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+natural_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+neutrongreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+nuclearwinterwhite2.0_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+plutonicpurple_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+protonpink_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+radiatedfog_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "color_hex",
+      "density",
+      "extruder_temp_range",
+      "finish",
+      "spool_weight"
+    ],
+    "fusion_pet_htpet+radioactiveorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+radiumgreen2.0_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+reactorred_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+reddwarf_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+seismicred_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+sievertsilver_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pet_htpet+tritiumgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_black_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_blue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_breakfastblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_bubblegum_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_chocolate_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "color_hex",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish",
+      "spool_weight"
+    ],
+    "fusion_pla_desertsand_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "color_hex",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish",
+      "spool_weight"
+    ],
+    "fusion_pla_green_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+alphaparticleorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+carbonrodblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+coldfusionblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+cosmicmagnetismgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+cosmicrayblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+criticalmassgold_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+electronindigo^3_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+geomagneticmauve_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+heavywaterblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+interstellaremerald_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+ionizedcobaltblack_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+mushroomcloudgrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+nanotubegrey_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+natural_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+neutrongreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+nuclearwinterwhite2.0_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+plasmaburstorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+plutonicpurple_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+protonpink_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+radioactiveorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+radiumgreen2.0_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+reactorred_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+reddwarf_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+seismicred_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+sievertsilver_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+supercriticalbrown_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+tritiumgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_htpla+uraniumyellow_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish"
+    ],
+    "fusion_pla_hyperorange_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_moondust_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_mystery_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_odgreen_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "color_hex",
+      "extruder_temp",
+      "extruder_temp_range",
+      "finish",
+      "spool_weight"
+    ],
+    "fusion_pla_picklejuice_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_purple_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_quantumblue_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_red_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_sublime_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_tangerinedream_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_violetsurge_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_white_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ],
+    "fusion_pla_yellow-gold_1000_175_p": [
+      "bed_temp",
+      "bed_temp_range",
+      "finish"
+    ]
+  }
+}
