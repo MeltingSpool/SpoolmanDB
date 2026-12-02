@@ -103,6 +103,41 @@
       "country_of_origin": "CN"
     },
     {
+      "name": "K5 T {color_name}",
+      "material": "ABS",
+      "density": 1.08,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        290
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Clear Blue",
+          "hex": "69B6F8",
+          "translucent": true
+        },
+        {
+          "name": "Clear Green",
+          "hex": "4CE169",
+          "translucent": true
+        }
+      ]
+    },
+    {
       "name": "K5 Matte {color_name}",
       "material": "PLA",
       "density": 1.24,

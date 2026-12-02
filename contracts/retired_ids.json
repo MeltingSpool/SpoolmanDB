@@ -178943,21 +178943,21 @@
       "retired_key": "Numakers.json::Numakers::PLA+ {color_name}::PLA+ Dark Gray::PLA::1000::1.75::plastic::False"
     },
     "numakers_pla_pla+fluorescentgreen_1000_175_p": {
-      "replaced_by": "numakers_pla+_flourescentgreen_1000_175_p",
+      "replaced_by": "numakers_pla+_fluorescentgreen_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "Numakers.json::Numakers::PLA+ {color_name}::PLA+ Fluorescent Green::PLA::1000::1.75::plastic::False"
     },
     "numakers_pla_pla+fluorescentorange_1000_175_p": {
-      "replaced_by": "numakers_pla+_flourescentorange_1000_175_p",
+      "replaced_by": "numakers_pla+_fluorescentorange_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "Numakers.json::Numakers::PLA+ {color_name}::PLA+ Fluorescent Orange::PLA::1000::1.75::plastic::False"
     },
     "numakers_pla_pla+fluorescentyellow_1000_175_p": {
-      "replaced_by": "numakers_pla+_flourescentyellow_1000_175_p",
+      "replaced_by": "numakers_pla+_fluorescentyellow_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -227173,7 +227173,7 @@
       "retired_key": "snapmaker.json::Snapmaker::PLA {color_name}::PLA Gelb::PLA::1000::1.75::plastic::False"
     },
     "snapmaker_pla_plaglowinthedarkgrn_1000_175_p": {
-      "replaced_by": "snapmaker_pla_glowinthedarkgrn_1000_175_p",
+      "replaced_by": "snapmaker_pla_glowgreen_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -316022,6 +316022,48 @@
       "ref": "docs/audits/2026-12-02-fusion.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False"
+    },
+    "numakers_pla+_flourescentgreen_1000_175_p": {
+      "replaced_by": "numakers_pla+_fluorescentgreen_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-brands.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "Numakers.json::Numakers::{color_name}::Flourescent Green::PLA+::1000::1.75::plastic::False"
+    },
+    "numakers_pla+_flourescentorange_1000_175_p": {
+      "replaced_by": "numakers_pla+_fluorescentorange_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-brands.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "Numakers.json::Numakers::{color_name}::Flourescent Orange::PLA+::1000::1.75::plastic::False"
+    },
+    "numakers_pla+_flourescentyellow_1000_175_p": {
+      "replaced_by": "numakers_pla+_fluorescentyellow_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-brands.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "Numakers.json::Numakers::{color_name}::Flourescent Yellow::PLA+::1000::1.75::plastic::False"
+    },
+    "numakers_pla+_lavendarviolet_1000_175_p": {
+      "replaced_by": "numakers_pla+_lavenderviolet_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-brands.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "Numakers.json::Numakers::{color_name}::Lavendar Violet::PLA+::1000::1.75::plastic::False"
+    },
+    "snapmaker_pla_glowinthedarkgrn_1000_175_p": {
+      "replaced_by": "snapmaker_pla_glowgreen_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-brands.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "snapmaker.json::Snapmaker::{color_name}::Glow in the dark Grün::PLA::1000::1.75::plastic::False"
+    },
+    "snapmaker_pla_supportbreakawaysupportwhite_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-small-brands.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "snapmaker.json::Snapmaker::Support {color_name}::Support Breakaway Support White::PLA::1000::1.75::plastic::False"
     }
   }
 }
