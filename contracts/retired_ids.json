@@ -143229,7 +143229,7 @@
       "retired_key": "fusionfilaments.json::Fusion Filaments::PCTG {color_name}::PCTG Natural::PCTG::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plablack(freedom)_1000_175_p": {
-      "replaced_by": "fusion_pla_black_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -143250,14 +143250,14 @@
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Bubblegum::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plachocolate_1000_175_p": {
-      "replaced_by": "fusion_pla_chocolate_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Chocolate::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_pladesertsand_1000_175_p": {
-      "replaced_by": "fusion_pla_desertsand_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -143278,14 +143278,14 @@
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Moondust::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plaodgreen_1000_175_p": {
-      "replaced_by": "fusion_pla_odgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA OD Green::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plapurple(freedom)_1000_175_p": {
-      "replaced_by": "fusion_pla_purple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -143299,7 +143299,7 @@
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plawhite(freedom)_1000_175_p": {
-      "replaced_by": "fusion_pla_white_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -315890,27 +315890,6 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Natural::PET::1000::1.75::plastic::False"
     },
-    "fusionfilaments_pet_htradiatedfog_1000_175_p": {
-      "replaced_by": "fusion_pet_htpet+radiatedfog_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False"
-    },
-    "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
-      "replaced_by": "fusion_pla_htpla+radiumgreen2.0_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False"
-    },
-    "fusionfilaments_pla_black(freedom)_1000_175_p": {
-      "replaced_by": "fusion_pla_black_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False"
-    },
     "fusionfilaments_pla_breakfastblue_1000_175_p": {
       "replaced_by": "fusion_pla_breakfastblue_1000_175_p",
       "reason": "cleanup",
@@ -315924,20 +315903,6 @@
       "ref": "docs/audits/2026-12-02-fusion.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Bubblegum::PLA::1000::1.75::plastic::False"
-    },
-    "fusionfilaments_pla_chocolate_1000_175_p": {
-      "replaced_by": "fusion_pla_chocolate_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False"
-    },
-    "fusionfilaments_pla_desertsand_1000_175_p": {
-      "replaced_by": "fusion_pla_desertsand_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_green_1000_175_p": {
       "replaced_by": "fusion_pla_green_1000_175_p",
@@ -315960,20 +315925,6 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Moondust::PLA::1000::1.75::plastic::False"
     },
-    "fusionfilaments_pla_odgreen_1000_175_p": {
-      "replaced_by": "fusion_pla_odgreen_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False"
-    },
-    "fusionfilaments_pla_purple(freedom)_1000_175_p": {
-      "replaced_by": "fusion_pla_purple_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False"
-    },
     "fusionfilaments_pla_red_1000_175_p": {
       "replaced_by": "fusion_pla_red_1000_175_p",
       "reason": "cleanup",
@@ -315995,13 +315946,6 @@
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "fusionfilaments.json::Fusion Filaments::Translucent {color_name}::Translucent Plutonic Purple::PLA::1000::1.75::plastic::False"
     },
-    "fusionfilaments_pla_white(freedom)_1000_175_p": {
-      "replaced_by": "fusion_pla_white_1000_175_p",
-      "reason": "cleanup",
-      "ref": "docs/audits/2026-12-02-fusion.json",
-      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
-      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False"
-    },
     "fusionfilaments_pctg_geomagneticmauve_1000_175_p": {
       "replaced_by": null,
       "reason": "removed",
@@ -316022,6 +315966,62 @@
       "ref": "docs/audits/2026-12-02-fusion.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Natural::PCTG::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pet_htradiatedfog_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_black(freedom)_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_chocolate_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_desertsand_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_odgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_purple(freedom)_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_white(freedom)_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False"
     }
   }
 }

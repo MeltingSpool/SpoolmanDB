@@ -4,12 +4,10 @@
   "approved": true,
   "notes": {
     "dup": "Fusion Filaments is the same brand as Fusion; same line and color",
-    "move": "Fusion Filaments is the same brand as Fusion; color moved to the Fusion line",
     "abs20": "\"2 0\" is ABS 2.0, which the Fusion chart lists as glossy: the Gloss line",
     "absplain": "Sold as Gloss and Matte; old temperatures match ABS 2.0 (Gloss)",
     "htpla": "Sold only as HTPLA+",
-    "radium": "Fusion sells this color as HTPLA+ Radium Green 2.0",
-    "freedom": "Freedom was a name for the plain PLA color",
+    "nosource": "No manufacturer or Donkie source for this color or for its match in Fusion",
     "pctg": "Fusion PCTG: no density, temperatures or colors from the manufacturer"
   },
   "mappings": {
@@ -235,39 +233,6 @@
       ],
       "note": "dup"
     },
-    "fusionfilaments_pet_htradiatedfog_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pet_htpet+radiatedfog_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Radiated Fog::PET::1000::1.75::plastic::False",
-      "changes": [
-        "file",
-        "manufacturer"
-      ],
-      "note": "move"
-    },
-    "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_htpla+radiumgreen2.0_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radium Green 2.0::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "color",
-        "file",
-        "manufacturer",
-        "material"
-      ],
-      "note": "radium"
-    },
-    "fusionfilaments_pla_black(freedom)_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_black_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Black::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "color",
-        "file",
-        "manufacturer"
-      ],
-      "note": "freedom"
-    },
     "fusionfilaments_pla_breakfastblue_1000_175_p": {
       "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic::False",
       "replaced_by": "fusion_pla_breakfastblue_1000_175_p",
@@ -287,26 +252,6 @@
         "manufacturer"
       ],
       "note": "dup"
-    },
-    "fusionfilaments_pla_chocolate_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_chocolate_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Chocolate::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "file",
-        "manufacturer"
-      ],
-      "note": "move"
-    },
-    "fusionfilaments_pla_desertsand_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_desertsand_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "file",
-        "manufacturer"
-      ],
-      "note": "move"
     },
     "fusionfilaments_pla_green_1000_175_p": {
       "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Green::PLA::1000::1.75::plastic::False",
@@ -338,27 +283,6 @@
       ],
       "note": "dup"
     },
-    "fusionfilaments_pla_odgreen_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_odgreen_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::OD Green::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "file",
-        "manufacturer"
-      ],
-      "note": "move"
-    },
-    "fusionfilaments_pla_purple(freedom)_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_purple_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Purple::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "color",
-        "file",
-        "manufacturer"
-      ],
-      "note": "freedom"
-    },
     "fusionfilaments_pla_red_1000_175_p": {
       "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Red::PLA::1000::1.75::plastic::False",
       "replaced_by": "fusion_pla_red_1000_175_p",
@@ -388,17 +312,6 @@
         "manufacturer"
       ],
       "note": "htpla"
-    },
-    "fusionfilaments_pla_white(freedom)_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False",
-      "replaced_by": "fusion_pla_white_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::White::PLA::1000::1.75::plastic::False",
-      "changes": [
-        "color",
-        "file",
-        "manufacturer"
-      ],
-      "note": "freedom"
     }
   },
   "removals": {
@@ -413,6 +326,38 @@
     "fusionfilaments_pctg_natural_1000_175_p": {
       "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Natural::PCTG::1000::1.75::plastic::False",
       "note": "pctg"
+    },
+    "fusionfilaments_pet_htradiatedfog_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla_black(freedom)_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla_chocolate_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla_desertsand_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla_odgreen_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla_purple(freedom)_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False",
+      "note": "nosource"
+    },
+    "fusionfilaments_pla_white(freedom)_1000_175_p": {
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False",
+      "note": "nosource"
     }
   },
   "additions": [],
@@ -853,15 +798,6 @@
       "bed_temp_range",
       "finish"
     ],
-    "fusion_pet_htpet+radiatedfog_1000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "color_hex",
-      "density",
-      "extruder_temp_range",
-      "finish",
-      "spool_weight"
-    ],
     "fusion_pet_htpet+radioactiveorange_1000_175_p": [
       "bed_temp",
       "bed_temp_range",
@@ -916,24 +852,6 @@
       "bed_temp",
       "bed_temp_range",
       "finish"
-    ],
-    "fusion_pla_chocolate_1000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "color_hex",
-      "extruder_temp",
-      "extruder_temp_range",
-      "finish",
-      "spool_weight"
-    ],
-    "fusion_pla_desertsand_1000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "color_hex",
-      "extruder_temp",
-      "extruder_temp_range",
-      "finish",
-      "spool_weight"
     ],
     "fusion_pla_green_1000_175_p": [
       "bed_temp",
@@ -1150,15 +1068,6 @@
       "bed_temp",
       "bed_temp_range",
       "finish"
-    ],
-    "fusion_pla_odgreen_1000_175_p": [
-      "bed_temp",
-      "bed_temp_range",
-      "color_hex",
-      "extruder_temp",
-      "extruder_temp_range",
-      "finish",
-      "spool_weight"
     ],
     "fusion_pla_picklejuice_1000_175_p": [
       "bed_temp",
