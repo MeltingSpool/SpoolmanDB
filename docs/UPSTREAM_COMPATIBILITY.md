@@ -1,4 +1,4 @@
-# Upstream Compatibility & Divergence Tracker
+# Upstream Compatibility and Divergence Tracker
 
 This document tracks the compatibility status, technical divergence, and capability matrix between **SpoolmanDB** and upstream repositories.
 

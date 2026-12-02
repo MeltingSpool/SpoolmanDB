@@ -2,6 +2,8 @@
 
 Use this guide for evidence-backed maintenance. The JSON schemas and compiler are authoritative; the Explorer's relationship diagram is conceptual, not a physical database schema.
 
+[Read the upstream SpoolmanDB rules](https://github.com/Donkie/SpoolmanDB/blob/main/CONTRIBUTING.md). Data updates should align with the upstream rules as much as possible. If rules conflict, prefer the upstream rules, unless otherwise stated.
+
 ## 1. Adding a Manufacturer or Filament Family
 
 1. Create or edit a JSON profile under `filaments/<manufacturer_slug>.json`.
@@ -17,6 +19,7 @@ Each source filament definition requires:
   For new carbon-fiber variants, use a verified base polymer. `PETG-CF` passes without a percentage; `CF`, `Carbon Fiber` and loading alone (e.g. `CF15`) do not. CI compares additions against the trusted base even when the proposed baseline already includes them. Existing IDs and exact registry reinstatements keep their historical treatment. Generic polymers such as `TPU` do not need a Shore rating.
 - `density`: Positive number in g/cm³, supported by evidence.
 - `weights`: Array of objects containing `weight` in grams and optional packaging metadata.
+    - Unlike upstream, the `spool_weight` parameter is NOT required.
 - `diameters`: Array of positive numbers in mm.
 - `colors`: Array of color objects using either `hex` or `hexes` as required by the schema. Hex strings contain 6 or 8 hexadecimal characters without `#`; use verified named colors for new catalog entries. Explicit `hex: null` is allowed when no fixed swatch can be specified (for example, evidenced random production-transition colors). Record the reason in an audit; do not invent a gray placeholder or palette. Omitting both fields is still an error. Compiled color fields remain null and no color direction is inferred.
 

@@ -1,10 +1,10 @@
-# Data and contributor reference
+# Data reference
 
 [README](../README.md) · [Maintenance](maintenance.md) · [Compatibility](UPSTREAM_COMPATIBILITY.md)
 
-### Spoolman compatibility contract
+## Spool and refill fields
 
-`spool_type` in the published `filaments.json` describes physical spool material and is restricted to the values accepted by Spoolman. Refill metadata beyond the Spoolman contract is emitted as the additional boolean `is_refill`. The public Community JSON and Explorer retain that distinction; current Spoolman accepts the extra field but drops it when serializing data into its own cache.
+Published `spool_type` is Spoolman's physical-spool enum. `is_refill` carries community refill metadata.
 
 | Source weight metadata | Published `spool_type` | Published `is_refill` |
 | --- | --- | ---: |

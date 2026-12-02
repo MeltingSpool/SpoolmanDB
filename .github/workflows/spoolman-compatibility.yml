@@ -42,7 +42,7 @@ jobs:
         run: python scripts/check_spoolman_compat.py --mode verify-pin
 
   canary:
-    name: Canary vs master (advisory)
+    name: Canary vs main (advisory)
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:
@@ -57,7 +57,7 @@ jobs:
         run: python scripts/compile_filaments.py
       - name: Validate compiled output
         run: python scripts/validate.py
-      - name: Check canary Spoolman master + field drift
+      - name: Check canary Spoolman main + field drift
         id: canary
         run: |
           set +e
