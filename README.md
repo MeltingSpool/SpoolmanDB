@@ -44,7 +44,7 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 
 ## Current snapshot
 
-* **Published records**: 51,531
+* **Published records**: 51,524
 
 <!-- readme-snapshot:start -->
 | Source | Count |
@@ -52,10 +52,10 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Manufacturer source files | 489 |
 | Material definitions | 196 |
 | Source filament objects | 11,044 |
-| Color entries | 35,118 |
-| Compiled filament variants | 51,531 |
+| Color entries | 35,111 |
+| Compiled filament variants | 51,524 |
 | Source filaments with country of origin | 8,324 |
-| Source filaments with TDS/product links | 5,287 |
+| Source filaments with TDS/product links | 5,291 |
 | Source filaments with SDS links | 1,755 |
 | Manufacturer product code/ID entries | 12,766 |
 | EAN/GTIN entries | 2,702 |
