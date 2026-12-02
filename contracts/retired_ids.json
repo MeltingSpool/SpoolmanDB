@@ -14044,7 +14044,7 @@
       "retired_key": "matterhackers.json::MatterHackers::TPU {color_name}::TPU Grey Series (Thermoplastic Polyurethane)::TPU::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagray_1000_175_p": {
-      "replaced_by": "professionallab_pla_grey_1000_175_p",
+      "replaced_by": null,
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-professionallab-owner-closure.json",
       "source": "844843455c67c0933f2dc51391dc5dd1140e6eb9",
@@ -200216,1057 +200216,1057 @@
       "retired_key": "pritonic.json::Pritonic::PLA Matt Pritonic {color_name}::PLA Matt Pritonic Amarillito::PLA::1000::1.75::plastic::False"
     },
     "professionallab_abs_absblack_1000_175_p": {
-      "replaced_by": "professionallab_abs_black_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False"
     },
     "professionallab_abs_absblue_1000_175_p": {
-      "replaced_by": "professionallab_abs_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ABS {color_name}::ABS Blue::ABS::1000::1.75::plastic::False"
     },
     "professionallab_abs_absbrown_1000_175_p": {
-      "replaced_by": "professionallab_abs_brown_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ABS {color_name}::ABS Brown::ABS::1000::1.75::plastic::False"
     },
     "professionallab_asa_asablack_1000_175_p": {
-      "replaced_by": "professionallab_asa_black_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA Black::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asablue_1000_175_p": {
-      "replaced_by": "professionallab_asa_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA Blue::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asaglassfiberblack_1000_175_p": {
-      "replaced_by": "professionallab_asa_glassfiberblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA glass fiber black::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asagray_1000_175_p": {
-      "replaced_by": "professionallab_asa_gray_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA Gray::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asagreen_1000_175_p": {
-      "replaced_by": "professionallab_asa_green_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA Green::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asared_1000_175_p": {
-      "replaced_by": "professionallab_asa_red_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA Red::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asasilver_1000_175_p": {
-      "replaced_by": "professionallab_asa_silver_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA Silver::ASA::1000::1.75::plastic::False"
     },
     "professionallab_asa_asawhite_1000_175_p": {
-      "replaced_by": "professionallab_asa_white_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::ASA {color_name}::ASA White::ASA::1000::1.75::plastic::False"
     },
     "professionallab_pa12_pa12-cf15black_1000_175_p": {
-      "replaced_by": "professionallab_pa12-cf15_black_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PA12-CF15 {color_name}::PA12-CF15 Black::PA12::1000::1.75::plastic::False"
     },
     "professionallab_petg_petg-cfblack_1000_175_p": {
-      "replaced_by": "professionallab_petg-cf_black_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG-CF {color_name}::PETG-CF Black::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petg-cfblue_1000_175_p": {
-      "replaced_by": "professionallab_petg-cf_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG-CF {color_name}::PETG-CF Blue::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petg-cfgreen_1000_175_p": {
-      "replaced_by": "professionallab_petg-cf_green_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG-CF {color_name}::PETG-CF Green::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petg-cfgrey_1000_175_p": {
-      "replaced_by": "professionallab_petg-cf_grey_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG-CF {color_name}::PETG-CF Grey::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgblack_1000_175_p": {
-      "replaced_by": "professionallab_petg_black_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgblue_1000_175_p": {
-      "replaced_by": "professionallab_petg_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgbrown_1000_175_p": {
-      "replaced_by": "professionallab_petg_brown_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Brown::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petggreen_1000_175_p": {
-      "replaced_by": "professionallab_petg_green_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petggrey_1000_175_p": {
-      "replaced_by": "professionallab_petg_grey_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmattebeige_1000_175_p": {
-      "replaced_by": "professionallab_petg_mattebeige_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Beige::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmatteblack_1000_175_p": {
-      "replaced_by": "professionallab_petg_matteblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Black::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmatteblue_1000_175_p": {
-      "replaced_by": "professionallab_petg_matteblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Blue::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmattebrown_1000_175_p": {
-      "replaced_by": "professionallab_petg_mattebrown_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Brown::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmattedarkgreen_1000_175_p": {
-      "replaced_by": "professionallab_petg_mattedarkgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Dark Green::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmattegreen_1000_175_p": {
-      "replaced_by": "professionallab_petg_mattegreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Green::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmattered_1000_175_p": {
-      "replaced_by": "professionallab_petg_mattered_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Red::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgmatteyellow_1000_175_p": {
-      "replaced_by": "professionallab_petg_matteyellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Matte {color_name}::PETG Matte Yellow::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgpink_1000_175_p": {
-      "replaced_by": "professionallab_petg_pink_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Pink::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgred_1000_175_p": {
-      "replaced_by": "professionallab_petg_red_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgtransparent_1000_175_p": {
-      "replaced_by": "professionallab_petg_transparent_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgtransparentblue_1000_175_p": {
-      "replaced_by": "professionallab_petg_transparentblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Transparent {color_name}::PETG Transparent Blue::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgtransparentclear_1000_175_p": {
-      "replaced_by": "professionallab_petg_transparentclear_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Transparent {color_name}::PETG Transparent Clear::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgtransparentgreen_1000_175_p": {
-      "replaced_by": "professionallab_petg_transparentgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Transparent {color_name}::PETG Transparent Green::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgtransparentred_1000_175_p": {
-      "replaced_by": "professionallab_petg_transparentred_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Transparent {color_name}::PETG Transparent Red::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgtransparentyellow_1000_175_p": {
-      "replaced_by": "professionallab_petg_transparentyellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG Transparent {color_name}::PETG Transparent yellow::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgwhite_1000_175_p": {
-      "replaced_by": "professionallab_petg_white_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False"
     },
     "professionallab_petg_petgyellow_1000_175_p": {
-      "replaced_by": "professionallab_petg_yellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plablack_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plablue_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plagray_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsgray_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Gray::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plagreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plaorange_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsorange_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Orange::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plared_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsred_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Red::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-platransparent_1000_175_p": {
-      "replaced_by": "professionallab_pla_hstransparent_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Transparent::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-plawhite_1000_175_p": {
-      "replaced_by": "professionallab_pla_hswhite_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA White::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_hs-playellow_1000_175_p": {
-      "replaced_by": "professionallab_pla_hsyellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::HS-PLA {color_name}::HS-PLA Yellow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_pla-cfblack_1000_175_p": {
-      "replaced_by": "professionallab_pla-cf_black_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA-CF {color_name}::PLA-CF Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_pla-cfblue_1000_175_p": {
-      "replaced_by": "professionallab_pla-cf_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA-CF {color_name}::PLA-CF Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_pla-cfgray_1000_175_p": {
-      "replaced_by": "professionallab_pla-cf_gray_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA-CF {color_name}::PLA-CF Gray::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_pla-cfgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla-cf_green_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA-CF {color_name}::PLA-CF Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_pla-cfred_1000_175_p": {
-      "replaced_by": "professionallab_pla-cf_red_1000_175_p",
+      "replaced_by": null,
       "reason": "reclassification",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA-CF {color_name}::PLA-CF Red::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaapplegreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_applegreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Apple Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plablack_1000_175_p": {
-      "replaced_by": "professionallab_pla_black_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plablue_1000_175_p": {
-      "replaced_by": "professionallab_pla_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plabrown_1000_175_p": {
-      "replaced_by": "professionallab_pla_brown_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plachocolate_1000_175_p": {
-      "replaced_by": "professionallab_pla_chocolate_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Chocolate::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_placlaret_1000_175_p": {
-      "replaced_by": "professionallab_pla_claret_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Claret::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_placyan_1000_175_p": {
-      "replaced_by": "professionallab_pla_cyan_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Cyan::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagalaxyblack_1000_175_p": {
-      "replaced_by": "professionallab_pla_galaxyblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Galaxy {color_name}::PLA Galaxy Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagalaxyblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_galaxyblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Galaxy {color_name}::PLA Galaxy Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaglowblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_glowblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Glow {color_name}::PLA Glow Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaglowgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_glowgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Glow {color_name}::PLA Glow Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaglowyellow_1000_175_p": {
-      "replaced_by": "professionallab_pla_glowyellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Glow {color_name}::PLA Glow Yellow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagradient_1000_175_p": {
-      "replaced_by": "professionallab_pla_gradient_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gradient::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagrassgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_grassgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Grass Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_green_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plagrey_1000_175_p": {
-      "replaced_by": "professionallab_pla_grey_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plalightbrown_1000_175_p": {
-      "replaced_by": "professionallab_pla_lightbrown_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Light brown::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plalightpastelblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_lightpastelblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Light Pastel Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamagenta_1000_175_p": {
-      "replaced_by": "professionallab_pla_magenta_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Magenta::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamarblebrickred_1000_175_p": {
-      "replaced_by": "professionallab_pla_marblebrickred_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Marble {color_name}::PLA Marble Brick Red::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamarbleconcrete_1000_175_p": {
-      "replaced_by": "professionallab_pla_marbleconcrete_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Marble {color_name}::PLA Marble Concrete::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamarblemarble_1000_175_p": {
-      "replaced_by": "professionallab_pla_marble_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Marble {color_name}::PLA Marble Marble::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamatteblack_1000_175_p": {
-      "replaced_by": "professionallab_pla_matteblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Matte {color_name}::PLA Matte Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamatteblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_matteblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Matte {color_name}::PLA Matte Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamattegray_1000_175_p": {
-      "replaced_by": "professionallab_pla_mattegray_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Matte {color_name}::PLA Matte Gray::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamattered_1000_175_p": {
-      "replaced_by": "professionallab_pla_mattered_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Matte {color_name}::PLA Matte Red::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plamattewhite_1000_175_p": {
-      "replaced_by": "professionallab_pla_mattewhite_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Matte {color_name}::PLA Matte White::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametablack_1000_175_p": {
-      "replaced_by": "professionallab_pla_metablack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametablue_1000_175_p": {
-      "replaced_by": "professionallab_pla_metablue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametagray_1000_175_p": {
-      "replaced_by": "professionallab_pla_metagray_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta Gray::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametagreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_metagreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametared_1000_175_p": {
-      "replaced_by": "professionallab_pla_metared_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta Red::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametawhite_1000_175_p": {
-      "replaced_by": "professionallab_pla_metawhite_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta White::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plametayellow_1000_175_p": {
-      "replaced_by": "professionallab_pla_metayellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Meta {color_name}::PLA Meta Yellow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_planavyblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_navyblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Navy Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_planewpink_1000_175_p": {
-      "replaced_by": "professionallab_pla_newpink_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA New Pink::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaolivegreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_olivegreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Olive Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaorange_1000_175_p": {
-      "replaced_by": "professionallab_pla_orange_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelorange_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelorange_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Orange::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelpink_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelpink_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Pink::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelpurple_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelpurple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Purple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelraspberry_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelraspberry_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Raspberry::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapastelyellow_1000_175_p": {
-      "replaced_by": "professionallab_pla_pastelyellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Pastel {color_name}::PLA Pastel Yellow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaplum_1000_175_p": {
-      "replaced_by": "professionallab_pla_plum_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Plum::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plapurple_1000_175_p": {
-      "replaced_by": "professionallab_pla_purple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Purple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaraspberry_1000_175_p": {
-      "replaced_by": "professionallab_pla_raspberry_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Raspberry::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plared_1000_175_p": {
-      "replaced_by": "professionallab_pla_red_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasandgold_1000_175_p": {
-      "replaced_by": "professionallab_pla_sandgold_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Sand Gold::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkblack_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkbrass_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkbrass_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Brass::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkcopper_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkcopper_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualblackblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualblackblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Black Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualblackgold_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualblackgold_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Black Gold::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualblackgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualblackgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Black Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualblackpurple_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualblackpurple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Black Purple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualoceansembrace_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualoceansembrace_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Oceans Embrace::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualpinkgold_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualpinkgold_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Pink Gold::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualredblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualredblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Red Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualredgold_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualredgold_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Red Gold::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkdualtwilightserenity_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkdualtwilightserenity_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Dual {color_name}::PLA Silk Dual Twilight Serenity::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkglamour_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkglamour_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Glamour::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkgold_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkgold_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkpurple_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkpurple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Purple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkrainbow_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkrainbow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Rainbow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilksilver_1000_175_p": {
-      "replaced_by": "professionallab_pla_silksilver_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Silver::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktransparent_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktransparent_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Transparent::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktriarmy_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktriarmy_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Army::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktriblackgoldpurple_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktriblackgoldpurple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Black Gold Purple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktribluegreenpurple_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktribluegreenpurple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Blue Green Purple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktribluepurpleblack_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktribluepurpleblack_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Blue Purple Black::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktriorangebluegreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktriorangebluegreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Orange Blue Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktriredbluegreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktriredbluegreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Red Blue Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktriredyellowgreen_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktriredyellowgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Red Yellow Green::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktriroyalblossom_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktriroyalblossom_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Royal Blossom::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktristormswhisper_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktristormswhisper_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Storms Whisper::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilktrisunsethorizon_1000_175_p": {
-      "replaced_by": "professionallab_pla_silktrisunsethorizon_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk Tri {color_name}::PLA Silk Tri Sunset Horizon::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkwhite_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkwhite_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk White::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilkyellow_1000_175_p": {
-      "replaced_by": "professionallab_pla_silkyellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Silk {color_name}::PLA Silk Yellow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plasilver_1000_175_p": {
-      "replaced_by": "professionallab_pla_silver_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Silver::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plaskin_1000_175_p": {
-      "replaced_by": "professionallab_pla_skin_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Skin::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_platransparent_1000_175_p": {
-      "replaced_by": "professionallab_pla_transparent_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Transparent::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plawaterblue_1000_175_p": {
-      "replaced_by": "professionallab_pla_waterblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Water Blue::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plawhite_1000_175_p": {
-      "replaced_by": "professionallab_pla_white_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plawoodblackwalnut_1000_175_p": {
-      "replaced_by": "professionallab_pla_woodblackwalnut_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Wood {color_name}::PLA Wood Black Walnut::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plawoodmaple_1000_175_p": {
-      "replaced_by": "professionallab_pla_woodmaple_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Wood {color_name}::PLA Wood Maple::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_plawoodwood_1000_175_p": {
-      "replaced_by": "professionallab_pla_wood_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA Wood {color_name}::PLA Wood Wood::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_playellow_1000_175_p": {
-      "replaced_by": "professionallab_pla_yellow_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpublack_1000_175_p": {
-      "replaced_by": "professionallab_tpu_black_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpublue_1000_175_p": {
-      "replaced_by": "professionallab_tpu_blue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpugray_1000_175_p": {
-      "replaced_by": "professionallab_tpu_gray_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Gray::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpugreen_1000_175_p": {
-      "replaced_by": "professionallab_tpu_green_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpuorange_1000_175_p": {
-      "replaced_by": "professionallab_tpu_orange_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpured_1000_175_p": {
-      "replaced_by": "professionallab_tpu_red_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tputransparent_1000_175_p": {
-      "replaced_by": "professionallab_tpu_transparent_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "professionallab.json::Professional LAB::TPU {color_name}::TPU Transparent::TPU::1000::1.75::plastic::False"
     },
     "professionallab_tpu_tpuwhite_1000_175_p": {
-      "replaced_by": "professionallab_tpu_white_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -314295,14 +314295,14 @@
       "retired_key": "overture.json::Overture::Silk {color_name}::Silk Silk Purple::PLA::1000.0::1.75::cardboard::False"
     },
     "professionallab_pla_marblemarble_1000_175_p": {
-      "replaced_by": "professionallab_pla_marble_1000_175_p",
+      "replaced_by": null,
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-doubled-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "professionallab.json::Professional LAB::Marble {color_name}::Marble Marble::PLA::1000::1.75::plastic::False"
     },
     "professionallab_pla_woodwood_1000_175_p": {
-      "replaced_by": "professionallab_pla_wood_1000_175_p",
+      "replaced_by": null,
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-doubled-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
@@ -316064,6 +316064,1063 @@
       "ref": "docs/audits/2026-12-02-small-brands.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "snapmaker.json::Snapmaker::Support {color_name}::Support Breakaway Support White::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_abs_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::ABS::1000::1.75::plastic::False"
+    },
+    "professionallab_abs_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::ABS::1000::1.75::plastic::False"
+    },
+    "professionallab_abs_brown_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Brown::ABS::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_glassfiberblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::glass fiber black::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_gray_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Gray::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_green_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Green::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_red_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Red::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_silver_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Silver::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_asa_white_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::White::ASA::1000::1.75::plastic::False"
+    },
+    "professionallab_pa12-cf15_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::PA12-CF15::1000::1.75::plastic::False"
+    },
+    "professionallab_petg-cf_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::PETG-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_petg-cf_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::PETG-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_petg-cf_green_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Green::PETG-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_petg-cf_grey_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Grey::PETG-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_brown_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Brown::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_green_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Green::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_grey_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Grey::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_mattebeige_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Beige::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_matteblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Black::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_matteblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Blue::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_mattebrown_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Brown::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_mattedarkgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Dark Green::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_mattegreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Green::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_mattered_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Red::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_matteyellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Yellow::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_pink_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Pink::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_red_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Red::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_transparent_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Transparent::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_transparentblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Transparent {color_name}::Transparent Blue::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_transparentclear_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Transparent {color_name}::Transparent Clear::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_transparentgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Transparent {color_name}::Transparent Green::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_transparentred_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Transparent {color_name}::Transparent Red::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_transparentyellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Transparent {color_name}::Transparent yellow::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_white_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::White::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_petg_yellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Yellow::PETG::1000::1.75::plastic::False"
+    },
+    "professionallab_pla-cf_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::PLA-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_pla-cf_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::PLA-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_pla-cf_gray_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Gray::PLA-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_pla-cf_green_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Green::PLA-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_pla-cf_red_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Red::PLA-CF::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_applegreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Apple Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_brown_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Brown::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_chocolate_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Chocolate::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_claret_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Claret::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_cyan_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Cyan::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_galaxyblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Galaxy {color_name}::Galaxy Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_galaxyblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Galaxy {color_name}::Galaxy Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_glowblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Glow {color_name}::Glow Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_glowgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Glow {color_name}::Glow Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_glowyellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Glow {color_name}::Glow Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_gradient_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Gradient::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_grassgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Grass Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_green_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_grey_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Grey::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsgray_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Gray::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsorange_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Orange::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsred_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Red::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hstransparent_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Transparent::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hswhite_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS White::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_hsyellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::HS {color_name}::HS Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_lightbrown_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Light brown::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_lightpastelblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Light Pastel Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_magenta_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Magenta::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_marble_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Marble::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_marblebrickred_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Marble {color_name}::Marble Brick Red::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_marbleconcrete_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Marble {color_name}::Marble Concrete::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_matteblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_matteblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_mattegray_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Gray::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_mattered_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte Red::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_mattewhite_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Matte {color_name}::Matte White::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metablack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metablue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metagray_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta Gray::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metagreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metared_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta Red::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metawhite_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta White::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_metayellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Meta {color_name}::Meta Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_navyblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Navy Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_newpink_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::New Pink::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_olivegreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Olive Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_orange_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Orange::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelorange_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Orange::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelpink_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Pink::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelpurple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Purple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelraspberry_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Raspberry::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_pastelyellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Pastel {color_name}::Pastel Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_plum_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Plum::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_purple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Purple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_raspberry_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Raspberry::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_red_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Red::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_sandgold_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Sand Gold::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkbrass_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Brass::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkcopper_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Copper::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualblackblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Black Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualblackgold_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Black Gold::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualblackgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Black Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualblackpurple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Black Purple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualoceansembrace_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Oceans Embrace::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualpinkgold_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Pink Gold::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualredblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Red Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualredgold_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Red Gold::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkdualtwilightserenity_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Dual {color_name}::Silk Dual Twilight Serenity::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkglamour_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Glamour::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkgold_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Gold::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkpurple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Purple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkrainbow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Rainbow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silksilver_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Silver::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktransparent_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Transparent::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktriarmy_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Army::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktriblackgoldpurple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Black Gold Purple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktribluegreenpurple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Blue Green Purple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktribluepurpleblack_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Blue Purple Black::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktriorangebluegreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Orange Blue Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktriredbluegreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Red Blue Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktriredyellowgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Red Yellow Green::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktriroyalblossom_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Royal Blossom::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktristormswhisper_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Storms Whisper::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silktrisunsethorizon_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk Tri {color_name}::Silk Tri Sunset Horizon::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkwhite_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk White::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silkyellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Silk {color_name}::Silk Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_silver_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Silver::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_skin_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Skin::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_transparent_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Transparent::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_waterblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Water Blue::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_white_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::White::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_wood_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Wood::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_woodblackwalnut_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Wood {color_name}::Wood Black Walnut::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_woodmaple_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::Wood {color_name}::Wood Maple::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_pla_yellow_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Yellow::PLA::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_black_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Black::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_blue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Blue::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_gray_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Gray::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_green_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Green::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_orange_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Orange::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_red_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Red::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_transparent_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::Transparent::TPU::1000::1.75::plastic::False"
+    },
+    "professionallab_tpu_white_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-professional-lab.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
+      "retired_key": "professionallab.json::Professional LAB::{color_name}::White::TPU::1000::1.75::plastic::False"
     }
   }
 }
