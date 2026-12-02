@@ -15,11 +15,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 265,
-      "bed_temp_range": [
-        90,
-        100
-      ],
       "colors": [
         {
           "name": "Alpha Particle Orange",
@@ -131,7 +126,9 @@
         }
       ],
       "finish": "matte",
-      "country_of_origin": "US"
+      "country_of_origin": "US",
+      "extruder_temp": 255,
+      "bed_temp": 100
     },
     {
       "name": "Gloss {color_name}",
@@ -146,11 +143,6 @@
       ],
       "diameters": [
         1.75
-      ],
-      "extruder_temp": 265,
-      "bed_temp_range": [
-        90,
-        100
       ],
       "colors": [
         {
@@ -251,7 +243,9 @@
         }
       ],
       "finish": "glossy",
-      "country_of_origin": "US"
+      "country_of_origin": "US",
+      "extruder_temp": 255,
+      "bed_temp": 100
     },
     {
       "name": "HTPLA+ {color_name}",
@@ -266,14 +260,6 @@
       ],
       "diameters": [
         1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        245
-      ],
-      "bed_temp_range": [
-        50,
-        75
       ],
       "colors": [
         {
@@ -389,7 +375,10 @@
           "hex": "ACCB35"
         }
       ],
-      "country_of_origin": "US"
+      "country_of_origin": "US",
+      "extruder_temp": 235,
+      "bed_temp": 60,
+      "finish": "glossy"
     },
     {
       "name": "{color_name} (Engineering)",
@@ -404,11 +393,6 @@
       ],
       "diameters": [
         1.75
-      ],
-      "extruder_temp": 290,
-      "bed_temp_range": [
-        100,
-        110
       ],
       "colors": [
         {
@@ -488,7 +472,10 @@
           "hex": "DBDA45"
         }
       ],
-      "country_of_origin": "US"
+      "country_of_origin": "US",
+      "extruder_temp": 290,
+      "bed_temp": 110,
+      "finish": "glossy"
     },
     {
       "name": "EasyASA {color_name}",
@@ -603,14 +590,6 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp_range": [
-        275,
-        285
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
       "colors": [
         {
           "name": "Carbon Rod Black",
@@ -709,7 +688,13 @@
           "hex": "1F8544"
         }
       ],
-      "country_of_origin": "US"
+      "country_of_origin": "US",
+      "extruder_temp_range": [
+        275,
+        285
+      ],
+      "bed_temp": 80,
+      "finish": "glossy"
     },
     {
       "name": "{color_name}",
@@ -724,11 +709,6 @@
       ],
       "diameters": [
         1.75
-      ],
-      "extruder_temp": 220,
-      "bed_temp_range": [
-        50,
-        60
       ],
       "colors": [
         {
@@ -800,7 +780,10 @@
           "hex": "e2d610"
         }
       ],
-      "country_of_origin": "US"
+      "country_of_origin": "US",
+      "extruder_temp": 220,
+      "bed_temp": 50,
+      "finish": "glossy"
     }
   ]
 }

@@ -143124,182 +143124,182 @@
       "retired_key": "fusion.json::Fusion::PLA {color_name}::PLA Yellow-Gold::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_abscoldfusionblue_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_coldfusionblue_1000_175_p",
+      "replaced_by": "fusion_abs_glosscoldfusionblue_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS {color_name}::ABS Cold Fusion Blue::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absinterstellaremerald_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_interstellaremerald_1000_175_p",
+      "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS {color_name}::ABS Interstellar Emerald::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmattecarbonrodblack_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_mattecarbonrodblack_1000_175_p",
+      "replaced_by": "fusion_abs_mattecarbonrodblack_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Carbon Rod Black::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmattecosmicrayblue_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_mattecosmicrayblue_1000_175_p",
+      "replaced_by": "fusion_abs_mattecosmicrayblue_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Cosmic Ray Blue::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmatteelectrolyticdeuterium_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_matteelectrolyticdeuterium_1000_175_p",
+      "replaced_by": "fusion_abs_matteelectrolyticdeuterium_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Electrolytic Deuterium::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmatteinterstellaremerald_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_matteinterstellaremerald_1000_175_p",
+      "replaced_by": "fusion_abs_matteinterstellaremerald_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Interstellar Emerald::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmatteionizedcobaltblack_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_matteionizedcobaltblack_1000_175_p",
+      "replaced_by": "fusion_abs_matteionizedcobaltblack_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Ionized Cobalt Black::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmattenanotubegrey_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_mattenanotubegrey_1000_175_p",
+      "replaced_by": "fusion_abs_mattenanotubegrey_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Nano Tube Grey::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmattereddwarf_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_mattereddwarf_1000_175_p",
+      "replaced_by": "fusion_abs_mattereddwarf_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Red Dwarf::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmatteseismicred_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_matteseismicred_1000_175_p",
+      "replaced_by": "fusion_abs_matteseismicred_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Seismic Red::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmattethoriumthilver_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_mattethoriumthilver_1000_175_p",
+      "replaced_by": "fusion_abs_mattethoriumthilver_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Thorium Thilver::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_abs_absmattetritiumgreen_1000_175_p": {
-      "replaced_by": "fusionfilaments_abs_mattetritiumgreen_1000_175_p",
+      "replaced_by": "fusion_abs_mattetritiumgreen_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::ABS Matte {color_name}::ABS Matte Tritium Green::ABS::1000::1.75::plastic::False"
     },
     "fusionfilaments_pctg_pctggeomagneticmauve_1000_175_p": {
-      "replaced_by": "fusionfilaments_pctg_geomagneticmauve_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PCTG {color_name}::PCTG Geomagnetic Mauve::PCTG::1000::1.75::plastic::False"
     },
     "fusionfilaments_pctg_pctgheavywaterblue_1000_175_p": {
-      "replaced_by": "fusionfilaments_pctg_heavywaterblue_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PCTG {color_name}::PCTG Heavy Water Blue::PCTG::1000::1.75::plastic::False"
     },
     "fusionfilaments_pctg_pctgnatural_1000_175_p": {
-      "replaced_by": "fusionfilaments_pctg_natural_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PCTG {color_name}::PCTG Natural::PCTG::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plablack(freedom)_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_black(freedom)_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Black (Freedom)::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plabreakfastblue_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_breakfastblue_1000_175_p",
+      "replaced_by": "fusion_pla_breakfastblue_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Breakfast Blue::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plabubblegum_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_bubblegum_1000_175_p",
+      "replaced_by": "fusion_pla_bubblegum_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Bubblegum::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plachocolate_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_chocolate_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Chocolate::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_pladesertsand_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_desertsand_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Desert Sand::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plagreen_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_green_1000_175_p",
+      "replaced_by": "fusion_pla_green_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plamoondust_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_moondust_1000_175_p",
+      "replaced_by": "fusion_pla_moondust_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Moondust::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plaodgreen_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_odgreen_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA OD Green::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plapurple(freedom)_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_purple(freedom)_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Purple (Freedom)::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plared_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_red_1000_175_p",
+      "replaced_by": "fusion_pla_red_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "fusionfilaments.json::Fusion Filaments::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False"
     },
     "fusionfilaments_pla_plawhite(freedom)_1000_175_p": {
-      "replaced_by": "fusionfilaments_pla_white(freedom)_1000_175_p",
+      "replaced_by": null,
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -315735,6 +315735,293 @@
       "ref": "docs/audits/2026-12-01-3dhojor.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "3dhojor.json::3DHoJor::{color_name}::White::TPU-95A::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_20carbonrodblack_1000_175_p": {
+      "replaced_by": "fusion_abs_glosscarbonrodblack_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Carbon Rod Black::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_20interstellaremerald_1000_175_p": {
+      "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Interstellar Emerald::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_20ionizedcobaltblack_1000_175_p": {
+      "replaced_by": "fusion_abs_glossionizedcobaltblack_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Ionized Cobalt Black::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_20plutonicpurple_1000_175_p": {
+      "replaced_by": "fusion_abs_glossplutonicpurple_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Plutonic Purple::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_20seismicred_1000_175_p": {
+      "replaced_by": "fusion_abs_glossseismicred_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Seismic Red::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_coldfusionblue_1000_175_p": {
+      "replaced_by": "fusion_abs_glosscoldfusionblue_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Cold Fusion Blue::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_highglossalphaparticleorange_1000_175_p": {
+      "replaced_by": "fusion_abs_glossalphaparticleorange_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::High Gloss {color_name}::High Gloss Alpha Particle Orange::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_interstellaremerald_1000_175_p": {
+      "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Interstellar Emerald::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_mattecarbonrodblack_1000_175_p": {
+      "replaced_by": "fusion_abs_mattecarbonrodblack_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_mattecosmicrayblue_1000_175_p": {
+      "replaced_by": "fusion_abs_mattecosmicrayblue_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_matteelectrolyticdeuterium_1000_175_p": {
+      "replaced_by": "fusion_abs_matteelectrolyticdeuterium_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_matteinterstellaremerald_1000_175_p": {
+      "replaced_by": "fusion_abs_matteinterstellaremerald_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_matteionizedcobaltblack_1000_175_p": {
+      "replaced_by": "fusion_abs_matteionizedcobaltblack_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_mattenanotubegrey_1000_175_p": {
+      "replaced_by": "fusion_abs_mattenanotubegrey_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_mattereddwarf_1000_175_p": {
+      "replaced_by": "fusion_abs_mattereddwarf_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_matteseismicred_1000_175_p": {
+      "replaced_by": "fusion_abs_matteseismicred_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_mattethoriumthilver_1000_175_p": {
+      "replaced_by": "fusion_abs_mattethoriumthilver_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_abs_mattetritiumgreen_1000_175_p": {
+      "replaced_by": "fusion_abs_mattetritiumgreen_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_ht+pla_htplutonicpurple_1000_175_p": {
+      "replaced_by": "fusion_pla_htpla+plutonicpurple_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Plutonic Purple::HT+PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_ht+pla_htradioactiveorange_1000_175_p": {
+      "replaced_by": "fusion_pla_htpla+radioactiveorange_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::HT+PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pet_htcarbonrodblack_1000_175_p": {
+      "replaced_by": "fusion_pet_htpet+carbonrodblack_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Carbon Rod Black::PET::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pet_htnatural_1000_175_p": {
+      "replaced_by": "fusion_pet_htpet+natural_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Natural::PET::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_breakfastblue_1000_175_p": {
+      "replaced_by": "fusion_pla_breakfastblue_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_bubblegum_1000_175_p": {
+      "replaced_by": "fusion_pla_bubblegum_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Bubblegum::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_green_1000_175_p": {
+      "replaced_by": "fusion_pla_green_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Green::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_htradioactiveorange_1000_175_p": {
+      "replaced_by": "fusion_pla_htpla+radioactiveorange_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_moondust_1000_175_p": {
+      "replaced_by": "fusion_pla_moondust_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Moondust::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_red_1000_175_p": {
+      "replaced_by": "fusion_pla_red_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Red::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_sparkletritiumgreen_1000_175_p": {
+      "replaced_by": "fusion_pla_htpla+tritiumgreen_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Sparkle {color_name}::Sparkle Tritium Green::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_translucentplutonicpurple_1000_175_p": {
+      "replaced_by": "fusion_pla_htpla+plutonicpurple_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Translucent {color_name}::Translucent Plutonic Purple::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pctg_geomagneticmauve_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Geomagnetic Mauve::PCTG::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pctg_heavywaterblue_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Heavy Water Blue::PCTG::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pctg_natural_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Natural::PCTG::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pet_htradiatedfog_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_black(freedom)_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_chocolate_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_desertsand_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_odgreen_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_purple(freedom)_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False"
+    },
+    "fusionfilaments_pla_white(freedom)_1000_175_p": {
+      "replaced_by": null,
+      "reason": "removed",
+      "ref": "docs/audits/2026-12-02-fusion.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False"
     }
   }
 }
