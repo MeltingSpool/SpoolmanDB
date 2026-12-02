@@ -498,21 +498,21 @@
           "hex": "0E2B31"
         },
         {
-          "name": "Lite Black",
+          "name": "Black",
           "codes": [
             "HJ-PLA Lite-175B1KG-US"
           ],
           "hex": "111112"
         },
         {
-          "name": "Lite Cold White",
+          "name": "Cold White",
           "codes": [
             "HJ-PLA Lite-175CW1KG-US"
           ],
           "hex": "F5F5F8"
         },
         {
-          "name": "Lite Grey",
+          "name": "Grey",
           "codes": [
             "HJ-PLA Lite-175H1KG-US"
           ],
