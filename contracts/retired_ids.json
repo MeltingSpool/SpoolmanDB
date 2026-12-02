@@ -317254,6 +317254,41 @@
       "ref": "docs/audits/2026-12-02-small-names.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::cardboard::False"
+    },
+    "dyair_pla_pla++black_1000_175_p": {
+      "replaced_by": "dyair_pla_++black_1000_175_p",
+      "reason": "rename",
+      "ref": "docs/audits/2026-12-02-dyair-name-cleanup.md",
+      "source": "1b8b88d9522b74f410871e84679d4de0781e553f",
+      "retired_key": "dyair.json::DYAIR::PLA++ {color_name}::PLA++ Black::PLA::1000::1.75::plastic::False"
+    },
+    "dyair_pla_pla++blue_1000_175_p": {
+      "replaced_by": "dyair_pla_++blue_1000_175_p",
+      "reason": "rename",
+      "ref": "docs/audits/2026-12-02-dyair-name-cleanup.md",
+      "source": "1b8b88d9522b74f410871e84679d4de0781e553f",
+      "retired_key": "dyair.json::DYAIR::PLA++ {color_name}::PLA++ Blue::PLA::1000::1.75::plastic::False"
+    },
+    "dyair_pla_pla++grey_1000_175_p": {
+      "replaced_by": "dyair_pla_++grey_1000_175_p",
+      "reason": "rename",
+      "ref": "docs/audits/2026-12-02-dyair-name-cleanup.md",
+      "source": "1b8b88d9522b74f410871e84679d4de0781e553f",
+      "retired_key": "dyair.json::DYAIR::PLA++ {color_name}::PLA++ Grey::PLA::1000::1.75::plastic::False"
+    },
+    "dyair_pla_pla++red_1000_175_p": {
+      "replaced_by": "dyair_pla_++red_1000_175_p",
+      "reason": "rename",
+      "ref": "docs/audits/2026-12-02-dyair-name-cleanup.md",
+      "source": "1b8b88d9522b74f410871e84679d4de0781e553f",
+      "retired_key": "dyair.json::DYAIR::PLA++ {color_name}::PLA++ Red::PLA::1000::1.75::plastic::False"
+    },
+    "dyair_pla_pla++white_1000_175_p": {
+      "replaced_by": "dyair_pla_++white_1000_175_p",
+      "reason": "rename",
+      "ref": "docs/audits/2026-12-02-dyair-name-cleanup.md",
+      "source": "1b8b88d9522b74f410871e84679d4de0781e553f",
+      "retired_key": "dyair.json::DYAIR::PLA++ {color_name}::PLA++ White::PLA::1000::1.75::plastic::False"
     }
   }
 }
