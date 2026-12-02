@@ -206082,7 +206082,7 @@
       "retired_key": "prusament.json::Prusament::PETG {color_name}::PETG Orange for PPE::PETG::2000::1.75::plastic::False"
     },
     "prusament_petg_petgprusagalaxyblack(nfc)_1000_175_c": {
-      "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_c",
+      "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206096,7 +206096,7 @@
       "retired_key": "prusament.json::Prusament::PETG {color_name}::PETG Prusa Galaxy Black (NFC)::PETG::2000::1.75::plastic::False"
     },
     "prusament_petg_petgprusagalaxyblack_1000_175_c": {
-      "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_c",
+      "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_p",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206124,7 +206124,7 @@
       "retired_key": "prusament.json::Prusament::PETG {color_name}::PETG Prusa Green::PETG::2000::1.75::plastic::False"
     },
     "prusament_petg_petgprusaorange(nfc)_1000_175_c": {
-      "replaced_by": "prusament_petg_prusaorange(nfc)_1000_175_c",
+      "replaced_by": "prusament_petg_prusaorange(nfc)_1000_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -206236,98 +206236,98 @@
       "retired_key": "prusament.json::Prusament::PETG V0 {color_name}::PETG V0 Natural::PETG::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplalimegreen_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilklimegreen_1000_175_c",
+      "replaced_by": "prusament_pla_blendlimegreen_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Lime Green::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplalimegreen_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilklimegreen_970_175_p",
+      "replaced_by": "prusament_pla_blendlimegreen_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Lime Green::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_blendsilkplams.pink_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilkms.pink_1000_175_c",
+      "replaced_by": "prusament_pla_blendms.pink_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Ms. Pink::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplams.pink_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilkms.pink_970_175_p",
+      "replaced_by": "prusament_pla_blendms.pink_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Ms. Pink::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_blendsilkplamysilverness_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilkmysilverness_1000_175_c",
+      "replaced_by": "prusament_pla_blendmysilverness_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA My Silverness::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplamysilverness_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilkmysilverness_970_175_p",
+      "replaced_by": "prusament_pla_blendmysilverness_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA My Silverness::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_blendsilkplaohmygold_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilkohmygold_1000_175_c",
+      "replaced_by": "prusament_pla_blendohmygold_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Oh My Gold::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplaohmygold_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilkohmygold_970_175_p",
+      "replaced_by": "prusament_pla_blendohmygold_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Oh My Gold::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_blendsilkplapearlwhite_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilkpearlwhite_1000_175_c",
+      "replaced_by": "prusament_pla_blendpearlwhite_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Pearl White::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplapearlwhite_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilkpearlwhite_970_175_p",
+      "replaced_by": "prusament_pla_blendpearlwhite_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Pearl White::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_blendsilkplaroyalblue_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilkroyalblue_1000_175_c",
+      "replaced_by": "prusament_pla_blendroyalblue_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Royal Blue::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplaroyalblue_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilkroyalblue_970_175_p",
+      "replaced_by": "prusament_pla_blendroyalblue_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Royal Blue::PLA::970::1.75::plastic::False"
     },
     "prusament_pla_blendsilkplavivalabronze_1000_175_c": {
-      "replaced_by": "prusament_pla_blendsilkvivalabronze_1000_175_c",
+      "replaced_by": "prusament_pla_blendvivalabronze_1000_175_c",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "prusament.json::Prusament::Blend Silk PLA {color_name}::Blend Silk PLA Viva La Bronze::PLA::1000::1.75::cardboard::False"
     },
     "prusament_pla_blendsilkplavivalabronze_970_175_p": {
-      "replaced_by": "prusament_pla_blendsilkvivalabronze_970_175_p",
+      "replaced_by": "prusament_pla_blendvivalabronze_970_175_p",
       "reason": "rename",
       "ref": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -317121,6 +317121,118 @@
       "ref": "docs/audits/2026-12-02-professional-lab.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/48",
       "retired_key": "professionallab.json::Professional LAB::{color_name}::White::TPU::1000::1.75::plastic::False"
+    },
+    "prusament_petg_prusagalaxyblack(nfc)_1000_175_c": {
+      "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Galaxy Black (NFC)::PETG::1000::1.75::cardboard::False"
+    },
+    "prusament_petg_prusaorange(nfc)_1000_175_c": {
+      "replaced_by": "prusament_petg_prusaorange(nfc)_1000_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::{color_name}::Prusa Orange (NFC)::PETG::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilklimegreen_1000_175_c": {
+      "replaced_by": "prusament_pla_blendlimegreen_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilklimegreen_970_175_p": {
+      "replaced_by": "prusament_pla_blendlimegreen_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_blendsilkms.pink_1000_175_c": {
+      "replaced_by": "prusament_pla_blendms.pink_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilkms.pink_970_175_p": {
+      "replaced_by": "prusament_pla_blendms.pink_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_blendsilkmysilverness_1000_175_c": {
+      "replaced_by": "prusament_pla_blendmysilverness_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilkmysilverness_970_175_p": {
+      "replaced_by": "prusament_pla_blendmysilverness_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_blendsilkohmygold_1000_175_c": {
+      "replaced_by": "prusament_pla_blendohmygold_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilkohmygold_970_175_p": {
+      "replaced_by": "prusament_pla_blendohmygold_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_blendsilkpearlwhite_1000_175_c": {
+      "replaced_by": "prusament_pla_blendpearlwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilkpearlwhite_970_175_p": {
+      "replaced_by": "prusament_pla_blendpearlwhite_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_blendsilkroyalblue_1000_175_c": {
+      "replaced_by": "prusament_pla_blendroyalblue_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilkroyalblue_970_175_p": {
+      "replaced_by": "prusament_pla_blendroyalblue_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::970::1.75::plastic::False"
+    },
+    "prusament_pla_blendsilkvivalabronze_1000_175_c": {
+      "replaced_by": "prusament_pla_blendvivalabronze_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::1000::1.75::cardboard::False"
+    },
+    "prusament_pla_blendsilkvivalabronze_970_175_p": {
+      "replaced_by": "prusament_pla_blendvivalabronze_970_175_p",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-prusament-nfc.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::970::1.75::plastic::False"
     }
   }
 }

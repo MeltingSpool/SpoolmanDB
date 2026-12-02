@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "kind": "reviewed-cleanup",
+  "approved": true,
+  "notes": {
+    "blend": "Prusa sells this line as Prusament PLA Blend",
+    "nfc": "NFC spools are the redesigned plastic spool; the cardboard 1 kg NFC record has no source"
+  },
+  "mappings": {
+    "prusament_petg_prusagalaxyblack(nfc)_1000_175_c": {
+      "key": "prusament.json::Prusament::{color_name}::Prusa Galaxy Black (NFC)::PETG::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_p",
+      "new_key": "prusament.json::Prusament::{color_name} (NFC)::Prusa Galaxy Black (NFC)::PETG::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "spool_type"
+      ],
+      "note": "nfc"
+    },
+    "prusament_petg_prusaorange(nfc)_1000_175_c": {
+      "key": "prusament.json::Prusament::{color_name}::Prusa Orange (NFC)::PETG::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_petg_prusaorange(nfc)_1000_175_p",
+      "new_key": "prusament.json::Prusament::{color_name} (NFC)::Prusa Orange (NFC)::PETG::1000::1.75::plastic::False",
+      "changes": [
+        "color",
+        "spool_type"
+      ],
+      "note": "nfc"
+    },
+    "prusament_pla_blendsilklimegreen_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendlimegreen_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Lime Green::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilklimegreen_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendlimegreen_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Lime Green::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkms.pink_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendms.pink_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Ms. Pink::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkms.pink_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendms.pink_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Ms. Pink::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkmysilverness_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendmysilverness_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend My Silverness::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkmysilverness_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendmysilverness_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend My Silverness::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkohmygold_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendohmygold_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Oh My Gold::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkohmygold_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendohmygold_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Oh My Gold::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkpearlwhite_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendpearlwhite_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Pearl White::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkpearlwhite_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendpearlwhite_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Pearl White::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkroyalblue_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendroyalblue_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Royal Blue::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkroyalblue_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendroyalblue_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Royal Blue::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkvivalabronze_1000_175_c": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::1000::1.75::cardboard::False",
+      "replaced_by": "prusament_pla_blendvivalabronze_1000_175_c",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Viva La Bronze::PLA::1000::1.75::cardboard::False",
+      "changes": [],
+      "note": "blend"
+    },
+    "prusament_pla_blendsilkvivalabronze_970_175_p": {
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::970::1.75::plastic::False",
+      "replaced_by": "prusament_pla_blendvivalabronze_970_175_p",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Viva La Bronze::PLA::970::1.75::plastic::False",
+      "changes": [],
+      "note": "blend"
+    }
+  },
+  "removals": {},
+  "additions": [
+    "prusament_pa11-cf_black(nfc)_800_175_p",
+    "prusament_pc_blendjetblack(nfc)_2000_175_p",
+    "prusament_pc_blendjetblack(nfc)_900_175_p",
+    "prusament_pc_blendlightgrey(nfc)_900_175_p",
+    "prusament_pc_blendnatural(nfc)_900_175_p",
+    "prusament_pc_blendprusaorange(nfc)_900_175_p",
+    "prusament_pc_blendprusaprogreen(nfc)_900_175_p",
+    "prusament_pc_blendurbangrey(nfc)_900_175_p",
+    "prusament_pc_spacegradeblack(nfc)_850_175_p",
+    "prusament_pei_1010natural(nfc)_500_175_p",
+    "prusament_petg-cf_black(nfc)_1000_175_p",
+    "prusament_petg_anthracitegrey(nfc)_1000_175_p",
+    "prusament_petg_anthracitegrey(nfc)_2000_175_p",
+    "prusament_petg_carmineredtransparent(nfc)_1000_175_p",
+    "prusament_petg_chalkyblue(nfc)_1000_175_p",
+    "prusament_petg_clear(nfc)_1000_175_p",
+    "prusament_petg_clear(nfc)_2000_175_p",
+    "prusament_petg_jetblack(nfc)_1000_175_p",
+    "prusament_petg_jetblack(nfc)_2000_175_p",
+    "prusament_petg_junglegreen(nfc)_1000_175_p",
+    "prusament_petg_lipstickred(nfc)_1000_175_p",
+    "prusament_petg_magnetitegrey(nfc)_1000_175_p",
+    "prusament_petg_mangoyellow(nfc)_1000_175_p",
+    "prusament_petg_matteblack(nfc)_1000_175_p",
+    "prusament_petg_neongreentransparent(nfc)_1000_175_p",
+    "prusament_petg_oceanblue(nfc)_1000_175_p",
+    "prusament_petg_pistachiogreen(nfc)_1000_175_p",
+    "prusament_petg_prusaorangetransparent(nfc)_1000_175_p",
+    "prusament_petg_prusaprogreen(nfc)_1000_175_p",
+    "prusament_petg_recycled(nfc)_2000_175_p",
+    "prusament_petg_recycledblack(nfc)_2000_175_p",
+    "prusament_petg_shimmeringviolet(nfc)_1000_175_p",
+    "prusament_petg_signalwhite(nfc)_1000_175_p",
+    "prusament_petg_signalwhite(nfc)_2000_175_p",
+    "prusament_petg_skyblue(nfc)_1000_175_p",
+    "prusament_petg_terracottalight(nfc)_1000_175_p",
+    "prusament_petg_tungsten75%(nfc)_1000_175_p",
+    "prusament_petg_ultramarinebluetransparent(nfc)_1000_175_p",
+    "prusament_petg_urbangrey(nfc)_1000_175_p",
+    "prusament_petg_urbangrey(nfc)_2000_175_p",
+    "prusament_petg_v0jetblack(nfc)_1000_175_p",
+    "prusament_petg_v0natural(nfc)_1000_175_p",
+    "prusament_petg_yellowgold(nfc)_1000_175_p",
+    "prusament_pla_anthracitegrey(nfc)_1000_175_p",
+    "prusament_pla_armygreen(nfc)_1000_175_p",
+    "prusament_pla_armygreen(nfc)_2000_175_p",
+    "prusament_pla_azureblue(nfc)_1000_175_p",
+    "prusament_pla_azureblue(nfc)_2000_175_p",
+    "prusament_pla_blendlimegreen(nfc)_1000_175_p",
+    "prusament_pla_blendms.pink(nfc)_1000_175_p",
+    "prusament_pla_blendmysilverness(nfc)_1000_175_p",
+    "prusament_pla_blendohmygold(nfc)_1000_175_p",
+    "prusament_pla_blendpearlwhite(nfc)_1000_175_p",
+    "prusament_pla_blendroyalblue(nfc)_1000_175_p",
+    "prusament_pla_blendvivalabronze(nfc)_1000_175_p",
+    "prusament_pla_bloodred(nfc)_1000_175_p",
+    "prusament_pla_chalkyblue(nfc)_1000_175_p",
+    "prusament_pla_galaxygreen(nfc)_1000_175_p",
+    "prusament_pla_galaxypurple(nfc)_1000_175_p",
+    "prusament_pla_galaxypurple(nfc)_2000_175_p",
+    "prusament_pla_galaxyred(nfc)_1000_175_p",
+    "prusament_pla_galaxysilver(nfc)_1000_175_p",
+    "prusament_pla_gentleman'sgrey(nfc)_1000_175_p",
+    "prusament_pla_gravitygrey(nfc)_1000_175_p",
+    "prusament_pla_gravitygrey(nfc)_2000_175_p",
+    "prusament_pla_jetblack(nfc)_1000_175_p",
+    "prusament_pla_jetblack(nfc)_2000_175_p",
+    "prusament_pla_lipstickred(nfc)_1000_175_p",
+    "prusament_pla_lipstickred(nfc)_2000_175_p",
+    "prusament_pla_marblegrey(nfc)_1000_175_p",
+    "prusament_pla_mysticpremiumbrown(nfc)_1000_175_p",
+    "prusament_pla_mysticpremiumgreen(nfc)_1000_175_p",
+    "prusament_pla_natural(nfc)_1000_175_p",
+    "prusament_pla_noctuabeige(nfc)_1000_175_p",
+    "prusament_pla_noctuabrown(nfc)_1000_175_p",
+    "prusament_pla_opalgreen(nfc)_1000_175_p",
+    "prusament_pla_pearlmouse(nfc)_1000_175_p",
+    "prusament_pla_pineappleyellow(nfc)_1000_175_p",
+    "prusament_pla_pistachiogreen(nfc)_1000_175_p",
+    "prusament_pla_pristinewhite(nfc)_1000_175_p",
+    "prusament_pla_pristinewhite(nfc)_2000_175_p",
+    "prusament_pla_prusagalaxyblack(nfc)_1000_175_p",
+    "prusament_pla_prusagalaxyblack(nfc)_2000_175_p",
+    "prusament_pla_prusaorange(nfc)_1000_175_p",
+    "prusament_pla_prusaorange(nfc)_2000_175_p",
+    "prusament_pla_prusaprogreen(nfc)_1000_175_p",
+    "prusament_pla_recycled(nfc)_2000_175_p",
+    "prusament_pla_rplaalgaepigment(nfc)_1000_175_p",
+    "prusament_pla_rplacornpigment(nfc)_1000_175_p",
+    "prusament_pla_rplarisottopigment(nfc)_1000_175_p",
+    "prusament_pla_rplawinepigment(nfc)_1000_175_p",
+    "prusament_pla_simplygreen(nfc)_1000_175_p",
+    "prusament_pla_vanillawhite(nfc)_1000_175_p",
+    "prusament_pla_woodfillchocolatebrown(nfc)_1000_175_p",
+    "prusament_pla_woodfilllindenlight(nfc)_1000_175_p",
+    "prusament_pla_woodfillpastelbrown(nfc)_1000_175_p",
+    "prusament_pp-cf_black(nfc)_650_175_p",
+    "prusament_pp-gf_natural(nfc)_850_175_p",
+    "prusament_pvb_brightgreentransparent(nfc)_500_175_p",
+    "prusament_pvb_darkbluetransparent(nfc)_500_175_p",
+    "prusament_pvb_lightyellowtransparent(nfc)_500_175_p",
+    "prusament_pvb_naturaltransparent(nfc)_500_175_p",
+    "prusament_pvb_prusaorangetransparent(nfc)_500_175_p",
+    "prusament_pvb_smokyblacktransparent(nfc)_500_175_p",
+    "prusament_tpu-95a_jetblack(nfc)_500_175_p"
+  ],
+  "rekeys": {},
+  "changes": {
+    "prusament_asa_galaxyblack(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_jetblack(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_lipstickred(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_natural(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_olivegreen(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_prusaorange(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_prusaprogreen(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_sapphireblue(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_asa_signalwhite(nfc)_800_175_p": [
+      "spool_weight"
+    ],
+    "prusament_petg_magnetitegrey_1000_175_c": [
+      "bed_temp",
+      "bed_temp_range",
+      "extruder_temp",
+      "extruder_temp_range",
+      "tds_url"
+    ],
+    "prusament_petg_prusagalaxyblack(nfc)_1000_175_p": [
+      "country_of_origin",
+      "spool_weight"
+    ],
+    "prusament_petg_prusaorange(nfc)_1000_175_p": [
+      "country_of_origin",
+      "spool_weight"
+    ],
+    "prusament_pp-cf_black_650_175_p": [
+      "bed_temp_range",
+      "density",
+      "tds_url"
+    ],
+    "prusament_pp-gf_natural_850_175_p": [
+      "bed_temp_range",
+      "density",
+      "extruder_temp_range",
+      "tds_url"
+    ]
+  }
+}
