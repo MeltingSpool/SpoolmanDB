@@ -61,12 +61,12 @@
         1.75
       ],
       "extruder_temp_range": [
-        235,
+        240,
         260
       ],
       "bed_temp_range": [
-        90,
-        110
+        70,
+        100
       ],
       "country_of_origin": "ES",
       "colors": [
@@ -90,6 +90,44 @@
           "codes": [
             "asa-winkle-filament-0250-kg-175-mm-natural"
           ]
+        }
+      ],
+      "tds_url": "https://winkle.shop/en/product/asa-winkle-filament-175-mm-1-kg-natural/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        100
+      ],
+      "country_of_origin": "ES",
+      "tds_url": "https://winkle.shop/en/product/asa-winkle-filament-175-mm-1-kg-natural/",
+      "weights": [
+        {
+          "weight": 1000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Ash Gray",
+          "hex": "b2beb5"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "1a1a1a"
+        },
+        {
+          "name": "Natural",
+          "hex": "e8dcc8"
         }
       ]
     },

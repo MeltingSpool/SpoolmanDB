@@ -41946,21 +41946,21 @@
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplaliteblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla_liteliteblack_1000_175_c",
+      "replaced_by": "3dhojor_pla_liteblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Lite Black::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplalitecoldwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litelitecoldwhite_1000_175_c",
+      "replaced_by": "3dhojor_pla_litecoldwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
       "retired_key": "3dhojor.json::3DHoJor::PLA Lite {color_name}::PLA Lite PLA Lite Cold White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_plaliteplalitegrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litelitegrey_1000_175_c",
+      "replaced_by": "3dhojor_pla_litegrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-catalog-cleanup.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/pull/18",
@@ -315261,21 +315261,21 @@
       "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Green::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_liteliteblack_1000_175_p": {
-      "replaced_by": "3dhojor_pla_liteliteblack_1000_175_c",
+      "replaced_by": "3dhojor_pla_liteblack_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-3dhojor.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Black::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_litelitecoldwhite_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litelitecoldwhite_1000_175_c",
+      "replaced_by": "3dhojor_pla_litecoldwhite_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-3dhojor.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Cold White::PLA::1000::1.75::plastic::False"
     },
     "3dhojor_pla_litelitegrey_1000_175_p": {
-      "replaced_by": "3dhojor_pla_litelitegrey_1000_175_c",
+      "replaced_by": "3dhojor_pla_litegrey_1000_175_c",
       "reason": "cleanup",
       "ref": "docs/audits/2026-12-01-3dhojor.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
@@ -317233,6 +317233,27 @@
       "ref": "docs/audits/2026-12-02-prusament-nfc.json",
       "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
       "retired_key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::970::1.75::plastic::False"
+    },
+    "3dhojor_pla_liteliteblack_1000_175_c": {
+      "replaced_by": "3dhojor_pla_liteblack_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Black::PLA::1000::1.75::cardboard::False"
+    },
+    "3dhojor_pla_litelitecoldwhite_1000_175_c": {
+      "replaced_by": "3dhojor_pla_litecoldwhite_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Cold White::PLA::1000::1.75::cardboard::False"
+    },
+    "3dhojor_pla_litelitegrey_1000_175_c": {
+      "replaced_by": "3dhojor_pla_litegrey_1000_175_c",
+      "reason": "cleanup",
+      "ref": "docs/audits/2026-12-02-small-names.json",
+      "source": "https://github.com/MeltingSpool/SpoolmanDB/issues/9",
+      "retired_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::cardboard::False"
     }
   }
 }
