@@ -55,7 +55,7 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Color entries | 35,120 |
 | Compiled filament variants | 51,554 |
 | Source filaments with country of origin | 8,314 |
-| Source filaments with TDS/product links | 5,273 |
+| Source filaments with TDS/product links | 5,274 |
 | Source filaments with SDS links | 1,755 |
 | Manufacturer product code/ID entries | 12,766 |
 | EAN/GTIN entries | 2,702 |

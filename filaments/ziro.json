@@ -121,7 +121,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 162
         }
       ],
       "diameters": [
@@ -141,7 +142,8 @@
           "name": "Rainbow Blaze",
           "hex": "41A479"
         }
-      ]
+      ],
+      "tds_url": "https://ziro3d.com/products/ziro-fast-gradient-matte-pla-filament-1-75mm-rainbow-blaze"
     }
   ]
 }
