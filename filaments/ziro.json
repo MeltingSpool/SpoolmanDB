@@ -61,6 +61,89 @@
         }
       ],
       "country_of_origin": "CN"
+    },
+    {
+      "name": "Fluorescence {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Fluo Blue",
+          "hex": "2190E8"
+        },
+        {
+          "name": "Fluo Green",
+          "hex": "00E600"
+        },
+        {
+          "name": "Fluo Orange",
+          "hex": "FF6302"
+        },
+        {
+          "name": "Fluo Pink",
+          "hex": "FF85AF"
+        },
+        {
+          "name": "Fluo Purple",
+          "hex": "C404CB"
+        },
+        {
+          "name": "Fluo Red",
+          "hex": "F62C2A"
+        },
+        {
+          "name": "Fluo Yellow",
+          "hex": "F8FF02"
+        }
+      ]
+    },
+    {
+      "name": "Fast Gradient Matte {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 162
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "finish": "matte",
+      "colors": [
+        {
+          "name": "Rainbow Blaze",
+          "hex": "41A479"
+        }
+      ],
+      "tds_url": "https://ziro3d.com/products/ziro-fast-gradient-matte-pla-filament-1-75mm-rainbow-blaze"
     }
   ]
 }
