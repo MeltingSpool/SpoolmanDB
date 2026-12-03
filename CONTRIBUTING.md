@@ -213,6 +213,12 @@ If any of the scripts change, run the unittests with:
 python -m pytest
 ```
 
+If the website changes, run:
+
+```sh
+python tests/browser_explorer.py
+```
+
 ### Running the explorer locally
 
 ```sh

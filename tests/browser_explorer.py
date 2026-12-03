@@ -69,10 +69,10 @@ def main():
                 page.keyboard.press('ArrowRight')
                 page.wait_for_function("document.querySelector('.schema-container-wrapper').scrollLeft > 0")
             page.locator('.nav-link[href="#contribute"]').click()
-            command = page.locator('#contribute pre').first
-            command.wait_for(state='visible')
-            command.focus()
-            assert command.evaluate('(element) => document.activeElement === element')
+            repository_link = page.locator('#contribute .repo-cta a.button')
+            repository_link.wait_for(state='visible')
+            repository_link.focus()
+            assert repository_link.evaluate('(element) => document.activeElement === element')
         assert not errors, errors
         page.set_viewport_size({'width': 1440, 'height': 1000})
         page.locator('.header-copy').click()
