@@ -71,7 +71,7 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 51,524
+- **Published records**: 51,339
 
 | Source | Count |
 | --- | ---: |
