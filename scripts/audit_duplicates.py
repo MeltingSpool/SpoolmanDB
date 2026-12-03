@@ -138,6 +138,46 @@ def markdown_report(report):
     return "\n".join(lines) + "\n"
 
 
+def console_output(report):
+    if "summary" in report:
+        summary = report["summary"]
+        groups = report["groups"]
+        not_dup_count = sum(g["status"] == "NOT_DUPLICATE" for g in groups)
+        unresolved_count = sum(g["status"] == "UNRESOLVED" for g in groups)
+        lines = []
+        lines.append("Checking duplicates...")
+        lines.append(f"{summary['candidates']} candidates found")
+        if not_dup_count:
+            lines.append("")
+            lines.append(f"{not_dup_count} candidates marked as not-duplicates")
+            for g in groups:
+                if g["status"] == "NOT_DUPLICATE":
+                    ids_str = " → ".join(g["ids"])
+                else:
+                    ids_str = ", ".join(g["ids"])
+                lines.append(f"=> {ids_str}")
+            lines.append("")
+        if unresolved_count > 0:
+            lines.append(f"ERROR: {unresolved_count} candidates unresolved")
+        else:
+            lines.append(f"✓ No unresolved duplicates")
+        return "\n".join(lines)
+    brand = report["brand"]
+    upstream = report["upstream_sha"] or "not provided; upstream preference unresolved"
+    snapshot = report["digest"]
+    groups = report["groups"]
+    lines = []
+    lines.append(f"Duplicate audit: {brand}")
+    lines.append(f"Upstream: {upstream}")
+    lines.append(f"Snapshot: {snapshot}")
+    lines.append("")
+    lines.append("Unconfirmed candidates — no retirement authorization.")
+    for g in groups:
+        ids_str = ", ".join(g["ids"])
+        lines.append(f"- {g['group_id']}: {g['status']} — {ids_str}")
+    return "\n".join(lines)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     scope = parser.add_mutually_exclusive_group(required=True)
@@ -164,7 +204,7 @@ def main():
                     raise ValueError(f"report already exists: {path}")
                 path.write_text(content, encoding="utf-8")
         else:
-            print(json.dumps(report, indent=2, ensure_ascii=False))
+            print(console_output(report))
         if args.all and report["summary"]["unresolved"]:
             parser.exit(1)
     except (ValueError, OSError, KeyError) as exc:
