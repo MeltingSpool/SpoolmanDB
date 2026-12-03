@@ -6,7 +6,7 @@
 
 An independent, community-maintained catalog of 3D-printing filament, compatible with [Spoolman](https://github.com/Donkie/Spoolman).
 
-[**Open the Explorer →**](https://meltingspool.github.io/SpoolmanDB/#explorer) · [Contribute data](CONTRIBUTING.md) · [Compatibility](docs/UPSTREAM_COMPATIBILITY.md) · [Data policy](POLICY.md)
+[**Open the Explorer →**](https://meltingspool.github.io/SpoolmanDB/#explorer) · [Contribute data](CONTRIBUTING.md) · [Compatibility](docs/UPSTREAM_COMPATIBILITY.md)
 
 ## Using the Database
 
@@ -134,7 +134,3 @@ Published resources: [filaments.json](https://meltingspool.github.io/SpoolmanDB/
 Thank you to [Donkie](https://github.com/Donkie) for creating and maintaining Spoolman and SpoolmanDB, and to everyone who contributes data and reviews. We appreciate the collaboration on [Inslogic #297](https://github.com/Donkie/SpoolmanDB/pull/297), [country-of-origin support #283](https://github.com/Donkie/SpoolmanDB/pull/283), and the discussion of [material classification #309](https://github.com/Donkie/SpoolmanDB/issues/309).
 
 This project supports that work through focused, evidence-backed contributions. It is independently maintained and does not claim official status or endorsement.
-
-## License and policies
-
-[MIT license](LICENSE), preserved from upstream. [Terms](TERMS.md) and [data/privacy policy](POLICY.md) explain hosted resources and contribution expectations.
