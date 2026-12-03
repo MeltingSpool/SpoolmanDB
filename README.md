@@ -69,9 +69,10 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 
 ## Current snapshot
 
-* **Published records**: 51,339
-
+<!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
+- **Published records**: 51,524
+
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 489 |
@@ -100,6 +101,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type` omitted | 340 |
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 274 |
 <!-- readme-snapshot:end -->
+<!-- prettier-ignore-end -->
 
 Counts are generated from repository source data.
 
