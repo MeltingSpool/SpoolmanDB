@@ -108,16 +108,15 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
 def audit_all(root):
     from scripts.duplicate_guard import duplicate_review_state
     rows = catalog_records(root)
-    current, confirmed, pending = duplicate_review_state(root, rows)
+    current, confirmed = duplicate_review_state(root, rows)
     groups = []
     for gid, members in sorted(current.items()):
-        status = "NOT_DUPLICATE" if gid in confirmed else "OWNER_PENDING" if gid in pending else "UNRESOLVED"
+        status = "NOT_DUPLICATE" if gid in confirmed else "UNRESOLVED"
         groups.append({"group_id": gid, "status": status,
                        "ids": sorted(row["record"]["id"] for row in members),
                        "sources": sorted({row["filename"] for row in members})})
     summary = {"sources": len(list((Path(root) / "filaments").glob("*.json"))), "records": len(rows),
-               "candidates": len(groups), "not_duplicates": sum(g["status"] == "NOT_DUPLICATE" for g in groups),
-               "owner_pending": sum(g["status"] == "OWNER_PENDING" for g in groups),
+               "candidates": len(groups),                "not_duplicates": sum(g["status"] == "NOT_DUPLICATE" for g in groups),
                "unresolved": sum(g["status"] == "UNRESOLVED" for g in groups)}
     return {"version": 1, "scope": "ENTIRE catalog", "digest": catalog_digest(root), "summary": summary, "groups": groups}
 

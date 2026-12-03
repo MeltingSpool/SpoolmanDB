@@ -7,9 +7,9 @@ The owner decided all 180 rows of the former decision sheet:
 - 179 rows were merged. Each brand has its own `2026-10-04-<brand>-owner-closure.json` audit.
 - OV083, Overture TPU Gray/Grey, was recorded as not a duplicate in `contracts/not_duplicates.json`.
 
-`contracts/owner_pending_duplicates.json` and `backlog-decisions.csv` are now empty, so the duplicate guard enforces with no temporary exemptions.
+The duplicate guard enforces with only the `contracts/not_duplicates.json` reviewed exemptions.
 
-A whole-catalog audit (`audit_duplicates.py --all`) scanned 490 sources and 51,412 records. It reported 1 candidate, which is the recorded not-duplicate, and 0 owner-pending or unresolved groups.
+A whole-catalog audit (`audit_duplicates.py --all`) scanned 490 sources and 51,412 records. It reported 1 candidate, which is the recorded not-duplicate, and 0 unresolved groups.
 
 Separate future work, outside this campaign:
 

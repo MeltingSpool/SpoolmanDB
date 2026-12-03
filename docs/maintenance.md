@@ -162,11 +162,9 @@ Current official TDS/product pages are valid evidence for the exact product line
 
 The auditor is read-only on catalog sources. Matching normalized names are candidates, not merge evidence. Ordered normalization retains `+`, versions, qualifiers and repeated tokens; `gray`/`grey` equivalence is comparison-only. `contracts/not_duplicates.json` exempts only exact, human-reviewed ID memberships with evidence, never whole brands or patterns.
 
-The duplicate guard enforces **every current candidate**, existing or new. The temporary `contracts/owner_pending_duplicates.json` exempts only exact memberships also present in [the single owner decision sheet](audits/backlog-decisions.csv). Missing, stale, overlapping or mismatched pending entries fail closed. New members require review. This list authorizes no merge; remove its entries as the owner resolves the corresponding groups. Full closure requires an empty pending list.
+The duplicate guard enforces **every current candidate**, existing or new. Only exact memberships in `contracts/not_duplicates.json` may be exempt. New members require review and do not inherit an exemption.
 
-The owner sheet requires all 11 columns: `group_id, brand, side_a_name, side_a_id, side_a_hex, side_b_name, side_b_id, side_b_hex, evidence_url, reason, recommendation`. Duplicate/unexpected headers, missing/surplus cells and empty required review values are rejected. Evidence URL cells may be empty when no binding evidence is available; the reason must retain that uncertainty.
-
-`python scripts/audit_duplicates.py --all` enumerates every source file and reports confirmed non-duplicates, owner-pending groups and unresolved candidates separately. It exits nonzero for unresolved candidates outside those exact lists; zero unresolved does **not** mean that pending groups have been decided.
+`python scripts/audit_duplicates.py --all` enumerates every source file and reports confirmed non-duplicates and unresolved candidates separately. It exits nonzero for unresolved candidates outside the exact not-duplicate list.
 
 After separate authorization for a brand, create an audit outside `filaments/` and `contracts/` using an already fetched read-only upstream commit:
 
@@ -185,7 +183,7 @@ Reviewed manufacturer spelling corrections are exact hops. A later ordinary rena
 
 Metadata decisions are explicit objects `{id: SURVIVOR, values: {...}, source: SHA_OR_URL, lot: LOT_OR_REVISION, same_variant: true, approved: true}`. The reviewer establishes newest-lot recency and matching SKU/package; tooling does not infer it from arbitrary lot strings. Only supported ID-neutral fields are accepted. The plan retains the audit's older values/conflicts and supplied evidence. Apply splits exact source cells, preserves untouched compiled metadata/identities, rejects stale reviews, and restores original files after an ordinary write failure. It cannot promise a multi-file transaction across power loss; do not run it concurrently with catalog edits.
 
-CI checks the full current catalog and rejects every unresolved duplicate candidate, existing or new, including surviving subsets after a retirement. Only exact reviewed memberships in `not_duplicates.json` or the owner-pending contract permit exemptions; the owner-pending list is empty after campaign closure. Candidate detection uses the documented normalized-name and physical-identity matching rules and requests review, not automatic consolidation.
+CI checks the full current catalog and rejects every unresolved duplicate candidate, existing or new, including surviving subsets after a retirement. Only exact reviewed memberships in `not_duplicates.json` permit exemptions. Candidate detection uses the documented normalized-name and physical-identity matching rules and requests review, not automatic consolidation.
 
 Baseline and retirement checks use a trusted event base: `github.event.before` for pushes and the base SHA for PRs. Only an all-zero push base permits explicit HEAD-only checks; an unavailable nonzero base fails closed. The duplicate guard still checks the full catalog, rather than grandfathering existing candidates as warnings.
 
