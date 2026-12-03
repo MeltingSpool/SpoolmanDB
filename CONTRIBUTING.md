@@ -179,7 +179,7 @@ python scripts/format_filaments.py
 python scripts/compile_filaments.py
 python scripts/validate.py --strict
 python scripts/audit_duplicates.py --all
-python -m pytest -q
+python -m pytest
 python scripts/check_spoolman_compat.py --mode stable
 ```
 
@@ -206,7 +206,7 @@ Before opening a pull request, confirm valid JSON and schemas, source evidence, 
 python scripts/compile_filaments.py
 python scripts/validate.py --strict
 python scripts/compile_id_baseline.py --strict
-python -m pytest -q
+python -m pytest
 node tests/test_display_name.cjs
 node tests/test_explorer_security.cjs
 python scripts/check_spoolman_compat.py --mode stable

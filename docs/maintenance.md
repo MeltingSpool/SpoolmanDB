@@ -223,7 +223,7 @@ python scripts/readme_snapshot.py --check
 python scripts/compile_filaments.py
 python scripts/audit_duplicates.py --all
 python scripts/validate.py --strict
-python -m pytest -q
+python -m pytest
 node tests/test_display_name.cjs
 python scripts/check_spoolman_compat.py --mode stable
 python scripts/check_spoolman_compat.py --mode canary

@@ -73,7 +73,7 @@ Then compile, validate, and test:
 python scripts/readme_snapshot.py --write
 python scripts/compile_filaments.py
 python scripts/validate.py
-python -m pytest -q
+python -m pytest
 python scripts/check_spoolman_compat.py --mode stable
 # Optional advisory check against Donkie/Spoolman master (does not block merge):
 python scripts/check_spoolman_compat.py --mode canary

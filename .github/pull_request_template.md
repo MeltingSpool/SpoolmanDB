@@ -29,7 +29,7 @@
 - [ ] **Data compiles successfully:** Ran `python scripts/compile_filaments.py` with no errors.
 - [ ] **README snapshot is current:** Ran `python scripts/readme_snapshot.py --check` and passed.
 - [ ] **Data and schemas validate:** Ran `python scripts/validate.py` and passed.
-- [ ] **Regression tests pass:** Ran `python -m pytest -q` and passed.
+- [ ] **Regression tests pass:** Ran `python -m pytest` and passed.
 - [ ] **Spoolman compatibility passes:** Ran `python scripts/check_spoolman_compat.py --mode stable` and passed.
 
 ---

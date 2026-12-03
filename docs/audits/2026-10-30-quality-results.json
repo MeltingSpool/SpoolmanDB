@@ -21,7 +21,7 @@
       "local_log": ".git/reconciliation/final-2.log"
     },
     {
-      "command": "python -m pytest -q",
+      "command": "python -m pytest",
       "exit_code": 0,
       "local_log": ".git/reconciliation/final-3.log"
     },
