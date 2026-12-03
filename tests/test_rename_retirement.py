@@ -3,7 +3,7 @@ import json
 import pytest
 
 from scripts.compile_id_baseline import make_canonical_identity_key
-from scripts.duplicate_catalog import corrected_rename_identity, rename_identity
+from scripts.lib.duplicate_catalog import corrected_rename_identity, rename_identity
 from scripts.rename_migration import rename_source
 
 
@@ -24,7 +24,7 @@ def entry(target=NEW, reason="rename"):
 
 
 def check(head, *, historical=None, current=None, audits=None):
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     current = current if current is not None else {NEW_KEY: NEW}
     return check_registry(head, {"version": 1, "retired": {}},
                           historical if historical is not None else {OLD_KEY: OLD},
@@ -144,7 +144,7 @@ def test_reviewed_manufacturer_correction_audit_must_match_exact_target():
 
 
 def test_reviewed_manufacturer_correction_rejects_unapproved_product_line():
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     different_key = key("Totally Different {color_name}", "Black", material="PLA",
@@ -158,7 +158,7 @@ def test_reviewed_manufacturer_correction_rejects_unapproved_product_line():
 
 
 def test_reviewed_manufacturer_correction_accepts_spelling_and_material_line():
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("grilon3 {color_name}", "Black", material="PLA", manufacturer="NTH Grilon",
@@ -172,7 +172,7 @@ def test_reviewed_manufacturer_correction_accepts_spelling_and_material_line():
 
 
 def test_reviewed_manufacturer_correction_never_rewrites_color_label():
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key("{color_name}", "Grillon", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("{color_name}", "Grilon", material="PLA", manufacturer="NTH Grilon",
@@ -186,7 +186,7 @@ def test_reviewed_manufacturer_correction_never_rewrites_color_label():
 
 
 def test_reviewed_manufacturer_correction_rejects_unrelated_line_change():
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key("grillon3 Basic | {color_name}", "Black", material="PLA",
                   manufacturer="NTH Grillon", filename="NTHGrillon.json")
     new_key = key("grilon3 HF | {color_name}", "Black", material="PLA",
@@ -206,7 +206,7 @@ def test_reviewed_manufacturer_correction_rejects_unrelated_line_change():
      "file": ["WrongFile.json", "NTHGrilon.json"], "spelling": ["Grillon", "Grilon"]},
 ])
 def test_reviewed_manufacturer_correction_requires_exact_brand_and_file(correction):
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("grilon3 {color_name}", "Black", material="PLA", manufacturer="NTH Grilon",
@@ -217,7 +217,7 @@ def test_reviewed_manufacturer_correction_requires_exact_brand_and_file(correcti
 
 @pytest.mark.parametrize("template", ["grillon3 PLA", "grillon3 {color_name} {color_name}"])
 def test_reviewed_manufacturer_correction_requires_one_color_placeholder(template):
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key(template, "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("grilon3 {color_name}", "Black", material="PLA", manufacturer="NTH Grilon",
@@ -239,7 +239,7 @@ def test_reviewed_manufacturer_correction_requires_one_color_placeholder(templat
     {"color": "White"},
 ])
 def test_reviewed_manufacturer_correction_rejects_physical_identity_changes(change):
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     change = dict(change)
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
@@ -255,7 +255,7 @@ def test_reviewed_manufacturer_correction_rejects_physical_identity_changes(chan
 
 
 def test_reviewed_manufacturer_correction_spelling_is_case_insensitive():
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old_key = key("GRILLON3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("grilon3 {color_name}", "Black", material="PLA", manufacturer="NTH Grilon",
@@ -379,7 +379,7 @@ def test_build_registry_repoints_existing_target():
 
 
 def test_registry_repointed_duplicate_through_correction_passes_check_registry():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("grilon3 {color_name}", "Black", material="PLA", manufacturer="NTH Grilon",
@@ -412,7 +412,7 @@ def test_registry_repointed_duplicate_through_correction_passes_check_registry()
 
 
 def test_registry_repoint_rejects_unrelated_correction_binding():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA", manufacturer="NTH Grillon",
                   filename="NTHGrillon.json")
     new_key = key("grilon3 {color_name}", "Black", material="PLA", manufacturer="NTH Grilon",
@@ -450,7 +450,7 @@ def test_registry_repoint_rejects_unrelated_correction_binding():
 
 @pytest.mark.parametrize("order", ["correction-then-rename", "rename-then-correction"])
 def test_registry_repoint_alias_survives_sequential_correction_and_rename(order):
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
 
     if order == "correction-then-rename":
         correction_old = key("grillon3 PLA | {color_name}", "Black", material="PLA",
@@ -533,7 +533,7 @@ def test_registry_repoint_alias_survives_sequential_correction_and_rename(order)
 
 
 def test_registry_repoint_duplicate_validates_against_next_base_after_correction():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
 
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA",
                   manufacturer="NTH Grillon", filename="NTHGrillon.json")
@@ -573,7 +573,7 @@ def test_registry_repoint_duplicate_validates_against_next_base_after_correction
 
 
 def test_registry_rejects_rewriting_preserved_correction_audit():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     b_key = key("grillon3 PLA | {color_name}", "Black", material="PLA",
                 manufacturer="NTH Grillon", filename="NTHGrillon.json")
     c_key = key("grilon3 PLA | {color_name}", "Black", material="PLA",
@@ -639,7 +639,7 @@ def test_rename_scope_rejects_rewriting_preserved_correction_audit():
 
 
 def test_duplicate_registry_uses_reviewed_target_identity_decomposition():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     old_key = key("{color_name}", "Metallic Brick", material="PLA")
     target_key = key("Metallic {color_name}", "Brick", material="PLA")
     old_id, target_id = "old-duplicate", "target"
@@ -667,7 +667,7 @@ def test_duplicate_registry_uses_reviewed_target_identity_decomposition():
      "spelling": ["Grillon", "Grilon"], "unexpected": True},
 ])
 def test_reviewed_bindings_reject_malformed_correction_fields(tmp_path, correction):
-    from scripts.retired_ids import reviewed_bindings
+    from scripts.lib.retired_ids import reviewed_bindings
     audit_path = tmp_path / "docs" / "audits" / "review.json"
     audit_path.parent.mkdir(parents=True)
     audit_path.write_text(json.dumps({
@@ -678,13 +678,13 @@ def test_reviewed_bindings_reject_malformed_correction_fields(tmp_path, correcti
 
 
 def test_reviewed_bindings_reject_missing_audit_file(tmp_path):
-    from scripts.retired_ids import reviewed_bindings
+    from scripts.lib.retired_ids import reviewed_bindings
     with pytest.raises(ValueError, match="must exist"):
         reviewed_bindings({"retired": {"old": {"ref": "docs/audits/missing.json"}}}, tmp_path)
 
 
 def test_reviewed_bindings_reject_conflicting_bindings(tmp_path):
-    from scripts.retired_ids import reviewed_bindings
+    from scripts.lib.retired_ids import reviewed_bindings
     audits = tmp_path / "docs" / "audits"
     audits.mkdir(parents=True)
     for filename, line in (("first.json", "Basic"), ("second.json", "HF")):
@@ -701,7 +701,7 @@ def test_reviewed_bindings_reject_conflicting_bindings(tmp_path):
 
 
 def test_duplicate_binding_without_verified_correction_cannot_change_color():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     old_key = key("PLA {color_name}", "Red")
     target_key = key("PLA {color_name}", "Blue")
     old_id, target_id = "old-red", "blue-target"
@@ -723,7 +723,7 @@ def test_duplicate_binding_without_verified_correction_cannot_change_color():
 
 
 def test_new_duplicate_of_corrected_record_uses_current_identity():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     old_key = key("grillon3 PLA | {color_name}", "Black", material="PLA",
                   manufacturer="NTH Grillon", filename="NTHGrillon.json")
     current_key = key("grilon3 PLA | {color_name}", "Black", material="PLA",
@@ -761,7 +761,7 @@ def test_new_duplicate_of_corrected_record_uses_current_identity():
 
 
 def test_aliases_survive_duplicate_then_correction_then_ordinary_rename():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     alias_key = key("NTH Grillon grillon3 PLA | {color_name}", "Black", material="PLA",
                     manufacturer="NTH Grillon", filename="NTHGrillon.json")
     second_alias_key = key("grillon3 PLA PLA | {color_name}", "Black", material="PLA",
@@ -845,7 +845,7 @@ def test_aliases_survive_duplicate_then_correction_then_ordinary_rename():
 
 
 def test_correction_spelling_cannot_authorize_unrelated_line():
-    from scripts.duplicate_catalog import corrected_rename_pair
+    from scripts.lib.duplicate_catalog import corrected_rename_pair
     old = key("Basic {color_name}", "Black", manufacturer="NTH Grillon", filename="a.json")
     new = key("HF {color_name}", "Black", manufacturer="NTH Grilon", filename="b.json")
     with pytest.raises(ValueError, match="spelling"):
@@ -916,7 +916,7 @@ def test_apply_repoints_existing_retirement_and_passes_checks(repo):
                                "retired_key": "acme.json::Acme::Acme PETG - {color_name}::Acme PETG - Grey::PETG::1000::1.75::plastic::False"}
     assert retired["acme_petg_petg-gray_1000_175_p"]["replaced_by"] == "acme_petg_gray_1000_175_p"
     assert retired["acme_petg_petg-black_1000_175_p"]["replaced_by"] == "acme_petg_black_1000_175_p"
-    from scripts.retired_ids import load_contract
+    from scripts.lib.retired_ids import load_contract
     base, errors = baseline_module.load_baseline_payload("HEAD", root)
     assert errors == []
     result = baseline_module.check_baseline_manifest_detailed(
@@ -1165,7 +1165,7 @@ def test_upstream_with_no_matching_group_fails_cleanly(repo, monkeypatch, capsys
 
 # --- Material reclassification (Icezaza2543/SpoolmanDB-Community#86) ---
 
-from scripts.duplicate_catalog import _compact_hardness_tokens, check_reclassification, refines_material  # noqa: E402
+from scripts.lib.duplicate_catalog import _compact_hardness_tokens, check_reclassification, refines_material  # noqa: E402
 
 
 @pytest.mark.parametrize("old, new, expected", [

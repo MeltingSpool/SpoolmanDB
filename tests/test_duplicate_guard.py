@@ -35,7 +35,7 @@ def add_duplicate(root, template="Acme PETG {color_name}"):
 
 
 def guard(root, base=None):
-    return importlib.import_module("scripts.duplicate_guard").check_duplicate_candidates(root, base)
+    return importlib.import_module("scripts.lib.duplicate_guard").check_duplicate_candidates(root, base)
 
 
 def test_new_and_existing_groups_both_fail(git_catalog):
@@ -64,14 +64,14 @@ def test_guard_uses_existing_compiler_source_json_semantics(git_catalog):
     source = root / "filaments/acme.json"
     source.write_text(source.read_text().replace('"density": 1.27', '"density": 1.27, "bed_temp": 70, "bed_temp": 80'))
     assert guard(root, base) == ([], [])
-    catalog = importlib.import_module("scripts.duplicate_catalog")
+    catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     assert catalog.catalog_records(root)[0]["record"]["bed_temp"] == 80
 
 
 def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
     root, base, _ = git_catalog
     add_duplicate(root)
-    catalog = importlib.import_module("scripts.duplicate_catalog")
+    catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     groups = catalog.candidate_groups(catalog.catalog_records(root))
     gid, rows = next(iter(groups.items()))
     path = root / "contracts/not_duplicates.json"

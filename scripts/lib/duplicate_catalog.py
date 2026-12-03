@@ -434,7 +434,7 @@ def catalog_digest(root):
 
 
 def confirmed_nonduplicates(payload):
-    from scripts.retired_ids import valid_source
+    from scripts.lib.retired_ids import valid_source
     if not isinstance(payload, dict) or set(payload) != {"version", "groups"} or type(payload.get("version")) is not int or payload["version"] != 1 or not isinstance(payload.get("groups"), dict):
         raise ValueError("not_duplicates requires version 1 and exact groups")
     confirmed = set()

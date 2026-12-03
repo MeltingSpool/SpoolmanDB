@@ -44,10 +44,10 @@ if str(ROOT) not in sys.path:
 from scripts.compile_id_baseline import (  # noqa: E402
     BASELINE_PATH, check_baseline_manifest_detailed, compile_current_id_manifest,
 )
-from scripts.duplicate_catalog import (  # noqa: E402
+from scripts.lib.duplicate_catalog import (  # noqa: E402
     catalog_records, check_reclassification, identity_from_key, rename_identity,
 )
-from scripts.retired_ids import (  # noqa: E402
+from scripts.lib.retired_ids import (  # noqa: E402
     MIGRATION_REASONS, REVIEWED_REASONS, cleanup_changes, load_cleanup, load_contract, valid_audit_path, valid_source,
 )
 

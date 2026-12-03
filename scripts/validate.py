@@ -189,7 +189,7 @@ def main():
     else:
         success = False
 
-    from scripts.data_semantics import check_source_data_semantics
+    from scripts.lib.data_semantics import check_source_data_semantics
 
     print("\nChecking semantic data integrity...")
     sem_errors, sem_warnings = check_source_data_semantics(filaments_dir, materials_data)
@@ -234,7 +234,7 @@ def main():
     else:
         print("✓ Public Compiled ID baseline check passed.")
 
-    from scripts.duplicate_guard import check_duplicate_candidates
+    from scripts.lib.duplicate_guard import check_duplicate_candidates
 
     print("\nChecking duplicate-candidate review guard...")
     duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, args.base_ref)

@@ -6,7 +6,7 @@ import re
 import subprocess
 from urllib.parse import urlparse
 
-from scripts.duplicate_catalog import (
+from scripts.lib.duplicate_catalog import (
     check_reclassification, corrected_rename_identity, corrected_rename_pair, identity_from_key, rename_identity,
 )
 

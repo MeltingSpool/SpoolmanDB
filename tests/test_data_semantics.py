@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import pytest
 
-from scripts.data_semantics import check_source_data_semantics, validate_gtin_checksum
+from scripts.lib.data_semantics import check_source_data_semantics, validate_gtin_checksum
 
 ROOT = Path(__file__).parent.parent
 
@@ -275,7 +275,7 @@ def test_existing_repository_passes_semantics():
 
 
 def assert_reviewed_gtin_warnings(root, warnings):
-    from scripts.duplicate_catalog import catalog_records
+    from scripts.lib.duplicate_catalog import catalog_records
     import re
     rows = catalog_records(root)
     global_bindings = {"eans": {}}

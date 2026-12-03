@@ -3,8 +3,8 @@
 from pathlib import Path
 import subprocess
 
-from scripts.duplicate_catalog import candidate_groups, catalog_records, confirmed_nonduplicates
-from scripts.retired_ids import load_contract
+from scripts.lib.duplicate_catalog import candidate_groups, catalog_records, confirmed_nonduplicates
+from scripts.lib.retired_ids import load_contract
 
 
 def duplicate_review_state(root, rows=None, base_ref=None):

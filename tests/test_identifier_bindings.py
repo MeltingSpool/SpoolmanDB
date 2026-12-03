@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from scripts.duplicate_catalog import catalog_records
+from scripts.lib.duplicate_catalog import catalog_records
 
 ROOT = Path(__file__).resolve().parents[1]
 

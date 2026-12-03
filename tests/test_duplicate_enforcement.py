@@ -48,7 +48,7 @@ def duplicate_catalog(tmp_path):
 
 
 def check(root, base=None):
-    guard = importlib.import_module("scripts.duplicate_guard")
+    guard = importlib.import_module("scripts.lib.duplicate_guard")
     return guard.check_duplicate_candidates(root, base)
 
 
@@ -66,7 +66,7 @@ def test_head_only_candidate_fails_full_enforcement(duplicate_catalog):
 
 def test_exact_not_duplicate_membership_passes(duplicate_catalog):
     root, base = duplicate_catalog
-    catalog = importlib.import_module("scripts.duplicate_catalog")
+    catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
         catalog.candidate_groups(catalog.catalog_records(root)).items()
     ))
@@ -89,7 +89,7 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
 
 def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog):
     root, base = duplicate_catalog
-    catalog = importlib.import_module("scripts.duplicate_catalog")
+    catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
         catalog.candidate_groups(catalog.catalog_records(root)).items()
     ))
@@ -130,7 +130,7 @@ def test_full_audit_cli_reports_unresolved(duplicate_catalog):
 
 def test_full_audit_cli_reports_not_duplicate(duplicate_catalog):
     root, _ = duplicate_catalog
-    catalog = importlib.import_module("scripts.duplicate_catalog")
+    catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
         catalog.candidate_groups(catalog.catalog_records(root)).items()
     ))

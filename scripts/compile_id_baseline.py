@@ -383,7 +383,7 @@ def check_baseline_manifest_detailed(
     current_id_to_ckey: Dict[str, str] = {pub_id: ckey for ckey, pub_id in current_manifest.items()}
     head_id_to_ckey: Dict[str, str] = {pub_id: ckey for ckey, pub_id in head_manifest.items()}
 
-    from scripts.retired_ids import check_registry, load_contract, reviewed_bindings
+    from scripts.lib.retired_ids import check_registry, load_contract, reviewed_bindings
     approved_retirements = {}
     try:
         repository_root = filaments_dir.parent

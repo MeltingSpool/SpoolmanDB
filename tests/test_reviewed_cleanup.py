@@ -8,8 +8,8 @@ import pytest
 
 from scripts import rename_migration, reviewed_cleanup
 from scripts.compile_id_baseline import check_baseline_manifest_detailed, compile_current_id_manifest
-from scripts.duplicate_catalog import catalog_records
-from scripts.retired_ids import cleanup_changes, load_cleanup, load_contract
+from scripts.lib.duplicate_catalog import catalog_records
+from scripts.lib.retired_ids import cleanup_changes, load_cleanup, load_contract
 
 AUDIT = "docs/audits/2026-12-01-cleanup.json"
 URL = "https://example.org/review"
@@ -395,7 +395,7 @@ def review(key, target, new_key):
 
 
 def rules(retired, current, previous=None, historical=None, audits=None):
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     historical = historical or {}
     return check_registry({"version": 1, "retired": retired}, {"version": 1, "retired": previous or {}},
                           historical, current, current, audits=audits)[0]
@@ -491,7 +491,7 @@ def test_proof_continues_through_a_hop_that_needs_one_itself():
 
 def test_cleanup_keeps_an_older_reviewed_binding(repo):
     """A reviewed decomposition of the same ID still proves the retirements that rely on it."""
-    from scripts.retired_ids import reviewed_bindings
+    from scripts.lib.retired_ids import reviewed_bindings
     assert run(repo, DECISIONS, "--apply") == 0
     pid, older = P.format("pla+white"), {"key": "x", "line": "PLA+", "color": "White"}
     ref = "docs/audits/older.json"

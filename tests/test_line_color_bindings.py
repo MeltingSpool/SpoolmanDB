@@ -1,7 +1,7 @@
 """Moved qualifiers must remain anchored to the other exact template."""
 import pytest
 
-from scripts import duplicate_catalog as catalog
+from scripts.lib import duplicate_catalog as catalog
 
 
 def key(template, color, material="PLA", spool="plastic", weight=1000):
@@ -51,7 +51,7 @@ def test_real_silk_gold_requires_counterpart_template_anchor():
 
 
 def test_registry_rejects_fabricated_template_anchor():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     a, b = key("Silk PLA {color_name}", "Gold"), key("PLA {color_name}", "Silk Gold")
     bindings = catalog.line_color_bindings(a, "Gold", b, "Silk Gold")
     fake = key("Acme Silk PLA {color_name}", "Gold")
@@ -69,14 +69,14 @@ def test_numeric_weight_representation_is_not_a_different_package():
 
 @pytest.mark.parametrize("anchor", [[], {}, None, 42, ""])
 def test_malformed_registry_anchor_returns_validation_error(anchor):
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     empty = {"version": 1, "retired": {}}
     errors, _, _ = check_registry(empty, empty, {}, {}, {}, {"bad": {"parts": [], "anchor_key": anchor}})
     assert errors
 
 
 def test_malformed_anchor_on_actual_retirement_does_not_crash():
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     a, b = key("Silk PLA {color_name}", "Gold"), key("PLA {color_name}", "Silk Gold")
     bindings = catalog.line_color_bindings(a, "Gold", b, "Silk Gold")
     bindings[1]["anchor_key"] = []

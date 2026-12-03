@@ -30,7 +30,7 @@ def entry(target=KEEP, retired_key=OLD_KEY):
 
 
 def check(head=None, base=None, historical=None, current=None, enrolled=None, audits=None):
-    from scripts.retired_ids import check_registry
+    from scripts.lib.retired_ids import check_registry
     return check_registry(
         head or registry({OLD: entry()}), base or registry(),
         historical if historical is not None else {OLD_KEY: OLD, KEEP_KEY: KEEP},
@@ -176,7 +176,7 @@ def test_no_base_enrollment_rejects_new_target_and_fabricated_retirement(tmp_pat
 
 
 def test_missing_local_audit_reference_fails_closed(tmp_path):
-    from scripts.retired_ids import reviewed_bindings
+    from scripts.lib.retired_ids import reviewed_bindings
     payload = registry({OLD: {**entry(), "ref": "docs/missing-audit.json"}})
     with pytest.raises(ValueError, match="exist"):
         reviewed_bindings(payload, tmp_path)

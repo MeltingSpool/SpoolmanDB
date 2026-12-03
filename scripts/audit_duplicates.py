@@ -11,9 +11,9 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.duplicate_catalog import (candidate_groups, catalog_digest, catalog_records,
+from scripts.lib.duplicate_catalog import (candidate_groups, catalog_digest, catalog_records,
                                        confirmed_nonduplicates, git_output, normalize_name)
-from scripts.retired_ids import load_contract
+from scripts.lib.retired_ids import load_contract
 
 
 def brand_filename(brand):
@@ -59,14 +59,14 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
             upstream = (rec["manufacturer"], row["template"]) in upstream_families
             exception = upstream_exceptions.get(row["template"])
             if exception:
-                from scripts.retired_ids import valid_source
+                from scripts.lib.retired_ids import valid_source
                 if not valid_source(exception.get("source")) or not exception.get("reason"):
                     raise ValueError("upstream-name exception requires manufacturer evidence and reason")
             has_prefix = row["template"].casefold().startswith(rec["manufacturer"].casefold() + " ")
             official = official_names.get(row["template"])
             official_match = False
             if official:
-                from scripts.retired_ids import valid_source
+                from scripts.lib.retired_ids import valid_source
                 if not isinstance(official, dict) or not valid_source(official.get("source")) or not isinstance(official.get("name"), str):
                     raise ValueError("official name comparison requires manufacturer source")
                 official_match = official_line_tokens(row["line"], rec["manufacturer"], rec["material"]) == official_line_tokens(official["name"], rec["manufacturer"], rec["material"])
@@ -106,7 +106,7 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
 
 
 def audit_all(root):
-    from scripts.duplicate_guard import duplicate_review_state
+    from scripts.lib.duplicate_guard import duplicate_review_state
     rows = catalog_records(root)
     current, confirmed = duplicate_review_state(root, rows)
     groups = []

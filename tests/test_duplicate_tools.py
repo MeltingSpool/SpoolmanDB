@@ -11,7 +11,8 @@ from scripts.compile_id_baseline import compile_current_id_manifest, write_basel
 
 
 def module(name):
-    return importlib.import_module("scripts." + name)
+    package = "scripts.lib" if name == "duplicate_catalog" else "scripts"
+    return importlib.import_module(f"{package}.{name}")
 
 
 @pytest.mark.parametrize("left,right", [

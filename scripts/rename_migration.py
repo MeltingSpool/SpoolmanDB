@@ -4,7 +4,7 @@ In standard mode, a rename changes a filament group's ``name`` template only. Be
 template is part of ``generate_id``, every compiled variant of a renamed group
 gets a new public ID. This tool keeps that auditable: each old ID is retired in
 ``contracts/retired_ids.json`` with ``reason: "rename"`` and points at its new
-ID, then the baseline enrolls the new IDs. ``scripts/retired_ids.py`` verifies
+ID, then the baseline enrolls the new IDs. ``scripts/lib/retired_ids.py`` verifies
 every pair (same file, manufacturer, material, package and color; the product
 line may differ only by text repeating the manufacturer or material).
 
@@ -18,7 +18,7 @@ missing group is an error. Without ``--apply`` nothing is written.
 specific material code (``TPU`` -> ``TPU-85A``, ``CF`` -> ``PA-CF``) and may drop
 the name text the new code carries. Its IDs are retired with ``reason:
 "reclassification"``. The new code must keep every part of the old one and add
-detail (``scripts/duplicate_catalog.py::refines_material``). Reclassifications are
+detail (``scripts/lib/duplicate_catalog.py::refines_material``). Reclassifications are
 never taken from ``--upstream`` automatically: each needs product-specific
 evidence for the added detail, so they are listed one by one; ``--keep`` leaves
 unverified colours on their current material and ID.
@@ -77,10 +77,10 @@ if str(ROOT) not in sys.path:
 from scripts.compile_id_baseline import (  # noqa: E402
     BASELINE_PATH, check_baseline_manifest_detailed, compile_current_id_manifest, load_baseline_payload,
 )
-from scripts.duplicate_catalog import (
+from scripts.lib.duplicate_catalog import (
     catalog_records, reclassification_identity, refines_material, corrected_rename_identity, corrected_rename_pair, manufacturer_spelling, rename_identity,
 )  # noqa: E402
-from scripts.retired_ids import (  # noqa: E402
+from scripts.lib.retired_ids import (  # noqa: E402
     MIGRATION_REASONS, REVIEWED_REASONS, load_contract, prior_hop_matches, reviewed_bindings, valid_source,
 )
 from scripts.reviewed_cleanup import is_cleanup, verify_main as verify_cleanup  # noqa: E402
@@ -314,7 +314,7 @@ def build_registry(registry, pairs, ref, source):
     """New registry with one rename or reclassification entry per pair; existing
     entries pointing at a renamed ID are re-pointed to its replacement (A -> B,
     B -> C gives A -> C). Across a material change, A's rule is still proven against
-    B's retired key (``scripts/retired_ids.py::follows_hop``)."""
+    B's retired key (``scripts/lib/retired_ids.py::follows_hop``)."""
     registry = copy.deepcopy(registry)
     retired = registry["retired"]
     mapping = {old_id: new_id for old_id, new_id, _old_key, _new_key in pairs}
