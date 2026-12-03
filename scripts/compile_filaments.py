@@ -58,7 +58,6 @@ class Color(TypedDict):
     tds_url: NotRequired[str]
     codes: NotRequired[list[str]]
     eans: NotRequired[list[str]]
-    eans_refill: NotRequired[list[str]]
 
 
 class Filament(TypedDict):
@@ -179,7 +178,6 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                 color_glow = color_obj.get("glow", None)
                 color_codes = color_obj.get("codes", None)
                 color_eans = color_obj.get("eans", None)
-                color_eans_refill = color_obj.get("eans_refill", None)
 
                 if color_fill is None:
                     color_fill = fill
@@ -254,7 +252,6 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "glow": color_glow,
                     "codes": color_codes,
                     "eans": color_eans,
-                    "eans_refill": color_eans_refill,
                     "country_of_origin": country_of_origin,
                     "sds_url": sds_url,
                     "tds_url": tds_url,

@@ -126,21 +126,20 @@ def check_source_data_semantics(
 
             for c in fil.get("colors", []) or []:
                 color_name = c.get("name", "<unnamed>")
-                for field in ("eans", "eans_refill"):
-                    for gtin in c.get(field, []) or []:
-                        loc = (fname, mfr, fil_name, color_name, field)
-                        if gtin not in gtin_locations:
-                            gtin_locations[gtin] = []
-                        gtin_locations[gtin].append(loc)
+                for gtin in c.get("eans", []) or []:
+                    loc = (fname, mfr, fil_name, color_name, "eans")
+                    if gtin not in gtin_locations:
+                        gtin_locations[gtin] = []
+                    gtin_locations[gtin].append(loc)
 
-                        if len(gtin) not in (8, 12, 13, 14):
-                            errors.append(
-                                f"Invalid GTIN length ({len(gtin)}) for '{gtin}': manufacturer '{mfr}', filament '{fil_name}', color '{color_name}', field '{field}'"
-                            )
-                        elif not validate_gtin_checksum(gtin):
-                            errors.append(
-                                f"Invalid GTIN Mod-10 checksum for '{gtin}': manufacturer '{mfr}', filament '{fil_name}', color '{color_name}', field '{field}'"
-                            )
+                    if len(gtin) not in (8, 12, 13, 14):
+                        errors.append(
+                            f"Invalid GTIN length ({len(gtin)}) for '{gtin}': manufacturer '{mfr}', filament '{fil_name}', color '{color_name}', field 'eans'"
+                        )
+                    elif not validate_gtin_checksum(gtin):
+                        errors.append(
+                            f"Invalid GTIN Mod-10 checksum for '{gtin}': manufacturer '{mfr}', filament '{fil_name}', color '{color_name}', field 'eans'"
+                        )
 
     for gtin, locs in sorted(gtin_locations.items()):
         if len(locs) > 1:

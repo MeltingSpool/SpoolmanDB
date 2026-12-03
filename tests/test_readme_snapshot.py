@@ -50,8 +50,7 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
                             "name": "Black",
                             "hex": "000000",
                             "codes": ["CODE-1", "PLATFORM-2"],
-                            "eans": ["12345678"],
-                            "eans_refill": ["1234567890123"],
+                            "eans": ["12345678", "1234567890123"],
                         },
                         {
                             "name": "White",

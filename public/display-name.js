@@ -44,7 +44,6 @@
             ...(Array.isArray(item.color_hexes) ? item.color_hexes : []),
             ...(Array.isArray(item.codes) ? item.codes : []),
             ...(Array.isArray(item.eans) ? item.eans : []),
-            ...(Array.isArray(item.eans_refill) ? item.eans_refill : []),
         ]
             .filter(Boolean)
             .join(" ")

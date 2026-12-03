@@ -202,7 +202,7 @@ Packaging belongs inside each source `weights` object:
 
 ## 6. SKU / EAN Binding Rule
 
-`codes`, `eans` and `eans_refill` are arrays on individual source color objects. The compiler carries those arrays to every weight/diameter combination generated for that color; array positions do **not** bind identifiers to different package variants.
+`codes` and `eans` are arrays on individual source color objects. The compiler carries those arrays to every weight/diameter combination generated for that color; array positions do **not** bind identifiers to different package variants.
 
 Only add exact manufacturer or explicitly approved identifiers. Separate definitions when package-specific bindings differ, or retain the gap in the backlog if the current model cannot express it safely. Identifier enrichment must not alter public IDs.
 

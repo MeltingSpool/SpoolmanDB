@@ -188,15 +188,6 @@
           "type": "string"
         }
       },
-      "eans_refill": {
-        "type": [
-          "array",
-          "null"
-        ],
-        "items": {
-          "type": "string"
-        }
-      },
       "country_of_origin": {
         "$comment": "ISO 3166-1 alpha-2 manufacturing country code, or null when unset.",
         "type": [

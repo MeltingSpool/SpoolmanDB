@@ -39,9 +39,8 @@ def test_3d4makers_abs_identifiers_only_match_exact_variant(compiled_catalog, ta
                     if record["manufacturer"] == "3D4Makers" and sku in (record.get("codes") or [])}
     assert code_targets == {target_id}, f"SKU leaked beyond manufacturer variant {variant}"
     gtin_targets = {rid for rid, record in compiled_catalog.items()
-                    if any(gtin in (record.get(field) or []) for field in ("eans", "eans_refill"))}
+                    if gtin in (record.get("eans") or [])}
     assert gtin_targets == {target_id}, f"GTIN leaked beyond manufacturer variant {variant}"
     target = compiled_catalog[target_id]
     assert target["codes"] == [sku]
     assert target["eans"] == [gtin]
-    assert not target["eans_refill"]

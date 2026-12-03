@@ -89,7 +89,6 @@ def collect_snapshot(
             for color in colors:
                 product_codes += len(color.get("codes") or ())
                 ean_gtins += len(color.get("eans") or ())
-                ean_gtins += len(color.get("eans_refill") or ())
 
     unexpected_spool_types = sorted(set(spool_counts) - set(SPOOL_TYPES))
     if unexpected_spool_types:

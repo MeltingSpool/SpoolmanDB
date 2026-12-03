@@ -1229,7 +1229,7 @@
             ["Nozzle / bed", formatTemps(item)], ["Manufacturing origin", item.country_of_origin || "Not recorded"],
             ["Transmission distance", item.transmission_distance == null ? "Not measured" : item.transmission_distance + " mm"],
             ["Color HEX", colorLabel(item)], ["Product codes", (item.codes || []).join(", ") || "Not recorded"],
-            ["EAN / GTIN", (item.eans || []).concat(item.eans_refill || []).join(", ") || "Not recorded"],
+            ["EAN / GTIN", (item.eans || []).join(", ") || "Not recorded"],
             ["Public ID", item.id],
         ]) {
             const term = document.createElement("dt");
@@ -1423,7 +1423,7 @@
     }
 
     function hasProductIds(item) {
-        return [item.codes, item.eans, item.eans_refill].some(function (value) {
+        return [item.codes, item.eans].some(function (value) {
             return Array.isArray(value) && value.length > 0;
         });
     }

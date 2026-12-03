@@ -33,7 +33,7 @@ def test_gtin_checksum_validation():
     assert not validate_gtin_checksum("ABCDEFGH")
 
 
-def test_eans_refill_validation(tmp_path):
+def test_eans_validation(tmp_path):
     filaments_dir = tmp_path / "filaments"
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
@@ -55,7 +55,7 @@ def test_eans_refill_validation(tmp_path):
                     {
                         "name": "Red",
                         "hex": "FF0000",
-                        "eans_refill": ["4006381333930"],  # invalid checksum GTIN-13
+                        "eans": ["4006381333930"],  # invalid checksum GTIN-13
                     }
                 ],
             }
@@ -66,7 +66,7 @@ def test_eans_refill_validation(tmp_path):
     errors, warnings = check_source_data_semantics(filaments_dir, materials_file)
     assert len(errors) == 1
     assert "Invalid GTIN Mod-10 checksum" in errors[0]
-    assert "eans_refill" in errors[0]
+    assert "field 'eans'" in errors[0]
 
 
 def test_material_referential_integrity(tmp_path):
@@ -278,12 +278,11 @@ def assert_reviewed_gtin_warnings(root, warnings):
     from scripts.duplicate_catalog import catalog_records
     import re
     rows = catalog_records(root)
-    global_bindings = {field: {} for field in ("eans", "eans_refill")}
+    global_bindings = {"eans": {}}
     for row in rows:
         record = row["record"]
-        for field, memberships in global_bindings.items():
-            for value in record.get(field) or []:
-                memberships.setdefault(value, []).append(record["id"])
+        for value in record.get("eans") or []:
+            global_bindings["eans"].setdefault(value, []).append(record["id"])
     # A historical audit keeps the IDs of its time, so follow each one to the record it became.
     retired = json.loads((root / "contracts/retired_ids.json").read_text(encoding="utf-8"))["retired"]
 
@@ -303,17 +302,20 @@ def assert_reviewed_gtin_warnings(root, warnings):
         assert brand not in audited_brands
         audited_brands.add(brand)
         assert set(contract) == {"eans", "eans_refill"}
-        reviewed_values = set(contract["eans"]) | set(contract["eans_refill"])
-        for value in reviewed_values:
-            for field in global_bindings:
-                assert sorted(global_bindings[field].get(value, [])) == current(contract[field].get(value, []))
-        approved_values.update(reviewed_values)
+        merged_contract = set(contract["eans"]) | set(contract["eans_refill"])
+        expected_ids = {}
+        for field in ("eans", "eans_refill"):
+            for value, ids in contract[field].items():
+                expected_ids.setdefault(value, []).extend(ids)
+        for value in merged_contract:
+            assert sorted(global_bindings["eans"].get(value, [])) == current(expected_ids.get(value, []))
+        approved_values.update(merged_contract)
     for warning in warnings:
         match = re.match(r"Duplicate GTIN '([0-9]+)'", warning)
         assert match and match.group(1) in approved_values, warning
 
 
-@pytest.mark.parametrize("extra_weight", [False, True, "other_brand", "other_field", "unique_value"])
+@pytest.mark.parametrize("extra_weight", [False, True, "other_brand", "unique_value"])
 def test_reviewed_definition_split_accepts_only_exact_gtin_target_ids(tmp_path, extra_weight):
     (tmp_path / "filaments").mkdir()
     (tmp_path / "docs/audits").mkdir(parents=True)
@@ -325,13 +327,9 @@ def test_reviewed_definition_split_accepts_only_exact_gtin_target_ids(tmp_path, 
     (tmp_path / "filaments/acme.json").write_text(json.dumps({"manufacturer": "Acme", "filaments": [
         {**definition, "weights": [{"weight": weight, "spool_type": "plastic"}]} for weight in weights]}))
     (tmp_path / "materials.json").write_text(json.dumps([{"material": "PLA"}]))
-    if extra_weight in ("other_brand", "other_field"):
-        foreign = definition
-        if extra_weight == "other_field":
-            foreign = {**definition, "colors": [{"name": "Black", "hex": "000000",
-                "eans_refill": ["4006381333931"]}]}
+    if extra_weight == "other_brand":
         (tmp_path / "filaments/other.json").write_text(json.dumps({"manufacturer": "Other", "filaments": [
-            {**foreign, "weights": [{"weight": 1000, "spool_type": "plastic"}]}]}))
+            {**definition, "weights": [{"weight": 1000, "spool_type": "plastic"}]}]}))
     if extra_weight == "unique_value":
         data = json.loads((tmp_path / "filaments/acme.json").read_text())
         data["filaments"].append({**definition, "colors": [{"name": "White", "hex": "FFFFFF",

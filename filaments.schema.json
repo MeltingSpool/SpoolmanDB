@@ -249,17 +249,7 @@
                   "minItems": 1
                 },
                 "eans": {
-                  "$comment": "EAN/GTIN barcodes for the spooled version of this color.",
-                  "type": "array",
-                  "items": {
-                    "type": "string",
-                    "pattern": "^[0-9]{8,14}$"
-                  },
-                  "uniqueItems": true,
-                  "minItems": 1
-                },
-                "eans_refill": {
-                  "$comment": "EAN/GTIN barcodes for the refill version of this color.",
+                  "$comment": "EAN/GTIN barcodes for this color.",
                   "type": "array",
                   "items": {
                     "type": "string",

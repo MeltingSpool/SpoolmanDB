@@ -77,10 +77,10 @@
       ]
     },
     "eans_gtin": {
-      "feature": "EAN / GTIN barcode identifiers (standard & refill)",
+      "feature": "EAN / GTIN barcode identifiers",
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Supported (eans + eans_refill metadata in source files)",
+      "community_status": "Supported (eans metadata in source files)",
       "upstream_references": [
         "Donkie/SpoolmanDB#198",
         "Donkie/SpoolmanDB#263",

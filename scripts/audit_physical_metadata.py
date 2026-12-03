@@ -327,7 +327,7 @@ def audit_identifiers(
 ) -> List[AuditFinding]:
     findings: List[AuditFinding] = []
     sku_locations: Dict[str, List[Tuple[str, str, str, str]]] = defaultdict(list)
-    ean_locations: Dict[str, List[Tuple[str, str, str, str, str]]] = defaultdict(list)
+    ean_locations: Dict[str, List[Tuple[str, str, str, str]]] = defaultdict(list)
 
     for fname, mfr, fil in all_data:
         fam_name = fil.get("name", "<unnamed>")
@@ -342,10 +342,7 @@ def audit_identifiers(
             # EANs / GTINs
             for ean in color.get("eans", []):
                 if ean:
-                    ean_locations[str(ean)].append((fname, mfr, fam_name, color_name, "spooled"))
-            for ean_refill in color.get("eans_refill", []):
-                if ean_refill:
-                    ean_locations[str(ean_refill)].append((fname, mfr, fam_name, color_name, "refill"))
+                    ean_locations[str(ean)].append((fname, mfr, fam_name, color_name))
 
     # Classify SKU duplicates
     for sku, locs in sorted(sku_locations.items()):
