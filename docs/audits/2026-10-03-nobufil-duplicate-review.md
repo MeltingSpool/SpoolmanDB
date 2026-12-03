@@ -17,13 +17,13 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`nobufil_petg_petgblack_1000_175_c`|`nobufil_petg_black_1000_175_c`|`nobufil.json::Nobufil::PETG {color_name}::PETG Black::PETG::1000::1.75::cardboard::False`|
-|`nobufil_petg_petgblue_1000_175_c`|`nobufil_petg_blue_1000_175_c`|`nobufil.json::Nobufil::PETG {color_name}::PETG Blue::PETG::1000::1.75::cardboard::False`|
-|`nobufil_petg_petggreen_1000_175_c`|`nobufil_petg_green_1000_175_c`|`nobufil.json::Nobufil::PETG {color_name}::PETG Green::PETG::1000::1.75::cardboard::False`|
-|`nobufil_petg_petgwhite_1000_175_c`|`nobufil_petg_white_1000_175_c`|`nobufil.json::Nobufil::PETG {color_name}::PETG White::PETG::1000::1.75::cardboard::False`|
-|`nobufil_petg_petgyellow_1000_175_c`|`nobufil_petg_yellow_1000_175_c`|`nobufil.json::Nobufil::PETG {color_name}::PETG Yellow::PETG::1000::1.75::cardboard::False`|
+| Retired ID                           | Survivor                         | Original baseline key                                                                       |
+| ------------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------- |
+| `nobufil_petg_petgblack_1000_175_c`  | `nobufil_petg_black_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG Black::PETG::1000::1.75::cardboard::False`  |
+| `nobufil_petg_petgblue_1000_175_c`   | `nobufil_petg_blue_1000_175_c`   | `nobufil.json::Nobufil::PETG {color_name}::PETG Blue::PETG::1000::1.75::cardboard::False`   |
+| `nobufil_petg_petggreen_1000_175_c`  | `nobufil_petg_green_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG Green::PETG::1000::1.75::cardboard::False`  |
+| `nobufil_petg_petgwhite_1000_175_c`  | `nobufil_petg_white_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG White::PETG::1000::1.75::cardboard::False`  |
+| `nobufil_petg_petgyellow_1000_175_c` | `nobufil_petg_yellow_1000_175_c` | `nobufil.json::Nobufil::PETG {color_name}::PETG Yellow::PETG::1000::1.75::cardboard::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -31,42 +31,37 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `nobufil_petg_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`nobufil_petg_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`nobufil_petg_petgblack_1000_175_c`|`PETG {color_name}`|`Black`|{"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `nobufil_petg_black_1000_175_c`     | `{color_name}`      | `Black`      | {"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True     |
+| `nobufil_petg_petgblack_1000_175_c` | `PETG {color_name}` | `Black`      | {"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "nobufil_petg_black_1000_175_c": 234,
-    "nobufil_petg_petgblack_1000_175_c": null
-  },
-  "extruder_temp": {
-    "nobufil_petg_black_1000_175_c": 235,
-    "nobufil_petg_petgblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "nobufil_petg_black_1000_175_c": null,
-    "nobufil_petg_petgblack_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "nobufil_petg_black_1000_175_c": 75,
-    "nobufil_petg_petgblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "nobufil_petg_black_1000_175_c": null,
-    "nobufil_petg_petgblack_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "nobufil_petg_black_1000_175_c": 234,
+        "nobufil_petg_petgblack_1000_175_c": null
+    },
+    "extruder_temp": {
+        "nobufil_petg_black_1000_175_c": 235,
+        "nobufil_petg_petgblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "nobufil_petg_black_1000_175_c": null,
+        "nobufil_petg_petgblack_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "nobufil_petg_black_1000_175_c": 75,
+        "nobufil_petg_petgblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "nobufil_petg_black_1000_175_c": null,
+        "nobufil_petg_petgblack_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -74,46 +69,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `nobufil_petg_blue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`nobufil_petg_blue_1000_175_c`|`{color_name}`|`Blue`|{"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`nobufil_petg_petgblue_1000_175_c`|`PETG {color_name}`|`Blue`|{"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `nobufil_petg_blue_1000_175_c`     | `{color_name}`      | `Blue`       | {"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True     |
+| `nobufil_petg_petgblue_1000_175_c` | `PETG {color_name}` | `Blue`       | {"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "nobufil_petg_blue_1000_175_c": 234,
-    "nobufil_petg_petgblue_1000_175_c": null
-  },
-  "color_hex": {
-    "nobufil_petg_blue_1000_175_c": "0000FF",
-    "nobufil_petg_petgblue_1000_175_c": "0078BF"
-  },
-  "extruder_temp": {
-    "nobufil_petg_blue_1000_175_c": 235,
-    "nobufil_petg_petgblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "nobufil_petg_blue_1000_175_c": null,
-    "nobufil_petg_petgblue_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "nobufil_petg_blue_1000_175_c": 75,
-    "nobufil_petg_petgblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "nobufil_petg_blue_1000_175_c": null,
-    "nobufil_petg_petgblue_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "nobufil_petg_blue_1000_175_c": 234,
+        "nobufil_petg_petgblue_1000_175_c": null
+    },
+    "color_hex": {
+        "nobufil_petg_blue_1000_175_c": "0000FF",
+        "nobufil_petg_petgblue_1000_175_c": "0078BF"
+    },
+    "extruder_temp": {
+        "nobufil_petg_blue_1000_175_c": 235,
+        "nobufil_petg_petgblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "nobufil_petg_blue_1000_175_c": null,
+        "nobufil_petg_petgblue_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "nobufil_petg_blue_1000_175_c": 75,
+        "nobufil_petg_petgblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "nobufil_petg_blue_1000_175_c": null,
+        "nobufil_petg_petgblue_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -121,46 +111,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `nobufil_petg_green_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`nobufil_petg_green_1000_175_c`|`{color_name}`|`Green`|{"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`nobufil_petg_petggreen_1000_175_c`|`PETG {color_name}`|`Green`|{"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `nobufil_petg_green_1000_175_c`     | `{color_name}`      | `Green`      | {"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True     |
+| `nobufil_petg_petggreen_1000_175_c` | `PETG {color_name}` | `Green`      | {"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "nobufil_petg_green_1000_175_c": 234,
-    "nobufil_petg_petggreen_1000_175_c": null
-  },
-  "color_hex": {
-    "nobufil_petg_green_1000_175_c": "00FF00",
-    "nobufil_petg_petggreen_1000_175_c": "317C2E"
-  },
-  "extruder_temp": {
-    "nobufil_petg_green_1000_175_c": 235,
-    "nobufil_petg_petggreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "nobufil_petg_green_1000_175_c": null,
-    "nobufil_petg_petggreen_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "nobufil_petg_green_1000_175_c": 75,
-    "nobufil_petg_petggreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "nobufil_petg_green_1000_175_c": null,
-    "nobufil_petg_petggreen_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "nobufil_petg_green_1000_175_c": 234,
+        "nobufil_petg_petggreen_1000_175_c": null
+    },
+    "color_hex": {
+        "nobufil_petg_green_1000_175_c": "00FF00",
+        "nobufil_petg_petggreen_1000_175_c": "317C2E"
+    },
+    "extruder_temp": {
+        "nobufil_petg_green_1000_175_c": 235,
+        "nobufil_petg_petggreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "nobufil_petg_green_1000_175_c": null,
+        "nobufil_petg_petggreen_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "nobufil_petg_green_1000_175_c": 75,
+        "nobufil_petg_petggreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "nobufil_petg_green_1000_175_c": null,
+        "nobufil_petg_petggreen_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -168,42 +153,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `nobufil_petg_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`nobufil_petg_petgwhite_1000_175_c`|`PETG {color_name}`|`White`|{"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`nobufil_petg_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `nobufil_petg_petgwhite_1000_175_c` | `PETG {color_name}` | `White`      | {"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `nobufil_petg_white_1000_175_c`     | `{color_name}`      | `White`      | {"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "nobufil_petg_petgwhite_1000_175_c": null,
-    "nobufil_petg_white_1000_175_c": 234
-  },
-  "extruder_temp": {
-    "nobufil_petg_petgwhite_1000_175_c": null,
-    "nobufil_petg_white_1000_175_c": 235
-  },
-  "extruder_temp_range": {
-    "nobufil_petg_petgwhite_1000_175_c": [
-      220,
-      250
-    ],
-    "nobufil_petg_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "nobufil_petg_petgwhite_1000_175_c": null,
-    "nobufil_petg_white_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "nobufil_petg_petgwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "nobufil_petg_white_1000_175_c": null
-  }
+    "spool_weight": {
+        "nobufil_petg_petgwhite_1000_175_c": null,
+        "nobufil_petg_white_1000_175_c": 234
+    },
+    "extruder_temp": {
+        "nobufil_petg_petgwhite_1000_175_c": null,
+        "nobufil_petg_white_1000_175_c": 235
+    },
+    "extruder_temp_range": {
+        "nobufil_petg_petgwhite_1000_175_c": [220, 250],
+        "nobufil_petg_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "nobufil_petg_petgwhite_1000_175_c": null,
+        "nobufil_petg_white_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "nobufil_petg_petgwhite_1000_175_c": [70, 90],
+        "nobufil_petg_white_1000_175_c": null
+    }
 }
 ```
 
@@ -211,46 +191,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `nobufil_petg_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`nobufil_petg_petgyellow_1000_175_c`|`PETG {color_name}`|`Yellow`|{"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`nobufil_petg_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `nobufil_petg_petgyellow_1000_175_c` | `PETG {color_name}` | `Yellow`     | {"source_file": "nobufil.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `nobufil_petg_yellow_1000_175_c`     | `{color_name}`      | `Yellow`     | {"source_file": "nobufil.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "nobufil_petg_petgyellow_1000_175_c": null,
-    "nobufil_petg_yellow_1000_175_c": 234
-  },
-  "color_hex": {
-    "nobufil_petg_petgyellow_1000_175_c": "FFD342",
-    "nobufil_petg_yellow_1000_175_c": "FFFF00"
-  },
-  "extruder_temp": {
-    "nobufil_petg_petgyellow_1000_175_c": null,
-    "nobufil_petg_yellow_1000_175_c": 235
-  },
-  "extruder_temp_range": {
-    "nobufil_petg_petgyellow_1000_175_c": [
-      220,
-      250
-    ],
-    "nobufil_petg_yellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "nobufil_petg_petgyellow_1000_175_c": null,
-    "nobufil_petg_yellow_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "nobufil_petg_petgyellow_1000_175_c": [
-      70,
-      90
-    ],
-    "nobufil_petg_yellow_1000_175_c": null
-  }
+    "spool_weight": {
+        "nobufil_petg_petgyellow_1000_175_c": null,
+        "nobufil_petg_yellow_1000_175_c": 234
+    },
+    "color_hex": {
+        "nobufil_petg_petgyellow_1000_175_c": "FFD342",
+        "nobufil_petg_yellow_1000_175_c": "FFFF00"
+    },
+    "extruder_temp": {
+        "nobufil_petg_petgyellow_1000_175_c": null,
+        "nobufil_petg_yellow_1000_175_c": 235
+    },
+    "extruder_temp_range": {
+        "nobufil_petg_petgyellow_1000_175_c": [220, 250],
+        "nobufil_petg_yellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "nobufil_petg_petgyellow_1000_175_c": null,
+        "nobufil_petg_yellow_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "nobufil_petg_petgyellow_1000_175_c": [70, 90],
+        "nobufil_petg_yellow_1000_175_c": null
+    }
 }
 ```
 
@@ -258,8 +233,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

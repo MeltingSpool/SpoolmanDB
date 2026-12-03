@@ -17,14 +17,14 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`jayo_petg_petgblack_1100_175_p`|`jayo_petg_black_1100_175_p`|`jayo.json::JAYO::PETG {color_name}::PETG Black::PETG::1100::1.75::plastic::False`|
-|`jayo_petg_petgmintgreen_1100_175_p`|`jayo_petg_mintgreen_1100_175_p`|`jayo.json::JAYO::PETG {color_name}::PETG Mint Green::PETG::1100::1.75::plastic::False`|
-|`jayo_petg_petgorange_1100_175_p`|`jayo_petg_orange_1100_175_p`|`jayo.json::JAYO::PETG {color_name}::PETG Orange::PETG::1100::1.75::plastic::False`|
-|`jayo_petg_petgred_1100_175_p`|`jayo_petg_red_1100_175_p`|`jayo.json::JAYO::PETG {color_name}::PETG Red::PETG::1100::1.75::plastic::False`|
-|`jayo_petg_petgwhite_1100_175_p`|`jayo_petg_white_1100_175_p`|`jayo.json::JAYO::PETG {color_name}::PETG White::PETG::1100::1.75::plastic::False`|
-|`jayo_pla_plaolivegreen_1100_175_p`|`jayo_pla_olivegreen_1100_175_p`|`jayo.json::JAYO::PLA {color_name}::PLA Olive Green::PLA::1100::1.75::plastic::False`|
+| Retired ID                           | Survivor                         | Original baseline key                                                                   |
+| ------------------------------------ | -------------------------------- | --------------------------------------------------------------------------------------- |
+| `jayo_petg_petgblack_1100_175_p`     | `jayo_petg_black_1100_175_p`     | `jayo.json::JAYO::PETG {color_name}::PETG Black::PETG::1100::1.75::plastic::False`      |
+| `jayo_petg_petgmintgreen_1100_175_p` | `jayo_petg_mintgreen_1100_175_p` | `jayo.json::JAYO::PETG {color_name}::PETG Mint Green::PETG::1100::1.75::plastic::False` |
+| `jayo_petg_petgorange_1100_175_p`    | `jayo_petg_orange_1100_175_p`    | `jayo.json::JAYO::PETG {color_name}::PETG Orange::PETG::1100::1.75::plastic::False`     |
+| `jayo_petg_petgred_1100_175_p`       | `jayo_petg_red_1100_175_p`       | `jayo.json::JAYO::PETG {color_name}::PETG Red::PETG::1100::1.75::plastic::False`        |
+| `jayo_petg_petgwhite_1100_175_p`     | `jayo_petg_white_1100_175_p`     | `jayo.json::JAYO::PETG {color_name}::PETG White::PETG::1100::1.75::plastic::False`      |
+| `jayo_pla_plaolivegreen_1100_175_p`  | `jayo_pla_olivegreen_1100_175_p` | `jayo.json::JAYO::PLA {color_name}::PLA Olive Green::PLA::1100::1.75::plastic::False`   |
 
 ## Per-group decisions and unresolved metadata
 
@@ -32,50 +32,45 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `jayo_petg_black_1100_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`jayo_petg_black_1100_175_p`|`{color_name}`|`Black`|{"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`jayo_petg_petgblack_1100_175_p`|`PETG {color_name}`|`Black`|{"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False|
+| ID                               | Source template     | Source color | Axes / upstream                                                                                                                 |
+| -------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `jayo_petg_black_1100_175_p`     | `{color_name}`      | `Black`      | {"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True    |
+| `jayo_petg_petgblack_1100_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "jayo_petg_black_1100_175_p": 1.25,
-    "jayo_petg_petgblack_1100_175_p": 1.27
-  },
-  "spool_weight": {
-    "jayo_petg_black_1100_175_p": 120.0,
-    "jayo_petg_petgblack_1100_175_p": null
-  },
-  "extruder_temp": {
-    "jayo_petg_black_1100_175_p": 250,
-    "jayo_petg_petgblack_1100_175_p": null
-  },
-  "extruder_temp_range": {
-    "jayo_petg_black_1100_175_p": null,
-    "jayo_petg_petgblack_1100_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "jayo_petg_black_1100_175_p": 80,
-    "jayo_petg_petgblack_1100_175_p": null
-  },
-  "bed_temp_range": {
-    "jayo_petg_black_1100_175_p": null,
-    "jayo_petg_petgblack_1100_175_p": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "jayo_petg_black_1100_175_p": "CN",
-    "jayo_petg_petgblack_1100_175_p": "HK"
-  }
+    "density": {
+        "jayo_petg_black_1100_175_p": 1.25,
+        "jayo_petg_petgblack_1100_175_p": 1.27
+    },
+    "spool_weight": {
+        "jayo_petg_black_1100_175_p": 120.0,
+        "jayo_petg_petgblack_1100_175_p": null
+    },
+    "extruder_temp": {
+        "jayo_petg_black_1100_175_p": 250,
+        "jayo_petg_petgblack_1100_175_p": null
+    },
+    "extruder_temp_range": {
+        "jayo_petg_black_1100_175_p": null,
+        "jayo_petg_petgblack_1100_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "jayo_petg_black_1100_175_p": 80,
+        "jayo_petg_petgblack_1100_175_p": null
+    },
+    "bed_temp_range": {
+        "jayo_petg_black_1100_175_p": null,
+        "jayo_petg_petgblack_1100_175_p": [70, 90]
+    },
+    "country_of_origin": {
+        "jayo_petg_black_1100_175_p": "CN",
+        "jayo_petg_petgblack_1100_175_p": "HK"
+    }
 }
 ```
 
@@ -83,54 +78,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `jayo_petg_mintgreen_1100_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`jayo_petg_mintgreen_1100_175_p`|`{color_name}`|`Mint Green`|{"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`jayo_petg_petgmintgreen_1100_175_p`|`PETG {color_name}`|`Mint Green`|{"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `jayo_petg_mintgreen_1100_175_p`     | `{color_name}`      | `Mint Green` | {"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True    |
+| `jayo_petg_petgmintgreen_1100_175_p` | `PETG {color_name}` | `Mint Green` | {"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "jayo_petg_mintgreen_1100_175_p": 1.25,
-    "jayo_petg_petgmintgreen_1100_175_p": 1.27
-  },
-  "spool_weight": {
-    "jayo_petg_mintgreen_1100_175_p": 120.0,
-    "jayo_petg_petgmintgreen_1100_175_p": null
-  },
-  "color_hex": {
-    "jayo_petg_mintgreen_1100_175_p": "7FFFD4",
-    "jayo_petg_petgmintgreen_1100_175_p": "22F4D3"
-  },
-  "extruder_temp": {
-    "jayo_petg_mintgreen_1100_175_p": 250,
-    "jayo_petg_petgmintgreen_1100_175_p": null
-  },
-  "extruder_temp_range": {
-    "jayo_petg_mintgreen_1100_175_p": null,
-    "jayo_petg_petgmintgreen_1100_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "jayo_petg_mintgreen_1100_175_p": 80,
-    "jayo_petg_petgmintgreen_1100_175_p": null
-  },
-  "bed_temp_range": {
-    "jayo_petg_mintgreen_1100_175_p": null,
-    "jayo_petg_petgmintgreen_1100_175_p": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "jayo_petg_mintgreen_1100_175_p": "CN",
-    "jayo_petg_petgmintgreen_1100_175_p": "HK"
-  }
+    "density": {
+        "jayo_petg_mintgreen_1100_175_p": 1.25,
+        "jayo_petg_petgmintgreen_1100_175_p": 1.27
+    },
+    "spool_weight": {
+        "jayo_petg_mintgreen_1100_175_p": 120.0,
+        "jayo_petg_petgmintgreen_1100_175_p": null
+    },
+    "color_hex": {
+        "jayo_petg_mintgreen_1100_175_p": "7FFFD4",
+        "jayo_petg_petgmintgreen_1100_175_p": "22F4D3"
+    },
+    "extruder_temp": {
+        "jayo_petg_mintgreen_1100_175_p": 250,
+        "jayo_petg_petgmintgreen_1100_175_p": null
+    },
+    "extruder_temp_range": {
+        "jayo_petg_mintgreen_1100_175_p": null,
+        "jayo_petg_petgmintgreen_1100_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "jayo_petg_mintgreen_1100_175_p": 80,
+        "jayo_petg_petgmintgreen_1100_175_p": null
+    },
+    "bed_temp_range": {
+        "jayo_petg_mintgreen_1100_175_p": null,
+        "jayo_petg_petgmintgreen_1100_175_p": [70, 90]
+    },
+    "country_of_origin": {
+        "jayo_petg_mintgreen_1100_175_p": "CN",
+        "jayo_petg_petgmintgreen_1100_175_p": "HK"
+    }
 }
 ```
 
@@ -138,54 +128,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `jayo_petg_orange_1100_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`jayo_petg_orange_1100_175_p`|`{color_name}`|`Orange`|{"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`jayo_petg_petgorange_1100_175_p`|`PETG {color_name}`|`Orange`|{"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                 |
+| --------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `jayo_petg_orange_1100_175_p`     | `{color_name}`      | `Orange`     | {"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True    |
+| `jayo_petg_petgorange_1100_175_p` | `PETG {color_name}` | `Orange`     | {"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "jayo_petg_orange_1100_175_p": 1.25,
-    "jayo_petg_petgorange_1100_175_p": 1.27
-  },
-  "spool_weight": {
-    "jayo_petg_orange_1100_175_p": 120.0,
-    "jayo_petg_petgorange_1100_175_p": null
-  },
-  "color_hex": {
-    "jayo_petg_orange_1100_175_p": "F2552A",
-    "jayo_petg_petgorange_1100_175_p": "FF8F41"
-  },
-  "extruder_temp": {
-    "jayo_petg_orange_1100_175_p": 250,
-    "jayo_petg_petgorange_1100_175_p": null
-  },
-  "extruder_temp_range": {
-    "jayo_petg_orange_1100_175_p": null,
-    "jayo_petg_petgorange_1100_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "jayo_petg_orange_1100_175_p": 80,
-    "jayo_petg_petgorange_1100_175_p": null
-  },
-  "bed_temp_range": {
-    "jayo_petg_orange_1100_175_p": null,
-    "jayo_petg_petgorange_1100_175_p": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "jayo_petg_orange_1100_175_p": "CN",
-    "jayo_petg_petgorange_1100_175_p": "HK"
-  }
+    "density": {
+        "jayo_petg_orange_1100_175_p": 1.25,
+        "jayo_petg_petgorange_1100_175_p": 1.27
+    },
+    "spool_weight": {
+        "jayo_petg_orange_1100_175_p": 120.0,
+        "jayo_petg_petgorange_1100_175_p": null
+    },
+    "color_hex": {
+        "jayo_petg_orange_1100_175_p": "F2552A",
+        "jayo_petg_petgorange_1100_175_p": "FF8F41"
+    },
+    "extruder_temp": {
+        "jayo_petg_orange_1100_175_p": 250,
+        "jayo_petg_petgorange_1100_175_p": null
+    },
+    "extruder_temp_range": {
+        "jayo_petg_orange_1100_175_p": null,
+        "jayo_petg_petgorange_1100_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "jayo_petg_orange_1100_175_p": 80,
+        "jayo_petg_petgorange_1100_175_p": null
+    },
+    "bed_temp_range": {
+        "jayo_petg_orange_1100_175_p": null,
+        "jayo_petg_petgorange_1100_175_p": [70, 90]
+    },
+    "country_of_origin": {
+        "jayo_petg_orange_1100_175_p": "CN",
+        "jayo_petg_petgorange_1100_175_p": "HK"
+    }
 }
 ```
 
@@ -193,54 +178,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `jayo_petg_red_1100_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`jayo_petg_petgred_1100_175_p`|`PETG {color_name}`|`Red`|{"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False|
-|`jayo_petg_red_1100_175_p`|`{color_name}`|`Red`|{"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                             | Source template     | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `jayo_petg_petgred_1100_175_p` | `PETG {color_name}` | `Red`        | {"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False |
+| `jayo_petg_red_1100_175_p`     | `{color_name}`      | `Red`        | {"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "jayo_petg_petgred_1100_175_p": 1.27,
-    "jayo_petg_red_1100_175_p": 1.25
-  },
-  "spool_weight": {
-    "jayo_petg_petgred_1100_175_p": null,
-    "jayo_petg_red_1100_175_p": 120.0
-  },
-  "color_hex": {
-    "jayo_petg_petgred_1100_175_p": "FF0000",
-    "jayo_petg_red_1100_175_p": "F55C3D"
-  },
-  "extruder_temp": {
-    "jayo_petg_petgred_1100_175_p": null,
-    "jayo_petg_red_1100_175_p": 250
-  },
-  "extruder_temp_range": {
-    "jayo_petg_petgred_1100_175_p": [
-      220,
-      250
-    ],
-    "jayo_petg_red_1100_175_p": null
-  },
-  "bed_temp": {
-    "jayo_petg_petgred_1100_175_p": null,
-    "jayo_petg_red_1100_175_p": 80
-  },
-  "bed_temp_range": {
-    "jayo_petg_petgred_1100_175_p": [
-      70,
-      90
-    ],
-    "jayo_petg_red_1100_175_p": null
-  },
-  "country_of_origin": {
-    "jayo_petg_petgred_1100_175_p": "HK",
-    "jayo_petg_red_1100_175_p": "CN"
-  }
+    "density": {
+        "jayo_petg_petgred_1100_175_p": 1.27,
+        "jayo_petg_red_1100_175_p": 1.25
+    },
+    "spool_weight": {
+        "jayo_petg_petgred_1100_175_p": null,
+        "jayo_petg_red_1100_175_p": 120.0
+    },
+    "color_hex": {
+        "jayo_petg_petgred_1100_175_p": "FF0000",
+        "jayo_petg_red_1100_175_p": "F55C3D"
+    },
+    "extruder_temp": {
+        "jayo_petg_petgred_1100_175_p": null,
+        "jayo_petg_red_1100_175_p": 250
+    },
+    "extruder_temp_range": {
+        "jayo_petg_petgred_1100_175_p": [220, 250],
+        "jayo_petg_red_1100_175_p": null
+    },
+    "bed_temp": {
+        "jayo_petg_petgred_1100_175_p": null,
+        "jayo_petg_red_1100_175_p": 80
+    },
+    "bed_temp_range": {
+        "jayo_petg_petgred_1100_175_p": [70, 90],
+        "jayo_petg_red_1100_175_p": null
+    },
+    "country_of_origin": {
+        "jayo_petg_petgred_1100_175_p": "HK",
+        "jayo_petg_red_1100_175_p": "CN"
+    }
 }
 ```
 
@@ -248,50 +228,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `jayo_petg_white_1100_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`jayo_petg_petgwhite_1100_175_p`|`PETG {color_name}`|`White`|{"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False|
-|`jayo_petg_white_1100_175_p`|`{color_name}`|`White`|{"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                               | Source template     | Source color | Axes / upstream                                                                                                                 |
+| -------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `jayo_petg_petgwhite_1100_175_p` | `PETG {color_name}` | `White`      | {"source_file": "jayo.json", "definition_index": 5, "weights": 3, "diameters": 1, "colors": 14, "compiled_records": 42} / False |
+| `jayo_petg_white_1100_175_p`     | `{color_name}`      | `White`      | {"source_file": "jayo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "jayo_petg_petgwhite_1100_175_p": 1.27,
-    "jayo_petg_white_1100_175_p": 1.25
-  },
-  "spool_weight": {
-    "jayo_petg_petgwhite_1100_175_p": null,
-    "jayo_petg_white_1100_175_p": 120.0
-  },
-  "extruder_temp": {
-    "jayo_petg_petgwhite_1100_175_p": null,
-    "jayo_petg_white_1100_175_p": 250
-  },
-  "extruder_temp_range": {
-    "jayo_petg_petgwhite_1100_175_p": [
-      220,
-      250
-    ],
-    "jayo_petg_white_1100_175_p": null
-  },
-  "bed_temp": {
-    "jayo_petg_petgwhite_1100_175_p": null,
-    "jayo_petg_white_1100_175_p": 80
-  },
-  "bed_temp_range": {
-    "jayo_petg_petgwhite_1100_175_p": [
-      70,
-      90
-    ],
-    "jayo_petg_white_1100_175_p": null
-  },
-  "country_of_origin": {
-    "jayo_petg_petgwhite_1100_175_p": "HK",
-    "jayo_petg_white_1100_175_p": "CN"
-  }
+    "density": {
+        "jayo_petg_petgwhite_1100_175_p": 1.27,
+        "jayo_petg_white_1100_175_p": 1.25
+    },
+    "spool_weight": {
+        "jayo_petg_petgwhite_1100_175_p": null,
+        "jayo_petg_white_1100_175_p": 120.0
+    },
+    "extruder_temp": {
+        "jayo_petg_petgwhite_1100_175_p": null,
+        "jayo_petg_white_1100_175_p": 250
+    },
+    "extruder_temp_range": {
+        "jayo_petg_petgwhite_1100_175_p": [220, 250],
+        "jayo_petg_white_1100_175_p": null
+    },
+    "bed_temp": {
+        "jayo_petg_petgwhite_1100_175_p": null,
+        "jayo_petg_white_1100_175_p": 80
+    },
+    "bed_temp_range": {
+        "jayo_petg_petgwhite_1100_175_p": [70, 90],
+        "jayo_petg_white_1100_175_p": null
+    },
+    "country_of_origin": {
+        "jayo_petg_petgwhite_1100_175_p": "HK",
+        "jayo_petg_white_1100_175_p": "CN"
+    }
 }
 ```
 
@@ -299,50 +274,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `jayo_pla_olivegreen_1100_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`jayo_pla_olivegreen_1100_175_p`|`{color_name}`|`Olive green`|{"source_file": "jayo.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`jayo_pla_plaolivegreen_1100_175_p`|`PLA {color_name}`|`Olive Green`|{"source_file": "jayo.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 26, "compiled_records": 52} / False|
+| ID                                  | Source template    | Source color  | Axes / upstream                                                                                                                 |
+| ----------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `jayo_pla_olivegreen_1100_175_p`    | `{color_name}`     | `Olive green` | {"source_file": "jayo.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True    |
+| `jayo_pla_plaolivegreen_1100_175_p` | `PLA {color_name}` | `Olive Green` | {"source_file": "jayo.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 26, "compiled_records": 52} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "jayo_pla_olivegreen_1100_175_p": 120.0,
-    "jayo_pla_plaolivegreen_1100_175_p": null
-  },
-  "color_hex": {
-    "jayo_pla_olivegreen_1100_175_p": "6A845B",
-    "jayo_pla_plaolivegreen_1100_175_p": "808000"
-  },
-  "extruder_temp": {
-    "jayo_pla_olivegreen_1100_175_p": 210,
-    "jayo_pla_plaolivegreen_1100_175_p": null
-  },
-  "extruder_temp_range": {
-    "jayo_pla_olivegreen_1100_175_p": null,
-    "jayo_pla_plaolivegreen_1100_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "jayo_pla_olivegreen_1100_175_p": 60,
-    "jayo_pla_plaolivegreen_1100_175_p": null
-  },
-  "bed_temp_range": {
-    "jayo_pla_olivegreen_1100_175_p": null,
-    "jayo_pla_plaolivegreen_1100_175_p": [
-      50,
-      70
-    ]
-  },
-  "country_of_origin": {
-    "jayo_pla_olivegreen_1100_175_p": "CN",
-    "jayo_pla_plaolivegreen_1100_175_p": "HK"
-  }
+    "spool_weight": {
+        "jayo_pla_olivegreen_1100_175_p": 120.0,
+        "jayo_pla_plaolivegreen_1100_175_p": null
+    },
+    "color_hex": {
+        "jayo_pla_olivegreen_1100_175_p": "6A845B",
+        "jayo_pla_plaolivegreen_1100_175_p": "808000"
+    },
+    "extruder_temp": {
+        "jayo_pla_olivegreen_1100_175_p": 210,
+        "jayo_pla_plaolivegreen_1100_175_p": null
+    },
+    "extruder_temp_range": {
+        "jayo_pla_olivegreen_1100_175_p": null,
+        "jayo_pla_plaolivegreen_1100_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "jayo_pla_olivegreen_1100_175_p": 60,
+        "jayo_pla_plaolivegreen_1100_175_p": null
+    },
+    "bed_temp_range": {
+        "jayo_pla_olivegreen_1100_175_p": null,
+        "jayo_pla_plaolivegreen_1100_175_p": [50, 70]
+    },
+    "country_of_origin": {
+        "jayo_pla_olivegreen_1100_175_p": "CN",
+        "jayo_pla_plaolivegreen_1100_175_p": "HK"
+    }
 }
 ```
 
@@ -350,8 +320,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

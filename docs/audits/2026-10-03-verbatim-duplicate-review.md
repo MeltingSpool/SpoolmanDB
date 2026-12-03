@@ -19,13 +19,13 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`verbatim_abs_verbatimabsblue_1000_175_p`|`verbatim_abs_absblue_1000_175_p`|`verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Blue::ABS::1000::1.75::plastic::False`|
-|`verbatim_abs_verbatimabsgreen_1000_175_p`|`verbatim_abs_absgreen_1000_175_p`|`verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Green::ABS::1000::1.75::plastic::False`|
-|`verbatim_abs_verbatimabsred_1000_175_p`|`verbatim_abs_absred_1000_175_p`|`verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Red::ABS::1000::1.75::plastic::False`|
-|`verbatim_petg_verbatimpetgbluetransparent_1000_175_p`|`verbatim_petg_petgbluetransparent_1000_175_p`|`verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue Transparent::PETG::1000::1.75::plastic::False`|
-|`verbatim_pla_verbatimplanaturaltransparent_1000_175_p`|`verbatim_pla_planatural/transparent_1000_175_p`|`verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Natural Transparent::PLA::1000::1.75::plastic::False`|
+| Retired ID                                              | Survivor                                         | Original baseline key                                                                                                   |
+| ------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_verbatimabsblue_1000_175_p`               | `verbatim_abs_absblue_1000_175_p`                | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Blue::ABS::1000::1.75::plastic::False`                |
+| `verbatim_abs_verbatimabsgreen_1000_175_p`              | `verbatim_abs_absgreen_1000_175_p`               | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Green::ABS::1000::1.75::plastic::False`               |
+| `verbatim_abs_verbatimabsred_1000_175_p`                | `verbatim_abs_absred_1000_175_p`                 | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Red::ABS::1000::1.75::plastic::False`                 |
+| `verbatim_petg_verbatimpetgbluetransparent_1000_175_p`  | `verbatim_petg_petgbluetransparent_1000_175_p`   | `verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue Transparent::PETG::1000::1.75::plastic::False` |
+| `verbatim_pla_verbatimplanaturaltransparent_1000_175_p` | `verbatim_pla_planatural/transparent_1000_175_p` | `verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Natural Transparent::PLA::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -33,49 +33,31 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: DEFERRED; survivor `verbatim_abs_absaluminiumgrey_1000_175_p`; Mixed1.75/2.85 identifiers; extra55036 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_absaluminiumgrey_1000_175_p`|`ABS {color_name}`|`Aluminium Grey`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabsaluminiumgrey_1000_175_p`|`Verbatim ABS {color_name}`|`Aluminium Grey`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                                 | Source template             | Source color     | Axes / upstream                                                                                                                    |
+| -------------------------------------------------- | --------------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_absaluminiumgrey_1000_175_p`         | `ABS {color_name}`          | `Aluminium Grey` | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabsaluminiumgrey_1000_175_p` | `Verbatim ABS {color_name}` | `Aluminium Grey` | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_absaluminiumgrey_1000_175_p": "9F9F9F",
-    "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": "666666"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_absaluminiumgrey_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_absaluminiumgrey_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": [
-      0,
-      100
-    ]
-  },
-  "codes": {
-    "verbatim_abs_absaluminiumgrey_1000_175_p": [
-      "55032"
-    ],
-    "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": [
-      "55032",
-      "55036"
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_absaluminiumgrey_1000_175_p": "9F9F9F",
+        "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": "666666"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_absaluminiumgrey_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_absaluminiumgrey_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": [0, 100]
+    },
+    "codes": {
+        "verbatim_abs_absaluminiumgrey_1000_175_p": ["55032"],
+        "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": ["55032", "55036"]
+    }
 }
 ```
 
@@ -83,49 +65,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_abs_absblack_1000_175_p`; Mixed1.75/2.85 identifiers; extra55033 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabsblack_1000_175_p`|`Verbatim ABS {color_name}`|`Black`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_absblack_1000_175_p`         | `ABS {color_name}`          | `Black`      | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabsblack_1000_175_p` | `Verbatim ABS {color_name}` | `Black`      | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_absblack_1000_175_p": "000000",
-    "verbatim_abs_verbatimabsblack_1000_175_p": "050505"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_absblack_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabsblack_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_absblack_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabsblack_1000_175_p": [
-      0,
-      100
-    ]
-  },
-  "codes": {
-    "verbatim_abs_absblack_1000_175_p": [
-      "55026"
-    ],
-    "verbatim_abs_verbatimabsblack_1000_175_p": [
-      "55026",
-      "55033"
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_absblack_1000_175_p": "000000",
+        "verbatim_abs_verbatimabsblack_1000_175_p": "050505"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_absblack_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabsblack_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_absblack_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabsblack_1000_175_p": [0, 100]
+    },
+    "codes": {
+        "verbatim_abs_absblack_1000_175_p": ["55026"],
+        "verbatim_abs_verbatimabsblack_1000_175_p": ["55026", "55033"]
+    }
 }
 ```
 
@@ -133,40 +97,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `verbatim_abs_absblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_absblue_1000_175_p`|`ABS {color_name}`|`Blue`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabsblue_1000_175_p`|`Verbatim ABS {color_name}`|`Blue`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_absblue_1000_175_p`         | `ABS {color_name}`          | `Blue`       | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabsblue_1000_175_p` | `Verbatim ABS {color_name}` | `Blue`       | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_absblue_1000_175_p": "2C3294",
-    "verbatim_abs_verbatimabsblue_1000_175_p": "1900ff"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_absblue_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabsblue_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_absblue_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabsblue_1000_175_p": [
-      0,
-      100
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_absblue_1000_175_p": "2C3294",
+        "verbatim_abs_verbatimabsblue_1000_175_p": "1900ff"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_absblue_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabsblue_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_absblue_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabsblue_1000_175_p": [0, 100]
+    }
 }
 ```
 
@@ -174,40 +127,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `verbatim_abs_absgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_absgreen_1000_175_p`|`ABS {color_name}`|`Green`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabsgreen_1000_175_p`|`Verbatim ABS {color_name}`|`Green`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_absgreen_1000_175_p`         | `ABS {color_name}`          | `Green`      | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabsgreen_1000_175_p` | `Verbatim ABS {color_name}` | `Green`      | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_absgreen_1000_175_p": "739549",
-    "verbatim_abs_verbatimabsgreen_1000_175_p": "005900"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_absgreen_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabsgreen_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_absgreen_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabsgreen_1000_175_p": [
-      0,
-      100
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_absgreen_1000_175_p": "739549",
+        "verbatim_abs_verbatimabsgreen_1000_175_p": "005900"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_absgreen_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabsgreen_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_absgreen_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabsgreen_1000_175_p": [0, 100]
+    }
 }
 ```
 
@@ -215,53 +157,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_abs_absnatural/milky_1000_175_p`; Mixed1.75/2.85 identifiers; extra55035 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_absnatural/milky_1000_175_p`|`ABS {color_name}`|`Natural/Milky`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabsnaturalmilky_1000_175_p`|`Verbatim ABS {color_name}`|`Natural Milky`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                                | Source template             | Source color    | Axes / upstream                                                                                                                    |
+| ------------------------------------------------- | --------------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_absnatural/milky_1000_175_p`        | `ABS {color_name}`          | `Natural/Milky` | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabsnaturalmilky_1000_175_p` | `Verbatim ABS {color_name}` | `Natural Milky` | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_absnatural/milky_1000_175_p": "DFDFD3",
-    "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": "fff0ba"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_absnatural/milky_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_absnatural/milky_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": [
-      0,
-      100
-    ]
-  },
-  "translucent": {
-    "verbatim_abs_absnatural/milky_1000_175_p": false,
-    "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": true
-  },
-  "codes": {
-    "verbatim_abs_absnatural/milky_1000_175_p": [
-      "55028"
-    ],
-    "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": [
-      "55028",
-      "55035"
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_absnatural/milky_1000_175_p": "DFDFD3",
+        "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": "fff0ba"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_absnatural/milky_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_absnatural/milky_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": [0, 100]
+    },
+    "translucent": {
+        "verbatim_abs_absnatural/milky_1000_175_p": false,
+        "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": true
+    },
+    "codes": {
+        "verbatim_abs_absnatural/milky_1000_175_p": ["55028"],
+        "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": ["55028", "55035"]
+    }
 }
 ```
 
@@ -269,40 +193,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `verbatim_abs_absred_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_absred_1000_175_p`|`ABS {color_name}`|`Red`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabsred_1000_175_p`|`Verbatim ABS {color_name}`|`Red`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_absred_1000_175_p`         | `ABS {color_name}`          | `Red`        | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabsred_1000_175_p` | `Verbatim ABS {color_name}` | `Red`        | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_absred_1000_175_p": "E60000",
-    "verbatim_abs_verbatimabsred_1000_175_p": "ff0000"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_absred_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabsred_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_absred_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabsred_1000_175_p": [
-      0,
-      100
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_absred_1000_175_p": "E60000",
+        "verbatim_abs_verbatimabsred_1000_175_p": "ff0000"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_absred_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabsred_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_absred_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabsred_1000_175_p": [0, 100]
+    }
 }
 ```
 
@@ -310,49 +223,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_abs_abswhite_1000_175_p`; Mixed1.75/2.85 identifiers; extra55034 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_abs_verbatimabswhite_1000_175_p`|`Verbatim ABS {color_name}`|`White`|{"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_abs_abswhite_1000_175_p`         | `ABS {color_name}`          | `White`      | {"source_file": "verbatim.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_abs_verbatimabswhite_1000_175_p` | `Verbatim ABS {color_name}` | `White`      | {"source_file": "verbatim.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_abs_abswhite_1000_175_p": "FFFFFF",
-    "verbatim_abs_verbatimabswhite_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "verbatim_abs_abswhite_1000_175_p": [
-      230,
-      260
-    ],
-    "verbatim_abs_verbatimabswhite_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_abs_abswhite_1000_175_p": [
-      90,
-      110
-    ],
-    "verbatim_abs_verbatimabswhite_1000_175_p": [
-      0,
-      100
-    ]
-  },
-  "codes": {
-    "verbatim_abs_abswhite_1000_175_p": [
-      "55027"
-    ],
-    "verbatim_abs_verbatimabswhite_1000_175_p": [
-      "55027",
-      "55034"
-    ]
-  }
+    "color_hex": {
+        "verbatim_abs_abswhite_1000_175_p": "FFFFFF",
+        "verbatim_abs_verbatimabswhite_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "verbatim_abs_abswhite_1000_175_p": [230, 260],
+        "verbatim_abs_verbatimabswhite_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "verbatim_abs_abswhite_1000_175_p": [90, 110],
+        "verbatim_abs_verbatimabswhite_1000_175_p": [0, 100]
+    },
+    "codes": {
+        "verbatim_abs_abswhite_1000_175_p": ["55027"],
+        "verbatim_abs_verbatimabswhite_1000_175_p": ["55027", "55034"]
+    }
 }
 ```
 
@@ -360,49 +255,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petgblack_1000_175_p`; Mixed1.75/2.85 identifiers; extra55060 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgblack_1000_175_p`|`Verbatim PETG {color_name}`|`Black`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                           | Source template              | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------------- | ---------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgblack_1000_175_p`         | `PETG {color_name}`          | `Black`      | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgblack_1000_175_p` | `Verbatim PETG {color_name}` | `Black`      | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgblack_1000_175_p": "000000",
-    "verbatim_petg_verbatimpetgblack_1000_175_p": "050505"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgblack_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgblack_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petgblack_1000_175_p": [
-      "55052"
-    ],
-    "verbatim_petg_verbatimpetgblack_1000_175_p": [
-      "55052",
-      "55060"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgblack_1000_175_p": "000000",
+        "verbatim_petg_verbatimpetgblack_1000_175_p": "050505"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgblack_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgblack_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgblack_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgblack_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petgblack_1000_175_p": ["55052"],
+        "verbatim_petg_verbatimpetgblack_1000_175_p": ["55052", "55060"]
+    }
 }
 ```
 
@@ -410,49 +287,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petgblue_1000_175_p`; Mixed1.75/2.85 identifiers; extra55063 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgblue_1000_175_p`|`Verbatim PETG {color_name}`|`Blue`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                          | Source template              | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------- | ---------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgblue_1000_175_p`         | `PETG {color_name}`          | `Blue`       | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgblue_1000_175_p` | `Verbatim PETG {color_name}` | `Blue`       | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgblue_1000_175_p": "2C3294",
-    "verbatim_petg_verbatimpetgblue_1000_175_p": "1900ff"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgblue_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgblue_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgblue_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgblue_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petgblue_1000_175_p": [
-      "55055"
-    ],
-    "verbatim_petg_verbatimpetgblue_1000_175_p": [
-      "55055",
-      "55063"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgblue_1000_175_p": "2C3294",
+        "verbatim_petg_verbatimpetgblue_1000_175_p": "1900ff"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgblue_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgblue_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgblue_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgblue_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petgblue_1000_175_p": ["55055"],
+        "verbatim_petg_verbatimpetgblue_1000_175_p": ["55055", "55063"]
+    }
 }
 ```
 
@@ -460,40 +319,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `verbatim_petg_petgbluetransparent_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgbluetransparent_1000_175_p`|`PETG {color_name}`|`Blue Transparent`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgbluetransparent_1000_175_p`|`Verbatim PETG {color_name}`|`Blue Transparent`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
+| ID                                                     | Source template              | Source color       | Axes / upstream                                                                                                                    |
+| ------------------------------------------------------ | ---------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgbluetransparent_1000_175_p`         | `PETG {color_name}`          | `Blue Transparent` | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgbluetransparent_1000_175_p` | `Verbatim PETG {color_name}` | `Blue Transparent` | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgbluetransparent_1000_175_p": "0099E6",
-    "verbatim_petg_verbatimpetgbluetransparent_1000_175_p": "1e16e0"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgbluetransparent_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgbluetransparent_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgbluetransparent_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgbluetransparent_1000_175_p": [
-      60,
-      90
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgbluetransparent_1000_175_p": "0099E6",
+        "verbatim_petg_verbatimpetgbluetransparent_1000_175_p": "1e16e0"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgbluetransparent_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgbluetransparent_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgbluetransparent_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgbluetransparent_1000_175_p": [60, 90]
+    }
 }
 ```
 
@@ -501,49 +349,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petgclear_1000_175_p`; Mixed1.75/2.85 identifiers; extra55059 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgclear_1000_175_p`|`PETG {color_name}`|`Clear`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgclear_1000_175_p`|`Verbatim PETG {color_name}`|`Clear`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                           | Source template              | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------------- | ---------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgclear_1000_175_p`         | `PETG {color_name}`          | `Clear`      | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgclear_1000_175_p` | `Verbatim PETG {color_name}` | `Clear`      | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgclear_1000_175_p": "DFDFD3",
-    "verbatim_petg_verbatimpetgclear_1000_175_p": "d9fff8"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgclear_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgclear_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgclear_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgclear_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petgclear_1000_175_p": [
-      "55051"
-    ],
-    "verbatim_petg_verbatimpetgclear_1000_175_p": [
-      "55051",
-      "55059"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgclear_1000_175_p": "DFDFD3",
+        "verbatim_petg_verbatimpetgclear_1000_175_p": "d9fff8"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgclear_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgclear_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgclear_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgclear_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petgclear_1000_175_p": ["55051"],
+        "verbatim_petg_verbatimpetgclear_1000_175_p": ["55051", "55059"]
+    }
 }
 ```
 
@@ -551,49 +381,34 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petggreentransparent_1000_175_p`; Mixed1.75/2.85 identifiers; extra55065 remains on live2.85 same-color row. Do not copy to1.75; exact scoped identifier reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petggreentransparent_1000_175_p`|`PETG {color_name}`|`Green Transparent`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetggreentransparent_1000_175_p`|`Verbatim PETG {color_name}`|`Green Transparent`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                                      | Source template              | Source color        | Axes / upstream                                                                                                                    |
+| ------------------------------------------------------- | ---------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petggreentransparent_1000_175_p`         | `PETG {color_name}`          | `Green Transparent` | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetggreentransparent_1000_175_p` | `Verbatim PETG {color_name}` | `Green Transparent` | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petggreentransparent_1000_175_p": "58C91B",
-    "verbatim_petg_verbatimpetggreentransparent_1000_175_p": "094709"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petggreentransparent_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetggreentransparent_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petggreentransparent_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetggreentransparent_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petggreentransparent_1000_175_p": [
-      "55057"
-    ],
-    "verbatim_petg_verbatimpetggreentransparent_1000_175_p": [
-      "55057",
-      "55065"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petggreentransparent_1000_175_p": "58C91B",
+        "verbatim_petg_verbatimpetggreentransparent_1000_175_p": "094709"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petggreentransparent_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetggreentransparent_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petggreentransparent_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetggreentransparent_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petggreentransparent_1000_175_p": ["55057"],
+        "verbatim_petg_verbatimpetggreentransparent_1000_175_p": [
+            "55057",
+            "55065"
+        ]
+    }
 }
 ```
 
@@ -601,49 +416,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petgred_1000_175_p`; Mixed1.75/2.85 identifiers; extra55061 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgred_1000_175_p`|`PETG {color_name}`|`Red`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgred_1000_175_p`|`Verbatim PETG {color_name}`|`Red`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                         | Source template              | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ---------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgred_1000_175_p`         | `PETG {color_name}`          | `Red`        | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgred_1000_175_p` | `Verbatim PETG {color_name}` | `Red`        | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgred_1000_175_p": "E60000",
-    "verbatim_petg_verbatimpetgred_1000_175_p": "ff0000"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgred_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgred_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgred_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgred_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petgred_1000_175_p": [
-      "55053"
-    ],
-    "verbatim_petg_verbatimpetgred_1000_175_p": [
-      "55053",
-      "55061"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgred_1000_175_p": "E60000",
+        "verbatim_petg_verbatimpetgred_1000_175_p": "ff0000"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgred_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgred_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgred_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgred_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petgred_1000_175_p": ["55053"],
+        "verbatim_petg_verbatimpetgred_1000_175_p": ["55053", "55061"]
+    }
 }
 ```
 
@@ -651,49 +448,34 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petgredtransparent_1000_175_p`; Mixed1.75/2.85 identifiers; extra55062 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgredtransparent_1000_175_p`|`PETG {color_name}`|`Red Transparent`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgredtransparent_1000_175_p`|`Verbatim PETG {color_name}`|`Red Transparent`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                                    | Source template              | Source color      | Axes / upstream                                                                                                                    |
+| ----------------------------------------------------- | ---------------------------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgredtransparent_1000_175_p`         | `PETG {color_name}`          | `Red Transparent` | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgredtransparent_1000_175_p` | `Verbatim PETG {color_name}` | `Red Transparent` | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgredtransparent_1000_175_p": "E60000",
-    "verbatim_petg_verbatimpetgredtransparent_1000_175_p": "a80000"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgredtransparent_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgredtransparent_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgredtransparent_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgredtransparent_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petgredtransparent_1000_175_p": [
-      "55054"
-    ],
-    "verbatim_petg_verbatimpetgredtransparent_1000_175_p": [
-      "55054",
-      "55062"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgredtransparent_1000_175_p": "E60000",
+        "verbatim_petg_verbatimpetgredtransparent_1000_175_p": "a80000"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgredtransparent_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgredtransparent_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgredtransparent_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgredtransparent_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petgredtransparent_1000_175_p": ["55054"],
+        "verbatim_petg_verbatimpetgredtransparent_1000_175_p": [
+            "55054",
+            "55062"
+        ]
+    }
 }
 ```
 
@@ -701,49 +483,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_petg_petgwhite_1000_175_p`; Mixed1.75/2.85 identifiers; extra55058 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`verbatim_petg_verbatimpetgwhite_1000_175_p`|`Verbatim PETG {color_name}`|`White`|{"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False|
-
-
+| ID                                           | Source template              | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------------- | ---------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_petg_petgwhite_1000_175_p`         | `PETG {color_name}`          | `White`      | {"source_file": "verbatim.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `verbatim_petg_verbatimpetgwhite_1000_175_p` | `Verbatim PETG {color_name}` | `White`      | {"source_file": "verbatim.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 8, "compiled_records": 16} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_petg_petgwhite_1000_175_p": "FFFFFF",
-    "verbatim_petg_verbatimpetgwhite_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "verbatim_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ],
-    "verbatim_petg_verbatimpetgwhite_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "verbatim_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ],
-    "verbatim_petg_verbatimpetgwhite_1000_175_p": [
-      60,
-      90
-    ]
-  },
-  "codes": {
-    "verbatim_petg_petgwhite_1000_175_p": [
-      "55050"
-    ],
-    "verbatim_petg_verbatimpetgwhite_1000_175_p": [
-      "55050",
-      "55058"
-    ]
-  }
+    "color_hex": {
+        "verbatim_petg_petgwhite_1000_175_p": "FFFFFF",
+        "verbatim_petg_verbatimpetgwhite_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "verbatim_petg_petgwhite_1000_175_p": [220, 250],
+        "verbatim_petg_verbatimpetgwhite_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "verbatim_petg_petgwhite_1000_175_p": [70, 90],
+        "verbatim_petg_verbatimpetgwhite_1000_175_p": [60, 90]
+    },
+    "codes": {
+        "verbatim_petg_petgwhite_1000_175_p": ["55050"],
+        "verbatim_petg_verbatimpetgwhite_1000_175_p": ["55050", "55058"]
+    }
 }
 ```
 
@@ -751,50 +515,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_pla_plaaluminiumgrey_1000_175_p`; Mixed1.75/2.85 identifiers; extra55329 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_plaaluminiumgrey_1000_175_p`|`PLA {color_name}`|`Aluminium Grey`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplaaluminiumgrey_1000_175_p`|`Verbatim PLA {color_name}`|`Aluminium Grey`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                                 | Source template             | Source color     | Axes / upstream                                                                                                                    |
+| -------------------------------------------------- | --------------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_plaaluminiumgrey_1000_175_p`         | `PLA {color_name}`          | `Aluminium Grey` | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplaaluminiumgrey_1000_175_p` | `Verbatim PLA {color_name}` | `Aluminium Grey` | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_plaaluminiumgrey_1000_175_p": "9F9F9F",
-    "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": "666666"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_plaaluminiumgrey_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_plaaluminiumgrey_1000_175_p": null,
-    "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_plaaluminiumgrey_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": null
-  },
-  "codes": {
-    "verbatim_pla_plaaluminiumgrey_1000_175_p": [
-      "55319"
-    ],
-    "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": [
-      "55319",
-      "55329"
-    ]
-  }
+    "color_hex": {
+        "verbatim_pla_plaaluminiumgrey_1000_175_p": "9F9F9F",
+        "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": "666666"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_plaaluminiumgrey_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_plaaluminiumgrey_1000_175_p": null,
+        "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_plaaluminiumgrey_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": null
+    },
+    "codes": {
+        "verbatim_pla_plaaluminiumgrey_1000_175_p": ["55319"],
+        "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": ["55319", "55329"]
+    }
 }
 ```
 
@@ -802,50 +551,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_pla_plablack_1000_175_p`; Mixed1.75/2.85 identifiers; extra55327 is official2.85 SKU and remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplablack_1000_175_p`|`Verbatim PLA {color_name}`|`Black`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_plablack_1000_175_p`         | `PLA {color_name}`          | `Black`      | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplablack_1000_175_p` | `Verbatim PLA {color_name}` | `Black`      | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_plablack_1000_175_p": "000000",
-    "verbatim_pla_verbatimplablack_1000_175_p": "050505"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_plablack_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplablack_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_plablack_1000_175_p": null,
-    "verbatim_pla_verbatimplablack_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_plablack_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplablack_1000_175_p": null
-  },
-  "codes": {
-    "verbatim_pla_plablack_1000_175_p": [
-      "55318"
-    ],
-    "verbatim_pla_verbatimplablack_1000_175_p": [
-      "55318",
-      "55327"
-    ]
-  }
+    "color_hex": {
+        "verbatim_pla_plablack_1000_175_p": "000000",
+        "verbatim_pla_verbatimplablack_1000_175_p": "050505"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_plablack_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplablack_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_plablack_1000_175_p": null,
+        "verbatim_pla_verbatimplablack_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_plablack_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplablack_1000_175_p": null
+    },
+    "codes": {
+        "verbatim_pla_plablack_1000_175_p": ["55318"],
+        "verbatim_pla_verbatimplablack_1000_175_p": ["55318", "55327"]
+    }
 }
 ```
 
@@ -853,50 +587,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_pla_plablue_1000_175_p`; Mixed1.75/2.85 identifiers; extra55332 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplablue_1000_175_p`|`Verbatim PLA {color_name}`|`Blue`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_plablue_1000_175_p`         | `PLA {color_name}`          | `Blue`       | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplablue_1000_175_p` | `Verbatim PLA {color_name}` | `Blue`       | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_plablue_1000_175_p": "2C3294",
-    "verbatim_pla_verbatimplablue_1000_175_p": "1900ff"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_plablue_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplablue_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_plablue_1000_175_p": null,
-    "verbatim_pla_verbatimplablue_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_plablue_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplablue_1000_175_p": null
-  },
-  "codes": {
-    "verbatim_pla_plablue_1000_175_p": [
-      "55322"
-    ],
-    "verbatim_pla_verbatimplablue_1000_175_p": [
-      "55322",
-      "55332"
-    ]
-  }
+    "color_hex": {
+        "verbatim_pla_plablue_1000_175_p": "2C3294",
+        "verbatim_pla_verbatimplablue_1000_175_p": "1900ff"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_plablue_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplablue_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_plablue_1000_175_p": null,
+        "verbatim_pla_verbatimplablue_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_plablue_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplablue_1000_175_p": null
+    },
+    "codes": {
+        "verbatim_pla_plablue_1000_175_p": ["55322"],
+        "verbatim_pla_verbatimplablue_1000_175_p": ["55322", "55332"]
+    }
 }
 ```
 
@@ -904,50 +623,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_pla_plagreen_1000_175_p`; Mixed1.75/2.85 identifiers; extra55334 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_plagreen_1000_175_p`|`PLA {color_name}`|`Green`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplagreen_1000_175_p`|`Verbatim PLA {color_name}`|`Green`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_plagreen_1000_175_p`         | `PLA {color_name}`          | `Green`      | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplagreen_1000_175_p` | `Verbatim PLA {color_name}` | `Green`      | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_plagreen_1000_175_p": "739549",
-    "verbatim_pla_verbatimplagreen_1000_175_p": "005900"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_plagreen_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplagreen_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_plagreen_1000_175_p": null,
-    "verbatim_pla_verbatimplagreen_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_plagreen_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplagreen_1000_175_p": null
-  },
-  "codes": {
-    "verbatim_pla_plagreen_1000_175_p": [
-      "55324"
-    ],
-    "verbatim_pla_verbatimplagreen_1000_175_p": [
-      "55324",
-      "55334"
-    ]
-  }
+    "color_hex": {
+        "verbatim_pla_plagreen_1000_175_p": "739549",
+        "verbatim_pla_verbatimplagreen_1000_175_p": "005900"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_plagreen_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplagreen_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_plagreen_1000_175_p": null,
+        "verbatim_pla_verbatimplagreen_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_plagreen_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplagreen_1000_175_p": null
+    },
+    "codes": {
+        "verbatim_pla_plagreen_1000_175_p": ["55324"],
+        "verbatim_pla_verbatimplagreen_1000_175_p": ["55324", "55334"]
+    }
 }
 ```
 
@@ -955,45 +659,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `verbatim_pla_planatural/transparent_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_planatural/transparent_1000_175_p`|`PLA {color_name}`|`Natural/Transparent`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplanaturaltransparent_1000_175_p`|`Verbatim PLA {color_name}`|`Natural Transparent`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
+| ID                                                      | Source template             | Source color          | Axes / upstream                                                                                                                    |
+| ------------------------------------------------------- | --------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_planatural/transparent_1000_175_p`        | `PLA {color_name}`          | `Natural/Transparent` | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplanaturaltransparent_1000_175_p` | `Verbatim PLA {color_name}` | `Natural Transparent` | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_planatural/transparent_1000_175_p": "DFDFD3",
-    "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": "dbfbff"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_planatural/transparent_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_planatural/transparent_1000_175_p": null,
-    "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_planatural/transparent_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": null
-  },
-  "translucent": {
-    "verbatim_pla_planatural/transparent_1000_175_p": false,
-    "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": true
-  }
+    "color_hex": {
+        "verbatim_pla_planatural/transparent_1000_175_p": "DFDFD3",
+        "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": "dbfbff"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_planatural/transparent_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_planatural/transparent_1000_175_p": null,
+        "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_planatural/transparent_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": null
+    },
+    "translucent": {
+        "verbatim_pla_planatural/transparent_1000_175_p": false,
+        "verbatim_pla_verbatimplanaturaltransparent_1000_175_p": true
+    }
 }
 ```
 
@@ -1001,50 +697,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_pla_plared_1000_175_p`; Mixed1.75/2.85 identifiers; extra55330 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplared_1000_175_p`|`Verbatim PLA {color_name}`|`Red`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_plared_1000_175_p`         | `PLA {color_name}`          | `Red`        | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplared_1000_175_p` | `Verbatim PLA {color_name}` | `Red`        | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_plared_1000_175_p": "E60000",
-    "verbatim_pla_verbatimplared_1000_175_p": "ff0000"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_plared_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplared_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_plared_1000_175_p": null,
-    "verbatim_pla_verbatimplared_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_plared_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplared_1000_175_p": null
-  },
-  "codes": {
-    "verbatim_pla_plared_1000_175_p": [
-      "55320"
-    ],
-    "verbatim_pla_verbatimplared_1000_175_p": [
-      "55320",
-      "55330"
-    ]
-  }
+    "color_hex": {
+        "verbatim_pla_plared_1000_175_p": "E60000",
+        "verbatim_pla_verbatimplared_1000_175_p": "ff0000"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_plared_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplared_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_plared_1000_175_p": null,
+        "verbatim_pla_verbatimplared_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_plared_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplared_1000_175_p": null
+    },
+    "codes": {
+        "verbatim_pla_plared_1000_175_p": ["55320"],
+        "verbatim_pla_verbatimplared_1000_175_p": ["55320", "55330"]
+    }
 }
 ```
 
@@ -1052,50 +733,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `verbatim_pla_plawhite_1000_175_p`; Mixed1.75/2.85 identifiers; extra55328 remains on live2.85 same-color row. Exact scoped reconciliation deferred..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`verbatim_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`verbatim_pla_verbatimplawhite_1000_175_p`|`Verbatim PLA {color_name}`|`White`|{"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `verbatim_pla_plawhite_1000_175_p`         | `PLA {color_name}`          | `White`      | {"source_file": "verbatim.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False  |
+| `verbatim_pla_verbatimplawhite_1000_175_p` | `Verbatim PLA {color_name}` | `White`      | {"source_file": "verbatim.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 7, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "verbatim_pla_plawhite_1000_175_p": "FFFFFF",
-    "verbatim_pla_verbatimplawhite_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "verbatim_pla_plawhite_1000_175_p": [
-      190,
-      230
-    ],
-    "verbatim_pla_verbatimplawhite_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp": {
-    "verbatim_pla_plawhite_1000_175_p": null,
-    "verbatim_pla_verbatimplawhite_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "verbatim_pla_plawhite_1000_175_p": [
-      50,
-      70
-    ],
-    "verbatim_pla_verbatimplawhite_1000_175_p": null
-  },
-  "codes": {
-    "verbatim_pla_plawhite_1000_175_p": [
-      "55315"
-    ],
-    "verbatim_pla_verbatimplawhite_1000_175_p": [
-      "55315",
-      "55328"
-    ]
-  }
+    "color_hex": {
+        "verbatim_pla_plawhite_1000_175_p": "FFFFFF",
+        "verbatim_pla_verbatimplawhite_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "verbatim_pla_plawhite_1000_175_p": [190, 230],
+        "verbatim_pla_verbatimplawhite_1000_175_p": [200, 220]
+    },
+    "bed_temp": {
+        "verbatim_pla_plawhite_1000_175_p": null,
+        "verbatim_pla_verbatimplawhite_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "verbatim_pla_plawhite_1000_175_p": [50, 70],
+        "verbatim_pla_verbatimplawhite_1000_175_p": null
+    },
+    "codes": {
+        "verbatim_pla_plawhite_1000_175_p": ["55315"],
+        "verbatim_pla_verbatimplawhite_1000_175_p": ["55315", "55328"]
+    }
 }
 ```
 
@@ -1103,84 +769,69 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "verbatim_petg_petgbluetransparent_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          225,
-          245
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 90
-      },
-      "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-pet-g-filament-175-mm-black-55052",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "verbatim_pla_planatural/transparent_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          220
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 60
-      },
-      "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-pla-filament-175mm-1kg-black-55318",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "verbatim_abs_absgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 90
-      },
-      "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-abs-filament-175mm-1kg-black-55026",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "verbatim_abs_absblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 90
-      },
-      "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-abs-filament-175mm-1kg-black-55026",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "verbatim_abs_absred_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 90
-      },
-      "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-abs-filament-175mm-1kg-black-55026",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "verbatim_petg_petgbluetransparent_1000_175_p",
+            "values": {
+                "extruder_temp_range": [225, 245],
+                "bed_temp_range": null,
+                "bed_temp": 90
+            },
+            "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-pet-g-filament-175-mm-black-55052",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "verbatim_pla_planatural/transparent_1000_175_p",
+            "values": {
+                "extruder_temp_range": [200, 220],
+                "bed_temp_range": null,
+                "bed_temp": 60
+            },
+            "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-pla-filament-175mm-1kg-black-55318",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "verbatim_abs_absgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 260],
+                "bed_temp_range": null,
+                "bed_temp": 90
+            },
+            "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-abs-filament-175mm-1kg-black-55026",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "verbatim_abs_absblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 260],
+                "bed_temp_range": null,
+                "bed_temp": 90
+            },
+            "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-abs-filament-175mm-1kg-black-55026",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "verbatim_abs_absred_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 260],
+                "bed_temp_range": null,
+                "bed_temp": 90
+            },
+            "source": "https://www.verbatim-europe.com/en/3d/products/verbatim-abs-filament-175mm-1kg-black-55026",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

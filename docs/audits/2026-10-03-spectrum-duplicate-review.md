@@ -18,7 +18,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -26,54 +26,47 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `spectrum_petg_ptfesignalwhite_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`spectrum_petg_petg/ptfesignalwhite_1000_175_c`|`PETG {color_name}`|`/PTFE Signal White`|{"source_file": "spectrum.json", "definition_index": 45, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`spectrum_petg_ptfesignalwhite_1000_175_c`|`PTFE {color_name}`|`Signal White`|{"source_file": "spectrum.json", "definition_index": 55, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-
-
+| ID                                              | Source template     | Source color         | Axes / upstream                                                                                                                    |
+| ----------------------------------------------- | ------------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `spectrum_petg_petg/ptfesignalwhite_1000_175_c` | `PETG {color_name}` | `/PTFE Signal White` | {"source_file": "spectrum.json", "definition_index": 45, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
+| `spectrum_petg_ptfesignalwhite_1000_175_c`      | `PTFE {color_name}` | `Signal White`       | {"source_file": "spectrum.json", "definition_index": 55, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": 1.27,
-    "spectrum_petg_ptfesignalwhite_1000_175_c": 1.32
-  },
-  "color_hex": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": "EFEFEF",
-    "spectrum_petg_ptfesignalwhite_1000_175_c": "D9DBD8"
-  },
-  "extruder_temp": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
-    "spectrum_petg_ptfesignalwhite_1000_175_c": 240
-  },
-  "extruder_temp_range": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": [
-      220,
-      250
-    ],
-    "spectrum_petg_ptfesignalwhite_1000_175_c": null
-  },
-  "bed_temp": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
-    "spectrum_petg_ptfesignalwhite_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "spectrum_petg_ptfesignalwhite_1000_175_c": null
-  },
-  "sds_url": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
-    "spectrum_petg_ptfesignalwhite_1000_175_c": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_msds_spectrum_petg_ptfe.pdf"
-  },
-  "tds_url": {
-    "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
-    "spectrum_petg_ptfesignalwhite_1000_175_c": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_petg_ptfe.pdf"
-  }
+    "density": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": 1.27,
+        "spectrum_petg_ptfesignalwhite_1000_175_c": 1.32
+    },
+    "color_hex": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": "EFEFEF",
+        "spectrum_petg_ptfesignalwhite_1000_175_c": "D9DBD8"
+    },
+    "extruder_temp": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
+        "spectrum_petg_ptfesignalwhite_1000_175_c": 240
+    },
+    "extruder_temp_range": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": [220, 250],
+        "spectrum_petg_ptfesignalwhite_1000_175_c": null
+    },
+    "bed_temp": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
+        "spectrum_petg_ptfesignalwhite_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": [70, 90],
+        "spectrum_petg_ptfesignalwhite_1000_175_c": null
+    },
+    "sds_url": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
+        "spectrum_petg_ptfesignalwhite_1000_175_c": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_msds_spectrum_petg_ptfe.pdf"
+    },
+    "tds_url": {
+        "spectrum_petg_petg/ptfesignalwhite_1000_175_c": null,
+        "spectrum_petg_ptfesignalwhite_1000_175_c": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_petg_ptfe.pdf"
+    }
 }
 ```
 
@@ -81,8 +74,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

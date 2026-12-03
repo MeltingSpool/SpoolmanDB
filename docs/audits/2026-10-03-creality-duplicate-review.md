@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`creality_pla_plagray_1000_175_r`|`PLA {color_name}`|`Gray`|{"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`creality_pla_plagrey_1000_175_r`|`PLA {color_name}`|`Grey`|{"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `creality_pla_plagray_1000_175_r` | `PLA {color_name}` | `Gray`       | {"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `creality_pla_plagrey_1000_175_r` | `PLA {color_name}` | `Grey`       | {"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "creality_pla_plagray_1000_175_r": "959FA1",
-    "creality_pla_plagrey_1000_175_r": "ACB1BA"
-  }
+    "color_hex": {
+        "creality_pla_plagray_1000_175_r": "959FA1",
+        "creality_pla_plagrey_1000_175_r": "ACB1BA"
+    }
 }
 ```
 
@@ -46,20 +45,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`creality_pla_plagray_1000_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`creality_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `creality_pla_plagray_1000_175_p` | `PLA {color_name}` | `Gray`       | {"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `creality_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "creality.json", "definition_index": 18, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "creality_pla_plagray_1000_175_p": "959FA1",
-    "creality_pla_plagrey_1000_175_p": "ACB1BA"
-  }
+    "color_hex": {
+        "creality_pla_plagray_1000_175_p": "959FA1",
+        "creality_pla_plagrey_1000_175_p": "ACB1BA"
+    }
 }
 ```
 
@@ -67,8 +65,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

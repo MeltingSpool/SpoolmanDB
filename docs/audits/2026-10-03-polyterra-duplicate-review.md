@@ -17,9 +17,9 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`polyterra_pla_polyterrasapphireblue_1000_175_c`|`polyterra_pla_plasapphireblue_1000_175_c`|`polyterra.json::PolyTerra::Polyterra {color_name}::Polyterra Sapphire Blue::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                       | Survivor                                   | Original baseline key                                                                                           |
+| ------------------------------------------------ | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| `polyterra_pla_polyterrasapphireblue_1000_175_c` | `polyterra_pla_plasapphireblue_1000_175_c` | `polyterra.json::PolyTerra::Polyterra {color_name}::Polyterra Sapphire Blue::PLA::1000::1.75::cardboard::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -27,20 +27,21 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `polyterra_pla_plasapphireblue_1000_175_c`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polyterra_pla_plasapphireblue_1000_175_c`|`PLA {color_name}`|`Sapphire Blue`|{"source_file": "polyterra.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 17, "compiled_records": 17} / False|
-|`polyterra_pla_polyterrasapphireblue_1000_175_c`|`Polyterra {color_name}`|`Sapphire Blue`|{"source_file": "polyterra.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
+| ID                                               | Source template          | Source color    | Axes / upstream                                                                                                                      |
+| ------------------------------------------------ | ------------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `polyterra_pla_plasapphireblue_1000_175_c`       | `PLA {color_name}`       | `Sapphire Blue` | {"source_file": "polyterra.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 17, "compiled_records": 17} / False |
+| `polyterra_pla_polyterrasapphireblue_1000_175_c` | `Polyterra {color_name}` | `Sapphire Blue` | {"source_file": "polyterra.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polyterra_pla_plasapphireblue_1000_175_c": "2191db",
-    "polyterra_pla_polyterrasapphireblue_1000_175_c": "808080"
-  }
+    "color_hex": {
+        "polyterra_pla_plasapphireblue_1000_175_c": "2191db",
+        "polyterra_pla_polyterrasapphireblue_1000_175_c": "808080"
+    }
 }
 ```
 
@@ -48,8 +49,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

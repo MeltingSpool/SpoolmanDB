@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`r3d_petg_petggray_1000_175_c`|`PETG {color_name}`|`Gray`|{"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False|
-|`r3d_petg_petggrey_1000_175_c`|`PETG {color_name}`|`Grey`|{"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False|
-
-
+| ID                             | Source template     | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `r3d_petg_petggray_1000_175_c` | `PETG {color_name}` | `Gray`       | {"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False |
+| `r3d_petg_petggrey_1000_175_c` | `PETG {color_name}` | `Grey`       | {"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "r3d_petg_petggray_1000_175_c": "E7EAF2",
-    "r3d_petg_petggrey_1000_175_c": "808080"
-  }
+    "color_hex": {
+        "r3d_petg_petggray_1000_175_c": "E7EAF2",
+        "r3d_petg_petggrey_1000_175_c": "808080"
+    }
 }
 ```
 
@@ -46,20 +45,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`r3d_petg_petggray_1000_175_p`|`PETG {color_name}`|`Gray`|{"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False|
-|`r3d_petg_petggrey_1000_175_p`|`PETG {color_name}`|`Grey`|{"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False|
-
-
+| ID                             | Source template     | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `r3d_petg_petggray_1000_175_p` | `PETG {color_name}` | `Gray`       | {"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False |
+| `r3d_petg_petggrey_1000_175_p` | `PETG {color_name}` | `Grey`       | {"source_file": "r3d.json", "definition_index": 10, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "r3d_petg_petggray_1000_175_p": "E7EAF2",
-    "r3d_petg_petggrey_1000_175_p": "808080"
-  }
+    "color_hex": {
+        "r3d_petg_petggray_1000_175_p": "E7EAF2",
+        "r3d_petg_petggrey_1000_175_p": "808080"
+    }
 }
 ```
 
@@ -67,8 +65,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

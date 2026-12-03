@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`arianeplast_pla_plagray_2300_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-|`arianeplast_pla_plagrey_2300_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-
-
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `arianeplast_pla_plagray_2300_175_p` | `PLA {color_name}` | `Gray`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
+| `arianeplast_pla_plagrey_2300_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "arianeplast_pla_plagray_2300_175_p": "545F67",
-    "arianeplast_pla_plagrey_2300_175_p": "808080"
-  }
+    "color_hex": {
+        "arianeplast_pla_plagray_2300_175_p": "545F67",
+        "arianeplast_pla_plagrey_2300_175_p": "808080"
+    }
 }
 ```
 
@@ -46,20 +45,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`arianeplast_pla_plagray_1000_285_p`|`PLA {color_name}`|`Gray`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-|`arianeplast_pla_plagrey_1000_285_p`|`PLA {color_name}`|`Grey`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-
-
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `arianeplast_pla_plagray_1000_285_p` | `PLA {color_name}` | `Gray`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
+| `arianeplast_pla_plagrey_1000_285_p` | `PLA {color_name}` | `Grey`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "arianeplast_pla_plagray_1000_285_p": "545F67",
-    "arianeplast_pla_plagrey_1000_285_p": "808080"
-  }
+    "color_hex": {
+        "arianeplast_pla_plagray_1000_285_p": "545F67",
+        "arianeplast_pla_plagrey_1000_285_p": "808080"
+    }
 }
 ```
 
@@ -67,20 +65,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`arianeplast_pla_plagray_1000_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-|`arianeplast_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-
-
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `arianeplast_pla_plagray_1000_175_p` | `PLA {color_name}` | `Gray`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
+| `arianeplast_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "arianeplast_pla_plagray_1000_175_p": "545F67",
-    "arianeplast_pla_plagrey_1000_175_p": "808080"
-  }
+    "color_hex": {
+        "arianeplast_pla_plagray_1000_175_p": "545F67",
+        "arianeplast_pla_plagrey_1000_175_p": "808080"
+    }
 }
 ```
 
@@ -88,20 +85,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`arianeplast_pla_plagray_2300_285_p`|`PLA {color_name}`|`Gray`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-|`arianeplast_pla_plagrey_2300_285_p`|`PLA {color_name}`|`Grey`|{"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False|
-
-
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `arianeplast_pla_plagray_2300_285_p` | `PLA {color_name}` | `Gray`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
+| `arianeplast_pla_plagrey_2300_285_p` | `PLA {color_name}` | `Grey`       | {"source_file": "arianeplast.json", "definition_index": 0, "weights": 2, "diameters": 2, "colors": 73, "compiled_records": 292} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "arianeplast_pla_plagray_2300_285_p": "545F67",
-    "arianeplast_pla_plagrey_2300_285_p": "808080"
-  }
+    "color_hex": {
+        "arianeplast_pla_plagray_2300_285_p": "545F67",
+        "arianeplast_pla_plagrey_2300_285_p": "808080"
+    }
 }
 ```
 
@@ -109,8 +105,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`flashforge_pla_pla-gray_500_175_p`|`PLA - {color_name}`|`Gray`|{"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True|
-|`flashforge_pla_pla-grey_500_175_p`|`PLA - {color_name}`|`Grey`|{"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True|
-
-
+| ID                                  | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `flashforge_pla_pla-gray_500_175_p` | `PLA - {color_name}` | `Gray`       | {"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True |
+| `flashforge_pla_pla-grey_500_175_p` | `PLA - {color_name}` | `Grey`       | {"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "flashforge_pla_pla-gray_500_175_p": "515F6C",
-    "flashforge_pla_pla-grey_500_175_p": "4D6383"
-  }
+    "color_hex": {
+        "flashforge_pla_pla-gray_500_175_p": "515F6C",
+        "flashforge_pla_pla-grey_500_175_p": "4D6383"
+    }
 }
 ```
 
@@ -46,20 +45,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`flashforge_pla_pla-gray_1000_175_p`|`PLA - {color_name}`|`Gray`|{"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True|
-|`flashforge_pla_pla-grey_1000_175_p`|`PLA - {color_name}`|`Grey`|{"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True|
-
-
+| ID                                   | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `flashforge_pla_pla-gray_1000_175_p` | `PLA - {color_name}` | `Gray`       | {"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True |
+| `flashforge_pla_pla-grey_1000_175_p` | `PLA - {color_name}` | `Grey`       | {"source_file": "flashforge.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / True |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "flashforge_pla_pla-gray_1000_175_p": "515F6C",
-    "flashforge_pla_pla-grey_1000_175_p": "4D6383"
-  }
+    "color_hex": {
+        "flashforge_pla_pla-gray_1000_175_p": "515F6C",
+        "flashforge_pla_pla-grey_1000_175_p": "4D6383"
+    }
 }
 ```
 
@@ -67,8 +65,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

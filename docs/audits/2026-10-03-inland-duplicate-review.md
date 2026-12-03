@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`inland_pla_plabasicgray_1000_175_c`|`PLA Basic {color_name}`|`Gray`|{"source_file": "inland.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`inland_pla_plabasicgrey_1000_175_c`|`PLA Basic {color_name}`|`Grey`|{"source_file": "inland.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-
-
+| ID                                   | Source template          | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------ | ------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `inland_pla_plabasicgray_1000_175_c` | `PLA Basic {color_name}` | `Gray`       | {"source_file": "inland.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `inland_pla_plabasicgrey_1000_175_c` | `PLA Basic {color_name}` | `Grey`       | {"source_file": "inland.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "inland_pla_plabasicgray_1000_175_c": "808080",
-    "inland_pla_plabasicgrey_1000_175_c": "585B69"
-  }
+    "color_hex": {
+        "inland_pla_plabasicgray_1000_175_c": "808080",
+        "inland_pla_plabasicgrey_1000_175_c": "585B69"
+    }
 }
 ```
 
@@ -46,8 +45,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

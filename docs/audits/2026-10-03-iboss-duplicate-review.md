@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,31 +25,27 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`iboss_pla+_silkdualred/green_1000_175_p`|`Silk Dual {color_name}`|`Red / Green`|{"source_file": "iboss.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`iboss_pla+_silkdualredgreen_1000_175_p`|`Silk Dual {color_name}`|`Red Green`|{"source_file": "iboss.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                        | Source template          | Source color  | Axes / upstream                                                                                                                   |
+| ----------------------------------------- | ------------------------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `iboss_pla+_silkdualred/green_1000_175_p` | `Silk Dual {color_name}` | `Red / Green` | {"source_file": "iboss.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `iboss_pla+_silkdualredgreen_1000_175_p`  | `Silk Dual {color_name}` | `Red Green`   | {"source_file": "iboss.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "iboss_pla+_silkdualred/green_1000_175_p": null,
-    "iboss_pla+_silkdualredgreen_1000_175_p": "66ff8c"
-  },
-  "color_hexes": {
-    "iboss_pla+_silkdualred/green_1000_175_p": [
-      "ff0000",
-      "008000"
-    ],
-    "iboss_pla+_silkdualredgreen_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "iboss_pla+_silkdualred/green_1000_175_p": "longitudinal",
-    "iboss_pla+_silkdualredgreen_1000_175_p": null
-  }
+    "color_hex": {
+        "iboss_pla+_silkdualred/green_1000_175_p": null,
+        "iboss_pla+_silkdualredgreen_1000_175_p": "66ff8c"
+    },
+    "color_hexes": {
+        "iboss_pla+_silkdualred/green_1000_175_p": ["ff0000", "008000"],
+        "iboss_pla+_silkdualredgreen_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "iboss_pla+_silkdualred/green_1000_175_p": "longitudinal",
+        "iboss_pla+_silkdualredgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -57,8 +53,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

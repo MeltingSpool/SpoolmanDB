@@ -19,7 +19,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -27,31 +27,27 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_absdarkblue(luminous)_500_175_p`|`ABS {color_name}`|`Dark Blue (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_absdarkblueluminous_500_175_p`|`ABS {color_name}`|`Dark Blue Luminous`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-
-
+| ID                                             | Source template    | Source color           | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------ | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_absdarkblue(luminous)_500_175_p` | `ABS {color_name}` | `Dark Blue (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_absdarkblueluminous_500_175_p`   | `ABS {color_name}` | `Dark Blue Luminous`   | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_absdarkblue(luminous)_500_175_p": "0066D9",
-    "filatech_abs_absdarkblueluminous_500_175_p": "1e90ff"
-  },
-  "glow": {
-    "filatech_abs_absdarkblue(luminous)_500_175_p": false,
-    "filatech_abs_absdarkblueluminous_500_175_p": true
-  },
-  "codes": {
-    "filatech_abs_absdarkblue(luminous)_500_175_p": null,
-    "filatech_abs_absdarkblueluminous_500_175_p": [
-      "AB110502",
-      "AB120502"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_absdarkblue(luminous)_500_175_p": "0066D9",
+        "filatech_abs_absdarkblueluminous_500_175_p": "1e90ff"
+    },
+    "glow": {
+        "filatech_abs_absdarkblue(luminous)_500_175_p": false,
+        "filatech_abs_absdarkblueluminous_500_175_p": true
+    },
+    "codes": {
+        "filatech_abs_absdarkblue(luminous)_500_175_p": null,
+        "filatech_abs_absdarkblueluminous_500_175_p": ["AB110502", "AB120502"]
+    }
 }
 ```
 
@@ -59,31 +55,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_absdarkblue(luminous)_1000_175_p`|`ABS {color_name}`|`Dark Blue (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_absdarkblueluminous_1000_175_p`|`ABS {color_name}`|`Dark Blue Luminous`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-
-
+| ID                                              | Source template    | Source color           | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | ------------------ | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_absdarkblue(luminous)_1000_175_p` | `ABS {color_name}` | `Dark Blue (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_absdarkblueluminous_1000_175_p`   | `ABS {color_name}` | `Dark Blue Luminous`   | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_absdarkblue(luminous)_1000_175_p": "0066D9",
-    "filatech_abs_absdarkblueluminous_1000_175_p": "1e90ff"
-  },
-  "glow": {
-    "filatech_abs_absdarkblue(luminous)_1000_175_p": false,
-    "filatech_abs_absdarkblueluminous_1000_175_p": true
-  },
-  "codes": {
-    "filatech_abs_absdarkblue(luminous)_1000_175_p": null,
-    "filatech_abs_absdarkblueluminous_1000_175_p": [
-      "AB110502",
-      "AB120502"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_absdarkblue(luminous)_1000_175_p": "0066D9",
+        "filatech_abs_absdarkblueluminous_1000_175_p": "1e90ff"
+    },
+    "glow": {
+        "filatech_abs_absdarkblue(luminous)_1000_175_p": false,
+        "filatech_abs_absdarkblueluminous_1000_175_p": true
+    },
+    "codes": {
+        "filatech_abs_absdarkblue(luminous)_1000_175_p": null,
+        "filatech_abs_absdarkblueluminous_1000_175_p": ["AB110502", "AB120502"]
+    }
 }
 ```
 
@@ -91,31 +83,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_absdarkgreen(luminous)_1000_175_p`|`ABS {color_name}`|`Dark Green (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_absdarkgreenluminous_1000_175_p`|`ABS {color_name}`|`Dark Green Luminous`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-
-
+| ID                                               | Source template    | Source color            | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ------------------ | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_absdarkgreen(luminous)_1000_175_p` | `ABS {color_name}` | `Dark Green (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_absdarkgreenluminous_1000_175_p`   | `ABS {color_name}` | `Dark Green Luminous`   | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_absdarkgreen(luminous)_1000_175_p": "06B100",
-    "filatech_abs_absdarkgreenluminous_1000_175_p": "39ff14"
-  },
-  "glow": {
-    "filatech_abs_absdarkgreen(luminous)_1000_175_p": false,
-    "filatech_abs_absdarkgreenluminous_1000_175_p": true
-  },
-  "codes": {
-    "filatech_abs_absdarkgreen(luminous)_1000_175_p": null,
-    "filatech_abs_absdarkgreenluminous_1000_175_p": [
-      "AB110602",
-      "AB120602"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_absdarkgreen(luminous)_1000_175_p": "06B100",
+        "filatech_abs_absdarkgreenluminous_1000_175_p": "39ff14"
+    },
+    "glow": {
+        "filatech_abs_absdarkgreen(luminous)_1000_175_p": false,
+        "filatech_abs_absdarkgreenluminous_1000_175_p": true
+    },
+    "codes": {
+        "filatech_abs_absdarkgreen(luminous)_1000_175_p": null,
+        "filatech_abs_absdarkgreenluminous_1000_175_p": ["AB110602", "AB120602"]
+    }
 }
 ```
 
@@ -123,31 +111,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_absdarkgreen(luminous)_500_175_p`|`ABS {color_name}`|`Dark Green (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_absdarkgreenluminous_500_175_p`|`ABS {color_name}`|`Dark Green Luminous`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-
-
+| ID                                              | Source template    | Source color            | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | ------------------ | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_absdarkgreen(luminous)_500_175_p` | `ABS {color_name}` | `Dark Green (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_absdarkgreenluminous_500_175_p`   | `ABS {color_name}` | `Dark Green Luminous`   | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_absdarkgreen(luminous)_500_175_p": "06B100",
-    "filatech_abs_absdarkgreenluminous_500_175_p": "39ff14"
-  },
-  "glow": {
-    "filatech_abs_absdarkgreen(luminous)_500_175_p": false,
-    "filatech_abs_absdarkgreenluminous_500_175_p": true
-  },
-  "codes": {
-    "filatech_abs_absdarkgreen(luminous)_500_175_p": null,
-    "filatech_abs_absdarkgreenluminous_500_175_p": [
-      "AB110602",
-      "AB120602"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_absdarkgreen(luminous)_500_175_p": "06B100",
+        "filatech_abs_absdarkgreenluminous_500_175_p": "39ff14"
+    },
+    "glow": {
+        "filatech_abs_absdarkgreen(luminous)_500_175_p": false,
+        "filatech_abs_absdarkgreenluminous_500_175_p": true
+    },
+    "codes": {
+        "filatech_abs_absdarkgreen(luminous)_500_175_p": null,
+        "filatech_abs_absdarkgreenluminous_500_175_p": ["AB110602", "AB120602"]
+    }
 }
 ```
 
@@ -155,30 +139,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_absdarkyellow(luminous)_1000_175_p`|`ABS {color_name}`|`Dark Yellow (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_absdarkyellowluminous_1000_175_p`|`ABS {color_name}`|`Dark Yellow Luminous`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-
-
+| ID                                                | Source template    | Source color             | Axes / upstream                                                                                                                     |
+| ------------------------------------------------- | ------------------ | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_absdarkyellow(luminous)_1000_175_p` | `ABS {color_name}` | `Dark Yellow (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_absdarkyellowluminous_1000_175_p`   | `ABS {color_name}` | `Dark Yellow Luminous`   | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_absdarkyellow(luminous)_1000_175_p": "FADB24",
-    "filatech_abs_absdarkyellowluminous_1000_175_p": "ffff33"
-  },
-  "glow": {
-    "filatech_abs_absdarkyellow(luminous)_1000_175_p": false,
-    "filatech_abs_absdarkyellowluminous_1000_175_p": true
-  },
-  "codes": {
-    "filatech_abs_absdarkyellow(luminous)_1000_175_p": null,
-    "filatech_abs_absdarkyellowluminous_1000_175_p": [
-      "AB120402"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_absdarkyellow(luminous)_1000_175_p": "FADB24",
+        "filatech_abs_absdarkyellowluminous_1000_175_p": "ffff33"
+    },
+    "glow": {
+        "filatech_abs_absdarkyellow(luminous)_1000_175_p": false,
+        "filatech_abs_absdarkyellowluminous_1000_175_p": true
+    },
+    "codes": {
+        "filatech_abs_absdarkyellow(luminous)_1000_175_p": null,
+        "filatech_abs_absdarkyellowluminous_1000_175_p": ["AB120402"]
+    }
 }
 ```
 
@@ -186,30 +167,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_absdarkyellow(luminous)_500_175_p`|`ABS {color_name}`|`Dark Yellow (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_absdarkyellowluminous_500_175_p`|`ABS {color_name}`|`Dark Yellow Luminous`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-
-
+| ID                                               | Source template    | Source color             | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ------------------ | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_absdarkyellow(luminous)_500_175_p` | `ABS {color_name}` | `Dark Yellow (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_absdarkyellowluminous_500_175_p`   | `ABS {color_name}` | `Dark Yellow Luminous`   | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_absdarkyellow(luminous)_500_175_p": "FADB24",
-    "filatech_abs_absdarkyellowluminous_500_175_p": "ffff33"
-  },
-  "glow": {
-    "filatech_abs_absdarkyellow(luminous)_500_175_p": false,
-    "filatech_abs_absdarkyellowluminous_500_175_p": true
-  },
-  "codes": {
-    "filatech_abs_absdarkyellow(luminous)_500_175_p": null,
-    "filatech_abs_absdarkyellowluminous_500_175_p": [
-      "AB120402"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_absdarkyellow(luminous)_500_175_p": "FADB24",
+        "filatech_abs_absdarkyellowluminous_500_175_p": "ffff33"
+    },
+    "glow": {
+        "filatech_abs_absdarkyellow(luminous)_500_175_p": false,
+        "filatech_abs_absdarkyellowluminous_500_175_p": true
+    },
+    "codes": {
+        "filatech_abs_absdarkyellow(luminous)_500_175_p": null,
+        "filatech_abs_absdarkyellowluminous_500_175_p": ["AB120402"]
+    }
 }
 ```
 
@@ -217,22 +195,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshyperblack_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshyperblack_1000_175_p`|`ABS {color_name}`|`Hyper Black`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabsblack_1000_175_p`|`Hyper ABS {color_name}`|`Black`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                      | Source template          | Source color  | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ------------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshyperblack_1000_175_p` | `ABS {color_name}`       | `Hyper Black` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabsblack_1000_175_p` | `Hyper ABS {color_name}` | `Black`       | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "codes": {
-    "filatech_abs_abshyperblack_1000_175_p": null,
-    "filatech_abs_hyperabsblack_1000_175_p": [
-      "HB120200"
-    ]
-  }
+    "codes": {
+        "filatech_abs_abshyperblack_1000_175_p": null,
+        "filatech_abs_hyperabsblack_1000_175_p": ["HB120200"]
+    }
 }
 ```
 
@@ -240,30 +215,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshyperdarkorange(luminous)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshyperdarkorange(luminous)_1000_175_p`|`ABS {color_name}`|`Hyper Dark Orange (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabsdarkorange(luminous)_1000_175_p`|`Hyper ABS {color_name}`|`Dark Orange (Luminous)`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                                     | Source template          | Source color                   | Axes / upstream                                                                                                                     |
+| ------------------------------------------------------ | ------------------------ | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshyperdarkorange(luminous)_1000_175_p` | `ABS {color_name}`       | `Hyper Dark Orange (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabsdarkorange(luminous)_1000_175_p` | `Hyper ABS {color_name}` | `Dark Orange (Luminous)`       | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": "FF8E24",
-    "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": "ff4500"
-  },
-  "glow": {
-    "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": false,
-    "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": true
-  },
-  "codes": {
-    "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": null,
-    "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": [
-      "HB120702"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": "FF8E24",
+        "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": "ff4500"
+    },
+    "glow": {
+        "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": false,
+        "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": true
+    },
+    "codes": {
+        "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": null,
+        "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": ["HB120702"]
+    }
 }
 ```
 
@@ -271,30 +243,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshyperdarkyellow(luminous)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshyperdarkyellow(luminous)_1000_175_p`|`ABS {color_name}`|`Hyper Dark Yellow (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabsdarkyellowluminous_1000_175_p`|`Hyper ABS {color_name}`|`Dark Yellow Luminous`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                                     | Source template          | Source color                   | Axes / upstream                                                                                                                     |
+| ------------------------------------------------------ | ------------------------ | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshyperdarkyellow(luminous)_1000_175_p` | `ABS {color_name}`       | `Hyper Dark Yellow (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabsdarkyellowluminous_1000_175_p`   | `Hyper ABS {color_name}` | `Dark Yellow Luminous`         | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": "FADB24",
-    "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": "ffff33"
-  },
-  "glow": {
-    "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": false,
-    "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": true
-  },
-  "codes": {
-    "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": null,
-    "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": [
-      "HB120402"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": "FADB24",
+        "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": "ffff33"
+    },
+    "glow": {
+        "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": false,
+        "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": true
+    },
+    "codes": {
+        "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": null,
+        "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": ["HB120402"]
+    }
 }
 ```
 
@@ -302,26 +271,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshypernaturalwhite_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshypernaturalwhite_1000_175_p`|`ABS {color_name}`|`Hyper Natural White`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabsnaturalwhite_1000_175_p`|`Hyper ABS {color_name}`|`Natural White`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                             | Source template          | Source color          | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------ | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshypernaturalwhite_1000_175_p` | `ABS {color_name}`       | `Hyper Natural White` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabsnaturalwhite_1000_175_p` | `Hyper ABS {color_name}` | `Natural White`       | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_abshypernaturalwhite_1000_175_p": "EFEFEF",
-    "filatech_abs_hyperabsnaturalwhite_1000_175_p": "f5f5dc"
-  },
-  "codes": {
-    "filatech_abs_abshypernaturalwhite_1000_175_p": null,
-    "filatech_abs_hyperabsnaturalwhite_1000_175_p": [
-      "HB120000"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_abshypernaturalwhite_1000_175_p": "EFEFEF",
+        "filatech_abs_hyperabsnaturalwhite_1000_175_p": "f5f5dc"
+    },
+    "codes": {
+        "filatech_abs_abshypernaturalwhite_1000_175_p": null,
+        "filatech_abs_hyperabsnaturalwhite_1000_175_p": ["HB120000"]
+    }
 }
 ```
 
@@ -329,26 +295,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshyperravenblack_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshyperravenblack_1000_175_p`|`ABS {color_name}`|`Hyper Raven Black`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabsravenblack_1000_175_p`|`Hyper ABS {color_name}`|`Raven Black`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                           | Source template          | Source color        | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | ------------------------ | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshyperravenblack_1000_175_p` | `ABS {color_name}`       | `Hyper Raven Black` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabsravenblack_1000_175_p` | `Hyper ABS {color_name}` | `Raven Black`       | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_abshyperravenblack_1000_175_p": "000000",
-    "filatech_abs_hyperabsravenblack_1000_175_p": "808080"
-  },
-  "codes": {
-    "filatech_abs_abshyperravenblack_1000_175_p": null,
-    "filatech_abs_hyperabsravenblack_1000_175_p": [
-      "HB120201"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_abshyperravenblack_1000_175_p": "000000",
+        "filatech_abs_hyperabsravenblack_1000_175_p": "808080"
+    },
+    "codes": {
+        "filatech_abs_abshyperravenblack_1000_175_p": null,
+        "filatech_abs_hyperabsravenblack_1000_175_p": ["HB120201"]
+    }
 }
 ```
 
@@ -356,30 +319,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshyperred(luminous)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshyperred(luminous)_1000_175_p`|`ABS {color_name}`|`Hyper Red (Luminous)`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabsred(luminous)_1000_175_p`|`Hyper ABS {color_name}`|`Red (Luminous)`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                              | Source template          | Source color           | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | ------------------------ | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshyperred(luminous)_1000_175_p` | `ABS {color_name}`       | `Hyper Red (Luminous)` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabsred(luminous)_1000_175_p` | `Hyper ABS {color_name}` | `Red (Luminous)`       | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_abshyperred(luminous)_1000_175_p": "E03F26",
-    "filatech_abs_hyperabsred(luminous)_1000_175_p": "ff1744"
-  },
-  "glow": {
-    "filatech_abs_abshyperred(luminous)_1000_175_p": false,
-    "filatech_abs_hyperabsred(luminous)_1000_175_p": true
-  },
-  "codes": {
-    "filatech_abs_abshyperred(luminous)_1000_175_p": null,
-    "filatech_abs_hyperabsred(luminous)_1000_175_p": [
-      "HB120301"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_abshyperred(luminous)_1000_175_p": "E03F26",
+        "filatech_abs_hyperabsred(luminous)_1000_175_p": "ff1744"
+    },
+    "glow": {
+        "filatech_abs_abshyperred(luminous)_1000_175_p": false,
+        "filatech_abs_hyperabsred(luminous)_1000_175_p": true
+    },
+    "codes": {
+        "filatech_abs_abshyperred(luminous)_1000_175_p": null,
+        "filatech_abs_hyperabsred(luminous)_1000_175_p": ["HB120301"]
+    }
 }
 ```
 
@@ -387,26 +347,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_abs_abshyperwhite_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_abs_abshyperwhite_1000_175_p`|`ABS {color_name}`|`Hyper White`|{"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False|
-|`filatech_abs_hyperabswhite_1000_175_p`|`Hyper ABS {color_name}`|`White`|{"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                      | Source template          | Source color  | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ------------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `filatech_abs_abshyperwhite_1000_175_p` | `ABS {color_name}`       | `Hyper White` | {"source_file": "filatech.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / False |
+| `filatech_abs_hyperabswhite_1000_175_p` | `Hyper ABS {color_name}` | `White`       | {"source_file": "filatech.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_abs_abshyperwhite_1000_175_p": "FFFFFF",
-    "filatech_abs_hyperabswhite_1000_175_p": "ffffff"
-  },
-  "codes": {
-    "filatech_abs_abshyperwhite_1000_175_p": null,
-    "filatech_abs_hyperabswhite_1000_175_p": [
-      "HB120100"
-    ]
-  }
+    "color_hex": {
+        "filatech_abs_abshyperwhite_1000_175_p": "FFFFFF",
+        "filatech_abs_hyperabswhite_1000_175_p": "ffffff"
+    },
+    "codes": {
+        "filatech_abs_abshyperwhite_1000_175_p": null,
+        "filatech_abs_hyperabswhite_1000_175_p": ["HB120100"]
+    }
 }
 ```
 
@@ -414,22 +371,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahyperblack_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplablack_1000_175_p`|`Hyper PLA {color_name}`|`Black`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahyperblack_1000_175_p`|`PLA {color_name}`|`Hyper Black`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                      | Source template          | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplablack_1000_175_p` | `Hyper PLA {color_name}` | `Black`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahyperblack_1000_175_p` | `PLA {color_name}`       | `Hyper Black` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "codes": {
-    "filatech_pla_hyperplablack_1000_175_p": [
-      "HL120200"
-    ],
-    "filatech_pla_plahyperblack_1000_175_p": null
-  }
+    "codes": {
+        "filatech_pla_hyperplablack_1000_175_p": ["HL120200"],
+        "filatech_pla_plahyperblack_1000_175_p": null
+    }
 }
 ```
 
@@ -437,26 +391,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahyperbronzegold_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplabronzegold_1000_175_p`|`Hyper PLA {color_name}`|`Bronze Gold`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahyperbronzegold_1000_175_p`|`PLA {color_name}`|`Hyper Bronze Gold`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                           | Source template          | Source color        | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | ------------------------ | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplabronzegold_1000_175_p` | `Hyper PLA {color_name}` | `Bronze Gold`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahyperbronzegold_1000_175_p` | `PLA {color_name}`       | `Hyper Bronze Gold` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplabronzegold_1000_175_p": "cd7f32",
-    "filatech_pla_plahyperbronzegold_1000_175_p": "6D6E4A"
-  },
-  "codes": {
-    "filatech_pla_hyperplabronzegold_1000_175_p": [
-      "HL121104"
-    ],
-    "filatech_pla_plahyperbronzegold_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplabronzegold_1000_175_p": "cd7f32",
+        "filatech_pla_plahyperbronzegold_1000_175_p": "6D6E4A"
+    },
+    "codes": {
+        "filatech_pla_hyperplabronzegold_1000_175_p": ["HL121104"],
+        "filatech_pla_plahyperbronzegold_1000_175_p": null
+    }
 }
 ```
 
@@ -464,26 +415,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahyperdarkyellow_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperpladarkyellow_1000_175_p`|`Hyper PLA {color_name}`|`Dark Yellow`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahyperdarkyellow_1000_175_p`|`PLA {color_name}`|`Hyper Dark Yellow`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                           | Source template          | Source color        | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | ------------------------ | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperpladarkyellow_1000_175_p` | `Hyper PLA {color_name}` | `Dark Yellow`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahyperdarkyellow_1000_175_p` | `PLA {color_name}`       | `Hyper Dark Yellow` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperpladarkyellow_1000_175_p": "cccc00",
-    "filatech_pla_plahyperdarkyellow_1000_175_p": "FADB24"
-  },
-  "codes": {
-    "filatech_pla_hyperpladarkyellow_1000_175_p": [
-      "HL120403"
-    ],
-    "filatech_pla_plahyperdarkyellow_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperpladarkyellow_1000_175_p": "cccc00",
+        "filatech_pla_plahyperdarkyellow_1000_175_p": "FADB24"
+    },
+    "codes": {
+        "filatech_pla_hyperpladarkyellow_1000_175_p": ["HL120403"],
+        "filatech_pla_plahyperdarkyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -491,26 +439,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahypergrey_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplagray_1000_175_p`|`Hyper PLA {color_name}`|`Gray`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahypergrey_1000_175_p`|`PLA {color_name}`|`Hyper Grey`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplagray_1000_175_p` | `Hyper PLA {color_name}` | `Gray`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahypergrey_1000_175_p` | `PLA {color_name}`       | `Hyper Grey` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplagray_1000_175_p": "808080",
-    "filatech_pla_plahypergrey_1000_175_p": "D6D7D8"
-  },
-  "codes": {
-    "filatech_pla_hyperplagray_1000_175_p": [
-      "HL120800"
-    ],
-    "filatech_pla_plahypergrey_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplagray_1000_175_p": "808080",
+        "filatech_pla_plahypergrey_1000_175_p": "D6D7D8"
+    },
+    "codes": {
+        "filatech_pla_hyperplagray_1000_175_p": ["HL120800"],
+        "filatech_pla_plahypergrey_1000_175_p": null
+    }
 }
 ```
 
@@ -518,30 +463,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahypernaturaltransparent_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplanaturaltransparent_1000_175_p`|`Hyper PLA {color_name}`|`Natural Transparent`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahypernaturaltransparent_1000_175_p`|`PLA {color_name}`|`Hyper Natural Transparent`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                                   | Source template          | Source color                | Axes / upstream                                                                                                                      |
+| ---------------------------------------------------- | ------------------------ | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplanaturaltransparent_1000_175_p` | `Hyper PLA {color_name}` | `Natural Transparent`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahypernaturaltransparent_1000_175_p` | `PLA {color_name}`       | `Hyper Natural Transparent` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplanaturaltransparent_1000_175_p": "ffffff80",
-    "filatech_pla_plahypernaturaltransparent_1000_175_p": "DFDFD3"
-  },
-  "translucent": {
-    "filatech_pla_hyperplanaturaltransparent_1000_175_p": true,
-    "filatech_pla_plahypernaturaltransparent_1000_175_p": false
-  },
-  "codes": {
-    "filatech_pla_hyperplanaturaltransparent_1000_175_p": [
-      "HL120001"
-    ],
-    "filatech_pla_plahypernaturaltransparent_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplanaturaltransparent_1000_175_p": "ffffff80",
+        "filatech_pla_plahypernaturaltransparent_1000_175_p": "DFDFD3"
+    },
+    "translucent": {
+        "filatech_pla_hyperplanaturaltransparent_1000_175_p": true,
+        "filatech_pla_plahypernaturaltransparent_1000_175_p": false
+    },
+    "codes": {
+        "filatech_pla_hyperplanaturaltransparent_1000_175_p": ["HL120001"],
+        "filatech_pla_plahypernaturaltransparent_1000_175_p": null
+    }
 }
 ```
 
@@ -549,26 +491,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahypernaturalwhite_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplanaturalwhite_1000_175_p`|`Hyper PLA {color_name}`|`Natural White`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahypernaturalwhite_1000_175_p`|`PLA {color_name}`|`Hyper Natural White`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                             | Source template          | Source color          | Axes / upstream                                                                                                                      |
+| ---------------------------------------------- | ------------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplanaturalwhite_1000_175_p` | `Hyper PLA {color_name}` | `Natural White`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahypernaturalwhite_1000_175_p` | `PLA {color_name}`       | `Hyper Natural White` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplanaturalwhite_1000_175_p": "f5f5dc",
-    "filatech_pla_plahypernaturalwhite_1000_175_p": "F2EFE9"
-  },
-  "codes": {
-    "filatech_pla_hyperplanaturalwhite_1000_175_p": [
-      "HL120000"
-    ],
-    "filatech_pla_plahypernaturalwhite_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplanaturalwhite_1000_175_p": "f5f5dc",
+        "filatech_pla_plahypernaturalwhite_1000_175_p": "F2EFE9"
+    },
+    "codes": {
+        "filatech_pla_hyperplanaturalwhite_1000_175_p": ["HL120000"],
+        "filatech_pla_plahypernaturalwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -576,26 +515,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahypersnowwhite_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplasnowwhite_1000_175_p`|`Hyper PLA {color_name}`|`Snow White`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahypersnowwhite_1000_175_p`|`PLA {color_name}`|`Hyper Snow White`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                          | Source template          | Source color       | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | ------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplasnowwhite_1000_175_p` | `Hyper PLA {color_name}` | `Snow White`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahypersnowwhite_1000_175_p` | `PLA {color_name}`       | `Hyper Snow White` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplasnowwhite_1000_175_p": "fffafa",
-    "filatech_pla_plahypersnowwhite_1000_175_p": "EFEFEF"
-  },
-  "codes": {
-    "filatech_pla_hyperplasnowwhite_1000_175_p": [
-      "HL120103"
-    ],
-    "filatech_pla_plahypersnowwhite_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplasnowwhite_1000_175_p": "fffafa",
+        "filatech_pla_plahypersnowwhite_1000_175_p": "EFEFEF"
+    },
+    "codes": {
+        "filatech_pla_hyperplasnowwhite_1000_175_p": ["HL120103"],
+        "filatech_pla_plahypersnowwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -603,26 +539,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahyperyellow_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplayellow_1000_175_p`|`Hyper PLA {color_name}`|`Yellow`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahyperyellow_1000_175_p`|`PLA {color_name}`|`Hyper Yellow`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                       | Source template          | Source color   | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------ | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplayellow_1000_175_p` | `Hyper PLA {color_name}` | `Yellow`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahyperyellow_1000_175_p` | `PLA {color_name}`       | `Hyper Yellow` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplayellow_1000_175_p": "ffd700",
-    "filatech_pla_plahyperyellow_1000_175_p": "FFE15B"
-  },
-  "codes": {
-    "filatech_pla_hyperplayellow_1000_175_p": [
-      "HL120400"
-    ],
-    "filatech_pla_plahyperyellow_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplayellow_1000_175_p": "ffd700",
+        "filatech_pla_plahyperyellow_1000_175_p": "FFE15B"
+    },
+    "codes": {
+        "filatech_pla_hyperplayellow_1000_175_p": ["HL120400"],
+        "filatech_pla_plahyperyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -630,30 +563,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `filatech_pla_plahyperyellow(luminous)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_hyperplayellow(luminous)_1000_175_p`|`Hyper PLA {color_name}`|`Yellow (Luminous)`|{"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`filatech_pla_plahyperyellow(luminous)_1000_175_p`|`PLA {color_name}`|`Hyper Yellow (Luminous)`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                                 | Source template          | Source color              | Axes / upstream                                                                                                                      |
+| -------------------------------------------------- | ------------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_hyperplayellow(luminous)_1000_175_p` | `Hyper PLA {color_name}` | `Yellow (Luminous)`       | {"source_file": "filatech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False    |
+| `filatech_pla_plahyperyellow(luminous)_1000_175_p` | `PLA {color_name}`       | `Hyper Yellow (Luminous)` | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_hyperplayellow(luminous)_1000_175_p": "ffff33",
-    "filatech_pla_plahyperyellow(luminous)_1000_175_p": "FBF942"
-  },
-  "glow": {
-    "filatech_pla_hyperplayellow(luminous)_1000_175_p": true,
-    "filatech_pla_plahyperyellow(luminous)_1000_175_p": false
-  },
-  "codes": {
-    "filatech_pla_hyperplayellow(luminous)_1000_175_p": [
-      "HL120401"
-    ],
-    "filatech_pla_plahyperyellow(luminous)_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_hyperplayellow(luminous)_1000_175_p": "ffff33",
+        "filatech_pla_plahyperyellow(luminous)_1000_175_p": "FBF942"
+    },
+    "glow": {
+        "filatech_pla_hyperplayellow(luminous)_1000_175_p": true,
+        "filatech_pla_plahyperyellow(luminous)_1000_175_p": false
+    },
+    "codes": {
+        "filatech_pla_hyperplayellow(luminous)_1000_175_p": ["HL120401"],
+        "filatech_pla_plahyperyellow(luminous)_1000_175_p": null
+    }
 }
 ```
 
@@ -661,26 +591,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_plagray_1000_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-|`filatech_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_plagray_1000_175_p` | `PLA {color_name}` | `Gray`       | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
+| `filatech_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_plagray_1000_175_p": "808080",
-    "filatech_pla_plagrey_1000_175_p": "D6D7D8"
-  },
-  "codes": {
-    "filatech_pla_plagray_1000_175_p": [
-      "PL120800"
-    ],
-    "filatech_pla_plagrey_1000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_plagray_1000_175_p": "808080",
+        "filatech_pla_plagrey_1000_175_p": "D6D7D8"
+    },
+    "codes": {
+        "filatech_pla_plagray_1000_175_p": ["PL120800"],
+        "filatech_pla_plagrey_1000_175_p": null
+    }
 }
 ```
 
@@ -688,26 +615,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filatech_pla_plagray_6000_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-|`filatech_pla_plagrey_6000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `filatech_pla_plagray_6000_175_p` | `PLA {color_name}` | `Gray`       | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
+| `filatech_pla_plagrey_6000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "filatech.json", "definition_index": 11, "weights": 2, "diameters": 1, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filatech_pla_plagray_6000_175_p": "808080",
-    "filatech_pla_plagrey_6000_175_p": "D6D7D8"
-  },
-  "codes": {
-    "filatech_pla_plagray_6000_175_p": [
-      "PL120800"
-    ],
-    "filatech_pla_plagrey_6000_175_p": null
-  }
+    "color_hex": {
+        "filatech_pla_plagray_6000_175_p": "808080",
+        "filatech_pla_plagrey_6000_175_p": "D6D7D8"
+    },
+    "codes": {
+        "filatech_pla_plagray_6000_175_p": ["PL120800"],
+        "filatech_pla_plagrey_6000_175_p": null
+    }
 }
 ```
 
@@ -715,8 +639,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

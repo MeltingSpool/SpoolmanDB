@@ -34,16 +34,16 @@ New contract file `contracts/retired_ids.json`, initially with an empty `retired
 
 ```json
 {
-  "version": 1,
-  "retired": {
-    "<old_id>": {
-      "replaced_by": "<surviving_id>",
-      "reason": "duplicate",
-      "ref": "#66",
-      "source": "<evidence commit SHA or URL>",
-      "retired_key": "<exact original baseline key>"
+    "version": 1,
+    "retired": {
+        "<old_id>": {
+            "replaced_by": "<surviving_id>",
+            "reason": "duplicate",
+            "ref": "#66",
+            "source": "<evidence commit SHA or URL>",
+            "retired_key": "<exact original baseline key>"
+        }
     }
-  }
 }
 ```
 
@@ -90,15 +90,15 @@ New contract file `contracts/not_duplicates.json`, initially empty:
 
 ```json
 {
-  "version": 1,
-  "groups": {
-    "<group-id>": {
-      "ids": ["<first_id>", "<second_id>"],
-      "reason": "<why these are different products>",
-      "ref": "<human review reference>",
-      "source": "<evidence commit SHA or URL>"
+    "version": 1,
+    "groups": {
+        "<group-id>": {
+            "ids": ["<first_id>", "<second_id>"],
+            "reason": "<why these are different products>",
+            "ref": "<human review reference>",
+            "source": "<evidence commit SHA or URL>"
+        }
     }
-  }
 }
 ```
 

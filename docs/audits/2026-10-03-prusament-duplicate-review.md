@@ -17,82 +17,82 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`prusament_petg_petganthracitegrey_1000_175_c`|`prusament_petg_anthracitegrey_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Anthracite Grey::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petganthracitegrey_2000_175_p`|`prusament_petg_anthracitegrey_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Anthracite Grey::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgcarminered_1000_175_c`|`prusament_petg_carminered_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Carmine Red::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgcarminered_2000_175_p`|`prusament_petg_carminered_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Carmine Red::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgchalkyblue_1000_175_c`|`prusament_petg_chalkyblue_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Chalky Blue::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgchalkyblue_2000_175_p`|`prusament_petg_chalkyblue_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Chalky Blue::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgclear_1000_175_c`|`prusament_petg_clear_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Clear::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgclear_2000_175_p`|`prusament_petg_clear_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Clear::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgjetblack_1000_175_c`|`prusament_petg_jetblack_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Jet Black::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgjetblack_2000_175_p`|`prusament_petg_jetblack_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Jet Black::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgjunglegreen_1000_175_c`|`prusament_petg_junglegreen_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Jungle Green::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgjunglegreen_2000_175_p`|`prusament_petg_junglegreen_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Jungle Green::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petglipstickred_1000_175_c`|`prusament_petg_lipstickred_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Lipstick Red::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petglipstickred_2000_175_p`|`prusament_petg_lipstickred_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Lipstick Red::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgmangoyellow_1000_175_c`|`prusament_petg_mangoyellow_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Mango Yellow::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgmangoyellow_2000_175_p`|`prusament_petg_mangoyellow_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Mango Yellow::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgoceanblue_1000_175_c`|`prusament_petg_oceanblue_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Ocean Blue::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgoceanblue_2000_175_p`|`prusament_petg_oceanblue_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Ocean Blue::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgpistachiogreen_1000_175_c`|`prusament_petg_pistachiogreen_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Pistachio Green::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgpistachiogreen_2000_175_p`|`prusament_petg_pistachiogreen_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Pistachio Green::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgprusaorange_1000_175_c`|`prusament_petg_prusaorange_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Prusa Orange::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgprusaorange_2000_175_p`|`prusament_petg_prusaorange_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Prusa Orange::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgsignalwhite_1000_175_c`|`prusament_petg_signalwhite_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Signal White::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgsignalwhite_2000_175_p`|`prusament_petg_signalwhite_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Signal White::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgterracottalight_1000_175_c`|`prusament_petg_terracottalight_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Terracotta Light::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgterracottalight_2000_175_p`|`prusament_petg_terracottalight_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Terracotta Light::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgultramarineblue_1000_175_c`|`prusament_petg_ultramarineblue_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Ultramarine Blue::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgultramarineblue_2000_175_p`|`prusament_petg_ultramarineblue_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Ultramarine Blue::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgurbangrey_1000_175_c`|`prusament_petg_urbangrey_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Urban Grey::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgurbangrey_2000_175_p`|`prusament_petg_urbangrey_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Urban Grey::PETG::2000::1.75::plastic::False`|
-|`prusament_petg_petgyellowgold_1000_175_c`|`prusament_petg_yellowgold_1000_175_c`|`prusament.json::Prusament::PETG {color_name}::PETG Yellow Gold::PETG::1000::1.75::cardboard::False`|
-|`prusament_petg_petgyellowgold_2000_175_p`|`prusament_petg_yellowgold_2000_175_p`|`prusament.json::Prusament::PETG {color_name}::PETG Yellow Gold::PETG::2000::1.75::plastic::False`|
-|`prusament_pla_plaarmygreen_1000_175_c`|`prusament_pla_armygreen_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Army Green::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plaarmygreen_2000_175_p`|`prusament_pla_armygreen_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Army Green::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plaazureblue_1000_175_c`|`prusament_pla_azureblue_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Azure Blue::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plaazureblue_2000_175_p`|`prusament_pla_azureblue_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Azure Blue::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagalaxyblack_1000_175_c`|`prusament_pla_galaxyblack_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Black::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagalaxyblack_2000_175_p`|`prusament_pla_galaxyblack_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Black::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagalaxygreen_1000_175_c`|`prusament_pla_galaxygreen_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Green::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagalaxygreen_2000_175_p`|`prusament_pla_galaxygreen_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Green::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagalaxypurple_1000_175_c`|`prusament_pla_galaxypurple_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Purple::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagalaxypurple_2000_175_p`|`prusament_pla_galaxypurple_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Purple::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagalaxyred_1000_175_c`|`prusament_pla_galaxyred_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Red::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagalaxyred_2000_175_p`|`prusament_pla_galaxyred_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Red::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagalaxysilver_1000_175_c`|`prusament_pla_galaxysilver_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Silver::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagalaxysilver_2000_175_p`|`prusament_pla_galaxysilver_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Galaxy Silver::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagentleman'sgrey_1000_175_c`|`prusament_pla_gentleman'sgrey_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Gentleman's Grey::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagentleman'sgrey_2000_175_p`|`prusament_pla_gentleman'sgrey_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Gentleman's Grey::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plagravitygrey_1000_175_c`|`prusament_pla_gravitygrey_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Gravity Grey::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plagravitygrey_2000_175_p`|`prusament_pla_gravitygrey_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Gravity Grey::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plajetblack_1000_175_c`|`prusament_pla_jetblack_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Jet Black::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plajetblack_2000_175_p`|`prusament_pla_jetblack_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Jet Black::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plalipstickred_1000_175_c`|`prusament_pla_lipstickred_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Lipstick Red::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plalipstickred_2000_175_p`|`prusament_pla_lipstickred_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Lipstick Red::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plamarblegrey_1000_175_c`|`prusament_pla_marblegrey_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Marble Grey::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plamarblegrey_2000_175_p`|`prusament_pla_marblegrey_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Marble Grey::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plams.pink_1000_175_c`|`prusament_pla_ms.pink_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Ms. Pink::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plams.pink_2000_175_p`|`prusament_pla_ms.pink_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Ms. Pink::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_planatural_1000_175_c`|`prusament_pla_natural_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Natural::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_planatural_2000_175_p`|`prusament_pla_natural_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Natural::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plaopalgreen_1000_175_c`|`prusament_pla_opalgreen_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Opal Green::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plaopalgreen_2000_175_p`|`prusament_pla_opalgreen_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Opal Green::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plapearlmouse_1000_175_c`|`prusament_pla_pearlmouse_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Pearl Mouse::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plapearlmouse_2000_175_p`|`prusament_pla_pearlmouse_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Pearl Mouse::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plapineappleyellow_1000_175_c`|`prusament_pla_pineappleyellow_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Pineapple Yellow::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plapineappleyellow_2000_175_p`|`prusament_pla_pineappleyellow_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Pineapple Yellow::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plapristinewhite_1000_175_c`|`prusament_pla_pristinewhite_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Pristine White::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plapristinewhite_2000_175_p`|`prusament_pla_pristinewhite_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Pristine White::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plaprusaorange_1000_175_c`|`prusament_pla_prusaorange_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Prusa Orange::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plaprusaorange_2000_175_p`|`prusament_pla_prusaorange_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Prusa Orange::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plasimplygreen_1000_175_c`|`prusament_pla_simplygreen_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Simply Green::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plasimplygreen_2000_175_p`|`prusament_pla_simplygreen_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Simply Green::PLA::2000::1.75::plastic::False`|
-|`prusament_pla_plavanillawhite_1000_175_c`|`prusament_pla_vanillawhite_1000_175_c`|`prusament.json::Prusament::PLA {color_name}::PLA Vanilla White::PLA::1000::1.75::cardboard::False`|
-|`prusament_pla_plavanillawhite_2000_175_p`|`prusament_pla_vanillawhite_2000_175_p`|`prusament.json::Prusament::PLA {color_name}::PLA Vanilla White::PLA::2000::1.75::plastic::False`|
+| Retired ID                                      | Survivor                                    | Original baseline key                                                                                     |
+| ----------------------------------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petganthracitegrey_1000_175_c`  | `prusament_petg_anthracitegrey_1000_175_c`  | `prusament.json::Prusament::PETG {color_name}::PETG Anthracite Grey::PETG::1000::1.75::cardboard::False`  |
+| `prusament_petg_petganthracitegrey_2000_175_p`  | `prusament_petg_anthracitegrey_2000_175_p`  | `prusament.json::Prusament::PETG {color_name}::PETG Anthracite Grey::PETG::2000::1.75::plastic::False`    |
+| `prusament_petg_petgcarminered_1000_175_c`      | `prusament_petg_carminered_1000_175_c`      | `prusament.json::Prusament::PETG {color_name}::PETG Carmine Red::PETG::1000::1.75::cardboard::False`      |
+| `prusament_petg_petgcarminered_2000_175_p`      | `prusament_petg_carminered_2000_175_p`      | `prusament.json::Prusament::PETG {color_name}::PETG Carmine Red::PETG::2000::1.75::plastic::False`        |
+| `prusament_petg_petgchalkyblue_1000_175_c`      | `prusament_petg_chalkyblue_1000_175_c`      | `prusament.json::Prusament::PETG {color_name}::PETG Chalky Blue::PETG::1000::1.75::cardboard::False`      |
+| `prusament_petg_petgchalkyblue_2000_175_p`      | `prusament_petg_chalkyblue_2000_175_p`      | `prusament.json::Prusament::PETG {color_name}::PETG Chalky Blue::PETG::2000::1.75::plastic::False`        |
+| `prusament_petg_petgclear_1000_175_c`           | `prusament_petg_clear_1000_175_c`           | `prusament.json::Prusament::PETG {color_name}::PETG Clear::PETG::1000::1.75::cardboard::False`            |
+| `prusament_petg_petgclear_2000_175_p`           | `prusament_petg_clear_2000_175_p`           | `prusament.json::Prusament::PETG {color_name}::PETG Clear::PETG::2000::1.75::plastic::False`              |
+| `prusament_petg_petgjetblack_1000_175_c`        | `prusament_petg_jetblack_1000_175_c`        | `prusament.json::Prusament::PETG {color_name}::PETG Jet Black::PETG::1000::1.75::cardboard::False`        |
+| `prusament_petg_petgjetblack_2000_175_p`        | `prusament_petg_jetblack_2000_175_p`        | `prusament.json::Prusament::PETG {color_name}::PETG Jet Black::PETG::2000::1.75::plastic::False`          |
+| `prusament_petg_petgjunglegreen_1000_175_c`     | `prusament_petg_junglegreen_1000_175_c`     | `prusament.json::Prusament::PETG {color_name}::PETG Jungle Green::PETG::1000::1.75::cardboard::False`     |
+| `prusament_petg_petgjunglegreen_2000_175_p`     | `prusament_petg_junglegreen_2000_175_p`     | `prusament.json::Prusament::PETG {color_name}::PETG Jungle Green::PETG::2000::1.75::plastic::False`       |
+| `prusament_petg_petglipstickred_1000_175_c`     | `prusament_petg_lipstickred_1000_175_c`     | `prusament.json::Prusament::PETG {color_name}::PETG Lipstick Red::PETG::1000::1.75::cardboard::False`     |
+| `prusament_petg_petglipstickred_2000_175_p`     | `prusament_petg_lipstickred_2000_175_p`     | `prusament.json::Prusament::PETG {color_name}::PETG Lipstick Red::PETG::2000::1.75::plastic::False`       |
+| `prusament_petg_petgmangoyellow_1000_175_c`     | `prusament_petg_mangoyellow_1000_175_c`     | `prusament.json::Prusament::PETG {color_name}::PETG Mango Yellow::PETG::1000::1.75::cardboard::False`     |
+| `prusament_petg_petgmangoyellow_2000_175_p`     | `prusament_petg_mangoyellow_2000_175_p`     | `prusament.json::Prusament::PETG {color_name}::PETG Mango Yellow::PETG::2000::1.75::plastic::False`       |
+| `prusament_petg_petgoceanblue_1000_175_c`       | `prusament_petg_oceanblue_1000_175_c`       | `prusament.json::Prusament::PETG {color_name}::PETG Ocean Blue::PETG::1000::1.75::cardboard::False`       |
+| `prusament_petg_petgoceanblue_2000_175_p`       | `prusament_petg_oceanblue_2000_175_p`       | `prusament.json::Prusament::PETG {color_name}::PETG Ocean Blue::PETG::2000::1.75::plastic::False`         |
+| `prusament_petg_petgpistachiogreen_1000_175_c`  | `prusament_petg_pistachiogreen_1000_175_c`  | `prusament.json::Prusament::PETG {color_name}::PETG Pistachio Green::PETG::1000::1.75::cardboard::False`  |
+| `prusament_petg_petgpistachiogreen_2000_175_p`  | `prusament_petg_pistachiogreen_2000_175_p`  | `prusament.json::Prusament::PETG {color_name}::PETG Pistachio Green::PETG::2000::1.75::plastic::False`    |
+| `prusament_petg_petgprusaorange_1000_175_c`     | `prusament_petg_prusaorange_1000_175_c`     | `prusament.json::Prusament::PETG {color_name}::PETG Prusa Orange::PETG::1000::1.75::cardboard::False`     |
+| `prusament_petg_petgprusaorange_2000_175_p`     | `prusament_petg_prusaorange_2000_175_p`     | `prusament.json::Prusament::PETG {color_name}::PETG Prusa Orange::PETG::2000::1.75::plastic::False`       |
+| `prusament_petg_petgsignalwhite_1000_175_c`     | `prusament_petg_signalwhite_1000_175_c`     | `prusament.json::Prusament::PETG {color_name}::PETG Signal White::PETG::1000::1.75::cardboard::False`     |
+| `prusament_petg_petgsignalwhite_2000_175_p`     | `prusament_petg_signalwhite_2000_175_p`     | `prusament.json::Prusament::PETG {color_name}::PETG Signal White::PETG::2000::1.75::plastic::False`       |
+| `prusament_petg_petgterracottalight_1000_175_c` | `prusament_petg_terracottalight_1000_175_c` | `prusament.json::Prusament::PETG {color_name}::PETG Terracotta Light::PETG::1000::1.75::cardboard::False` |
+| `prusament_petg_petgterracottalight_2000_175_p` | `prusament_petg_terracottalight_2000_175_p` | `prusament.json::Prusament::PETG {color_name}::PETG Terracotta Light::PETG::2000::1.75::plastic::False`   |
+| `prusament_petg_petgultramarineblue_1000_175_c` | `prusament_petg_ultramarineblue_1000_175_c` | `prusament.json::Prusament::PETG {color_name}::PETG Ultramarine Blue::PETG::1000::1.75::cardboard::False` |
+| `prusament_petg_petgultramarineblue_2000_175_p` | `prusament_petg_ultramarineblue_2000_175_p` | `prusament.json::Prusament::PETG {color_name}::PETG Ultramarine Blue::PETG::2000::1.75::plastic::False`   |
+| `prusament_petg_petgurbangrey_1000_175_c`       | `prusament_petg_urbangrey_1000_175_c`       | `prusament.json::Prusament::PETG {color_name}::PETG Urban Grey::PETG::1000::1.75::cardboard::False`       |
+| `prusament_petg_petgurbangrey_2000_175_p`       | `prusament_petg_urbangrey_2000_175_p`       | `prusament.json::Prusament::PETG {color_name}::PETG Urban Grey::PETG::2000::1.75::plastic::False`         |
+| `prusament_petg_petgyellowgold_1000_175_c`      | `prusament_petg_yellowgold_1000_175_c`      | `prusament.json::Prusament::PETG {color_name}::PETG Yellow Gold::PETG::1000::1.75::cardboard::False`      |
+| `prusament_petg_petgyellowgold_2000_175_p`      | `prusament_petg_yellowgold_2000_175_p`      | `prusament.json::Prusament::PETG {color_name}::PETG Yellow Gold::PETG::2000::1.75::plastic::False`        |
+| `prusament_pla_plaarmygreen_1000_175_c`         | `prusament_pla_armygreen_1000_175_c`        | `prusament.json::Prusament::PLA {color_name}::PLA Army Green::PLA::1000::1.75::cardboard::False`          |
+| `prusament_pla_plaarmygreen_2000_175_p`         | `prusament_pla_armygreen_2000_175_p`        | `prusament.json::Prusament::PLA {color_name}::PLA Army Green::PLA::2000::1.75::plastic::False`            |
+| `prusament_pla_plaazureblue_1000_175_c`         | `prusament_pla_azureblue_1000_175_c`        | `prusament.json::Prusament::PLA {color_name}::PLA Azure Blue::PLA::1000::1.75::cardboard::False`          |
+| `prusament_pla_plaazureblue_2000_175_p`         | `prusament_pla_azureblue_2000_175_p`        | `prusament.json::Prusament::PLA {color_name}::PLA Azure Blue::PLA::2000::1.75::plastic::False`            |
+| `prusament_pla_plagalaxyblack_1000_175_c`       | `prusament_pla_galaxyblack_1000_175_c`      | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Black::PLA::1000::1.75::cardboard::False`        |
+| `prusament_pla_plagalaxyblack_2000_175_p`       | `prusament_pla_galaxyblack_2000_175_p`      | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Black::PLA::2000::1.75::plastic::False`          |
+| `prusament_pla_plagalaxygreen_1000_175_c`       | `prusament_pla_galaxygreen_1000_175_c`      | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Green::PLA::1000::1.75::cardboard::False`        |
+| `prusament_pla_plagalaxygreen_2000_175_p`       | `prusament_pla_galaxygreen_2000_175_p`      | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Green::PLA::2000::1.75::plastic::False`          |
+| `prusament_pla_plagalaxypurple_1000_175_c`      | `prusament_pla_galaxypurple_1000_175_c`     | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Purple::PLA::1000::1.75::cardboard::False`       |
+| `prusament_pla_plagalaxypurple_2000_175_p`      | `prusament_pla_galaxypurple_2000_175_p`     | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Purple::PLA::2000::1.75::plastic::False`         |
+| `prusament_pla_plagalaxyred_1000_175_c`         | `prusament_pla_galaxyred_1000_175_c`        | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Red::PLA::1000::1.75::cardboard::False`          |
+| `prusament_pla_plagalaxyred_2000_175_p`         | `prusament_pla_galaxyred_2000_175_p`        | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Red::PLA::2000::1.75::plastic::False`            |
+| `prusament_pla_plagalaxysilver_1000_175_c`      | `prusament_pla_galaxysilver_1000_175_c`     | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Silver::PLA::1000::1.75::cardboard::False`       |
+| `prusament_pla_plagalaxysilver_2000_175_p`      | `prusament_pla_galaxysilver_2000_175_p`     | `prusament.json::Prusament::PLA {color_name}::PLA Galaxy Silver::PLA::2000::1.75::plastic::False`         |
+| `prusament_pla_plagentleman'sgrey_1000_175_c`   | `prusament_pla_gentleman'sgrey_1000_175_c`  | `prusament.json::Prusament::PLA {color_name}::PLA Gentleman's Grey::PLA::1000::1.75::cardboard::False`    |
+| `prusament_pla_plagentleman'sgrey_2000_175_p`   | `prusament_pla_gentleman'sgrey_2000_175_p`  | `prusament.json::Prusament::PLA {color_name}::PLA Gentleman's Grey::PLA::2000::1.75::plastic::False`      |
+| `prusament_pla_plagravitygrey_1000_175_c`       | `prusament_pla_gravitygrey_1000_175_c`      | `prusament.json::Prusament::PLA {color_name}::PLA Gravity Grey::PLA::1000::1.75::cardboard::False`        |
+| `prusament_pla_plagravitygrey_2000_175_p`       | `prusament_pla_gravitygrey_2000_175_p`      | `prusament.json::Prusament::PLA {color_name}::PLA Gravity Grey::PLA::2000::1.75::plastic::False`          |
+| `prusament_pla_plajetblack_1000_175_c`          | `prusament_pla_jetblack_1000_175_c`         | `prusament.json::Prusament::PLA {color_name}::PLA Jet Black::PLA::1000::1.75::cardboard::False`           |
+| `prusament_pla_plajetblack_2000_175_p`          | `prusament_pla_jetblack_2000_175_p`         | `prusament.json::Prusament::PLA {color_name}::PLA Jet Black::PLA::2000::1.75::plastic::False`             |
+| `prusament_pla_plalipstickred_1000_175_c`       | `prusament_pla_lipstickred_1000_175_c`      | `prusament.json::Prusament::PLA {color_name}::PLA Lipstick Red::PLA::1000::1.75::cardboard::False`        |
+| `prusament_pla_plalipstickred_2000_175_p`       | `prusament_pla_lipstickred_2000_175_p`      | `prusament.json::Prusament::PLA {color_name}::PLA Lipstick Red::PLA::2000::1.75::plastic::False`          |
+| `prusament_pla_plamarblegrey_1000_175_c`        | `prusament_pla_marblegrey_1000_175_c`       | `prusament.json::Prusament::PLA {color_name}::PLA Marble Grey::PLA::1000::1.75::cardboard::False`         |
+| `prusament_pla_plamarblegrey_2000_175_p`        | `prusament_pla_marblegrey_2000_175_p`       | `prusament.json::Prusament::PLA {color_name}::PLA Marble Grey::PLA::2000::1.75::plastic::False`           |
+| `prusament_pla_plams.pink_1000_175_c`           | `prusament_pla_ms.pink_1000_175_c`          | `prusament.json::Prusament::PLA {color_name}::PLA Ms. Pink::PLA::1000::1.75::cardboard::False`            |
+| `prusament_pla_plams.pink_2000_175_p`           | `prusament_pla_ms.pink_2000_175_p`          | `prusament.json::Prusament::PLA {color_name}::PLA Ms. Pink::PLA::2000::1.75::plastic::False`              |
+| `prusament_pla_planatural_1000_175_c`           | `prusament_pla_natural_1000_175_c`          | `prusament.json::Prusament::PLA {color_name}::PLA Natural::PLA::1000::1.75::cardboard::False`             |
+| `prusament_pla_planatural_2000_175_p`           | `prusament_pla_natural_2000_175_p`          | `prusament.json::Prusament::PLA {color_name}::PLA Natural::PLA::2000::1.75::plastic::False`               |
+| `prusament_pla_plaopalgreen_1000_175_c`         | `prusament_pla_opalgreen_1000_175_c`        | `prusament.json::Prusament::PLA {color_name}::PLA Opal Green::PLA::1000::1.75::cardboard::False`          |
+| `prusament_pla_plaopalgreen_2000_175_p`         | `prusament_pla_opalgreen_2000_175_p`        | `prusament.json::Prusament::PLA {color_name}::PLA Opal Green::PLA::2000::1.75::plastic::False`            |
+| `prusament_pla_plapearlmouse_1000_175_c`        | `prusament_pla_pearlmouse_1000_175_c`       | `prusament.json::Prusament::PLA {color_name}::PLA Pearl Mouse::PLA::1000::1.75::cardboard::False`         |
+| `prusament_pla_plapearlmouse_2000_175_p`        | `prusament_pla_pearlmouse_2000_175_p`       | `prusament.json::Prusament::PLA {color_name}::PLA Pearl Mouse::PLA::2000::1.75::plastic::False`           |
+| `prusament_pla_plapineappleyellow_1000_175_c`   | `prusament_pla_pineappleyellow_1000_175_c`  | `prusament.json::Prusament::PLA {color_name}::PLA Pineapple Yellow::PLA::1000::1.75::cardboard::False`    |
+| `prusament_pla_plapineappleyellow_2000_175_p`   | `prusament_pla_pineappleyellow_2000_175_p`  | `prusament.json::Prusament::PLA {color_name}::PLA Pineapple Yellow::PLA::2000::1.75::plastic::False`      |
+| `prusament_pla_plapristinewhite_1000_175_c`     | `prusament_pla_pristinewhite_1000_175_c`    | `prusament.json::Prusament::PLA {color_name}::PLA Pristine White::PLA::1000::1.75::cardboard::False`      |
+| `prusament_pla_plapristinewhite_2000_175_p`     | `prusament_pla_pristinewhite_2000_175_p`    | `prusament.json::Prusament::PLA {color_name}::PLA Pristine White::PLA::2000::1.75::plastic::False`        |
+| `prusament_pla_plaprusaorange_1000_175_c`       | `prusament_pla_prusaorange_1000_175_c`      | `prusament.json::Prusament::PLA {color_name}::PLA Prusa Orange::PLA::1000::1.75::cardboard::False`        |
+| `prusament_pla_plaprusaorange_2000_175_p`       | `prusament_pla_prusaorange_2000_175_p`      | `prusament.json::Prusament::PLA {color_name}::PLA Prusa Orange::PLA::2000::1.75::plastic::False`          |
+| `prusament_pla_plasimplygreen_1000_175_c`       | `prusament_pla_simplygreen_1000_175_c`      | `prusament.json::Prusament::PLA {color_name}::PLA Simply Green::PLA::1000::1.75::cardboard::False`        |
+| `prusament_pla_plasimplygreen_2000_175_p`       | `prusament_pla_simplygreen_2000_175_p`      | `prusament.json::Prusament::PLA {color_name}::PLA Simply Green::PLA::2000::1.75::plastic::False`          |
+| `prusament_pla_plavanillawhite_1000_175_c`      | `prusament_pla_vanillawhite_1000_175_c`     | `prusament.json::Prusament::PLA {color_name}::PLA Vanilla White::PLA::1000::1.75::cardboard::False`       |
+| `prusament_pla_plavanillawhite_2000_175_p`      | `prusament_pla_vanillawhite_2000_175_p`     | `prusament.json::Prusament::PLA {color_name}::PLA Vanilla White::PLA::2000::1.75::plastic::False`         |
 
 ## Per-group decisions and unresolved metadata
 
@@ -100,32 +100,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `prusament_petg_anthracitegrey_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_anthracitegrey_2000_175_p`|`{color_name}`|`Anthracite Grey`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petganthracitegrey_2000_175_p`|`PETG {color_name}`|`Anthracite Grey`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                             | Source template     | Source color      | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_anthracitegrey_2000_175_p`     | `{color_name}`      | `Anthracite Grey` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petganthracitegrey_2000_175_p` | `PETG {color_name}` | `Anthracite Grey` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_anthracitegrey_2000_175_p": 219.0,
-    "prusament_petg_petganthracitegrey_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_petg_anthracitegrey_2000_175_p": 250,
-    "prusament_petg_petganthracitegrey_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_anthracitegrey_2000_175_p": 90,
-    "prusament_petg_petganthracitegrey_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_anthracitegrey_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petganthracitegrey_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_anthracitegrey_2000_175_p": 219.0,
+        "prusament_petg_petganthracitegrey_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_petg_anthracitegrey_2000_175_p": 250,
+        "prusament_petg_petganthracitegrey_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_anthracitegrey_2000_175_p": 90,
+        "prusament_petg_petganthracitegrey_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_anthracitegrey_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petganthracitegrey_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -133,32 +134,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_anthracitegrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_anthracitegrey_1000_175_c`|`{color_name}`|`Anthracite Grey`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petganthracitegrey_1000_175_c`|`PETG {color_name}`|`Anthracite Grey`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                             | Source template     | Source color      | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_anthracitegrey_1000_175_c`     | `{color_name}`      | `Anthracite Grey` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petganthracitegrey_1000_175_c` | `PETG {color_name}` | `Anthracite Grey` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_anthracitegrey_1000_175_c": 193.0,
-    "prusament_petg_petganthracitegrey_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_anthracitegrey_1000_175_c": 250,
-    "prusament_petg_petganthracitegrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_anthracitegrey_1000_175_c": 90,
-    "prusament_petg_petganthracitegrey_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_anthracitegrey_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petganthracitegrey_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_anthracitegrey_1000_175_c": 193.0,
+        "prusament_petg_petganthracitegrey_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_anthracitegrey_1000_175_c": 250,
+        "prusament_petg_petganthracitegrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_anthracitegrey_1000_175_c": 90,
+        "prusament_petg_petganthracitegrey_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_anthracitegrey_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petganthracitegrey_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -166,36 +168,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_carminered_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_carminered_2000_175_p`|`{color_name}`|`Carmine Red`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgcarminered_2000_175_p`|`PETG {color_name}`|`Carmine Red`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_carminered_2000_175_p`     | `{color_name}`      | `Carmine Red` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgcarminered_2000_175_p` | `PETG {color_name}` | `Carmine Red` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_carminered_2000_175_p": 219.0,
-    "prusament_petg_petgcarminered_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_petg_carminered_2000_175_p": 250,
-    "prusament_petg_petgcarminered_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_carminered_2000_175_p": 90,
-    "prusament_petg_petgcarminered_2000_175_p": null
-  },
-  "translucent": {
-    "prusament_petg_carminered_2000_175_p": false,
-    "prusament_petg_petgcarminered_2000_175_p": true
-  },
-  "tds_url": {
-    "prusament_petg_carminered_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgcarminered_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_carminered_2000_175_p": 219.0,
+        "prusament_petg_petgcarminered_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_petg_carminered_2000_175_p": 250,
+        "prusament_petg_petgcarminered_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_carminered_2000_175_p": 90,
+        "prusament_petg_petgcarminered_2000_175_p": null
+    },
+    "translucent": {
+        "prusament_petg_carminered_2000_175_p": false,
+        "prusament_petg_petgcarminered_2000_175_p": true
+    },
+    "tds_url": {
+        "prusament_petg_carminered_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgcarminered_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -203,36 +206,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_carminered_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_carminered_1000_175_c`|`{color_name}`|`Carmine Red`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgcarminered_1000_175_c`|`PETG {color_name}`|`Carmine Red`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_carminered_1000_175_c`     | `{color_name}`      | `Carmine Red` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgcarminered_1000_175_c` | `PETG {color_name}` | `Carmine Red` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_carminered_1000_175_c": 193.0,
-    "prusament_petg_petgcarminered_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_carminered_1000_175_c": 250,
-    "prusament_petg_petgcarminered_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_carminered_1000_175_c": 90,
-    "prusament_petg_petgcarminered_1000_175_c": null
-  },
-  "translucent": {
-    "prusament_petg_carminered_1000_175_c": false,
-    "prusament_petg_petgcarminered_1000_175_c": true
-  },
-  "tds_url": {
-    "prusament_petg_carminered_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgcarminered_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_carminered_1000_175_c": 193.0,
+        "prusament_petg_petgcarminered_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_carminered_1000_175_c": 250,
+        "prusament_petg_petgcarminered_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_carminered_1000_175_c": 90,
+        "prusament_petg_petgcarminered_1000_175_c": null
+    },
+    "translucent": {
+        "prusament_petg_carminered_1000_175_c": false,
+        "prusament_petg_petgcarminered_1000_175_c": true
+    },
+    "tds_url": {
+        "prusament_petg_carminered_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgcarminered_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -240,32 +244,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_chalkyblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_chalkyblue_1000_175_c`|`{color_name}`|`Chalky Blue`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgchalkyblue_1000_175_c`|`PETG {color_name}`|`Chalky Blue`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_chalkyblue_1000_175_c`     | `{color_name}`      | `Chalky Blue` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgchalkyblue_1000_175_c` | `PETG {color_name}` | `Chalky Blue` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_chalkyblue_1000_175_c": 193.0,
-    "prusament_petg_petgchalkyblue_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_chalkyblue_1000_175_c": 250,
-    "prusament_petg_petgchalkyblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_chalkyblue_1000_175_c": 90,
-    "prusament_petg_petgchalkyblue_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_chalkyblue_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgchalkyblue_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_chalkyblue_1000_175_c": 193.0,
+        "prusament_petg_petgchalkyblue_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_chalkyblue_1000_175_c": 250,
+        "prusament_petg_petgchalkyblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_chalkyblue_1000_175_c": 90,
+        "prusament_petg_petgchalkyblue_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_chalkyblue_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgchalkyblue_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -273,32 +278,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_chalkyblue_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_chalkyblue_2000_175_p`|`{color_name}`|`Chalky Blue`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgchalkyblue_2000_175_p`|`PETG {color_name}`|`Chalky Blue`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_chalkyblue_2000_175_p`     | `{color_name}`      | `Chalky Blue` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgchalkyblue_2000_175_p` | `PETG {color_name}` | `Chalky Blue` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_chalkyblue_2000_175_p": 219.0,
-    "prusament_petg_petgchalkyblue_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_petg_chalkyblue_2000_175_p": 250,
-    "prusament_petg_petgchalkyblue_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_chalkyblue_2000_175_p": 90,
-    "prusament_petg_petgchalkyblue_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_chalkyblue_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgchalkyblue_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_chalkyblue_2000_175_p": 219.0,
+        "prusament_petg_petgchalkyblue_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_petg_chalkyblue_2000_175_p": 250,
+        "prusament_petg_petgchalkyblue_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_chalkyblue_2000_175_p": 90,
+        "prusament_petg_petgchalkyblue_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_chalkyblue_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgchalkyblue_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -306,36 +312,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_clear_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_clear_2000_175_p`|`{color_name}`|`Clear`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgclear_2000_175_p`|`PETG {color_name}`|`Clear`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_clear_2000_175_p`     | `{color_name}`      | `Clear`      | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgclear_2000_175_p` | `PETG {color_name}` | `Clear`      | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_clear_2000_175_p": 219.0,
-    "prusament_petg_petgclear_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_petg_clear_2000_175_p": "dcdcdc",
-    "prusament_petg_petgclear_2000_175_p": "E4E7E5"
-  },
-  "extruder_temp": {
-    "prusament_petg_clear_2000_175_p": 250,
-    "prusament_petg_petgclear_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_clear_2000_175_p": 90,
-    "prusament_petg_petgclear_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_clear_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgclear_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_clear_2000_175_p": 219.0,
+        "prusament_petg_petgclear_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_petg_clear_2000_175_p": "dcdcdc",
+        "prusament_petg_petgclear_2000_175_p": "E4E7E5"
+    },
+    "extruder_temp": {
+        "prusament_petg_clear_2000_175_p": 250,
+        "prusament_petg_petgclear_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_clear_2000_175_p": 90,
+        "prusament_petg_petgclear_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_clear_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgclear_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -343,36 +350,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_clear_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_clear_1000_175_c`|`{color_name}`|`Clear`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgclear_1000_175_c`|`PETG {color_name}`|`Clear`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_clear_1000_175_c`     | `{color_name}`      | `Clear`      | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgclear_1000_175_c` | `PETG {color_name}` | `Clear`      | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_clear_1000_175_c": 193.0,
-    "prusament_petg_petgclear_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_petg_clear_1000_175_c": "dcdcdc",
-    "prusament_petg_petgclear_1000_175_c": "E4E7E5"
-  },
-  "extruder_temp": {
-    "prusament_petg_clear_1000_175_c": 250,
-    "prusament_petg_petgclear_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_clear_1000_175_c": 90,
-    "prusament_petg_petgclear_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_clear_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgclear_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_clear_1000_175_c": 193.0,
+        "prusament_petg_petgclear_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_petg_clear_1000_175_c": "dcdcdc",
+        "prusament_petg_petgclear_1000_175_c": "E4E7E5"
+    },
+    "extruder_temp": {
+        "prusament_petg_clear_1000_175_c": 250,
+        "prusament_petg_petgclear_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_clear_1000_175_c": 90,
+        "prusament_petg_petgclear_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_clear_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgclear_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -380,36 +388,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_jetblack_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_jetblack_2000_175_p`|`{color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgjetblack_2000_175_p`|`PETG {color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_jetblack_2000_175_p`     | `{color_name}`      | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgjetblack_2000_175_p` | `PETG {color_name}` | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_jetblack_2000_175_p": 219.0,
-    "prusament_petg_petgjetblack_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_petg_jetblack_2000_175_p": "24292A",
-    "prusament_petg_petgjetblack_2000_175_p": "292B2B"
-  },
-  "extruder_temp": {
-    "prusament_petg_jetblack_2000_175_p": 250,
-    "prusament_petg_petgjetblack_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_jetblack_2000_175_p": 90,
-    "prusament_petg_petgjetblack_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_jetblack_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgjetblack_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_jetblack_2000_175_p": 219.0,
+        "prusament_petg_petgjetblack_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_petg_jetblack_2000_175_p": "24292A",
+        "prusament_petg_petgjetblack_2000_175_p": "292B2B"
+    },
+    "extruder_temp": {
+        "prusament_petg_jetblack_2000_175_p": 250,
+        "prusament_petg_petgjetblack_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_jetblack_2000_175_p": 90,
+        "prusament_petg_petgjetblack_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_jetblack_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgjetblack_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -417,36 +426,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_jetblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_jetblack_1000_175_c`|`{color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgjetblack_1000_175_c`|`PETG {color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_jetblack_1000_175_c`     | `{color_name}`      | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgjetblack_1000_175_c` | `PETG {color_name}` | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_jetblack_1000_175_c": 193.0,
-    "prusament_petg_petgjetblack_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_petg_jetblack_1000_175_c": "24292A",
-    "prusament_petg_petgjetblack_1000_175_c": "292B2B"
-  },
-  "extruder_temp": {
-    "prusament_petg_jetblack_1000_175_c": 250,
-    "prusament_petg_petgjetblack_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_jetblack_1000_175_c": 90,
-    "prusament_petg_petgjetblack_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_jetblack_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgjetblack_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_jetblack_1000_175_c": 193.0,
+        "prusament_petg_petgjetblack_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_petg_jetblack_1000_175_c": "24292A",
+        "prusament_petg_petgjetblack_1000_175_c": "292B2B"
+    },
+    "extruder_temp": {
+        "prusament_petg_jetblack_1000_175_c": 250,
+        "prusament_petg_petgjetblack_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_jetblack_1000_175_c": 90,
+        "prusament_petg_petgjetblack_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_jetblack_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgjetblack_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -454,32 +464,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_junglegreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_junglegreen_1000_175_c`|`{color_name}`|`Jungle Green`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgjunglegreen_1000_175_c`|`PETG {color_name}`|`Jungle Green`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_junglegreen_1000_175_c`     | `{color_name}`      | `Jungle Green` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgjunglegreen_1000_175_c` | `PETG {color_name}` | `Jungle Green` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_junglegreen_1000_175_c": 193.0,
-    "prusament_petg_petgjunglegreen_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_junglegreen_1000_175_c": 250,
-    "prusament_petg_petgjunglegreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_junglegreen_1000_175_c": 90,
-    "prusament_petg_petgjunglegreen_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_junglegreen_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgjunglegreen_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_junglegreen_1000_175_c": 193.0,
+        "prusament_petg_petgjunglegreen_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_junglegreen_1000_175_c": 250,
+        "prusament_petg_petgjunglegreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_junglegreen_1000_175_c": 90,
+        "prusament_petg_petgjunglegreen_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_junglegreen_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgjunglegreen_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -487,32 +498,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_junglegreen_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_junglegreen_2000_175_p`|`{color_name}`|`Jungle Green`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgjunglegreen_2000_175_p`|`PETG {color_name}`|`Jungle Green`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_junglegreen_2000_175_p`     | `{color_name}`      | `Jungle Green` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgjunglegreen_2000_175_p` | `PETG {color_name}` | `Jungle Green` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_junglegreen_2000_175_p": 219.0,
-    "prusament_petg_petgjunglegreen_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_petg_junglegreen_2000_175_p": 250,
-    "prusament_petg_petgjunglegreen_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_junglegreen_2000_175_p": 90,
-    "prusament_petg_petgjunglegreen_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_junglegreen_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgjunglegreen_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_junglegreen_2000_175_p": 219.0,
+        "prusament_petg_petgjunglegreen_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_petg_junglegreen_2000_175_p": 250,
+        "prusament_petg_petgjunglegreen_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_junglegreen_2000_175_p": 90,
+        "prusament_petg_petgjunglegreen_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_junglegreen_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgjunglegreen_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -520,36 +532,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_lipstickred_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_lipstickred_2000_175_p`|`{color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petglipstickred_2000_175_p`|`PETG {color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_lipstickred_2000_175_p`     | `{color_name}`      | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petglipstickred_2000_175_p` | `PETG {color_name}` | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_lipstickred_2000_175_p": 219.0,
-    "prusament_petg_petglipstickred_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_petg_lipstickred_2000_175_p": "D02F37",
-    "prusament_petg_petglipstickred_2000_175_p": "BB2E33"
-  },
-  "extruder_temp": {
-    "prusament_petg_lipstickred_2000_175_p": 250,
-    "prusament_petg_petglipstickred_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_lipstickred_2000_175_p": 90,
-    "prusament_petg_petglipstickred_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_lipstickred_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petglipstickred_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_lipstickred_2000_175_p": 219.0,
+        "prusament_petg_petglipstickred_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_petg_lipstickred_2000_175_p": "D02F37",
+        "prusament_petg_petglipstickred_2000_175_p": "BB2E33"
+    },
+    "extruder_temp": {
+        "prusament_petg_lipstickred_2000_175_p": 250,
+        "prusament_petg_petglipstickred_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_lipstickred_2000_175_p": 90,
+        "prusament_petg_petglipstickred_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_lipstickred_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petglipstickred_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -557,36 +570,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_lipstickred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_lipstickred_1000_175_c`|`{color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petglipstickred_1000_175_c`|`PETG {color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_lipstickred_1000_175_c`     | `{color_name}`      | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petglipstickred_1000_175_c` | `PETG {color_name}` | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_lipstickred_1000_175_c": 193.0,
-    "prusament_petg_petglipstickred_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_petg_lipstickred_1000_175_c": "D02F37",
-    "prusament_petg_petglipstickred_1000_175_c": "BB2E33"
-  },
-  "extruder_temp": {
-    "prusament_petg_lipstickred_1000_175_c": 250,
-    "prusament_petg_petglipstickred_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_lipstickred_1000_175_c": 90,
-    "prusament_petg_petglipstickred_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_lipstickred_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petglipstickred_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_lipstickred_1000_175_c": 193.0,
+        "prusament_petg_petglipstickred_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_petg_lipstickred_1000_175_c": "D02F37",
+        "prusament_petg_petglipstickred_1000_175_c": "BB2E33"
+    },
+    "extruder_temp": {
+        "prusament_petg_lipstickred_1000_175_c": 250,
+        "prusament_petg_petglipstickred_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_lipstickred_1000_175_c": 90,
+        "prusament_petg_petglipstickred_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_lipstickred_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petglipstickred_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -594,32 +608,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_mangoyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_mangoyellow_1000_175_c`|`{color_name}`|`Mango Yellow`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgmangoyellow_1000_175_c`|`PETG {color_name}`|`Mango Yellow`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_mangoyellow_1000_175_c`     | `{color_name}`      | `Mango Yellow` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgmangoyellow_1000_175_c` | `PETG {color_name}` | `Mango Yellow` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_mangoyellow_1000_175_c": 193.0,
-    "prusament_petg_petgmangoyellow_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_mangoyellow_1000_175_c": 250,
-    "prusament_petg_petgmangoyellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_mangoyellow_1000_175_c": 90,
-    "prusament_petg_petgmangoyellow_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_mangoyellow_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgmangoyellow_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_mangoyellow_1000_175_c": 193.0,
+        "prusament_petg_petgmangoyellow_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_mangoyellow_1000_175_c": 250,
+        "prusament_petg_petgmangoyellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_mangoyellow_1000_175_c": 90,
+        "prusament_petg_petgmangoyellow_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_mangoyellow_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgmangoyellow_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -627,32 +642,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_mangoyellow_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_mangoyellow_2000_175_p`|`{color_name}`|`Mango Yellow`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgmangoyellow_2000_175_p`|`PETG {color_name}`|`Mango Yellow`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_mangoyellow_2000_175_p`     | `{color_name}`      | `Mango Yellow` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgmangoyellow_2000_175_p` | `PETG {color_name}` | `Mango Yellow` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_mangoyellow_2000_175_p": 219.0,
-    "prusament_petg_petgmangoyellow_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_petg_mangoyellow_2000_175_p": 250,
-    "prusament_petg_petgmangoyellow_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_mangoyellow_2000_175_p": 90,
-    "prusament_petg_petgmangoyellow_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_mangoyellow_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgmangoyellow_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_mangoyellow_2000_175_p": 219.0,
+        "prusament_petg_petgmangoyellow_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_petg_mangoyellow_2000_175_p": 250,
+        "prusament_petg_petgmangoyellow_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_mangoyellow_2000_175_p": 90,
+        "prusament_petg_petgmangoyellow_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_mangoyellow_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgmangoyellow_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -660,36 +676,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `prusament_petg_matteblack_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_matteblack_1000_175_c`|`{color_name}`|`Matte Black`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_mattepetgblack_1000_175_c`|`Matte PETG {color_name}`|`Black`|{"source_file": "prusament.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-
-
+| ID                                         | Source template           | Source color  | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_matteblack_1000_175_c`     | `{color_name}`            | `Matte Black` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True |
+| `prusament_petg_mattepetgblack_1000_175_c` | `Matte PETG {color_name}` | `Black`       | {"source_file": "prusament.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "prusament_petg_matteblack_1000_175_c": 1.27,
-    "prusament_petg_mattepetgblack_1000_175_c": 1.4
-  },
-  "spool_weight": {
-    "prusament_petg_matteblack_1000_175_c": 193.0,
-    "prusament_petg_mattepetgblack_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_matteblack_1000_175_c": 250,
-    "prusament_petg_mattepetgblack_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_matteblack_1000_175_c": 90,
-    "prusament_petg_mattepetgblack_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_matteblack_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_mattepetgblack_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "density": {
+        "prusament_petg_matteblack_1000_175_c": 1.27,
+        "prusament_petg_mattepetgblack_1000_175_c": 1.4
+    },
+    "spool_weight": {
+        "prusament_petg_matteblack_1000_175_c": 193.0,
+        "prusament_petg_mattepetgblack_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_matteblack_1000_175_c": 250,
+        "prusament_petg_mattepetgblack_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_matteblack_1000_175_c": 90,
+        "prusament_petg_mattepetgblack_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_matteblack_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_mattepetgblack_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -697,32 +712,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_oceanblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_oceanblue_1000_175_c`|`{color_name}`|`Ocean Blue`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgoceanblue_1000_175_c`|`PETG {color_name}`|`Ocean Blue`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_oceanblue_1000_175_c`     | `{color_name}`      | `Ocean Blue` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgoceanblue_1000_175_c` | `PETG {color_name}` | `Ocean Blue` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_oceanblue_1000_175_c": 193.0,
-    "prusament_petg_petgoceanblue_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_petg_oceanblue_1000_175_c": 250,
-    "prusament_petg_petgoceanblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_petg_oceanblue_1000_175_c": 90,
-    "prusament_petg_petgoceanblue_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_petg_oceanblue_1000_175_c": "https://prusament.com/materials/",
-    "prusament_petg_petgoceanblue_1000_175_c": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_oceanblue_1000_175_c": 193.0,
+        "prusament_petg_petgoceanblue_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_petg_oceanblue_1000_175_c": 250,
+        "prusament_petg_petgoceanblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_petg_oceanblue_1000_175_c": 90,
+        "prusament_petg_petgoceanblue_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_petg_oceanblue_1000_175_c": "https://prusament.com/materials/",
+        "prusament_petg_petgoceanblue_1000_175_c": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -730,32 +746,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_oceanblue_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_oceanblue_2000_175_p`|`{color_name}`|`Ocean Blue`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
-|`prusament_petg_petgoceanblue_2000_175_p`|`PETG {color_name}`|`Ocean Blue`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_oceanblue_2000_175_p`     | `{color_name}`      | `Ocean Blue` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
+| `prusament_petg_petgoceanblue_2000_175_p` | `PETG {color_name}` | `Ocean Blue` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_oceanblue_2000_175_p": 219.0,
-    "prusament_petg_petgoceanblue_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_petg_oceanblue_2000_175_p": 250,
-    "prusament_petg_petgoceanblue_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_petg_oceanblue_2000_175_p": 90,
-    "prusament_petg_petgoceanblue_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_petg_oceanblue_2000_175_p": "https://prusament.com/materials/",
-    "prusament_petg_petgoceanblue_2000_175_p": "https://prusament.com/materials/prusament-petg/"
-  }
+    "spool_weight": {
+        "prusament_petg_oceanblue_2000_175_p": 219.0,
+        "prusament_petg_petgoceanblue_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_petg_oceanblue_2000_175_p": 250,
+        "prusament_petg_petgoceanblue_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_petg_oceanblue_2000_175_p": 90,
+        "prusament_petg_petgoceanblue_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_petg_oceanblue_2000_175_p": "https://prusament.com/materials/",
+        "prusament_petg_petgoceanblue_2000_175_p": "https://prusament.com/materials/prusament-petg/"
+    }
 }
 ```
 
@@ -763,32 +780,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_pistachiogreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgpistachiogreen_1000_175_c`|`PETG {color_name}`|`Pistachio Green`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_pistachiogreen_1000_175_c`|`{color_name}`|`Pistachio Green`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                             | Source template     | Source color      | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgpistachiogreen_1000_175_c` | `PETG {color_name}` | `Pistachio Green` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_pistachiogreen_1000_175_c`     | `{color_name}`      | `Pistachio Green` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgpistachiogreen_1000_175_c": null,
-    "prusament_petg_pistachiogreen_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgpistachiogreen_1000_175_c": null,
-    "prusament_petg_pistachiogreen_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgpistachiogreen_1000_175_c": null,
-    "prusament_petg_pistachiogreen_1000_175_c": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgpistachiogreen_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_pistachiogreen_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgpistachiogreen_1000_175_c": null,
+        "prusament_petg_pistachiogreen_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgpistachiogreen_1000_175_c": null,
+        "prusament_petg_pistachiogreen_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgpistachiogreen_1000_175_c": null,
+        "prusament_petg_pistachiogreen_1000_175_c": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgpistachiogreen_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_pistachiogreen_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -796,32 +814,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_pistachiogreen_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgpistachiogreen_2000_175_p`|`PETG {color_name}`|`Pistachio Green`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_pistachiogreen_2000_175_p`|`{color_name}`|`Pistachio Green`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                             | Source template     | Source color      | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgpistachiogreen_2000_175_p` | `PETG {color_name}` | `Pistachio Green` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_pistachiogreen_2000_175_p`     | `{color_name}`      | `Pistachio Green` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgpistachiogreen_2000_175_p": 380,
-    "prusament_petg_pistachiogreen_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgpistachiogreen_2000_175_p": null,
-    "prusament_petg_pistachiogreen_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgpistachiogreen_2000_175_p": null,
-    "prusament_petg_pistachiogreen_2000_175_p": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgpistachiogreen_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_pistachiogreen_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgpistachiogreen_2000_175_p": 380,
+        "prusament_petg_pistachiogreen_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgpistachiogreen_2000_175_p": null,
+        "prusament_petg_pistachiogreen_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgpistachiogreen_2000_175_p": null,
+        "prusament_petg_pistachiogreen_2000_175_p": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgpistachiogreen_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_pistachiogreen_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -829,36 +848,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_prusaorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgprusaorange_1000_175_c`|`PETG {color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_prusaorange_1000_175_c`|`{color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgprusaorange_1000_175_c` | `PETG {color_name}` | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_prusaorange_1000_175_c`     | `{color_name}`      | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgprusaorange_1000_175_c": null,
-    "prusament_petg_prusaorange_1000_175_c": 193.0
-  },
-  "color_hex": {
-    "prusament_petg_petgprusaorange_1000_175_c": "EB5405",
-    "prusament_petg_prusaorange_1000_175_c": "EA5E1A"
-  },
-  "extruder_temp": {
-    "prusament_petg_petgprusaorange_1000_175_c": null,
-    "prusament_petg_prusaorange_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgprusaorange_1000_175_c": null,
-    "prusament_petg_prusaorange_1000_175_c": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgprusaorange_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_prusaorange_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgprusaorange_1000_175_c": null,
+        "prusament_petg_prusaorange_1000_175_c": 193.0
+    },
+    "color_hex": {
+        "prusament_petg_petgprusaorange_1000_175_c": "EB5405",
+        "prusament_petg_prusaorange_1000_175_c": "EA5E1A"
+    },
+    "extruder_temp": {
+        "prusament_petg_petgprusaorange_1000_175_c": null,
+        "prusament_petg_prusaorange_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgprusaorange_1000_175_c": null,
+        "prusament_petg_prusaorange_1000_175_c": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgprusaorange_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_prusaorange_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -866,36 +886,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_prusaorange_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgprusaorange_2000_175_p`|`PETG {color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_prusaorange_2000_175_p`|`{color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgprusaorange_2000_175_p` | `PETG {color_name}` | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_prusaorange_2000_175_p`     | `{color_name}`      | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgprusaorange_2000_175_p": 380,
-    "prusament_petg_prusaorange_2000_175_p": 219.0
-  },
-  "color_hex": {
-    "prusament_petg_petgprusaorange_2000_175_p": "EB5405",
-    "prusament_petg_prusaorange_2000_175_p": "EA5E1A"
-  },
-  "extruder_temp": {
-    "prusament_petg_petgprusaorange_2000_175_p": null,
-    "prusament_petg_prusaorange_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgprusaorange_2000_175_p": null,
-    "prusament_petg_prusaorange_2000_175_p": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgprusaorange_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_prusaorange_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgprusaorange_2000_175_p": 380,
+        "prusament_petg_prusaorange_2000_175_p": 219.0
+    },
+    "color_hex": {
+        "prusament_petg_petgprusaorange_2000_175_p": "EB5405",
+        "prusament_petg_prusaorange_2000_175_p": "EA5E1A"
+    },
+    "extruder_temp": {
+        "prusament_petg_petgprusaorange_2000_175_p": null,
+        "prusament_petg_prusaorange_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgprusaorange_2000_175_p": null,
+        "prusament_petg_prusaorange_2000_175_p": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgprusaorange_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_prusaorange_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -903,36 +924,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_signalwhite_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgsignalwhite_2000_175_p`|`PETG {color_name}`|`Signal White`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_signalwhite_2000_175_p`|`{color_name}`|`Signal White`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgsignalwhite_2000_175_p` | `PETG {color_name}` | `Signal White` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_signalwhite_2000_175_p`     | `{color_name}`      | `Signal White` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgsignalwhite_2000_175_p": 380,
-    "prusament_petg_signalwhite_2000_175_p": 219.0
-  },
-  "color_hex": {
-    "prusament_petg_petgsignalwhite_2000_175_p": "E5E0E3",
-    "prusament_petg_signalwhite_2000_175_p": "E3DFD9"
-  },
-  "extruder_temp": {
-    "prusament_petg_petgsignalwhite_2000_175_p": null,
-    "prusament_petg_signalwhite_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgsignalwhite_2000_175_p": null,
-    "prusament_petg_signalwhite_2000_175_p": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgsignalwhite_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_signalwhite_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgsignalwhite_2000_175_p": 380,
+        "prusament_petg_signalwhite_2000_175_p": 219.0
+    },
+    "color_hex": {
+        "prusament_petg_petgsignalwhite_2000_175_p": "E5E0E3",
+        "prusament_petg_signalwhite_2000_175_p": "E3DFD9"
+    },
+    "extruder_temp": {
+        "prusament_petg_petgsignalwhite_2000_175_p": null,
+        "prusament_petg_signalwhite_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgsignalwhite_2000_175_p": null,
+        "prusament_petg_signalwhite_2000_175_p": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgsignalwhite_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_signalwhite_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -940,36 +962,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_signalwhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgsignalwhite_1000_175_c`|`PETG {color_name}`|`Signal White`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_signalwhite_1000_175_c`|`{color_name}`|`Signal White`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                          | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgsignalwhite_1000_175_c` | `PETG {color_name}` | `Signal White` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_signalwhite_1000_175_c`     | `{color_name}`      | `Signal White` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgsignalwhite_1000_175_c": null,
-    "prusament_petg_signalwhite_1000_175_c": 193.0
-  },
-  "color_hex": {
-    "prusament_petg_petgsignalwhite_1000_175_c": "E5E0E3",
-    "prusament_petg_signalwhite_1000_175_c": "E3DFD9"
-  },
-  "extruder_temp": {
-    "prusament_petg_petgsignalwhite_1000_175_c": null,
-    "prusament_petg_signalwhite_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgsignalwhite_1000_175_c": null,
-    "prusament_petg_signalwhite_1000_175_c": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgsignalwhite_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_signalwhite_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgsignalwhite_1000_175_c": null,
+        "prusament_petg_signalwhite_1000_175_c": 193.0
+    },
+    "color_hex": {
+        "prusament_petg_petgsignalwhite_1000_175_c": "E5E0E3",
+        "prusament_petg_signalwhite_1000_175_c": "E3DFD9"
+    },
+    "extruder_temp": {
+        "prusament_petg_petgsignalwhite_1000_175_c": null,
+        "prusament_petg_signalwhite_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgsignalwhite_1000_175_c": null,
+        "prusament_petg_signalwhite_1000_175_c": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgsignalwhite_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_signalwhite_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -977,32 +1000,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_terracottalight_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgterracottalight_1000_175_c`|`PETG {color_name}`|`Terracotta Light`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_terracottalight_1000_175_c`|`{color_name}`|`Terracotta Light`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                              | Source template     | Source color       | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgterracottalight_1000_175_c` | `PETG {color_name}` | `Terracotta Light` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_terracottalight_1000_175_c`     | `{color_name}`      | `Terracotta Light` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgterracottalight_1000_175_c": null,
-    "prusament_petg_terracottalight_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgterracottalight_1000_175_c": null,
-    "prusament_petg_terracottalight_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgterracottalight_1000_175_c": null,
-    "prusament_petg_terracottalight_1000_175_c": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgterracottalight_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_terracottalight_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgterracottalight_1000_175_c": null,
+        "prusament_petg_terracottalight_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgterracottalight_1000_175_c": null,
+        "prusament_petg_terracottalight_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgterracottalight_1000_175_c": null,
+        "prusament_petg_terracottalight_1000_175_c": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgterracottalight_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_terracottalight_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1010,32 +1034,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_terracottalight_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgterracottalight_2000_175_p`|`PETG {color_name}`|`Terracotta Light`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_terracottalight_2000_175_p`|`{color_name}`|`Terracotta Light`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                              | Source template     | Source color       | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgterracottalight_2000_175_p` | `PETG {color_name}` | `Terracotta Light` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_terracottalight_2000_175_p`     | `{color_name}`      | `Terracotta Light` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgterracottalight_2000_175_p": 380,
-    "prusament_petg_terracottalight_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgterracottalight_2000_175_p": null,
-    "prusament_petg_terracottalight_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgterracottalight_2000_175_p": null,
-    "prusament_petg_terracottalight_2000_175_p": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgterracottalight_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_terracottalight_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgterracottalight_2000_175_p": 380,
+        "prusament_petg_terracottalight_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgterracottalight_2000_175_p": null,
+        "prusament_petg_terracottalight_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgterracottalight_2000_175_p": null,
+        "prusament_petg_terracottalight_2000_175_p": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgterracottalight_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_terracottalight_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1043,36 +1068,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_ultramarineblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgultramarineblue_1000_175_c`|`PETG {color_name}`|`Ultramarine Blue`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_ultramarineblue_1000_175_c`|`{color_name}`|`Ultramarine Blue`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                              | Source template     | Source color       | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgultramarineblue_1000_175_c` | `PETG {color_name}` | `Ultramarine Blue` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_ultramarineblue_1000_175_c`     | `{color_name}`      | `Ultramarine Blue` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgultramarineblue_1000_175_c": null,
-    "prusament_petg_ultramarineblue_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgultramarineblue_1000_175_c": null,
-    "prusament_petg_ultramarineblue_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgultramarineblue_1000_175_c": null,
-    "prusament_petg_ultramarineblue_1000_175_c": 90
-  },
-  "translucent": {
-    "prusament_petg_petgultramarineblue_1000_175_c": true,
-    "prusament_petg_ultramarineblue_1000_175_c": false
-  },
-  "tds_url": {
-    "prusament_petg_petgultramarineblue_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_ultramarineblue_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgultramarineblue_1000_175_c": null,
+        "prusament_petg_ultramarineblue_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgultramarineblue_1000_175_c": null,
+        "prusament_petg_ultramarineblue_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgultramarineblue_1000_175_c": null,
+        "prusament_petg_ultramarineblue_1000_175_c": 90
+    },
+    "translucent": {
+        "prusament_petg_petgultramarineblue_1000_175_c": true,
+        "prusament_petg_ultramarineblue_1000_175_c": false
+    },
+    "tds_url": {
+        "prusament_petg_petgultramarineblue_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_ultramarineblue_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1080,36 +1106,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_ultramarineblue_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgultramarineblue_2000_175_p`|`PETG {color_name}`|`Ultramarine Blue`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_ultramarineblue_2000_175_p`|`{color_name}`|`Ultramarine Blue`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                              | Source template     | Source color       | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgultramarineblue_2000_175_p` | `PETG {color_name}` | `Ultramarine Blue` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_ultramarineblue_2000_175_p`     | `{color_name}`      | `Ultramarine Blue` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgultramarineblue_2000_175_p": 380,
-    "prusament_petg_ultramarineblue_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgultramarineblue_2000_175_p": null,
-    "prusament_petg_ultramarineblue_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgultramarineblue_2000_175_p": null,
-    "prusament_petg_ultramarineblue_2000_175_p": 90
-  },
-  "translucent": {
-    "prusament_petg_petgultramarineblue_2000_175_p": true,
-    "prusament_petg_ultramarineblue_2000_175_p": false
-  },
-  "tds_url": {
-    "prusament_petg_petgultramarineblue_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_ultramarineblue_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgultramarineblue_2000_175_p": 380,
+        "prusament_petg_ultramarineblue_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgultramarineblue_2000_175_p": null,
+        "prusament_petg_ultramarineblue_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgultramarineblue_2000_175_p": null,
+        "prusament_petg_ultramarineblue_2000_175_p": 90
+    },
+    "translucent": {
+        "prusament_petg_petgultramarineblue_2000_175_p": true,
+        "prusament_petg_ultramarineblue_2000_175_p": false
+    },
+    "tds_url": {
+        "prusament_petg_petgultramarineblue_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_ultramarineblue_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1117,36 +1144,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_urbangrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgurbangrey_1000_175_c`|`PETG {color_name}`|`Urban Grey`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_urbangrey_1000_175_c`|`{color_name}`|`Urban Grey`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgurbangrey_1000_175_c` | `PETG {color_name}` | `Urban Grey` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_urbangrey_1000_175_c`     | `{color_name}`      | `Urban Grey` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgurbangrey_1000_175_c": null,
-    "prusament_petg_urbangrey_1000_175_c": 193.0
-  },
-  "color_hex": {
-    "prusament_petg_petgurbangrey_1000_175_c": "95908D",
-    "prusament_petg_urbangrey_1000_175_c": "999596"
-  },
-  "extruder_temp": {
-    "prusament_petg_petgurbangrey_1000_175_c": null,
-    "prusament_petg_urbangrey_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgurbangrey_1000_175_c": null,
-    "prusament_petg_urbangrey_1000_175_c": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgurbangrey_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_urbangrey_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgurbangrey_1000_175_c": null,
+        "prusament_petg_urbangrey_1000_175_c": 193.0
+    },
+    "color_hex": {
+        "prusament_petg_petgurbangrey_1000_175_c": "95908D",
+        "prusament_petg_urbangrey_1000_175_c": "999596"
+    },
+    "extruder_temp": {
+        "prusament_petg_petgurbangrey_1000_175_c": null,
+        "prusament_petg_urbangrey_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgurbangrey_1000_175_c": null,
+        "prusament_petg_urbangrey_1000_175_c": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgurbangrey_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_urbangrey_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1154,36 +1182,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_urbangrey_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgurbangrey_2000_175_p`|`PETG {color_name}`|`Urban Grey`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_urbangrey_2000_175_p`|`{color_name}`|`Urban Grey`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgurbangrey_2000_175_p` | `PETG {color_name}` | `Urban Grey` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_urbangrey_2000_175_p`     | `{color_name}`      | `Urban Grey` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgurbangrey_2000_175_p": 380,
-    "prusament_petg_urbangrey_2000_175_p": 219.0
-  },
-  "color_hex": {
-    "prusament_petg_petgurbangrey_2000_175_p": "95908D",
-    "prusament_petg_urbangrey_2000_175_p": "999596"
-  },
-  "extruder_temp": {
-    "prusament_petg_petgurbangrey_2000_175_p": null,
-    "prusament_petg_urbangrey_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgurbangrey_2000_175_p": null,
-    "prusament_petg_urbangrey_2000_175_p": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgurbangrey_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_urbangrey_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgurbangrey_2000_175_p": 380,
+        "prusament_petg_urbangrey_2000_175_p": 219.0
+    },
+    "color_hex": {
+        "prusament_petg_petgurbangrey_2000_175_p": "95908D",
+        "prusament_petg_urbangrey_2000_175_p": "999596"
+    },
+    "extruder_temp": {
+        "prusament_petg_petgurbangrey_2000_175_p": null,
+        "prusament_petg_urbangrey_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgurbangrey_2000_175_p": null,
+        "prusament_petg_urbangrey_2000_175_p": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgurbangrey_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_urbangrey_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1191,32 +1220,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_yellowgold_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgyellowgold_1000_175_c`|`PETG {color_name}`|`Yellow Gold`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_yellowgold_1000_175_c`|`{color_name}`|`Yellow Gold`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgyellowgold_1000_175_c` | `PETG {color_name}` | `Yellow Gold` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_yellowgold_1000_175_c`     | `{color_name}`      | `Yellow Gold` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgyellowgold_1000_175_c": null,
-    "prusament_petg_yellowgold_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgyellowgold_1000_175_c": null,
-    "prusament_petg_yellowgold_1000_175_c": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgyellowgold_1000_175_c": null,
-    "prusament_petg_yellowgold_1000_175_c": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgyellowgold_1000_175_c": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_yellowgold_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgyellowgold_1000_175_c": null,
+        "prusament_petg_yellowgold_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgyellowgold_1000_175_c": null,
+        "prusament_petg_yellowgold_1000_175_c": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgyellowgold_1000_175_c": null,
+        "prusament_petg_yellowgold_1000_175_c": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgyellowgold_1000_175_c": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_yellowgold_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1224,32 +1254,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_petg_yellowgold_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_petg_petgyellowgold_2000_175_p`|`PETG {color_name}`|`Yellow Gold`|{"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False|
-|`prusament_petg_yellowgold_2000_175_p`|`{color_name}`|`Yellow Gold`|{"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_petg_petgyellowgold_2000_175_p` | `PETG {color_name}` | `Yellow Gold` | {"source_file": "prusament.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 29, "compiled_records": 58} / False |
+| `prusament_petg_yellowgold_2000_175_p`     | `{color_name}`      | `Yellow Gold` | {"source_file": "prusament.json", "definition_index": 0, "weights": 2, "diameters": 1, "colors": 19, "compiled_records": 38} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_petg_petgyellowgold_2000_175_p": 380,
-    "prusament_petg_yellowgold_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_petg_petgyellowgold_2000_175_p": null,
-    "prusament_petg_yellowgold_2000_175_p": 250
-  },
-  "bed_temp": {
-    "prusament_petg_petgyellowgold_2000_175_p": null,
-    "prusament_petg_yellowgold_2000_175_p": 90
-  },
-  "tds_url": {
-    "prusament_petg_petgyellowgold_2000_175_p": "https://prusament.com/materials/prusament-petg/",
-    "prusament_petg_yellowgold_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_petg_petgyellowgold_2000_175_p": 380,
+        "prusament_petg_yellowgold_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_petg_petgyellowgold_2000_175_p": null,
+        "prusament_petg_yellowgold_2000_175_p": 250
+    },
+    "bed_temp": {
+        "prusament_petg_petgyellowgold_2000_175_p": null,
+        "prusament_petg_yellowgold_2000_175_p": 90
+    },
+    "tds_url": {
+        "prusament_petg_petgyellowgold_2000_175_p": "https://prusament.com/materials/prusament-petg/",
+        "prusament_petg_yellowgold_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -1257,32 +1288,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_armygreen_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_armygreen_2000_175_p`|`{color_name}`|`Army Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plaarmygreen_2000_175_p`|`PLA {color_name}`|`Army Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_armygreen_2000_175_p`    | `{color_name}`     | `Army Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plaarmygreen_2000_175_p` | `PLA {color_name}` | `Army Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_armygreen_2000_175_p": 219.0,
-    "prusament_pla_plaarmygreen_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_armygreen_2000_175_p": 215,
-    "prusament_pla_plaarmygreen_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_armygreen_2000_175_p": 50,
-    "prusament_pla_plaarmygreen_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_armygreen_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plaarmygreen_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_armygreen_2000_175_p": 219.0,
+        "prusament_pla_plaarmygreen_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_armygreen_2000_175_p": 215,
+        "prusament_pla_plaarmygreen_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_armygreen_2000_175_p": 50,
+        "prusament_pla_plaarmygreen_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_armygreen_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plaarmygreen_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1290,32 +1322,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_armygreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_armygreen_1000_175_c`|`{color_name}`|`Army Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plaarmygreen_1000_175_c`|`PLA {color_name}`|`Army Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_armygreen_1000_175_c`    | `{color_name}`     | `Army Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plaarmygreen_1000_175_c` | `PLA {color_name}` | `Army Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_armygreen_1000_175_c": 193.0,
-    "prusament_pla_plaarmygreen_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_armygreen_1000_175_c": 215,
-    "prusament_pla_plaarmygreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_armygreen_1000_175_c": 50,
-    "prusament_pla_plaarmygreen_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_armygreen_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plaarmygreen_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_armygreen_1000_175_c": 193.0,
+        "prusament_pla_plaarmygreen_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_armygreen_1000_175_c": 215,
+        "prusament_pla_plaarmygreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_armygreen_1000_175_c": 50,
+        "prusament_pla_plaarmygreen_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_armygreen_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plaarmygreen_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1323,32 +1356,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_azureblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_azureblue_1000_175_c`|`{color_name}`|`Azure Blue`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plaazureblue_1000_175_c`|`PLA {color_name}`|`Azure Blue`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_azureblue_1000_175_c`    | `{color_name}`     | `Azure Blue` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plaazureblue_1000_175_c` | `PLA {color_name}` | `Azure Blue` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_azureblue_1000_175_c": 193.0,
-    "prusament_pla_plaazureblue_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_azureblue_1000_175_c": 215,
-    "prusament_pla_plaazureblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_azureblue_1000_175_c": 50,
-    "prusament_pla_plaazureblue_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_azureblue_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plaazureblue_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_azureblue_1000_175_c": 193.0,
+        "prusament_pla_plaazureblue_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_azureblue_1000_175_c": 215,
+        "prusament_pla_plaazureblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_azureblue_1000_175_c": 50,
+        "prusament_pla_plaazureblue_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_azureblue_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plaazureblue_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1356,32 +1390,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_azureblue_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_azureblue_2000_175_p`|`{color_name}`|`Azure Blue`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plaazureblue_2000_175_p`|`PLA {color_name}`|`Azure Blue`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_azureblue_2000_175_p`    | `{color_name}`     | `Azure Blue` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plaazureblue_2000_175_p` | `PLA {color_name}` | `Azure Blue` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_azureblue_2000_175_p": 219.0,
-    "prusament_pla_plaazureblue_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_azureblue_2000_175_p": 215,
-    "prusament_pla_plaazureblue_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_azureblue_2000_175_p": 50,
-    "prusament_pla_plaazureblue_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_azureblue_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plaazureblue_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_azureblue_2000_175_p": 219.0,
+        "prusament_pla_plaazureblue_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_azureblue_2000_175_p": 215,
+        "prusament_pla_plaazureblue_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_azureblue_2000_175_p": 50,
+        "prusament_pla_plaazureblue_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_azureblue_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plaazureblue_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1389,32 +1424,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxyblack_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxyblack_2000_175_p`|`{color_name}`|`Galaxy Black`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxyblack_2000_175_p`|`PLA {color_name}`|`Galaxy Black`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxyblack_2000_175_p`    | `{color_name}`     | `Galaxy Black` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxyblack_2000_175_p` | `PLA {color_name}` | `Galaxy Black` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxyblack_2000_175_p": 219.0,
-    "prusament_pla_plagalaxyblack_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxyblack_2000_175_p": 215,
-    "prusament_pla_plagalaxyblack_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxyblack_2000_175_p": 50,
-    "prusament_pla_plagalaxyblack_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxyblack_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxyblack_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxyblack_2000_175_p": 219.0,
+        "prusament_pla_plagalaxyblack_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxyblack_2000_175_p": 215,
+        "prusament_pla_plagalaxyblack_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxyblack_2000_175_p": 50,
+        "prusament_pla_plagalaxyblack_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxyblack_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxyblack_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1422,32 +1458,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxyblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxyblack_1000_175_c`|`{color_name}`|`Galaxy Black`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxyblack_1000_175_c`|`PLA {color_name}`|`Galaxy Black`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxyblack_1000_175_c`    | `{color_name}`     | `Galaxy Black` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxyblack_1000_175_c` | `PLA {color_name}` | `Galaxy Black` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxyblack_1000_175_c": 193.0,
-    "prusament_pla_plagalaxyblack_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxyblack_1000_175_c": 215,
-    "prusament_pla_plagalaxyblack_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxyblack_1000_175_c": 50,
-    "prusament_pla_plagalaxyblack_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxyblack_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxyblack_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxyblack_1000_175_c": 193.0,
+        "prusament_pla_plagalaxyblack_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxyblack_1000_175_c": 215,
+        "prusament_pla_plagalaxyblack_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxyblack_1000_175_c": 50,
+        "prusament_pla_plagalaxyblack_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxyblack_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxyblack_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1455,32 +1492,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxygreen_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxygreen_2000_175_p`|`{color_name}`|`Galaxy Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxygreen_2000_175_p`|`PLA {color_name}`|`Galaxy Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxygreen_2000_175_p`    | `{color_name}`     | `Galaxy Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxygreen_2000_175_p` | `PLA {color_name}` | `Galaxy Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxygreen_2000_175_p": 219.0,
-    "prusament_pla_plagalaxygreen_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxygreen_2000_175_p": 215,
-    "prusament_pla_plagalaxygreen_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxygreen_2000_175_p": 50,
-    "prusament_pla_plagalaxygreen_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxygreen_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxygreen_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxygreen_2000_175_p": 219.0,
+        "prusament_pla_plagalaxygreen_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxygreen_2000_175_p": 215,
+        "prusament_pla_plagalaxygreen_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxygreen_2000_175_p": 50,
+        "prusament_pla_plagalaxygreen_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxygreen_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxygreen_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1488,32 +1526,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxygreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxygreen_1000_175_c`|`{color_name}`|`Galaxy Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxygreen_1000_175_c`|`PLA {color_name}`|`Galaxy Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxygreen_1000_175_c`    | `{color_name}`     | `Galaxy Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxygreen_1000_175_c` | `PLA {color_name}` | `Galaxy Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxygreen_1000_175_c": 193.0,
-    "prusament_pla_plagalaxygreen_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxygreen_1000_175_c": 215,
-    "prusament_pla_plagalaxygreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxygreen_1000_175_c": 50,
-    "prusament_pla_plagalaxygreen_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxygreen_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxygreen_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxygreen_1000_175_c": 193.0,
+        "prusament_pla_plagalaxygreen_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxygreen_1000_175_c": 215,
+        "prusament_pla_plagalaxygreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxygreen_1000_175_c": 50,
+        "prusament_pla_plagalaxygreen_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxygreen_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxygreen_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1521,32 +1560,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxypurple_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxypurple_2000_175_p`|`{color_name}`|`Galaxy Purple`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxypurple_2000_175_p`|`PLA {color_name}`|`Galaxy Purple`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxypurple_2000_175_p`    | `{color_name}`     | `Galaxy Purple` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxypurple_2000_175_p` | `PLA {color_name}` | `Galaxy Purple` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxypurple_2000_175_p": 219.0,
-    "prusament_pla_plagalaxypurple_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxypurple_2000_175_p": 215,
-    "prusament_pla_plagalaxypurple_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxypurple_2000_175_p": 50,
-    "prusament_pla_plagalaxypurple_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxypurple_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxypurple_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxypurple_2000_175_p": 219.0,
+        "prusament_pla_plagalaxypurple_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxypurple_2000_175_p": 215,
+        "prusament_pla_plagalaxypurple_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxypurple_2000_175_p": 50,
+        "prusament_pla_plagalaxypurple_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxypurple_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxypurple_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1554,32 +1594,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxypurple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxypurple_1000_175_c`|`{color_name}`|`Galaxy Purple`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxypurple_1000_175_c`|`PLA {color_name}`|`Galaxy Purple`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxypurple_1000_175_c`    | `{color_name}`     | `Galaxy Purple` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxypurple_1000_175_c` | `PLA {color_name}` | `Galaxy Purple` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxypurple_1000_175_c": 193.0,
-    "prusament_pla_plagalaxypurple_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxypurple_1000_175_c": 215,
-    "prusament_pla_plagalaxypurple_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxypurple_1000_175_c": 50,
-    "prusament_pla_plagalaxypurple_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxypurple_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxypurple_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxypurple_1000_175_c": 193.0,
+        "prusament_pla_plagalaxypurple_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxypurple_1000_175_c": 215,
+        "prusament_pla_plagalaxypurple_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxypurple_1000_175_c": 50,
+        "prusament_pla_plagalaxypurple_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxypurple_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxypurple_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1587,36 +1628,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxyred_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxyred_2000_175_p`|`{color_name}`|`Galaxy Red`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxyred_2000_175_p`|`PLA {color_name}`|`Galaxy Red`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxyred_2000_175_p`    | `{color_name}`     | `Galaxy Red` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxyred_2000_175_p` | `PLA {color_name}` | `Galaxy Red` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxyred_2000_175_p": 219.0,
-    "prusament_pla_plagalaxyred_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_pla_galaxyred_2000_175_p": "D94A5A",
-    "prusament_pla_plagalaxyred_2000_175_p": "B13941"
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxyred_2000_175_p": 215,
-    "prusament_pla_plagalaxyred_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxyred_2000_175_p": 50,
-    "prusament_pla_plagalaxyred_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxyred_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxyred_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxyred_2000_175_p": 219.0,
+        "prusament_pla_plagalaxyred_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_pla_galaxyred_2000_175_p": "D94A5A",
+        "prusament_pla_plagalaxyred_2000_175_p": "B13941"
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxyred_2000_175_p": 215,
+        "prusament_pla_plagalaxyred_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxyred_2000_175_p": 50,
+        "prusament_pla_plagalaxyred_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxyred_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxyred_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1624,36 +1666,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxyred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxyred_1000_175_c`|`{color_name}`|`Galaxy Red`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxyred_1000_175_c`|`PLA {color_name}`|`Galaxy Red`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxyred_1000_175_c`    | `{color_name}`     | `Galaxy Red` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxyred_1000_175_c` | `PLA {color_name}` | `Galaxy Red` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxyred_1000_175_c": 193.0,
-    "prusament_pla_plagalaxyred_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_pla_galaxyred_1000_175_c": "D94A5A",
-    "prusament_pla_plagalaxyred_1000_175_c": "B13941"
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxyred_1000_175_c": 215,
-    "prusament_pla_plagalaxyred_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxyred_1000_175_c": 50,
-    "prusament_pla_plagalaxyred_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxyred_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxyred_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxyred_1000_175_c": 193.0,
+        "prusament_pla_plagalaxyred_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_pla_galaxyred_1000_175_c": "D94A5A",
+        "prusament_pla_plagalaxyred_1000_175_c": "B13941"
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxyred_1000_175_c": 215,
+        "prusament_pla_plagalaxyred_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxyred_1000_175_c": 50,
+        "prusament_pla_plagalaxyred_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxyred_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxyred_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1661,32 +1704,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxysilver_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxysilver_2000_175_p`|`{color_name}`|`Galaxy Silver`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxysilver_2000_175_p`|`PLA {color_name}`|`Galaxy Silver`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxysilver_2000_175_p`    | `{color_name}`     | `Galaxy Silver` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxysilver_2000_175_p` | `PLA {color_name}` | `Galaxy Silver` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxysilver_2000_175_p": 219.0,
-    "prusament_pla_plagalaxysilver_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxysilver_2000_175_p": 215,
-    "prusament_pla_plagalaxysilver_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxysilver_2000_175_p": 50,
-    "prusament_pla_plagalaxysilver_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxysilver_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxysilver_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxysilver_2000_175_p": 219.0,
+        "prusament_pla_plagalaxysilver_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxysilver_2000_175_p": 215,
+        "prusament_pla_plagalaxysilver_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxysilver_2000_175_p": 50,
+        "prusament_pla_plagalaxysilver_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxysilver_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxysilver_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1694,32 +1738,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_galaxysilver_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_galaxysilver_1000_175_c`|`{color_name}`|`Galaxy Silver`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagalaxysilver_1000_175_c`|`PLA {color_name}`|`Galaxy Silver`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_galaxysilver_1000_175_c`    | `{color_name}`     | `Galaxy Silver` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagalaxysilver_1000_175_c` | `PLA {color_name}` | `Galaxy Silver` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_galaxysilver_1000_175_c": 193.0,
-    "prusament_pla_plagalaxysilver_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_galaxysilver_1000_175_c": 215,
-    "prusament_pla_plagalaxysilver_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_galaxysilver_1000_175_c": 50,
-    "prusament_pla_plagalaxysilver_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_galaxysilver_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagalaxysilver_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_galaxysilver_1000_175_c": 193.0,
+        "prusament_pla_plagalaxysilver_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_galaxysilver_1000_175_c": 215,
+        "prusament_pla_plagalaxysilver_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_galaxysilver_1000_175_c": 50,
+        "prusament_pla_plagalaxysilver_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_galaxysilver_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagalaxysilver_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1727,32 +1772,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_gentleman'sgrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_gentleman'sgrey_1000_175_c`|`{color_name}`|`Gentleman's Grey`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagentleman'sgrey_1000_175_c`|`PLA {color_name}`|`Gentleman's Grey`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                            | Source template    | Source color       | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_gentleman'sgrey_1000_175_c`    | `{color_name}`     | `Gentleman's Grey` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagentleman'sgrey_1000_175_c` | `PLA {color_name}` | `Gentleman's Grey` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_gentleman'sgrey_1000_175_c": 193.0,
-    "prusament_pla_plagentleman'sgrey_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_gentleman'sgrey_1000_175_c": 215,
-    "prusament_pla_plagentleman'sgrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_gentleman'sgrey_1000_175_c": 50,
-    "prusament_pla_plagentleman'sgrey_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_gentleman'sgrey_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagentleman'sgrey_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_gentleman'sgrey_1000_175_c": 193.0,
+        "prusament_pla_plagentleman'sgrey_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_gentleman'sgrey_1000_175_c": 215,
+        "prusament_pla_plagentleman'sgrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_gentleman'sgrey_1000_175_c": 50,
+        "prusament_pla_plagentleman'sgrey_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_gentleman'sgrey_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagentleman'sgrey_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1760,32 +1806,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_gentleman'sgrey_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_gentleman'sgrey_2000_175_p`|`{color_name}`|`Gentleman's Grey`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagentleman'sgrey_2000_175_p`|`PLA {color_name}`|`Gentleman's Grey`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                            | Source template    | Source color       | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_gentleman'sgrey_2000_175_p`    | `{color_name}`     | `Gentleman's Grey` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagentleman'sgrey_2000_175_p` | `PLA {color_name}` | `Gentleman's Grey` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_gentleman'sgrey_2000_175_p": 219.0,
-    "prusament_pla_plagentleman'sgrey_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_gentleman'sgrey_2000_175_p": 215,
-    "prusament_pla_plagentleman'sgrey_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_gentleman'sgrey_2000_175_p": 50,
-    "prusament_pla_plagentleman'sgrey_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_gentleman'sgrey_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagentleman'sgrey_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_gentleman'sgrey_2000_175_p": 219.0,
+        "prusament_pla_plagentleman'sgrey_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_gentleman'sgrey_2000_175_p": 215,
+        "prusament_pla_plagentleman'sgrey_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_gentleman'sgrey_2000_175_p": 50,
+        "prusament_pla_plagentleman'sgrey_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_gentleman'sgrey_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagentleman'sgrey_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1793,32 +1840,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_gravitygrey_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_gravitygrey_2000_175_p`|`{color_name}`|`Gravity Grey`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagravitygrey_2000_175_p`|`PLA {color_name}`|`Gravity Grey`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_gravitygrey_2000_175_p`    | `{color_name}`     | `Gravity Grey` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagravitygrey_2000_175_p` | `PLA {color_name}` | `Gravity Grey` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_gravitygrey_2000_175_p": 219.0,
-    "prusament_pla_plagravitygrey_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_gravitygrey_2000_175_p": 215,
-    "prusament_pla_plagravitygrey_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_gravitygrey_2000_175_p": 50,
-    "prusament_pla_plagravitygrey_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_gravitygrey_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plagravitygrey_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_gravitygrey_2000_175_p": 219.0,
+        "prusament_pla_plagravitygrey_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_gravitygrey_2000_175_p": 215,
+        "prusament_pla_plagravitygrey_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_gravitygrey_2000_175_p": 50,
+        "prusament_pla_plagravitygrey_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_gravitygrey_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plagravitygrey_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1826,32 +1874,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_gravitygrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_gravitygrey_1000_175_c`|`{color_name}`|`Gravity Grey`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plagravitygrey_1000_175_c`|`PLA {color_name}`|`Gravity Grey`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_gravitygrey_1000_175_c`    | `{color_name}`     | `Gravity Grey` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plagravitygrey_1000_175_c` | `PLA {color_name}` | `Gravity Grey` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_gravitygrey_1000_175_c": 193.0,
-    "prusament_pla_plagravitygrey_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_gravitygrey_1000_175_c": 215,
-    "prusament_pla_plagravitygrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_gravitygrey_1000_175_c": 50,
-    "prusament_pla_plagravitygrey_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_gravitygrey_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plagravitygrey_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_gravitygrey_1000_175_c": 193.0,
+        "prusament_pla_plagravitygrey_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_gravitygrey_1000_175_c": 215,
+        "prusament_pla_plagravitygrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_gravitygrey_1000_175_c": 50,
+        "prusament_pla_plagravitygrey_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_gravitygrey_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plagravitygrey_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1859,36 +1908,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_jetblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_jetblack_1000_175_c`|`{color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plajetblack_1000_175_c`|`PLA {color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_jetblack_1000_175_c`    | `{color_name}`     | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plajetblack_1000_175_c` | `PLA {color_name}` | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_jetblack_1000_175_c": 193.0,
-    "prusament_pla_plajetblack_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_pla_jetblack_1000_175_c": "24292A",
-    "prusament_pla_plajetblack_1000_175_c": "393C3C"
-  },
-  "extruder_temp": {
-    "prusament_pla_jetblack_1000_175_c": 215,
-    "prusament_pla_plajetblack_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_jetblack_1000_175_c": 50,
-    "prusament_pla_plajetblack_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_jetblack_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plajetblack_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_jetblack_1000_175_c": 193.0,
+        "prusament_pla_plajetblack_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_pla_jetblack_1000_175_c": "24292A",
+        "prusament_pla_plajetblack_1000_175_c": "393C3C"
+    },
+    "extruder_temp": {
+        "prusament_pla_jetblack_1000_175_c": 215,
+        "prusament_pla_plajetblack_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_jetblack_1000_175_c": 50,
+        "prusament_pla_plajetblack_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_jetblack_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plajetblack_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1896,36 +1946,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_jetblack_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_jetblack_2000_175_p`|`{color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plajetblack_2000_175_p`|`PLA {color_name}`|`Jet Black`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_jetblack_2000_175_p`    | `{color_name}`     | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plajetblack_2000_175_p` | `PLA {color_name}` | `Jet Black`  | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_jetblack_2000_175_p": 219.0,
-    "prusament_pla_plajetblack_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_pla_jetblack_2000_175_p": "24292A",
-    "prusament_pla_plajetblack_2000_175_p": "393C3C"
-  },
-  "extruder_temp": {
-    "prusament_pla_jetblack_2000_175_p": 215,
-    "prusament_pla_plajetblack_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_jetblack_2000_175_p": 50,
-    "prusament_pla_plajetblack_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_jetblack_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plajetblack_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_jetblack_2000_175_p": 219.0,
+        "prusament_pla_plajetblack_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_pla_jetblack_2000_175_p": "24292A",
+        "prusament_pla_plajetblack_2000_175_p": "393C3C"
+    },
+    "extruder_temp": {
+        "prusament_pla_jetblack_2000_175_p": 215,
+        "prusament_pla_plajetblack_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_jetblack_2000_175_p": 50,
+        "prusament_pla_plajetblack_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_jetblack_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plajetblack_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1933,36 +1984,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_lipstickred_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_lipstickred_2000_175_p`|`{color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plalipstickred_2000_175_p`|`PLA {color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_lipstickred_2000_175_p`    | `{color_name}`     | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plalipstickred_2000_175_p` | `PLA {color_name}` | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_lipstickred_2000_175_p": 219.0,
-    "prusament_pla_plalipstickred_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_pla_lipstickred_2000_175_p": "D02F37",
-    "prusament_pla_plalipstickred_2000_175_p": "BF2B2B"
-  },
-  "extruder_temp": {
-    "prusament_pla_lipstickred_2000_175_p": 215,
-    "prusament_pla_plalipstickred_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_lipstickred_2000_175_p": 50,
-    "prusament_pla_plalipstickred_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_lipstickred_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plalipstickred_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_lipstickred_2000_175_p": 219.0,
+        "prusament_pla_plalipstickred_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_pla_lipstickred_2000_175_p": "D02F37",
+        "prusament_pla_plalipstickred_2000_175_p": "BF2B2B"
+    },
+    "extruder_temp": {
+        "prusament_pla_lipstickred_2000_175_p": 215,
+        "prusament_pla_plalipstickred_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_lipstickred_2000_175_p": 50,
+        "prusament_pla_plalipstickred_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_lipstickred_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plalipstickred_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -1970,36 +2022,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_lipstickred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_lipstickred_1000_175_c`|`{color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plalipstickred_1000_175_c`|`PLA {color_name}`|`Lipstick Red`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_lipstickred_1000_175_c`    | `{color_name}`     | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plalipstickred_1000_175_c` | `PLA {color_name}` | `Lipstick Red` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_lipstickred_1000_175_c": 193.0,
-    "prusament_pla_plalipstickred_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_pla_lipstickred_1000_175_c": "D02F37",
-    "prusament_pla_plalipstickred_1000_175_c": "BF2B2B"
-  },
-  "extruder_temp": {
-    "prusament_pla_lipstickred_1000_175_c": 215,
-    "prusament_pla_plalipstickred_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_lipstickred_1000_175_c": 50,
-    "prusament_pla_plalipstickred_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_lipstickred_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plalipstickred_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_lipstickred_1000_175_c": 193.0,
+        "prusament_pla_plalipstickred_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_pla_lipstickred_1000_175_c": "D02F37",
+        "prusament_pla_plalipstickred_1000_175_c": "BF2B2B"
+    },
+    "extruder_temp": {
+        "prusament_pla_lipstickred_1000_175_c": 215,
+        "prusament_pla_plalipstickred_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_lipstickred_1000_175_c": 50,
+        "prusament_pla_plalipstickred_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_lipstickred_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plalipstickred_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2007,32 +2060,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_marblegrey_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_marblegrey_2000_175_p`|`{color_name}`|`Marble Grey`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plamarblegrey_2000_175_p`|`PLA {color_name}`|`Marble Grey`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                       | Source template    | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_marblegrey_2000_175_p`    | `{color_name}`     | `Marble Grey` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plamarblegrey_2000_175_p` | `PLA {color_name}` | `Marble Grey` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_marblegrey_2000_175_p": 219.0,
-    "prusament_pla_plamarblegrey_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_marblegrey_2000_175_p": 215,
-    "prusament_pla_plamarblegrey_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_marblegrey_2000_175_p": 50,
-    "prusament_pla_plamarblegrey_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_marblegrey_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plamarblegrey_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_marblegrey_2000_175_p": 219.0,
+        "prusament_pla_plamarblegrey_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_marblegrey_2000_175_p": 215,
+        "prusament_pla_plamarblegrey_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_marblegrey_2000_175_p": 50,
+        "prusament_pla_plamarblegrey_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_marblegrey_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plamarblegrey_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2040,32 +2094,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_marblegrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_marblegrey_1000_175_c`|`{color_name}`|`Marble Grey`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plamarblegrey_1000_175_c`|`PLA {color_name}`|`Marble Grey`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                       | Source template    | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_marblegrey_1000_175_c`    | `{color_name}`     | `Marble Grey` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plamarblegrey_1000_175_c` | `PLA {color_name}` | `Marble Grey` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_marblegrey_1000_175_c": 193.0,
-    "prusament_pla_plamarblegrey_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_marblegrey_1000_175_c": 215,
-    "prusament_pla_plamarblegrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_marblegrey_1000_175_c": 50,
-    "prusament_pla_plamarblegrey_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_marblegrey_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plamarblegrey_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_marblegrey_1000_175_c": 193.0,
+        "prusament_pla_plamarblegrey_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_marblegrey_1000_175_c": 215,
+        "prusament_pla_plamarblegrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_marblegrey_1000_175_c": 50,
+        "prusament_pla_plamarblegrey_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_marblegrey_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plamarblegrey_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2073,32 +2128,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_ms.pink_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_ms.pink_1000_175_c`|`{color_name}`|`Ms. Pink`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plams.pink_1000_175_c`|`PLA {color_name}`|`Ms. Pink`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_ms.pink_1000_175_c`    | `{color_name}`     | `Ms. Pink`   | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plams.pink_1000_175_c` | `PLA {color_name}` | `Ms. Pink`   | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_ms.pink_1000_175_c": 193.0,
-    "prusament_pla_plams.pink_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_ms.pink_1000_175_c": 215,
-    "prusament_pla_plams.pink_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_ms.pink_1000_175_c": 50,
-    "prusament_pla_plams.pink_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_ms.pink_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plams.pink_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_ms.pink_1000_175_c": 193.0,
+        "prusament_pla_plams.pink_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_ms.pink_1000_175_c": 215,
+        "prusament_pla_plams.pink_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_ms.pink_1000_175_c": 50,
+        "prusament_pla_plams.pink_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_ms.pink_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plams.pink_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2106,32 +2162,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_ms.pink_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_ms.pink_2000_175_p`|`{color_name}`|`Ms. Pink`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plams.pink_2000_175_p`|`PLA {color_name}`|`Ms. Pink`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_ms.pink_2000_175_p`    | `{color_name}`     | `Ms. Pink`   | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plams.pink_2000_175_p` | `PLA {color_name}` | `Ms. Pink`   | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_ms.pink_2000_175_p": 219.0,
-    "prusament_pla_plams.pink_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_ms.pink_2000_175_p": 215,
-    "prusament_pla_plams.pink_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_ms.pink_2000_175_p": 50,
-    "prusament_pla_plams.pink_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_ms.pink_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plams.pink_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_ms.pink_2000_175_p": 219.0,
+        "prusament_pla_plams.pink_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_ms.pink_2000_175_p": 215,
+        "prusament_pla_plams.pink_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_ms.pink_2000_175_p": 50,
+        "prusament_pla_plams.pink_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_ms.pink_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plams.pink_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2139,36 +2196,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_natural_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_natural_2000_175_p`|`{color_name}`|`Natural`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_planatural_2000_175_p`|`PLA {color_name}`|`Natural`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_natural_2000_175_p`    | `{color_name}`     | `Natural`    | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_planatural_2000_175_p` | `PLA {color_name}` | `Natural`    | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_natural_2000_175_p": 219.0,
-    "prusament_pla_planatural_2000_175_p": 380
-  },
-  "color_hex": {
-    "prusament_pla_natural_2000_175_p": "DFDFD3",
-    "prusament_pla_planatural_2000_175_p": "DEE2DA"
-  },
-  "extruder_temp": {
-    "prusament_pla_natural_2000_175_p": 215,
-    "prusament_pla_planatural_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_natural_2000_175_p": 50,
-    "prusament_pla_planatural_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_natural_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_planatural_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_natural_2000_175_p": 219.0,
+        "prusament_pla_planatural_2000_175_p": 380
+    },
+    "color_hex": {
+        "prusament_pla_natural_2000_175_p": "DFDFD3",
+        "prusament_pla_planatural_2000_175_p": "DEE2DA"
+    },
+    "extruder_temp": {
+        "prusament_pla_natural_2000_175_p": 215,
+        "prusament_pla_planatural_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_natural_2000_175_p": 50,
+        "prusament_pla_planatural_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_natural_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_planatural_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2176,36 +2234,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_natural_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_natural_1000_175_c`|`{color_name}`|`Natural`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_planatural_1000_175_c`|`PLA {color_name}`|`Natural`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_natural_1000_175_c`    | `{color_name}`     | `Natural`    | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_planatural_1000_175_c` | `PLA {color_name}` | `Natural`    | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_natural_1000_175_c": 193.0,
-    "prusament_pla_planatural_1000_175_c": null
-  },
-  "color_hex": {
-    "prusament_pla_natural_1000_175_c": "DFDFD3",
-    "prusament_pla_planatural_1000_175_c": "DEE2DA"
-  },
-  "extruder_temp": {
-    "prusament_pla_natural_1000_175_c": 215,
-    "prusament_pla_planatural_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_natural_1000_175_c": 50,
-    "prusament_pla_planatural_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_natural_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_planatural_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_natural_1000_175_c": 193.0,
+        "prusament_pla_planatural_1000_175_c": null
+    },
+    "color_hex": {
+        "prusament_pla_natural_1000_175_c": "DFDFD3",
+        "prusament_pla_planatural_1000_175_c": "DEE2DA"
+    },
+    "extruder_temp": {
+        "prusament_pla_natural_1000_175_c": 215,
+        "prusament_pla_planatural_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_natural_1000_175_c": 50,
+        "prusament_pla_planatural_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_natural_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_planatural_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2213,32 +2272,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_opalgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_opalgreen_1000_175_c`|`{color_name}`|`Opal Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plaopalgreen_1000_175_c`|`PLA {color_name}`|`Opal Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_opalgreen_1000_175_c`    | `{color_name}`     | `Opal Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plaopalgreen_1000_175_c` | `PLA {color_name}` | `Opal Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_opalgreen_1000_175_c": 193.0,
-    "prusament_pla_plaopalgreen_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_opalgreen_1000_175_c": 215,
-    "prusament_pla_plaopalgreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_opalgreen_1000_175_c": 50,
-    "prusament_pla_plaopalgreen_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_opalgreen_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plaopalgreen_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_opalgreen_1000_175_c": 193.0,
+        "prusament_pla_plaopalgreen_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_opalgreen_1000_175_c": 215,
+        "prusament_pla_plaopalgreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_opalgreen_1000_175_c": 50,
+        "prusament_pla_plaopalgreen_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_opalgreen_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plaopalgreen_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2246,32 +2306,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_opalgreen_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_opalgreen_2000_175_p`|`{color_name}`|`Opal Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plaopalgreen_2000_175_p`|`PLA {color_name}`|`Opal Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_opalgreen_2000_175_p`    | `{color_name}`     | `Opal Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plaopalgreen_2000_175_p` | `PLA {color_name}` | `Opal Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_opalgreen_2000_175_p": 219.0,
-    "prusament_pla_plaopalgreen_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_opalgreen_2000_175_p": 215,
-    "prusament_pla_plaopalgreen_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_opalgreen_2000_175_p": 50,
-    "prusament_pla_plaopalgreen_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_opalgreen_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plaopalgreen_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_opalgreen_2000_175_p": 219.0,
+        "prusament_pla_plaopalgreen_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_opalgreen_2000_175_p": 215,
+        "prusament_pla_plaopalgreen_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_opalgreen_2000_175_p": 50,
+        "prusament_pla_plaopalgreen_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_opalgreen_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plaopalgreen_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2279,32 +2340,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_pearlmouse_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_pearlmouse_2000_175_p`|`{color_name}`|`Pearl Mouse`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plapearlmouse_2000_175_p`|`PLA {color_name}`|`Pearl Mouse`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                       | Source template    | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_pearlmouse_2000_175_p`    | `{color_name}`     | `Pearl Mouse` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plapearlmouse_2000_175_p` | `PLA {color_name}` | `Pearl Mouse` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_pearlmouse_2000_175_p": 219.0,
-    "prusament_pla_plapearlmouse_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_pearlmouse_2000_175_p": 215,
-    "prusament_pla_plapearlmouse_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_pearlmouse_2000_175_p": 50,
-    "prusament_pla_plapearlmouse_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_pearlmouse_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plapearlmouse_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_pearlmouse_2000_175_p": 219.0,
+        "prusament_pla_plapearlmouse_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_pearlmouse_2000_175_p": 215,
+        "prusament_pla_plapearlmouse_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_pearlmouse_2000_175_p": 50,
+        "prusament_pla_plapearlmouse_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_pearlmouse_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plapearlmouse_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2312,32 +2374,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_pearlmouse_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_pearlmouse_1000_175_c`|`{color_name}`|`Pearl Mouse`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plapearlmouse_1000_175_c`|`PLA {color_name}`|`Pearl Mouse`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                       | Source template    | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_pearlmouse_1000_175_c`    | `{color_name}`     | `Pearl Mouse` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plapearlmouse_1000_175_c` | `PLA {color_name}` | `Pearl Mouse` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_pearlmouse_1000_175_c": 193.0,
-    "prusament_pla_plapearlmouse_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_pearlmouse_1000_175_c": 215,
-    "prusament_pla_plapearlmouse_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_pearlmouse_1000_175_c": 50,
-    "prusament_pla_plapearlmouse_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_pearlmouse_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plapearlmouse_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_pearlmouse_1000_175_c": 193.0,
+        "prusament_pla_plapearlmouse_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_pearlmouse_1000_175_c": 215,
+        "prusament_pla_plapearlmouse_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_pearlmouse_1000_175_c": 50,
+        "prusament_pla_plapearlmouse_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_pearlmouse_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plapearlmouse_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2345,32 +2408,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_pineappleyellow_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_pineappleyellow_2000_175_p`|`{color_name}`|`Pineapple Yellow`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plapineappleyellow_2000_175_p`|`PLA {color_name}`|`Pineapple Yellow`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                            | Source template    | Source color       | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_pineappleyellow_2000_175_p`    | `{color_name}`     | `Pineapple Yellow` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plapineappleyellow_2000_175_p` | `PLA {color_name}` | `Pineapple Yellow` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_pineappleyellow_2000_175_p": 219.0,
-    "prusament_pla_plapineappleyellow_2000_175_p": 380
-  },
-  "extruder_temp": {
-    "prusament_pla_pineappleyellow_2000_175_p": 215,
-    "prusament_pla_plapineappleyellow_2000_175_p": null
-  },
-  "bed_temp": {
-    "prusament_pla_pineappleyellow_2000_175_p": 50,
-    "prusament_pla_plapineappleyellow_2000_175_p": null
-  },
-  "tds_url": {
-    "prusament_pla_pineappleyellow_2000_175_p": "https://prusament.com/materials/",
-    "prusament_pla_plapineappleyellow_2000_175_p": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_pineappleyellow_2000_175_p": 219.0,
+        "prusament_pla_plapineappleyellow_2000_175_p": 380
+    },
+    "extruder_temp": {
+        "prusament_pla_pineappleyellow_2000_175_p": 215,
+        "prusament_pla_plapineappleyellow_2000_175_p": null
+    },
+    "bed_temp": {
+        "prusament_pla_pineappleyellow_2000_175_p": 50,
+        "prusament_pla_plapineappleyellow_2000_175_p": null
+    },
+    "tds_url": {
+        "prusament_pla_pineappleyellow_2000_175_p": "https://prusament.com/materials/",
+        "prusament_pla_plapineappleyellow_2000_175_p": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2378,32 +2442,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_pineappleyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_pineappleyellow_1000_175_c`|`{color_name}`|`Pineapple Yellow`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
-|`prusament_pla_plapineappleyellow_1000_175_c`|`PLA {color_name}`|`Pineapple Yellow`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
+| ID                                            | Source template    | Source color       | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_pineappleyellow_1000_175_c`    | `{color_name}`     | `Pineapple Yellow` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
+| `prusament_pla_plapineappleyellow_1000_175_c` | `PLA {color_name}` | `Pineapple Yellow` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_pineappleyellow_1000_175_c": 193.0,
-    "prusament_pla_plapineappleyellow_1000_175_c": null
-  },
-  "extruder_temp": {
-    "prusament_pla_pineappleyellow_1000_175_c": 215,
-    "prusament_pla_plapineappleyellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "prusament_pla_pineappleyellow_1000_175_c": 50,
-    "prusament_pla_plapineappleyellow_1000_175_c": null
-  },
-  "tds_url": {
-    "prusament_pla_pineappleyellow_1000_175_c": "https://prusament.com/materials/",
-    "prusament_pla_plapineappleyellow_1000_175_c": "https://prusament.com/materials/prusament-pla/"
-  }
+    "spool_weight": {
+        "prusament_pla_pineappleyellow_1000_175_c": 193.0,
+        "prusament_pla_plapineappleyellow_1000_175_c": null
+    },
+    "extruder_temp": {
+        "prusament_pla_pineappleyellow_1000_175_c": 215,
+        "prusament_pla_plapineappleyellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "prusament_pla_pineappleyellow_1000_175_c": 50,
+        "prusament_pla_plapineappleyellow_1000_175_c": null
+    },
+    "tds_url": {
+        "prusament_pla_pineappleyellow_1000_175_c": "https://prusament.com/materials/",
+        "prusament_pla_plapineappleyellow_1000_175_c": "https://prusament.com/materials/prusament-pla/"
+    }
 }
 ```
 
@@ -2411,32 +2476,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_pristinewhite_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plapristinewhite_2000_175_p`|`PLA {color_name}`|`Pristine White`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_pristinewhite_2000_175_p`|`{color_name}`|`Pristine White`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                          | Source template    | Source color     | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------ | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plapristinewhite_2000_175_p` | `PLA {color_name}` | `Pristine White` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_pristinewhite_2000_175_p`    | `{color_name}`     | `Pristine White` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plapristinewhite_2000_175_p": 380,
-    "prusament_pla_pristinewhite_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_pla_plapristinewhite_2000_175_p": null,
-    "prusament_pla_pristinewhite_2000_175_p": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plapristinewhite_2000_175_p": null,
-    "prusament_pla_pristinewhite_2000_175_p": 50
-  },
-  "tds_url": {
-    "prusament_pla_plapristinewhite_2000_175_p": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_pristinewhite_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plapristinewhite_2000_175_p": 380,
+        "prusament_pla_pristinewhite_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_pla_plapristinewhite_2000_175_p": null,
+        "prusament_pla_pristinewhite_2000_175_p": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plapristinewhite_2000_175_p": null,
+        "prusament_pla_pristinewhite_2000_175_p": 50
+    },
+    "tds_url": {
+        "prusament_pla_plapristinewhite_2000_175_p": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_pristinewhite_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2444,32 +2510,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_pristinewhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plapristinewhite_1000_175_c`|`PLA {color_name}`|`Pristine White`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_pristinewhite_1000_175_c`|`{color_name}`|`Pristine White`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                          | Source template    | Source color     | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------ | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plapristinewhite_1000_175_c` | `PLA {color_name}` | `Pristine White` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_pristinewhite_1000_175_c`    | `{color_name}`     | `Pristine White` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plapristinewhite_1000_175_c": null,
-    "prusament_pla_pristinewhite_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_pla_plapristinewhite_1000_175_c": null,
-    "prusament_pla_pristinewhite_1000_175_c": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plapristinewhite_1000_175_c": null,
-    "prusament_pla_pristinewhite_1000_175_c": 50
-  },
-  "tds_url": {
-    "prusament_pla_plapristinewhite_1000_175_c": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_pristinewhite_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plapristinewhite_1000_175_c": null,
+        "prusament_pla_pristinewhite_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_pla_plapristinewhite_1000_175_c": null,
+        "prusament_pla_pristinewhite_1000_175_c": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plapristinewhite_1000_175_c": null,
+        "prusament_pla_pristinewhite_1000_175_c": 50
+    },
+    "tds_url": {
+        "prusament_pla_plapristinewhite_1000_175_c": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_pristinewhite_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2477,36 +2544,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_prusaorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plaprusaorange_1000_175_c`|`PLA {color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_prusaorange_1000_175_c`|`{color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plaprusaorange_1000_175_c` | `PLA {color_name}` | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_prusaorange_1000_175_c`    | `{color_name}`     | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plaprusaorange_1000_175_c": null,
-    "prusament_pla_prusaorange_1000_175_c": 193.0
-  },
-  "color_hex": {
-    "prusament_pla_plaprusaorange_1000_175_c": "FE6E32",
-    "prusament_pla_prusaorange_1000_175_c": "EA5E1A"
-  },
-  "extruder_temp": {
-    "prusament_pla_plaprusaorange_1000_175_c": null,
-    "prusament_pla_prusaorange_1000_175_c": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plaprusaorange_1000_175_c": null,
-    "prusament_pla_prusaorange_1000_175_c": 50
-  },
-  "tds_url": {
-    "prusament_pla_plaprusaorange_1000_175_c": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_prusaorange_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plaprusaorange_1000_175_c": null,
+        "prusament_pla_prusaorange_1000_175_c": 193.0
+    },
+    "color_hex": {
+        "prusament_pla_plaprusaorange_1000_175_c": "FE6E32",
+        "prusament_pla_prusaorange_1000_175_c": "EA5E1A"
+    },
+    "extruder_temp": {
+        "prusament_pla_plaprusaorange_1000_175_c": null,
+        "prusament_pla_prusaorange_1000_175_c": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plaprusaorange_1000_175_c": null,
+        "prusament_pla_prusaorange_1000_175_c": 50
+    },
+    "tds_url": {
+        "prusament_pla_plaprusaorange_1000_175_c": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_prusaorange_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2514,36 +2582,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_prusaorange_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plaprusaorange_2000_175_p`|`PLA {color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_prusaorange_2000_175_p`|`{color_name}`|`Prusa Orange`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plaprusaorange_2000_175_p` | `PLA {color_name}` | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_prusaorange_2000_175_p`    | `{color_name}`     | `Prusa Orange` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plaprusaorange_2000_175_p": 380,
-    "prusament_pla_prusaorange_2000_175_p": 219.0
-  },
-  "color_hex": {
-    "prusament_pla_plaprusaorange_2000_175_p": "FE6E32",
-    "prusament_pla_prusaorange_2000_175_p": "EA5E1A"
-  },
-  "extruder_temp": {
-    "prusament_pla_plaprusaorange_2000_175_p": null,
-    "prusament_pla_prusaorange_2000_175_p": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plaprusaorange_2000_175_p": null,
-    "prusament_pla_prusaorange_2000_175_p": 50
-  },
-  "tds_url": {
-    "prusament_pla_plaprusaorange_2000_175_p": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_prusaorange_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plaprusaorange_2000_175_p": 380,
+        "prusament_pla_prusaorange_2000_175_p": 219.0
+    },
+    "color_hex": {
+        "prusament_pla_plaprusaorange_2000_175_p": "FE6E32",
+        "prusament_pla_prusaorange_2000_175_p": "EA5E1A"
+    },
+    "extruder_temp": {
+        "prusament_pla_plaprusaorange_2000_175_p": null,
+        "prusament_pla_prusaorange_2000_175_p": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plaprusaorange_2000_175_p": null,
+        "prusament_pla_prusaorange_2000_175_p": 50
+    },
+    "tds_url": {
+        "prusament_pla_plaprusaorange_2000_175_p": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_prusaorange_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2551,32 +2620,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_simplygreen_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plasimplygreen_2000_175_p`|`PLA {color_name}`|`Simply Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_simplygreen_2000_175_p`|`{color_name}`|`Simply Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plasimplygreen_2000_175_p` | `PLA {color_name}` | `Simply Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_simplygreen_2000_175_p`    | `{color_name}`     | `Simply Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plasimplygreen_2000_175_p": 380,
-    "prusament_pla_simplygreen_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_pla_plasimplygreen_2000_175_p": null,
-    "prusament_pla_simplygreen_2000_175_p": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plasimplygreen_2000_175_p": null,
-    "prusament_pla_simplygreen_2000_175_p": 50
-  },
-  "tds_url": {
-    "prusament_pla_plasimplygreen_2000_175_p": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_simplygreen_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plasimplygreen_2000_175_p": 380,
+        "prusament_pla_simplygreen_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_pla_plasimplygreen_2000_175_p": null,
+        "prusament_pla_simplygreen_2000_175_p": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plasimplygreen_2000_175_p": null,
+        "prusament_pla_simplygreen_2000_175_p": 50
+    },
+    "tds_url": {
+        "prusament_pla_plasimplygreen_2000_175_p": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_simplygreen_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2584,32 +2654,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_simplygreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plasimplygreen_1000_175_c`|`PLA {color_name}`|`Simply Green`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_simplygreen_1000_175_c`|`{color_name}`|`Simply Green`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plasimplygreen_1000_175_c` | `PLA {color_name}` | `Simply Green` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_simplygreen_1000_175_c`    | `{color_name}`     | `Simply Green` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plasimplygreen_1000_175_c": null,
-    "prusament_pla_simplygreen_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_pla_plasimplygreen_1000_175_c": null,
-    "prusament_pla_simplygreen_1000_175_c": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plasimplygreen_1000_175_c": null,
-    "prusament_pla_simplygreen_1000_175_c": 50
-  },
-  "tds_url": {
-    "prusament_pla_plasimplygreen_1000_175_c": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_simplygreen_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plasimplygreen_1000_175_c": null,
+        "prusament_pla_simplygreen_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_pla_plasimplygreen_1000_175_c": null,
+        "prusament_pla_simplygreen_1000_175_c": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plasimplygreen_1000_175_c": null,
+        "prusament_pla_simplygreen_1000_175_c": 50
+    },
+    "tds_url": {
+        "prusament_pla_plasimplygreen_1000_175_c": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_simplygreen_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2617,32 +2688,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_vanillawhite_2000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plavanillawhite_2000_175_p`|`PLA {color_name}`|`Vanilla White`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_vanillawhite_2000_175_p`|`{color_name}`|`Vanilla White`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plavanillawhite_2000_175_p` | `PLA {color_name}` | `Vanilla White` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_vanillawhite_2000_175_p`    | `{color_name}`     | `Vanilla White` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plavanillawhite_2000_175_p": 380,
-    "prusament_pla_vanillawhite_2000_175_p": 219.0
-  },
-  "extruder_temp": {
-    "prusament_pla_plavanillawhite_2000_175_p": null,
-    "prusament_pla_vanillawhite_2000_175_p": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plavanillawhite_2000_175_p": null,
-    "prusament_pla_vanillawhite_2000_175_p": 50
-  },
-  "tds_url": {
-    "prusament_pla_plavanillawhite_2000_175_p": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_vanillawhite_2000_175_p": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plavanillawhite_2000_175_p": 380,
+        "prusament_pla_vanillawhite_2000_175_p": 219.0
+    },
+    "extruder_temp": {
+        "prusament_pla_plavanillawhite_2000_175_p": null,
+        "prusament_pla_vanillawhite_2000_175_p": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plavanillawhite_2000_175_p": null,
+        "prusament_pla_vanillawhite_2000_175_p": 50
+    },
+    "tds_url": {
+        "prusament_pla_plavanillawhite_2000_175_p": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_vanillawhite_2000_175_p": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2650,32 +2722,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `prusament_pla_vanillawhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`prusament_pla_plavanillawhite_1000_175_c`|`PLA {color_name}`|`Vanilla White`|{"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False|
-|`prusament_pla_vanillawhite_1000_175_c`|`{color_name}`|`Vanilla White`|{"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `prusament_pla_plavanillawhite_1000_175_c` | `PLA {color_name}` | `Vanilla White` | {"source_file": "prusament.json", "definition_index": 20, "weights": 3, "diameters": 1, "colors": 44, "compiled_records": 132} / False |
+| `prusament_pla_vanillawhite_1000_175_c`    | `{color_name}`     | `Vanilla White` | {"source_file": "prusament.json", "definition_index": 7, "weights": 2, "diameters": 1, "colors": 21, "compiled_records": 42} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "prusament_pla_plavanillawhite_1000_175_c": null,
-    "prusament_pla_vanillawhite_1000_175_c": 193.0
-  },
-  "extruder_temp": {
-    "prusament_pla_plavanillawhite_1000_175_c": null,
-    "prusament_pla_vanillawhite_1000_175_c": 215
-  },
-  "bed_temp": {
-    "prusament_pla_plavanillawhite_1000_175_c": null,
-    "prusament_pla_vanillawhite_1000_175_c": 50
-  },
-  "tds_url": {
-    "prusament_pla_plavanillawhite_1000_175_c": "https://prusament.com/materials/prusament-pla/",
-    "prusament_pla_vanillawhite_1000_175_c": "https://prusament.com/materials/"
-  }
+    "spool_weight": {
+        "prusament_pla_plavanillawhite_1000_175_c": null,
+        "prusament_pla_vanillawhite_1000_175_c": 193.0
+    },
+    "extruder_temp": {
+        "prusament_pla_plavanillawhite_1000_175_c": null,
+        "prusament_pla_vanillawhite_1000_175_c": 215
+    },
+    "bed_temp": {
+        "prusament_pla_plavanillawhite_1000_175_c": null,
+        "prusament_pla_vanillawhite_1000_175_c": 50
+    },
+    "tds_url": {
+        "prusament_pla_plavanillawhite_1000_175_c": "https://prusament.com/materials/prusament-pla/",
+        "prusament_pla_vanillawhite_1000_175_c": "https://prusament.com/materials/"
+    }
 }
 ```
 
@@ -2683,917 +2756,791 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "prusament_petg_terracottalight_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_natural_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_pristinewhite_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_terracottalight_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_simplygreen_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_urbangrey_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_marblegrey_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_signalwhite_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_pineappleyellow_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_natural_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_lipstickred_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_prusaorange_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxyred_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_yellowgold_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_armygreen_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_ultramarineblue_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_mangoyellow_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_jetblack_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_gentleman'sgrey_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_ms.pink_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_pineappleyellow_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_signalwhite_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_pristinewhite_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_prusaorange_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_opalgreen_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_azureblue_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_pistachiogreen_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_junglegreen_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_pearlmouse_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_chalkyblue_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_marblegrey_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_lipstickred_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_yellowgold_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_azureblue_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_anthracitegrey_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_mangoyellow_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_pearlmouse_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_opalgreen_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_jetblack_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_prusaorange_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_armygreen_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_anthracitegrey_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_junglegreen_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxypurple_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_lipstickred_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxysilver_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_vanillawhite_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxyblack_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxysilver_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_chalkyblue_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_vanillawhite_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_ms.pink_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_prusaorange_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxygreen_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_gravitygrey_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_clear_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_urbangrey_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_carminered_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_jetblack_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_clear_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_jetblack_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxypurple_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxygreen_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_oceanblue_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_ultramarineblue_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxyblack_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_oceanblue_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_lipstickred_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_gentleman'sgrey_2000_175_p",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_galaxyred_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_simplygreen_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_carminered_1000_175_c",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_petg_pistachiogreen_2000_175_p",
-      "values": {
-        "bed_temp": 80
-      },
-      "source": "https://prusament.com/materials/prusament-petg/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "prusament_pla_gravitygrey_1000_175_c",
-      "values": {
-        "extruder_temp": 210,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://prusament.com/materials/pla/",
-      "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "prusament_petg_terracottalight_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_natural_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_pristinewhite_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_terracottalight_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_simplygreen_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_urbangrey_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_marblegrey_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_signalwhite_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_pineappleyellow_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_natural_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_lipstickred_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_prusaorange_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxyred_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_yellowgold_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_armygreen_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_ultramarineblue_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_mangoyellow_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_jetblack_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_gentleman'sgrey_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_ms.pink_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_pineappleyellow_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_signalwhite_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_pristinewhite_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_prusaorange_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_opalgreen_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_azureblue_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_pistachiogreen_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_junglegreen_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_pearlmouse_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_chalkyblue_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_marblegrey_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_lipstickred_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_yellowgold_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_azureblue_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_anthracitegrey_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_mangoyellow_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_pearlmouse_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_opalgreen_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_jetblack_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_prusaorange_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_armygreen_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_anthracitegrey_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_junglegreen_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxypurple_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_lipstickred_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxysilver_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_vanillawhite_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxyblack_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxysilver_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_chalkyblue_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_vanillawhite_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_ms.pink_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_prusaorange_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxygreen_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_gravitygrey_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_clear_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_urbangrey_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_carminered_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_jetblack_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_clear_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_jetblack_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxypurple_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxygreen_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_oceanblue_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_ultramarineblue_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxyblack_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_oceanblue_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_lipstickred_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_gentleman'sgrey_2000_175_p",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_galaxyred_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_simplygreen_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_carminered_1000_175_c",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_petg_pistachiogreen_2000_175_p",
+            "values": {
+                "bed_temp": 80
+            },
+            "source": "https://prusament.com/materials/prusament-petg/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "prusament_pla_gravitygrey_1000_175_c",
+            "values": {
+                "extruder_temp": 210,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://prusament.com/materials/pla/",
+            "lot": "current manufacturer product-line recommendations; packaging/tare not inferred",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

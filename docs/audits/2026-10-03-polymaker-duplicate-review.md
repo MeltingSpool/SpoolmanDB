@@ -17,16 +17,16 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`polymaker_pc_pc-absblack_1000_175_c`|`polymaker_pc_polymakerpc-absblack_1000_175_c`|`polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::1.75::cardboard::False`|
-|`polymaker_pc_pc-absblack_1000_285_c`|`polymaker_pc_polymakerpc-absblack_1000_285_c`|`polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::2.85::cardboard::False`|
-|`polymaker_pc_pc-abswhite_1000_175_c`|`polymaker_pc_polymakerpc-abswhite_1000_175_c`|`polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::1.75::cardboard::False`|
-|`polymaker_pc_pc-abswhite_1000_285_c`|`polymaker_pc_polymakerpc-abswhite_1000_285_c`|`polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::2.85::cardboard::False`|
-|`polymaker_pc_pc-pbtblack_1000_175_c`|`polymaker_pc_polymakerpc-pbtblack_1000_175_c`|`polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::1.75::cardboard::False`|
-|`polymaker_pc_pc-pbtblack_1000_285_c`|`polymaker_pc_polymakerpc-pbtblack_1000_285_c`|`polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::2.85::cardboard::False`|
-|`polymaker_pc_pc-pbtnatural_1000_175_c`|`polymaker_pc_polymakerpc-pbtnatural_1000_175_c`|`polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::1.75::cardboard::False`|
-|`polymaker_pc_pc-pbtnatural_1000_285_c`|`polymaker_pc_polymakerpc-pbtnatural_1000_285_c`|`polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::2.85::cardboard::False`|
+| Retired ID                              | Survivor                                         | Original baseline key                                                                              |
+| --------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-absblack_1000_175_c`   | `polymaker_pc_polymakerpc-absblack_1000_175_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::1.75::cardboard::False`   |
+| `polymaker_pc_pc-absblack_1000_285_c`   | `polymaker_pc_polymakerpc-absblack_1000_285_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::2.85::cardboard::False`   |
+| `polymaker_pc_pc-abswhite_1000_175_c`   | `polymaker_pc_polymakerpc-abswhite_1000_175_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::1.75::cardboard::False`   |
+| `polymaker_pc_pc-abswhite_1000_285_c`   | `polymaker_pc_polymakerpc-abswhite_1000_285_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::2.85::cardboard::False`   |
+| `polymaker_pc_pc-pbtblack_1000_175_c`   | `polymaker_pc_polymakerpc-pbtblack_1000_175_c`   | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::1.75::cardboard::False`   |
+| `polymaker_pc_pc-pbtblack_1000_285_c`   | `polymaker_pc_polymakerpc-pbtblack_1000_285_c`   | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::2.85::cardboard::False`   |
+| `polymaker_pc_pc-pbtnatural_1000_175_c` | `polymaker_pc_polymakerpc-pbtnatural_1000_175_c` | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::1.75::cardboard::False` |
+| `polymaker_pc_pc-pbtnatural_1000_285_c` | `polymaker_pc_polymakerpc-pbtnatural_1000_285_c` | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::2.85::cardboard::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -34,56 +34,48 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-absblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-absblack_1000_175_c`|`PC-ABS {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-absblack_1000_175_c`|`Polymaker PC-ABS {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                             | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-absblack_1000_175_c`          | `PC-ABS {color_name}`           | `Black`      | {"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-absblack_1000_175_c` | `Polymaker PC-ABS {color_name}` | `Black`      | {"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polymaker_pc_pc-absblack_1000_175_c": "FFFFFF",
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": "101820"
-  },
-  "extruder_temp": {
-    "polymaker_pc_pc-absblack_1000_175_c": 260,
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-absblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": [
-      250,
-      270
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-absblack_1000_175_c": 97,
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-absblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": [
-      90,
-      105
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-absblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": [
-      "PC04001",
-      "PC04003"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-absblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_175_c": [
-      "6938936710899",
-      "6938936712091"
-    ]
-  }
+    "color_hex": {
+        "polymaker_pc_pc-absblack_1000_175_c": "FFFFFF",
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": "101820"
+    },
+    "extruder_temp": {
+        "polymaker_pc_pc-absblack_1000_175_c": 260,
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-absblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": [250, 270]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-absblack_1000_175_c": 97,
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-absblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": [90, 105]
+    },
+    "codes": {
+        "polymaker_pc_pc-absblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": ["PC04001", "PC04003"]
+    },
+    "eans": {
+        "polymaker_pc_pc-absblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_175_c": [
+            "6938936710899",
+            "6938936712091"
+        ]
+    }
 }
 ```
 
@@ -91,56 +83,48 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-absblack_1000_285_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-absblack_1000_285_c`|`PC-ABS {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-absblack_1000_285_c`|`Polymaker PC-ABS {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                             | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-absblack_1000_285_c`          | `PC-ABS {color_name}`           | `Black`      | {"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-absblack_1000_285_c` | `Polymaker PC-ABS {color_name}` | `Black`      | {"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polymaker_pc_pc-absblack_1000_285_c": "FFFFFF",
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": "101820"
-  },
-  "extruder_temp": {
-    "polymaker_pc_pc-absblack_1000_285_c": 260,
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-absblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": [
-      250,
-      270
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-absblack_1000_285_c": 97,
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-absblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": [
-      90,
-      105
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-absblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": [
-      "PC04001",
-      "PC04003"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-absblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-absblack_1000_285_c": [
-      "6938936710899",
-      "6938936712091"
-    ]
-  }
+    "color_hex": {
+        "polymaker_pc_pc-absblack_1000_285_c": "FFFFFF",
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": "101820"
+    },
+    "extruder_temp": {
+        "polymaker_pc_pc-absblack_1000_285_c": 260,
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-absblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": [250, 270]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-absblack_1000_285_c": 97,
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-absblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": [90, 105]
+    },
+    "codes": {
+        "polymaker_pc_pc-absblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": ["PC04001", "PC04003"]
+    },
+    "eans": {
+        "polymaker_pc_pc-absblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-absblack_1000_285_c": [
+            "6938936710899",
+            "6938936712091"
+        ]
+    }
 }
 ```
 
@@ -148,56 +132,48 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-abswhite_1000_285_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-abswhite_1000_285_c`|`PC-ABS {color_name}`|`White`|{"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-abswhite_1000_285_c`|`Polymaker PC-ABS {color_name}`|`White`|{"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                             | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-abswhite_1000_285_c`          | `PC-ABS {color_name}`           | `White`      | {"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-abswhite_1000_285_c` | `Polymaker PC-ABS {color_name}` | `White`      | {"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polymaker_pc_pc-abswhite_1000_285_c": "EADAC2",
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": "FFFFFF"
-  },
-  "extruder_temp": {
-    "polymaker_pc_pc-abswhite_1000_285_c": 260,
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-abswhite_1000_285_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": [
-      250,
-      270
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-abswhite_1000_285_c": 97,
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-abswhite_1000_285_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": [
-      90,
-      105
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-abswhite_1000_285_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": [
-      "PC04002",
-      "PC04004"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-abswhite_1000_285_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_285_c": [
-      "6938936710905",
-      "6938936712107"
-    ]
-  }
+    "color_hex": {
+        "polymaker_pc_pc-abswhite_1000_285_c": "EADAC2",
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": "FFFFFF"
+    },
+    "extruder_temp": {
+        "polymaker_pc_pc-abswhite_1000_285_c": 260,
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-abswhite_1000_285_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": [250, 270]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-abswhite_1000_285_c": 97,
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-abswhite_1000_285_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": [90, 105]
+    },
+    "codes": {
+        "polymaker_pc_pc-abswhite_1000_285_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": ["PC04002", "PC04004"]
+    },
+    "eans": {
+        "polymaker_pc_pc-abswhite_1000_285_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_285_c": [
+            "6938936710905",
+            "6938936712107"
+        ]
+    }
 }
 ```
 
@@ -205,56 +181,48 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-abswhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-abswhite_1000_175_c`|`PC-ABS {color_name}`|`White`|{"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-abswhite_1000_175_c`|`Polymaker PC-ABS {color_name}`|`White`|{"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                             | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-abswhite_1000_175_c`          | `PC-ABS {color_name}`           | `White`      | {"source_file": "polymaker.json", "definition_index": 65, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-abswhite_1000_175_c` | `Polymaker PC-ABS {color_name}` | `White`      | {"source_file": "polymaker.json", "definition_index": 26, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polymaker_pc_pc-abswhite_1000_175_c": "EADAC2",
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": "FFFFFF"
-  },
-  "extruder_temp": {
-    "polymaker_pc_pc-abswhite_1000_175_c": 260,
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-abswhite_1000_175_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": [
-      250,
-      270
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-abswhite_1000_175_c": 97,
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-abswhite_1000_175_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": [
-      90,
-      105
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-abswhite_1000_175_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": [
-      "PC04002",
-      "PC04004"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-abswhite_1000_175_c": null,
-    "polymaker_pc_polymakerpc-abswhite_1000_175_c": [
-      "6938936710905",
-      "6938936712107"
-    ]
-  }
+    "color_hex": {
+        "polymaker_pc_pc-abswhite_1000_175_c": "EADAC2",
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": "FFFFFF"
+    },
+    "extruder_temp": {
+        "polymaker_pc_pc-abswhite_1000_175_c": 260,
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-abswhite_1000_175_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": [250, 270]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-abswhite_1000_175_c": 97,
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-abswhite_1000_175_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": [90, 105]
+    },
+    "codes": {
+        "polymaker_pc_pc-abswhite_1000_175_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": ["PC04002", "PC04004"]
+    },
+    "eans": {
+        "polymaker_pc_pc-abswhite_1000_175_c": null,
+        "polymaker_pc_polymakerpc-abswhite_1000_175_c": [
+            "6938936710905",
+            "6938936712107"
+        ]
+    }
 }
 ```
 
@@ -262,50 +230,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-pbtblack_1000_285_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-pbtblack_1000_285_c`|`PC-PBT {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-pbtblack_1000_285_c`|`Polymaker PC-PBT {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                             | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-pbtblack_1000_285_c`          | `PC-PBT {color_name}`           | `Black`      | {"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-pbtblack_1000_285_c` | `Polymaker PC-PBT {color_name}` | `Black`      | {"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "polymaker_pc_pc-pbtblack_1000_285_c": 250,
-    "polymaker_pc_polymakerpc-pbtblack_1000_285_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-pbtblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_285_c": [
-      260,
-      280
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-pbtblack_1000_285_c": 80,
-    "polymaker_pc_polymakerpc-pbtblack_1000_285_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-pbtblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_285_c": [
-      100,
-      115
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-pbtblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_285_c": [
-      "PC05003"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-pbtblack_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_285_c": [
-      "6938936712114"
-    ]
-  }
+    "extruder_temp": {
+        "polymaker_pc_pc-pbtblack_1000_285_c": 250,
+        "polymaker_pc_polymakerpc-pbtblack_1000_285_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-pbtblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_285_c": [260, 280]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-pbtblack_1000_285_c": 80,
+        "polymaker_pc_polymakerpc-pbtblack_1000_285_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-pbtblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_285_c": [100, 115]
+    },
+    "codes": {
+        "polymaker_pc_pc-pbtblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_285_c": ["PC05003"]
+    },
+    "eans": {
+        "polymaker_pc_pc-pbtblack_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_285_c": ["6938936712114"]
+    }
 }
 ```
 
@@ -313,50 +272,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-pbtblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-pbtblack_1000_175_c`|`PC-PBT {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-pbtblack_1000_175_c`|`Polymaker PC-PBT {color_name}`|`Black`|{"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                             | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-pbtblack_1000_175_c`          | `PC-PBT {color_name}`           | `Black`      | {"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-pbtblack_1000_175_c` | `Polymaker PC-PBT {color_name}` | `Black`      | {"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "polymaker_pc_pc-pbtblack_1000_175_c": 250,
-    "polymaker_pc_polymakerpc-pbtblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-pbtblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_175_c": [
-      260,
-      280
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-pbtblack_1000_175_c": 80,
-    "polymaker_pc_polymakerpc-pbtblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-pbtblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_175_c": [
-      100,
-      115
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-pbtblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_175_c": [
-      "PC05003"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-pbtblack_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtblack_1000_175_c": [
-      "6938936712114"
-    ]
-  }
+    "extruder_temp": {
+        "polymaker_pc_pc-pbtblack_1000_175_c": 250,
+        "polymaker_pc_polymakerpc-pbtblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-pbtblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_175_c": [260, 280]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-pbtblack_1000_175_c": 80,
+        "polymaker_pc_polymakerpc-pbtblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-pbtblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_175_c": [100, 115]
+    },
+    "codes": {
+        "polymaker_pc_pc-pbtblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_175_c": ["PC05003"]
+    },
+    "eans": {
+        "polymaker_pc_pc-pbtblack_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtblack_1000_175_c": ["6938936712114"]
+    }
 }
 ```
 
@@ -364,54 +314,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-pbtnatural_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-pbtnatural_1000_175_c`|`PC-PBT {color_name}`|`Natural`|{"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-pbtnatural_1000_175_c`|`Polymaker PC-PBT {color_name}`|`Natural`|{"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-pbtnatural_1000_175_c`          | `PC-PBT {color_name}`           | `Natural`    | {"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-pbtnatural_1000_175_c` | `Polymaker PC-PBT {color_name}` | `Natural`    | {"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": "EADAC2",
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": "E8E6D0"
-  },
-  "extruder_temp": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": 250,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": [
-      260,
-      280
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": 80,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": [
-      100,
-      115
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": [
-      "PC05004"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-pbtnatural_1000_175_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": [
-      "6938936712121"
-    ]
-  }
+    "color_hex": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": "EADAC2",
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": "E8E6D0"
+    },
+    "extruder_temp": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": 250,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": [260, 280]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": 80,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": [100, 115]
+    },
+    "codes": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": ["PC05004"]
+    },
+    "eans": {
+        "polymaker_pc_pc-pbtnatural_1000_175_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_175_c": ["6938936712121"]
+    }
 }
 ```
 
@@ -419,54 +360,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polymaker_pc_polymakerpc-pbtnatural_1000_285_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polymaker_pc_pc-pbtnatural_1000_285_c`|`PC-PBT {color_name}`|`Natural`|{"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False|
-|`polymaker_pc_polymakerpc-pbtnatural_1000_285_c`|`Polymaker PC-PBT {color_name}`|`Natural`|{"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `polymaker_pc_pc-pbtnatural_1000_285_c`          | `PC-PBT {color_name}`           | `Natural`    | {"source_file": "polymaker.json", "definition_index": 66, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / False |
+| `polymaker_pc_polymakerpc-pbtnatural_1000_285_c` | `Polymaker PC-PBT {color_name}` | `Natural`    | {"source_file": "polymaker.json", "definition_index": 27, "weights": 1, "diameters": 2, "colors": 2, "compiled_records": 4} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": "EADAC2",
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": "E8E6D0"
-  },
-  "extruder_temp": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": 250,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": null
-  },
-  "extruder_temp_range": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": [
-      260,
-      280
-    ]
-  },
-  "bed_temp": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": 80,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": null
-  },
-  "bed_temp_range": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": [
-      100,
-      115
-    ]
-  },
-  "codes": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": [
-      "PC05004"
-    ]
-  },
-  "eans": {
-    "polymaker_pc_pc-pbtnatural_1000_285_c": null,
-    "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": [
-      "6938936712121"
-    ]
-  }
+    "color_hex": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": "EADAC2",
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": "E8E6D0"
+    },
+    "extruder_temp": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": 250,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": null
+    },
+    "extruder_temp_range": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": [260, 280]
+    },
+    "bed_temp": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": 80,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": null
+    },
+    "bed_temp_range": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": [100, 115]
+    },
+    "codes": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": ["PC05004"]
+    },
+    "eans": {
+        "polymaker_pc_pc-pbtnatural_1000_285_c": null,
+        "polymaker_pc_polymakerpc-pbtnatural_1000_285_c": ["6938936712121"]
+    }
 }
 ```
 
@@ -474,8 +406,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

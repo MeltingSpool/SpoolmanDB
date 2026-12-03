@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filamentsdepot_petg_petgstonegray_1000_175_p`|`PETG {color_name}`|`Stone Gray`|{"source_file": "filamentsdepot.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`filamentsdepot_petg_petgstonegrey_1000_175_p`|`PETG {color_name}`|`Stone Grey`|{"source_file": "filamentsdepot.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                             | Source template     | Source color | Axes / upstream                                                                                                                         |
+| ---------------------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `filamentsdepot_petg_petgstonegray_1000_175_p` | `PETG {color_name}` | `Stone Gray` | {"source_file": "filamentsdepot.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `filamentsdepot_petg_petgstonegrey_1000_175_p` | `PETG {color_name}` | `Stone Grey` | {"source_file": "filamentsdepot.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filamentsdepot_petg_petgstonegray_1000_175_p": "c9bba0",
-    "filamentsdepot_petg_petgstonegrey_1000_175_p": "5c5e61"
-  }
+    "color_hex": {
+        "filamentsdepot_petg_petgstonegray_1000_175_p": "c9bba0",
+        "filamentsdepot_petg_petgstonegrey_1000_175_p": "5c5e61"
+    }
 }
 ```
 
@@ -46,8 +45,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

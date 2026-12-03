@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,36 +25,23 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `chckx_petg_petgcrystalpurple_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`chckx_petg_crystalpurple_1000_175_p`|`Crystal {color_name}`|`Purple`|{"source_file": "chckx.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`chckx_petg_petgcrystalpurple_1000_175_p`|`PETG {color_name}`|`Crystal Purple`|{"source_file": "chckx.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
-
-
+| ID                                        | Source template        | Source color     | Axes / upstream                                                                                                                  |
+| ----------------------------------------- | ---------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `chckx_petg_crystalpurple_1000_175_p`     | `Crystal {color_name}` | `Purple`         | {"source_file": "chckx.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False   |
+| `chckx_petg_petgcrystalpurple_1000_175_p` | `PETG {color_name}`    | `Crystal Purple` | {"source_file": "chckx.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp_range": {
-    "chckx_petg_crystalpurple_1000_175_p": [
-      230,
-      250
-    ],
-    "chckx_petg_petgcrystalpurple_1000_175_p": [
-      240,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "chckx_petg_crystalpurple_1000_175_p": [
-      70,
-      85
-    ],
-    "chckx_petg_petgcrystalpurple_1000_175_p": [
-      70,
-      70
-    ]
-  }
+    "extruder_temp_range": {
+        "chckx_petg_crystalpurple_1000_175_p": [230, 250],
+        "chckx_petg_petgcrystalpurple_1000_175_p": [240, 260]
+    },
+    "bed_temp_range": {
+        "chckx_petg_crystalpurple_1000_175_p": [70, 85],
+        "chckx_petg_petgcrystalpurple_1000_175_p": [70, 70]
+    }
 }
 ```
 
@@ -62,8 +49,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

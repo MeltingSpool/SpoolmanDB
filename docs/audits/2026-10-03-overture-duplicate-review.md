@@ -17,89 +17,89 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`overture_abs_absblack_1000_175_c`|`overture_abs_black_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Black::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absblue_1000_175_c`|`overture_abs_blue_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Blue::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absdarkred_1000_175_c`|`overture_abs_darkred_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Dark Red::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absdiamondgray_1000_175_c`|`overture_abs_diamondgray_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Diamond Gray::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absdiamondorange_1000_175_c`|`overture_abs_diamondorange_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Diamond Orange::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absdiamondpurple_1000_175_c`|`overture_abs_diamondpurple_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Diamond Purple::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absgray_1000_175_c`|`overture_abs_gray_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Gray::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absgreen_1000_175_c`|`overture_abs_green_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Green::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absnatural_1000_175_c`|`overture_abs_natural_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Natural::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_abspurple_1000_175_c`|`overture_abs_purple_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Purple::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absslategray_1000_175_c`|`overture_abs_slategray_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Slate Gray::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_abswhite_1000_175_c`|`overture_abs_white_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS White::ABS::1000::1.75::cardboard::False`|
-|`overture_abs_absyellow_1000_175_c`|`overture_abs_yellow_1000_175_c`|`overture.json::Overture::ABS {color_name}::ABS Yellow::ABS::1000::1.75::cardboard::False`|
-|`overture_asa_asablack_1000_175_c`|`overture_asa_black_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Black::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asablue_1000_175_c`|`overture_asa_blue_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Blue::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asabrown_1000_175_c`|`overture_asa_brown_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Brown::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asadiamondblue_1000_175_c`|`overture_asa_diamondblue_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Diamond Blue::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asadiamondgreen_1000_175_c`|`overture_asa_diamondgreen_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Diamond Green::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asadiamondred_1000_175_c`|`overture_asa_diamondred_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Diamond Red::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asagray_1000_175_c`|`overture_asa_gray_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Gray::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asagreen_1000_175_c`|`overture_asa_green_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Green::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asanatural_1000_175_c`|`overture_asa_natural_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Natural::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asaolivegreen_1000_175_c`|`overture_asa_olivegreen_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Olive Green::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asaorange_1000_175_c`|`overture_asa_orange_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Orange::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asared_1000_175_c`|`overture_asa_red_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Red::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asawhite_1000_175_c`|`overture_asa_white_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA White::ASA::1000::1.75::cardboard::False`|
-|`overture_asa_asayellow_1000_175_c`|`overture_asa_yellow_1000_175_c`|`overture.json::Overture::ASA {color_name}::ASA Yellow::ASA::1000::1.75::cardboard::False`|
-|`overture_petg_petgarmygreen_1000_175_c`|`overture_petg_armygreen_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Army Green::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgblack_1000_175_c`|`overture_petg_black_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Black::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgblue_1000_175_c`|`overture_petg_blue_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Blue::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgbrown_1000_175_c`|`overture_petg_brown_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Brown::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgdigitalblue_1000_175_c`|`overture_petg_digitalblue_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Digital Blue::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petggold_1000_175_c`|`overture_petg_gold_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Gold::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petggrassgreen_1000_175_c`|`overture_petg_grassgreen_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Grass Green::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petggreen_1000_175_c`|`overture_petg_green_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Green::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petglightgray_1000_175_c`|`overture_petg_lightgray_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Light Gray::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgmagenta_1000_175_c`|`overture_petg_magenta_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Magenta::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgorange_1000_175_c`|`overture_petg_orange_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Orange::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgpink_1000_175_c`|`overture_petg_pink_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Pink::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgpurple_1000_175_c`|`overture_petg_purple_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Purple::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgred_1000_175_c`|`overture_petg_red_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Red::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgrockwhite_1000_175_c`|`overture_petg_rockwhite_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Rock White::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgspacegray_1000_175_c`|`overture_petg_spacegray_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Space Gray::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgsparkleblue_1000_175_c`|`overture_petg_sparkleblue_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Sparkle Blue::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgstarryblue_1000_175_c`|`overture_petg_starryblue_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Starry Blue::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgtransparent_1000_175_c`|`overture_petg_transparent_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Transparent::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgtransparentblue_1000_175_c`|`overture_petg_transparentblue_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Transparent Blue::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgtransparentgreen_1000_175_c`|`overture_petg_transparentgreen_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Transparent Green::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgtransparentred_1000_175_c`|`overture_petg_transparentred_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Transparent Red::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgwhite_1000_175_c`|`overture_petg_white_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG White::PETG::1000::1.75::cardboard::False`|
-|`overture_petg_petgyellow_1000_175_c`|`overture_petg_yellow_1000_175_c`|`overture.json::Overture::PETG {color_name}::PETG Yellow::PETG::1000::1.75::cardboard::False`|
-|`overture_pla_matteplalightgrey_1000_175_c`|`overture_pla_matteplalightgray_1000_175_c`|`overture.json::Overture::Matte PLA {color_name}::Matte PLA Light Grey::PLA::1000.0::1.75::cardboard::False`|
-|`overture_pla_plablack_1000_175_c`|`overture_pla_black_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plablue_1000_175_c`|`overture_pla_blue_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Blue::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plabrown_1000_175_c`|`overture_pla_brown_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Brown::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_placementgray_1000_175_c`|`overture_pla_cementgray_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Cement Gray::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plachocolate_1000_175_c`|`overture_pla_chocolate_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Chocolate::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_placoldwhite_1000_175_c`|`overture_pla_coldwhite_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Cold White::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plafreshred_1000_175_c`|`overture_pla_freshred_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Fresh Red::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plaglowindark_1000_175_c`|`overture_pla_glowindark_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Glow in Dark::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plagrayblue_1000_175_c`|`overture_pla_grayblue_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Gray Blue::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plagreen_1000_175_c`|`overture_pla_green_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Green::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plahighlightyellow_1000_175_c`|`overture_pla_highlightyellow_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Highlight Yellow::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plalightblue_1000_175_c`|`overture_pla_lightblue_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Light Blue::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plalightgray_1000_175_c`|`overture_pla_lightgray_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Light Gray::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plamidnightblack_1000_175_c`|`overture_pla_midnightblack_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Midnight Black::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plaolivegreen_1000_175_c`|`overture_pla_olivegreen_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Olive Green::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plaorange_1000_175_c`|`overture_pla_orange_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Orange::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plapink_1000_175_c`|`overture_pla_pink_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Pink::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plapurple_1000_175_c`|`overture_pla_purple_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Purple::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plared_1000_175_c`|`overture_pla_red_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Red::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plarockfossilrock_1000_175_c`|`overture_pla_rockplafossilrock_1000_175_c`|`overture.json::Overture::PLA Rock {color_name}::PLA Rock Fossil Rock::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plarockglacierblue_1000_175_c`|`overture_pla_rockplaglacierblue_1000_175_c`|`overture.json::Overture::PLA Rock {color_name}::PLA Rock Glacier Blue::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plarockmarsred_1000_175_c`|`overture_pla_rockplamarsred_1000_175_c`|`overture.json::Overture::PLA Rock {color_name}::PLA Rock Mars Red::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plarockrockrainbow_1000_175_c`|`overture_pla_rockplarockrainbow_1000_175_c`|`overture.json::Overture::PLA Rock {color_name}::PLA Rock Rock Rainbow::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plarockrockwhite_1000_175_c`|`overture_pla_rockplarockwhite_1000_175_c`|`overture.json::Overture::PLA Rock {color_name}::PLA Rock Rock White::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plarocksedimentaryrock_1000_175_c`|`overture_pla_rockplasedimentaryrock_1000_175_c`|`overture.json::Overture::PLA Rock {color_name}::PLA Rock Sedimentary Rock::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plaroyalgold_1000_175_c`|`overture_pla_royalgold_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Royal Gold::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plaspacegray_1000_175_c`|`overture_pla_spacegray_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Space Gray::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_plawhite_1000_175_c`|`overture_pla_white_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False`|
-|`overture_pla_playellow_1000_175_c`|`overture_pla_yellow_1000_175_c`|`overture.json::Overture::PLA {color_name}::PLA Yellow::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                       | Survivor                                         | Original baseline key                                                                                          |
+| ------------------------------------------------ | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absblack_1000_175_c`               | `overture_abs_black_1000_175_c`                  | `overture.json::Overture::ABS {color_name}::ABS Black::ABS::1000::1.75::cardboard::False`                      |
+| `overture_abs_absblue_1000_175_c`                | `overture_abs_blue_1000_175_c`                   | `overture.json::Overture::ABS {color_name}::ABS Blue::ABS::1000::1.75::cardboard::False`                       |
+| `overture_abs_absdarkred_1000_175_c`             | `overture_abs_darkred_1000_175_c`                | `overture.json::Overture::ABS {color_name}::ABS Dark Red::ABS::1000::1.75::cardboard::False`                   |
+| `overture_abs_absdiamondgray_1000_175_c`         | `overture_abs_diamondgray_1000_175_c`            | `overture.json::Overture::ABS {color_name}::ABS Diamond Gray::ABS::1000::1.75::cardboard::False`               |
+| `overture_abs_absdiamondorange_1000_175_c`       | `overture_abs_diamondorange_1000_175_c`          | `overture.json::Overture::ABS {color_name}::ABS Diamond Orange::ABS::1000::1.75::cardboard::False`             |
+| `overture_abs_absdiamondpurple_1000_175_c`       | `overture_abs_diamondpurple_1000_175_c`          | `overture.json::Overture::ABS {color_name}::ABS Diamond Purple::ABS::1000::1.75::cardboard::False`             |
+| `overture_abs_absgray_1000_175_c`                | `overture_abs_gray_1000_175_c`                   | `overture.json::Overture::ABS {color_name}::ABS Gray::ABS::1000::1.75::cardboard::False`                       |
+| `overture_abs_absgreen_1000_175_c`               | `overture_abs_green_1000_175_c`                  | `overture.json::Overture::ABS {color_name}::ABS Green::ABS::1000::1.75::cardboard::False`                      |
+| `overture_abs_absnatural_1000_175_c`             | `overture_abs_natural_1000_175_c`                | `overture.json::Overture::ABS {color_name}::ABS Natural::ABS::1000::1.75::cardboard::False`                    |
+| `overture_abs_abspurple_1000_175_c`              | `overture_abs_purple_1000_175_c`                 | `overture.json::Overture::ABS {color_name}::ABS Purple::ABS::1000::1.75::cardboard::False`                     |
+| `overture_abs_absslategray_1000_175_c`           | `overture_abs_slategray_1000_175_c`              | `overture.json::Overture::ABS {color_name}::ABS Slate Gray::ABS::1000::1.75::cardboard::False`                 |
+| `overture_abs_abswhite_1000_175_c`               | `overture_abs_white_1000_175_c`                  | `overture.json::Overture::ABS {color_name}::ABS White::ABS::1000::1.75::cardboard::False`                      |
+| `overture_abs_absyellow_1000_175_c`              | `overture_abs_yellow_1000_175_c`                 | `overture.json::Overture::ABS {color_name}::ABS Yellow::ABS::1000::1.75::cardboard::False`                     |
+| `overture_asa_asablack_1000_175_c`               | `overture_asa_black_1000_175_c`                  | `overture.json::Overture::ASA {color_name}::ASA Black::ASA::1000::1.75::cardboard::False`                      |
+| `overture_asa_asablue_1000_175_c`                | `overture_asa_blue_1000_175_c`                   | `overture.json::Overture::ASA {color_name}::ASA Blue::ASA::1000::1.75::cardboard::False`                       |
+| `overture_asa_asabrown_1000_175_c`               | `overture_asa_brown_1000_175_c`                  | `overture.json::Overture::ASA {color_name}::ASA Brown::ASA::1000::1.75::cardboard::False`                      |
+| `overture_asa_asadiamondblue_1000_175_c`         | `overture_asa_diamondblue_1000_175_c`            | `overture.json::Overture::ASA {color_name}::ASA Diamond Blue::ASA::1000::1.75::cardboard::False`               |
+| `overture_asa_asadiamondgreen_1000_175_c`        | `overture_asa_diamondgreen_1000_175_c`           | `overture.json::Overture::ASA {color_name}::ASA Diamond Green::ASA::1000::1.75::cardboard::False`              |
+| `overture_asa_asadiamondred_1000_175_c`          | `overture_asa_diamondred_1000_175_c`             | `overture.json::Overture::ASA {color_name}::ASA Diamond Red::ASA::1000::1.75::cardboard::False`                |
+| `overture_asa_asagray_1000_175_c`                | `overture_asa_gray_1000_175_c`                   | `overture.json::Overture::ASA {color_name}::ASA Gray::ASA::1000::1.75::cardboard::False`                       |
+| `overture_asa_asagreen_1000_175_c`               | `overture_asa_green_1000_175_c`                  | `overture.json::Overture::ASA {color_name}::ASA Green::ASA::1000::1.75::cardboard::False`                      |
+| `overture_asa_asanatural_1000_175_c`             | `overture_asa_natural_1000_175_c`                | `overture.json::Overture::ASA {color_name}::ASA Natural::ASA::1000::1.75::cardboard::False`                    |
+| `overture_asa_asaolivegreen_1000_175_c`          | `overture_asa_olivegreen_1000_175_c`             | `overture.json::Overture::ASA {color_name}::ASA Olive Green::ASA::1000::1.75::cardboard::False`                |
+| `overture_asa_asaorange_1000_175_c`              | `overture_asa_orange_1000_175_c`                 | `overture.json::Overture::ASA {color_name}::ASA Orange::ASA::1000::1.75::cardboard::False`                     |
+| `overture_asa_asared_1000_175_c`                 | `overture_asa_red_1000_175_c`                    | `overture.json::Overture::ASA {color_name}::ASA Red::ASA::1000::1.75::cardboard::False`                        |
+| `overture_asa_asawhite_1000_175_c`               | `overture_asa_white_1000_175_c`                  | `overture.json::Overture::ASA {color_name}::ASA White::ASA::1000::1.75::cardboard::False`                      |
+| `overture_asa_asayellow_1000_175_c`              | `overture_asa_yellow_1000_175_c`                 | `overture.json::Overture::ASA {color_name}::ASA Yellow::ASA::1000::1.75::cardboard::False`                     |
+| `overture_petg_petgarmygreen_1000_175_c`         | `overture_petg_armygreen_1000_175_c`             | `overture.json::Overture::PETG {color_name}::PETG Army Green::PETG::1000::1.75::cardboard::False`              |
+| `overture_petg_petgblack_1000_175_c`             | `overture_petg_black_1000_175_c`                 | `overture.json::Overture::PETG {color_name}::PETG Black::PETG::1000::1.75::cardboard::False`                   |
+| `overture_petg_petgblue_1000_175_c`              | `overture_petg_blue_1000_175_c`                  | `overture.json::Overture::PETG {color_name}::PETG Blue::PETG::1000::1.75::cardboard::False`                    |
+| `overture_petg_petgbrown_1000_175_c`             | `overture_petg_brown_1000_175_c`                 | `overture.json::Overture::PETG {color_name}::PETG Brown::PETG::1000::1.75::cardboard::False`                   |
+| `overture_petg_petgdigitalblue_1000_175_c`       | `overture_petg_digitalblue_1000_175_c`           | `overture.json::Overture::PETG {color_name}::PETG Digital Blue::PETG::1000::1.75::cardboard::False`            |
+| `overture_petg_petggold_1000_175_c`              | `overture_petg_gold_1000_175_c`                  | `overture.json::Overture::PETG {color_name}::PETG Gold::PETG::1000::1.75::cardboard::False`                    |
+| `overture_petg_petggrassgreen_1000_175_c`        | `overture_petg_grassgreen_1000_175_c`            | `overture.json::Overture::PETG {color_name}::PETG Grass Green::PETG::1000::1.75::cardboard::False`             |
+| `overture_petg_petggreen_1000_175_c`             | `overture_petg_green_1000_175_c`                 | `overture.json::Overture::PETG {color_name}::PETG Green::PETG::1000::1.75::cardboard::False`                   |
+| `overture_petg_petglightgray_1000_175_c`         | `overture_petg_lightgray_1000_175_c`             | `overture.json::Overture::PETG {color_name}::PETG Light Gray::PETG::1000::1.75::cardboard::False`              |
+| `overture_petg_petgmagenta_1000_175_c`           | `overture_petg_magenta_1000_175_c`               | `overture.json::Overture::PETG {color_name}::PETG Magenta::PETG::1000::1.75::cardboard::False`                 |
+| `overture_petg_petgorange_1000_175_c`            | `overture_petg_orange_1000_175_c`                | `overture.json::Overture::PETG {color_name}::PETG Orange::PETG::1000::1.75::cardboard::False`                  |
+| `overture_petg_petgpink_1000_175_c`              | `overture_petg_pink_1000_175_c`                  | `overture.json::Overture::PETG {color_name}::PETG Pink::PETG::1000::1.75::cardboard::False`                    |
+| `overture_petg_petgpurple_1000_175_c`            | `overture_petg_purple_1000_175_c`                | `overture.json::Overture::PETG {color_name}::PETG Purple::PETG::1000::1.75::cardboard::False`                  |
+| `overture_petg_petgred_1000_175_c`               | `overture_petg_red_1000_175_c`                   | `overture.json::Overture::PETG {color_name}::PETG Red::PETG::1000::1.75::cardboard::False`                     |
+| `overture_petg_petgrockwhite_1000_175_c`         | `overture_petg_rockwhite_1000_175_c`             | `overture.json::Overture::PETG {color_name}::PETG Rock White::PETG::1000::1.75::cardboard::False`              |
+| `overture_petg_petgspacegray_1000_175_c`         | `overture_petg_spacegray_1000_175_c`             | `overture.json::Overture::PETG {color_name}::PETG Space Gray::PETG::1000::1.75::cardboard::False`              |
+| `overture_petg_petgsparkleblue_1000_175_c`       | `overture_petg_sparkleblue_1000_175_c`           | `overture.json::Overture::PETG {color_name}::PETG Sparkle Blue::PETG::1000::1.75::cardboard::False`            |
+| `overture_petg_petgstarryblue_1000_175_c`        | `overture_petg_starryblue_1000_175_c`            | `overture.json::Overture::PETG {color_name}::PETG Starry Blue::PETG::1000::1.75::cardboard::False`             |
+| `overture_petg_petgtransparent_1000_175_c`       | `overture_petg_transparent_1000_175_c`           | `overture.json::Overture::PETG {color_name}::PETG Transparent::PETG::1000::1.75::cardboard::False`             |
+| `overture_petg_petgtransparentblue_1000_175_c`   | `overture_petg_transparentblue_1000_175_c`       | `overture.json::Overture::PETG {color_name}::PETG Transparent Blue::PETG::1000::1.75::cardboard::False`        |
+| `overture_petg_petgtransparentgreen_1000_175_c`  | `overture_petg_transparentgreen_1000_175_c`      | `overture.json::Overture::PETG {color_name}::PETG Transparent Green::PETG::1000::1.75::cardboard::False`       |
+| `overture_petg_petgtransparentred_1000_175_c`    | `overture_petg_transparentred_1000_175_c`        | `overture.json::Overture::PETG {color_name}::PETG Transparent Red::PETG::1000::1.75::cardboard::False`         |
+| `overture_petg_petgwhite_1000_175_c`             | `overture_petg_white_1000_175_c`                 | `overture.json::Overture::PETG {color_name}::PETG White::PETG::1000::1.75::cardboard::False`                   |
+| `overture_petg_petgyellow_1000_175_c`            | `overture_petg_yellow_1000_175_c`                | `overture.json::Overture::PETG {color_name}::PETG Yellow::PETG::1000::1.75::cardboard::False`                  |
+| `overture_pla_matteplalightgrey_1000_175_c`      | `overture_pla_matteplalightgray_1000_175_c`      | `overture.json::Overture::Matte PLA {color_name}::Matte PLA Light Grey::PLA::1000.0::1.75::cardboard::False`   |
+| `overture_pla_plablack_1000_175_c`               | `overture_pla_black_1000_175_c`                  | `overture.json::Overture::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False`                      |
+| `overture_pla_plablue_1000_175_c`                | `overture_pla_blue_1000_175_c`                   | `overture.json::Overture::PLA {color_name}::PLA Blue::PLA::1000::1.75::cardboard::False`                       |
+| `overture_pla_plabrown_1000_175_c`               | `overture_pla_brown_1000_175_c`                  | `overture.json::Overture::PLA {color_name}::PLA Brown::PLA::1000::1.75::cardboard::False`                      |
+| `overture_pla_placementgray_1000_175_c`          | `overture_pla_cementgray_1000_175_c`             | `overture.json::Overture::PLA {color_name}::PLA Cement Gray::PLA::1000::1.75::cardboard::False`                |
+| `overture_pla_plachocolate_1000_175_c`           | `overture_pla_chocolate_1000_175_c`              | `overture.json::Overture::PLA {color_name}::PLA Chocolate::PLA::1000::1.75::cardboard::False`                  |
+| `overture_pla_placoldwhite_1000_175_c`           | `overture_pla_coldwhite_1000_175_c`              | `overture.json::Overture::PLA {color_name}::PLA Cold White::PLA::1000::1.75::cardboard::False`                 |
+| `overture_pla_plafreshred_1000_175_c`            | `overture_pla_freshred_1000_175_c`               | `overture.json::Overture::PLA {color_name}::PLA Fresh Red::PLA::1000::1.75::cardboard::False`                  |
+| `overture_pla_plaglowindark_1000_175_c`          | `overture_pla_glowindark_1000_175_c`             | `overture.json::Overture::PLA {color_name}::PLA Glow in Dark::PLA::1000::1.75::cardboard::False`               |
+| `overture_pla_plagrayblue_1000_175_c`            | `overture_pla_grayblue_1000_175_c`               | `overture.json::Overture::PLA {color_name}::PLA Gray Blue::PLA::1000::1.75::cardboard::False`                  |
+| `overture_pla_plagreen_1000_175_c`               | `overture_pla_green_1000_175_c`                  | `overture.json::Overture::PLA {color_name}::PLA Green::PLA::1000::1.75::cardboard::False`                      |
+| `overture_pla_plahighlightyellow_1000_175_c`     | `overture_pla_highlightyellow_1000_175_c`        | `overture.json::Overture::PLA {color_name}::PLA Highlight Yellow::PLA::1000::1.75::cardboard::False`           |
+| `overture_pla_plalightblue_1000_175_c`           | `overture_pla_lightblue_1000_175_c`              | `overture.json::Overture::PLA {color_name}::PLA Light Blue::PLA::1000::1.75::cardboard::False`                 |
+| `overture_pla_plalightgray_1000_175_c`           | `overture_pla_lightgray_1000_175_c`              | `overture.json::Overture::PLA {color_name}::PLA Light Gray::PLA::1000::1.75::cardboard::False`                 |
+| `overture_pla_plamidnightblack_1000_175_c`       | `overture_pla_midnightblack_1000_175_c`          | `overture.json::Overture::PLA {color_name}::PLA Midnight Black::PLA::1000::1.75::cardboard::False`             |
+| `overture_pla_plaolivegreen_1000_175_c`          | `overture_pla_olivegreen_1000_175_c`             | `overture.json::Overture::PLA {color_name}::PLA Olive Green::PLA::1000::1.75::cardboard::False`                |
+| `overture_pla_plaorange_1000_175_c`              | `overture_pla_orange_1000_175_c`                 | `overture.json::Overture::PLA {color_name}::PLA Orange::PLA::1000::1.75::cardboard::False`                     |
+| `overture_pla_plapink_1000_175_c`                | `overture_pla_pink_1000_175_c`                   | `overture.json::Overture::PLA {color_name}::PLA Pink::PLA::1000::1.75::cardboard::False`                       |
+| `overture_pla_plapurple_1000_175_c`              | `overture_pla_purple_1000_175_c`                 | `overture.json::Overture::PLA {color_name}::PLA Purple::PLA::1000::1.75::cardboard::False`                     |
+| `overture_pla_plared_1000_175_c`                 | `overture_pla_red_1000_175_c`                    | `overture.json::Overture::PLA {color_name}::PLA Red::PLA::1000::1.75::cardboard::False`                        |
+| `overture_pla_plarockfossilrock_1000_175_c`      | `overture_pla_rockplafossilrock_1000_175_c`      | `overture.json::Overture::PLA Rock {color_name}::PLA Rock Fossil Rock::PLA::1000::1.75::cardboard::False`      |
+| `overture_pla_plarockglacierblue_1000_175_c`     | `overture_pla_rockplaglacierblue_1000_175_c`     | `overture.json::Overture::PLA Rock {color_name}::PLA Rock Glacier Blue::PLA::1000::1.75::cardboard::False`     |
+| `overture_pla_plarockmarsred_1000_175_c`         | `overture_pla_rockplamarsred_1000_175_c`         | `overture.json::Overture::PLA Rock {color_name}::PLA Rock Mars Red::PLA::1000::1.75::cardboard::False`         |
+| `overture_pla_plarockrockrainbow_1000_175_c`     | `overture_pla_rockplarockrainbow_1000_175_c`     | `overture.json::Overture::PLA Rock {color_name}::PLA Rock Rock Rainbow::PLA::1000::1.75::cardboard::False`     |
+| `overture_pla_plarockrockwhite_1000_175_c`       | `overture_pla_rockplarockwhite_1000_175_c`       | `overture.json::Overture::PLA Rock {color_name}::PLA Rock Rock White::PLA::1000::1.75::cardboard::False`       |
+| `overture_pla_plarocksedimentaryrock_1000_175_c` | `overture_pla_rockplasedimentaryrock_1000_175_c` | `overture.json::Overture::PLA Rock {color_name}::PLA Rock Sedimentary Rock::PLA::1000::1.75::cardboard::False` |
+| `overture_pla_plaroyalgold_1000_175_c`           | `overture_pla_royalgold_1000_175_c`              | `overture.json::Overture::PLA {color_name}::PLA Royal Gold::PLA::1000::1.75::cardboard::False`                 |
+| `overture_pla_plaspacegray_1000_175_c`           | `overture_pla_spacegray_1000_175_c`              | `overture.json::Overture::PLA {color_name}::PLA Space Gray::PLA::1000::1.75::cardboard::False`                 |
+| `overture_pla_plawhite_1000_175_c`               | `overture_pla_white_1000_175_c`                  | `overture.json::Overture::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False`                      |
+| `overture_pla_playellow_1000_175_c`              | `overture_pla_yellow_1000_175_c`                 | `overture.json::Overture::PLA {color_name}::PLA Yellow::PLA::1000::1.75::cardboard::False`                     |
 
 ## Per-group decisions and unresolved metadata
 
@@ -107,44 +107,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `overture_abs_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absblack_1000_175_c`|`ABS {color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absblack_1000_175_c` | `ABS {color_name}` | `Black`      | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absblack_1000_175_c": 1.04,
-    "overture_abs_black_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absblack_1000_175_c": 173,
-    "overture_abs_black_1000_175_c": 147
-  },
-  "extruder_temp_range": {
-    "overture_abs_absblack_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_black_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absblack_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_black_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absblack_1000_175_c": 1.04,
+        "overture_abs_black_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absblack_1000_175_c": 173,
+        "overture_abs_black_1000_175_c": 147
+    },
+    "extruder_temp_range": {
+        "overture_abs_absblack_1000_175_c": [230, 260],
+        "overture_abs_black_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absblack_1000_175_c": [90, 110],
+        "overture_abs_black_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -152,48 +141,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_blue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absblue_1000_175_c`|`ABS {color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_blue_1000_175_c`|`{color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absblue_1000_175_c` | `ABS {color_name}` | `Blue`       | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_blue_1000_175_c`    | `{color_name}`     | `Blue`       | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absblue_1000_175_c": 1.04,
-    "overture_abs_blue_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absblue_1000_175_c": 173,
-    "overture_abs_blue_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absblue_1000_175_c": "0E21AE",
-    "overture_abs_blue_1000_175_c": "00628f"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absblue_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_blue_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absblue_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_blue_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absblue_1000_175_c": 1.04,
+        "overture_abs_blue_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absblue_1000_175_c": 173,
+        "overture_abs_blue_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absblue_1000_175_c": "0E21AE",
+        "overture_abs_blue_1000_175_c": "00628f"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absblue_1000_175_c": [230, 260],
+        "overture_abs_blue_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absblue_1000_175_c": [90, 110],
+        "overture_abs_blue_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -201,48 +179,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_darkred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absdarkred_1000_175_c`|`ABS {color_name}`|`Dark Red`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_darkred_1000_175_c`|`{color_name}`|`Dark Red`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absdarkred_1000_175_c` | `ABS {color_name}` | `Dark Red`   | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_darkred_1000_175_c`    | `{color_name}`     | `Dark Red`   | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absdarkred_1000_175_c": 1.04,
-    "overture_abs_darkred_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absdarkred_1000_175_c": 173,
-    "overture_abs_darkred_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absdarkred_1000_175_c": "DE1619",
-    "overture_abs_darkred_1000_175_c": "ff311f"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absdarkred_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_darkred_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absdarkred_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_darkred_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absdarkred_1000_175_c": 1.04,
+        "overture_abs_darkred_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absdarkred_1000_175_c": 173,
+        "overture_abs_darkred_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absdarkred_1000_175_c": "DE1619",
+        "overture_abs_darkred_1000_175_c": "ff311f"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absdarkred_1000_175_c": [230, 260],
+        "overture_abs_darkred_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absdarkred_1000_175_c": [90, 110],
+        "overture_abs_darkred_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -250,52 +217,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_diamondgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absdiamondgray_1000_175_c`|`ABS {color_name}`|`Diamond Gray`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_diamondgray_1000_175_c`|`{color_name}`|`Diamond Gray`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                       | Source template    | Source color   | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ------------------ | -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absdiamondgray_1000_175_c` | `ABS {color_name}` | `Diamond Gray` | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_diamondgray_1000_175_c`    | `{color_name}`     | `Diamond Gray` | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absdiamondgray_1000_175_c": 1.04,
-    "overture_abs_diamondgray_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absdiamondgray_1000_175_c": 173,
-    "overture_abs_diamondgray_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absdiamondgray_1000_175_c": "697272",
-    "overture_abs_diamondgray_1000_175_c": "8c8c8c"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absdiamondgray_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_diamondgray_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absdiamondgray_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_diamondgray_1000_175_c": [
-      80,
-      100
-    ]
-  },
-  "pattern": {
-    "overture_abs_absdiamondgray_1000_175_c": null,
-    "overture_abs_diamondgray_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_abs_absdiamondgray_1000_175_c": 1.04,
+        "overture_abs_diamondgray_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absdiamondgray_1000_175_c": 173,
+        "overture_abs_diamondgray_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absdiamondgray_1000_175_c": "697272",
+        "overture_abs_diamondgray_1000_175_c": "8c8c8c"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absdiamondgray_1000_175_c": [230, 260],
+        "overture_abs_diamondgray_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absdiamondgray_1000_175_c": [90, 110],
+        "overture_abs_diamondgray_1000_175_c": [80, 100]
+    },
+    "pattern": {
+        "overture_abs_absdiamondgray_1000_175_c": null,
+        "overture_abs_diamondgray_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -303,52 +259,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_diamondorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absdiamondorange_1000_175_c`|`ABS {color_name}`|`Diamond Orange`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_diamondorange_1000_175_c`|`{color_name}`|`Diamond Orange`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                         | Source template    | Source color     | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absdiamondorange_1000_175_c` | `ABS {color_name}` | `Diamond Orange` | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_diamondorange_1000_175_c`    | `{color_name}`     | `Diamond Orange` | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absdiamondorange_1000_175_c": 1.04,
-    "overture_abs_diamondorange_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absdiamondorange_1000_175_c": 173,
-    "overture_abs_diamondorange_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absdiamondorange_1000_175_c": "FF8133",
-    "overture_abs_diamondorange_1000_175_c": "ff8133"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absdiamondorange_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_diamondorange_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absdiamondorange_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_diamondorange_1000_175_c": [
-      80,
-      100
-    ]
-  },
-  "pattern": {
-    "overture_abs_absdiamondorange_1000_175_c": null,
-    "overture_abs_diamondorange_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_abs_absdiamondorange_1000_175_c": 1.04,
+        "overture_abs_diamondorange_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absdiamondorange_1000_175_c": 173,
+        "overture_abs_diamondorange_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absdiamondorange_1000_175_c": "FF8133",
+        "overture_abs_diamondorange_1000_175_c": "ff8133"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absdiamondorange_1000_175_c": [230, 260],
+        "overture_abs_diamondorange_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absdiamondorange_1000_175_c": [90, 110],
+        "overture_abs_diamondorange_1000_175_c": [80, 100]
+    },
+    "pattern": {
+        "overture_abs_absdiamondorange_1000_175_c": null,
+        "overture_abs_diamondorange_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -356,52 +301,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_diamondpurple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absdiamondpurple_1000_175_c`|`ABS {color_name}`|`Diamond Purple`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_diamondpurple_1000_175_c`|`{color_name}`|`Diamond Purple`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                         | Source template    | Source color     | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absdiamondpurple_1000_175_c` | `ABS {color_name}` | `Diamond Purple` | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_diamondpurple_1000_175_c`    | `{color_name}`     | `Diamond Purple` | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absdiamondpurple_1000_175_c": 1.04,
-    "overture_abs_diamondpurple_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absdiamondpurple_1000_175_c": 173,
-    "overture_abs_diamondpurple_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absdiamondpurple_1000_175_c": "8873C7",
-    "overture_abs_diamondpurple_1000_175_c": "a04ed0"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absdiamondpurple_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_diamondpurple_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absdiamondpurple_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_diamondpurple_1000_175_c": [
-      80,
-      100
-    ]
-  },
-  "pattern": {
-    "overture_abs_absdiamondpurple_1000_175_c": null,
-    "overture_abs_diamondpurple_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_abs_absdiamondpurple_1000_175_c": 1.04,
+        "overture_abs_diamondpurple_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absdiamondpurple_1000_175_c": 173,
+        "overture_abs_diamondpurple_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absdiamondpurple_1000_175_c": "8873C7",
+        "overture_abs_diamondpurple_1000_175_c": "a04ed0"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absdiamondpurple_1000_175_c": [230, 260],
+        "overture_abs_diamondpurple_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absdiamondpurple_1000_175_c": [90, 110],
+        "overture_abs_diamondpurple_1000_175_c": [80, 100]
+    },
+    "pattern": {
+        "overture_abs_absdiamondpurple_1000_175_c": null,
+        "overture_abs_diamondpurple_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -409,48 +343,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_gray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absgray_1000_175_c`|`ABS {color_name}`|`Gray`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_gray_1000_175_c`|`{color_name}`|`Gray`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absgray_1000_175_c` | `ABS {color_name}` | `Gray`       | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_gray_1000_175_c`    | `{color_name}`     | `Gray`       | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absgray_1000_175_c": 1.04,
-    "overture_abs_gray_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absgray_1000_175_c": 173,
-    "overture_abs_gray_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absgray_1000_175_c": "94A7B7",
-    "overture_abs_gray_1000_175_c": "cacac9"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absgray_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_gray_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absgray_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_gray_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absgray_1000_175_c": 1.04,
+        "overture_abs_gray_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absgray_1000_175_c": 173,
+        "overture_abs_gray_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absgray_1000_175_c": "94A7B7",
+        "overture_abs_gray_1000_175_c": "cacac9"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absgray_1000_175_c": [230, 260],
+        "overture_abs_gray_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absgray_1000_175_c": [90, 110],
+        "overture_abs_gray_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -458,48 +381,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_green_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absgreen_1000_175_c`|`ABS {color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_green_1000_175_c`|`{color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absgreen_1000_175_c` | `ABS {color_name}` | `Green`      | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_green_1000_175_c`    | `{color_name}`     | `Green`      | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absgreen_1000_175_c": 1.04,
-    "overture_abs_green_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absgreen_1000_175_c": 173,
-    "overture_abs_green_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absgreen_1000_175_c": "3D9441",
-    "overture_abs_green_1000_175_c": "3d9441"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absgreen_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_green_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absgreen_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_green_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absgreen_1000_175_c": 1.04,
+        "overture_abs_green_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absgreen_1000_175_c": 173,
+        "overture_abs_green_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absgreen_1000_175_c": "3D9441",
+        "overture_abs_green_1000_175_c": "3d9441"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absgreen_1000_175_c": [230, 260],
+        "overture_abs_green_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absgreen_1000_175_c": [90, 110],
+        "overture_abs_green_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -507,48 +419,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_natural_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absnatural_1000_175_c`|`ABS {color_name}`|`Natural`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_natural_1000_175_c`|`{color_name}`|`Natural`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absnatural_1000_175_c` | `ABS {color_name}` | `Natural`    | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_natural_1000_175_c`    | `{color_name}`     | `Natural`    | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absnatural_1000_175_c": 1.04,
-    "overture_abs_natural_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absnatural_1000_175_c": 173,
-    "overture_abs_natural_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absnatural_1000_175_c": "D9D8DE",
-    "overture_abs_natural_1000_175_c": "f8f8ee"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absnatural_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_natural_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absnatural_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_natural_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absnatural_1000_175_c": 1.04,
+        "overture_abs_natural_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absnatural_1000_175_c": 173,
+        "overture_abs_natural_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absnatural_1000_175_c": "D9D8DE",
+        "overture_abs_natural_1000_175_c": "f8f8ee"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absnatural_1000_175_c": [230, 260],
+        "overture_abs_natural_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absnatural_1000_175_c": [90, 110],
+        "overture_abs_natural_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -556,48 +457,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_purple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_abspurple_1000_175_c`|`ABS {color_name}`|`Purple`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_purple_1000_175_c`|`{color_name}`|`Purple`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_abspurple_1000_175_c` | `ABS {color_name}` | `Purple`     | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_purple_1000_175_c`    | `{color_name}`     | `Purple`     | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_abspurple_1000_175_c": 1.04,
-    "overture_abs_purple_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_abspurple_1000_175_c": 173,
-    "overture_abs_purple_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_abspurple_1000_175_c": "8D65C7",
-    "overture_abs_purple_1000_175_c": "7142a3"
-  },
-  "extruder_temp_range": {
-    "overture_abs_abspurple_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_purple_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_abspurple_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_purple_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_abspurple_1000_175_c": 1.04,
+        "overture_abs_purple_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_abspurple_1000_175_c": 173,
+        "overture_abs_purple_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_abspurple_1000_175_c": "8D65C7",
+        "overture_abs_purple_1000_175_c": "7142a3"
+    },
+    "extruder_temp_range": {
+        "overture_abs_abspurple_1000_175_c": [230, 260],
+        "overture_abs_purple_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_abspurple_1000_175_c": [90, 110],
+        "overture_abs_purple_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -605,48 +495,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_slategray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absslategray_1000_175_c`|`ABS {color_name}`|`Slate Gray`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_slategray_1000_175_c`|`{color_name}`|`Slate Gray`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absslategray_1000_175_c` | `ABS {color_name}` | `Slate Gray` | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_slategray_1000_175_c`    | `{color_name}`     | `Slate Gray` | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absslategray_1000_175_c": 1.04,
-    "overture_abs_slategray_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absslategray_1000_175_c": 173,
-    "overture_abs_slategray_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absslategray_1000_175_c": "7D8EAA",
-    "overture_abs_slategray_1000_175_c": "91a0b6"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absslategray_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_slategray_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absslategray_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_slategray_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absslategray_1000_175_c": 1.04,
+        "overture_abs_slategray_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absslategray_1000_175_c": 173,
+        "overture_abs_slategray_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absslategray_1000_175_c": "7D8EAA",
+        "overture_abs_slategray_1000_175_c": "91a0b6"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absslategray_1000_175_c": [230, 260],
+        "overture_abs_slategray_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absslategray_1000_175_c": [90, 110],
+        "overture_abs_slategray_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -654,44 +533,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_abswhite_1000_175_c`|`ABS {color_name}`|`White`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_abswhite_1000_175_c` | `ABS {color_name}` | `White`      | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_abswhite_1000_175_c": 1.04,
-    "overture_abs_white_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_abswhite_1000_175_c": 173,
-    "overture_abs_white_1000_175_c": 147
-  },
-  "extruder_temp_range": {
-    "overture_abs_abswhite_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_white_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_abswhite_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_white_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_abswhite_1000_175_c": 1.04,
+        "overture_abs_white_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_abswhite_1000_175_c": 173,
+        "overture_abs_white_1000_175_c": 147
+    },
+    "extruder_temp_range": {
+        "overture_abs_abswhite_1000_175_c": [230, 260],
+        "overture_abs_white_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_abswhite_1000_175_c": [90, 110],
+        "overture_abs_white_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -699,48 +567,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_abs_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_absyellow_1000_175_c`|`ABS {color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`overture_abs_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_absyellow_1000_175_c` | `ABS {color_name}` | `Yellow`     | {"source_file": "overture.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `overture_abs_yellow_1000_175_c`    | `{color_name}`     | `Yellow`     | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_absyellow_1000_175_c": 1.04,
-    "overture_abs_yellow_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_absyellow_1000_175_c": 173,
-    "overture_abs_yellow_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_absyellow_1000_175_c": "EEEA44",
-    "overture_abs_yellow_1000_175_c": "ffff47"
-  },
-  "extruder_temp_range": {
-    "overture_abs_absyellow_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_yellow_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_absyellow_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_yellow_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_absyellow_1000_175_c": 1.04,
+        "overture_abs_yellow_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_absyellow_1000_175_c": 173,
+        "overture_abs_yellow_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_absyellow_1000_175_c": "EEEA44",
+        "overture_abs_yellow_1000_175_c": "ffff47"
+    },
+    "extruder_temp_range": {
+        "overture_abs_absyellow_1000_175_c": [230, 260],
+        "overture_abs_yellow_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_absyellow_1000_175_c": [90, 110],
+        "overture_abs_yellow_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -748,48 +605,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `overture_abs_glowgreen_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_abs_glowabsgreen_1000_175_c`|`Glow ABS {color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-|`overture_abs_glowgreen_1000_175_c`|`{color_name}`|`Glow Green`|{"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_abs_glowabsgreen_1000_175_c` | `Glow ABS {color_name}` | `Green`      | {"source_file": "overture.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False  |
+| `overture_abs_glowgreen_1000_175_c`    | `{color_name}`          | `Glow Green` | {"source_file": "overture.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_abs_glowabsgreen_1000_175_c": 1.04,
-    "overture_abs_glowgreen_1000_175_c": 1.15
-  },
-  "spool_weight": {
-    "overture_abs_glowabsgreen_1000_175_c": 173,
-    "overture_abs_glowgreen_1000_175_c": 147
-  },
-  "color_hex": {
-    "overture_abs_glowabsgreen_1000_175_c": "4DFF64",
-    "overture_abs_glowgreen_1000_175_c": "ebefee"
-  },
-  "extruder_temp_range": {
-    "overture_abs_glowabsgreen_1000_175_c": [
-      230,
-      260
-    ],
-    "overture_abs_glowgreen_1000_175_c": [
-      245,
-      265
-    ]
-  },
-  "bed_temp_range": {
-    "overture_abs_glowabsgreen_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_abs_glowgreen_1000_175_c": [
-      80,
-      100
-    ]
-  }
+    "density": {
+        "overture_abs_glowabsgreen_1000_175_c": 1.04,
+        "overture_abs_glowgreen_1000_175_c": 1.15
+    },
+    "spool_weight": {
+        "overture_abs_glowabsgreen_1000_175_c": 173,
+        "overture_abs_glowgreen_1000_175_c": 147
+    },
+    "color_hex": {
+        "overture_abs_glowabsgreen_1000_175_c": "4DFF64",
+        "overture_abs_glowgreen_1000_175_c": "ebefee"
+    },
+    "extruder_temp_range": {
+        "overture_abs_glowabsgreen_1000_175_c": [230, 260],
+        "overture_abs_glowgreen_1000_175_c": [245, 265]
+    },
+    "bed_temp_range": {
+        "overture_abs_glowabsgreen_1000_175_c": [90, 110],
+        "overture_abs_glowgreen_1000_175_c": [80, 100]
+    }
 }
 ```
 
@@ -797,44 +641,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asablack_1000_175_c`|`ASA {color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asablack_1000_175_c` | `ASA {color_name}` | `Black`      | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asablack_1000_175_c": 1.07,
-    "overture_asa_black_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asablack_1000_175_c": 173,
-    "overture_asa_black_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_asa_asablack_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_black_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asablack_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_black_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asablack_1000_175_c": 1.07,
+        "overture_asa_black_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asablack_1000_175_c": 173,
+        "overture_asa_black_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_asa_asablack_1000_175_c": [235, 260],
+        "overture_asa_black_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asablack_1000_175_c": [90, 110],
+        "overture_asa_black_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -842,48 +675,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_blue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asablue_1000_175_c`|`ASA {color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_blue_1000_175_c`|`{color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asablue_1000_175_c` | `ASA {color_name}` | `Blue`       | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_blue_1000_175_c`    | `{color_name}`     | `Blue`       | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asablue_1000_175_c": 1.07,
-    "overture_asa_blue_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asablue_1000_175_c": 173,
-    "overture_asa_blue_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asablue_1000_175_c": "0353BA",
-    "overture_asa_blue_1000_175_c": "002979"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asablue_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_blue_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asablue_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_blue_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asablue_1000_175_c": 1.07,
+        "overture_asa_blue_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asablue_1000_175_c": 173,
+        "overture_asa_blue_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asablue_1000_175_c": "0353BA",
+        "overture_asa_blue_1000_175_c": "002979"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asablue_1000_175_c": [235, 260],
+        "overture_asa_blue_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asablue_1000_175_c": [90, 110],
+        "overture_asa_blue_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -891,48 +713,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_brown_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asabrown_1000_175_c`|`ASA {color_name}`|`Brown`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_brown_1000_175_c`|`{color_name}`|`Brown`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asabrown_1000_175_c` | `ASA {color_name}` | `Brown`      | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_brown_1000_175_c`    | `{color_name}`     | `Brown`      | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asabrown_1000_175_c": 1.07,
-    "overture_asa_brown_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asabrown_1000_175_c": 173,
-    "overture_asa_brown_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asabrown_1000_175_c": "926043",
-    "overture_asa_brown_1000_175_c": "785F53"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asabrown_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_brown_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asabrown_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_brown_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asabrown_1000_175_c": 1.07,
+        "overture_asa_brown_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asabrown_1000_175_c": 173,
+        "overture_asa_brown_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asabrown_1000_175_c": "926043",
+        "overture_asa_brown_1000_175_c": "785F53"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asabrown_1000_175_c": [235, 260],
+        "overture_asa_brown_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asabrown_1000_175_c": [90, 110],
+        "overture_asa_brown_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -940,52 +751,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_diamondblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asadiamondblue_1000_175_c`|`ASA {color_name}`|`Diamond Blue`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_diamondblue_1000_175_c`|`{color_name}`|`Diamond Blue`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                       | Source template    | Source color   | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------ | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asadiamondblue_1000_175_c` | `ASA {color_name}` | `Diamond Blue` | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_diamondblue_1000_175_c`    | `{color_name}`     | `Diamond Blue` | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asadiamondblue_1000_175_c": 1.07,
-    "overture_asa_diamondblue_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asadiamondblue_1000_175_c": 173,
-    "overture_asa_diamondblue_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asadiamondblue_1000_175_c": "2C3294",
-    "overture_asa_diamondblue_1000_175_c": "324485"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asadiamondblue_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_diamondblue_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asadiamondblue_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_diamondblue_1000_175_c": [
-      70,
-      95
-    ]
-  },
-  "pattern": {
-    "overture_asa_asadiamondblue_1000_175_c": null,
-    "overture_asa_diamondblue_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_asa_asadiamondblue_1000_175_c": 1.07,
+        "overture_asa_diamondblue_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asadiamondblue_1000_175_c": 173,
+        "overture_asa_diamondblue_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asadiamondblue_1000_175_c": "2C3294",
+        "overture_asa_diamondblue_1000_175_c": "324485"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asadiamondblue_1000_175_c": [235, 260],
+        "overture_asa_diamondblue_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asadiamondblue_1000_175_c": [90, 110],
+        "overture_asa_diamondblue_1000_175_c": [70, 95]
+    },
+    "pattern": {
+        "overture_asa_asadiamondblue_1000_175_c": null,
+        "overture_asa_diamondblue_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -993,48 +793,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_diamondgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asadiamondgreen_1000_175_c`|`ASA {color_name}`|`Diamond Green`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_diamondgreen_1000_175_c`|`{color_name}`|`Diamond Green`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                        | Source template    | Source color    | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asadiamondgreen_1000_175_c` | `ASA {color_name}` | `Diamond Green` | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_diamondgreen_1000_175_c`    | `{color_name}`     | `Diamond Green` | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asadiamondgreen_1000_175_c": 1.07,
-    "overture_asa_diamondgreen_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asadiamondgreen_1000_175_c": 173,
-    "overture_asa_diamondgreen_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_asa_asadiamondgreen_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_diamondgreen_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asadiamondgreen_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_diamondgreen_1000_175_c": [
-      70,
-      95
-    ]
-  },
-  "pattern": {
-    "overture_asa_asadiamondgreen_1000_175_c": null,
-    "overture_asa_diamondgreen_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_asa_asadiamondgreen_1000_175_c": 1.07,
+        "overture_asa_diamondgreen_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asadiamondgreen_1000_175_c": 173,
+        "overture_asa_diamondgreen_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_asa_asadiamondgreen_1000_175_c": [235, 260],
+        "overture_asa_diamondgreen_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asadiamondgreen_1000_175_c": [90, 110],
+        "overture_asa_diamondgreen_1000_175_c": [70, 95]
+    },
+    "pattern": {
+        "overture_asa_asadiamondgreen_1000_175_c": null,
+        "overture_asa_diamondgreen_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -1042,52 +831,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_diamondred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asadiamondred_1000_175_c`|`ASA {color_name}`|`Diamond Red`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_diamondred_1000_175_c`|`{color_name}`|`Diamond Red`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asadiamondred_1000_175_c` | `ASA {color_name}` | `Diamond Red` | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_diamondred_1000_175_c`    | `{color_name}`     | `Diamond Red` | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asadiamondred_1000_175_c": 1.07,
-    "overture_asa_diamondred_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asadiamondred_1000_175_c": 173,
-    "overture_asa_diamondred_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asadiamondred_1000_175_c": "D32E1A",
-    "overture_asa_diamondred_1000_175_c": "C01616"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asadiamondred_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_diamondred_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asadiamondred_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_diamondred_1000_175_c": [
-      70,
-      95
-    ]
-  },
-  "pattern": {
-    "overture_asa_asadiamondred_1000_175_c": null,
-    "overture_asa_diamondred_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_asa_asadiamondred_1000_175_c": 1.07,
+        "overture_asa_diamondred_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asadiamondred_1000_175_c": 173,
+        "overture_asa_diamondred_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asadiamondred_1000_175_c": "D32E1A",
+        "overture_asa_diamondred_1000_175_c": "C01616"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asadiamondred_1000_175_c": [235, 260],
+        "overture_asa_diamondred_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asadiamondred_1000_175_c": [90, 110],
+        "overture_asa_diamondred_1000_175_c": [70, 95]
+    },
+    "pattern": {
+        "overture_asa_asadiamondred_1000_175_c": null,
+        "overture_asa_diamondred_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -1095,48 +873,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_gray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asagray_1000_175_c`|`ASA {color_name}`|`Gray`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_gray_1000_175_c`|`{color_name}`|`Gray`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asagray_1000_175_c` | `ASA {color_name}` | `Gray`       | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_gray_1000_175_c`    | `{color_name}`     | `Gray`       | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asagray_1000_175_c": 1.07,
-    "overture_asa_gray_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asagray_1000_175_c": 173,
-    "overture_asa_gray_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asagray_1000_175_c": "BDC8C8",
-    "overture_asa_gray_1000_175_c": "B5B9BA"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asagray_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_gray_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asagray_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_gray_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asagray_1000_175_c": 1.07,
+        "overture_asa_gray_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asagray_1000_175_c": 173,
+        "overture_asa_gray_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asagray_1000_175_c": "BDC8C8",
+        "overture_asa_gray_1000_175_c": "B5B9BA"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asagray_1000_175_c": [235, 260],
+        "overture_asa_gray_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asagray_1000_175_c": [90, 110],
+        "overture_asa_gray_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1144,48 +911,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_green_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asagreen_1000_175_c`|`ASA {color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_green_1000_175_c`|`{color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asagreen_1000_175_c` | `ASA {color_name}` | `Green`      | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_green_1000_175_c`    | `{color_name}`     | `Green`      | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asagreen_1000_175_c": 1.07,
-    "overture_asa_green_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asagreen_1000_175_c": 173,
-    "overture_asa_green_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asagreen_1000_175_c": "3D9441",
-    "overture_asa_green_1000_175_c": "01AA5E"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asagreen_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_green_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asagreen_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_green_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asagreen_1000_175_c": 1.07,
+        "overture_asa_green_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asagreen_1000_175_c": 173,
+        "overture_asa_green_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asagreen_1000_175_c": "3D9441",
+        "overture_asa_green_1000_175_c": "01AA5E"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asagreen_1000_175_c": [235, 260],
+        "overture_asa_green_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asagreen_1000_175_c": [90, 110],
+        "overture_asa_green_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1193,48 +949,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_natural_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asanatural_1000_175_c`|`ASA {color_name}`|`Natural`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_natural_1000_175_c`|`{color_name}`|`Natural`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asanatural_1000_175_c` | `ASA {color_name}` | `Natural`    | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_natural_1000_175_c`    | `{color_name}`     | `Natural`    | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asanatural_1000_175_c": 1.07,
-    "overture_asa_natural_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asanatural_1000_175_c": 173,
-    "overture_asa_natural_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asanatural_1000_175_c": "D9D8DE",
-    "overture_asa_natural_1000_175_c": "F1E6B3"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asanatural_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_natural_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asanatural_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_natural_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asanatural_1000_175_c": 1.07,
+        "overture_asa_natural_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asanatural_1000_175_c": 173,
+        "overture_asa_natural_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asanatural_1000_175_c": "D9D8DE",
+        "overture_asa_natural_1000_175_c": "F1E6B3"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asanatural_1000_175_c": [235, 260],
+        "overture_asa_natural_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asanatural_1000_175_c": [90, 110],
+        "overture_asa_natural_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1242,48 +987,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_olivegreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asaolivegreen_1000_175_c`|`ASA {color_name}`|`Olive Green`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_olivegreen_1000_175_c`|`{color_name}`|`Olive Green`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asaolivegreen_1000_175_c` | `ASA {color_name}` | `Olive Green` | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_olivegreen_1000_175_c`    | `{color_name}`     | `Olive Green` | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asaolivegreen_1000_175_c": 1.07,
-    "overture_asa_olivegreen_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asaolivegreen_1000_175_c": 173,
-    "overture_asa_olivegreen_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asaolivegreen_1000_175_c": "857C00",
-    "overture_asa_olivegreen_1000_175_c": "6B7550"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asaolivegreen_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_olivegreen_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asaolivegreen_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_olivegreen_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asaolivegreen_1000_175_c": 1.07,
+        "overture_asa_olivegreen_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asaolivegreen_1000_175_c": 173,
+        "overture_asa_olivegreen_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asaolivegreen_1000_175_c": "857C00",
+        "overture_asa_olivegreen_1000_175_c": "6B7550"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asaolivegreen_1000_175_c": [235, 260],
+        "overture_asa_olivegreen_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asaolivegreen_1000_175_c": [90, 110],
+        "overture_asa_olivegreen_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1291,48 +1025,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_orange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asaorange_1000_175_c`|`ASA {color_name}`|`Orange`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_orange_1000_175_c`|`{color_name}`|`Orange`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asaorange_1000_175_c` | `ASA {color_name}` | `Orange`     | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_orange_1000_175_c`    | `{color_name}`     | `Orange`     | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asaorange_1000_175_c": 1.07,
-    "overture_asa_orange_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asaorange_1000_175_c": 173,
-    "overture_asa_orange_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asaorange_1000_175_c": "FF8E24",
-    "overture_asa_orange_1000_175_c": "FF9A40"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asaorange_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_orange_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asaorange_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_orange_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asaorange_1000_175_c": 1.07,
+        "overture_asa_orange_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asaorange_1000_175_c": 173,
+        "overture_asa_orange_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asaorange_1000_175_c": "FF8E24",
+        "overture_asa_orange_1000_175_c": "FF9A40"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asaorange_1000_175_c": [235, 260],
+        "overture_asa_orange_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asaorange_1000_175_c": [90, 110],
+        "overture_asa_orange_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1340,48 +1063,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_red_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asared_1000_175_c`|`ASA {color_name}`|`Red`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_red_1000_175_c`|`{color_name}`|`Red`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asared_1000_175_c` | `ASA {color_name}` | `Red`        | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_red_1000_175_c`    | `{color_name}`     | `Red`        | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asared_1000_175_c": 1.07,
-    "overture_asa_red_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asared_1000_175_c": 173,
-    "overture_asa_red_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asared_1000_175_c": "E60000",
-    "overture_asa_red_1000_175_c": "AF251E"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asared_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_red_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asared_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_red_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asared_1000_175_c": 1.07,
+        "overture_asa_red_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asared_1000_175_c": 173,
+        "overture_asa_red_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asared_1000_175_c": "E60000",
+        "overture_asa_red_1000_175_c": "AF251E"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asared_1000_175_c": [235, 260],
+        "overture_asa_red_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asared_1000_175_c": [90, 110],
+        "overture_asa_red_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1389,44 +1101,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asawhite_1000_175_c`|`ASA {color_name}`|`White`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asawhite_1000_175_c` | `ASA {color_name}` | `White`      | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asawhite_1000_175_c": 1.07,
-    "overture_asa_white_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asawhite_1000_175_c": 173,
-    "overture_asa_white_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_asa_asawhite_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_white_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asawhite_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_white_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asawhite_1000_175_c": 1.07,
+        "overture_asa_white_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asawhite_1000_175_c": 173,
+        "overture_asa_white_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_asa_asawhite_1000_175_c": [235, 260],
+        "overture_asa_white_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asawhite_1000_175_c": [90, 110],
+        "overture_asa_white_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1434,48 +1135,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_asa_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_asa_asayellow_1000_175_c`|`ASA {color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`overture_asa_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_asa_asayellow_1000_175_c` | `ASA {color_name}` | `Yellow`     | {"source_file": "overture.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `overture_asa_yellow_1000_175_c`    | `{color_name}`     | `Yellow`     | {"source_file": "overture.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_asa_asayellow_1000_175_c": 1.07,
-    "overture_asa_yellow_1000_175_c": 1.14
-  },
-  "spool_weight": {
-    "overture_asa_asayellow_1000_175_c": 173,
-    "overture_asa_yellow_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_asa_asayellow_1000_175_c": "EEEA44",
-    "overture_asa_yellow_1000_175_c": "FFE802"
-  },
-  "extruder_temp_range": {
-    "overture_asa_asayellow_1000_175_c": [
-      235,
-      260
-    ],
-    "overture_asa_yellow_1000_175_c": [
-      240,
-      270
-    ]
-  },
-  "bed_temp_range": {
-    "overture_asa_asayellow_1000_175_c": [
-      90,
-      110
-    ],
-    "overture_asa_yellow_1000_175_c": [
-      70,
-      95
-    ]
-  }
+    "density": {
+        "overture_asa_asayellow_1000_175_c": 1.07,
+        "overture_asa_yellow_1000_175_c": 1.14
+    },
+    "spool_weight": {
+        "overture_asa_asayellow_1000_175_c": 173,
+        "overture_asa_yellow_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_asa_asayellow_1000_175_c": "EEEA44",
+        "overture_asa_yellow_1000_175_c": "FFE802"
+    },
+    "extruder_temp_range": {
+        "overture_asa_asayellow_1000_175_c": [235, 260],
+        "overture_asa_yellow_1000_175_c": [240, 270]
+    },
+    "bed_temp_range": {
+        "overture_asa_asayellow_1000_175_c": [90, 110],
+        "overture_asa_yellow_1000_175_c": [70, 95]
+    }
 }
 ```
 
@@ -1483,44 +1173,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_armygreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_armygreen_1000_175_c`|`{color_name}`|`Army green`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgarmygreen_1000_175_c`|`PETG {color_name}`|`Army Green`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_armygreen_1000_175_c`     | `{color_name}`      | `Army green` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgarmygreen_1000_175_c` | `PETG {color_name}` | `Army Green` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_armygreen_1000_175_c": 1.25,
-    "overture_petg_petgarmygreen_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_armygreen_1000_175_c": 132,
-    "overture_petg_petgarmygreen_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_armygreen_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgarmygreen_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_armygreen_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgarmygreen_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_armygreen_1000_175_c": 1.25,
+        "overture_petg_petgarmygreen_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_armygreen_1000_175_c": 132,
+        "overture_petg_petgarmygreen_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_armygreen_1000_175_c": [230, 250],
+        "overture_petg_petgarmygreen_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_armygreen_1000_175_c": [80, 90],
+        "overture_petg_petgarmygreen_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1528,44 +1207,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgblack_1000_175_c`|`PETG {color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_black_1000_175_c`     | `{color_name}`      | `Black`      | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgblack_1000_175_c` | `PETG {color_name}` | `Black`      | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_black_1000_175_c": 1.25,
-    "overture_petg_petgblack_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_black_1000_175_c": 132,
-    "overture_petg_petgblack_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_black_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgblack_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_black_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgblack_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_black_1000_175_c": 1.25,
+        "overture_petg_petgblack_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_black_1000_175_c": 132,
+        "overture_petg_petgblack_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_black_1000_175_c": [230, 250],
+        "overture_petg_petgblack_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_black_1000_175_c": [80, 90],
+        "overture_petg_petgblack_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1573,48 +1241,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_blue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_blue_1000_175_c`|`{color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgblue_1000_175_c`|`PETG {color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_blue_1000_175_c`     | `{color_name}`      | `Blue`       | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgblue_1000_175_c` | `PETG {color_name}` | `Blue`       | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_blue_1000_175_c": 1.25,
-    "overture_petg_petgblue_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_blue_1000_175_c": 132,
-    "overture_petg_petgblue_1000_175_c": 173
-  },
-  "color_hex": {
-    "overture_petg_blue_1000_175_c": "034E89",
-    "overture_petg_petgblue_1000_175_c": "0E21AE"
-  },
-  "extruder_temp_range": {
-    "overture_petg_blue_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgblue_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_blue_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgblue_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_blue_1000_175_c": 1.25,
+        "overture_petg_petgblue_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_blue_1000_175_c": 132,
+        "overture_petg_petgblue_1000_175_c": 173
+    },
+    "color_hex": {
+        "overture_petg_blue_1000_175_c": "034E89",
+        "overture_petg_petgblue_1000_175_c": "0E21AE"
+    },
+    "extruder_temp_range": {
+        "overture_petg_blue_1000_175_c": [230, 250],
+        "overture_petg_petgblue_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_blue_1000_175_c": [80, 90],
+        "overture_petg_petgblue_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1622,44 +1279,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_brown_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_brown_1000_175_c`|`{color_name}`|`Brown`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgbrown_1000_175_c`|`PETG {color_name}`|`Brown`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_brown_1000_175_c`     | `{color_name}`      | `Brown`      | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgbrown_1000_175_c` | `PETG {color_name}` | `Brown`      | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_brown_1000_175_c": 1.25,
-    "overture_petg_petgbrown_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_brown_1000_175_c": 132,
-    "overture_petg_petgbrown_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_brown_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgbrown_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_brown_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgbrown_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_brown_1000_175_c": 1.25,
+        "overture_petg_petgbrown_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_brown_1000_175_c": 132,
+        "overture_petg_petgbrown_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_brown_1000_175_c": [230, 250],
+        "overture_petg_petgbrown_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_brown_1000_175_c": [80, 90],
+        "overture_petg_petgbrown_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1667,44 +1313,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_digitalblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_digitalblue_1000_175_c`|`{color_name}`|`Digital Blue`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgdigitalblue_1000_175_c`|`PETG {color_name}`|`Digital Blue`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                         | Source template     | Source color   | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_digitalblue_1000_175_c`     | `{color_name}`      | `Digital Blue` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgdigitalblue_1000_175_c` | `PETG {color_name}` | `Digital Blue` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_digitalblue_1000_175_c": 1.25,
-    "overture_petg_petgdigitalblue_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_digitalblue_1000_175_c": 132,
-    "overture_petg_petgdigitalblue_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_digitalblue_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgdigitalblue_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_digitalblue_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgdigitalblue_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_digitalblue_1000_175_c": 1.25,
+        "overture_petg_petgdigitalblue_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_digitalblue_1000_175_c": 132,
+        "overture_petg_petgdigitalblue_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_digitalblue_1000_175_c": [230, 250],
+        "overture_petg_petgdigitalblue_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_digitalblue_1000_175_c": [80, 90],
+        "overture_petg_petgdigitalblue_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1712,44 +1347,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_gold_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_gold_1000_175_c`|`{color_name}`|`Gold`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petggold_1000_175_c`|`PETG {color_name}`|`Gold`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_gold_1000_175_c`     | `{color_name}`      | `Gold`       | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petggold_1000_175_c` | `PETG {color_name}` | `Gold`       | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_gold_1000_175_c": 1.25,
-    "overture_petg_petggold_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_gold_1000_175_c": 132,
-    "overture_petg_petggold_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_gold_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petggold_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_gold_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petggold_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_gold_1000_175_c": 1.25,
+        "overture_petg_petggold_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_gold_1000_175_c": 132,
+        "overture_petg_petggold_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_gold_1000_175_c": [230, 250],
+        "overture_petg_petggold_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_gold_1000_175_c": [80, 90],
+        "overture_petg_petggold_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1757,48 +1381,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_grassgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_grassgreen_1000_175_c`|`{color_name}`|`Grass Green`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petggrassgreen_1000_175_c`|`PETG {color_name}`|`Grass Green`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                        | Source template     | Source color  | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_grassgreen_1000_175_c`     | `{color_name}`      | `Grass Green` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petggrassgreen_1000_175_c` | `PETG {color_name}` | `Grass Green` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_grassgreen_1000_175_c": 1.25,
-    "overture_petg_petggrassgreen_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_grassgreen_1000_175_c": 132,
-    "overture_petg_petggrassgreen_1000_175_c": 173
-  },
-  "color_hex": {
-    "overture_petg_grassgreen_1000_175_c": "C4D802",
-    "overture_petg_petggrassgreen_1000_175_c": "61C680"
-  },
-  "extruder_temp_range": {
-    "overture_petg_grassgreen_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petggrassgreen_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_grassgreen_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petggrassgreen_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_grassgreen_1000_175_c": 1.25,
+        "overture_petg_petggrassgreen_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_grassgreen_1000_175_c": 132,
+        "overture_petg_petggrassgreen_1000_175_c": 173
+    },
+    "color_hex": {
+        "overture_petg_grassgreen_1000_175_c": "C4D802",
+        "overture_petg_petggrassgreen_1000_175_c": "61C680"
+    },
+    "extruder_temp_range": {
+        "overture_petg_grassgreen_1000_175_c": [230, 250],
+        "overture_petg_petggrassgreen_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_grassgreen_1000_175_c": [80, 90],
+        "overture_petg_petggrassgreen_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1806,48 +1419,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_green_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_green_1000_175_c`|`{color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petggreen_1000_175_c`|`PETG {color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_green_1000_175_c`     | `{color_name}`      | `Green`      | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petggreen_1000_175_c` | `PETG {color_name}` | `Green`      | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_green_1000_175_c": 1.25,
-    "overture_petg_petggreen_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_green_1000_175_c": 132,
-    "overture_petg_petggreen_1000_175_c": 173
-  },
-  "color_hex": {
-    "overture_petg_green_1000_175_c": "38AF69",
-    "overture_petg_petggreen_1000_175_c": "089A45"
-  },
-  "extruder_temp_range": {
-    "overture_petg_green_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petggreen_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_green_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petggreen_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_green_1000_175_c": 1.25,
+        "overture_petg_petggreen_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_green_1000_175_c": 132,
+        "overture_petg_petggreen_1000_175_c": 173
+    },
+    "color_hex": {
+        "overture_petg_green_1000_175_c": "38AF69",
+        "overture_petg_petggreen_1000_175_c": "089A45"
+    },
+    "extruder_temp_range": {
+        "overture_petg_green_1000_175_c": [230, 250],
+        "overture_petg_petggreen_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_green_1000_175_c": [80, 90],
+        "overture_petg_petggreen_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1855,48 +1457,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_lightgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_lightgray_1000_175_c`|`{color_name}`|`Light Gray`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petglightgray_1000_175_c`|`PETG {color_name}`|`Light Gray`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_lightgray_1000_175_c`     | `{color_name}`      | `Light Gray` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petglightgray_1000_175_c` | `PETG {color_name}` | `Light Gray` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_lightgray_1000_175_c": 1.25,
-    "overture_petg_petglightgray_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_lightgray_1000_175_c": 132,
-    "overture_petg_petglightgray_1000_175_c": 173
-  },
-  "color_hex": {
-    "overture_petg_lightgray_1000_175_c": "D5D8DD",
-    "overture_petg_petglightgray_1000_175_c": "949A9E"
-  },
-  "extruder_temp_range": {
-    "overture_petg_lightgray_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petglightgray_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_lightgray_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petglightgray_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_lightgray_1000_175_c": 1.25,
+        "overture_petg_petglightgray_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_lightgray_1000_175_c": 132,
+        "overture_petg_petglightgray_1000_175_c": 173
+    },
+    "color_hex": {
+        "overture_petg_lightgray_1000_175_c": "D5D8DD",
+        "overture_petg_petglightgray_1000_175_c": "949A9E"
+    },
+    "extruder_temp_range": {
+        "overture_petg_lightgray_1000_175_c": [230, 250],
+        "overture_petg_petglightgray_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_lightgray_1000_175_c": [80, 90],
+        "overture_petg_petglightgray_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1904,44 +1495,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_magenta_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_magenta_1000_175_c`|`{color_name}`|`Magenta`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgmagenta_1000_175_c`|`PETG {color_name}`|`Magenta`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                     | Source template     | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_magenta_1000_175_c`     | `{color_name}`      | `Magenta`    | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgmagenta_1000_175_c` | `PETG {color_name}` | `Magenta`    | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_magenta_1000_175_c": 1.25,
-    "overture_petg_petgmagenta_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_magenta_1000_175_c": 132,
-    "overture_petg_petgmagenta_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_magenta_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgmagenta_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_magenta_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgmagenta_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_magenta_1000_175_c": 1.25,
+        "overture_petg_petgmagenta_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_magenta_1000_175_c": 132,
+        "overture_petg_petgmagenta_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_magenta_1000_175_c": [230, 250],
+        "overture_petg_petgmagenta_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_magenta_1000_175_c": [80, 90],
+        "overture_petg_petgmagenta_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1949,44 +1529,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_orange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_orange_1000_175_c`|`{color_name}`|`Orange`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_petg_petgorange_1000_175_c`|`PETG {color_name}`|`Orange`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_orange_1000_175_c`     | `{color_name}`      | `Orange`     | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_petg_petgorange_1000_175_c` | `PETG {color_name}` | `Orange`     | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_orange_1000_175_c": 1.25,
-    "overture_petg_petgorange_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "overture_petg_orange_1000_175_c": 132,
-    "overture_petg_petgorange_1000_175_c": 173
-  },
-  "extruder_temp_range": {
-    "overture_petg_orange_1000_175_c": [
-      230,
-      250
-    ],
-    "overture_petg_petgorange_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_orange_1000_175_c": [
-      80,
-      90
-    ],
-    "overture_petg_petgorange_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_orange_1000_175_c": 1.25,
+        "overture_petg_petgorange_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "overture_petg_orange_1000_175_c": 132,
+        "overture_petg_petgorange_1000_175_c": 173
+    },
+    "extruder_temp_range": {
+        "overture_petg_orange_1000_175_c": [230, 250],
+        "overture_petg_petgorange_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_orange_1000_175_c": [80, 90],
+        "overture_petg_petgorange_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -1994,44 +1563,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_pink_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgpink_1000_175_c`|`PETG {color_name}`|`Pink`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_pink_1000_175_c`|`{color_name}`|`Pink`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgpink_1000_175_c` | `PETG {color_name}` | `Pink`       | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_pink_1000_175_c`     | `{color_name}`      | `Pink`       | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgpink_1000_175_c": 1.27,
-    "overture_petg_pink_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgpink_1000_175_c": 173,
-    "overture_petg_pink_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgpink_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_pink_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgpink_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_pink_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgpink_1000_175_c": 1.27,
+        "overture_petg_pink_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgpink_1000_175_c": 173,
+        "overture_petg_pink_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgpink_1000_175_c": [220, 250],
+        "overture_petg_pink_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgpink_1000_175_c": [70, 90],
+        "overture_petg_pink_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2039,44 +1597,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_purple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgpurple_1000_175_c`|`PETG {color_name}`|`Purple`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_purple_1000_175_c`|`{color_name}`|`Purple`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgpurple_1000_175_c` | `PETG {color_name}` | `Purple`     | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_purple_1000_175_c`     | `{color_name}`      | `Purple`     | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgpurple_1000_175_c": 1.27,
-    "overture_petg_purple_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgpurple_1000_175_c": 173,
-    "overture_petg_purple_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgpurple_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_purple_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgpurple_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_purple_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgpurple_1000_175_c": 1.27,
+        "overture_petg_purple_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgpurple_1000_175_c": 173,
+        "overture_petg_purple_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgpurple_1000_175_c": [220, 250],
+        "overture_petg_purple_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgpurple_1000_175_c": [70, 90],
+        "overture_petg_purple_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2084,48 +1631,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_red_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgred_1000_175_c`|`PETG {color_name}`|`Red`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_red_1000_175_c`|`{color_name}`|`Red`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgred_1000_175_c` | `PETG {color_name}` | `Red`        | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_red_1000_175_c`     | `{color_name}`      | `Red`        | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgred_1000_175_c": 1.27,
-    "overture_petg_red_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgred_1000_175_c": 173,
-    "overture_petg_red_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgred_1000_175_c": "E72F1D",
-    "overture_petg_red_1000_175_c": "FF0000"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgred_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_red_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgred_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_red_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgred_1000_175_c": 1.27,
+        "overture_petg_red_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgred_1000_175_c": 173,
+        "overture_petg_red_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgred_1000_175_c": "E72F1D",
+        "overture_petg_red_1000_175_c": "FF0000"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgred_1000_175_c": [220, 250],
+        "overture_petg_red_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgred_1000_175_c": [70, 90],
+        "overture_petg_red_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2133,52 +1669,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_rockwhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgrockwhite_1000_175_c`|`PETG {color_name}`|`Rock White`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_rockwhite_1000_175_c`|`{color_name}`|`Rock White`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgrockwhite_1000_175_c` | `PETG {color_name}` | `Rock White` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_rockwhite_1000_175_c`     | `{color_name}`      | `Rock White` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgrockwhite_1000_175_c": 1.27,
-    "overture_petg_rockwhite_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgrockwhite_1000_175_c": 173,
-    "overture_petg_rockwhite_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgrockwhite_1000_175_c": "EDF0F2",
-    "overture_petg_rockwhite_1000_175_c": "F5F5F4"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgrockwhite_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_rockwhite_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgrockwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_rockwhite_1000_175_c": [
-      80,
-      90
-    ]
-  },
-  "pattern": {
-    "overture_petg_petgrockwhite_1000_175_c": null,
-    "overture_petg_rockwhite_1000_175_c": "marble"
-  }
+    "density": {
+        "overture_petg_petgrockwhite_1000_175_c": 1.27,
+        "overture_petg_rockwhite_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgrockwhite_1000_175_c": 173,
+        "overture_petg_rockwhite_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgrockwhite_1000_175_c": "EDF0F2",
+        "overture_petg_rockwhite_1000_175_c": "F5F5F4"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgrockwhite_1000_175_c": [220, 250],
+        "overture_petg_rockwhite_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgrockwhite_1000_175_c": [70, 90],
+        "overture_petg_rockwhite_1000_175_c": [80, 90]
+    },
+    "pattern": {
+        "overture_petg_petgrockwhite_1000_175_c": null,
+        "overture_petg_rockwhite_1000_175_c": "marble"
+    }
 }
 ```
 
@@ -2186,48 +1711,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_spacegray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgspacegray_1000_175_c`|`PETG {color_name}`|`Space Gray`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_spacegray_1000_175_c`|`{color_name}`|`Space Gray`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgspacegray_1000_175_c` | `PETG {color_name}` | `Space Gray` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_spacegray_1000_175_c`     | `{color_name}`      | `Space Gray` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgspacegray_1000_175_c": 1.27,
-    "overture_petg_spacegray_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgspacegray_1000_175_c": 173,
-    "overture_petg_spacegray_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgspacegray_1000_175_c": "7A838E",
-    "overture_petg_spacegray_1000_175_c": "76797D"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgspacegray_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_spacegray_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgspacegray_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_spacegray_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgspacegray_1000_175_c": 1.27,
+        "overture_petg_spacegray_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgspacegray_1000_175_c": 173,
+        "overture_petg_spacegray_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgspacegray_1000_175_c": "7A838E",
+        "overture_petg_spacegray_1000_175_c": "76797D"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgspacegray_1000_175_c": [220, 250],
+        "overture_petg_spacegray_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgspacegray_1000_175_c": [70, 90],
+        "overture_petg_spacegray_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2235,48 +1749,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_sparkleblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgsparkleblue_1000_175_c`|`PETG {color_name}`|`Sparkle Blue`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_sparkleblue_1000_175_c`|`{color_name}`|`Sparkle Blue`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                         | Source template     | Source color   | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgsparkleblue_1000_175_c` | `PETG {color_name}` | `Sparkle Blue` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_sparkleblue_1000_175_c`     | `{color_name}`      | `Sparkle Blue` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgsparkleblue_1000_175_c": 1.27,
-    "overture_petg_sparkleblue_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgsparkleblue_1000_175_c": 173,
-    "overture_petg_sparkleblue_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgsparkleblue_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_sparkleblue_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgsparkleblue_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_sparkleblue_1000_175_c": [
-      80,
-      90
-    ]
-  },
-  "pattern": {
-    "overture_petg_petgsparkleblue_1000_175_c": null,
-    "overture_petg_sparkleblue_1000_175_c": "sparkle"
-  }
+    "density": {
+        "overture_petg_petgsparkleblue_1000_175_c": 1.27,
+        "overture_petg_sparkleblue_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgsparkleblue_1000_175_c": 173,
+        "overture_petg_sparkleblue_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgsparkleblue_1000_175_c": [220, 250],
+        "overture_petg_sparkleblue_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgsparkleblue_1000_175_c": [70, 90],
+        "overture_petg_sparkleblue_1000_175_c": [80, 90]
+    },
+    "pattern": {
+        "overture_petg_petgsparkleblue_1000_175_c": null,
+        "overture_petg_sparkleblue_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -2284,48 +1787,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_starryblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgstarryblue_1000_175_c`|`PETG {color_name}`|`Starry Blue`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_starryblue_1000_175_c`|`{color_name}`|`Starry Blue`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                        | Source template     | Source color  | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgstarryblue_1000_175_c` | `PETG {color_name}` | `Starry Blue` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_starryblue_1000_175_c`     | `{color_name}`      | `Starry Blue` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgstarryblue_1000_175_c": 1.27,
-    "overture_petg_starryblue_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgstarryblue_1000_175_c": 173,
-    "overture_petg_starryblue_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgstarryblue_1000_175_c": "492972",
-    "overture_petg_starryblue_1000_175_c": "142B4B"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgstarryblue_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_starryblue_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgstarryblue_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_starryblue_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgstarryblue_1000_175_c": 1.27,
+        "overture_petg_starryblue_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgstarryblue_1000_175_c": 173,
+        "overture_petg_starryblue_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgstarryblue_1000_175_c": "492972",
+        "overture_petg_starryblue_1000_175_c": "142B4B"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgstarryblue_1000_175_c": [220, 250],
+        "overture_petg_starryblue_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgstarryblue_1000_175_c": [70, 90],
+        "overture_petg_starryblue_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2333,48 +1825,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_transparent_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgtransparent_1000_175_c`|`PETG {color_name}`|`Transparent`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_transparent_1000_175_c`|`{color_name}`|`Transparent`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgtransparent_1000_175_c` | `PETG {color_name}` | `Transparent` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_transparent_1000_175_c`     | `{color_name}`      | `Transparent` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgtransparent_1000_175_c": 1.27,
-    "overture_petg_transparent_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgtransparent_1000_175_c": 173,
-    "overture_petg_transparent_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgtransparent_1000_175_c": "F5F5F4",
-    "overture_petg_transparent_1000_175_c": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgtransparent_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_transparent_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgtransparent_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_transparent_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgtransparent_1000_175_c": 1.27,
+        "overture_petg_transparent_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgtransparent_1000_175_c": 173,
+        "overture_petg_transparent_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgtransparent_1000_175_c": "F5F5F4",
+        "overture_petg_transparent_1000_175_c": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgtransparent_1000_175_c": [220, 250],
+        "overture_petg_transparent_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgtransparent_1000_175_c": [70, 90],
+        "overture_petg_transparent_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2382,48 +1863,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_transparentblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgtransparentblue_1000_175_c`|`PETG {color_name}`|`Transparent Blue`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_transparentblue_1000_175_c`|`{color_name}`|`Transparent Blue`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                             | Source template     | Source color       | Axes / upstream                                                                                                                      |
+| ---------------------------------------------- | ------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgtransparentblue_1000_175_c` | `PETG {color_name}` | `Transparent Blue` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_transparentblue_1000_175_c`     | `{color_name}`      | `Transparent Blue` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgtransparentblue_1000_175_c": 1.27,
-    "overture_petg_transparentblue_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgtransparentblue_1000_175_c": 173,
-    "overture_petg_transparentblue_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgtransparentblue_1000_175_c": "09048E",
-    "overture_petg_transparentblue_1000_175_c": "0933a5"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgtransparentblue_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_transparentblue_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgtransparentblue_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_transparentblue_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgtransparentblue_1000_175_c": 1.27,
+        "overture_petg_transparentblue_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgtransparentblue_1000_175_c": 173,
+        "overture_petg_transparentblue_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgtransparentblue_1000_175_c": "09048E",
+        "overture_petg_transparentblue_1000_175_c": "0933a5"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgtransparentblue_1000_175_c": [220, 250],
+        "overture_petg_transparentblue_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgtransparentblue_1000_175_c": [70, 90],
+        "overture_petg_transparentblue_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2431,48 +1901,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_transparentgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgtransparentgreen_1000_175_c`|`PETG {color_name}`|`Transparent Green`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_transparentgreen_1000_175_c`|`{color_name}`|`Transparent Green`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                              | Source template     | Source color        | Axes / upstream                                                                                                                      |
+| ----------------------------------------------- | ------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgtransparentgreen_1000_175_c` | `PETG {color_name}` | `Transparent Green` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_transparentgreen_1000_175_c`     | `{color_name}`      | `Transparent Green` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgtransparentgreen_1000_175_c": 1.27,
-    "overture_petg_transparentgreen_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgtransparentgreen_1000_175_c": 173,
-    "overture_petg_transparentgreen_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgtransparentgreen_1000_175_c": "089A45",
-    "overture_petg_transparentgreen_1000_175_c": "29b646"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgtransparentgreen_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_transparentgreen_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgtransparentgreen_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_transparentgreen_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgtransparentgreen_1000_175_c": 1.27,
+        "overture_petg_transparentgreen_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgtransparentgreen_1000_175_c": 173,
+        "overture_petg_transparentgreen_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgtransparentgreen_1000_175_c": "089A45",
+        "overture_petg_transparentgreen_1000_175_c": "29b646"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgtransparentgreen_1000_175_c": [220, 250],
+        "overture_petg_transparentgreen_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgtransparentgreen_1000_175_c": [70, 90],
+        "overture_petg_transparentgreen_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2480,48 +1939,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_transparentred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgtransparentred_1000_175_c`|`PETG {color_name}`|`Transparent Red`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_transparentred_1000_175_c`|`{color_name}`|`Transparent Red`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                            | Source template     | Source color      | Axes / upstream                                                                                                                      |
+| --------------------------------------------- | ------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgtransparentred_1000_175_c` | `PETG {color_name}` | `Transparent Red` | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_transparentred_1000_175_c`     | `{color_name}`      | `Transparent Red` | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgtransparentred_1000_175_c": 1.27,
-    "overture_petg_transparentred_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgtransparentred_1000_175_c": 173,
-    "overture_petg_transparentred_1000_175_c": 132
-  },
-  "color_hex": {
-    "overture_petg_petgtransparentred_1000_175_c": "B7293E",
-    "overture_petg_transparentred_1000_175_c": "FF0000"
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgtransparentred_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_transparentred_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgtransparentred_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_transparentred_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgtransparentred_1000_175_c": 1.27,
+        "overture_petg_transparentred_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgtransparentred_1000_175_c": 173,
+        "overture_petg_transparentred_1000_175_c": 132
+    },
+    "color_hex": {
+        "overture_petg_petgtransparentred_1000_175_c": "B7293E",
+        "overture_petg_transparentred_1000_175_c": "FF0000"
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgtransparentred_1000_175_c": [220, 250],
+        "overture_petg_transparentred_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgtransparentred_1000_175_c": [70, 90],
+        "overture_petg_transparentred_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2529,44 +1977,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgwhite_1000_175_c`|`PETG {color_name}`|`White`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgwhite_1000_175_c` | `PETG {color_name}` | `White`      | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_white_1000_175_c`     | `{color_name}`      | `White`      | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgwhite_1000_175_c": 1.27,
-    "overture_petg_white_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgwhite_1000_175_c": 173,
-    "overture_petg_white_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgwhite_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_white_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_white_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgwhite_1000_175_c": 1.27,
+        "overture_petg_white_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgwhite_1000_175_c": 173,
+        "overture_petg_white_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgwhite_1000_175_c": [220, 250],
+        "overture_petg_white_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgwhite_1000_175_c": [70, 90],
+        "overture_petg_white_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2574,44 +2011,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_petg_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_petg_petgyellow_1000_175_c`|`PETG {color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`overture_petg_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_petg_petgyellow_1000_175_c` | `PETG {color_name}` | `Yellow`     | {"source_file": "overture.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `overture_petg_yellow_1000_175_c`     | `{color_name}`      | `Yellow`     | {"source_file": "overture.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_petg_petgyellow_1000_175_c": 1.27,
-    "overture_petg_yellow_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "overture_petg_petgyellow_1000_175_c": 173,
-    "overture_petg_yellow_1000_175_c": 132
-  },
-  "extruder_temp_range": {
-    "overture_petg_petgyellow_1000_175_c": [
-      220,
-      250
-    ],
-    "overture_petg_yellow_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "overture_petg_petgyellow_1000_175_c": [
-      70,
-      90
-    ],
-    "overture_petg_yellow_1000_175_c": [
-      80,
-      90
-    ]
-  }
+    "density": {
+        "overture_petg_petgyellow_1000_175_c": 1.27,
+        "overture_petg_yellow_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "overture_petg_petgyellow_1000_175_c": 173,
+        "overture_petg_yellow_1000_175_c": 132
+    },
+    "extruder_temp_range": {
+        "overture_petg_petgyellow_1000_175_c": [220, 250],
+        "overture_petg_yellow_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "overture_petg_petgyellow_1000_175_c": [70, 90],
+        "overture_petg_yellow_1000_175_c": [80, 90]
+    }
 }
 ```
 
@@ -2619,46 +2045,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plablack_1000_175_c`|`PLA {color_name}`|`Black`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plablack_1000_175_c` | `PLA {color_name}` | `Black`      | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_black_1000_175_c": 1.24,
-    "overture_pla_plablack_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_black_1000_175_c": 155,
-    "overture_pla_plablack_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_black_1000_175_c": 210,
-    "overture_pla_plablack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_black_1000_175_c": null,
-    "overture_pla_plablack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_black_1000_175_c": 60,
-    "overture_pla_plablack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_black_1000_175_c": null,
-    "overture_pla_plablack_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_black_1000_175_c": 1.24,
+        "overture_pla_plablack_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_black_1000_175_c": 155,
+        "overture_pla_plablack_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_black_1000_175_c": 210,
+        "overture_pla_plablack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_black_1000_175_c": null,
+        "overture_pla_plablack_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_black_1000_175_c": 60,
+        "overture_pla_plablack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_black_1000_175_c": null,
+        "overture_pla_plablack_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2666,46 +2087,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_blue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_blue_1000_175_c`|`{color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plablue_1000_175_c`|`PLA {color_name}`|`Blue`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_blue_1000_175_c`    | `{color_name}`     | `Blue`       | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plablue_1000_175_c` | `PLA {color_name}` | `Blue`       | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_blue_1000_175_c": 1.24,
-    "overture_pla_plablue_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_blue_1000_175_c": 155,
-    "overture_pla_plablue_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_blue_1000_175_c": 210,
-    "overture_pla_plablue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_blue_1000_175_c": null,
-    "overture_pla_plablue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_blue_1000_175_c": 60,
-    "overture_pla_plablue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_blue_1000_175_c": null,
-    "overture_pla_plablue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_blue_1000_175_c": 1.24,
+        "overture_pla_plablue_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_blue_1000_175_c": 155,
+        "overture_pla_plablue_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_blue_1000_175_c": 210,
+        "overture_pla_plablue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_blue_1000_175_c": null,
+        "overture_pla_plablue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_blue_1000_175_c": 60,
+        "overture_pla_plablue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_blue_1000_175_c": null,
+        "overture_pla_plablue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2713,46 +2129,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_brown_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_brown_1000_175_c`|`{color_name}`|`Brown`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plabrown_1000_175_c`|`PLA {color_name}`|`Brown`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_brown_1000_175_c`    | `{color_name}`     | `Brown`      | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plabrown_1000_175_c` | `PLA {color_name}` | `Brown`      | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_brown_1000_175_c": 1.24,
-    "overture_pla_plabrown_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_brown_1000_175_c": 155,
-    "overture_pla_plabrown_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_brown_1000_175_c": 210,
-    "overture_pla_plabrown_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_brown_1000_175_c": null,
-    "overture_pla_plabrown_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_brown_1000_175_c": 60,
-    "overture_pla_plabrown_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_brown_1000_175_c": null,
-    "overture_pla_plabrown_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_brown_1000_175_c": 1.24,
+        "overture_pla_plabrown_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_brown_1000_175_c": 155,
+        "overture_pla_plabrown_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_brown_1000_175_c": 210,
+        "overture_pla_plabrown_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_brown_1000_175_c": null,
+        "overture_pla_plabrown_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_brown_1000_175_c": 60,
+        "overture_pla_plabrown_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_brown_1000_175_c": null,
+        "overture_pla_plabrown_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2760,46 +2171,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_cementgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_cementgray_1000_175_c`|`{color_name}`|`Cement Gray`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_placementgray_1000_175_c`|`PLA {color_name}`|`Cement Gray`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_cementgray_1000_175_c`    | `{color_name}`     | `Cement Gray` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_placementgray_1000_175_c` | `PLA {color_name}` | `Cement Gray` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_cementgray_1000_175_c": 1.24,
-    "overture_pla_placementgray_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_cementgray_1000_175_c": 155,
-    "overture_pla_placementgray_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_cementgray_1000_175_c": 210,
-    "overture_pla_placementgray_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_cementgray_1000_175_c": null,
-    "overture_pla_placementgray_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_cementgray_1000_175_c": 60,
-    "overture_pla_placementgray_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_cementgray_1000_175_c": null,
-    "overture_pla_placementgray_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_cementgray_1000_175_c": 1.24,
+        "overture_pla_placementgray_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_cementgray_1000_175_c": 155,
+        "overture_pla_placementgray_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_cementgray_1000_175_c": 210,
+        "overture_pla_placementgray_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_cementgray_1000_175_c": null,
+        "overture_pla_placementgray_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_cementgray_1000_175_c": 60,
+        "overture_pla_placementgray_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_cementgray_1000_175_c": null,
+        "overture_pla_placementgray_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2807,46 +2213,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_chocolate_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_chocolate_1000_175_c`|`{color_name}`|`Chocolate`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plachocolate_1000_175_c`|`PLA {color_name}`|`Chocolate`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_chocolate_1000_175_c`    | `{color_name}`     | `Chocolate`  | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plachocolate_1000_175_c` | `PLA {color_name}` | `Chocolate`  | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_chocolate_1000_175_c": 1.24,
-    "overture_pla_plachocolate_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_chocolate_1000_175_c": 155,
-    "overture_pla_plachocolate_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_chocolate_1000_175_c": 210,
-    "overture_pla_plachocolate_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_chocolate_1000_175_c": null,
-    "overture_pla_plachocolate_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_chocolate_1000_175_c": 60,
-    "overture_pla_plachocolate_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_chocolate_1000_175_c": null,
-    "overture_pla_plachocolate_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_chocolate_1000_175_c": 1.24,
+        "overture_pla_plachocolate_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_chocolate_1000_175_c": 155,
+        "overture_pla_plachocolate_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_chocolate_1000_175_c": 210,
+        "overture_pla_plachocolate_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_chocolate_1000_175_c": null,
+        "overture_pla_plachocolate_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_chocolate_1000_175_c": 60,
+        "overture_pla_plachocolate_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_chocolate_1000_175_c": null,
+        "overture_pla_plachocolate_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2854,46 +2255,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_coldwhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_coldwhite_1000_175_c`|`{color_name}`|`Cold White`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_placoldwhite_1000_175_c`|`PLA {color_name}`|`Cold White`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_coldwhite_1000_175_c`    | `{color_name}`     | `Cold White` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_placoldwhite_1000_175_c` | `PLA {color_name}` | `Cold White` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_coldwhite_1000_175_c": 1.24,
-    "overture_pla_placoldwhite_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_coldwhite_1000_175_c": 155,
-    "overture_pla_placoldwhite_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_coldwhite_1000_175_c": 210,
-    "overture_pla_placoldwhite_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_coldwhite_1000_175_c": null,
-    "overture_pla_placoldwhite_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_coldwhite_1000_175_c": 60,
-    "overture_pla_placoldwhite_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_coldwhite_1000_175_c": null,
-    "overture_pla_placoldwhite_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_coldwhite_1000_175_c": 1.24,
+        "overture_pla_placoldwhite_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_coldwhite_1000_175_c": 155,
+        "overture_pla_placoldwhite_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_coldwhite_1000_175_c": 210,
+        "overture_pla_placoldwhite_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_coldwhite_1000_175_c": null,
+        "overture_pla_placoldwhite_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_coldwhite_1000_175_c": 60,
+        "overture_pla_placoldwhite_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_coldwhite_1000_175_c": null,
+        "overture_pla_placoldwhite_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2901,46 +2297,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_freshred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_freshred_1000_175_c`|`{color_name}`|`Fresh Red`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plafreshred_1000_175_c`|`PLA {color_name}`|`Fresh Red`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_freshred_1000_175_c`    | `{color_name}`     | `Fresh Red`  | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plafreshred_1000_175_c` | `PLA {color_name}` | `Fresh Red`  | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_freshred_1000_175_c": 1.24,
-    "overture_pla_plafreshred_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_freshred_1000_175_c": 155,
-    "overture_pla_plafreshred_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_freshred_1000_175_c": 210,
-    "overture_pla_plafreshred_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_freshred_1000_175_c": null,
-    "overture_pla_plafreshred_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_freshred_1000_175_c": 60,
-    "overture_pla_plafreshred_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_freshred_1000_175_c": null,
-    "overture_pla_plafreshred_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_freshred_1000_175_c": 1.24,
+        "overture_pla_plafreshred_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_freshred_1000_175_c": 155,
+        "overture_pla_plafreshred_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_freshred_1000_175_c": 210,
+        "overture_pla_plafreshred_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_freshred_1000_175_c": null,
+        "overture_pla_plafreshred_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_freshred_1000_175_c": 60,
+        "overture_pla_plafreshred_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_freshred_1000_175_c": null,
+        "overture_pla_plafreshred_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2948,46 +2339,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_glowindark_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_glowindark_1000_175_c`|`{color_name}`|`Glow in Dark`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plaglowindark_1000_175_c`|`PLA {color_name}`|`Glow in Dark`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                      | Source template    | Source color   | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_glowindark_1000_175_c`    | `{color_name}`     | `Glow in Dark` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plaglowindark_1000_175_c` | `PLA {color_name}` | `Glow in Dark` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_glowindark_1000_175_c": 1.24,
-    "overture_pla_plaglowindark_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_glowindark_1000_175_c": 155,
-    "overture_pla_plaglowindark_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_glowindark_1000_175_c": 210,
-    "overture_pla_plaglowindark_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_glowindark_1000_175_c": null,
-    "overture_pla_plaglowindark_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_glowindark_1000_175_c": 60,
-    "overture_pla_plaglowindark_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_glowindark_1000_175_c": null,
-    "overture_pla_plaglowindark_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_glowindark_1000_175_c": 1.24,
+        "overture_pla_plaglowindark_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_glowindark_1000_175_c": 155,
+        "overture_pla_plaglowindark_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_glowindark_1000_175_c": 210,
+        "overture_pla_plaglowindark_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_glowindark_1000_175_c": null,
+        "overture_pla_plaglowindark_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_glowindark_1000_175_c": 60,
+        "overture_pla_plaglowindark_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_glowindark_1000_175_c": null,
+        "overture_pla_plaglowindark_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2995,46 +2381,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_grayblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_grayblue_1000_175_c`|`{color_name}`|`Gray Blue`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plagrayblue_1000_175_c`|`PLA {color_name}`|`Gray Blue`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_grayblue_1000_175_c`    | `{color_name}`     | `Gray Blue`  | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plagrayblue_1000_175_c` | `PLA {color_name}` | `Gray Blue`  | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_grayblue_1000_175_c": 1.24,
-    "overture_pla_plagrayblue_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_grayblue_1000_175_c": 155,
-    "overture_pla_plagrayblue_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_grayblue_1000_175_c": 210,
-    "overture_pla_plagrayblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_grayblue_1000_175_c": null,
-    "overture_pla_plagrayblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_grayblue_1000_175_c": 60,
-    "overture_pla_plagrayblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_grayblue_1000_175_c": null,
-    "overture_pla_plagrayblue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_grayblue_1000_175_c": 1.24,
+        "overture_pla_plagrayblue_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_grayblue_1000_175_c": 155,
+        "overture_pla_plagrayblue_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_grayblue_1000_175_c": 210,
+        "overture_pla_plagrayblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_grayblue_1000_175_c": null,
+        "overture_pla_plagrayblue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_grayblue_1000_175_c": 60,
+        "overture_pla_plagrayblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_grayblue_1000_175_c": null,
+        "overture_pla_plagrayblue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3042,46 +2423,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_green_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_green_1000_175_c`|`{color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plagreen_1000_175_c`|`PLA {color_name}`|`Green`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_green_1000_175_c`    | `{color_name}`     | `Green`      | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plagreen_1000_175_c` | `PLA {color_name}` | `Green`      | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_green_1000_175_c": 1.24,
-    "overture_pla_plagreen_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_green_1000_175_c": 155,
-    "overture_pla_plagreen_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_green_1000_175_c": 210,
-    "overture_pla_plagreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_green_1000_175_c": null,
-    "overture_pla_plagreen_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_green_1000_175_c": 60,
-    "overture_pla_plagreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_green_1000_175_c": null,
-    "overture_pla_plagreen_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_green_1000_175_c": 1.24,
+        "overture_pla_plagreen_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_green_1000_175_c": 155,
+        "overture_pla_plagreen_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_green_1000_175_c": 210,
+        "overture_pla_plagreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_green_1000_175_c": null,
+        "overture_pla_plagreen_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_green_1000_175_c": 60,
+        "overture_pla_plagreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_green_1000_175_c": null,
+        "overture_pla_plagreen_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3089,46 +2465,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_highlightyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_highlightyellow_1000_175_c`|`{color_name}`|`Highlight Yellow`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plahighlightyellow_1000_175_c`|`PLA {color_name}`|`Highlight Yellow`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                           | Source template    | Source color       | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_highlightyellow_1000_175_c`    | `{color_name}`     | `Highlight Yellow` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plahighlightyellow_1000_175_c` | `PLA {color_name}` | `Highlight Yellow` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_highlightyellow_1000_175_c": 1.24,
-    "overture_pla_plahighlightyellow_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_highlightyellow_1000_175_c": 155,
-    "overture_pla_plahighlightyellow_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_highlightyellow_1000_175_c": 210,
-    "overture_pla_plahighlightyellow_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_highlightyellow_1000_175_c": null,
-    "overture_pla_plahighlightyellow_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_highlightyellow_1000_175_c": 60,
-    "overture_pla_plahighlightyellow_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_highlightyellow_1000_175_c": null,
-    "overture_pla_plahighlightyellow_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_highlightyellow_1000_175_c": 1.24,
+        "overture_pla_plahighlightyellow_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_highlightyellow_1000_175_c": 155,
+        "overture_pla_plahighlightyellow_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_highlightyellow_1000_175_c": 210,
+        "overture_pla_plahighlightyellow_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_highlightyellow_1000_175_c": null,
+        "overture_pla_plahighlightyellow_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_highlightyellow_1000_175_c": 60,
+        "overture_pla_plahighlightyellow_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_highlightyellow_1000_175_c": null,
+        "overture_pla_plahighlightyellow_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3136,46 +2507,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_lightblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_lightblue_1000_175_c`|`{color_name}`|`Light Blue`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plalightblue_1000_175_c`|`PLA {color_name}`|`Light Blue`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_lightblue_1000_175_c`    | `{color_name}`     | `Light Blue` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plalightblue_1000_175_c` | `PLA {color_name}` | `Light Blue` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_lightblue_1000_175_c": 1.24,
-    "overture_pla_plalightblue_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_lightblue_1000_175_c": 155,
-    "overture_pla_plalightblue_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_lightblue_1000_175_c": 210,
-    "overture_pla_plalightblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_lightblue_1000_175_c": null,
-    "overture_pla_plalightblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_lightblue_1000_175_c": 60,
-    "overture_pla_plalightblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_lightblue_1000_175_c": null,
-    "overture_pla_plalightblue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_lightblue_1000_175_c": 1.24,
+        "overture_pla_plalightblue_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_lightblue_1000_175_c": 155,
+        "overture_pla_plalightblue_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_lightblue_1000_175_c": 210,
+        "overture_pla_plalightblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_lightblue_1000_175_c": null,
+        "overture_pla_plalightblue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_lightblue_1000_175_c": 60,
+        "overture_pla_plalightblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_lightblue_1000_175_c": null,
+        "overture_pla_plalightblue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3183,46 +2549,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_lightgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_lightgray_1000_175_c`|`{color_name}`|`Light Gray`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plalightgray_1000_175_c`|`PLA {color_name}`|`Light Gray`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_lightgray_1000_175_c`    | `{color_name}`     | `Light Gray` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plalightgray_1000_175_c` | `PLA {color_name}` | `Light Gray` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_lightgray_1000_175_c": 1.24,
-    "overture_pla_plalightgray_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_lightgray_1000_175_c": 155,
-    "overture_pla_plalightgray_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_lightgray_1000_175_c": 210,
-    "overture_pla_plalightgray_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_lightgray_1000_175_c": null,
-    "overture_pla_plalightgray_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_lightgray_1000_175_c": 60,
-    "overture_pla_plalightgray_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_lightgray_1000_175_c": null,
-    "overture_pla_plalightgray_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_lightgray_1000_175_c": 1.24,
+        "overture_pla_plalightgray_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_lightgray_1000_175_c": 155,
+        "overture_pla_plalightgray_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_lightgray_1000_175_c": 210,
+        "overture_pla_plalightgray_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_lightgray_1000_175_c": null,
+        "overture_pla_plalightgray_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_lightgray_1000_175_c": 60,
+        "overture_pla_plalightgray_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_lightgray_1000_175_c": null,
+        "overture_pla_plalightgray_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3230,14 +2591,15 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_matteplalightgray_1000_175_c`; Owner-approved official spelling (rule5 amendment).
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_matteplalightgray_1000_175_c`|`Matte PLA {color_name}`|`Light gray`|{"source_file": "overture.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 51, "compiled_records": 51} / True|
-|`overture_pla_matteplalightgrey_1000_175_c`|`Matte PLA {color_name}`|`Light Grey`|{"source_file": "overture.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 51, "compiled_records": 51} / True|
+| ID                                          | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `overture_pla_matteplalightgray_1000_175_c` | `Matte PLA {color_name}` | `Light gray` | {"source_file": "overture.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 51, "compiled_records": 51} / True |
+| `overture_pla_matteplalightgrey_1000_175_c` | `Matte PLA {color_name}` | `Light Grey` | {"source_file": "overture.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 51, "compiled_records": 51} / True |
 
 Explicit owner approval OV066: current official Matte PLA color Light gray, https://overture3d.com/products/overture-matte-pla ; product variant SKU VFFMLGR17511. Identical HEX BAC4C4; owner approved historical binding.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {}
 ```
@@ -3246,46 +2608,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_midnightblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_midnightblack_1000_175_c`|`{color_name}`|`Midnight Black`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plamidnightblack_1000_175_c`|`PLA {color_name}`|`Midnight Black`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                         | Source template    | Source color     | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_midnightblack_1000_175_c`    | `{color_name}`     | `Midnight Black` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plamidnightblack_1000_175_c` | `PLA {color_name}` | `Midnight Black` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_midnightblack_1000_175_c": 1.24,
-    "overture_pla_plamidnightblack_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_midnightblack_1000_175_c": 155,
-    "overture_pla_plamidnightblack_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_midnightblack_1000_175_c": 210,
-    "overture_pla_plamidnightblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_midnightblack_1000_175_c": null,
-    "overture_pla_plamidnightblack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_midnightblack_1000_175_c": 60,
-    "overture_pla_plamidnightblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_midnightblack_1000_175_c": null,
-    "overture_pla_plamidnightblack_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_midnightblack_1000_175_c": 1.24,
+        "overture_pla_plamidnightblack_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_midnightblack_1000_175_c": 155,
+        "overture_pla_plamidnightblack_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_midnightblack_1000_175_c": 210,
+        "overture_pla_plamidnightblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_midnightblack_1000_175_c": null,
+        "overture_pla_plamidnightblack_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_midnightblack_1000_175_c": 60,
+        "overture_pla_plamidnightblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_midnightblack_1000_175_c": null,
+        "overture_pla_plamidnightblack_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3293,46 +2650,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_olivegreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_olivegreen_1000_175_c`|`{color_name}`|`Olive Green`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plaolivegreen_1000_175_c`|`PLA {color_name}`|`Olive Green`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_olivegreen_1000_175_c`    | `{color_name}`     | `Olive Green` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plaolivegreen_1000_175_c` | `PLA {color_name}` | `Olive Green` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_olivegreen_1000_175_c": 1.24,
-    "overture_pla_plaolivegreen_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_olivegreen_1000_175_c": 155,
-    "overture_pla_plaolivegreen_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_olivegreen_1000_175_c": 210,
-    "overture_pla_plaolivegreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_olivegreen_1000_175_c": null,
-    "overture_pla_plaolivegreen_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_olivegreen_1000_175_c": 60,
-    "overture_pla_plaolivegreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_olivegreen_1000_175_c": null,
-    "overture_pla_plaolivegreen_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_olivegreen_1000_175_c": 1.24,
+        "overture_pla_plaolivegreen_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_olivegreen_1000_175_c": 155,
+        "overture_pla_plaolivegreen_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_olivegreen_1000_175_c": 210,
+        "overture_pla_plaolivegreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_olivegreen_1000_175_c": null,
+        "overture_pla_plaolivegreen_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_olivegreen_1000_175_c": 60,
+        "overture_pla_plaolivegreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_olivegreen_1000_175_c": null,
+        "overture_pla_plaolivegreen_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3340,46 +2692,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_orange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_orange_1000_175_c`|`{color_name}`|`Orange`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plaorange_1000_175_c`|`PLA {color_name}`|`Orange`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_orange_1000_175_c`    | `{color_name}`     | `Orange`     | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plaorange_1000_175_c` | `PLA {color_name}` | `Orange`     | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_orange_1000_175_c": 1.24,
-    "overture_pla_plaorange_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_orange_1000_175_c": 155,
-    "overture_pla_plaorange_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_orange_1000_175_c": 210,
-    "overture_pla_plaorange_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_orange_1000_175_c": null,
-    "overture_pla_plaorange_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_orange_1000_175_c": 60,
-    "overture_pla_plaorange_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_orange_1000_175_c": null,
-    "overture_pla_plaorange_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_orange_1000_175_c": 1.24,
+        "overture_pla_plaorange_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_orange_1000_175_c": 155,
+        "overture_pla_plaorange_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_orange_1000_175_c": 210,
+        "overture_pla_plaorange_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_orange_1000_175_c": null,
+        "overture_pla_plaorange_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_orange_1000_175_c": 60,
+        "overture_pla_plaorange_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_orange_1000_175_c": null,
+        "overture_pla_plaorange_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3387,46 +2734,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_pink_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_pink_1000_175_c`|`{color_name}`|`Pink`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
-|`overture_pla_plapink_1000_175_c`|`PLA {color_name}`|`Pink`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_pink_1000_175_c`    | `{color_name}`     | `Pink`       | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
+| `overture_pla_plapink_1000_175_c` | `PLA {color_name}` | `Pink`       | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_pink_1000_175_c": 1.24,
-    "overture_pla_plapink_1000_175_c": 1.16
-  },
-  "spool_weight": {
-    "overture_pla_pink_1000_175_c": 155,
-    "overture_pla_plapink_1000_175_c": 173
-  },
-  "extruder_temp": {
-    "overture_pla_pink_1000_175_c": 210,
-    "overture_pla_plapink_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "overture_pla_pink_1000_175_c": null,
-    "overture_pla_plapink_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "overture_pla_pink_1000_175_c": 60,
-    "overture_pla_plapink_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "overture_pla_pink_1000_175_c": null,
-    "overture_pla_plapink_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "overture_pla_pink_1000_175_c": 1.24,
+        "overture_pla_plapink_1000_175_c": 1.16
+    },
+    "spool_weight": {
+        "overture_pla_pink_1000_175_c": 155,
+        "overture_pla_plapink_1000_175_c": 173
+    },
+    "extruder_temp": {
+        "overture_pla_pink_1000_175_c": 210,
+        "overture_pla_plapink_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "overture_pla_pink_1000_175_c": null,
+        "overture_pla_plapink_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "overture_pla_pink_1000_175_c": 60,
+        "overture_pla_plapink_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "overture_pla_pink_1000_175_c": null,
+        "overture_pla_plapink_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -3434,46 +2776,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_purple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plapurple_1000_175_c`|`PLA {color_name}`|`Purple`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
-|`overture_pla_purple_1000_175_c`|`{color_name}`|`Purple`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plapurple_1000_175_c` | `PLA {color_name}` | `Purple`     | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
+| `overture_pla_purple_1000_175_c`    | `{color_name}`     | `Purple`     | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plapurple_1000_175_c": 1.16,
-    "overture_pla_purple_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "overture_pla_plapurple_1000_175_c": 173,
-    "overture_pla_purple_1000_175_c": 155
-  },
-  "extruder_temp": {
-    "overture_pla_plapurple_1000_175_c": null,
-    "overture_pla_purple_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "overture_pla_plapurple_1000_175_c": [
-      190,
-      230
-    ],
-    "overture_pla_purple_1000_175_c": null
-  },
-  "bed_temp": {
-    "overture_pla_plapurple_1000_175_c": null,
-    "overture_pla_purple_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "overture_pla_plapurple_1000_175_c": [
-      50,
-      70
-    ],
-    "overture_pla_purple_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plapurple_1000_175_c": 1.16,
+        "overture_pla_purple_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "overture_pla_plapurple_1000_175_c": 173,
+        "overture_pla_purple_1000_175_c": 155
+    },
+    "extruder_temp": {
+        "overture_pla_plapurple_1000_175_c": null,
+        "overture_pla_purple_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "overture_pla_plapurple_1000_175_c": [190, 230],
+        "overture_pla_purple_1000_175_c": null
+    },
+    "bed_temp": {
+        "overture_pla_plapurple_1000_175_c": null,
+        "overture_pla_purple_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "overture_pla_plapurple_1000_175_c": [50, 70],
+        "overture_pla_purple_1000_175_c": null
+    }
 }
 ```
 
@@ -3481,46 +2818,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_red_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plared_1000_175_c`|`PLA {color_name}`|`Red`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
-|`overture_pla_red_1000_175_c`|`{color_name}`|`Red`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plared_1000_175_c` | `PLA {color_name}` | `Red`        | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
+| `overture_pla_red_1000_175_c`    | `{color_name}`     | `Red`        | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plared_1000_175_c": 1.16,
-    "overture_pla_red_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "overture_pla_plared_1000_175_c": 173,
-    "overture_pla_red_1000_175_c": 155
-  },
-  "extruder_temp": {
-    "overture_pla_plared_1000_175_c": null,
-    "overture_pla_red_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "overture_pla_plared_1000_175_c": [
-      190,
-      230
-    ],
-    "overture_pla_red_1000_175_c": null
-  },
-  "bed_temp": {
-    "overture_pla_plared_1000_175_c": null,
-    "overture_pla_red_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "overture_pla_plared_1000_175_c": [
-      50,
-      70
-    ],
-    "overture_pla_red_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plared_1000_175_c": 1.16,
+        "overture_pla_red_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "overture_pla_plared_1000_175_c": 173,
+        "overture_pla_red_1000_175_c": 155
+    },
+    "extruder_temp": {
+        "overture_pla_plared_1000_175_c": null,
+        "overture_pla_red_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "overture_pla_plared_1000_175_c": [190, 230],
+        "overture_pla_red_1000_175_c": null
+    },
+    "bed_temp": {
+        "overture_pla_plared_1000_175_c": null,
+        "overture_pla_red_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "overture_pla_plared_1000_175_c": [50, 70],
+        "overture_pla_red_1000_175_c": null
+    }
 }
 ```
 
@@ -3528,38 +2860,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_rockplafossilrock_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plarockfossilrock_1000_175_c`|`PLA Rock {color_name}`|`Fossil Rock`|{"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`overture_pla_rockplafossilrock_1000_175_c`|`Rock PLA {color_name}`|`Fossil Rock`|{"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                          | Source template         | Source color  | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | ----------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plarockfossilrock_1000_175_c` | `PLA Rock {color_name}` | `Fossil Rock` | {"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `overture_pla_rockplafossilrock_1000_175_c` | `Rock PLA {color_name}` | `Fossil Rock` | {"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plarockfossilrock_1000_175_c": 1.24,
-    "overture_pla_rockplafossilrock_1000_175_c": 1.3
-  },
-  "spool_weight": {
-    "overture_pla_plarockfossilrock_1000_175_c": 173,
-    "overture_pla_rockplafossilrock_1000_175_c": 155
-  },
-  "finish": {
-    "overture_pla_plarockfossilrock_1000_175_c": null,
-    "overture_pla_rockplafossilrock_1000_175_c": "matte"
-  },
-  "pattern": {
-    "overture_pla_plarockfossilrock_1000_175_c": null,
-    "overture_pla_rockplafossilrock_1000_175_c": "marble"
-  },
-  "codes": {
-    "overture_pla_plarockfossilrock_1000_175_c": [
-      "VSA110001"
-    ],
-    "overture_pla_rockplafossilrock_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plarockfossilrock_1000_175_c": 1.24,
+        "overture_pla_rockplafossilrock_1000_175_c": 1.3
+    },
+    "spool_weight": {
+        "overture_pla_plarockfossilrock_1000_175_c": 173,
+        "overture_pla_rockplafossilrock_1000_175_c": 155
+    },
+    "finish": {
+        "overture_pla_plarockfossilrock_1000_175_c": null,
+        "overture_pla_rockplafossilrock_1000_175_c": "matte"
+    },
+    "pattern": {
+        "overture_pla_plarockfossilrock_1000_175_c": null,
+        "overture_pla_rockplafossilrock_1000_175_c": "marble"
+    },
+    "codes": {
+        "overture_pla_plarockfossilrock_1000_175_c": ["VSA110001"],
+        "overture_pla_rockplafossilrock_1000_175_c": null
+    }
 }
 ```
 
@@ -3567,43 +2898,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_rockplaglacierblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plarockglacierblue_1000_175_c`|`PLA Rock {color_name}`|`Glacier Blue`|{"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`overture_pla_rockplaglacierblue_1000_175_c`|`Rock PLA {color_name}`|`Glacier Blue`|{"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                           | Source template         | Source color   | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | ----------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plarockglacierblue_1000_175_c` | `PLA Rock {color_name}` | `Glacier Blue` | {"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `overture_pla_rockplaglacierblue_1000_175_c` | `Rock PLA {color_name}` | `Glacier Blue` | {"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plarockglacierblue_1000_175_c": 1.24,
-    "overture_pla_rockplaglacierblue_1000_175_c": 1.3
-  },
-  "spool_weight": {
-    "overture_pla_plarockglacierblue_1000_175_c": 173,
-    "overture_pla_rockplaglacierblue_1000_175_c": 155
-  },
-  "color_hex": {
-    "overture_pla_plarockglacierblue_1000_175_c": "FFFFFF",
-    "overture_pla_rockplaglacierblue_1000_175_c": null
-  },
-  "color_hexes": {
-    "overture_pla_plarockglacierblue_1000_175_c": null,
-    "overture_pla_rockplaglacierblue_1000_175_c": [
-      "A3EAFF",
-      "FFFFFF"
-    ]
-  },
-  "finish": {
-    "overture_pla_plarockglacierblue_1000_175_c": null,
-    "overture_pla_rockplaglacierblue_1000_175_c": "matte"
-  },
-  "multi_color_direction": {
-    "overture_pla_plarockglacierblue_1000_175_c": null,
-    "overture_pla_rockplaglacierblue_1000_175_c": "longitudinal"
-  }
+    "density": {
+        "overture_pla_plarockglacierblue_1000_175_c": 1.24,
+        "overture_pla_rockplaglacierblue_1000_175_c": 1.3
+    },
+    "spool_weight": {
+        "overture_pla_plarockglacierblue_1000_175_c": 173,
+        "overture_pla_rockplaglacierblue_1000_175_c": 155
+    },
+    "color_hex": {
+        "overture_pla_plarockglacierblue_1000_175_c": "FFFFFF",
+        "overture_pla_rockplaglacierblue_1000_175_c": null
+    },
+    "color_hexes": {
+        "overture_pla_plarockglacierblue_1000_175_c": null,
+        "overture_pla_rockplaglacierblue_1000_175_c": ["A3EAFF", "FFFFFF"]
+    },
+    "finish": {
+        "overture_pla_plarockglacierblue_1000_175_c": null,
+        "overture_pla_rockplaglacierblue_1000_175_c": "matte"
+    },
+    "multi_color_direction": {
+        "overture_pla_plarockglacierblue_1000_175_c": null,
+        "overture_pla_rockplaglacierblue_1000_175_c": "longitudinal"
+    }
 }
 ```
 
@@ -3611,28 +2940,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_rockplamarsred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plarockmarsred_1000_175_c`|`PLA Rock {color_name}`|`Mars Red`|{"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`overture_pla_rockplamarsred_1000_175_c`|`Rock PLA {color_name}`|`Mars Red`|{"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plarockmarsred_1000_175_c` | `PLA Rock {color_name}` | `Mars Red`   | {"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `overture_pla_rockplamarsred_1000_175_c` | `Rock PLA {color_name}` | `Mars Red`   | {"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plarockmarsred_1000_175_c": 1.24,
-    "overture_pla_rockplamarsred_1000_175_c": 1.3
-  },
-  "spool_weight": {
-    "overture_pla_plarockmarsred_1000_175_c": 173,
-    "overture_pla_rockplamarsred_1000_175_c": 155
-  },
-  "finish": {
-    "overture_pla_plarockmarsred_1000_175_c": null,
-    "overture_pla_rockplamarsred_1000_175_c": "matte"
-  }
+    "density": {
+        "overture_pla_plarockmarsred_1000_175_c": 1.24,
+        "overture_pla_rockplamarsred_1000_175_c": 1.3
+    },
+    "spool_weight": {
+        "overture_pla_plarockmarsred_1000_175_c": 173,
+        "overture_pla_rockplamarsred_1000_175_c": 155
+    },
+    "finish": {
+        "overture_pla_plarockmarsred_1000_175_c": null,
+        "overture_pla_rockplamarsred_1000_175_c": "matte"
+    }
 }
 ```
 
@@ -3640,54 +2970,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_rockplarockrainbow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plarockrockrainbow_1000_175_c`|`PLA Rock {color_name}`|`Rock Rainbow`|{"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`overture_pla_rockplarockrainbow_1000_175_c`|`Rock PLA {color_name}`|`Rock Rainbow`|{"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                           | Source template         | Source color   | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | ----------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plarockrockrainbow_1000_175_c` | `PLA Rock {color_name}` | `Rock Rainbow` | {"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `overture_pla_rockplarockrainbow_1000_175_c` | `Rock PLA {color_name}` | `Rock Rainbow` | {"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plarockrockrainbow_1000_175_c": 1.24,
-    "overture_pla_rockplarockrainbow_1000_175_c": 1.3
-  },
-  "spool_weight": {
-    "overture_pla_plarockrockrainbow_1000_175_c": 173,
-    "overture_pla_rockplarockrainbow_1000_175_c": 155
-  },
-  "color_hex": {
-    "overture_pla_plarockrockrainbow_1000_175_c": "1AB790",
-    "overture_pla_rockplarockrainbow_1000_175_c": null
-  },
-  "color_hexes": {
-    "overture_pla_plarockrockrainbow_1000_175_c": null,
-    "overture_pla_rockplarockrainbow_1000_175_c": [
-      "FF0000",
-      "FF7F00",
-      "FFFF00",
-      "00FF00",
-      "0000FF",
-      "4B0082",
-      "8B00FF"
-    ]
-  },
-  "finish": {
-    "overture_pla_plarockrockrainbow_1000_175_c": null,
-    "overture_pla_rockplarockrainbow_1000_175_c": "matte"
-  },
-  "multi_color_direction": {
-    "overture_pla_plarockrockrainbow_1000_175_c": null,
-    "overture_pla_rockplarockrainbow_1000_175_c": "longitudinal"
-  },
-  "codes": {
-    "overture_pla_plarockrockrainbow_1000_175_c": [
-      "VSA110006"
-    ],
-    "overture_pla_rockplarockrainbow_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plarockrockrainbow_1000_175_c": 1.24,
+        "overture_pla_rockplarockrainbow_1000_175_c": 1.3
+    },
+    "spool_weight": {
+        "overture_pla_plarockrockrainbow_1000_175_c": 173,
+        "overture_pla_rockplarockrainbow_1000_175_c": 155
+    },
+    "color_hex": {
+        "overture_pla_plarockrockrainbow_1000_175_c": "1AB790",
+        "overture_pla_rockplarockrainbow_1000_175_c": null
+    },
+    "color_hexes": {
+        "overture_pla_plarockrockrainbow_1000_175_c": null,
+        "overture_pla_rockplarockrainbow_1000_175_c": [
+            "FF0000",
+            "FF7F00",
+            "FFFF00",
+            "00FF00",
+            "0000FF",
+            "4B0082",
+            "8B00FF"
+        ]
+    },
+    "finish": {
+        "overture_pla_plarockrockrainbow_1000_175_c": null,
+        "overture_pla_rockplarockrainbow_1000_175_c": "matte"
+    },
+    "multi_color_direction": {
+        "overture_pla_plarockrockrainbow_1000_175_c": null,
+        "overture_pla_rockplarockrainbow_1000_175_c": "longitudinal"
+    },
+    "codes": {
+        "overture_pla_plarockrockrainbow_1000_175_c": ["VSA110006"],
+        "overture_pla_rockplarockrainbow_1000_175_c": null
+    }
 }
 ```
 
@@ -3695,38 +3024,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_rockplarockwhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plarockrockwhite_1000_175_c`|`PLA Rock {color_name}`|`Rock White`|{"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`overture_pla_rockplarockwhite_1000_175_c`|`Rock PLA {color_name}`|`Rock White`|{"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                         | Source template         | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plarockrockwhite_1000_175_c` | `PLA Rock {color_name}` | `Rock White` | {"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `overture_pla_rockplarockwhite_1000_175_c` | `Rock PLA {color_name}` | `Rock White` | {"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plarockrockwhite_1000_175_c": 1.24,
-    "overture_pla_rockplarockwhite_1000_175_c": 1.3
-  },
-  "spool_weight": {
-    "overture_pla_plarockrockwhite_1000_175_c": 173,
-    "overture_pla_rockplarockwhite_1000_175_c": 155
-  },
-  "finish": {
-    "overture_pla_plarockrockwhite_1000_175_c": null,
-    "overture_pla_rockplarockwhite_1000_175_c": "matte"
-  },
-  "pattern": {
-    "overture_pla_plarockrockwhite_1000_175_c": null,
-    "overture_pla_rockplarockwhite_1000_175_c": "marble"
-  },
-  "codes": {
-    "overture_pla_plarockrockwhite_1000_175_c": [
-      "VFFRWT17511"
-    ],
-    "overture_pla_rockplarockwhite_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plarockrockwhite_1000_175_c": 1.24,
+        "overture_pla_rockplarockwhite_1000_175_c": 1.3
+    },
+    "spool_weight": {
+        "overture_pla_plarockrockwhite_1000_175_c": 173,
+        "overture_pla_rockplarockwhite_1000_175_c": 155
+    },
+    "finish": {
+        "overture_pla_plarockrockwhite_1000_175_c": null,
+        "overture_pla_rockplarockwhite_1000_175_c": "matte"
+    },
+    "pattern": {
+        "overture_pla_plarockrockwhite_1000_175_c": null,
+        "overture_pla_rockplarockwhite_1000_175_c": "marble"
+    },
+    "codes": {
+        "overture_pla_plarockrockwhite_1000_175_c": ["VFFRWT17511"],
+        "overture_pla_rockplarockwhite_1000_175_c": null
+    }
 }
 ```
 
@@ -3734,38 +3062,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_rockplasedimentaryrock_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plarocksedimentaryrock_1000_175_c`|`PLA Rock {color_name}`|`Sedimentary Rock`|{"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`overture_pla_rockplasedimentaryrock_1000_175_c`|`Rock PLA {color_name}`|`Sedimentary Rock`|{"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                               | Source template         | Source color       | Axes / upstream                                                                                                                      |
+| ------------------------------------------------ | ----------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plarocksedimentaryrock_1000_175_c` | `PLA Rock {color_name}` | `Sedimentary Rock` | {"source_file": "overture.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `overture_pla_rockplasedimentaryrock_1000_175_c` | `Rock PLA {color_name}` | `Sedimentary Rock` | {"source_file": "overture.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plarocksedimentaryrock_1000_175_c": 1.24,
-    "overture_pla_rockplasedimentaryrock_1000_175_c": 1.3
-  },
-  "spool_weight": {
-    "overture_pla_plarocksedimentaryrock_1000_175_c": 173,
-    "overture_pla_rockplasedimentaryrock_1000_175_c": 155
-  },
-  "color_hex": {
-    "overture_pla_plarocksedimentaryrock_1000_175_c": "765540",
-    "overture_pla_rockplasedimentaryrock_1000_175_c": "C4B199"
-  },
-  "finish": {
-    "overture_pla_plarocksedimentaryrock_1000_175_c": null,
-    "overture_pla_rockplasedimentaryrock_1000_175_c": "matte"
-  },
-  "codes": {
-    "overture_pla_plarocksedimentaryrock_1000_175_c": [
-      "VSA110002"
-    ],
-    "overture_pla_rockplasedimentaryrock_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plarocksedimentaryrock_1000_175_c": 1.24,
+        "overture_pla_rockplasedimentaryrock_1000_175_c": 1.3
+    },
+    "spool_weight": {
+        "overture_pla_plarocksedimentaryrock_1000_175_c": 173,
+        "overture_pla_rockplasedimentaryrock_1000_175_c": 155
+    },
+    "color_hex": {
+        "overture_pla_plarocksedimentaryrock_1000_175_c": "765540",
+        "overture_pla_rockplasedimentaryrock_1000_175_c": "C4B199"
+    },
+    "finish": {
+        "overture_pla_plarocksedimentaryrock_1000_175_c": null,
+        "overture_pla_rockplasedimentaryrock_1000_175_c": "matte"
+    },
+    "codes": {
+        "overture_pla_plarocksedimentaryrock_1000_175_c": ["VSA110002"],
+        "overture_pla_rockplasedimentaryrock_1000_175_c": null
+    }
 }
 ```
 
@@ -3773,46 +3100,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_royalgold_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plaroyalgold_1000_175_c`|`PLA {color_name}`|`Royal Gold`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
-|`overture_pla_royalgold_1000_175_c`|`{color_name}`|`Royal Gold`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plaroyalgold_1000_175_c` | `PLA {color_name}` | `Royal Gold` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
+| `overture_pla_royalgold_1000_175_c`    | `{color_name}`     | `Royal Gold` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plaroyalgold_1000_175_c": 1.16,
-    "overture_pla_royalgold_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "overture_pla_plaroyalgold_1000_175_c": 173,
-    "overture_pla_royalgold_1000_175_c": 155
-  },
-  "extruder_temp": {
-    "overture_pla_plaroyalgold_1000_175_c": null,
-    "overture_pla_royalgold_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "overture_pla_plaroyalgold_1000_175_c": [
-      190,
-      230
-    ],
-    "overture_pla_royalgold_1000_175_c": null
-  },
-  "bed_temp": {
-    "overture_pla_plaroyalgold_1000_175_c": null,
-    "overture_pla_royalgold_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "overture_pla_plaroyalgold_1000_175_c": [
-      50,
-      70
-    ],
-    "overture_pla_royalgold_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plaroyalgold_1000_175_c": 1.16,
+        "overture_pla_royalgold_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "overture_pla_plaroyalgold_1000_175_c": 173,
+        "overture_pla_royalgold_1000_175_c": 155
+    },
+    "extruder_temp": {
+        "overture_pla_plaroyalgold_1000_175_c": null,
+        "overture_pla_royalgold_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "overture_pla_plaroyalgold_1000_175_c": [190, 230],
+        "overture_pla_royalgold_1000_175_c": null
+    },
+    "bed_temp": {
+        "overture_pla_plaroyalgold_1000_175_c": null,
+        "overture_pla_royalgold_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "overture_pla_plaroyalgold_1000_175_c": [50, 70],
+        "overture_pla_royalgold_1000_175_c": null
+    }
 }
 ```
 
@@ -3820,46 +3142,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_spacegray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plaspacegray_1000_175_c`|`PLA {color_name}`|`Space Gray`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
-|`overture_pla_spacegray_1000_175_c`|`{color_name}`|`Space Gray`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plaspacegray_1000_175_c` | `PLA {color_name}` | `Space Gray` | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
+| `overture_pla_spacegray_1000_175_c`    | `{color_name}`     | `Space Gray` | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plaspacegray_1000_175_c": 1.16,
-    "overture_pla_spacegray_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "overture_pla_plaspacegray_1000_175_c": 173,
-    "overture_pla_spacegray_1000_175_c": 155
-  },
-  "extruder_temp": {
-    "overture_pla_plaspacegray_1000_175_c": null,
-    "overture_pla_spacegray_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "overture_pla_plaspacegray_1000_175_c": [
-      190,
-      230
-    ],
-    "overture_pla_spacegray_1000_175_c": null
-  },
-  "bed_temp": {
-    "overture_pla_plaspacegray_1000_175_c": null,
-    "overture_pla_spacegray_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "overture_pla_plaspacegray_1000_175_c": [
-      50,
-      70
-    ],
-    "overture_pla_spacegray_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plaspacegray_1000_175_c": 1.16,
+        "overture_pla_spacegray_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "overture_pla_plaspacegray_1000_175_c": 173,
+        "overture_pla_spacegray_1000_175_c": 155
+    },
+    "extruder_temp": {
+        "overture_pla_plaspacegray_1000_175_c": null,
+        "overture_pla_spacegray_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "overture_pla_plaspacegray_1000_175_c": [190, 230],
+        "overture_pla_spacegray_1000_175_c": null
+    },
+    "bed_temp": {
+        "overture_pla_plaspacegray_1000_175_c": null,
+        "overture_pla_spacegray_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "overture_pla_plaspacegray_1000_175_c": [50, 70],
+        "overture_pla_spacegray_1000_175_c": null
+    }
 }
 ```
 
@@ -3867,46 +3184,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_plawhite_1000_175_c`|`PLA {color_name}`|`White`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
-|`overture_pla_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_plawhite_1000_175_c` | `PLA {color_name}` | `White`      | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
+| `overture_pla_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_plawhite_1000_175_c": 1.16,
-    "overture_pla_white_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "overture_pla_plawhite_1000_175_c": 173,
-    "overture_pla_white_1000_175_c": 155
-  },
-  "extruder_temp": {
-    "overture_pla_plawhite_1000_175_c": null,
-    "overture_pla_white_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "overture_pla_plawhite_1000_175_c": [
-      190,
-      230
-    ],
-    "overture_pla_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "overture_pla_plawhite_1000_175_c": null,
-    "overture_pla_white_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "overture_pla_plawhite_1000_175_c": [
-      50,
-      70
-    ],
-    "overture_pla_white_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_plawhite_1000_175_c": 1.16,
+        "overture_pla_white_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "overture_pla_plawhite_1000_175_c": 173,
+        "overture_pla_white_1000_175_c": 155
+    },
+    "extruder_temp": {
+        "overture_pla_plawhite_1000_175_c": null,
+        "overture_pla_white_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "overture_pla_plawhite_1000_175_c": [190, 230],
+        "overture_pla_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "overture_pla_plawhite_1000_175_c": null,
+        "overture_pla_white_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "overture_pla_plawhite_1000_175_c": [50, 70],
+        "overture_pla_white_1000_175_c": null
+    }
 }
 ```
 
@@ -3914,46 +3226,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `overture_pla_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_pla_playellow_1000_175_c`|`PLA {color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False|
-|`overture_pla_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_pla_playellow_1000_175_c` | `PLA {color_name}` | `Yellow`     | {"source_file": "overture.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 37, "compiled_records": 74} / False |
+| `overture_pla_yellow_1000_175_c`    | `{color_name}`     | `Yellow`     | {"source_file": "overture.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "overture_pla_playellow_1000_175_c": 1.16,
-    "overture_pla_yellow_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "overture_pla_playellow_1000_175_c": 173,
-    "overture_pla_yellow_1000_175_c": 155
-  },
-  "extruder_temp": {
-    "overture_pla_playellow_1000_175_c": null,
-    "overture_pla_yellow_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "overture_pla_playellow_1000_175_c": [
-      190,
-      230
-    ],
-    "overture_pla_yellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "overture_pla_playellow_1000_175_c": null,
-    "overture_pla_yellow_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "overture_pla_playellow_1000_175_c": [
-      50,
-      70
-    ],
-    "overture_pla_yellow_1000_175_c": null
-  }
+    "density": {
+        "overture_pla_playellow_1000_175_c": 1.16,
+        "overture_pla_yellow_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "overture_pla_playellow_1000_175_c": 173,
+        "overture_pla_yellow_1000_175_c": 155
+    },
+    "extruder_temp": {
+        "overture_pla_playellow_1000_175_c": null,
+        "overture_pla_yellow_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "overture_pla_playellow_1000_175_c": [190, 230],
+        "overture_pla_yellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "overture_pla_playellow_1000_175_c": null,
+        "overture_pla_yellow_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "overture_pla_playellow_1000_175_c": [50, 70],
+        "overture_pla_yellow_1000_175_c": null
+    }
 }
 ```
 
@@ -3961,20 +3268,19 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Explicit owner deferral OV083: TPU Gray HEX9F9F9F vs Grey HEXE2E7E9 visibly differ; both cannot be bound to one current SKU. Keep both exact original records; current Matte Gray VFTGRY11-010058 is not sufficient proof..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`overture_tpu_tpugray_1000_175_c`|`TPU {color_name}`|`Gray`|{"source_file": "overture.json", "definition_index": 30, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
-|`overture_tpu_tpugrey_1000_175_c`|`TPU {color_name}`|`Grey`|{"source_file": "overture.json", "definition_index": 30, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `overture_tpu_tpugray_1000_175_c` | `TPU {color_name}` | `Gray`       | {"source_file": "overture.json", "definition_index": 30, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
+| `overture_tpu_tpugrey_1000_175_c` | `TPU {color_name}` | `Grey`       | {"source_file": "overture.json", "definition_index": 30, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "overture_tpu_tpugray_1000_175_c": "9F9F9F",
-    "overture_tpu_tpugrey_1000_175_c": "E2E7E9"
-  }
+    "color_hex": {
+        "overture_tpu_tpugray_1000_175_c": "9F9F9F",
+        "overture_tpu_tpugrey_1000_175_c": "E2E7E9"
+    }
 }
 ```
 
@@ -3982,106 +3288,90 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "overture_pla_rockplafossilrock_1000_175_c",
-      "values": {
-        "codes": [
-          "VSA110001"
-        ]
-      },
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
-      "lot": "reviewed historical identifier preservation",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-      }
-    },
-    {
-      "id": "overture_pla_rockplarockrainbow_1000_175_c",
-      "values": {
-        "codes": [
-          "VSA110006"
-        ]
-      },
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
-      "lot": "reviewed historical identifier preservation",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-      }
-    },
-    {
-      "id": "overture_pla_rockplarockwhite_1000_175_c",
-      "values": {
-        "codes": [
-          "VFFRWT17511"
-        ]
-      },
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
-      "lot": "reviewed historical identifier preservation",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-      }
-    },
-    {
-      "id": "overture_pla_rockplasedimentaryrock_1000_175_c",
-      "values": {
-        "codes": [
-          "VSA110002"
-        ]
-      },
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
-      "lot": "reviewed historical identifier preservation",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-      }
-    }
-  ],
-  "transfers": [
-    {
-      "old_id": "overture_pla_plarockfossilrock_1000_175_c",
-      "target_id": "overture_pla_rockplafossilrock_1000_175_c",
-      "field": "codes",
-      "values": [
-        "VSA110001"
-      ],
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-    },
-    {
-      "old_id": "overture_pla_plarockrockrainbow_1000_175_c",
-      "target_id": "overture_pla_rockplarockrainbow_1000_175_c",
-      "field": "codes",
-      "values": [
-        "VSA110006"
-      ],
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-    },
-    {
-      "old_id": "overture_pla_plarockrockwhite_1000_175_c",
-      "target_id": "overture_pla_rockplarockwhite_1000_175_c",
-      "field": "codes",
-      "values": [
-        "VFFRWT17511"
-      ],
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-    },
-    {
-      "old_id": "overture_pla_plarocksedimentaryrock_1000_175_c",
-      "target_id": "overture_pla_rockplasedimentaryrock_1000_175_c",
-      "field": "codes",
-      "values": [
-        "VSA110002"
-      ],
-      "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
-    }
-  ]
+    "metadata": [
+        {
+            "id": "overture_pla_rockplafossilrock_1000_175_c",
+            "values": {
+                "codes": ["VSA110001"]
+            },
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
+            "lot": "reviewed historical identifier preservation",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+            }
+        },
+        {
+            "id": "overture_pla_rockplarockrainbow_1000_175_c",
+            "values": {
+                "codes": ["VSA110006"]
+            },
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
+            "lot": "reviewed historical identifier preservation",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+            }
+        },
+        {
+            "id": "overture_pla_rockplarockwhite_1000_175_c",
+            "values": {
+                "codes": ["VFFRWT17511"]
+            },
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
+            "lot": "reviewed historical identifier preservation",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+            }
+        },
+        {
+            "id": "overture_pla_rockplasedimentaryrock_1000_175_c",
+            "values": {
+                "codes": ["VSA110002"]
+            },
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef",
+            "lot": "reviewed historical identifier preservation",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+            }
+        }
+    ],
+    "transfers": [
+        {
+            "old_id": "overture_pla_plarockfossilrock_1000_175_c",
+            "target_id": "overture_pla_rockplafossilrock_1000_175_c",
+            "field": "codes",
+            "values": ["VSA110001"],
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+        },
+        {
+            "old_id": "overture_pla_plarockrockrainbow_1000_175_c",
+            "target_id": "overture_pla_rockplarockrainbow_1000_175_c",
+            "field": "codes",
+            "values": ["VSA110006"],
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+        },
+        {
+            "old_id": "overture_pla_plarockrockwhite_1000_175_c",
+            "target_id": "overture_pla_rockplarockwhite_1000_175_c",
+            "field": "codes",
+            "values": ["VFFRWT17511"],
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+        },
+        {
+            "old_id": "overture_pla_plarocksedimentaryrock_1000_175_c",
+            "target_id": "overture_pla_rockplasedimentaryrock_1000_175_c",
+            "field": "codes",
+            "values": ["VSA110002"],
+            "source": "c87c3db5cf850d7ab7c2c108b5412f1c8240dcef"
+        }
+    ]
 }
 ```
 

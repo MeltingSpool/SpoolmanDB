@@ -18,35 +18,35 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`3djake_asa_asablack_1000_175_c`|`3djake_asa_black_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Black::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asadarkblue_1000_175_c`|`3djake_asa_darkblue_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Dark Blue::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asadarkgreen_1000_175_c`|`3djake_asa_darkgreen_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Dark Green::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asadarkgrey_1000_175_c`|`3djake_asa_darkgrey_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Dark Grey::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asalightblue_1000_175_c`|`3djake_asa_lightblue_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Light Blue::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asalightgreen_1000_175_c`|`3djake_asa_lightgreen_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Light Green::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asalightgrey_1000_175_c`|`3djake_asa_lightgrey_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Light Grey::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asaorange_1000_175_c`|`3djake_asa_orange_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Orange::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asapurple_1000_175_c`|`3djake_asa_purple_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Purple::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asared_1000_175_c`|`3djake_asa_red_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Red::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asasilver_1000_175_c`|`3djake_asa_silver_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Silver::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asawhite_1000_175_c`|`3djake_asa_white_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA White::ASA::1000::1.75::cardboard::False`|
-|`3djake_asa_asayellow_1000_175_c`|`3djake_asa_yellow_1000_175_c`|`3djake.json::3DJAKE::ASA {color_name}::ASA Yellow::ASA::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgblack_1000_175_c`|`3djake_pctg_black_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Black::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgdarkblue_1000_175_c`|`3djake_pctg_darkblue_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Dark Blue::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgdarkgreen_1000_175_c`|`3djake_pctg_darkgreen_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Dark Green::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctglightblue_1000_175_c`|`3djake_pctg_lightblue_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Light Blue::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctglightgreen_1000_175_c`|`3djake_pctg_lightgreen_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Light Green::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgred_1000_175_c`|`3djake_pctg_red_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Red::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgsilver_1000_175_c`|`3djake_pctg_silver_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Silver::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgtransparent_1000_175_c`|`3djake_pctg_transparent_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgtransparentblue_1000_175_c`|`3djake_pctg_transparentblue_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Blue::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgtransparentgreen_1000_175_c`|`3djake_pctg_transparentgreen_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Green::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgtransparentred_1000_175_c`|`3djake_pctg_transparentred_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Red::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgtransparentyellow_1000_175_c`|`3djake_pctg_transparentyellow_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Yellow::PCTG::1000::1.75::cardboard::False`|
-|`3djake_pctg_pctgwhite_1000_175_c`|`3djake_pctg_white_1000_175_c`|`3djake.json::3DJAKE::PCTG {color_name}::PCTG White::PCTG::1000::1.75::cardboard::False`|
-|`3djake_petg_petgdarkgrey_1000_175_c`|`3djake_petg_darkgray_1000_175_c`|`3djake.json::3DJAKE::PETG {color_name}::PETG Dark Grey::PETG::1000::1.75::cardboard::False`|
+| Retired ID                                     | Survivor                                   | Original baseline key                                                                                 |
+| ---------------------------------------------- | ------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asablack_1000_175_c`               | `3djake_asa_black_1000_175_c`              | `3djake.json::3DJAKE::ASA {color_name}::ASA Black::ASA::1000::1.75::cardboard::False`                 |
+| `3djake_asa_asadarkblue_1000_175_c`            | `3djake_asa_darkblue_1000_175_c`           | `3djake.json::3DJAKE::ASA {color_name}::ASA Dark Blue::ASA::1000::1.75::cardboard::False`             |
+| `3djake_asa_asadarkgreen_1000_175_c`           | `3djake_asa_darkgreen_1000_175_c`          | `3djake.json::3DJAKE::ASA {color_name}::ASA Dark Green::ASA::1000::1.75::cardboard::False`            |
+| `3djake_asa_asadarkgrey_1000_175_c`            | `3djake_asa_darkgrey_1000_175_c`           | `3djake.json::3DJAKE::ASA {color_name}::ASA Dark Grey::ASA::1000::1.75::cardboard::False`             |
+| `3djake_asa_asalightblue_1000_175_c`           | `3djake_asa_lightblue_1000_175_c`          | `3djake.json::3DJAKE::ASA {color_name}::ASA Light Blue::ASA::1000::1.75::cardboard::False`            |
+| `3djake_asa_asalightgreen_1000_175_c`          | `3djake_asa_lightgreen_1000_175_c`         | `3djake.json::3DJAKE::ASA {color_name}::ASA Light Green::ASA::1000::1.75::cardboard::False`           |
+| `3djake_asa_asalightgrey_1000_175_c`           | `3djake_asa_lightgrey_1000_175_c`          | `3djake.json::3DJAKE::ASA {color_name}::ASA Light Grey::ASA::1000::1.75::cardboard::False`            |
+| `3djake_asa_asaorange_1000_175_c`              | `3djake_asa_orange_1000_175_c`             | `3djake.json::3DJAKE::ASA {color_name}::ASA Orange::ASA::1000::1.75::cardboard::False`                |
+| `3djake_asa_asapurple_1000_175_c`              | `3djake_asa_purple_1000_175_c`             | `3djake.json::3DJAKE::ASA {color_name}::ASA Purple::ASA::1000::1.75::cardboard::False`                |
+| `3djake_asa_asared_1000_175_c`                 | `3djake_asa_red_1000_175_c`                | `3djake.json::3DJAKE::ASA {color_name}::ASA Red::ASA::1000::1.75::cardboard::False`                   |
+| `3djake_asa_asasilver_1000_175_c`              | `3djake_asa_silver_1000_175_c`             | `3djake.json::3DJAKE::ASA {color_name}::ASA Silver::ASA::1000::1.75::cardboard::False`                |
+| `3djake_asa_asawhite_1000_175_c`               | `3djake_asa_white_1000_175_c`              | `3djake.json::3DJAKE::ASA {color_name}::ASA White::ASA::1000::1.75::cardboard::False`                 |
+| `3djake_asa_asayellow_1000_175_c`              | `3djake_asa_yellow_1000_175_c`             | `3djake.json::3DJAKE::ASA {color_name}::ASA Yellow::ASA::1000::1.75::cardboard::False`                |
+| `3djake_pctg_pctgblack_1000_175_c`             | `3djake_pctg_black_1000_175_c`             | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Black::PCTG::1000::1.75::cardboard::False`              |
+| `3djake_pctg_pctgdarkblue_1000_175_c`          | `3djake_pctg_darkblue_1000_175_c`          | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Dark Blue::PCTG::1000::1.75::cardboard::False`          |
+| `3djake_pctg_pctgdarkgreen_1000_175_c`         | `3djake_pctg_darkgreen_1000_175_c`         | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Dark Green::PCTG::1000::1.75::cardboard::False`         |
+| `3djake_pctg_pctglightblue_1000_175_c`         | `3djake_pctg_lightblue_1000_175_c`         | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Light Blue::PCTG::1000::1.75::cardboard::False`         |
+| `3djake_pctg_pctglightgreen_1000_175_c`        | `3djake_pctg_lightgreen_1000_175_c`        | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Light Green::PCTG::1000::1.75::cardboard::False`        |
+| `3djake_pctg_pctgred_1000_175_c`               | `3djake_pctg_red_1000_175_c`               | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Red::PCTG::1000::1.75::cardboard::False`                |
+| `3djake_pctg_pctgsilver_1000_175_c`            | `3djake_pctg_silver_1000_175_c`            | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Silver::PCTG::1000::1.75::cardboard::False`             |
+| `3djake_pctg_pctgtransparent_1000_175_c`       | `3djake_pctg_transparent_1000_175_c`       | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent::PCTG::1000::1.75::cardboard::False`        |
+| `3djake_pctg_pctgtransparentblue_1000_175_c`   | `3djake_pctg_transparentblue_1000_175_c`   | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Blue::PCTG::1000::1.75::cardboard::False`   |
+| `3djake_pctg_pctgtransparentgreen_1000_175_c`  | `3djake_pctg_transparentgreen_1000_175_c`  | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Green::PCTG::1000::1.75::cardboard::False`  |
+| `3djake_pctg_pctgtransparentred_1000_175_c`    | `3djake_pctg_transparentred_1000_175_c`    | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Red::PCTG::1000::1.75::cardboard::False`    |
+| `3djake_pctg_pctgtransparentyellow_1000_175_c` | `3djake_pctg_transparentyellow_1000_175_c` | `3djake.json::3DJAKE::PCTG {color_name}::PCTG Transparent Yellow::PCTG::1000::1.75::cardboard::False` |
+| `3djake_pctg_pctgwhite_1000_175_c`             | `3djake_pctg_white_1000_175_c`             | `3djake.json::3DJAKE::PCTG {color_name}::PCTG White::PCTG::1000::1.75::cardboard::False`              |
+| `3djake_petg_petgdarkgrey_1000_175_c`          | `3djake_petg_darkgray_1000_175_c`          | `3djake.json::3DJAKE::PETG {color_name}::PETG Dark Grey::PETG::1000::1.75::cardboard::False`          |
 
 ## Per-group decisions and unresolved metadata
 
@@ -54,50 +54,45 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `3djake_asa_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asablack_1000_175_c`|`ASA {color_name}`|`Black`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asablack_1000_175_c` | `ASA {color_name}` | `Black`      | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asablack_1000_175_c": null,
-    "3djake_asa_black_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asablack_1000_175_c": "292824",
-    "3djake_asa_black_1000_175_c": "414040"
-  },
-  "extruder_temp": {
-    "3djake_asa_asablack_1000_175_c": null,
-    "3djake_asa_black_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asablack_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_black_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asablack_1000_175_c": null,
-    "3djake_asa_black_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asablack_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_black_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asablack_1000_175_c": "CZ",
-    "3djake_asa_black_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asablack_1000_175_c": null,
+        "3djake_asa_black_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asablack_1000_175_c": "292824",
+        "3djake_asa_black_1000_175_c": "414040"
+    },
+    "extruder_temp": {
+        "3djake_asa_asablack_1000_175_c": null,
+        "3djake_asa_black_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asablack_1000_175_c": [235, 260],
+        "3djake_asa_black_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asablack_1000_175_c": null,
+        "3djake_asa_black_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asablack_1000_175_c": [90, 110],
+        "3djake_asa_black_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asablack_1000_175_c": "CZ",
+        "3djake_asa_black_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -105,50 +100,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_darkblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asadarkblue_1000_175_c`|`ASA {color_name}`|`Dark Blue`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_darkblue_1000_175_c`|`{color_name}`|`Dark Blue`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ----------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asadarkblue_1000_175_c` | `ASA {color_name}` | `Dark Blue`  | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_darkblue_1000_175_c`    | `{color_name}`     | `Dark Blue`  | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asadarkblue_1000_175_c": null,
-    "3djake_asa_darkblue_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asadarkblue_1000_175_c": "0353BA",
-    "3djake_asa_darkblue_1000_175_c": "2F4D86"
-  },
-  "extruder_temp": {
-    "3djake_asa_asadarkblue_1000_175_c": null,
-    "3djake_asa_darkblue_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asadarkblue_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_darkblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asadarkblue_1000_175_c": null,
-    "3djake_asa_darkblue_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asadarkblue_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_darkblue_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asadarkblue_1000_175_c": "CZ",
-    "3djake_asa_darkblue_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asadarkblue_1000_175_c": null,
+        "3djake_asa_darkblue_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asadarkblue_1000_175_c": "0353BA",
+        "3djake_asa_darkblue_1000_175_c": "2F4D86"
+    },
+    "extruder_temp": {
+        "3djake_asa_asadarkblue_1000_175_c": null,
+        "3djake_asa_darkblue_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asadarkblue_1000_175_c": [235, 260],
+        "3djake_asa_darkblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asadarkblue_1000_175_c": null,
+        "3djake_asa_darkblue_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asadarkblue_1000_175_c": [90, 110],
+        "3djake_asa_darkblue_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asadarkblue_1000_175_c": "CZ",
+        "3djake_asa_darkblue_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -156,50 +146,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_darkgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asadarkgreen_1000_175_c`|`ASA {color_name}`|`Dark Green`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_darkgreen_1000_175_c`|`{color_name}`|`Dark Green`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asadarkgreen_1000_175_c` | `ASA {color_name}` | `Dark Green` | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_darkgreen_1000_175_c`    | `{color_name}`     | `Dark Green` | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asadarkgreen_1000_175_c": null,
-    "3djake_asa_darkgreen_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asadarkgreen_1000_175_c": "11784F",
-    "3djake_asa_darkgreen_1000_175_c": "187359"
-  },
-  "extruder_temp": {
-    "3djake_asa_asadarkgreen_1000_175_c": null,
-    "3djake_asa_darkgreen_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asadarkgreen_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_darkgreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asadarkgreen_1000_175_c": null,
-    "3djake_asa_darkgreen_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asadarkgreen_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_darkgreen_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asadarkgreen_1000_175_c": "CZ",
-    "3djake_asa_darkgreen_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asadarkgreen_1000_175_c": null,
+        "3djake_asa_darkgreen_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asadarkgreen_1000_175_c": "11784F",
+        "3djake_asa_darkgreen_1000_175_c": "187359"
+    },
+    "extruder_temp": {
+        "3djake_asa_asadarkgreen_1000_175_c": null,
+        "3djake_asa_darkgreen_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asadarkgreen_1000_175_c": [235, 260],
+        "3djake_asa_darkgreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asadarkgreen_1000_175_c": null,
+        "3djake_asa_darkgreen_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asadarkgreen_1000_175_c": [90, 110],
+        "3djake_asa_darkgreen_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asadarkgreen_1000_175_c": "CZ",
+        "3djake_asa_darkgreen_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -207,50 +192,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_darkgrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asadarkgrey_1000_175_c`|`ASA {color_name}`|`Dark Grey`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_darkgrey_1000_175_c`|`{color_name}`|`Dark Grey`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ----------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asadarkgrey_1000_175_c` | `ASA {color_name}` | `Dark Grey`  | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_darkgrey_1000_175_c`    | `{color_name}`     | `Dark Grey`  | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asadarkgrey_1000_175_c": null,
-    "3djake_asa_darkgrey_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asadarkgrey_1000_175_c": "3F4647",
-    "3djake_asa_darkgrey_1000_175_c": "5D6366"
-  },
-  "extruder_temp": {
-    "3djake_asa_asadarkgrey_1000_175_c": null,
-    "3djake_asa_darkgrey_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asadarkgrey_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_darkgrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asadarkgrey_1000_175_c": null,
-    "3djake_asa_darkgrey_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asadarkgrey_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_darkgrey_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asadarkgrey_1000_175_c": "CZ",
-    "3djake_asa_darkgrey_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asadarkgrey_1000_175_c": null,
+        "3djake_asa_darkgrey_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asadarkgrey_1000_175_c": "3F4647",
+        "3djake_asa_darkgrey_1000_175_c": "5D6366"
+    },
+    "extruder_temp": {
+        "3djake_asa_asadarkgrey_1000_175_c": null,
+        "3djake_asa_darkgrey_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asadarkgrey_1000_175_c": [235, 260],
+        "3djake_asa_darkgrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asadarkgrey_1000_175_c": null,
+        "3djake_asa_darkgrey_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asadarkgrey_1000_175_c": [90, 110],
+        "3djake_asa_darkgrey_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asadarkgrey_1000_175_c": "CZ",
+        "3djake_asa_darkgrey_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -258,50 +238,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_lightblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asalightblue_1000_175_c`|`ASA {color_name}`|`Light Blue`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_lightblue_1000_175_c`|`{color_name}`|`Light Blue`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asalightblue_1000_175_c` | `ASA {color_name}` | `Light Blue` | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_lightblue_1000_175_c`    | `{color_name}`     | `Light Blue` | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asalightblue_1000_175_c": null,
-    "3djake_asa_lightblue_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asalightblue_1000_175_c": "0378D0",
-    "3djake_asa_lightblue_1000_175_c": "0083B4"
-  },
-  "extruder_temp": {
-    "3djake_asa_asalightblue_1000_175_c": null,
-    "3djake_asa_lightblue_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asalightblue_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_lightblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asalightblue_1000_175_c": null,
-    "3djake_asa_lightblue_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asalightblue_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_lightblue_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asalightblue_1000_175_c": "CZ",
-    "3djake_asa_lightblue_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asalightblue_1000_175_c": null,
+        "3djake_asa_lightblue_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asalightblue_1000_175_c": "0378D0",
+        "3djake_asa_lightblue_1000_175_c": "0083B4"
+    },
+    "extruder_temp": {
+        "3djake_asa_asalightblue_1000_175_c": null,
+        "3djake_asa_lightblue_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asalightblue_1000_175_c": [235, 260],
+        "3djake_asa_lightblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asalightblue_1000_175_c": null,
+        "3djake_asa_lightblue_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asalightblue_1000_175_c": [90, 110],
+        "3djake_asa_lightblue_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asalightblue_1000_175_c": "CZ",
+        "3djake_asa_lightblue_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -309,50 +284,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_lightgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asalightgreen_1000_175_c`|`ASA {color_name}`|`Light Green`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_lightgreen_1000_175_c`|`{color_name}`|`Light Green`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                   |
+| ------------------------------------- | ------------------ | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asalightgreen_1000_175_c` | `ASA {color_name}` | `Light Green` | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_lightgreen_1000_175_c`    | `{color_name}`     | `Light Green` | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asalightgreen_1000_175_c": null,
-    "3djake_asa_lightgreen_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asalightgreen_1000_175_c": "06B100",
-    "3djake_asa_lightgreen_1000_175_c": "699E4B"
-  },
-  "extruder_temp": {
-    "3djake_asa_asalightgreen_1000_175_c": null,
-    "3djake_asa_lightgreen_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asalightgreen_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_lightgreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asalightgreen_1000_175_c": null,
-    "3djake_asa_lightgreen_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asalightgreen_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_lightgreen_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asalightgreen_1000_175_c": "CZ",
-    "3djake_asa_lightgreen_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asalightgreen_1000_175_c": null,
+        "3djake_asa_lightgreen_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asalightgreen_1000_175_c": "06B100",
+        "3djake_asa_lightgreen_1000_175_c": "699E4B"
+    },
+    "extruder_temp": {
+        "3djake_asa_asalightgreen_1000_175_c": null,
+        "3djake_asa_lightgreen_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asalightgreen_1000_175_c": [235, 260],
+        "3djake_asa_lightgreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asalightgreen_1000_175_c": null,
+        "3djake_asa_lightgreen_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asalightgreen_1000_175_c": [90, 110],
+        "3djake_asa_lightgreen_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asalightgreen_1000_175_c": "CZ",
+        "3djake_asa_lightgreen_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -360,50 +330,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_lightgrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asalightgrey_1000_175_c`|`ASA {color_name}`|`Light Grey`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_lightgrey_1000_175_c`|`{color_name}`|`Light Grey`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asalightgrey_1000_175_c` | `ASA {color_name}` | `Light Grey` | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_lightgrey_1000_175_c`    | `{color_name}`     | `Light Grey` | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asalightgrey_1000_175_c": null,
-    "3djake_asa_lightgrey_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asalightgrey_1000_175_c": "DED9D4",
-    "3djake_asa_lightgrey_1000_175_c": "C8CBC8"
-  },
-  "extruder_temp": {
-    "3djake_asa_asalightgrey_1000_175_c": null,
-    "3djake_asa_lightgrey_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asalightgrey_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_lightgrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asalightgrey_1000_175_c": null,
-    "3djake_asa_lightgrey_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asalightgrey_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_lightgrey_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asalightgrey_1000_175_c": "CZ",
-    "3djake_asa_lightgrey_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asalightgrey_1000_175_c": null,
+        "3djake_asa_lightgrey_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asalightgrey_1000_175_c": "DED9D4",
+        "3djake_asa_lightgrey_1000_175_c": "C8CBC8"
+    },
+    "extruder_temp": {
+        "3djake_asa_asalightgrey_1000_175_c": null,
+        "3djake_asa_lightgrey_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asalightgrey_1000_175_c": [235, 260],
+        "3djake_asa_lightgrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asalightgrey_1000_175_c": null,
+        "3djake_asa_lightgrey_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asalightgrey_1000_175_c": [90, 110],
+        "3djake_asa_lightgrey_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asalightgrey_1000_175_c": "CZ",
+        "3djake_asa_lightgrey_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -411,50 +376,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_orange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asaorange_1000_175_c`|`ASA {color_name}`|`Orange`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_orange_1000_175_c`|`{color_name}`|`Orange`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                   |
+| --------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asaorange_1000_175_c` | `ASA {color_name}` | `Orange`     | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_orange_1000_175_c`    | `{color_name}`     | `Orange`     | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asaorange_1000_175_c": null,
-    "3djake_asa_orange_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asaorange_1000_175_c": "F55928",
-    "3djake_asa_orange_1000_175_c": "EE713A"
-  },
-  "extruder_temp": {
-    "3djake_asa_asaorange_1000_175_c": null,
-    "3djake_asa_orange_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asaorange_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_orange_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asaorange_1000_175_c": null,
-    "3djake_asa_orange_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asaorange_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_orange_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asaorange_1000_175_c": "CZ",
-    "3djake_asa_orange_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asaorange_1000_175_c": null,
+        "3djake_asa_orange_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asaorange_1000_175_c": "F55928",
+        "3djake_asa_orange_1000_175_c": "EE713A"
+    },
+    "extruder_temp": {
+        "3djake_asa_asaorange_1000_175_c": null,
+        "3djake_asa_orange_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asaorange_1000_175_c": [235, 260],
+        "3djake_asa_orange_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asaorange_1000_175_c": null,
+        "3djake_asa_orange_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asaorange_1000_175_c": [90, 110],
+        "3djake_asa_orange_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asaorange_1000_175_c": "CZ",
+        "3djake_asa_orange_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -462,50 +422,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_purple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asapurple_1000_175_c`|`ASA {color_name}`|`Purple`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_purple_1000_175_c`|`{color_name}`|`Purple`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                   |
+| --------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asapurple_1000_175_c` | `ASA {color_name}` | `Purple`     | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_purple_1000_175_c`    | `{color_name}`     | `Purple`     | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asapurple_1000_175_c": null,
-    "3djake_asa_purple_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asapurple_1000_175_c": "A368BB",
-    "3djake_asa_purple_1000_175_c": "8072A1"
-  },
-  "extruder_temp": {
-    "3djake_asa_asapurple_1000_175_c": null,
-    "3djake_asa_purple_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asapurple_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_purple_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asapurple_1000_175_c": null,
-    "3djake_asa_purple_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asapurple_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_purple_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asapurple_1000_175_c": "CZ",
-    "3djake_asa_purple_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asapurple_1000_175_c": null,
+        "3djake_asa_purple_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asapurple_1000_175_c": "A368BB",
+        "3djake_asa_purple_1000_175_c": "8072A1"
+    },
+    "extruder_temp": {
+        "3djake_asa_asapurple_1000_175_c": null,
+        "3djake_asa_purple_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asapurple_1000_175_c": [235, 260],
+        "3djake_asa_purple_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asapurple_1000_175_c": null,
+        "3djake_asa_purple_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asapurple_1000_175_c": [90, 110],
+        "3djake_asa_purple_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asapurple_1000_175_c": "CZ",
+        "3djake_asa_purple_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -513,50 +468,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_red_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asared_1000_175_c`|`ASA {color_name}`|`Red`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_red_1000_175_c`|`{color_name}`|`Red`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------ | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asared_1000_175_c` | `ASA {color_name}` | `Red`        | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_red_1000_175_c`    | `{color_name}`     | `Red`        | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asared_1000_175_c": null,
-    "3djake_asa_red_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asared_1000_175_c": "EC0000",
-    "3djake_asa_red_1000_175_c": "BE3B37"
-  },
-  "extruder_temp": {
-    "3djake_asa_asared_1000_175_c": null,
-    "3djake_asa_red_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asared_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_red_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asared_1000_175_c": null,
-    "3djake_asa_red_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asared_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_red_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asared_1000_175_c": "CZ",
-    "3djake_asa_red_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asared_1000_175_c": null,
+        "3djake_asa_red_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asared_1000_175_c": "EC0000",
+        "3djake_asa_red_1000_175_c": "BE3B37"
+    },
+    "extruder_temp": {
+        "3djake_asa_asared_1000_175_c": null,
+        "3djake_asa_red_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asared_1000_175_c": [235, 260],
+        "3djake_asa_red_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asared_1000_175_c": null,
+        "3djake_asa_red_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asared_1000_175_c": [90, 110],
+        "3djake_asa_red_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asared_1000_175_c": "CZ",
+        "3djake_asa_red_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -564,50 +514,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_silver_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asasilver_1000_175_c`|`ASA {color_name}`|`Silver`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_silver_1000_175_c`|`{color_name}`|`Silver`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                   |
+| --------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asasilver_1000_175_c` | `ASA {color_name}` | `Silver`     | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_silver_1000_175_c`    | `{color_name}`     | `Silver`     | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asasilver_1000_175_c": null,
-    "3djake_asa_silver_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asasilver_1000_175_c": "808080",
-    "3djake_asa_silver_1000_175_c": "A5A5A4"
-  },
-  "extruder_temp": {
-    "3djake_asa_asasilver_1000_175_c": null,
-    "3djake_asa_silver_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asasilver_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_silver_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asasilver_1000_175_c": null,
-    "3djake_asa_silver_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asasilver_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_silver_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asasilver_1000_175_c": "CZ",
-    "3djake_asa_silver_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asasilver_1000_175_c": null,
+        "3djake_asa_silver_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asasilver_1000_175_c": "808080",
+        "3djake_asa_silver_1000_175_c": "A5A5A4"
+    },
+    "extruder_temp": {
+        "3djake_asa_asasilver_1000_175_c": null,
+        "3djake_asa_silver_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asasilver_1000_175_c": [235, 260],
+        "3djake_asa_silver_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asasilver_1000_175_c": null,
+        "3djake_asa_silver_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asasilver_1000_175_c": [90, 110],
+        "3djake_asa_silver_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asasilver_1000_175_c": "CZ",
+        "3djake_asa_silver_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -615,50 +560,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asawhite_1000_175_c`|`ASA {color_name}`|`White`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asawhite_1000_175_c` | `ASA {color_name}` | `White`      | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asawhite_1000_175_c": null,
-    "3djake_asa_white_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asawhite_1000_175_c": "F5F5F5",
-    "3djake_asa_white_1000_175_c": "EEEEED"
-  },
-  "extruder_temp": {
-    "3djake_asa_asawhite_1000_175_c": null,
-    "3djake_asa_white_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asawhite_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asawhite_1000_175_c": null,
-    "3djake_asa_white_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asawhite_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_white_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asawhite_1000_175_c": "CZ",
-    "3djake_asa_white_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asawhite_1000_175_c": null,
+        "3djake_asa_white_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asawhite_1000_175_c": "F5F5F5",
+        "3djake_asa_white_1000_175_c": "EEEEED"
+    },
+    "extruder_temp": {
+        "3djake_asa_asawhite_1000_175_c": null,
+        "3djake_asa_white_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asawhite_1000_175_c": [235, 260],
+        "3djake_asa_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asawhite_1000_175_c": null,
+        "3djake_asa_white_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asawhite_1000_175_c": [90, 110],
+        "3djake_asa_white_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asawhite_1000_175_c": "CZ",
+        "3djake_asa_white_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -666,50 +606,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_asa_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_asa_asayellow_1000_175_c`|`ASA {color_name}`|`Yellow`|{"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`3djake_asa_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                   |
+| --------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_asa_asayellow_1000_175_c` | `ASA {color_name}` | `Yellow`     | {"source_file": "3djake.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `3djake_asa_yellow_1000_175_c`    | `{color_name}`     | `Yellow`     | {"source_file": "3djake.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "3djake_asa_asayellow_1000_175_c": null,
-    "3djake_asa_yellow_1000_175_c": 240
-  },
-  "color_hex": {
-    "3djake_asa_asayellow_1000_175_c": "F8CC00",
-    "3djake_asa_yellow_1000_175_c": "F9BA09"
-  },
-  "extruder_temp": {
-    "3djake_asa_asayellow_1000_175_c": null,
-    "3djake_asa_yellow_1000_175_c": 250
-  },
-  "extruder_temp_range": {
-    "3djake_asa_asayellow_1000_175_c": [
-      235,
-      260
-    ],
-    "3djake_asa_yellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_asa_asayellow_1000_175_c": null,
-    "3djake_asa_yellow_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_asa_asayellow_1000_175_c": [
-      90,
-      110
-    ],
-    "3djake_asa_yellow_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_asa_asayellow_1000_175_c": "CZ",
-    "3djake_asa_yellow_1000_175_c": "AT"
-  }
+    "spool_weight": {
+        "3djake_asa_asayellow_1000_175_c": null,
+        "3djake_asa_yellow_1000_175_c": 240
+    },
+    "color_hex": {
+        "3djake_asa_asayellow_1000_175_c": "F8CC00",
+        "3djake_asa_yellow_1000_175_c": "F9BA09"
+    },
+    "extruder_temp": {
+        "3djake_asa_asayellow_1000_175_c": null,
+        "3djake_asa_yellow_1000_175_c": 250
+    },
+    "extruder_temp_range": {
+        "3djake_asa_asayellow_1000_175_c": [235, 260],
+        "3djake_asa_yellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_asa_asayellow_1000_175_c": null,
+        "3djake_asa_yellow_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_asa_asayellow_1000_175_c": [90, 110],
+        "3djake_asa_yellow_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_asa_asayellow_1000_175_c": "CZ",
+        "3djake_asa_yellow_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -717,54 +652,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-|`3djake_pctg_pctgblack_1000_175_c`|`PCTG {color_name}`|`Black`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                   |
+| ---------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_black_1000_175_c`     | `{color_name}`      | `Black`      | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
+| `3djake_pctg_pctgblack_1000_175_c` | `PCTG {color_name}` | `Black`      | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_black_1000_175_c": 1.24,
-    "3djake_pctg_pctgblack_1000_175_c": 1.23
-  },
-  "spool_weight": {
-    "3djake_pctg_black_1000_175_c": 231,
-    "3djake_pctg_pctgblack_1000_175_c": null
-  },
-  "color_hex": {
-    "3djake_pctg_black_1000_175_c": "000000",
-    "3djake_pctg_pctgblack_1000_175_c": "292824"
-  },
-  "extruder_temp": {
-    "3djake_pctg_black_1000_175_c": 260,
-    "3djake_pctg_pctgblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_black_1000_175_c": null,
-    "3djake_pctg_pctgblack_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "3djake_pctg_black_1000_175_c": 100,
-    "3djake_pctg_pctgblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "3djake_pctg_black_1000_175_c": null,
-    "3djake_pctg_pctgblack_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "3djake_pctg_black_1000_175_c": "AT",
-    "3djake_pctg_pctgblack_1000_175_c": "CZ"
-  }
+    "density": {
+        "3djake_pctg_black_1000_175_c": 1.24,
+        "3djake_pctg_pctgblack_1000_175_c": 1.23
+    },
+    "spool_weight": {
+        "3djake_pctg_black_1000_175_c": 231,
+        "3djake_pctg_pctgblack_1000_175_c": null
+    },
+    "color_hex": {
+        "3djake_pctg_black_1000_175_c": "000000",
+        "3djake_pctg_pctgblack_1000_175_c": "292824"
+    },
+    "extruder_temp": {
+        "3djake_pctg_black_1000_175_c": 260,
+        "3djake_pctg_pctgblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_black_1000_175_c": null,
+        "3djake_pctg_pctgblack_1000_175_c": [230, 260]
+    },
+    "bed_temp": {
+        "3djake_pctg_black_1000_175_c": 100,
+        "3djake_pctg_pctgblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "3djake_pctg_black_1000_175_c": null,
+        "3djake_pctg_pctgblack_1000_175_c": [70, 90]
+    },
+    "country_of_origin": {
+        "3djake_pctg_black_1000_175_c": "AT",
+        "3djake_pctg_pctgblack_1000_175_c": "CZ"
+    }
 }
 ```
 
@@ -772,54 +702,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_darkblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_darkblue_1000_175_c`|`{color_name}`|`Dark Blue`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-|`3djake_pctg_pctgdarkblue_1000_175_c`|`PCTG {color_name}`|`Dark Blue`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_darkblue_1000_175_c`     | `{color_name}`      | `Dark Blue`  | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
+| `3djake_pctg_pctgdarkblue_1000_175_c` | `PCTG {color_name}` | `Dark Blue`  | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_darkblue_1000_175_c": 1.24,
-    "3djake_pctg_pctgdarkblue_1000_175_c": 1.23
-  },
-  "spool_weight": {
-    "3djake_pctg_darkblue_1000_175_c": 231,
-    "3djake_pctg_pctgdarkblue_1000_175_c": null
-  },
-  "color_hex": {
-    "3djake_pctg_darkblue_1000_175_c": "002351",
-    "3djake_pctg_pctgdarkblue_1000_175_c": "09048E"
-  },
-  "extruder_temp": {
-    "3djake_pctg_darkblue_1000_175_c": 260,
-    "3djake_pctg_pctgdarkblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_darkblue_1000_175_c": null,
-    "3djake_pctg_pctgdarkblue_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "3djake_pctg_darkblue_1000_175_c": 100,
-    "3djake_pctg_pctgdarkblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "3djake_pctg_darkblue_1000_175_c": null,
-    "3djake_pctg_pctgdarkblue_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "3djake_pctg_darkblue_1000_175_c": "AT",
-    "3djake_pctg_pctgdarkblue_1000_175_c": "CZ"
-  }
+    "density": {
+        "3djake_pctg_darkblue_1000_175_c": 1.24,
+        "3djake_pctg_pctgdarkblue_1000_175_c": 1.23
+    },
+    "spool_weight": {
+        "3djake_pctg_darkblue_1000_175_c": 231,
+        "3djake_pctg_pctgdarkblue_1000_175_c": null
+    },
+    "color_hex": {
+        "3djake_pctg_darkblue_1000_175_c": "002351",
+        "3djake_pctg_pctgdarkblue_1000_175_c": "09048E"
+    },
+    "extruder_temp": {
+        "3djake_pctg_darkblue_1000_175_c": 260,
+        "3djake_pctg_pctgdarkblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_darkblue_1000_175_c": null,
+        "3djake_pctg_pctgdarkblue_1000_175_c": [230, 260]
+    },
+    "bed_temp": {
+        "3djake_pctg_darkblue_1000_175_c": 100,
+        "3djake_pctg_pctgdarkblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "3djake_pctg_darkblue_1000_175_c": null,
+        "3djake_pctg_pctgdarkblue_1000_175_c": [70, 90]
+    },
+    "country_of_origin": {
+        "3djake_pctg_darkblue_1000_175_c": "AT",
+        "3djake_pctg_pctgdarkblue_1000_175_c": "CZ"
+    }
 }
 ```
 
@@ -827,54 +752,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_darkgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_darkgreen_1000_175_c`|`{color_name}`|`Dark Green`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-|`3djake_pctg_pctgdarkgreen_1000_175_c`|`PCTG {color_name}`|`Dark Green`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                     | Source template     | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_darkgreen_1000_175_c`     | `{color_name}`      | `Dark Green` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
+| `3djake_pctg_pctgdarkgreen_1000_175_c` | `PCTG {color_name}` | `Dark Green` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_darkgreen_1000_175_c": 1.24,
-    "3djake_pctg_pctgdarkgreen_1000_175_c": 1.23
-  },
-  "spool_weight": {
-    "3djake_pctg_darkgreen_1000_175_c": 231,
-    "3djake_pctg_pctgdarkgreen_1000_175_c": null
-  },
-  "color_hex": {
-    "3djake_pctg_darkgreen_1000_175_c": "036606",
-    "3djake_pctg_pctgdarkgreen_1000_175_c": "37823F"
-  },
-  "extruder_temp": {
-    "3djake_pctg_darkgreen_1000_175_c": 260,
-    "3djake_pctg_pctgdarkgreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_darkgreen_1000_175_c": null,
-    "3djake_pctg_pctgdarkgreen_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "3djake_pctg_darkgreen_1000_175_c": 100,
-    "3djake_pctg_pctgdarkgreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "3djake_pctg_darkgreen_1000_175_c": null,
-    "3djake_pctg_pctgdarkgreen_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "3djake_pctg_darkgreen_1000_175_c": "AT",
-    "3djake_pctg_pctgdarkgreen_1000_175_c": "CZ"
-  }
+    "density": {
+        "3djake_pctg_darkgreen_1000_175_c": 1.24,
+        "3djake_pctg_pctgdarkgreen_1000_175_c": 1.23
+    },
+    "spool_weight": {
+        "3djake_pctg_darkgreen_1000_175_c": 231,
+        "3djake_pctg_pctgdarkgreen_1000_175_c": null
+    },
+    "color_hex": {
+        "3djake_pctg_darkgreen_1000_175_c": "036606",
+        "3djake_pctg_pctgdarkgreen_1000_175_c": "37823F"
+    },
+    "extruder_temp": {
+        "3djake_pctg_darkgreen_1000_175_c": 260,
+        "3djake_pctg_pctgdarkgreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_darkgreen_1000_175_c": null,
+        "3djake_pctg_pctgdarkgreen_1000_175_c": [230, 260]
+    },
+    "bed_temp": {
+        "3djake_pctg_darkgreen_1000_175_c": 100,
+        "3djake_pctg_pctgdarkgreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "3djake_pctg_darkgreen_1000_175_c": null,
+        "3djake_pctg_pctgdarkgreen_1000_175_c": [70, 90]
+    },
+    "country_of_origin": {
+        "3djake_pctg_darkgreen_1000_175_c": "AT",
+        "3djake_pctg_pctgdarkgreen_1000_175_c": "CZ"
+    }
 }
 ```
 
@@ -882,54 +802,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_lightblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_lightblue_1000_175_c`|`{color_name}`|`Light Blue`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-|`3djake_pctg_pctglightblue_1000_175_c`|`PCTG {color_name}`|`Light Blue`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                     | Source template     | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_lightblue_1000_175_c`     | `{color_name}`      | `Light Blue` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
+| `3djake_pctg_pctglightblue_1000_175_c` | `PCTG {color_name}` | `Light Blue` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_lightblue_1000_175_c": 1.24,
-    "3djake_pctg_pctglightblue_1000_175_c": 1.23
-  },
-  "spool_weight": {
-    "3djake_pctg_lightblue_1000_175_c": 231,
-    "3djake_pctg_pctglightblue_1000_175_c": null
-  },
-  "color_hex": {
-    "3djake_pctg_lightblue_1000_175_c": "017cff",
-    "3djake_pctg_pctglightblue_1000_175_c": "0078BF"
-  },
-  "extruder_temp": {
-    "3djake_pctg_lightblue_1000_175_c": 260,
-    "3djake_pctg_pctglightblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_lightblue_1000_175_c": null,
-    "3djake_pctg_pctglightblue_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "3djake_pctg_lightblue_1000_175_c": 100,
-    "3djake_pctg_pctglightblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "3djake_pctg_lightblue_1000_175_c": null,
-    "3djake_pctg_pctglightblue_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "3djake_pctg_lightblue_1000_175_c": "AT",
-    "3djake_pctg_pctglightblue_1000_175_c": "CZ"
-  }
+    "density": {
+        "3djake_pctg_lightblue_1000_175_c": 1.24,
+        "3djake_pctg_pctglightblue_1000_175_c": 1.23
+    },
+    "spool_weight": {
+        "3djake_pctg_lightblue_1000_175_c": 231,
+        "3djake_pctg_pctglightblue_1000_175_c": null
+    },
+    "color_hex": {
+        "3djake_pctg_lightblue_1000_175_c": "017cff",
+        "3djake_pctg_pctglightblue_1000_175_c": "0078BF"
+    },
+    "extruder_temp": {
+        "3djake_pctg_lightblue_1000_175_c": 260,
+        "3djake_pctg_pctglightblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_lightblue_1000_175_c": null,
+        "3djake_pctg_pctglightblue_1000_175_c": [230, 260]
+    },
+    "bed_temp": {
+        "3djake_pctg_lightblue_1000_175_c": 100,
+        "3djake_pctg_pctglightblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "3djake_pctg_lightblue_1000_175_c": null,
+        "3djake_pctg_pctglightblue_1000_175_c": [70, 90]
+    },
+    "country_of_origin": {
+        "3djake_pctg_lightblue_1000_175_c": "AT",
+        "3djake_pctg_pctglightblue_1000_175_c": "CZ"
+    }
 }
 ```
 
@@ -937,54 +852,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_lightgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_lightgreen_1000_175_c`|`{color_name}`|`Light Green`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-|`3djake_pctg_pctglightgreen_1000_175_c`|`PCTG {color_name}`|`Light Green`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                      | Source template     | Source color  | Axes / upstream                                                                                                                   |
+| --------------------------------------- | ------------------- | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_lightgreen_1000_175_c`     | `{color_name}`      | `Light Green` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
+| `3djake_pctg_pctglightgreen_1000_175_c` | `PCTG {color_name}` | `Light Green` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_lightgreen_1000_175_c": 1.24,
-    "3djake_pctg_pctglightgreen_1000_175_c": 1.23
-  },
-  "spool_weight": {
-    "3djake_pctg_lightgreen_1000_175_c": 231,
-    "3djake_pctg_pctglightgreen_1000_175_c": null
-  },
-  "color_hex": {
-    "3djake_pctg_lightgreen_1000_175_c": "65c525",
-    "3djake_pctg_pctglightgreen_1000_175_c": "26A648"
-  },
-  "extruder_temp": {
-    "3djake_pctg_lightgreen_1000_175_c": 260,
-    "3djake_pctg_pctglightgreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_lightgreen_1000_175_c": null,
-    "3djake_pctg_pctglightgreen_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "3djake_pctg_lightgreen_1000_175_c": 100,
-    "3djake_pctg_pctglightgreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "3djake_pctg_lightgreen_1000_175_c": null,
-    "3djake_pctg_pctglightgreen_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "3djake_pctg_lightgreen_1000_175_c": "AT",
-    "3djake_pctg_pctglightgreen_1000_175_c": "CZ"
-  }
+    "density": {
+        "3djake_pctg_lightgreen_1000_175_c": 1.24,
+        "3djake_pctg_pctglightgreen_1000_175_c": 1.23
+    },
+    "spool_weight": {
+        "3djake_pctg_lightgreen_1000_175_c": 231,
+        "3djake_pctg_pctglightgreen_1000_175_c": null
+    },
+    "color_hex": {
+        "3djake_pctg_lightgreen_1000_175_c": "65c525",
+        "3djake_pctg_pctglightgreen_1000_175_c": "26A648"
+    },
+    "extruder_temp": {
+        "3djake_pctg_lightgreen_1000_175_c": 260,
+        "3djake_pctg_pctglightgreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_lightgreen_1000_175_c": null,
+        "3djake_pctg_pctglightgreen_1000_175_c": [230, 260]
+    },
+    "bed_temp": {
+        "3djake_pctg_lightgreen_1000_175_c": 100,
+        "3djake_pctg_pctglightgreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "3djake_pctg_lightgreen_1000_175_c": null,
+        "3djake_pctg_pctglightgreen_1000_175_c": [70, 90]
+    },
+    "country_of_origin": {
+        "3djake_pctg_lightgreen_1000_175_c": "AT",
+        "3djake_pctg_pctglightgreen_1000_175_c": "CZ"
+    }
 }
 ```
 
@@ -992,54 +902,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_red_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgred_1000_175_c`|`PCTG {color_name}`|`Red`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_red_1000_175_c`|`{color_name}`|`Red`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                               | Source template     | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgred_1000_175_c` | `PCTG {color_name}` | `Red`        | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_red_1000_175_c`     | `{color_name}`      | `Red`        | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgred_1000_175_c": 1.23,
-    "3djake_pctg_red_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgred_1000_175_c": null,
-    "3djake_pctg_red_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgred_1000_175_c": "C01616",
-    "3djake_pctg_red_1000_175_c": "d80000"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgred_1000_175_c": null,
-    "3djake_pctg_red_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgred_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_red_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgred_1000_175_c": null,
-    "3djake_pctg_red_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgred_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_red_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgred_1000_175_c": "CZ",
-    "3djake_pctg_red_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgred_1000_175_c": 1.23,
+        "3djake_pctg_red_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgred_1000_175_c": null,
+        "3djake_pctg_red_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgred_1000_175_c": "C01616",
+        "3djake_pctg_red_1000_175_c": "d80000"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgred_1000_175_c": null,
+        "3djake_pctg_red_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgred_1000_175_c": [230, 260],
+        "3djake_pctg_red_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgred_1000_175_c": null,
+        "3djake_pctg_red_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgred_1000_175_c": [70, 90],
+        "3djake_pctg_red_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgred_1000_175_c": "CZ",
+        "3djake_pctg_red_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1047,54 +952,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_silver_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgsilver_1000_175_c`|`PCTG {color_name}`|`Silver`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_silver_1000_175_c`|`{color_name}`|`Silver`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                   |
+| ----------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgsilver_1000_175_c` | `PCTG {color_name}` | `Silver`     | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_silver_1000_175_c`     | `{color_name}`      | `Silver`     | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgsilver_1000_175_c": 1.23,
-    "3djake_pctg_silver_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgsilver_1000_175_c": null,
-    "3djake_pctg_silver_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgsilver_1000_175_c": "9C9D9D",
-    "3djake_pctg_silver_1000_175_c": "cecece"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgsilver_1000_175_c": null,
-    "3djake_pctg_silver_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgsilver_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_silver_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgsilver_1000_175_c": null,
-    "3djake_pctg_silver_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgsilver_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_silver_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgsilver_1000_175_c": "CZ",
-    "3djake_pctg_silver_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgsilver_1000_175_c": 1.23,
+        "3djake_pctg_silver_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgsilver_1000_175_c": null,
+        "3djake_pctg_silver_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgsilver_1000_175_c": "9C9D9D",
+        "3djake_pctg_silver_1000_175_c": "cecece"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgsilver_1000_175_c": null,
+        "3djake_pctg_silver_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgsilver_1000_175_c": [230, 260],
+        "3djake_pctg_silver_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgsilver_1000_175_c": null,
+        "3djake_pctg_silver_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgsilver_1000_175_c": [70, 90],
+        "3djake_pctg_silver_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgsilver_1000_175_c": "CZ",
+        "3djake_pctg_silver_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1102,58 +1002,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_transparent_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgtransparent_1000_175_c`|`PCTG {color_name}`|`Transparent`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_transparent_1000_175_c`|`{color_name}`|`Transparent`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                       | Source template     | Source color  | Axes / upstream                                                                                                                   |
+| ---------------------------------------- | ------------------- | ------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgtransparent_1000_175_c` | `PCTG {color_name}` | `Transparent` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_transparent_1000_175_c`     | `{color_name}`      | `Transparent` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgtransparent_1000_175_c": 1.23,
-    "3djake_pctg_transparent_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgtransparent_1000_175_c": null,
-    "3djake_pctg_transparent_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgtransparent_1000_175_c": "DEE2DA",
-    "3djake_pctg_transparent_1000_175_c": "ffffff"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgtransparent_1000_175_c": null,
-    "3djake_pctg_transparent_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgtransparent_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_transparent_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgtransparent_1000_175_c": null,
-    "3djake_pctg_transparent_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgtransparent_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_transparent_1000_175_c": null
-  },
-  "translucent": {
-    "3djake_pctg_pctgtransparent_1000_175_c": false,
-    "3djake_pctg_transparent_1000_175_c": true
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgtransparent_1000_175_c": "CZ",
-    "3djake_pctg_transparent_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgtransparent_1000_175_c": 1.23,
+        "3djake_pctg_transparent_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgtransparent_1000_175_c": null,
+        "3djake_pctg_transparent_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgtransparent_1000_175_c": "DEE2DA",
+        "3djake_pctg_transparent_1000_175_c": "ffffff"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgtransparent_1000_175_c": null,
+        "3djake_pctg_transparent_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgtransparent_1000_175_c": [230, 260],
+        "3djake_pctg_transparent_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgtransparent_1000_175_c": null,
+        "3djake_pctg_transparent_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgtransparent_1000_175_c": [70, 90],
+        "3djake_pctg_transparent_1000_175_c": null
+    },
+    "translucent": {
+        "3djake_pctg_pctgtransparent_1000_175_c": false,
+        "3djake_pctg_transparent_1000_175_c": true
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgtransparent_1000_175_c": "CZ",
+        "3djake_pctg_transparent_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1161,54 +1056,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_transparentblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgtransparentblue_1000_175_c`|`PCTG {color_name}`|`Transparent Blue`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_transparentblue_1000_175_c`|`{color_name}`|`Transparent Blue`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                           | Source template     | Source color       | Axes / upstream                                                                                                                   |
+| -------------------------------------------- | ------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgtransparentblue_1000_175_c` | `PCTG {color_name}` | `Transparent Blue` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_transparentblue_1000_175_c`     | `{color_name}`      | `Transparent Blue` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": 1.23,
-    "3djake_pctg_transparentblue_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": null,
-    "3djake_pctg_transparentblue_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": "0078BF",
-    "3djake_pctg_transparentblue_1000_175_c": "0039bf"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": null,
-    "3djake_pctg_transparentblue_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_transparentblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": null,
-    "3djake_pctg_transparentblue_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_transparentblue_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgtransparentblue_1000_175_c": "CZ",
-    "3djake_pctg_transparentblue_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": 1.23,
+        "3djake_pctg_transparentblue_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": null,
+        "3djake_pctg_transparentblue_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": "0078BF",
+        "3djake_pctg_transparentblue_1000_175_c": "0039bf"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": null,
+        "3djake_pctg_transparentblue_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": [230, 260],
+        "3djake_pctg_transparentblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": null,
+        "3djake_pctg_transparentblue_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": [70, 90],
+        "3djake_pctg_transparentblue_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgtransparentblue_1000_175_c": "CZ",
+        "3djake_pctg_transparentblue_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1216,54 +1106,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_transparentgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgtransparentgreen_1000_175_c`|`PCTG {color_name}`|`Transparent Green`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_transparentgreen_1000_175_c`|`{color_name}`|`Transparent Green`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                            | Source template     | Source color        | Axes / upstream                                                                                                                   |
+| --------------------------------------------- | ------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgtransparentgreen_1000_175_c` | `PCTG {color_name}` | `Transparent Green` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_transparentgreen_1000_175_c`     | `{color_name}`      | `Transparent Green` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": 1.23,
-    "3djake_pctg_transparentgreen_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": null,
-    "3djake_pctg_transparentgreen_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": "62E480",
-    "3djake_pctg_transparentgreen_1000_175_c": "00b01d"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": null,
-    "3djake_pctg_transparentgreen_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_transparentgreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": null,
-    "3djake_pctg_transparentgreen_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_transparentgreen_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgtransparentgreen_1000_175_c": "CZ",
-    "3djake_pctg_transparentgreen_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": 1.23,
+        "3djake_pctg_transparentgreen_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": null,
+        "3djake_pctg_transparentgreen_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": "62E480",
+        "3djake_pctg_transparentgreen_1000_175_c": "00b01d"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": null,
+        "3djake_pctg_transparentgreen_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": [230, 260],
+        "3djake_pctg_transparentgreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": null,
+        "3djake_pctg_transparentgreen_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": [70, 90],
+        "3djake_pctg_transparentgreen_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgtransparentgreen_1000_175_c": "CZ",
+        "3djake_pctg_transparentgreen_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1271,54 +1156,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_transparentred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgtransparentred_1000_175_c`|`PCTG {color_name}`|`Transparent Red`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_transparentred_1000_175_c`|`{color_name}`|`Transparent Red`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                          | Source template     | Source color      | Axes / upstream                                                                                                                   |
+| ------------------------------------------- | ------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgtransparentred_1000_175_c` | `PCTG {color_name}` | `Transparent Red` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_transparentred_1000_175_c`     | `{color_name}`      | `Transparent Red` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": 1.23,
-    "3djake_pctg_transparentred_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": null,
-    "3djake_pctg_transparentred_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": "EC0000",
-    "3djake_pctg_transparentred_1000_175_c": "c50000"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": null,
-    "3djake_pctg_transparentred_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_transparentred_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": null,
-    "3djake_pctg_transparentred_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_transparentred_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgtransparentred_1000_175_c": "CZ",
-    "3djake_pctg_transparentred_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": 1.23,
+        "3djake_pctg_transparentred_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": null,
+        "3djake_pctg_transparentred_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": "EC0000",
+        "3djake_pctg_transparentred_1000_175_c": "c50000"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": null,
+        "3djake_pctg_transparentred_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": [230, 260],
+        "3djake_pctg_transparentred_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": null,
+        "3djake_pctg_transparentred_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": [70, 90],
+        "3djake_pctg_transparentred_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgtransparentred_1000_175_c": "CZ",
+        "3djake_pctg_transparentred_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1326,54 +1206,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_transparentyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgtransparentyellow_1000_175_c`|`PCTG {color_name}`|`Transparent Yellow`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_transparentyellow_1000_175_c`|`{color_name}`|`Transparent Yellow`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                             | Source template     | Source color         | Axes / upstream                                                                                                                   |
+| ---------------------------------------------- | ------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgtransparentyellow_1000_175_c` | `PCTG {color_name}` | `Transparent Yellow` | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_transparentyellow_1000_175_c`     | `{color_name}`      | `Transparent Yellow` | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": 1.23,
-    "3djake_pctg_transparentyellow_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": null,
-    "3djake_pctg_transparentyellow_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": "FFFC6A",
-    "3djake_pctg_transparentyellow_1000_175_c": "deae00"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": null,
-    "3djake_pctg_transparentyellow_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_transparentyellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": null,
-    "3djake_pctg_transparentyellow_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_transparentyellow_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgtransparentyellow_1000_175_c": "CZ",
-    "3djake_pctg_transparentyellow_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": 1.23,
+        "3djake_pctg_transparentyellow_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": null,
+        "3djake_pctg_transparentyellow_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": "FFFC6A",
+        "3djake_pctg_transparentyellow_1000_175_c": "deae00"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": null,
+        "3djake_pctg_transparentyellow_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": [230, 260],
+        "3djake_pctg_transparentyellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": null,
+        "3djake_pctg_transparentyellow_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": [70, 90],
+        "3djake_pctg_transparentyellow_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgtransparentyellow_1000_175_c": "CZ",
+        "3djake_pctg_transparentyellow_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1381,54 +1256,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_pctg_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_pctg_pctgwhite_1000_175_c`|`PCTG {color_name}`|`White`|{"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`3djake_pctg_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                   |
+| ---------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_pctg_pctgwhite_1000_175_c` | `PCTG {color_name}` | `White`      | {"source_file": "3djake.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `3djake_pctg_white_1000_175_c`     | `{color_name}`      | `White`      | {"source_file": "3djake.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_pctg_pctgwhite_1000_175_c": 1.23,
-    "3djake_pctg_white_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "3djake_pctg_pctgwhite_1000_175_c": null,
-    "3djake_pctg_white_1000_175_c": 231
-  },
-  "color_hex": {
-    "3djake_pctg_pctgwhite_1000_175_c": "F5F5F5",
-    "3djake_pctg_white_1000_175_c": "FFFFFF"
-  },
-  "extruder_temp": {
-    "3djake_pctg_pctgwhite_1000_175_c": null,
-    "3djake_pctg_white_1000_175_c": 260
-  },
-  "extruder_temp_range": {
-    "3djake_pctg_pctgwhite_1000_175_c": [
-      230,
-      260
-    ],
-    "3djake_pctg_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "3djake_pctg_pctgwhite_1000_175_c": null,
-    "3djake_pctg_white_1000_175_c": 100
-  },
-  "bed_temp_range": {
-    "3djake_pctg_pctgwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "3djake_pctg_white_1000_175_c": null
-  },
-  "country_of_origin": {
-    "3djake_pctg_pctgwhite_1000_175_c": "CZ",
-    "3djake_pctg_white_1000_175_c": "AT"
-  }
+    "density": {
+        "3djake_pctg_pctgwhite_1000_175_c": 1.23,
+        "3djake_pctg_white_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "3djake_pctg_pctgwhite_1000_175_c": null,
+        "3djake_pctg_white_1000_175_c": 231
+    },
+    "color_hex": {
+        "3djake_pctg_pctgwhite_1000_175_c": "F5F5F5",
+        "3djake_pctg_white_1000_175_c": "FFFFFF"
+    },
+    "extruder_temp": {
+        "3djake_pctg_pctgwhite_1000_175_c": null,
+        "3djake_pctg_white_1000_175_c": 260
+    },
+    "extruder_temp_range": {
+        "3djake_pctg_pctgwhite_1000_175_c": [230, 260],
+        "3djake_pctg_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "3djake_pctg_pctgwhite_1000_175_c": null,
+        "3djake_pctg_white_1000_175_c": 100
+    },
+    "bed_temp_range": {
+        "3djake_pctg_pctgwhite_1000_175_c": [70, 90],
+        "3djake_pctg_white_1000_175_c": null
+    },
+    "country_of_origin": {
+        "3djake_pctg_pctgwhite_1000_175_c": "CZ",
+        "3djake_pctg_white_1000_175_c": "AT"
+    }
 }
 ```
 
@@ -1436,54 +1306,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3djake_petg_darkgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3djake_petg_darkgray_1000_175_c`|`{color_name}`|`Dark Gray`|{"source_file": "3djake.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / True|
-|`3djake_petg_petgdarkgrey_1000_175_c`|`PETG {color_name}`|`Dark Grey`|{"source_file": "3djake.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                  |
+| ------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `3djake_petg_darkgray_1000_175_c`     | `{color_name}`      | `Dark Gray`  | {"source_file": "3djake.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / True |
+| `3djake_petg_petgdarkgrey_1000_175_c` | `PETG {color_name}` | `Dark Grey`  | {"source_file": "3djake.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3djake_petg_darkgray_1000_175_c": 1.24,
-    "3djake_petg_petgdarkgrey_1000_175_c": 1.27
-  },
-  "spool_weight": {
-    "3djake_petg_darkgray_1000_175_c": 231,
-    "3djake_petg_petgdarkgrey_1000_175_c": null
-  },
-  "color_hex": {
-    "3djake_petg_darkgray_1000_175_c": "484848",
-    "3djake_petg_petgdarkgrey_1000_175_c": "88899D"
-  },
-  "extruder_temp": {
-    "3djake_petg_darkgray_1000_175_c": 240,
-    "3djake_petg_petgdarkgrey_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "3djake_petg_darkgray_1000_175_c": null,
-    "3djake_petg_petgdarkgrey_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "3djake_petg_darkgray_1000_175_c": 90,
-    "3djake_petg_petgdarkgrey_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "3djake_petg_darkgray_1000_175_c": null,
-    "3djake_petg_petgdarkgrey_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "country_of_origin": {
-    "3djake_petg_darkgray_1000_175_c": "AT",
-    "3djake_petg_petgdarkgrey_1000_175_c": "CZ"
-  }
+    "density": {
+        "3djake_petg_darkgray_1000_175_c": 1.24,
+        "3djake_petg_petgdarkgrey_1000_175_c": 1.27
+    },
+    "spool_weight": {
+        "3djake_petg_darkgray_1000_175_c": 231,
+        "3djake_petg_petgdarkgrey_1000_175_c": null
+    },
+    "color_hex": {
+        "3djake_petg_darkgray_1000_175_c": "484848",
+        "3djake_petg_petgdarkgrey_1000_175_c": "88899D"
+    },
+    "extruder_temp": {
+        "3djake_petg_darkgray_1000_175_c": 240,
+        "3djake_petg_petgdarkgrey_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "3djake_petg_darkgray_1000_175_c": null,
+        "3djake_petg_petgdarkgrey_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "3djake_petg_darkgray_1000_175_c": 90,
+        "3djake_petg_petgdarkgrey_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "3djake_petg_darkgray_1000_175_c": null,
+        "3djake_petg_petgdarkgrey_1000_175_c": [70, 90]
+    },
+    "country_of_origin": {
+        "3djake_petg_darkgray_1000_175_c": "AT",
+        "3djake_petg_petgdarkgrey_1000_175_c": "CZ"
+    }
 }
 ```
 
@@ -1491,284 +1356,281 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "3djake_asa_white_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_darkgreen_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_white_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_black_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_silver_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_lightgreen_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_transparentred_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_darkblue_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_darkblue_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_darkgreen_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_lightgrey_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_purple_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_petg_darkgray_1000_175_c",
-      "values": {
-        "density": 1.27,
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          80
-        ]
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/TDS_PETG.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_lightblue_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_red_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_darkgrey_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_lightgreen_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_transparentyellow_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_transparent_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_black_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_red_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_transparentblue_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_silver_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_transparentgreen_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_yellow_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_pctg_lightblue_1000_175_c",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "3djake_asa_orange_1000_175_c",
-      "values": {
-        "density": 1.1
-      },
-      "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "3djake_asa_white_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_darkgreen_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_white_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_black_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_silver_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_lightgreen_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_transparentred_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_darkblue_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_darkblue_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_darkgreen_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_lightgrey_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_purple_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_petg_darkgray_1000_175_c",
+            "values": {
+                "density": 1.27,
+                "bed_temp": null,
+                "bed_temp_range": [60, 80]
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/TDS_PETG.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_lightblue_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_red_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_darkgrey_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_lightgreen_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_transparentyellow_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_transparent_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_black_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_red_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_transparentblue_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_silver_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_transparentgreen_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_yellow_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_pctg_lightblue_1000_175_c",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "3djake_asa_orange_1000_175_c",
+            "values": {
+                "density": 1.1
+            },
+            "source": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_ASA_V2.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

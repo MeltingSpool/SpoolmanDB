@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,14 +25,13 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `conjure_pla_silkdualblackred_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`conjure_pla_plasilkdualblackred_1000_175_p`|`PLA Silk {color_name}`|`Dual Black Red`|{"source_file": "conjure.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-|`conjure_pla_silkdualblackred_1000_175_p`|`Silk Dual {color_name}`|`Black Red`|{"source_file": "conjure.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-
-
+| ID                                           | Source template          | Source color     | Axes / upstream                                                                                                                  |
+| -------------------------------------------- | ------------------------ | ---------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `conjure_pla_plasilkdualblackred_1000_175_p` | `PLA Silk {color_name}`  | `Dual Black Red` | {"source_file": "conjure.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False |
+| `conjure_pla_silkdualblackred_1000_175_p`    | `Silk Dual {color_name}` | `Black Red`      | {"source_file": "conjure.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {}
 ```
@@ -41,8 +40,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

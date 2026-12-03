@@ -20,44 +20,44 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`buddy3d_abs_black_750_175_p`|`buddy3d_abs_absblack_750_175_p`|`buddy3d.json::Buddy3D::{color_name}::Black::ABS::750.0::1.75::None::False`|
-|`buddy3d_abs_green_750_175_p`|`buddy3d_abs_absgreen_750_175_p`|`buddy3d.json::Buddy3D::{color_name}::Green::ABS::750.0::1.75::None::False`|
-|`buddy3d_abs_natural_750_175_p`|`buddy3d_abs_absnatural_750_175_p`|`buddy3d.json::Buddy3D::{color_name}::Natural::ABS::750.0::1.75::None::False`|
-|`buddy3d_abs_white_750_175_p`|`buddy3d_abs_abswhite_750_175_p`|`buddy3d.json::Buddy3D::{color_name}::White::ABS::750.0::1.75::None::False`|
-|`buddy3d_petg_petgblack_1000_175_p`|`buddy3d_petg_black_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Black::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petgblue_1000_175_p`|`buddy3d_petg_blue_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Blue::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petgbrown_1000_175_p`|`buddy3d_petg_brown_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Brown::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petggreen_1000_175_p`|`buddy3d_petg_green_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Green::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petggrey_1000_175_p`|`buddy3d_petg_grey_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Grey::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petglila_1000_175_p`|`buddy3d_petg_lila_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Lila::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petgred_1000_175_p`|`buddy3d_petg_red_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Red::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petgsilver_1000_175_p`|`buddy3d_petg_silver_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Silver::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petgwhite_1000_175_p`|`buddy3d_petg_white_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG White::PETG::1000::1.75::None::False`|
-|`buddy3d_petg_petgyellow_1000_175_p`|`buddy3d_petg_yellow_1000_175_p`|`buddy3d.json::Buddy3D::PETG {color_name}::PETG Yellow::PETG::1000::1.75::None::False`|
-|`buddy3d_pla_plablack_1000_175_p`|`buddy3d_pla_black_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Black::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plablue_1000_175_p`|`buddy3d_pla_blue_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Blue::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plabrown_1000_175_p`|`buddy3d_pla_brown_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Brown::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plagreen_1000_175_p`|`buddy3d_pla_green_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Green::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plagrey_1000_175_p`|`buddy3d_pla_grey_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Grey::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plalila_1000_175_p`|`buddy3d_pla_lila_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Lila::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plapink_1000_175_p`|`buddy3d_pla_pink_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Pink::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plared_1000_175_p`|`buddy3d_pla_red_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Red::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plasilver_1000_175_p`|`buddy3d_pla_silver_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Silver::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_plawhite_1000_175_p`|`buddy3d_pla_white_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA White::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_playellow_1000_175_p`|`buddy3d_pla_yellow_1000_175_p`|`buddy3d.json::Buddy3D::PLA {color_name}::PLA Yellow::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplablue_1000_175_p`|`buddy3d_pla_plasilkblue_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Blue::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplabronze_1000_175_p`|`buddy3d_pla_plasilkbronze_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplacopper_1000_175_p`|`buddy3d_pla_plasilkcopper_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Copper::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkpladarkgold_1000_175_p`|`buddy3d_pla_plasilkdarkgold_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Dark gold::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplagold_1000_175_p`|`buddy3d_pla_plasilkgold_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplaiceblue_1000_175_p`|`buddy3d_pla_plasilkiceblue_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Ice Blue::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplapink_1000_175_p`|`buddy3d_pla_plasilkpink_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Pink::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplared_1000_175_p`|`buddy3d_pla_plasilkred_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Red::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplarose_1000_175_p`|`buddy3d_pla_plasilkrose_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Rose::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplaultraviolet_1000_175_p`|`buddy3d_pla_plasilkultraviolet_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Ultra Violet::PLA::1000::1.75::None::False`|
-|`buddy3d_pla_silkplawhite_1000_175_p`|`buddy3d_pla_plasilkwhite_1000_175_p`|`buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA White::PLA::1000::1.75::None::False`|
+| Retired ID                                  | Survivor                                    | Original baseline key                                                                               |
+| ------------------------------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `buddy3d_abs_black_750_175_p`               | `buddy3d_abs_absblack_750_175_p`            | `buddy3d.json::Buddy3D::{color_name}::Black::ABS::750.0::1.75::None::False`                         |
+| `buddy3d_abs_green_750_175_p`               | `buddy3d_abs_absgreen_750_175_p`            | `buddy3d.json::Buddy3D::{color_name}::Green::ABS::750.0::1.75::None::False`                         |
+| `buddy3d_abs_natural_750_175_p`             | `buddy3d_abs_absnatural_750_175_p`          | `buddy3d.json::Buddy3D::{color_name}::Natural::ABS::750.0::1.75::None::False`                       |
+| `buddy3d_abs_white_750_175_p`               | `buddy3d_abs_abswhite_750_175_p`            | `buddy3d.json::Buddy3D::{color_name}::White::ABS::750.0::1.75::None::False`                         |
+| `buddy3d_petg_petgblack_1000_175_p`         | `buddy3d_petg_black_1000_175_p`             | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Black::PETG::1000::1.75::None::False`               |
+| `buddy3d_petg_petgblue_1000_175_p`          | `buddy3d_petg_blue_1000_175_p`              | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Blue::PETG::1000::1.75::None::False`                |
+| `buddy3d_petg_petgbrown_1000_175_p`         | `buddy3d_petg_brown_1000_175_p`             | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Brown::PETG::1000::1.75::None::False`               |
+| `buddy3d_petg_petggreen_1000_175_p`         | `buddy3d_petg_green_1000_175_p`             | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Green::PETG::1000::1.75::None::False`               |
+| `buddy3d_petg_petggrey_1000_175_p`          | `buddy3d_petg_grey_1000_175_p`              | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Grey::PETG::1000::1.75::None::False`                |
+| `buddy3d_petg_petglila_1000_175_p`          | `buddy3d_petg_lila_1000_175_p`              | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Lila::PETG::1000::1.75::None::False`                |
+| `buddy3d_petg_petgred_1000_175_p`           | `buddy3d_petg_red_1000_175_p`               | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Red::PETG::1000::1.75::None::False`                 |
+| `buddy3d_petg_petgsilver_1000_175_p`        | `buddy3d_petg_silver_1000_175_p`            | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Silver::PETG::1000::1.75::None::False`              |
+| `buddy3d_petg_petgwhite_1000_175_p`         | `buddy3d_petg_white_1000_175_p`             | `buddy3d.json::Buddy3D::PETG {color_name}::PETG White::PETG::1000::1.75::None::False`               |
+| `buddy3d_petg_petgyellow_1000_175_p`        | `buddy3d_petg_yellow_1000_175_p`            | `buddy3d.json::Buddy3D::PETG {color_name}::PETG Yellow::PETG::1000::1.75::None::False`              |
+| `buddy3d_pla_plablack_1000_175_p`           | `buddy3d_pla_black_1000_175_p`              | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Black::PLA::1000::1.75::None::False`                  |
+| `buddy3d_pla_plablue_1000_175_p`            | `buddy3d_pla_blue_1000_175_p`               | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Blue::PLA::1000::1.75::None::False`                   |
+| `buddy3d_pla_plabrown_1000_175_p`           | `buddy3d_pla_brown_1000_175_p`              | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Brown::PLA::1000::1.75::None::False`                  |
+| `buddy3d_pla_plagreen_1000_175_p`           | `buddy3d_pla_green_1000_175_p`              | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Green::PLA::1000::1.75::None::False`                  |
+| `buddy3d_pla_plagrey_1000_175_p`            | `buddy3d_pla_grey_1000_175_p`               | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Grey::PLA::1000::1.75::None::False`                   |
+| `buddy3d_pla_plalila_1000_175_p`            | `buddy3d_pla_lila_1000_175_p`               | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Lila::PLA::1000::1.75::None::False`                   |
+| `buddy3d_pla_plapink_1000_175_p`            | `buddy3d_pla_pink_1000_175_p`               | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Pink::PLA::1000::1.75::None::False`                   |
+| `buddy3d_pla_plared_1000_175_p`             | `buddy3d_pla_red_1000_175_p`                | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Red::PLA::1000::1.75::None::False`                    |
+| `buddy3d_pla_plasilver_1000_175_p`          | `buddy3d_pla_silver_1000_175_p`             | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Silver::PLA::1000::1.75::None::False`                 |
+| `buddy3d_pla_plawhite_1000_175_p`           | `buddy3d_pla_white_1000_175_p`              | `buddy3d.json::Buddy3D::PLA {color_name}::PLA White::PLA::1000::1.75::None::False`                  |
+| `buddy3d_pla_playellow_1000_175_p`          | `buddy3d_pla_yellow_1000_175_p`             | `buddy3d.json::Buddy3D::PLA {color_name}::PLA Yellow::PLA::1000::1.75::None::False`                 |
+| `buddy3d_pla_silkplablue_1000_175_p`        | `buddy3d_pla_plasilkblue_1000_175_p`        | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Blue::PLA::1000::1.75::None::False`         |
+| `buddy3d_pla_silkplabronze_1000_175_p`      | `buddy3d_pla_plasilkbronze_1000_175_p`      | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::None::False`       |
+| `buddy3d_pla_silkplacopper_1000_175_p`      | `buddy3d_pla_plasilkcopper_1000_175_p`      | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Copper::PLA::1000::1.75::None::False`       |
+| `buddy3d_pla_silkpladarkgold_1000_175_p`    | `buddy3d_pla_plasilkdarkgold_1000_175_p`    | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Dark gold::PLA::1000::1.75::None::False`    |
+| `buddy3d_pla_silkplagold_1000_175_p`        | `buddy3d_pla_plasilkgold_1000_175_p`        | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::None::False`         |
+| `buddy3d_pla_silkplaiceblue_1000_175_p`     | `buddy3d_pla_plasilkiceblue_1000_175_p`     | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Ice Blue::PLA::1000::1.75::None::False`     |
+| `buddy3d_pla_silkplapink_1000_175_p`        | `buddy3d_pla_plasilkpink_1000_175_p`        | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Pink::PLA::1000::1.75::None::False`         |
+| `buddy3d_pla_silkplared_1000_175_p`         | `buddy3d_pla_plasilkred_1000_175_p`         | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Red::PLA::1000::1.75::None::False`          |
+| `buddy3d_pla_silkplarose_1000_175_p`        | `buddy3d_pla_plasilkrose_1000_175_p`        | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Rose::PLA::1000::1.75::None::False`         |
+| `buddy3d_pla_silkplaultraviolet_1000_175_p` | `buddy3d_pla_plasilkultraviolet_1000_175_p` | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA Ultra Violet::PLA::1000::1.75::None::False` |
+| `buddy3d_pla_silkplawhite_1000_175_p`       | `buddy3d_pla_plasilkwhite_1000_175_p`       | `buddy3d.json::Buddy3D::Silk PLA {color_name}::Silk PLA White::PLA::1000::1.75::None::False`        |
 
 ## Per-group decisions and unresolved metadata
 
@@ -65,20 +65,21 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `buddy3d_abs_absblack_750_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_abs_absblack_750_175_p`|`ABS {color_name}`|`Black`|{"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`buddy3d_abs_black_750_175_p`|`{color_name}`|`Black`|{"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_abs_absblack_750_175_p` | `ABS {color_name}` | `Black`      | {"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `buddy3d_abs_black_750_175_p`    | `{color_name}`     | `Black`      | {"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_abs_absblack_750_175_p": "000000",
-    "buddy3d_abs_black_750_175_p": "080808"
-  }
+    "color_hex": {
+        "buddy3d_abs_absblack_750_175_p": "000000",
+        "buddy3d_abs_black_750_175_p": "080808"
+    }
 }
 ```
 
@@ -86,20 +87,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_abs_absgreen_750_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_abs_absgreen_750_175_p`|`ABS {color_name}`|`Green`|{"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`buddy3d_abs_green_750_175_p`|`{color_name}`|`Green`|{"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_abs_absgreen_750_175_p` | `ABS {color_name}` | `Green`      | {"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `buddy3d_abs_green_750_175_p`    | `{color_name}`     | `Green`      | {"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_abs_absgreen_750_175_p": "089A45",
-    "buddy3d_abs_green_750_175_p": "22D133"
-  }
+    "color_hex": {
+        "buddy3d_abs_absgreen_750_175_p": "089A45",
+        "buddy3d_abs_green_750_175_p": "22D133"
+    }
 }
 ```
 
@@ -107,24 +109,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_abs_absnatural_750_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_abs_absnatural_750_175_p`|`ABS {color_name}`|`Natural`|{"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`buddy3d_abs_natural_750_175_p`|`{color_name}`|`Natural`|{"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ---------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_abs_absnatural_750_175_p` | `ABS {color_name}` | `Natural`    | {"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `buddy3d_abs_natural_750_175_p`    | `{color_name}`     | `Natural`    | {"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_abs_absnatural_750_175_p": "DFDFD3",
-    "buddy3d_abs_natural_750_175_p": "EBEDDA"
-  },
-  "translucent": {
-    "buddy3d_abs_absnatural_750_175_p": false,
-    "buddy3d_abs_natural_750_175_p": true
-  }
+    "color_hex": {
+        "buddy3d_abs_absnatural_750_175_p": "DFDFD3",
+        "buddy3d_abs_natural_750_175_p": "EBEDDA"
+    },
+    "translucent": {
+        "buddy3d_abs_absnatural_750_175_p": false,
+        "buddy3d_abs_natural_750_175_p": true
+    }
 }
 ```
 
@@ -132,14 +135,15 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_abs_abswhite_750_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_abs_abswhite_750_175_p`|`ABS {color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`buddy3d_abs_white_750_175_p`|`{color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_abs_abswhite_750_175_p` | `ABS {color_name}` | `White`      | {"source_file": "buddy3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `buddy3d_abs_white_750_175_p`    | `{color_name}`     | `White`      | {"source_file": "buddy3d.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {}
 ```
@@ -148,28 +152,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_black_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`buddy3d_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_black_1000_175_p`     | `{color_name}`      | `Black`      | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
+| `buddy3d_petg_petgblack_1000_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_black_1000_175_p": 1.27,
-    "buddy3d_petg_petgblack_1000_175_p": 1.28
-  },
-  "extruder_temp": {
-    "buddy3d_petg_black_1000_175_p": 250,
-    "buddy3d_petg_petgblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "buddy3d_petg_black_1000_175_p": 80,
-    "buddy3d_petg_petgblack_1000_175_p": null
-  }
+    "density": {
+        "buddy3d_petg_black_1000_175_p": 1.27,
+        "buddy3d_petg_petgblack_1000_175_p": 1.28
+    },
+    "extruder_temp": {
+        "buddy3d_petg_black_1000_175_p": 250,
+        "buddy3d_petg_petgblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "buddy3d_petg_black_1000_175_p": 80,
+        "buddy3d_petg_petgblack_1000_175_p": null
+    }
 }
 ```
 
@@ -177,32 +182,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_blue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`buddy3d_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_blue_1000_175_p`     | `{color_name}`      | `Blue`       | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
+| `buddy3d_petg_petgblue_1000_175_p` | `PETG {color_name}` | `Blue`       | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_blue_1000_175_p": 1.27,
-    "buddy3d_petg_petgblue_1000_175_p": 1.28
-  },
-  "color_hex": {
-    "buddy3d_petg_blue_1000_175_p": "288AE0",
-    "buddy3d_petg_petgblue_1000_175_p": "0099E6"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_blue_1000_175_p": 250,
-    "buddy3d_petg_petgblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "buddy3d_petg_blue_1000_175_p": 80,
-    "buddy3d_petg_petgblue_1000_175_p": null
-  }
+    "density": {
+        "buddy3d_petg_blue_1000_175_p": 1.27,
+        "buddy3d_petg_petgblue_1000_175_p": 1.28
+    },
+    "color_hex": {
+        "buddy3d_petg_blue_1000_175_p": "288AE0",
+        "buddy3d_petg_petgblue_1000_175_p": "0099E6"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_blue_1000_175_p": 250,
+        "buddy3d_petg_petgblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "buddy3d_petg_blue_1000_175_p": 80,
+        "buddy3d_petg_petgblue_1000_175_p": null
+    }
 }
 ```
 
@@ -210,32 +216,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_brown_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_brown_1000_175_p`|`{color_name}`|`Brown`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`buddy3d_petg_petgbrown_1000_175_p`|`PETG {color_name}`|`Brown`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_brown_1000_175_p`     | `{color_name}`      | `Brown`      | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
+| `buddy3d_petg_petgbrown_1000_175_p` | `PETG {color_name}` | `Brown`      | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_brown_1000_175_p": 1.27,
-    "buddy3d_petg_petgbrown_1000_175_p": 1.28
-  },
-  "color_hex": {
-    "buddy3d_petg_brown_1000_175_p": "613500",
-    "buddy3d_petg_petgbrown_1000_175_p": "694D3F"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_brown_1000_175_p": 250,
-    "buddy3d_petg_petgbrown_1000_175_p": null
-  },
-  "bed_temp": {
-    "buddy3d_petg_brown_1000_175_p": 80,
-    "buddy3d_petg_petgbrown_1000_175_p": null
-  }
+    "density": {
+        "buddy3d_petg_brown_1000_175_p": 1.27,
+        "buddy3d_petg_petgbrown_1000_175_p": 1.28
+    },
+    "color_hex": {
+        "buddy3d_petg_brown_1000_175_p": "613500",
+        "buddy3d_petg_petgbrown_1000_175_p": "694D3F"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_brown_1000_175_p": 250,
+        "buddy3d_petg_petgbrown_1000_175_p": null
+    },
+    "bed_temp": {
+        "buddy3d_petg_brown_1000_175_p": 80,
+        "buddy3d_petg_petgbrown_1000_175_p": null
+    }
 }
 ```
 
@@ -243,32 +250,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_green_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`buddy3d_petg_petggreen_1000_175_p`|`PETG {color_name}`|`Green`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_green_1000_175_p`     | `{color_name}`      | `Green`      | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
+| `buddy3d_petg_petggreen_1000_175_p` | `PETG {color_name}` | `Green`      | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_green_1000_175_p": 1.27,
-    "buddy3d_petg_petggreen_1000_175_p": 1.28
-  },
-  "color_hex": {
-    "buddy3d_petg_green_1000_175_p": "6ACF85",
-    "buddy3d_petg_petggreen_1000_175_p": "089A45"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_green_1000_175_p": 250,
-    "buddy3d_petg_petggreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "buddy3d_petg_green_1000_175_p": 80,
-    "buddy3d_petg_petggreen_1000_175_p": null
-  }
+    "density": {
+        "buddy3d_petg_green_1000_175_p": 1.27,
+        "buddy3d_petg_petggreen_1000_175_p": 1.28
+    },
+    "color_hex": {
+        "buddy3d_petg_green_1000_175_p": "6ACF85",
+        "buddy3d_petg_petggreen_1000_175_p": "089A45"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_green_1000_175_p": 250,
+        "buddy3d_petg_petggreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "buddy3d_petg_green_1000_175_p": 80,
+        "buddy3d_petg_petggreen_1000_175_p": null
+    }
 }
 ```
 
@@ -276,32 +284,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_grey_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`buddy3d_petg_petggrey_1000_175_p`|`PETG {color_name}`|`Grey`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_grey_1000_175_p`     | `{color_name}`      | `Grey`       | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
+| `buddy3d_petg_petggrey_1000_175_p` | `PETG {color_name}` | `Grey`       | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_grey_1000_175_p": 1.27,
-    "buddy3d_petg_petggrey_1000_175_p": 1.28
-  },
-  "color_hex": {
-    "buddy3d_petg_grey_1000_175_p": "878787",
-    "buddy3d_petg_petggrey_1000_175_p": "727376"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_grey_1000_175_p": 250,
-    "buddy3d_petg_petggrey_1000_175_p": null
-  },
-  "bed_temp": {
-    "buddy3d_petg_grey_1000_175_p": 80,
-    "buddy3d_petg_petggrey_1000_175_p": null
-  }
+    "density": {
+        "buddy3d_petg_grey_1000_175_p": 1.27,
+        "buddy3d_petg_petggrey_1000_175_p": 1.28
+    },
+    "color_hex": {
+        "buddy3d_petg_grey_1000_175_p": "878787",
+        "buddy3d_petg_petggrey_1000_175_p": "727376"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_grey_1000_175_p": 250,
+        "buddy3d_petg_petggrey_1000_175_p": null
+    },
+    "bed_temp": {
+        "buddy3d_petg_grey_1000_175_p": 80,
+        "buddy3d_petg_petggrey_1000_175_p": null
+    }
 }
 ```
 
@@ -309,32 +318,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_lila_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_lila_1000_175_p`|`{color_name}`|`Lila`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`buddy3d_petg_petglila_1000_175_p`|`PETG {color_name}`|`Lila`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_lila_1000_175_p`     | `{color_name}`      | `Lila`       | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
+| `buddy3d_petg_petglila_1000_175_p` | `PETG {color_name}` | `Lila`       | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_lila_1000_175_p": 1.27,
-    "buddy3d_petg_petglila_1000_175_p": 1.28
-  },
-  "color_hex": {
-    "buddy3d_petg_lila_1000_175_p": "7634AD",
-    "buddy3d_petg_petglila_1000_175_p": "8D65C7"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_lila_1000_175_p": 250,
-    "buddy3d_petg_petglila_1000_175_p": null
-  },
-  "bed_temp": {
-    "buddy3d_petg_lila_1000_175_p": 80,
-    "buddy3d_petg_petglila_1000_175_p": null
-  }
+    "density": {
+        "buddy3d_petg_lila_1000_175_p": 1.27,
+        "buddy3d_petg_petglila_1000_175_p": 1.28
+    },
+    "color_hex": {
+        "buddy3d_petg_lila_1000_175_p": "7634AD",
+        "buddy3d_petg_petglila_1000_175_p": "8D65C7"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_lila_1000_175_p": 250,
+        "buddy3d_petg_petglila_1000_175_p": null
+    },
+    "bed_temp": {
+        "buddy3d_petg_lila_1000_175_p": 80,
+        "buddy3d_petg_petglila_1000_175_p": null
+    }
 }
 ```
 
@@ -342,32 +352,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_red_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_petgred_1000_175_p`|`PETG {color_name}`|`Red`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
-|`buddy3d_petg_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_petgred_1000_175_p` | `PETG {color_name}` | `Red`        | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
+| `buddy3d_petg_red_1000_175_p`     | `{color_name}`      | `Red`        | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_petgred_1000_175_p": 1.28,
-    "buddy3d_petg_red_1000_175_p": 1.27
-  },
-  "color_hex": {
-    "buddy3d_petg_petgred_1000_175_p": "FF0505",
-    "buddy3d_petg_red_1000_175_p": "FC3714"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_petgred_1000_175_p": null,
-    "buddy3d_petg_red_1000_175_p": 250
-  },
-  "bed_temp": {
-    "buddy3d_petg_petgred_1000_175_p": null,
-    "buddy3d_petg_red_1000_175_p": 80
-  }
+    "density": {
+        "buddy3d_petg_petgred_1000_175_p": 1.28,
+        "buddy3d_petg_red_1000_175_p": 1.27
+    },
+    "color_hex": {
+        "buddy3d_petg_petgred_1000_175_p": "FF0505",
+        "buddy3d_petg_red_1000_175_p": "FC3714"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_petgred_1000_175_p": null,
+        "buddy3d_petg_red_1000_175_p": 250
+    },
+    "bed_temp": {
+        "buddy3d_petg_petgred_1000_175_p": null,
+        "buddy3d_petg_red_1000_175_p": 80
+    }
 }
 ```
 
@@ -375,32 +386,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_silver_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_petgsilver_1000_175_p`|`PETG {color_name}`|`Silver`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
-|`buddy3d_petg_silver_1000_175_p`|`{color_name}`|`Silver`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_petgsilver_1000_175_p` | `PETG {color_name}` | `Silver`     | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
+| `buddy3d_petg_silver_1000_175_p`     | `{color_name}`      | `Silver`     | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_petgsilver_1000_175_p": 1.28,
-    "buddy3d_petg_silver_1000_175_p": 1.27
-  },
-  "color_hex": {
-    "buddy3d_petg_petgsilver_1000_175_p": "A8B0BD",
-    "buddy3d_petg_silver_1000_175_p": "B0B0B0"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_petgsilver_1000_175_p": null,
-    "buddy3d_petg_silver_1000_175_p": 250
-  },
-  "bed_temp": {
-    "buddy3d_petg_petgsilver_1000_175_p": null,
-    "buddy3d_petg_silver_1000_175_p": 80
-  }
+    "density": {
+        "buddy3d_petg_petgsilver_1000_175_p": 1.28,
+        "buddy3d_petg_silver_1000_175_p": 1.27
+    },
+    "color_hex": {
+        "buddy3d_petg_petgsilver_1000_175_p": "A8B0BD",
+        "buddy3d_petg_silver_1000_175_p": "B0B0B0"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_petgsilver_1000_175_p": null,
+        "buddy3d_petg_silver_1000_175_p": 250
+    },
+    "bed_temp": {
+        "buddy3d_petg_petgsilver_1000_175_p": null,
+        "buddy3d_petg_silver_1000_175_p": 80
+    }
 }
 ```
 
@@ -408,28 +420,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_white_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
-|`buddy3d_petg_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_petgwhite_1000_175_p` | `PETG {color_name}` | `White`      | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
+| `buddy3d_petg_white_1000_175_p`     | `{color_name}`      | `White`      | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_petgwhite_1000_175_p": 1.28,
-    "buddy3d_petg_white_1000_175_p": 1.27
-  },
-  "extruder_temp": {
-    "buddy3d_petg_petgwhite_1000_175_p": null,
-    "buddy3d_petg_white_1000_175_p": 250
-  },
-  "bed_temp": {
-    "buddy3d_petg_petgwhite_1000_175_p": null,
-    "buddy3d_petg_white_1000_175_p": 80
-  }
+    "density": {
+        "buddy3d_petg_petgwhite_1000_175_p": 1.28,
+        "buddy3d_petg_white_1000_175_p": 1.27
+    },
+    "extruder_temp": {
+        "buddy3d_petg_petgwhite_1000_175_p": null,
+        "buddy3d_petg_white_1000_175_p": 250
+    },
+    "bed_temp": {
+        "buddy3d_petg_petgwhite_1000_175_p": null,
+        "buddy3d_petg_white_1000_175_p": 80
+    }
 }
 ```
 
@@ -437,32 +450,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_petg_yellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_petg_petgyellow_1000_175_p`|`PETG {color_name}`|`Yellow`|{"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False|
-|`buddy3d_petg_yellow_1000_175_p`|`{color_name}`|`Yellow`|{"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_petg_petgyellow_1000_175_p` | `PETG {color_name}` | `Yellow`     | {"source_file": "buddy3d.json", "definition_index": 15, "weights": 2, "diameters": 1, "colors": 13, "compiled_records": 26} / False |
+| `buddy3d_petg_yellow_1000_175_p`     | `{color_name}`      | `Yellow`     | {"source_file": "buddy3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "buddy3d_petg_petgyellow_1000_175_p": 1.28,
-    "buddy3d_petg_yellow_1000_175_p": 1.27
-  },
-  "color_hex": {
-    "buddy3d_petg_petgyellow_1000_175_p": "F2DE00",
-    "buddy3d_petg_yellow_1000_175_p": "FFF645"
-  },
-  "extruder_temp": {
-    "buddy3d_petg_petgyellow_1000_175_p": null,
-    "buddy3d_petg_yellow_1000_175_p": 250
-  },
-  "bed_temp": {
-    "buddy3d_petg_petgyellow_1000_175_p": null,
-    "buddy3d_petg_yellow_1000_175_p": 80
-  }
+    "density": {
+        "buddy3d_petg_petgyellow_1000_175_p": 1.28,
+        "buddy3d_petg_yellow_1000_175_p": 1.27
+    },
+    "color_hex": {
+        "buddy3d_petg_petgyellow_1000_175_p": "F2DE00",
+        "buddy3d_petg_yellow_1000_175_p": "FFF645"
+    },
+    "extruder_temp": {
+        "buddy3d_petg_petgyellow_1000_175_p": null,
+        "buddy3d_petg_yellow_1000_175_p": 250
+    },
+    "bed_temp": {
+        "buddy3d_petg_petgyellow_1000_175_p": null,
+        "buddy3d_petg_yellow_1000_175_p": 80
+    }
 }
 ```
 
@@ -470,14 +484,15 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_black_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plablack_1000_175_p` | `PLA {color_name}` | `Black`      | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {}
 ```
@@ -486,20 +501,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_blue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_blue_1000_175_p`    | `{color_name}`     | `Blue`       | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plablue_1000_175_p` | `PLA {color_name}` | `Blue`       | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_blue_1000_175_p": "2187ED",
-    "buddy3d_pla_plablue_1000_175_p": "0099E6"
-  }
+    "color_hex": {
+        "buddy3d_pla_blue_1000_175_p": "2187ED",
+        "buddy3d_pla_plablue_1000_175_p": "0099E6"
+    }
 }
 ```
 
@@ -507,20 +523,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_brown_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_brown_1000_175_p`|`{color_name}`|`Brown`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plabrown_1000_175_p`|`PLA {color_name}`|`Brown`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_brown_1000_175_p`    | `{color_name}`     | `Brown`      | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plabrown_1000_175_p` | `PLA {color_name}` | `Brown`      | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_brown_1000_175_p": "732C00",
-    "buddy3d_pla_plabrown_1000_175_p": "875117"
-  }
+    "color_hex": {
+        "buddy3d_pla_brown_1000_175_p": "732C00",
+        "buddy3d_pla_plabrown_1000_175_p": "875117"
+    }
 }
 ```
 
@@ -528,20 +545,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_green_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plagreen_1000_175_p`|`PLA {color_name}`|`Green`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_green_1000_175_p`    | `{color_name}`     | `Green`      | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plagreen_1000_175_p` | `PLA {color_name}` | `Green`      | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_green_1000_175_p": "40ED60",
-    "buddy3d_pla_plagreen_1000_175_p": "26A648"
-  }
+    "color_hex": {
+        "buddy3d_pla_green_1000_175_p": "40ED60",
+        "buddy3d_pla_plagreen_1000_175_p": "26A648"
+    }
 }
 ```
 
@@ -549,20 +567,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_grey_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_grey_1000_175_p": "B8B7AB",
-    "buddy3d_pla_plagrey_1000_175_p": "B8BAB8"
-  }
+    "color_hex": {
+        "buddy3d_pla_grey_1000_175_p": "B8B7AB",
+        "buddy3d_pla_plagrey_1000_175_p": "B8BAB8"
+    }
 }
 ```
 
@@ -570,20 +589,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_lila_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_lila_1000_175_p`|`{color_name}`|`Lila`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plalila_1000_175_p`|`PLA {color_name}`|`Lila`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_lila_1000_175_p`    | `{color_name}`     | `Lila`       | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plalila_1000_175_p` | `PLA {color_name}` | `Lila`       | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_lila_1000_175_p": "985AE8",
-    "buddy3d_pla_plalila_1000_175_p": "7142A3"
-  }
+    "color_hex": {
+        "buddy3d_pla_lila_1000_175_p": "985AE8",
+        "buddy3d_pla_plalila_1000_175_p": "7142A3"
+    }
 }
 ```
 
@@ -591,20 +611,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_pink_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_pink_1000_175_p`|`{color_name}`|`Pink`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_plapink_1000_175_p`|`PLA {color_name}`|`Pink`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_pink_1000_175_p`    | `{color_name}`     | `Pink`       | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_plapink_1000_175_p` | `PLA {color_name}` | `Pink`       | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_pink_1000_175_p": "FC7ED6",
-    "buddy3d_pla_plapink_1000_175_p": "F6ABD7"
-  }
+    "color_hex": {
+        "buddy3d_pla_pink_1000_175_p": "FC7ED6",
+        "buddy3d_pla_plapink_1000_175_p": "F6ABD7"
+    }
 }
 ```
 
@@ -612,24 +633,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `buddy3d_pla_plaglitterblack/gold_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plaglitterblack/gold_1000_175_p`|`PLA {color_name}`|`Glitter Black/Gold`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
-|`buddy3d_pla_plaglitterblackgold_1000_175_p`|`PLA Glitter {color_name}`|`Black Gold`|{"source_file": "buddy3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-
-
+| ID                                            | Source template            | Source color         | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | -------------------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plaglitterblack/gold_1000_175_p` | `PLA {color_name}`         | `Glitter Black/Gold` | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
+| `buddy3d_pla_plaglitterblackgold_1000_175_p`  | `PLA Glitter {color_name}` | `Black Gold`         | {"source_file": "buddy3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False    |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plaglitterblack/gold_1000_175_p": "000000",
-    "buddy3d_pla_plaglitterblackgold_1000_175_p": "141413"
-  },
-  "pattern": {
-    "buddy3d_pla_plaglitterblack/gold_1000_175_p": null,
-    "buddy3d_pla_plaglitterblackgold_1000_175_p": "sparkle"
-  }
+    "color_hex": {
+        "buddy3d_pla_plaglitterblack/gold_1000_175_p": "000000",
+        "buddy3d_pla_plaglitterblackgold_1000_175_p": "141413"
+    },
+    "pattern": {
+        "buddy3d_pla_plaglitterblack/gold_1000_175_p": null,
+        "buddy3d_pla_plaglitterblackgold_1000_175_p": "sparkle"
+    }
 }
 ```
 
@@ -637,20 +657,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_red_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
-|`buddy3d_pla_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plared_1000_175_p` | `PLA {color_name}` | `Red`        | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
+| `buddy3d_pla_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plared_1000_175_p": "FF0505",
-    "buddy3d_pla_red_1000_175_p": "FF423B"
-  }
+    "color_hex": {
+        "buddy3d_pla_plared_1000_175_p": "FF0505",
+        "buddy3d_pla_red_1000_175_p": "FF423B"
+    }
 }
 ```
 
@@ -658,20 +679,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkblue_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkblue_1000_175_p`|`PLA Silk {color_name}`|`Blue`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplablue_1000_175_p`|`Silk PLA {color_name}`|`Blue`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkblue_1000_175_p` | `PLA Silk {color_name}` | `Blue`       | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplablue_1000_175_p` | `Silk PLA {color_name}` | `Blue`       | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkblue_1000_175_p": "1D95E0",
-    "buddy3d_pla_silkplablue_1000_175_p": "0099E6"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkblue_1000_175_p": "1D95E0",
+        "buddy3d_pla_silkplablue_1000_175_p": "0099E6"
+    }
 }
 ```
 
@@ -679,20 +701,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkbronze_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkbronze_1000_175_p`|`PLA Silk {color_name}`|`Bronze`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplabronze_1000_175_p`|`Silk PLA {color_name}`|`Bronze`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkbronze_1000_175_p` | `PLA Silk {color_name}` | `Bronze`     | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplabronze_1000_175_p` | `Silk PLA {color_name}` | `Bronze`     | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkbronze_1000_175_p": "C99A60",
-    "buddy3d_pla_silkplabronze_1000_175_p": "8C7354"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkbronze_1000_175_p": "C99A60",
+        "buddy3d_pla_silkplabronze_1000_175_p": "8C7354"
+    }
 }
 ```
 
@@ -700,20 +723,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkcopper_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkcopper_1000_175_p`|`PLA Silk {color_name}`|`Copper`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplacopper_1000_175_p`|`Silk PLA {color_name}`|`Copper`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkcopper_1000_175_p` | `PLA Silk {color_name}` | `Copper`     | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplacopper_1000_175_p` | `Silk PLA {color_name}` | `Copper`     | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkcopper_1000_175_p": "E89C74",
-    "buddy3d_pla_silkplacopper_1000_175_p": "863938"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkcopper_1000_175_p": "E89C74",
+        "buddy3d_pla_silkplacopper_1000_175_p": "863938"
+    }
 }
 ```
 
@@ -721,20 +745,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkdarkgold_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkdarkgold_1000_175_p`|`PLA Silk {color_name}`|`Dark Gold`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkpladarkgold_1000_175_p`|`Silk PLA {color_name}`|`Dark gold`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkdarkgold_1000_175_p` | `PLA Silk {color_name}` | `Dark Gold`  | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkpladarkgold_1000_175_p` | `Silk PLA {color_name}` | `Dark gold`  | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkdarkgold_1000_175_p": "DBC63D",
-    "buddy3d_pla_silkpladarkgold_1000_175_p": "F3B400"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkdarkgold_1000_175_p": "DBC63D",
+        "buddy3d_pla_silkpladarkgold_1000_175_p": "F3B400"
+    }
 }
 ```
 
@@ -742,20 +767,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkgold_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkgold_1000_175_p`|`PLA Silk {color_name}`|`Gold`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplagold_1000_175_p`|`Silk PLA {color_name}`|`Gold`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkgold_1000_175_p` | `PLA Silk {color_name}` | `Gold`       | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplagold_1000_175_p` | `Silk PLA {color_name}` | `Gold`       | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkgold_1000_175_p": "FFD500",
-    "buddy3d_pla_silkplagold_1000_175_p": "F6C500"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkgold_1000_175_p": "FFD500",
+        "buddy3d_pla_silkplagold_1000_175_p": "F6C500"
+    }
 }
 ```
 
@@ -763,20 +789,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkiceblue_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkiceblue_1000_175_p`|`PLA Silk {color_name}`|`Ice Blue`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplaiceblue_1000_175_p`|`Silk PLA {color_name}`|`Ice Blue`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkiceblue_1000_175_p` | `PLA Silk {color_name}` | `Ice Blue`   | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplaiceblue_1000_175_p` | `Silk PLA {color_name}` | `Ice Blue`   | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkiceblue_1000_175_p": "96DEFF",
-    "buddy3d_pla_silkplaiceblue_1000_175_p": "39B9DB"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkiceblue_1000_175_p": "96DEFF",
+        "buddy3d_pla_silkplaiceblue_1000_175_p": "39B9DB"
+    }
 }
 ```
 
@@ -784,20 +811,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkpink_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkpink_1000_175_p`|`PLA Silk {color_name}`|`Pink`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplapink_1000_175_p`|`Silk PLA {color_name}`|`Pink`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkpink_1000_175_p` | `PLA Silk {color_name}` | `Pink`       | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplapink_1000_175_p` | `Silk PLA {color_name}` | `Pink`       | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkpink_1000_175_p": "FC62B9",
-    "buddy3d_pla_silkplapink_1000_175_p": "FC6D8E"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkpink_1000_175_p": "FC62B9",
+        "buddy3d_pla_silkplapink_1000_175_p": "FC6D8E"
+    }
 }
 ```
 
@@ -805,20 +833,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkred_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkred_1000_175_p`|`PLA Silk {color_name}`|`Red`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplared_1000_175_p`|`Silk PLA {color_name}`|`Red`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                  | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkred_1000_175_p` | `PLA Silk {color_name}` | `Red`        | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplared_1000_175_p` | `Silk PLA {color_name}` | `Red`        | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkred_1000_175_p": "F55858",
-    "buddy3d_pla_silkplared_1000_175_p": "FF0505"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkred_1000_175_p": "F55858",
+        "buddy3d_pla_silkplared_1000_175_p": "FF0505"
+    }
 }
 ```
 
@@ -826,20 +855,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkrose_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkrose_1000_175_p`|`PLA Silk {color_name}`|`Rose`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplarose_1000_175_p`|`Silk PLA {color_name}`|`Rose`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkrose_1000_175_p` | `PLA Silk {color_name}` | `Rose`       | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplarose_1000_175_p` | `Silk PLA {color_name}` | `Rose`       | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkrose_1000_175_p": "F08BC9",
-    "buddy3d_pla_silkplarose_1000_175_p": "D93382"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkrose_1000_175_p": "F08BC9",
+        "buddy3d_pla_silkplarose_1000_175_p": "D93382"
+    }
 }
 ```
 
@@ -847,20 +877,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkultraviolet_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkultraviolet_1000_175_p`|`PLA Silk {color_name}`|`Ultra Violet`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplaultraviolet_1000_175_p`|`Silk PLA {color_name}`|`Ultra Violet`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                          | Source template         | Source color   | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ----------------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkultraviolet_1000_175_p` | `PLA Silk {color_name}` | `Ultra Violet` | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplaultraviolet_1000_175_p` | `Silk PLA {color_name}` | `Ultra Violet` | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkultraviolet_1000_175_p": "A328D4",
-    "buddy3d_pla_silkplaultraviolet_1000_175_p": "7769BC"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkultraviolet_1000_175_p": "A328D4",
+        "buddy3d_pla_silkplaultraviolet_1000_175_p": "7769BC"
+    }
 }
 ```
 
@@ -868,20 +899,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_plasilkwhite_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilkwhite_1000_175_p`|`PLA Silk {color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
-|`buddy3d_pla_silkplawhite_1000_175_p`|`Silk PLA {color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilkwhite_1000_175_p` | `PLA Silk {color_name}` | `White`      | {"source_file": "buddy3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
+| `buddy3d_pla_silkplawhite_1000_175_p` | `Silk PLA {color_name}` | `White`      | {"source_file": "buddy3d.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilkwhite_1000_175_p": "F5F5F5",
-    "buddy3d_pla_silkplawhite_1000_175_p": "FFFFFF"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilkwhite_1000_175_p": "F5F5F5",
+        "buddy3d_pla_silkplawhite_1000_175_p": "FFFFFF"
+    }
 }
 ```
 
@@ -889,20 +921,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_silver_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plasilver_1000_175_p`|`PLA {color_name}`|`Silver`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
-|`buddy3d_pla_silver_1000_175_p`|`{color_name}`|`Silver`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plasilver_1000_175_p` | `PLA {color_name}` | `Silver`     | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
+| `buddy3d_pla_silver_1000_175_p`    | `{color_name}`     | `Silver`     | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plasilver_1000_175_p": "A8B0BD",
-    "buddy3d_pla_silver_1000_175_p": "A6A6A6"
-  }
+    "color_hex": {
+        "buddy3d_pla_plasilver_1000_175_p": "A8B0BD",
+        "buddy3d_pla_silver_1000_175_p": "A6A6A6"
+    }
 }
 ```
 
@@ -910,20 +943,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_white_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
-|`buddy3d_pla_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_plawhite_1000_175_p` | `PLA {color_name}` | `White`      | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
+| `buddy3d_pla_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_plawhite_1000_175_p": "FFFFFF",
-    "buddy3d_pla_white_1000_175_p": "FAFAFA"
-  }
+    "color_hex": {
+        "buddy3d_pla_plawhite_1000_175_p": "FFFFFF",
+        "buddy3d_pla_white_1000_175_p": "FAFAFA"
+    }
 }
 ```
 
@@ -931,20 +965,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `buddy3d_pla_yellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`buddy3d_pla_playellow_1000_175_p`|`PLA {color_name}`|`Yellow`|{"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
-|`buddy3d_pla_yellow_1000_175_p`|`{color_name}`|`Yellow`|{"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `buddy3d_pla_playellow_1000_175_p` | `PLA {color_name}` | `Yellow`     | {"source_file": "buddy3d.json", "definition_index": 17, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
+| `buddy3d_pla_yellow_1000_175_p`    | `{color_name}`     | `Yellow`     | {"source_file": "buddy3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False  |
 
 owner-pattern override: older well-formed one-weight family retained over R4 Cartesian weight x color expansion; no unique variants changed
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "buddy3d_pla_playellow_1000_175_p": "F2DE00",
-    "buddy3d_pla_yellow_1000_175_p": "F7EC13"
-  }
+    "color_hex": {
+        "buddy3d_pla_playellow_1000_175_p": "F2DE00",
+        "buddy3d_pla_yellow_1000_175_p": "F7EC13"
+    }
 }
 ```
 
@@ -952,8 +987,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

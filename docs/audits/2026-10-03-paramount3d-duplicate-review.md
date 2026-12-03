@@ -18,122 +18,122 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`paramount3d_abs_abs(autobotblue)_1000_175_p`|`paramount3d_abs_paramount3dabsautobotblue_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Autobot Blue)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(battleshipgray)_1000_175_p`|`paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Battleship Gray)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(black)_1000_175_p`|`paramount3d_abs_paramount3dabsblack_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Black)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(blackcherry)_1000_175_p`|`paramount3d_abs_paramount3dabsblackcherry_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Black Cherry)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(britishracinggreen)_1000_175_p`|`paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (British Racing Green)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(castlelimestonegray)_1000_175_p`|`paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Castle Limestone Gray)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(clear)_1000_175_p`|`paramount3d_abs_paramount3dabsclear_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Clear)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(decepticonpurple)_1000_175_p`|`paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Decepticon Purple)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(enzored)_1000_175_p`|`paramount3d_abs_paramount3dabsenzored_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Enzo Red)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(fighterjetblue)_1000_175_p`|`paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Fighter Jet Blue)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(gamecartridgegray)_1000_175_p`|`paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Game Cartridge Gray)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(goldkrugerrand)_1000_175_p`|`paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Gold Krugerrand)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(graphitegray)_1000_175_p`|`paramount3d_abs_paramount3dabsgraphitegray_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Graphite Gray)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(harajukupink)_1000_175_p`|`paramount3d_abs_paramount3dabsharajukupink_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Harajuku Pink)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(ironred)_1000_175_p`|`paramount3d_abs_paramount3dabsironred_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Iron Red)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(mclarenorange)_1000_175_p`|`paramount3d_abs_paramount3dabsmclarenorange_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (McLaren Orange)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(midcenturymodernteal)_1000_175_p`|`paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Mid Century Modern Teal)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(militarygreen)_1000_175_p`|`paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Military Green)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(militarykhaki)_1000_175_p`|`paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Military Khaki)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(militarymbtbrown)_1000_175_p`|`paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Military MBT Brown)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(primordialearth)_1000_175_p`|`paramount3d_abs_paramount3dabsprimordialearth_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Primordial Earth)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(prototypegray)_1000_175_p`|`paramount3d_abs_paramount3dabsprototypegray_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Prototype Gray)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(silverdollar)_1000_175_p`|`paramount3d_abs_paramount3dabssilverdollar_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Silver Dollar)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(simpsonyellow)_1000_175_p`|`paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Simpson Yellow)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p`|`paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Dark Complexion)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(skin-faircomplexion)_1000_175_p`|`paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Fair Complexion)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(skin-ivory)_1000_175_p`|`paramount3d_abs_paramount3dabsskin-ivory_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Ivory)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(skin-universalbeige)_1000_175_p`|`paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Universal Beige)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(steelgray)_1000_175_p`|`paramount3d_abs_paramount3dabssteelgray_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Steel Gray)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(terracotta)_1000_175_p`|`paramount3d_abs_paramount3dabsterracotta_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Terra Cotta)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_abs_abs(white)_1000_175_p`|`paramount3d_abs_paramount3dabswhite_1000_175_p`|`paramount3d.json::Paramount 3D::ABS {color_name}::ABS (White)::ABS::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(black)_1000_175_p`|`paramount3d_asa_paramount3dasablack_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Black)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(decepticonpurple)_1000_175_p`|`paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Decepticon Purple)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(enzored)_1000_175_p`|`paramount3d_asa_paramount3dasaenzored_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Enzo Red)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(graphitegray)_1000_175_p`|`paramount3d_asa_paramount3dasagraphitegray_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Graphite Gray)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(ironred)_1000_175_p`|`paramount3d_asa_paramount3dasaironred_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Iron Red)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(mclarenorange)_1000_175_p`|`paramount3d_asa_paramount3dasamclarenorange_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (McLaren Orange)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(militarygreen)_1000_175_p`|`paramount3d_asa_paramount3dasamilitarygreen_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Military Green)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(militarykhaki)_1000_175_p`|`paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Military Khaki)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(primordialearth)_1000_175_p`|`paramount3d_asa_paramount3dasaprimordialearth_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Primordial Earth)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(stealthgray)_1000_175_p`|`paramount3d_asa_paramount3dasastealthgray_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Stealth Gray)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(vaporgray)_1000_175_p`|`paramount3d_asa_paramount3dasavaporgray_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Vapor Gray)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_asa_asa(white)_1000_175_p`|`paramount3d_asa_paramount3dasawhite_1000_175_p`|`paramount3d.json::Paramount 3D::ASA {color_name}::ASA (White)::ASA::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(autobotblue)_1000_175_p`|`paramount3d_petg_paramount3dpetgautobotblue_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Autobot Blue)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(black)_1000_175_p`|`paramount3d_petg_paramount3dpetgblack_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Black)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(blackcherry)_1000_175_p`|`paramount3d_petg_paramount3dpetgblackcherry_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Black Cherry)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(britishracinggreen)_1000_175_p`|`paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (British Racing Green)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(castlelimestonegray)_1000_175_p`|`paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Castle Limestone Gray)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(decepticonpurple)_1000_175_p`|`paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Decepticon Purple)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(eggyolkyellow)_1000_175_p`|`paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Egg Yolk Yellow)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(enzored)_1000_175_p`|`paramount3d_petg_paramount3dpetgenzored_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Enzo Red)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(fighterjetblue)_1000_175_p`|`paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Fighter Jet Blue)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(graphitegray)_1000_175_p`|`paramount3d_petg_paramount3dpetggraphitegray_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Graphite Gray)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(hannibalred)_1000_175_p`|`paramount3d_petg_paramount3dpetghannibalred_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Hannibal Red)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(harajukupink)_1000_175_p`|`paramount3d_petg_paramount3dpetgharajukupink_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Harajuku Pink)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(ironred)_1000_175_p`|`paramount3d_petg_paramount3dpetgironred_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Iron Red)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(mclarenorange)_1000_175_p`|`paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (McLaren Orange)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(midcenturymodernteal)_1000_175_p`|`paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Mid Century Modern Teal)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(militarygreen)_1000_175_p`|`paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Military Green)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(militarykhaki)_1000_175_p`|`paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Military Khaki)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(militarymbtbrown)_1000_175_p`|`paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Military MBT Brown)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(primordialearth)_1000_175_p`|`paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Primordial Earth)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(prototypegray)_1000_175_p`|`paramount3d_petg_paramount3dpetgprototypegray_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Prototype Gray)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(simpsonyellow)_1000_175_p`|`paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Simpson Yellow)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(skin-ivory)_1000_175_p`|`paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Skin - Ivory)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(skin-universalbeige)_1000_175_p`|`paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Skin - Universal Beige)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(stealthgray)_1000_175_p`|`paramount3d_petg_paramount3dpetgstealthgray_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Stealth Gray)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(terracopper)_1000_175_p`|`paramount3d_petg_paramount3dpetgterracopper_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Terra Copper)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_petg_petg(white)_1000_175_p`|`paramount3d_petg_paramount3dpetgwhite_1000_175_p`|`paramount3d.json::Paramount 3D::PETG {color_name}::PETG (White)::PETG::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(autobotblue)_1000_175_p`|`paramount3d_pla_paramount3dplaautobotblue_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Autobot Blue)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(battleshipgray)_1000_175_p`|`paramount3d_pla_paramount3dplabattleshipgray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Battleship Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(black)_1000_175_p`|`paramount3d_pla_paramount3dplablack_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Black)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(blackcherry)_1000_175_p`|`paramount3d_pla_paramount3dplablackcherry_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Black Cherry)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(britishracinggreen)_1000_175_p`|`paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (British Racing Green)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(cadetblue)_1000_175_p`|`paramount3d_pla_paramount3dplacadetblue_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Cadet Blue)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(caribbeancoral)_1000_175_p`|`paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Caribbean Coral)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(castlelimestonegray)_1000_175_p`|`paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Castle Limestone Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(decepticonpurple)_1000_175_p`|`paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Decepticon Purple)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(eggyolkyellow)_1000_175_p`|`paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Egg Yolk Yellow)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(enzored)_1000_175_p`|`paramount3d_pla_paramount3dplaenzored_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Enzo Red)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(fighterjetblue)_1000_175_p`|`paramount3d_pla_paramount3dplafighterjetblue_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Fighter Jet Blue)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(gamecartridgegray)_1000_175_p`|`paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Game Cartridge Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(geodeblack)_1000_175_p`|`paramount3d_pla_paramount3dplageodeblack_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Geode Black)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(goldkrugerrand)_1000_175_p`|`paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Gold Krugerrand)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(graphitegray)_1000_175_p`|`paramount3d_pla_paramount3dplagraphitegray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Graphite Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p`|`paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Great Depression Jadeite)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(hannibalred)_1000_175_p`|`paramount3d_pla_paramount3dplahannibalred_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Hannibal Red)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(harajukupink)_1000_175_p`|`paramount3d_pla_paramount3dplaharajukupink_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Harajuku Pink)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(ironred)_1000_175_p`|`paramount3d_pla_paramount3dplaironred_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Iron Red)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(ivory)_1000_175_p`|`paramount3d_pla_paramount3dplaivory_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Ivory)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(karnaksandstone)_1000_175_p`|`paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Karnak Sandstone)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(leviathanbluegreen)_1000_175_p`|`paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Leviathan Blue Green)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(mclarenorange)_1000_175_p`|`paramount3d_pla_paramount3dplamclarenorange_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (McLaren Orange)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(medusastonegray)_1000_175_p`|`paramount3d_pla_paramount3dplamedusastonegray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Medusa Stone Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(midcenturyteal)_1000_175_p`|`paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Mid Century Teal)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(militarygreen)_1000_175_p`|`paramount3d_pla_paramount3dplamilitarygreen_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Military Green)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(militarykhaki)_1000_175_p`|`paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Military Khaki)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(militarymbtbrown)_1000_175_p`|`paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Military MBT Brown)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(primordialearth)_1000_175_p`|`paramount3d_pla_paramount3dplaprimordialearth_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Primordial Earth)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(prototypegray)_1000_175_p`|`paramount3d_pla_paramount3dplaprototypegray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Prototype Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(silverdollar)_1000_175_p`|`paramount3d_pla_paramount3dplasilverdollar_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Silver Dollar)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(simpsonyellow)_1000_175_p`|`paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Simpson Yellow)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p`|`paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Dark Complexion)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p`|`paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Deep Complexion)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(skin-faircomplexion)_1000_175_p`|`paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Fair Complexion)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(skin-universalbeige)_1000_175_p`|`paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Universal Beige)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(standrewsgreen)_1000_175_p`|`paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (St Andrews Green)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(stealthgray)_1000_175_p`|`paramount3d_pla_paramount3dplastealthgray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Stealth Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(steelgray)_1000_175_p`|`paramount3d_pla_paramount3dplasteelgray_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Steel Gray)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(terracopper)_1000_175_p`|`paramount3d_pla_paramount3dplaterracopper_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Terra Copper)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(terracotta)_1000_175_p`|`paramount3d_pla_paramount3dplaterracotta_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Terra Cotta)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p`|`paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Tuxedo Midnight Blue)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(volcanoorange)_1000_175_p`|`paramount3d_pla_paramount3dplavolcanoorange_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Volcano Orange)::PLA::1000::1.75::plastic::False`|
-|`paramount3d_pla_pla(white)_1000_175_p`|`paramount3d_pla_paramount3dplawhite_1000_175_p`|`paramount3d.json::Paramount 3D::PLA {color_name}::PLA (White)::PLA::1000::1.75::plastic::False`|
+| Retired ID                                               | Survivor                                                          | Original baseline key                                                                                                 |
+| -------------------------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(autobotblue)_1000_175_p`            | `paramount3d_abs_paramount3dabsautobotblue_1000_175_p`            | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Autobot Blue)::ABS::1000::1.75::plastic::False`               |
+| `paramount3d_abs_abs(battleshipgray)_1000_175_p`         | `paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p`         | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Battleship Gray)::ABS::1000::1.75::plastic::False`            |
+| `paramount3d_abs_abs(black)_1000_175_p`                  | `paramount3d_abs_paramount3dabsblack_1000_175_p`                  | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Black)::ABS::1000::1.75::plastic::False`                      |
+| `paramount3d_abs_abs(blackcherry)_1000_175_p`            | `paramount3d_abs_paramount3dabsblackcherry_1000_175_p`            | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Black Cherry)::ABS::1000::1.75::plastic::False`               |
+| `paramount3d_abs_abs(britishracinggreen)_1000_175_p`     | `paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p`     | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (British Racing Green)::ABS::1000::1.75::plastic::False`       |
+| `paramount3d_abs_abs(castlelimestonegray)_1000_175_p`    | `paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p`    | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Castle Limestone Gray)::ABS::1000::1.75::plastic::False`      |
+| `paramount3d_abs_abs(clear)_1000_175_p`                  | `paramount3d_abs_paramount3dabsclear_1000_175_p`                  | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Clear)::ABS::1000::1.75::plastic::False`                      |
+| `paramount3d_abs_abs(decepticonpurple)_1000_175_p`       | `paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p`       | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Decepticon Purple)::ABS::1000::1.75::plastic::False`          |
+| `paramount3d_abs_abs(enzored)_1000_175_p`                | `paramount3d_abs_paramount3dabsenzored_1000_175_p`                | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Enzo Red)::ABS::1000::1.75::plastic::False`                   |
+| `paramount3d_abs_abs(fighterjetblue)_1000_175_p`         | `paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p`         | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Fighter Jet Blue)::ABS::1000::1.75::plastic::False`           |
+| `paramount3d_abs_abs(gamecartridgegray)_1000_175_p`      | `paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p`      | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Game Cartridge Gray)::ABS::1000::1.75::plastic::False`        |
+| `paramount3d_abs_abs(goldkrugerrand)_1000_175_p`         | `paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p`         | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Gold Krugerrand)::ABS::1000::1.75::plastic::False`            |
+| `paramount3d_abs_abs(graphitegray)_1000_175_p`           | `paramount3d_abs_paramount3dabsgraphitegray_1000_175_p`           | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Graphite Gray)::ABS::1000::1.75::plastic::False`              |
+| `paramount3d_abs_abs(harajukupink)_1000_175_p`           | `paramount3d_abs_paramount3dabsharajukupink_1000_175_p`           | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Harajuku Pink)::ABS::1000::1.75::plastic::False`              |
+| `paramount3d_abs_abs(ironred)_1000_175_p`                | `paramount3d_abs_paramount3dabsironred_1000_175_p`                | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Iron Red)::ABS::1000::1.75::plastic::False`                   |
+| `paramount3d_abs_abs(mclarenorange)_1000_175_p`          | `paramount3d_abs_paramount3dabsmclarenorange_1000_175_p`          | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (McLaren Orange)::ABS::1000::1.75::plastic::False`             |
+| `paramount3d_abs_abs(midcenturymodernteal)_1000_175_p`   | `paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p`   | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Mid Century Modern Teal)::ABS::1000::1.75::plastic::False`    |
+| `paramount3d_abs_abs(militarygreen)_1000_175_p`          | `paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p`          | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Military Green)::ABS::1000::1.75::plastic::False`             |
+| `paramount3d_abs_abs(militarykhaki)_1000_175_p`          | `paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p`          | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Military Khaki)::ABS::1000::1.75::plastic::False`             |
+| `paramount3d_abs_abs(militarymbtbrown)_1000_175_p`       | `paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p`       | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Military MBT Brown)::ABS::1000::1.75::plastic::False`         |
+| `paramount3d_abs_abs(primordialearth)_1000_175_p`        | `paramount3d_abs_paramount3dabsprimordialearth_1000_175_p`        | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Primordial Earth)::ABS::1000::1.75::plastic::False`           |
+| `paramount3d_abs_abs(prototypegray)_1000_175_p`          | `paramount3d_abs_paramount3dabsprototypegray_1000_175_p`          | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Prototype Gray)::ABS::1000::1.75::plastic::False`             |
+| `paramount3d_abs_abs(silverdollar)_1000_175_p`           | `paramount3d_abs_paramount3dabssilverdollar_1000_175_p`           | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Silver Dollar)::ABS::1000::1.75::plastic::False`              |
+| `paramount3d_abs_abs(simpsonyellow)_1000_175_p`          | `paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p`          | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Simpson Yellow)::ABS::1000::1.75::plastic::False`             |
+| `paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p`    | `paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p`    | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Dark Complexion)::ABS::1000::1.75::plastic::False`     |
+| `paramount3d_abs_abs(skin-faircomplexion)_1000_175_p`    | `paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p`    | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Fair Complexion)::ABS::1000::1.75::plastic::False`     |
+| `paramount3d_abs_abs(skin-ivory)_1000_175_p`             | `paramount3d_abs_paramount3dabsskin-ivory_1000_175_p`             | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Ivory)::ABS::1000::1.75::plastic::False`               |
+| `paramount3d_abs_abs(skin-universalbeige)_1000_175_p`    | `paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p`    | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Skin - Universal Beige)::ABS::1000::1.75::plastic::False`     |
+| `paramount3d_abs_abs(steelgray)_1000_175_p`              | `paramount3d_abs_paramount3dabssteelgray_1000_175_p`              | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Steel Gray)::ABS::1000::1.75::plastic::False`                 |
+| `paramount3d_abs_abs(terracotta)_1000_175_p`             | `paramount3d_abs_paramount3dabsterracotta_1000_175_p`             | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (Terra Cotta)::ABS::1000::1.75::plastic::False`                |
+| `paramount3d_abs_abs(white)_1000_175_p`                  | `paramount3d_abs_paramount3dabswhite_1000_175_p`                  | `paramount3d.json::Paramount 3D::ABS {color_name}::ABS (White)::ABS::1000::1.75::plastic::False`                      |
+| `paramount3d_asa_asa(black)_1000_175_p`                  | `paramount3d_asa_paramount3dasablack_1000_175_p`                  | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Black)::ASA::1000::1.75::plastic::False`                      |
+| `paramount3d_asa_asa(decepticonpurple)_1000_175_p`       | `paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p`       | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Decepticon Purple)::ASA::1000::1.75::plastic::False`          |
+| `paramount3d_asa_asa(enzored)_1000_175_p`                | `paramount3d_asa_paramount3dasaenzored_1000_175_p`                | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Enzo Red)::ASA::1000::1.75::plastic::False`                   |
+| `paramount3d_asa_asa(graphitegray)_1000_175_p`           | `paramount3d_asa_paramount3dasagraphitegray_1000_175_p`           | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Graphite Gray)::ASA::1000::1.75::plastic::False`              |
+| `paramount3d_asa_asa(ironred)_1000_175_p`                | `paramount3d_asa_paramount3dasaironred_1000_175_p`                | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Iron Red)::ASA::1000::1.75::plastic::False`                   |
+| `paramount3d_asa_asa(mclarenorange)_1000_175_p`          | `paramount3d_asa_paramount3dasamclarenorange_1000_175_p`          | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (McLaren Orange)::ASA::1000::1.75::plastic::False`             |
+| `paramount3d_asa_asa(militarygreen)_1000_175_p`          | `paramount3d_asa_paramount3dasamilitarygreen_1000_175_p`          | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Military Green)::ASA::1000::1.75::plastic::False`             |
+| `paramount3d_asa_asa(militarykhaki)_1000_175_p`          | `paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p`          | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Military Khaki)::ASA::1000::1.75::plastic::False`             |
+| `paramount3d_asa_asa(primordialearth)_1000_175_p`        | `paramount3d_asa_paramount3dasaprimordialearth_1000_175_p`        | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Primordial Earth)::ASA::1000::1.75::plastic::False`           |
+| `paramount3d_asa_asa(stealthgray)_1000_175_p`            | `paramount3d_asa_paramount3dasastealthgray_1000_175_p`            | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Stealth Gray)::ASA::1000::1.75::plastic::False`               |
+| `paramount3d_asa_asa(vaporgray)_1000_175_p`              | `paramount3d_asa_paramount3dasavaporgray_1000_175_p`              | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (Vapor Gray)::ASA::1000::1.75::plastic::False`                 |
+| `paramount3d_asa_asa(white)_1000_175_p`                  | `paramount3d_asa_paramount3dasawhite_1000_175_p`                  | `paramount3d.json::Paramount 3D::ASA {color_name}::ASA (White)::ASA::1000::1.75::plastic::False`                      |
+| `paramount3d_petg_petg(autobotblue)_1000_175_p`          | `paramount3d_petg_paramount3dpetgautobotblue_1000_175_p`          | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Autobot Blue)::PETG::1000::1.75::plastic::False`            |
+| `paramount3d_petg_petg(black)_1000_175_p`                | `paramount3d_petg_paramount3dpetgblack_1000_175_p`                | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Black)::PETG::1000::1.75::plastic::False`                   |
+| `paramount3d_petg_petg(blackcherry)_1000_175_p`          | `paramount3d_petg_paramount3dpetgblackcherry_1000_175_p`          | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Black Cherry)::PETG::1000::1.75::plastic::False`            |
+| `paramount3d_petg_petg(britishracinggreen)_1000_175_p`   | `paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p`   | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (British Racing Green)::PETG::1000::1.75::plastic::False`    |
+| `paramount3d_petg_petg(castlelimestonegray)_1000_175_p`  | `paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p`  | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Castle Limestone Gray)::PETG::1000::1.75::plastic::False`   |
+| `paramount3d_petg_petg(decepticonpurple)_1000_175_p`     | `paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p`     | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Decepticon Purple)::PETG::1000::1.75::plastic::False`       |
+| `paramount3d_petg_petg(eggyolkyellow)_1000_175_p`        | `paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p`        | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Egg Yolk Yellow)::PETG::1000::1.75::plastic::False`         |
+| `paramount3d_petg_petg(enzored)_1000_175_p`              | `paramount3d_petg_paramount3dpetgenzored_1000_175_p`              | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Enzo Red)::PETG::1000::1.75::plastic::False`                |
+| `paramount3d_petg_petg(fighterjetblue)_1000_175_p`       | `paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p`       | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Fighter Jet Blue)::PETG::1000::1.75::plastic::False`        |
+| `paramount3d_petg_petg(graphitegray)_1000_175_p`         | `paramount3d_petg_paramount3dpetggraphitegray_1000_175_p`         | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Graphite Gray)::PETG::1000::1.75::plastic::False`           |
+| `paramount3d_petg_petg(hannibalred)_1000_175_p`          | `paramount3d_petg_paramount3dpetghannibalred_1000_175_p`          | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Hannibal Red)::PETG::1000::1.75::plastic::False`            |
+| `paramount3d_petg_petg(harajukupink)_1000_175_p`         | `paramount3d_petg_paramount3dpetgharajukupink_1000_175_p`         | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Harajuku Pink)::PETG::1000::1.75::plastic::False`           |
+| `paramount3d_petg_petg(ironred)_1000_175_p`              | `paramount3d_petg_paramount3dpetgironred_1000_175_p`              | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Iron Red)::PETG::1000::1.75::plastic::False`                |
+| `paramount3d_petg_petg(mclarenorange)_1000_175_p`        | `paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p`        | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (McLaren Orange)::PETG::1000::1.75::plastic::False`          |
+| `paramount3d_petg_petg(midcenturymodernteal)_1000_175_p` | `paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p` | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Mid Century Modern Teal)::PETG::1000::1.75::plastic::False` |
+| `paramount3d_petg_petg(militarygreen)_1000_175_p`        | `paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p`        | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Military Green)::PETG::1000::1.75::plastic::False`          |
+| `paramount3d_petg_petg(militarykhaki)_1000_175_p`        | `paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p`        | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Military Khaki)::PETG::1000::1.75::plastic::False`          |
+| `paramount3d_petg_petg(militarymbtbrown)_1000_175_p`     | `paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p`     | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Military MBT Brown)::PETG::1000::1.75::plastic::False`      |
+| `paramount3d_petg_petg(primordialearth)_1000_175_p`      | `paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p`      | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Primordial Earth)::PETG::1000::1.75::plastic::False`        |
+| `paramount3d_petg_petg(prototypegray)_1000_175_p`        | `paramount3d_petg_paramount3dpetgprototypegray_1000_175_p`        | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Prototype Gray)::PETG::1000::1.75::plastic::False`          |
+| `paramount3d_petg_petg(simpsonyellow)_1000_175_p`        | `paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p`        | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Simpson Yellow)::PETG::1000::1.75::plastic::False`          |
+| `paramount3d_petg_petg(skin-ivory)_1000_175_p`           | `paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p`           | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Skin - Ivory)::PETG::1000::1.75::plastic::False`            |
+| `paramount3d_petg_petg(skin-universalbeige)_1000_175_p`  | `paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p`  | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Skin - Universal Beige)::PETG::1000::1.75::plastic::False`  |
+| `paramount3d_petg_petg(stealthgray)_1000_175_p`          | `paramount3d_petg_paramount3dpetgstealthgray_1000_175_p`          | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Stealth Gray)::PETG::1000::1.75::plastic::False`            |
+| `paramount3d_petg_petg(terracopper)_1000_175_p`          | `paramount3d_petg_paramount3dpetgterracopper_1000_175_p`          | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (Terra Copper)::PETG::1000::1.75::plastic::False`            |
+| `paramount3d_petg_petg(white)_1000_175_p`                | `paramount3d_petg_paramount3dpetgwhite_1000_175_p`                | `paramount3d.json::Paramount 3D::PETG {color_name}::PETG (White)::PETG::1000::1.75::plastic::False`                   |
+| `paramount3d_pla_pla(autobotblue)_1000_175_p`            | `paramount3d_pla_paramount3dplaautobotblue_1000_175_p`            | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Autobot Blue)::PLA::1000::1.75::plastic::False`               |
+| `paramount3d_pla_pla(battleshipgray)_1000_175_p`         | `paramount3d_pla_paramount3dplabattleshipgray_1000_175_p`         | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Battleship Gray)::PLA::1000::1.75::plastic::False`            |
+| `paramount3d_pla_pla(black)_1000_175_p`                  | `paramount3d_pla_paramount3dplablack_1000_175_p`                  | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Black)::PLA::1000::1.75::plastic::False`                      |
+| `paramount3d_pla_pla(blackcherry)_1000_175_p`            | `paramount3d_pla_paramount3dplablackcherry_1000_175_p`            | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Black Cherry)::PLA::1000::1.75::plastic::False`               |
+| `paramount3d_pla_pla(britishracinggreen)_1000_175_p`     | `paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p`     | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (British Racing Green)::PLA::1000::1.75::plastic::False`       |
+| `paramount3d_pla_pla(cadetblue)_1000_175_p`              | `paramount3d_pla_paramount3dplacadetblue_1000_175_p`              | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Cadet Blue)::PLA::1000::1.75::plastic::False`                 |
+| `paramount3d_pla_pla(caribbeancoral)_1000_175_p`         | `paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p`         | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Caribbean Coral)::PLA::1000::1.75::plastic::False`            |
+| `paramount3d_pla_pla(castlelimestonegray)_1000_175_p`    | `paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p`    | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Castle Limestone Gray)::PLA::1000::1.75::plastic::False`      |
+| `paramount3d_pla_pla(decepticonpurple)_1000_175_p`       | `paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p`       | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Decepticon Purple)::PLA::1000::1.75::plastic::False`          |
+| `paramount3d_pla_pla(eggyolkyellow)_1000_175_p`          | `paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Egg Yolk Yellow)::PLA::1000::1.75::plastic::False`            |
+| `paramount3d_pla_pla(enzored)_1000_175_p`                | `paramount3d_pla_paramount3dplaenzored_1000_175_p`                | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Enzo Red)::PLA::1000::1.75::plastic::False`                   |
+| `paramount3d_pla_pla(fighterjetblue)_1000_175_p`         | `paramount3d_pla_paramount3dplafighterjetblue_1000_175_p`         | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Fighter Jet Blue)::PLA::1000::1.75::plastic::False`           |
+| `paramount3d_pla_pla(gamecartridgegray)_1000_175_p`      | `paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p`      | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Game Cartridge Gray)::PLA::1000::1.75::plastic::False`        |
+| `paramount3d_pla_pla(geodeblack)_1000_175_p`             | `paramount3d_pla_paramount3dplageodeblack_1000_175_p`             | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Geode Black)::PLA::1000::1.75::plastic::False`                |
+| `paramount3d_pla_pla(goldkrugerrand)_1000_175_p`         | `paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p`         | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Gold Krugerrand)::PLA::1000::1.75::plastic::False`            |
+| `paramount3d_pla_pla(graphitegray)_1000_175_p`           | `paramount3d_pla_paramount3dplagraphitegray_1000_175_p`           | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Graphite Gray)::PLA::1000::1.75::plastic::False`              |
+| `paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p` | `paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p` | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Great Depression Jadeite)::PLA::1000::1.75::plastic::False`   |
+| `paramount3d_pla_pla(hannibalred)_1000_175_p`            | `paramount3d_pla_paramount3dplahannibalred_1000_175_p`            | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Hannibal Red)::PLA::1000::1.75::plastic::False`               |
+| `paramount3d_pla_pla(harajukupink)_1000_175_p`           | `paramount3d_pla_paramount3dplaharajukupink_1000_175_p`           | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Harajuku Pink)::PLA::1000::1.75::plastic::False`              |
+| `paramount3d_pla_pla(ironred)_1000_175_p`                | `paramount3d_pla_paramount3dplaironred_1000_175_p`                | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Iron Red)::PLA::1000::1.75::plastic::False`                   |
+| `paramount3d_pla_pla(ivory)_1000_175_p`                  | `paramount3d_pla_paramount3dplaivory_1000_175_p`                  | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Ivory)::PLA::1000::1.75::plastic::False`                      |
+| `paramount3d_pla_pla(karnaksandstone)_1000_175_p`        | `paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p`        | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Karnak Sandstone)::PLA::1000::1.75::plastic::False`           |
+| `paramount3d_pla_pla(leviathanbluegreen)_1000_175_p`     | `paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p`     | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Leviathan Blue Green)::PLA::1000::1.75::plastic::False`       |
+| `paramount3d_pla_pla(mclarenorange)_1000_175_p`          | `paramount3d_pla_paramount3dplamclarenorange_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (McLaren Orange)::PLA::1000::1.75::plastic::False`             |
+| `paramount3d_pla_pla(medusastonegray)_1000_175_p`        | `paramount3d_pla_paramount3dplamedusastonegray_1000_175_p`        | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Medusa Stone Gray)::PLA::1000::1.75::plastic::False`          |
+| `paramount3d_pla_pla(midcenturyteal)_1000_175_p`         | `paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p`         | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Mid Century Teal)::PLA::1000::1.75::plastic::False`           |
+| `paramount3d_pla_pla(militarygreen)_1000_175_p`          | `paramount3d_pla_paramount3dplamilitarygreen_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Military Green)::PLA::1000::1.75::plastic::False`             |
+| `paramount3d_pla_pla(militarykhaki)_1000_175_p`          | `paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Military Khaki)::PLA::1000::1.75::plastic::False`             |
+| `paramount3d_pla_pla(militarymbtbrown)_1000_175_p`       | `paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p`       | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Military MBT Brown)::PLA::1000::1.75::plastic::False`         |
+| `paramount3d_pla_pla(primordialearth)_1000_175_p`        | `paramount3d_pla_paramount3dplaprimordialearth_1000_175_p`        | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Primordial Earth)::PLA::1000::1.75::plastic::False`           |
+| `paramount3d_pla_pla(prototypegray)_1000_175_p`          | `paramount3d_pla_paramount3dplaprototypegray_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Prototype Gray)::PLA::1000::1.75::plastic::False`             |
+| `paramount3d_pla_pla(silverdollar)_1000_175_p`           | `paramount3d_pla_paramount3dplasilverdollar_1000_175_p`           | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Silver Dollar)::PLA::1000::1.75::plastic::False`              |
+| `paramount3d_pla_pla(simpsonyellow)_1000_175_p`          | `paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Simpson Yellow)::PLA::1000::1.75::plastic::False`             |
+| `paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p`    | `paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p`    | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Dark Complexion)::PLA::1000::1.75::plastic::False`     |
+| `paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p`    | `paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p`    | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Deep Complexion)::PLA::1000::1.75::plastic::False`     |
+| `paramount3d_pla_pla(skin-faircomplexion)_1000_175_p`    | `paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p`    | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Fair Complexion)::PLA::1000::1.75::plastic::False`     |
+| `paramount3d_pla_pla(skin-universalbeige)_1000_175_p`    | `paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p`    | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Skin - Universal Beige)::PLA::1000::1.75::plastic::False`     |
+| `paramount3d_pla_pla(standrewsgreen)_1000_175_p`         | `paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p`         | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (St Andrews Green)::PLA::1000::1.75::plastic::False`           |
+| `paramount3d_pla_pla(stealthgray)_1000_175_p`            | `paramount3d_pla_paramount3dplastealthgray_1000_175_p`            | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Stealth Gray)::PLA::1000::1.75::plastic::False`               |
+| `paramount3d_pla_pla(steelgray)_1000_175_p`              | `paramount3d_pla_paramount3dplasteelgray_1000_175_p`              | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Steel Gray)::PLA::1000::1.75::plastic::False`                 |
+| `paramount3d_pla_pla(terracopper)_1000_175_p`            | `paramount3d_pla_paramount3dplaterracopper_1000_175_p`            | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Terra Copper)::PLA::1000::1.75::plastic::False`               |
+| `paramount3d_pla_pla(terracotta)_1000_175_p`             | `paramount3d_pla_paramount3dplaterracotta_1000_175_p`             | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Terra Cotta)::PLA::1000::1.75::plastic::False`                |
+| `paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p`     | `paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p`     | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Tuxedo Midnight Blue)::PLA::1000::1.75::plastic::False`       |
+| `paramount3d_pla_pla(volcanoorange)_1000_175_p`          | `paramount3d_pla_paramount3dplavolcanoorange_1000_175_p`          | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (Volcano Orange)::PLA::1000::1.75::plastic::False`             |
+| `paramount3d_pla_pla(white)_1000_175_p`                  | `paramount3d_pla_paramount3dplawhite_1000_175_p`                  | `paramount3d.json::Paramount 3D::PLA {color_name}::PLA (White)::PLA::1000::1.75::plastic::False`                      |
 
 ## Per-group decisions and unresolved metadata
 
@@ -141,46 +141,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsautobotblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(autobotblue)_1000_175_p`|`ABS {color_name}`|`(Autobot Blue)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsautobotblue_1000_175_p`|`Paramount 3D ABS {color_name}`|`Autobot Blue`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(autobotblue)_1000_175_p`          | `ABS {color_name}`              | `(Autobot Blue)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsautobotblue_1000_175_p` | `Paramount 3D ABS {color_name}` | `Autobot Blue`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(autobotblue)_1000_175_p": "2941BD",
-    "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": "20214d"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(autobotblue)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(autobotblue)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(autobotblue)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": [
-      "BRL50022118A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(autobotblue)_1000_175_p": "2941BD",
+        "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": "20214d"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(autobotblue)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(autobotblue)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(autobotblue)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsautobotblue_1000_175_p": ["BRL50022118A"]
+    }
 }
 ```
 
@@ -188,46 +175,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(battleshipgray)_1000_175_p`|`ABS {color_name}`|`(Battleship Gray)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p`|`Paramount 3D ABS {color_name}`|`Battleship Gray`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                        | Source template                 | Source color        | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------- | ------------------------------- | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(battleshipgray)_1000_175_p`          | `ABS {color_name}`              | `(Battleship Gray)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p` | `Paramount 3D ABS {color_name}` | `Battleship Gray`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(battleshipgray)_1000_175_p": "7D8EAA",
-    "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": "7f868c"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(battleshipgray)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(battleshipgray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(battleshipgray)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": [
-      "BGRL7031431A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(battleshipgray)_1000_175_p": "7D8EAA",
+        "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": "7f868c"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(battleshipgray)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(battleshipgray)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(battleshipgray)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsbattleshipgray_1000_175_p": [
+            "BGRL7031431A"
+        ]
+    }
 }
 ```
 
@@ -235,46 +211,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsblackcherry_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(blackcherry)_1000_175_p`|`ABS {color_name}`|`(Black Cherry)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsblackcherry_1000_175_p`|`Paramount 3D ABS {color_name}`|`Black Cherry`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(blackcherry)_1000_175_p`          | `ABS {color_name}`              | `(Black Cherry)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsblackcherry_1000_175_p` | `Paramount 3D ABS {color_name}` | `Black Cherry`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(blackcherry)_1000_175_p": "990303",
-    "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": "6b1c23"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(blackcherry)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(blackcherry)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(blackcherry)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": [
-      "WMRL3005490A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(blackcherry)_1000_175_p": "990303",
+        "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": "6b1c23"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(blackcherry)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(blackcherry)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(blackcherry)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsblackcherry_1000_175_p": ["WMRL3005490A"]
+    }
 }
 ```
 
@@ -282,40 +245,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsblack_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(black)_1000_175_p`|`ABS {color_name}`|`(Black)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsblack_1000_175_p`|`Paramount 3D ABS {color_name}`|`Black`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(black)_1000_175_p`          | `ABS {color_name}`              | `(Black)`    | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsblack_1000_175_p` | `Paramount 3D ABS {color_name}` | `Black`      | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(black)_1000_175_p": "2A3940",
-    "paramount3d_abs_paramount3dabsblack_1000_175_p": "0e0e10"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(black)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsblack_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(black)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsblack_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(black)_1000_175_p": "2A3940",
+        "paramount3d_abs_paramount3dabsblack_1000_175_p": "0e0e10"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(black)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsblack_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(black)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsblack_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -323,46 +275,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(britishracinggreen)_1000_175_p`|`ABS {color_name}`|`(British Racing Green)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p`|`Paramount 3D ABS {color_name}`|`British Racing Green`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                            | Source template                 | Source color             | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------------- | ------------------------------- | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(britishracinggreen)_1000_175_p`          | `ABS {color_name}`              | `(British Racing Green)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p` | `Paramount 3D ABS {color_name}` | `British Racing Green`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(britishracinggreen)_1000_175_p": "1E5A4F",
-    "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": "0f4336"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(britishracinggreen)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(britishracinggreen)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(britishracinggreen)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": [
-      "GRL60053435A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(britishracinggreen)_1000_175_p": "1E5A4F",
+        "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": "0f4336"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(britishracinggreen)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": [
+            220, 260
+        ]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(britishracinggreen)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": [
+            100, 110
+        ]
+    },
+    "codes": {
+        "paramount3d_abs_abs(britishracinggreen)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsbritishracinggreen_1000_175_p": [
+            "GRL60053435A"
+        ]
+    }
 }
 ```
 
@@ -370,46 +315,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(castlelimestonegray)_1000_175_p`|`ABS {color_name}`|`(Castle Limestone Gray)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p`|`Paramount 3D ABS {color_name}`|`Castle Limestone Gray`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                             | Source template                 | Source color              | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------------- | ------------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(castlelimestonegray)_1000_175_p`          | `ABS {color_name}`              | `(Castle Limestone Gray)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p` | `Paramount 3D ABS {color_name}` | `Castle Limestone Gray`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": "A9A8A0",
-    "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": "8e9089"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": [
-      "CGRL7023416A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": "A9A8A0",
+        "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": "8e9089"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": [
+            220, 260
+        ]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": [
+            100, 110
+        ]
+    },
+    "codes": {
+        "paramount3d_abs_abs(castlelimestonegray)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabscastlelimestonegray_1000_175_p": [
+            "CGRL7023416A"
+        ]
+    }
 }
 ```
 
@@ -417,44 +355,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsclear_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(clear)_1000_175_p`|`ABS {color_name}`|`(Clear)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsclear_1000_175_p`|`Paramount 3D ABS {color_name}`|`Clear`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(clear)_1000_175_p`          | `ABS {color_name}`              | `(Clear)`    | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsclear_1000_175_p` | `Paramount 3D ABS {color_name}` | `Clear`      | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(clear)_1000_175_p": "E4E7E5",
-    "paramount3d_abs_paramount3dabsclear_1000_175_p": "eaeaea"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(clear)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsclear_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(clear)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsclear_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "translucent": {
-    "paramount3d_abs_abs(clear)_1000_175_p": true,
-    "paramount3d_abs_paramount3dabsclear_1000_175_p": false
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(clear)_1000_175_p": "E4E7E5",
+        "paramount3d_abs_paramount3dabsclear_1000_175_p": "eaeaea"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(clear)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsclear_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(clear)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsclear_1000_175_p": [100, 110]
+    },
+    "translucent": {
+        "paramount3d_abs_abs(clear)_1000_175_p": true,
+        "paramount3d_abs_paramount3dabsclear_1000_175_p": false
+    }
 }
 ```
 
@@ -462,46 +389,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(decepticonpurple)_1000_175_p`|`ABS {color_name}`|`(Decepticon Purple)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p`|`Paramount 3D ABS {color_name}`|`Decepticon Purple`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                          | Source template                 | Source color          | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------------- | ------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(decepticonpurple)_1000_175_p`          | `ABS {color_name}`              | `(Decepticon Purple)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p` | `Paramount 3D ABS {color_name}` | `Decepticon Purple`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(decepticonpurple)_1000_175_p": "431E33",
-    "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": "7d55c7"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(decepticonpurple)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(decepticonpurple)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(decepticonpurple)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": [
-      "PRL40077449A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(decepticonpurple)_1000_175_p": "431E33",
+        "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": "7d55c7"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(decepticonpurple)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(decepticonpurple)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(decepticonpurple)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsdecepticonpurple_1000_175_p": [
+            "PRL40077449A"
+        ]
+    }
 }
 ```
 
@@ -509,46 +425,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsenzored_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(enzored)_1000_175_p`|`ABS {color_name}`|`(Enzo Red)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsenzored_1000_175_p`|`Paramount 3D ABS {color_name}`|`Enzo Red`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(enzored)_1000_175_p`          | `ABS {color_name}`              | `(Enzo Red)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsenzored_1000_175_p` | `Paramount 3D ABS {color_name}` | `Enzo Red`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(enzored)_1000_175_p": "E72F1D",
-    "paramount3d_abs_paramount3dabsenzored_1000_175_p": "cc0605"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(enzored)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsenzored_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(enzored)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsenzored_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(enzored)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsenzored_1000_175_p": [
-      "TRRL3020485A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(enzored)_1000_175_p": "E72F1D",
+        "paramount3d_abs_paramount3dabsenzored_1000_175_p": "cc0605"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(enzored)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsenzored_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(enzored)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsenzored_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(enzored)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsenzored_1000_175_p": ["TRRL3020485A"]
+    }
 }
 ```
 
@@ -556,46 +459,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(fighterjetblue)_1000_175_p`|`ABS {color_name}`|`(Fighter Jet Blue)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p`|`Paramount 3D ABS {color_name}`|`Fighter Jet Blue`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                        | Source template                 | Source color         | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------- | ------------------------------- | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(fighterjetblue)_1000_175_p`          | `ABS {color_name}`              | `(Fighter Jet Blue)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p` | `Paramount 3D ABS {color_name}` | `Fighter Jet Blue`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(fighterjetblue)_1000_175_p": "394658",
-    "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": "003b49"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(fighterjetblue)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(fighterjetblue)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(fighterjetblue)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": [
-      "FBRL50087546C"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(fighterjetblue)_1000_175_p": "394658",
+        "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": "003b49"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(fighterjetblue)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(fighterjetblue)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(fighterjetblue)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsfighterjetblue_1000_175_p": [
+            "FBRL50087546C"
+        ]
+    }
 }
 ```
 
@@ -603,46 +495,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(gamecartridgegray)_1000_175_p`|`ABS {color_name}`|`(Game Cartridge Gray)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p`|`Paramount 3D ABS {color_name}`|`Game Cartridge Gray`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                           | Source template                 | Source color            | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------------ | ------------------------------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(gamecartridgegray)_1000_175_p`          | `ABS {color_name}`              | `(Game Cartridge Gray)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p` | `Paramount 3D ABS {color_name}` | `Game Cartridge Gray`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": "B2B8B8",
-    "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": "a7a8aa"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": [
-      "LGRL7042423A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": "B2B8B8",
+        "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": "a7a8aa"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(gamecartridgegray)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsgamecartridgegray_1000_175_p": [
+            "LGRL7042423A"
+        ]
+    }
 }
 ```
 
@@ -650,44 +531,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(goldkrugerrand)_1000_175_p`|`ABS {color_name}`|`(Gold Krugerrand)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p`|`Paramount 3D ABS {color_name}`|`Gold Krugerrand`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                        | Source template                 | Source color        | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------- | ------------------------------- | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(goldkrugerrand)_1000_175_p`          | `ABS {color_name}`              | `(Gold Krugerrand)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p` | `Paramount 3D ABS {color_name}` | `Gold Krugerrand`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": "F3BC00",
-    "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": "c5a028"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "finish": {
-    "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": "glossy"
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": "F3BC00",
+        "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": "c5a028"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": [100, 110]
+    },
+    "finish": {
+        "paramount3d_abs_abs(goldkrugerrand)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsgoldkrugerrand_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -695,46 +565,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsgraphitegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(graphitegray)_1000_175_p`|`ABS {color_name}`|`(Graphite Gray)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsgraphitegray_1000_175_p`|`Paramount 3D ABS {color_name}`|`Graphite Gray`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(graphitegray)_1000_175_p`          | `ABS {color_name}`              | `(Graphite Gray)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsgraphitegray_1000_175_p` | `Paramount 3D ABS {color_name}` | `Graphite Gray`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(graphitegray)_1000_175_p": "55657C",
-    "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": "494e53"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(graphitegray)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(graphitegray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(graphitegray)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": [
-      "BGRL7043425A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(graphitegray)_1000_175_p": "55657C",
+        "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": "494e53"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(graphitegray)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(graphitegray)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(graphitegray)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsgraphitegray_1000_175_p": [
+            "BGRL7043425A"
+        ]
+    }
 }
 ```
 
@@ -742,46 +601,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsharajukupink_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(harajukupink)_1000_175_p`|`ABS {color_name}`|`(Harajuku Pink)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsharajukupink_1000_175_p`|`Paramount 3D ABS {color_name}`|`Harajuku Pink`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(harajukupink)_1000_175_p`          | `ABS {color_name}`              | `(Harajuku Pink)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsharajukupink_1000_175_p` | `Paramount 3D ABS {color_name}` | `Harajuku Pink`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(harajukupink)_1000_175_p": "F04C9A",
-    "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": "cf3476"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(harajukupink)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(harajukupink)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(harajukupink)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": [
-      "TMRL4010675A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(harajukupink)_1000_175_p": "F04C9A",
+        "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": "cf3476"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(harajukupink)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(harajukupink)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(harajukupink)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsharajukupink_1000_175_p": [
+            "TMRL4010675A"
+        ]
+    }
 }
 ```
 
@@ -789,46 +637,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsironred_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(ironred)_1000_175_p`|`ABS {color_name}`|`(Iron Red)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsironred_1000_175_p`|`Paramount 3D ABS {color_name}`|`Iron Red`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(ironred)_1000_175_p`          | `ABS {color_name}`              | `(Iron Red)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsironred_1000_175_p` | `Paramount 3D ABS {color_name}` | `Iron Red`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(ironred)_1000_175_p": "932721",
-    "paramount3d_abs_paramount3dabsironred_1000_175_p": "8b2332"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(ironred)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsironred_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(ironred)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsironred_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(ironred)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsironred_1000_175_p": [
-      "IRRL30111815A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(ironred)_1000_175_p": "932721",
+        "paramount3d_abs_paramount3dabsironred_1000_175_p": "8b2332"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(ironred)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsironred_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(ironred)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsironred_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(ironred)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsironred_1000_175_p": ["IRRL30111815A"]
+    }
 }
 ```
 
@@ -836,46 +671,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsmclarenorange_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(mclarenorange)_1000_175_p`|`ABS {color_name}`|`(McLaren Orange)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsmclarenorange_1000_175_p`|`Paramount 3D ABS {color_name}`|`McLaren Orange`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(mclarenorange)_1000_175_p`          | `ABS {color_name}`              | `(McLaren Orange)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsmclarenorange_1000_175_p` | `Paramount 3D ABS {color_name}` | `McLaren Orange`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(mclarenorange)_1000_175_p": "FA8423",
-    "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": "ff8000"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(mclarenorange)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(mclarenorange)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(mclarenorange)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": [
-      "ORL20112019A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(mclarenorange)_1000_175_p": "FA8423",
+        "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": "ff8000"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(mclarenorange)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(mclarenorange)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(mclarenorange)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsmclarenorange_1000_175_p": [
+            "ORL20112019A"
+        ]
+    }
 }
 ```
 
@@ -883,46 +707,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(midcenturymodernteal)_1000_175_p`|`ABS {color_name}`|`(Mid Century Modern Teal)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p`|`Paramount 3D ABS {color_name}`|`Mid Century Modern Teal`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                              | Source template                 | Source color                | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------------- | ------------------------------- | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(midcenturymodernteal)_1000_175_p`          | `ABS {color_name}`              | `(Mid Century Modern Teal)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p` | `Paramount 3D ABS {color_name}` | `Mid Century Modern Teal`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": "5CADBF",
-    "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": "007377"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": [
-      "ATRL50217718A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": "5CADBF",
+        "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": "007377"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": [
+            220, 260
+        ]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": [
+            100, 110
+        ]
+    },
+    "codes": {
+        "paramount3d_abs_abs(midcenturymodernteal)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsmidcenturymodernteal_1000_175_p": [
+            "ATRL50217718A"
+        ]
+    }
 }
 ```
 
@@ -930,46 +747,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(militarygreen)_1000_175_p`|`ABS {color_name}`|`(Military Green)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p`|`Paramount 3D ABS {color_name}`|`Military Green`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(militarygreen)_1000_175_p`          | `ABS {color_name}`              | `(Military Green)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p` | `Paramount 3D ABS {color_name}` | `Military Green`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(militarygreen)_1000_175_p": "6E8451",
-    "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": "4b5335"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(militarygreen)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(militarygreen)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(militarygreen)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": [
-      "OGRL60037764A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(militarygreen)_1000_175_p": "6E8451",
+        "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": "4b5335"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(militarygreen)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(militarygreen)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(militarygreen)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsmilitarygreen_1000_175_p": [
+            "OGRL60037764A"
+        ]
+    }
 }
 ```
 
@@ -977,46 +783,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(militarykhaki)_1000_175_p`|`ABS {color_name}`|`(Military Khaki)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p`|`Paramount 3D ABS {color_name}`|`Military Khaki`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(militarykhaki)_1000_175_p`          | `ABS {color_name}`              | `(Military Khaki)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p` | `Paramount 3D ABS {color_name}` | `Military Khaki`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(militarykhaki)_1000_175_p": "AE9D7E",
-    "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": "b59a6a"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(militarykhaki)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(militarykhaki)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(militarykhaki)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": [
-      "GBRL10197530A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(militarykhaki)_1000_175_p": "AE9D7E",
+        "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": "b59a6a"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(militarykhaki)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(militarykhaki)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(militarykhaki)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsmilitarykhaki_1000_175_p": [
+            "GBRL10197530A"
+        ]
+    }
 }
 ```
 
@@ -1024,46 +819,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(militarymbtbrown)_1000_175_p`|`ABS {color_name}`|`(Military MBT Brown)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p`|`Paramount 3D ABS {color_name}`|`Military MBT Brown`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                          | Source template                 | Source color           | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------------- | ------------------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(militarymbtbrown)_1000_175_p`          | `ABS {color_name}`              | `(Military MBT Brown)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p` | `Paramount 3D ABS {color_name}` | `Military MBT Brown`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": "C6AD74",
-    "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": "6b3e2e"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": [
-      "MGRL80007560A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": "C6AD74",
+        "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": "6b3e2e"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(militarymbtbrown)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsmilitarymbtbrown_1000_175_p": [
+            "MGRL80007560A"
+        ]
+    }
 }
 ```
 
@@ -1071,46 +855,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsprimordialearth_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(primordialearth)_1000_175_p`|`ABS {color_name}`|`(Primordial Earth)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsprimordialearth_1000_175_p`|`Paramount 3D ABS {color_name}`|`Primordial Earth`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                         | Source template                 | Source color         | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------------- | ------------------------------- | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(primordialearth)_1000_175_p`          | `ABS {color_name}`              | `(Primordial Earth)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsprimordialearth_1000_175_p` | `Paramount 3D ABS {color_name}` | `Primordial Earth`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(primordialearth)_1000_175_p": "AE9D7E",
-    "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": "5c4033"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(primordialearth)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(primordialearth)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(primordialearth)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": [
-      "DERL7006G09A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(primordialearth)_1000_175_p": "AE9D7E",
+        "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": "5c4033"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(primordialearth)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(primordialearth)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(primordialearth)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsprimordialearth_1000_175_p": [
+            "DERL7006G09A"
+        ]
+    }
 }
 ```
 
@@ -1118,46 +891,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsprototypegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(prototypegray)_1000_175_p`|`ABS {color_name}`|`(Prototype Gray)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsprototypegray_1000_175_p`|`Paramount 3D ABS {color_name}`|`Prototype Gray`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(prototypegray)_1000_175_p`          | `ABS {color_name}`              | `(Prototype Gray)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsprototypegray_1000_175_p` | `Paramount 3D ABS {color_name}` | `Prototype Gray`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(prototypegray)_1000_175_p": "DEDDEA",
-    "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": "c5c7c4"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(prototypegray)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(prototypegray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(prototypegray)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": [
-      "LGRL7035421A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(prototypegray)_1000_175_p": "DEDDEA",
+        "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": "c5c7c4"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(prototypegray)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(prototypegray)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(prototypegray)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsprototypegray_1000_175_p": [
+            "LGRL7035421A"
+        ]
+    }
 }
 ```
 
@@ -1165,44 +927,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabssilverdollar_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(silverdollar)_1000_175_p`|`ABS {color_name}`|`(Silver Dollar)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabssilverdollar_1000_175_p`|`Paramount 3D ABS {color_name}`|`Silver Dollar`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(silverdollar)_1000_175_p`          | `ABS {color_name}`              | `(Silver Dollar)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabssilverdollar_1000_175_p` | `Paramount 3D ABS {color_name}` | `Silver Dollar`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(silverdollar)_1000_175_p": "878DA2",
-    "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": "8d9093"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(silverdollar)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(silverdollar)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "finish": {
-    "paramount3d_abs_abs(silverdollar)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": "glossy"
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(silverdollar)_1000_175_p": "878DA2",
+        "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": "8d9093"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(silverdollar)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(silverdollar)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": [100, 110]
+    },
+    "finish": {
+        "paramount3d_abs_abs(silverdollar)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabssilverdollar_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -1210,46 +961,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(simpsonyellow)_1000_175_p`|`ABS {color_name}`|`(Simpson Yellow)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p`|`Paramount 3D ABS {color_name}`|`Simpson Yellow`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(simpsonyellow)_1000_175_p`          | `ABS {color_name}`              | `(Simpson Yellow)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p` | `Paramount 3D ABS {color_name}` | `Simpson Yellow`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(simpsonyellow)_1000_175_p": "FADB24",
-    "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": "f6d600"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(simpsonyellow)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(simpsonyellow)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(simpsonyellow)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": [
-      "YRL1018129A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(simpsonyellow)_1000_175_p": "FADB24",
+        "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": "f6d600"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(simpsonyellow)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(simpsonyellow)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(simpsonyellow)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabssimpsonyellow_1000_175_p": [
+            "YRL1018129A"
+        ]
+    }
 }
 ```
 
@@ -1257,46 +997,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p`|`ABS {color_name}`|`(Skin - Dark Complexion)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p`|`Paramount 3D ABS {color_name}`|`Skin - Dark Complexion`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p`          | `ABS {color_name}`              | `(Skin - Dark Complexion)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p` | `Paramount 3D ABS {color_name}` | `Skin - Dark Complexion`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": "C0894D",
-    "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": "a67c52"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": [
-      "BBRL1011729A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": "C0894D",
+        "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": "a67c52"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": [
+            220, 260
+        ]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": [
+            100, 110
+        ]
+    },
+    "codes": {
+        "paramount3d_abs_abs(skin-darkcomplexion)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsskin-darkcomplexion_1000_175_p": [
+            "BBRL1011729A"
+        ]
+    }
 }
 ```
 
@@ -1304,46 +1037,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(skin-faircomplexion)_1000_175_p`|`ABS {color_name}`|`(Skin - Fair Complexion)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p`|`Paramount 3D ABS {color_name}`|`Skin - Fair Complexion`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(skin-faircomplexion)_1000_175_p`          | `ABS {color_name}`              | `(Skin - Fair Complexion)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p` | `Paramount 3D ABS {color_name}` | `Skin - Fair Complexion`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": "EFE8D8",
-    "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": "d4b59a"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": [
-      "LIRL1015468A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": "EFE8D8",
+        "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": "d4b59a"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": [
+            220, 260
+        ]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": [
+            100, 110
+        ]
+    },
+    "codes": {
+        "paramount3d_abs_abs(skin-faircomplexion)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsskin-faircomplexion_1000_175_p": [
+            "LIRL1015468A"
+        ]
+    }
 }
 ```
 
@@ -1351,46 +1077,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsskin-ivory_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(skin-ivory)_1000_175_p`|`ABS {color_name}`|`(Skin - Ivory)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsskin-ivory_1000_175_p`|`Paramount 3D ABS {color_name}`|`Skin - Ivory`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                    | Source template                 | Source color     | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------- | ------------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(skin-ivory)_1000_175_p`          | `ABS {color_name}`              | `(Skin - Ivory)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsskin-ivory_1000_175_p` | `Paramount 3D ABS {color_name}` | `Skin - Ivory`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(skin-ivory)_1000_175_p": "F1E6B2",
-    "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": "e1cc4f"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(skin-ivory)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(skin-ivory)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(skin-ivory)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": [
-      "UBRL10147501A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(skin-ivory)_1000_175_p": "F1E6B2",
+        "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": "e1cc4f"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(skin-ivory)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(skin-ivory)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(skin-ivory)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsskin-ivory_1000_175_p": ["UBRL10147501A"]
+    }
 }
 ```
 
@@ -1398,46 +1111,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(skin-universalbeige)_1000_175_p`|`ABS {color_name}`|`(Skin - Universal Beige)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p`|`Paramount 3D ABS {color_name}`|`Skin - Universal Beige`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(skin-universalbeige)_1000_175_p`          | `ABS {color_name}`              | `(Skin - Universal Beige)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p` | `Paramount 3D ABS {color_name}` | `Skin - Universal Beige`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": "FBE9B8",
-    "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": "d5b59a"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": [
-      "UBRL10017502A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": "FBE9B8",
+        "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": "d5b59a"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": [
+            220, 260
+        ]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": [
+            100, 110
+        ]
+    },
+    "codes": {
+        "paramount3d_abs_abs(skin-universalbeige)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsskin-universalbeige_1000_175_p": [
+            "UBRL10017502A"
+        ]
+    }
 }
 ```
 
@@ -1445,46 +1151,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabssteelgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(steelgray)_1000_175_p`|`ABS {color_name}`|`(Steel Gray)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabssteelgray_1000_175_p`|`Paramount 3D ABS {color_name}`|`Steel Gray`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                   | Source template                 | Source color   | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(steelgray)_1000_175_p`          | `ABS {color_name}`              | `(Steel Gray)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabssteelgray_1000_175_p` | `Paramount 3D ABS {color_name}` | `Steel Gray`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(steelgray)_1000_175_p": "7D8EAA",
-    "paramount3d_abs_paramount3dabssteelgray_1000_175_p": "a8a9ad"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(steelgray)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabssteelgray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(steelgray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabssteelgray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(steelgray)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabssteelgray_1000_175_p": [
-      "SGRL7000430A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(steelgray)_1000_175_p": "7D8EAA",
+        "paramount3d_abs_paramount3dabssteelgray_1000_175_p": "a8a9ad"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(steelgray)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabssteelgray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(steelgray)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabssteelgray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(steelgray)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabssteelgray_1000_175_p": ["SGRL7000430A"]
+    }
 }
 ```
 
@@ -1492,46 +1185,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabsterracotta_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(terracotta)_1000_175_p`|`ABS {color_name}`|`(Terra Cotta)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabsterracotta_1000_175_p`|`Paramount 3D ABS {color_name}`|`Terra Cotta`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                                    | Source template                 | Source color    | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------- | ------------------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(terracotta)_1000_175_p`          | `ABS {color_name}`              | `(Terra Cotta)` | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabsterracotta_1000_175_p` | `Paramount 3D ABS {color_name}` | `Terra Cotta`   | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(terracotta)_1000_175_p": "D99773",
-    "paramount3d_abs_paramount3dabsterracotta_1000_175_p": "9f4d36"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(terracotta)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabsterracotta_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(terracotta)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabsterracotta_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_abs_abs(terracotta)_1000_175_p": null,
-    "paramount3d_abs_paramount3dabsterracotta_1000_175_p": [
-      "BRRL30127591A"
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(terracotta)_1000_175_p": "D99773",
+        "paramount3d_abs_paramount3dabsterracotta_1000_175_p": "9f4d36"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(terracotta)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabsterracotta_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(terracotta)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabsterracotta_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_abs_abs(terracotta)_1000_175_p": null,
+        "paramount3d_abs_paramount3dabsterracotta_1000_175_p": ["BRRL30127591A"]
+    }
 }
 ```
 
@@ -1539,40 +1219,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_abs_paramount3dabswhite_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_abs_abs(white)_1000_175_p`|`ABS {color_name}`|`(White)`|{"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`paramount3d_abs_paramount3dabswhite_1000_175_p`|`Paramount 3D ABS {color_name}`|`White`|{"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_abs_abs(white)_1000_175_p`          | `ABS {color_name}`              | `(White)`    | {"source_file": "paramount3d.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `paramount3d_abs_paramount3dabswhite_1000_175_p` | `Paramount 3D ABS {color_name}` | `White`      | {"source_file": "paramount3d.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_abs_abs(white)_1000_175_p": "FFFFFF",
-    "paramount3d_abs_paramount3dabswhite_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "paramount3d_abs_abs(white)_1000_175_p": [
-      230,
-      260
-    ],
-    "paramount3d_abs_paramount3dabswhite_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_abs_abs(white)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_abs_paramount3dabswhite_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "color_hex": {
+        "paramount3d_abs_abs(white)_1000_175_p": "FFFFFF",
+        "paramount3d_abs_paramount3dabswhite_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "paramount3d_abs_abs(white)_1000_175_p": [230, 260],
+        "paramount3d_abs_paramount3dabswhite_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_abs_abs(white)_1000_175_p": [90, 110],
+        "paramount3d_abs_paramount3dabswhite_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -1580,50 +1249,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasablack_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(black)_1000_175_p`|`ASA {color_name}`|`(Black)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasablack_1000_175_p`|`Paramount 3D ASA {color_name}`|`Black`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(black)_1000_175_p`          | `ASA {color_name}`              | `(Black)`    | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasablack_1000_175_p` | `Paramount 3D ASA {color_name}` | `Black`      | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(black)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasablack_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(black)_1000_175_p": "545252",
-    "paramount3d_asa_paramount3dasablack_1000_175_p": "101820"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(black)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasablack_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(black)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasablack_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(black)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasablack_1000_175_p": [
-      "BLACK"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(black)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasablack_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(black)_1000_175_p": "545252",
+        "paramount3d_asa_paramount3dasablack_1000_175_p": "101820"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(black)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasablack_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(black)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasablack_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(black)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasablack_1000_175_p": ["BLACK"]
+    }
 }
 ```
 
@@ -1631,50 +1287,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(decepticonpurple)_1000_175_p`|`ASA {color_name}`|`(Decepticon Purple)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p`|`Paramount 3D ASA {color_name}`|`Decepticon Purple`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                          | Source template                 | Source color          | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------------- | ------------------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(decepticonpurple)_1000_175_p`          | `ASA {color_name}`              | `(Decepticon Purple)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p` | `Paramount 3D ASA {color_name}` | `Decepticon Purple`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(decepticonpurple)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(decepticonpurple)_1000_175_p": "431E33",
-    "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": "7d55c7"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(decepticonpurple)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(decepticonpurple)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(decepticonpurple)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": [
-      "PRL40077449SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(decepticonpurple)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(decepticonpurple)_1000_175_p": "431E33",
+        "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": "7d55c7"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(decepticonpurple)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(decepticonpurple)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(decepticonpurple)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasadecepticonpurple_1000_175_p": [
+            "PRL40077449SA"
+        ]
+    }
 }
 ```
 
@@ -1682,50 +1327,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasaenzored_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(enzored)_1000_175_p`|`ASA {color_name}`|`(Enzo Red)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasaenzored_1000_175_p`|`Paramount 3D ASA {color_name}`|`Enzo Red`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(enzored)_1000_175_p`          | `ASA {color_name}`              | `(Enzo Red)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasaenzored_1000_175_p` | `Paramount 3D ASA {color_name}` | `Enzo Red`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(enzored)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasaenzored_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(enzored)_1000_175_p": "E72F1D",
-    "paramount3d_asa_paramount3dasaenzored_1000_175_p": "da291c"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(enzored)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasaenzored_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(enzored)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasaenzored_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(enzored)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasaenzored_1000_175_p": [
-      "TRRL3020485SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(enzored)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasaenzored_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(enzored)_1000_175_p": "E72F1D",
+        "paramount3d_asa_paramount3dasaenzored_1000_175_p": "da291c"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(enzored)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasaenzored_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(enzored)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasaenzored_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(enzored)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasaenzored_1000_175_p": ["TRRL3020485SA"]
+    }
 }
 ```
 
@@ -1733,50 +1365,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasagraphitegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(graphitegray)_1000_175_p`|`ASA {color_name}`|`(Graphite Gray)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasagraphitegray_1000_175_p`|`Paramount 3D ASA {color_name}`|`Graphite Gray`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(graphitegray)_1000_175_p`          | `ASA {color_name}`              | `(Graphite Gray)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasagraphitegray_1000_175_p` | `Paramount 3D ASA {color_name}` | `Graphite Gray`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(graphitegray)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(graphitegray)_1000_175_p": "9F9F9F",
-    "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": "494e53"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(graphitegray)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(graphitegray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(graphitegray)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": [
-      "BGRL7043_425SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(graphitegray)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(graphitegray)_1000_175_p": "9F9F9F",
+        "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": "494e53"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(graphitegray)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(graphitegray)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(graphitegray)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasagraphitegray_1000_175_p": [
+            "BGRL7043_425SA"
+        ]
+    }
 }
 ```
 
@@ -1784,50 +1405,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasaironred_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(ironred)_1000_175_p`|`ASA {color_name}`|`(Iron Red)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasaironred_1000_175_p`|`Paramount 3D ASA {color_name}`|`Iron Red`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(ironred)_1000_175_p`          | `ASA {color_name}`              | `(Iron Red)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasaironred_1000_175_p` | `Paramount 3D ASA {color_name}` | `Iron Red`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(ironred)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasaironred_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(ironred)_1000_175_p": "932721",
-    "paramount3d_asa_paramount3dasaironred_1000_175_p": "8b2332"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(ironred)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasaironred_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(ironred)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasaironred_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(ironred)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasaironred_1000_175_p": [
-      "IRRL30111815SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(ironred)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasaironred_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(ironred)_1000_175_p": "932721",
+        "paramount3d_asa_paramount3dasaironred_1000_175_p": "8b2332"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(ironred)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasaironred_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(ironred)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasaironred_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(ironred)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasaironred_1000_175_p": ["IRRL30111815SA"]
+    }
 }
 ```
 
@@ -1835,50 +1443,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasamclarenorange_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(mclarenorange)_1000_175_p`|`ASA {color_name}`|`(McLaren Orange)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasamclarenorange_1000_175_p`|`Paramount 3D ASA {color_name}`|`McLaren Orange`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(mclarenorange)_1000_175_p`          | `ASA {color_name}`              | `(McLaren Orange)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasamclarenorange_1000_175_p` | `Paramount 3D ASA {color_name}` | `McLaren Orange`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(mclarenorange)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(mclarenorange)_1000_175_p": "FFB031",
-    "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": "ff8000"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(mclarenorange)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(mclarenorange)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(mclarenorange)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": [
-      "ORL20112019SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(mclarenorange)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(mclarenorange)_1000_175_p": "FFB031",
+        "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": "ff8000"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(mclarenorange)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(mclarenorange)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(mclarenorange)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasamclarenorange_1000_175_p": [
+            "ORL20112019SA"
+        ]
+    }
 }
 ```
 
@@ -1886,50 +1483,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasamilitarygreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(militarygreen)_1000_175_p`|`ASA {color_name}`|`(Military Green)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasamilitarygreen_1000_175_p`|`Paramount 3D ASA {color_name}`|`Military Green`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(militarygreen)_1000_175_p`          | `ASA {color_name}`              | `(Military Green)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasamilitarygreen_1000_175_p` | `Paramount 3D ASA {color_name}` | `Military Green`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(militarygreen)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(militarygreen)_1000_175_p": "829778",
-    "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": "4b5335"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(militarygreen)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(militarygreen)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(militarygreen)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": [
-      "OGRL60037764SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(militarygreen)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(militarygreen)_1000_175_p": "829778",
+        "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": "4b5335"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(militarygreen)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(militarygreen)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(militarygreen)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasamilitarygreen_1000_175_p": [
+            "OGRL60037764SA"
+        ]
+    }
 }
 ```
 
@@ -1937,50 +1523,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(militarykhaki)_1000_175_p`|`ASA {color_name}`|`(Military Khaki)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p`|`Paramount 3D ASA {color_name}`|`Military Khaki`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(militarykhaki)_1000_175_p`          | `ASA {color_name}`              | `(Military Khaki)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p` | `Paramount 3D ASA {color_name}` | `Military Khaki`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(militarykhaki)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(militarykhaki)_1000_175_p": "AE9D7E",
-    "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": "b59a6a"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(militarykhaki)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(militarykhaki)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(militarykhaki)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": [
-      "GBRL10197530SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(militarykhaki)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(militarykhaki)_1000_175_p": "AE9D7E",
+        "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": "b59a6a"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(militarykhaki)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(militarykhaki)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(militarykhaki)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasamilitarykhaki_1000_175_p": [
+            "GBRL10197530SA"
+        ]
+    }
 }
 ```
 
@@ -1988,50 +1563,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasaprimordialearth_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(primordialearth)_1000_175_p`|`ASA {color_name}`|`(Primordial Earth)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasaprimordialearth_1000_175_p`|`Paramount 3D ASA {color_name}`|`Primordial Earth`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                         | Source template                 | Source color         | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------------- | ------------------------------- | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(primordialearth)_1000_175_p`          | `ASA {color_name}`              | `(Primordial Earth)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasaprimordialearth_1000_175_p` | `Paramount 3D ASA {color_name}` | `Primordial Earth`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(primordialearth)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(primordialearth)_1000_175_p": "C4BCB3",
-    "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": "5c4033"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(primordialearth)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(primordialearth)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(primordialearth)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": [
-      "DERL7006G09SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(primordialearth)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(primordialearth)_1000_175_p": "C4BCB3",
+        "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": "5c4033"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(primordialearth)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(primordialearth)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(primordialearth)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasaprimordialearth_1000_175_p": [
+            "DERL7006G09SA"
+        ]
+    }
 }
 ```
 
@@ -2039,50 +1603,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasastealthgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(stealthgray)_1000_175_p`|`ASA {color_name}`|`(Stealth Gray)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasastealthgray_1000_175_p`|`Paramount 3D ASA {color_name}`|`Stealth Gray`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(stealthgray)_1000_175_p`          | `ASA {color_name}`              | `(Stealth Gray)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasastealthgray_1000_175_p` | `Paramount 3D ASA {color_name}` | `Stealth Gray`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(stealthgray)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasastealthgray_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(stealthgray)_1000_175_p": "4C5051",
-    "paramount3d_asa_paramount3dasastealthgray_1000_175_p": "5c5f63"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(stealthgray)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasastealthgray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(stealthgray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasastealthgray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(stealthgray)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasastealthgray_1000_175_p": [
-      "IGRL7021_419SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(stealthgray)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasastealthgray_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(stealthgray)_1000_175_p": "4C5051",
+        "paramount3d_asa_paramount3dasastealthgray_1000_175_p": "5c5f63"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(stealthgray)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasastealthgray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(stealthgray)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasastealthgray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(stealthgray)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasastealthgray_1000_175_p": [
+            "IGRL7021_419SA"
+        ]
+    }
 }
 ```
 
@@ -2090,50 +1643,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasavaporgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(vaporgray)_1000_175_p`|`ASA {color_name}`|`(Vapor Gray)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasavaporgray_1000_175_p`|`Paramount 3D ASA {color_name}`|`Vapor Gray`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                                   | Source template                 | Source color   | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(vaporgray)_1000_175_p`          | `ASA {color_name}`              | `(Vapor Gray)` | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasavaporgray_1000_175_p` | `Paramount 3D ASA {color_name}` | `Vapor Gray`   | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(vaporgray)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasavaporgray_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(vaporgray)_1000_175_p": "C5C7C4",
-    "paramount3d_asa_paramount3dasavaporgray_1000_175_p": "a7a8aa"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(vaporgray)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasavaporgray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(vaporgray)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasavaporgray_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(vaporgray)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasavaporgray_1000_175_p": [
-      "LGRL7035421SA"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(vaporgray)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasavaporgray_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(vaporgray)_1000_175_p": "C5C7C4",
+        "paramount3d_asa_paramount3dasavaporgray_1000_175_p": "a7a8aa"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(vaporgray)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasavaporgray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(vaporgray)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasavaporgray_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(vaporgray)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasavaporgray_1000_175_p": ["LGRL7035421SA"]
+    }
 }
 ```
 
@@ -2141,50 +1681,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_asa_paramount3dasawhite_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_asa_asa(white)_1000_175_p`|`ASA {color_name}`|`(White)`|{"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`paramount3d_asa_paramount3dasawhite_1000_175_p`|`Paramount 3D ASA {color_name}`|`White`|{"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_asa_asa(white)_1000_175_p`          | `ASA {color_name}`              | `(White)`    | {"source_file": "paramount3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `paramount3d_asa_paramount3dasawhite_1000_175_p` | `Paramount 3D ASA {color_name}` | `White`      | {"source_file": "paramount3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "paramount3d_asa_asa(white)_1000_175_p": 1.07,
-    "paramount3d_asa_paramount3dasawhite_1000_175_p": 1.05
-  },
-  "color_hex": {
-    "paramount3d_asa_asa(white)_1000_175_p": "F5F5F5",
-    "paramount3d_asa_paramount3dasawhite_1000_175_p": "f4f4f4"
-  },
-  "extruder_temp_range": {
-    "paramount3d_asa_asa(white)_1000_175_p": [
-      235,
-      260
-    ],
-    "paramount3d_asa_paramount3dasawhite_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_asa_asa(white)_1000_175_p": [
-      90,
-      110
-    ],
-    "paramount3d_asa_paramount3dasawhite_1000_175_p": [
-      100,
-      110
-    ]
-  },
-  "codes": {
-    "paramount3d_asa_asa(white)_1000_175_p": null,
-    "paramount3d_asa_paramount3dasawhite_1000_175_p": [
-      "WHITE"
-    ]
-  }
+    "density": {
+        "paramount3d_asa_asa(white)_1000_175_p": 1.07,
+        "paramount3d_asa_paramount3dasawhite_1000_175_p": 1.05
+    },
+    "color_hex": {
+        "paramount3d_asa_asa(white)_1000_175_p": "F5F5F5",
+        "paramount3d_asa_paramount3dasawhite_1000_175_p": "f4f4f4"
+    },
+    "extruder_temp_range": {
+        "paramount3d_asa_asa(white)_1000_175_p": [235, 260],
+        "paramount3d_asa_paramount3dasawhite_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "paramount3d_asa_asa(white)_1000_175_p": [90, 110],
+        "paramount3d_asa_paramount3dasawhite_1000_175_p": [100, 110]
+    },
+    "codes": {
+        "paramount3d_asa_asa(white)_1000_175_p": null,
+        "paramount3d_asa_paramount3dasawhite_1000_175_p": ["WHITE"]
+    }
 }
 ```
 
@@ -2192,46 +1719,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgautobotblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgautobotblue_1000_175_p`|`Paramount 3D PETG {color_name}`|`Autobot Blue`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(autobotblue)_1000_175_p`|`PETG {color_name}`|`(Autobot Blue)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                       | Source template                  | Source color     | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | -------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgautobotblue_1000_175_p` | `Paramount 3D PETG {color_name}` | `Autobot Blue`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(autobotblue)_1000_175_p`          | `PETG {color_name}`              | `(Autobot Blue)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": "005eb8",
-    "paramount3d_petg_petg(autobotblue)_1000_175_p": "2941BD"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(autobotblue)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(autobotblue)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": [
-      "BRL50022118G"
-    ],
-    "paramount3d_petg_petg(autobotblue)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": "005eb8",
+        "paramount3d_petg_petg(autobotblue)_1000_175_p": "2941BD"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(autobotblue)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(autobotblue)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgautobotblue_1000_175_p": [
+            "BRL50022118G"
+        ],
+        "paramount3d_petg_petg(autobotblue)_1000_175_p": null
+    }
 }
 ```
 
@@ -2239,40 +1755,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgblack_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgblack_1000_175_p`|`Paramount 3D PETG {color_name}`|`Black`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(black)_1000_175_p`|`PETG {color_name}`|`(Black)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                 | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgblack_1000_175_p` | `Paramount 3D PETG {color_name}` | `Black`      | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(black)_1000_175_p`          | `PETG {color_name}`              | `(Black)`    | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgblack_1000_175_p": "282828",
-    "paramount3d_petg_petg(black)_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgblack_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(black)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgblack_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(black)_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgblack_1000_175_p": "282828",
+        "paramount3d_petg_petg(black)_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgblack_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(black)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgblack_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(black)_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -2280,46 +1785,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgblackcherry_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgblackcherry_1000_175_p`|`Paramount 3D PETG {color_name}`|`Black Cherry`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(blackcherry)_1000_175_p`|`PETG {color_name}`|`(Black Cherry)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                       | Source template                  | Source color     | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | -------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgblackcherry_1000_175_p` | `Paramount 3D PETG {color_name}` | `Black Cherry`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(blackcherry)_1000_175_p`          | `PETG {color_name}`              | `(Black Cherry)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": "7a263a",
-    "paramount3d_petg_petg(blackcherry)_1000_175_p": "520B0F"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(blackcherry)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(blackcherry)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": [
-      "WMRL3005490G"
-    ],
-    "paramount3d_petg_petg(blackcherry)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": "7a263a",
+        "paramount3d_petg_petg(blackcherry)_1000_175_p": "520B0F"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(blackcherry)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(blackcherry)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgblackcherry_1000_175_p": [
+            "WMRL3005490G"
+        ],
+        "paramount3d_petg_petg(blackcherry)_1000_175_p": null
+    }
 }
 ```
 
@@ -2327,46 +1821,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p`|`Paramount 3D PETG {color_name}`|`British Racing Green`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(britishracinggreen)_1000_175_p`|`PETG {color_name}`|`(British Racing Green)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                              | Source template                  | Source color             | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------------- | -------------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p` | `Paramount 3D PETG {color_name}` | `British Racing Green`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(britishracinggreen)_1000_175_p`          | `PETG {color_name}`              | `(British Racing Green)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": "004225",
-    "paramount3d_petg_petg(britishracinggreen)_1000_175_p": "1E5A4F"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(britishracinggreen)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(britishracinggreen)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": [
-      "GRL6005343G"
-    ],
-    "paramount3d_petg_petg(britishracinggreen)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": "004225",
+        "paramount3d_petg_petg(britishracinggreen)_1000_175_p": "1E5A4F"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(britishracinggreen)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": [
+            60, 80
+        ],
+        "paramount3d_petg_petg(britishracinggreen)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgbritishracinggreen_1000_175_p": [
+            "GRL6005343G"
+        ],
+        "paramount3d_petg_petg(britishracinggreen)_1000_175_p": null
+    }
 }
 ```
 
@@ -2374,46 +1861,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p`|`Paramount 3D PETG {color_name}`|`Castle Limestone Gray`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(castlelimestonegray)_1000_175_p`|`PETG {color_name}`|`(Castle Limestone Gray)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                               | Source template                  | Source color              | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------------- | -------------------------------- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p` | `Paramount 3D PETG {color_name}` | `Castle Limestone Gray`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(castlelimestonegray)_1000_175_p`          | `PETG {color_name}`              | `(Castle Limestone Gray)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": "8e9089",
-    "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": "C5C7C4"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": [
-      "CGRL7023416G"
-    ],
-    "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": "8e9089",
+        "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": "C5C7C4"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": [
+            60, 80
+        ],
+        "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgcastlelimestonegray_1000_175_p": [
+            "CGRL7023416G"
+        ],
+        "paramount3d_petg_petg(castlelimestonegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -2421,46 +1901,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p`|`Paramount 3D PETG {color_name}`|`Decepticon Purple`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(decepticonpurple)_1000_175_p`|`PETG {color_name}`|`(Decepticon Purple)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                            | Source template                  | Source color          | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | -------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p` | `Paramount 3D PETG {color_name}` | `Decepticon Purple`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(decepticonpurple)_1000_175_p`          | `PETG {color_name}`              | `(Decepticon Purple)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": "6a6599",
-    "paramount3d_petg_petg(decepticonpurple)_1000_175_p": "431E33"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(decepticonpurple)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(decepticonpurple)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": [
-      "PRL40077449G"
-    ],
-    "paramount3d_petg_petg(decepticonpurple)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": "6a6599",
+        "paramount3d_petg_petg(decepticonpurple)_1000_175_p": "431E33"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(decepticonpurple)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(decepticonpurple)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgdecepticonpurple_1000_175_p": [
+            "PRL40077449G"
+        ],
+        "paramount3d_petg_petg(decepticonpurple)_1000_175_p": null
+    }
 }
 ```
 
@@ -2468,46 +1939,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p`|`Paramount 3D PETG {color_name}`|`Egg Yolk Yellow`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(eggyolkyellow)_1000_175_p`|`PETG {color_name}`|`(Egg Yolk Yellow)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                         | Source template                  | Source color        | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | -------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p` | `Paramount 3D PETG {color_name}` | `Egg Yolk Yellow`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(eggyolkyellow)_1000_175_p`          | `PETG {color_name}`              | `(Egg Yolk Yellow)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": "f6a950",
-    "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": "FF9A14"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": [
-      "SYRL1003137G"
-    ],
-    "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": "f6a950",
+        "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": "FF9A14"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgeggyolkyellow_1000_175_p": [
+            "SYRL1003137G"
+        ],
+        "paramount3d_petg_petg(eggyolkyellow)_1000_175_p": null
+    }
 }
 ```
 
@@ -2515,46 +1975,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgenzored_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgenzored_1000_175_p`|`Paramount 3D PETG {color_name}`|`Enzo Red`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(enzored)_1000_175_p`|`PETG {color_name}`|`(Enzo Red)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                   | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgenzored_1000_175_p` | `Paramount 3D PETG {color_name}` | `Enzo Red`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(enzored)_1000_175_p`          | `PETG {color_name}`              | `(Enzo Red)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgenzored_1000_175_p": "cc0605",
-    "paramount3d_petg_petg(enzored)_1000_175_p": "E03F26"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgenzored_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(enzored)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgenzored_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(enzored)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgenzored_1000_175_p": [
-      "TRRL3020485G"
-    ],
-    "paramount3d_petg_petg(enzored)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgenzored_1000_175_p": "cc0605",
+        "paramount3d_petg_petg(enzored)_1000_175_p": "E03F26"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgenzored_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(enzored)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgenzored_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(enzored)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgenzored_1000_175_p": ["TRRL3020485G"],
+        "paramount3d_petg_petg(enzored)_1000_175_p": null
+    }
 }
 ```
 
@@ -2562,46 +2009,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p`|`Paramount 3D PETG {color_name}`|`Fighter Jet Blue`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(fighterjetblue)_1000_175_p`|`PETG {color_name}`|`(Fighter Jet Blue)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                          | Source template                  | Source color         | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------- | -------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p` | `Paramount 3D PETG {color_name}` | `Fighter Jet Blue`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(fighterjetblue)_1000_175_p`          | `PETG {color_name}`              | `(Fighter Jet Blue)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": "003b49",
-    "paramount3d_petg_petg(fighterjetblue)_1000_175_p": "4C5975"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(fighterjetblue)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(fighterjetblue)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": [
-      "FBRL50087546G"
-    ],
-    "paramount3d_petg_petg(fighterjetblue)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": "003b49",
+        "paramount3d_petg_petg(fighterjetblue)_1000_175_p": "4C5975"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(fighterjetblue)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(fighterjetblue)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgfighterjetblue_1000_175_p": [
+            "FBRL50087546G"
+        ],
+        "paramount3d_petg_petg(fighterjetblue)_1000_175_p": null
+    }
 }
 ```
 
@@ -2609,46 +2045,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetggraphitegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetggraphitegray_1000_175_p`|`Paramount 3D PETG {color_name}`|`Graphite Gray`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(graphitegray)_1000_175_p`|`PETG {color_name}`|`(Graphite Gray)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                        | Source template                  | Source color      | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | -------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetggraphitegray_1000_175_p` | `Paramount 3D PETG {color_name}` | `Graphite Gray`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(graphitegray)_1000_175_p`          | `PETG {color_name}`              | `(Graphite Gray)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": "494e53",
-    "paramount3d_petg_petg(graphitegray)_1000_175_p": "545F67"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(graphitegray)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(graphitegray)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": [
-      "BGRL7043425G"
-    ],
-    "paramount3d_petg_petg(graphitegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": "494e53",
+        "paramount3d_petg_petg(graphitegray)_1000_175_p": "545F67"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(graphitegray)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(graphitegray)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetggraphitegray_1000_175_p": [
+            "BGRL7043425G"
+        ],
+        "paramount3d_petg_petg(graphitegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -2656,46 +2081,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetghannibalred_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetghannibalred_1000_175_p`|`Paramount 3D PETG {color_name}`|`Hannibal Red`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(hannibalred)_1000_175_p`|`PETG {color_name}`|`(Hannibal Red)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                       | Source template                  | Source color     | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | -------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetghannibalred_1000_175_p` | `Paramount 3D PETG {color_name}` | `Hannibal Red`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(hannibalred)_1000_175_p`          | `PETG {color_name}`              | `(Hannibal Red)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": "7b292c",
-    "paramount3d_petg_petg(hannibalred)_1000_175_p": "7A341C"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(hannibalred)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(hannibalred)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": [
-      "BHRL3009181G"
-    ],
-    "paramount3d_petg_petg(hannibalred)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": "7b292c",
+        "paramount3d_petg_petg(hannibalred)_1000_175_p": "7A341C"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(hannibalred)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(hannibalred)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetghannibalred_1000_175_p": [
+            "BHRL3009181G"
+        ],
+        "paramount3d_petg_petg(hannibalred)_1000_175_p": null
+    }
 }
 ```
 
@@ -2703,46 +2117,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgharajukupink_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgharajukupink_1000_175_p`|`Paramount 3D PETG {color_name}`|`Harajuku Pink`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(harajukupink)_1000_175_p`|`PETG {color_name}`|`(Harajuku Pink)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                        | Source template                  | Source color      | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | -------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgharajukupink_1000_175_p` | `Paramount 3D PETG {color_name}` | `Harajuku Pink`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(harajukupink)_1000_175_p`          | `PETG {color_name}`              | `(Harajuku Pink)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": "cf3476",
-    "paramount3d_petg_petg(harajukupink)_1000_175_p": "D93382"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(harajukupink)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(harajukupink)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": [
-      "TMRL4010675G"
-    ],
-    "paramount3d_petg_petg(harajukupink)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": "cf3476",
+        "paramount3d_petg_petg(harajukupink)_1000_175_p": "D93382"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(harajukupink)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(harajukupink)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgharajukupink_1000_175_p": [
+            "TMRL4010675G"
+        ],
+        "paramount3d_petg_petg(harajukupink)_1000_175_p": null
+    }
 }
 ```
 
@@ -2750,46 +2153,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgironred_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgironred_1000_175_p`|`Paramount 3D PETG {color_name}`|`Iron Red`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(ironred)_1000_175_p`|`PETG {color_name}`|`(Iron Red)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                   | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgironred_1000_175_p` | `Paramount 3D PETG {color_name}` | `Iron Red`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(ironred)_1000_175_p`          | `PETG {color_name}`              | `(Iron Red)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgironred_1000_175_p": "8b2332",
-    "paramount3d_petg_petg(ironred)_1000_175_p": "932721"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgironred_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(ironred)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgironred_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(ironred)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgironred_1000_175_p": [
-      "IRRL30111815G"
-    ],
-    "paramount3d_petg_petg(ironred)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgironred_1000_175_p": "8b2332",
+        "paramount3d_petg_petg(ironred)_1000_175_p": "932721"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgironred_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(ironred)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgironred_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(ironred)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgironred_1000_175_p": ["IRRL30111815G"],
+        "paramount3d_petg_petg(ironred)_1000_175_p": null
+    }
 }
 ```
 
@@ -2797,46 +2187,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p`|`Paramount 3D PETG {color_name}`|`McLaren Orange`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(mclarenorange)_1000_175_p`|`PETG {color_name}`|`(McLaren Orange)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                         | Source template                  | Source color       | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | -------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p` | `Paramount 3D PETG {color_name}` | `McLaren Orange`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(mclarenorange)_1000_175_p`          | `PETG {color_name}`              | `(McLaren Orange)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": "ff8000",
-    "paramount3d_petg_petg(mclarenorange)_1000_175_p": "FA8423"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(mclarenorange)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(mclarenorange)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": [
-      "ORL20112019G"
-    ],
-    "paramount3d_petg_petg(mclarenorange)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": "ff8000",
+        "paramount3d_petg_petg(mclarenorange)_1000_175_p": "FA8423"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(mclarenorange)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(mclarenorange)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgmclarenorange_1000_175_p": [
+            "ORL20112019G"
+        ],
+        "paramount3d_petg_petg(mclarenorange)_1000_175_p": null
+    }
 }
 ```
 
@@ -2844,46 +2223,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p`|`Paramount 3D PETG {color_name}`|`Mid Century Modern Teal`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(midcenturymodernteal)_1000_175_p`|`PETG {color_name}`|`(Mid Century Modern Teal)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                                | Source template                  | Source color                | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------------- | -------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p` | `Paramount 3D PETG {color_name}` | `Mid Century Modern Teal`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(midcenturymodernteal)_1000_175_p`          | `PETG {color_name}`              | `(Mid Century Modern Teal)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": "007377",
-    "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": "00B4BC"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": [
-      "ATRL50217718G"
-    ],
-    "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": "007377",
+        "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": "00B4BC"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": [
+            60, 80
+        ],
+        "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgmidcenturymodernteal_1000_175_p": [
+            "ATRL50217718G"
+        ],
+        "paramount3d_petg_petg(midcenturymodernteal)_1000_175_p": null
+    }
 }
 ```
 
@@ -2891,46 +2263,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p`|`Paramount 3D PETG {color_name}`|`Military Green`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(militarygreen)_1000_175_p`|`PETG {color_name}`|`(Military Green)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                         | Source template                  | Source color       | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | -------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p` | `Paramount 3D PETG {color_name}` | `Military Green`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(militarygreen)_1000_175_p`          | `PETG {color_name}`              | `(Military Green)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": "4b5335",
-    "paramount3d_petg_petg(militarygreen)_1000_175_p": "6E8451"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(militarygreen)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(militarygreen)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": [
-      "OGRL60037764G"
-    ],
-    "paramount3d_petg_petg(militarygreen)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": "4b5335",
+        "paramount3d_petg_petg(militarygreen)_1000_175_p": "6E8451"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(militarygreen)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(militarygreen)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgmilitarygreen_1000_175_p": [
+            "OGRL60037764G"
+        ],
+        "paramount3d_petg_petg(militarygreen)_1000_175_p": null
+    }
 }
 ```
 
@@ -2938,46 +2299,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p`|`Paramount 3D PETG {color_name}`|`Military Khaki`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(militarykhaki)_1000_175_p`|`PETG {color_name}`|`(Military Khaki)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                         | Source template                  | Source color       | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | -------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p` | `Paramount 3D PETG {color_name}` | `Military Khaki`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(militarykhaki)_1000_175_p`          | `PETG {color_name}`              | `(Military Khaki)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": "b59a6a",
-    "paramount3d_petg_petg(militarykhaki)_1000_175_p": "AE9D7E"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(militarykhaki)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(militarykhaki)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": [
-      "GBRL10197530G"
-    ],
-    "paramount3d_petg_petg(militarykhaki)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": "b59a6a",
+        "paramount3d_petg_petg(militarykhaki)_1000_175_p": "AE9D7E"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(militarykhaki)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(militarykhaki)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgmilitarykhaki_1000_175_p": [
+            "GBRL10197530G"
+        ],
+        "paramount3d_petg_petg(militarykhaki)_1000_175_p": null
+    }
 }
 ```
 
@@ -2985,46 +2335,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p`|`Paramount 3D PETG {color_name}`|`Military MBT Brown`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(militarymbtbrown)_1000_175_p`|`PETG {color_name}`|`(Military MBT Brown)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                            | Source template                  | Source color           | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | -------------------------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p` | `Paramount 3D PETG {color_name}` | `Military MBT Brown`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(militarymbtbrown)_1000_175_p`          | `PETG {color_name}`              | `(Military MBT Brown)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": "6b3e2e",
-    "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": "908253"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": [
-      "MGRL80007560G"
-    ],
-    "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": "6b3e2e",
+        "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": "908253"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgmilitarymbtbrown_1000_175_p": [
+            "MGRL80007560G"
+        ],
+        "paramount3d_petg_petg(militarymbtbrown)_1000_175_p": null
+    }
 }
 ```
 
@@ -3032,46 +2373,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p`|`Paramount 3D PETG {color_name}`|`Primordial Earth`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(primordialearth)_1000_175_p`|`PETG {color_name}`|`(Primordial Earth)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                           | Source template                  | Source color         | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------ | -------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p` | `Paramount 3D PETG {color_name}` | `Primordial Earth`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(primordialearth)_1000_175_p`          | `PETG {color_name}`              | `(Primordial Earth)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": "5c4033",
-    "paramount3d_petg_petg(primordialearth)_1000_175_p": "90785E"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(primordialearth)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(primordialearth)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": [
-      "DERL7006G09G"
-    ],
-    "paramount3d_petg_petg(primordialearth)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": "5c4033",
+        "paramount3d_petg_petg(primordialearth)_1000_175_p": "90785E"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(primordialearth)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(primordialearth)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgprimordialearth_1000_175_p": [
+            "DERL7006G09G"
+        ],
+        "paramount3d_petg_petg(primordialearth)_1000_175_p": null
+    }
 }
 ```
 
@@ -3079,46 +2411,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgprototypegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgprototypegray_1000_175_p`|`Paramount 3D PETG {color_name}`|`Prototype Gray`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(prototypegray)_1000_175_p`|`PETG {color_name}`|`(Prototype Gray)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                         | Source template                  | Source color       | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | -------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgprototypegray_1000_175_p` | `Paramount 3D PETG {color_name}` | `Prototype Gray`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(prototypegray)_1000_175_p`          | `PETG {color_name}`              | `(Prototype Gray)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": "a7a8aa",
-    "paramount3d_petg_petg(prototypegray)_1000_175_p": "DEDDEA"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(prototypegray)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(prototypegray)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": [
-      "LGRL7035421G"
-    ],
-    "paramount3d_petg_petg(prototypegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": "a7a8aa",
+        "paramount3d_petg_petg(prototypegray)_1000_175_p": "DEDDEA"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(prototypegray)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(prototypegray)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgprototypegray_1000_175_p": [
+            "LGRL7035421G"
+        ],
+        "paramount3d_petg_petg(prototypegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -3126,46 +2447,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p`|`Paramount 3D PETG {color_name}`|`Simpson Yellow`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(simpsonyellow)_1000_175_p`|`PETG {color_name}`|`(Simpson Yellow)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                         | Source template                  | Source color       | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | -------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p` | `Paramount 3D PETG {color_name}` | `Simpson Yellow`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(simpsonyellow)_1000_175_p`          | `PETG {color_name}`              | `(Simpson Yellow)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": "faca30",
-    "paramount3d_petg_petg(simpsonyellow)_1000_175_p": "FADB24"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(simpsonyellow)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(simpsonyellow)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": [
-      "YRL1018129G"
-    ],
-    "paramount3d_petg_petg(simpsonyellow)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": "faca30",
+        "paramount3d_petg_petg(simpsonyellow)_1000_175_p": "FADB24"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(simpsonyellow)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(simpsonyellow)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgsimpsonyellow_1000_175_p": [
+            "YRL1018129G"
+        ],
+        "paramount3d_petg_petg(simpsonyellow)_1000_175_p": null
+    }
 }
 ```
 
@@ -3173,46 +2483,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p`|`Paramount 3D PETG {color_name}`|`Skin - Ivory`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(skin-ivory)_1000_175_p`|`PETG {color_name}`|`(Skin - Ivory)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                      | Source template                  | Source color     | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------- | -------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p` | `Paramount 3D PETG {color_name}` | `Skin - Ivory`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(skin-ivory)_1000_175_p`          | `PETG {color_name}`              | `(Skin - Ivory)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": "e1cc4f",
-    "paramount3d_petg_petg(skin-ivory)_1000_175_p": "E3D99F"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(skin-ivory)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(skin-ivory)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": [
-      "IRL10147501G"
-    ],
-    "paramount3d_petg_petg(skin-ivory)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": "e1cc4f",
+        "paramount3d_petg_petg(skin-ivory)_1000_175_p": "E3D99F"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(skin-ivory)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(skin-ivory)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgskin-ivory_1000_175_p": [
+            "IRL10147501G"
+        ],
+        "paramount3d_petg_petg(skin-ivory)_1000_175_p": null
+    }
 }
 ```
 
@@ -3220,46 +2519,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p`|`Paramount 3D PETG {color_name}`|`Skin - Universal Beige`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(skin-universalbeige)_1000_175_p`|`PETG {color_name}`|`(Skin - Universal Beige)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                               | Source template                  | Source color               | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------------- | -------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p` | `Paramount 3D PETG {color_name}` | `Skin - Universal Beige`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(skin-universalbeige)_1000_175_p`          | `PETG {color_name}`              | `(Skin - Universal Beige)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": "d5b59a",
-    "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": [
-      "UBRL10017502G"
-    ],
-    "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": "d5b59a",
+        "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": [
+            220, 260
+        ],
+        "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": [
+            60, 80
+        ],
+        "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgskin-universalbeige_1000_175_p": [
+            "UBRL10017502G"
+        ],
+        "paramount3d_petg_petg(skin-universalbeige)_1000_175_p": null
+    }
 }
 ```
 
@@ -3267,46 +2559,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgstealthgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgstealthgray_1000_175_p`|`Paramount 3D PETG {color_name}`|`Stealth Gray`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(stealthgray)_1000_175_p`|`PETG {color_name}`|`(Stealth Gray)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                       | Source template                  | Source color     | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | -------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgstealthgray_1000_175_p` | `Paramount 3D PETG {color_name}` | `Stealth Gray`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(stealthgray)_1000_175_p`          | `PETG {color_name}`              | `(Stealth Gray)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": "5c5f63",
-    "paramount3d_petg_petg(stealthgray)_1000_175_p": "3B3E3F"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(stealthgray)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(stealthgray)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": [
-      "IGRL7021419G"
-    ],
-    "paramount3d_petg_petg(stealthgray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": "5c5f63",
+        "paramount3d_petg_petg(stealthgray)_1000_175_p": "3B3E3F"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(stealthgray)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(stealthgray)_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgstealthgray_1000_175_p": [
+            "IGRL7021419G"
+        ],
+        "paramount3d_petg_petg(stealthgray)_1000_175_p": null
+    }
 }
 ```
 
@@ -3314,50 +2595,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgterracopper_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgterracopper_1000_175_p`|`Paramount 3D PETG {color_name}`|`Terra Copper`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(terracopper)_1000_175_p`|`PETG {color_name}`|`(Terra Copper)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                       | Source template                  | Source color     | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | -------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgterracopper_1000_175_p` | `Paramount 3D PETG {color_name}` | `Terra Copper`   | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(terracopper)_1000_175_p`          | `PETG {color_name}`              | `(Terra Copper)` | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": "b87333",
-    "paramount3d_petg_petg(terracopper)_1000_175_p": "BF7473"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(terracopper)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(terracopper)_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": "glossy",
-    "paramount3d_petg_petg(terracopper)_1000_175_p": null
-  },
-  "codes": {
-    "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": [
-      "CBRL8004484G"
-    ],
-    "paramount3d_petg_petg(terracopper)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": "b87333",
+        "paramount3d_petg_petg(terracopper)_1000_175_p": "BF7473"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(terracopper)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(terracopper)_1000_175_p": [70, 90]
+    },
+    "finish": {
+        "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": "glossy",
+        "paramount3d_petg_petg(terracopper)_1000_175_p": null
+    },
+    "codes": {
+        "paramount3d_petg_paramount3dpetgterracopper_1000_175_p": [
+            "CBRL8004484G"
+        ],
+        "paramount3d_petg_petg(terracopper)_1000_175_p": null
+    }
 }
 ```
 
@@ -3365,40 +2635,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_petg_paramount3dpetgwhite_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_petg_paramount3dpetgwhite_1000_175_p`|`Paramount 3D PETG {color_name}`|`White`|{"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
-|`paramount3d_petg_petg(white)_1000_175_p`|`PETG {color_name}`|`(White)`|{"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False|
+| ID                                                 | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_petg_paramount3dpetgwhite_1000_175_p` | `Paramount 3D PETG {color_name}` | `White`      | {"source_file": "paramount3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False  |
+| `paramount3d_petg_petg(white)_1000_175_p`          | `PETG {color_name}`              | `(White)`    | {"source_file": "paramount3d.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 26, "compiled_records": 26} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_petg_paramount3dpetgwhite_1000_175_p": "ffffff",
-    "paramount3d_petg_petg(white)_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "paramount3d_petg_paramount3dpetgwhite_1000_175_p": [
-      220,
-      260
-    ],
-    "paramount3d_petg_petg(white)_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_petg_paramount3dpetgwhite_1000_175_p": [
-      60,
-      80
-    ],
-    "paramount3d_petg_petg(white)_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "paramount3d_petg_paramount3dpetgwhite_1000_175_p": "ffffff",
+        "paramount3d_petg_petg(white)_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "paramount3d_petg_paramount3dpetgwhite_1000_175_p": [220, 260],
+        "paramount3d_petg_petg(white)_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "paramount3d_petg_paramount3dpetgwhite_1000_175_p": [60, 80],
+        "paramount3d_petg_petg(white)_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -3406,40 +2665,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `paramount3d_pla_mattepla(black)_1000_175_p`; Owner-deferred Matte Black line/color mismatch (Matte in color versus family); both records retained.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_mattepla(black)_1000_175_p`|`Matte PLA {color_name}`|`( Black)`|{"source_file": "paramount3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-|`paramount3d_pla_paramount3dplamatteblack_1000_175_p`|`Paramount 3D PLA {color_name}`|`Matte Black`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-
-
+| ID                                                    | Source template                 | Source color  | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------- | ------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_mattepla(black)_1000_175_p`          | `Matte PLA {color_name}`        | `( Black)`    | {"source_file": "paramount3d.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False  |
+| `paramount3d_pla_paramount3dplamatteblack_1000_175_p` | `Paramount 3D PLA {color_name}` | `Matte Black` | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_mattepla(black)_1000_175_p": "000000",
-    "paramount3d_pla_paramount3dplamatteblack_1000_175_p": "0e0e10"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_mattepla(black)_1000_175_p": [
-      190,
-      230
-    ],
-    "paramount3d_pla_paramount3dplamatteblack_1000_175_p": [
-      195,
-      210
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_mattepla(black)_1000_175_p": [
-      50,
-      70
-    ],
-    "paramount3d_pla_paramount3dplamatteblack_1000_175_p": [
-      0,
-      0
-    ]
-  }
+    "color_hex": {
+        "paramount3d_pla_mattepla(black)_1000_175_p": "000000",
+        "paramount3d_pla_paramount3dplamatteblack_1000_175_p": "0e0e10"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_mattepla(black)_1000_175_p": [190, 230],
+        "paramount3d_pla_paramount3dplamatteblack_1000_175_p": [195, 210]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_mattepla(black)_1000_175_p": [50, 70],
+        "paramount3d_pla_paramount3dplamatteblack_1000_175_p": [0, 0]
+    }
 }
 ```
 
@@ -3447,46 +2693,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaautobotblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaautobotblue_1000_175_p`|`Paramount 3D PLA {color_name}`|`Autobot Blue`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(autobotblue)_1000_175_p`|`PLA {color_name}`|`(Autobot Blue)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaautobotblue_1000_175_p` | `Paramount 3D PLA {color_name}` | `Autobot Blue`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(autobotblue)_1000_175_p`          | `PLA {color_name}`              | `(Autobot Blue)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": "005eb8",
-    "paramount3d_pla_pla(autobotblue)_1000_175_p": "2941BD"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(autobotblue)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(autobotblue)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": [
-      "BRL50022118C"
-    ],
-    "paramount3d_pla_pla(autobotblue)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": "005eb8",
+        "paramount3d_pla_pla(autobotblue)_1000_175_p": "2941BD"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(autobotblue)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(autobotblue)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaautobotblue_1000_175_p": [
+            "BRL50022118C"
+        ],
+        "paramount3d_pla_pla(autobotblue)_1000_175_p": null
+    }
 }
 ```
 
@@ -3494,46 +2729,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplabattleshipgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplabattleshipgray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Battleship Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(battleshipgray)_1000_175_p`|`PLA {color_name}`|`(Battleship Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                        | Source template                 | Source color        | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | ------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplabattleshipgray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Battleship Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(battleshipgray)_1000_175_p`          | `PLA {color_name}`              | `(Battleship Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": "7f868c",
-    "paramount3d_pla_pla(battleshipgray)_1000_175_p": "7D8EAA"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(battleshipgray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(battleshipgray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": [
-      "BGRL7031431C"
-    ],
-    "paramount3d_pla_pla(battleshipgray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": "7f868c",
+        "paramount3d_pla_pla(battleshipgray)_1000_175_p": "7D8EAA"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(battleshipgray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(battleshipgray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplabattleshipgray_1000_175_p": [
+            "BGRL7031431C"
+        ],
+        "paramount3d_pla_pla(battleshipgray)_1000_175_p": null
+    }
 }
 ```
 
@@ -3541,40 +2765,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplablack_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplablack_1000_175_p`|`Paramount 3D PLA {color_name}`|`Black`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(black)_1000_175_p`|`PLA {color_name}`|`(Black)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------ | ------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplablack_1000_175_p` | `Paramount 3D PLA {color_name}` | `Black`      | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(black)_1000_175_p`          | `PLA {color_name}`              | `(Black)`    | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplablack_1000_175_p": "101820",
-    "paramount3d_pla_pla(black)_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplablack_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(black)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplablack_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(black)_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplablack_1000_175_p": "101820",
+        "paramount3d_pla_pla(black)_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplablack_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(black)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplablack_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(black)_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -3582,46 +2795,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplablackcherry_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplablackcherry_1000_175_p`|`Paramount 3D PLA {color_name}`|`Black Cherry`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(blackcherry)_1000_175_p`|`PLA {color_name}`|`(Black Cherry)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplablackcherry_1000_175_p` | `Paramount 3D PLA {color_name}` | `Black Cherry`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(blackcherry)_1000_175_p`          | `PLA {color_name}`              | `(Black Cherry)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplablackcherry_1000_175_p": "7a263a",
-    "paramount3d_pla_pla(blackcherry)_1000_175_p": "76232F"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplablackcherry_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(blackcherry)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplablackcherry_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(blackcherry)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplablackcherry_1000_175_p": [
-      "WMRL3005490C"
-    ],
-    "paramount3d_pla_pla(blackcherry)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplablackcherry_1000_175_p": "7a263a",
+        "paramount3d_pla_pla(blackcherry)_1000_175_p": "76232F"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplablackcherry_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(blackcherry)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplablackcherry_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(blackcherry)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplablackcherry_1000_175_p": [
+            "WMRL3005490C"
+        ],
+        "paramount3d_pla_pla(blackcherry)_1000_175_p": null
+    }
 }
 ```
 
@@ -3629,46 +2831,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p`|`Paramount 3D PLA {color_name}`|`British Racing Green`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(britishracinggreen)_1000_175_p`|`PLA {color_name}`|`(British Racing Green)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                            | Source template                 | Source color             | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | ------------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p` | `Paramount 3D PLA {color_name}` | `British Racing Green`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(britishracinggreen)_1000_175_p`          | `PLA {color_name}`              | `(British Racing Green)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": "004225",
-    "paramount3d_pla_pla(britishracinggreen)_1000_175_p": "1E5A4F"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(britishracinggreen)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(britishracinggreen)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": [
-      "GRL60053435C"
-    ],
-    "paramount3d_pla_pla(britishracinggreen)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": "004225",
+        "paramount3d_pla_pla(britishracinggreen)_1000_175_p": "1E5A4F"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(britishracinggreen)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(britishracinggreen)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplabritishracinggreen_1000_175_p": [
+            "GRL60053435C"
+        ],
+        "paramount3d_pla_pla(britishracinggreen)_1000_175_p": null
+    }
 }
 ```
 
@@ -3676,46 +2869,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplacadetblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplacadetblue_1000_175_p`|`Paramount 3D PLA {color_name}`|`Cadet Blue`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(cadetblue)_1000_175_p`|`PLA {color_name}`|`(Cadet Blue)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                   | Source template                 | Source color   | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------- | ------------------------------- | -------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplacadetblue_1000_175_p` | `Paramount 3D PLA {color_name}` | `Cadet Blue`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(cadetblue)_1000_175_p`          | `PLA {color_name}`              | `(Cadet Blue)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplacadetblue_1000_175_p": "003b5c",
-    "paramount3d_pla_pla(cadetblue)_1000_175_p": "375680"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplacadetblue_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(cadetblue)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplacadetblue_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(cadetblue)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplacadetblue_1000_175_p": [
-      "CBRL50235405C"
-    ],
-    "paramount3d_pla_pla(cadetblue)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplacadetblue_1000_175_p": "003b5c",
+        "paramount3d_pla_pla(cadetblue)_1000_175_p": "375680"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplacadetblue_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(cadetblue)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplacadetblue_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(cadetblue)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplacadetblue_1000_175_p": ["CBRL50235405C"],
+        "paramount3d_pla_pla(cadetblue)_1000_175_p": null
+    }
 }
 ```
 
@@ -3723,46 +2903,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p`|`Paramount 3D PLA {color_name}`|`Caribbean Coral`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(caribbeancoral)_1000_175_p`|`PLA {color_name}`|`(Caribbean Coral)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                        | Source template                 | Source color        | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | ------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p` | `Paramount 3D PLA {color_name}` | `Caribbean Coral`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(caribbeancoral)_1000_175_p`          | `PLA {color_name}`              | `(Caribbean Coral)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": "e9897e",
-    "paramount3d_pla_pla(caribbeancoral)_1000_175_p": "D56B56"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(caribbeancoral)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(caribbeancoral)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": [
-      "CPRL30227416C"
-    ],
-    "paramount3d_pla_pla(caribbeancoral)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": "e9897e",
+        "paramount3d_pla_pla(caribbeancoral)_1000_175_p": "D56B56"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(caribbeancoral)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(caribbeancoral)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplacaribbeancoral_1000_175_p": [
+            "CPRL30227416C"
+        ],
+        "paramount3d_pla_pla(caribbeancoral)_1000_175_p": null
+    }
 }
 ```
 
@@ -3770,46 +2939,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Castle Limestone Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(castlelimestonegray)_1000_175_p`|`PLA {color_name}`|`(Castle Limestone Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                             | Source template                 | Source color              | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------------- | ------------------------------- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Castle Limestone Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(castlelimestonegray)_1000_175_p`          | `PLA {color_name}`              | `(Castle Limestone Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": "8e9089",
-    "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": "A9A8A0"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": [
-      "CGRL7023416C"
-    ],
-    "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": "8e9089",
+        "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": "A9A8A0"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplacastlelimestonegray_1000_175_p": [
+            "CGRL7023416C"
+        ],
+        "paramount3d_pla_pla(castlelimestonegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -3817,46 +2977,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p`|`Paramount 3D PLA {color_name}`|`Decepticon Purple`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(decepticonpurple)_1000_175_p`|`PLA {color_name}`|`(Decepticon Purple)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                          | Source template                 | Source color          | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------- | ------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p` | `Paramount 3D PLA {color_name}` | `Decepticon Purple`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(decepticonpurple)_1000_175_p`          | `PLA {color_name}`              | `(Decepticon Purple)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": "6a6599",
-    "paramount3d_pla_pla(decepticonpurple)_1000_175_p": "431E33"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(decepticonpurple)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(decepticonpurple)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": [
-      "PRL40077449C"
-    ],
-    "paramount3d_pla_pla(decepticonpurple)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": "6a6599",
+        "paramount3d_pla_pla(decepticonpurple)_1000_175_p": "431E33"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(decepticonpurple)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(decepticonpurple)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dpladecepticonpurple_1000_175_p": [
+            "PRL40077449C"
+        ],
+        "paramount3d_pla_pla(decepticonpurple)_1000_175_p": null
+    }
 }
 ```
 
@@ -3864,46 +3013,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p`|`Paramount 3D PLA {color_name}`|`Egg Yolk Yellow`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(eggyolkyellow)_1000_175_p`|`PLA {color_name}`|`(Egg Yolk Yellow)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color        | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p` | `Paramount 3D PLA {color_name}` | `Egg Yolk Yellow`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(eggyolkyellow)_1000_175_p`          | `PLA {color_name}`              | `(Egg Yolk Yellow)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": "f6a950",
-    "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": "FF9A14"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": [
-      "SYRL1003137C"
-    ],
-    "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": "f6a950",
+        "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": "FF9A14"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaeggyolkyellow_1000_175_p": [
+            "SYRL1003137C"
+        ],
+        "paramount3d_pla_pla(eggyolkyellow)_1000_175_p": null
+    }
 }
 ```
 
@@ -3911,46 +3049,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaenzored_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaenzored_1000_175_p`|`Paramount 3D PLA {color_name}`|`Enzo Red`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(enzored)_1000_175_p`|`PLA {color_name}`|`(Enzo Red)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | ------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaenzored_1000_175_p` | `Paramount 3D PLA {color_name}` | `Enzo Red`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(enzored)_1000_175_p`          | `PLA {color_name}`              | `(Enzo Red)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaenzored_1000_175_p": "cc0605",
-    "paramount3d_pla_pla(enzored)_1000_175_p": "FC496D"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaenzored_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(enzored)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaenzored_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(enzored)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaenzored_1000_175_p": [
-      "TRRL3020485C"
-    ],
-    "paramount3d_pla_pla(enzored)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaenzored_1000_175_p": "cc0605",
+        "paramount3d_pla_pla(enzored)_1000_175_p": "FC496D"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaenzored_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(enzored)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaenzored_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(enzored)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaenzored_1000_175_p": ["TRRL3020485C"],
+        "paramount3d_pla_pla(enzored)_1000_175_p": null
+    }
 }
 ```
 
@@ -3958,46 +3083,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplafighterjetblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplafighterjetblue_1000_175_p`|`Paramount 3D PLA {color_name}`|`Fighter Jet Blue`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(fighterjetblue)_1000_175_p`|`PLA {color_name}`|`(Fighter Jet Blue)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                        | Source template                 | Source color         | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | ------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplafighterjetblue_1000_175_p` | `Paramount 3D PLA {color_name}` | `Fighter Jet Blue`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(fighterjetblue)_1000_175_p`          | `PLA {color_name}`              | `(Fighter Jet Blue)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": "003b49",
-    "paramount3d_pla_pla(fighterjetblue)_1000_175_p": "55657C"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(fighterjetblue)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(fighterjetblue)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": [
-      "FBRL50087546C"
-    ],
-    "paramount3d_pla_pla(fighterjetblue)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": "003b49",
+        "paramount3d_pla_pla(fighterjetblue)_1000_175_p": "55657C"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(fighterjetblue)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(fighterjetblue)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplafighterjetblue_1000_175_p": [
+            "FBRL50087546C"
+        ],
+        "paramount3d_pla_pla(fighterjetblue)_1000_175_p": null
+    }
 }
 ```
 
@@ -4005,46 +3119,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Game Cartridge Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(gamecartridgegray)_1000_175_p`|`PLA {color_name}`|`(Game Cartridge Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                           | Source template                 | Source color            | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------ | ------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Game Cartridge Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(gamecartridgegray)_1000_175_p`          | `PLA {color_name}`              | `(Game Cartridge Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": "a7a8aa",
-    "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": "B2B8B8"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": [
-      "DGRL7042423C"
-    ],
-    "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": "a7a8aa",
+        "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": "B2B8B8"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplagamecartridgegray_1000_175_p": [
+            "DGRL7042423C"
+        ],
+        "paramount3d_pla_pla(gamecartridgegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -4052,57 +3157,44 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplageodeblack_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplageodeblack_1000_175_p`|`Paramount 3D PLA {color_name}`|`Geode Black`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(geodeblack)_1000_175_p`|`PLA {color_name}`|`(Geode Black)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                    | Source template                 | Source color    | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------- | ------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplageodeblack_1000_175_p` | `Paramount 3D PLA {color_name}` | `Geode Black`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(geodeblack)_1000_175_p`          | `PLA {color_name}`              | `(Geode Black)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplageodeblack_1000_175_p": null,
-    "paramount3d_pla_pla(geodeblack)_1000_175_p": "3E413F"
-  },
-  "color_hexes": {
-    "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [
-      "1a1a2e",
-      "4a4a6a"
-    ],
-    "paramount3d_pla_pla(geodeblack)_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(geodeblack)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(geodeblack)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "multi_color_direction": {
-    "paramount3d_pla_paramount3dplageodeblack_1000_175_p": "coaxial",
-    "paramount3d_pla_pla(geodeblack)_1000_175_p": null
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [
-      "GEOBLACK"
-    ],
-    "paramount3d_pla_pla(geodeblack)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplageodeblack_1000_175_p": null,
+        "paramount3d_pla_pla(geodeblack)_1000_175_p": "3E413F"
+    },
+    "color_hexes": {
+        "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [
+            "1a1a2e",
+            "4a4a6a"
+        ],
+        "paramount3d_pla_pla(geodeblack)_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(geodeblack)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplageodeblack_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(geodeblack)_1000_175_p": [50, 70]
+    },
+    "multi_color_direction": {
+        "paramount3d_pla_paramount3dplageodeblack_1000_175_p": "coaxial",
+        "paramount3d_pla_pla(geodeblack)_1000_175_p": null
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplageodeblack_1000_175_p": ["GEOBLACK"],
+        "paramount3d_pla_pla(geodeblack)_1000_175_p": null
+    }
 }
 ```
 
@@ -4110,44 +3202,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p`|`Paramount 3D PLA {color_name}`|`Gold Krugerrand`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(goldkrugerrand)_1000_175_p`|`PLA {color_name}`|`(Gold Krugerrand)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                        | Source template                 | Source color        | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | ------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p` | `Paramount 3D PLA {color_name}` | `Gold Krugerrand`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(goldkrugerrand)_1000_175_p`          | `PLA {color_name}`              | `(Gold Krugerrand)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": "c5a028",
-    "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": "F3BC00"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": "glossy",
-    "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": "c5a028",
+        "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": "F3BC00"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "paramount3d_pla_paramount3dplagoldkrugerrand_1000_175_p": "glossy",
+        "paramount3d_pla_pla(goldkrugerrand)_1000_175_p": null
+    }
 }
 ```
 
@@ -4155,46 +3236,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplagraphitegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplagraphitegray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Graphite Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(graphitegray)_1000_175_p`|`PLA {color_name}`|`(Graphite Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplagraphitegray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Graphite Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(graphitegray)_1000_175_p`          | `PLA {color_name}`              | `(Graphite Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": "494e53",
-    "paramount3d_pla_pla(graphitegray)_1000_175_p": "55657C"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(graphitegray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(graphitegray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": [
-      "BGRL7043425C"
-    ],
-    "paramount3d_pla_pla(graphitegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": "494e53",
+        "paramount3d_pla_pla(graphitegray)_1000_175_p": "55657C"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(graphitegray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(graphitegray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplagraphitegray_1000_175_p": [
+            "BGRL7043425C"
+        ],
+        "paramount3d_pla_pla(graphitegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -4202,46 +3272,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p`|`Paramount 3D PLA {color_name}`|`Great Depression Jadeite`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p`|`PLA {color_name}`|`(Great Depression Jadeite)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                                | Source template                 | Source color                 | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------------- | ------------------------------- | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p` | `Paramount 3D PLA {color_name}` | `Great Depression Jadeite`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p`          | `PLA {color_name}`              | `(Great Depression Jadeite)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": "6b7c3c",
-    "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": "B0C799"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": [
-      "JGRL60217494C"
-    ],
-    "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": "6b7c3c",
+        "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": "B0C799"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": [
+            0, 0
+        ],
+        "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplagreatdepressionjadeite_1000_175_p": [
+            "JGRL60217494C"
+        ],
+        "paramount3d_pla_pla(greatdepressionjadeite)_1000_175_p": null
+    }
 }
 ```
 
@@ -4249,46 +3312,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplahannibalred_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplahannibalred_1000_175_p`|`Paramount 3D PLA {color_name}`|`Hannibal Red`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(hannibalred)_1000_175_p`|`PLA {color_name}`|`(Hannibal Red)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplahannibalred_1000_175_p` | `Paramount 3D PLA {color_name}` | `Hannibal Red`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(hannibalred)_1000_175_p`          | `PLA {color_name}`              | `(Hannibal Red)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplahannibalred_1000_175_p": "7b292c",
-    "paramount3d_pla_pla(hannibalred)_1000_175_p": "8B3A3A"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplahannibalred_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(hannibalred)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplahannibalred_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(hannibalred)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplahannibalred_1000_175_p": [
-      "BHRL3009181C"
-    ],
-    "paramount3d_pla_pla(hannibalred)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplahannibalred_1000_175_p": "7b292c",
+        "paramount3d_pla_pla(hannibalred)_1000_175_p": "8B3A3A"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplahannibalred_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(hannibalred)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplahannibalred_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(hannibalred)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplahannibalred_1000_175_p": [
+            "BHRL3009181C"
+        ],
+        "paramount3d_pla_pla(hannibalred)_1000_175_p": null
+    }
 }
 ```
 
@@ -4296,46 +3348,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaharajukupink_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaharajukupink_1000_175_p`|`Paramount 3D PLA {color_name}`|`Harajuku Pink`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(harajukupink)_1000_175_p`|`PLA {color_name}`|`(Harajuku Pink)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaharajukupink_1000_175_p` | `Paramount 3D PLA {color_name}` | `Harajuku Pink`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(harajukupink)_1000_175_p`          | `PLA {color_name}`              | `(Harajuku Pink)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": "e45dbf",
-    "paramount3d_pla_pla(harajukupink)_1000_175_p": "FD64B3"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(harajukupink)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(harajukupink)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": [
-      "TMRL4010675C"
-    ],
-    "paramount3d_pla_pla(harajukupink)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": "e45dbf",
+        "paramount3d_pla_pla(harajukupink)_1000_175_p": "FD64B3"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(harajukupink)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(harajukupink)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaharajukupink_1000_175_p": [
+            "TMRL4010675C"
+        ],
+        "paramount3d_pla_pla(harajukupink)_1000_175_p": null
+    }
 }
 ```
 
@@ -4343,46 +3384,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaironred_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaironred_1000_175_p`|`Paramount 3D PLA {color_name}`|`Iron Red`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(ironred)_1000_175_p`|`PLA {color_name}`|`(Iron Red)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | ------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaironred_1000_175_p` | `Paramount 3D PLA {color_name}` | `Iron Red`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(ironred)_1000_175_p`          | `PLA {color_name}`              | `(Iron Red)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaironred_1000_175_p": "8b2332",
-    "paramount3d_pla_pla(ironred)_1000_175_p": "932721"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaironred_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(ironred)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaironred_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(ironred)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaironred_1000_175_p": [
-      "IRRL30111815C"
-    ],
-    "paramount3d_pla_pla(ironred)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaironred_1000_175_p": "8b2332",
+        "paramount3d_pla_pla(ironred)_1000_175_p": "932721"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaironred_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(ironred)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaironred_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(ironred)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaironred_1000_175_p": ["IRRL30111815C"],
+        "paramount3d_pla_pla(ironred)_1000_175_p": null
+    }
 }
 ```
 
@@ -4390,46 +3418,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaivory_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaivory_1000_175_p`|`Paramount 3D PLA {color_name}`|`Ivory`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(ivory)_1000_175_p`|`PLA {color_name}`|`(Ivory)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------ | ------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaivory_1000_175_p` | `Paramount 3D PLA {color_name}` | `Ivory`      | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(ivory)_1000_175_p`          | `PLA {color_name}`              | `(Ivory)`    | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaivory_1000_175_p": "e1cc4f",
-    "paramount3d_pla_pla(ivory)_1000_175_p": "FBE9B8"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaivory_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(ivory)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaivory_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(ivory)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaivory_1000_175_p": [
-      "IRL10147501C"
-    ],
-    "paramount3d_pla_pla(ivory)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaivory_1000_175_p": "e1cc4f",
+        "paramount3d_pla_pla(ivory)_1000_175_p": "FBE9B8"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaivory_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(ivory)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaivory_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(ivory)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaivory_1000_175_p": ["IRL10147501C"],
+        "paramount3d_pla_pla(ivory)_1000_175_p": null
+    }
 }
 ```
 
@@ -4437,46 +3452,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p`|`Paramount 3D PLA {color_name}`|`Karnak Sandstone`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(karnaksandstone)_1000_175_p`|`PLA {color_name}`|`(Karnak Sandstone)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                         | Source template                 | Source color         | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | ------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p` | `Paramount 3D PLA {color_name}` | `Karnak Sandstone`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(karnaksandstone)_1000_175_p`          | `PLA {color_name}`              | `(Karnak Sandstone)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": "a0957d",
-    "paramount3d_pla_pla(karnaksandstone)_1000_175_p": "C6AD74"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(karnaksandstone)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(karnaksandstone)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": [
-      "GBRL10197530S"
-    ],
-    "paramount3d_pla_pla(karnaksandstone)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": "a0957d",
+        "paramount3d_pla_pla(karnaksandstone)_1000_175_p": "C6AD74"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(karnaksandstone)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(karnaksandstone)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplakarnaksandstone_1000_175_p": [
+            "GBRL10197530S"
+        ],
+        "paramount3d_pla_pla(karnaksandstone)_1000_175_p": null
+    }
 }
 ```
 
@@ -4484,46 +3488,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p`|`Paramount 3D PLA {color_name}`|`Leviathan Blue Green`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(leviathanbluegreen)_1000_175_p`|`PLA {color_name}`|`(Leviathan Blue Green)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                            | Source template                 | Source color             | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | ------------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p` | `Paramount 3D PLA {color_name}` | `Leviathan Blue Green`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(leviathanbluegreen)_1000_175_p`          | `PLA {color_name}`              | `(Leviathan Blue Green)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": "00594c",
-    "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": "244852"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": [
-      "TBRL5020316C"
-    ],
-    "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": "00594c",
+        "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": "244852"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaleviathanbluegreen_1000_175_p": [
+            "TBRL5020316C"
+        ],
+        "paramount3d_pla_pla(leviathanbluegreen)_1000_175_p": null
+    }
 }
 ```
 
@@ -4531,46 +3526,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplamclarenorange_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplamclarenorange_1000_175_p`|`Paramount 3D PLA {color_name}`|`McLaren Orange`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(mclarenorange)_1000_175_p`|`PLA {color_name}`|`(McLaren Orange)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplamclarenorange_1000_175_p` | `Paramount 3D PLA {color_name}` | `McLaren Orange`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(mclarenorange)_1000_175_p`          | `PLA {color_name}`              | `(McLaren Orange)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": "ff8000",
-    "paramount3d_pla_pla(mclarenorange)_1000_175_p": "FA8423"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(mclarenorange)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(mclarenorange)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": [
-      "ORL20112019C"
-    ],
-    "paramount3d_pla_pla(mclarenorange)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": "ff8000",
+        "paramount3d_pla_pla(mclarenorange)_1000_175_p": "FA8423"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(mclarenorange)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(mclarenorange)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplamclarenorange_1000_175_p": [
+            "ORL20112019C"
+        ],
+        "paramount3d_pla_pla(mclarenorange)_1000_175_p": null
+    }
 }
 ```
 
@@ -4578,46 +3562,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplamedusastonegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplamedusastonegray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Medusa Stone Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(medusastonegray)_1000_175_p`|`PLA {color_name}`|`(Medusa Stone Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                         | Source template                 | Source color          | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | ------------------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplamedusastonegray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Medusa Stone Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(medusastonegray)_1000_175_p`          | `PLA {color_name}`              | `(Medusa Stone Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": "8e9089",
-    "paramount3d_pla_pla(medusastonegray)_1000_175_p": "C3C199"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(medusastonegray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(medusastonegray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": [
-      "CGRL7023416S"
-    ],
-    "paramount3d_pla_pla(medusastonegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": "8e9089",
+        "paramount3d_pla_pla(medusastonegray)_1000_175_p": "C3C199"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(medusastonegray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(medusastonegray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplamedusastonegray_1000_175_p": [
+            "CGRL7023416S"
+        ],
+        "paramount3d_pla_pla(medusastonegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -4625,46 +3598,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p`|`Paramount 3D PLA {color_name}`|`Mid Century Teal`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(midcenturyteal)_1000_175_p`|`PLA {color_name}`|`(Mid Century Teal)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                        | Source template                 | Source color         | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | ------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p` | `Paramount 3D PLA {color_name}` | `Mid Century Teal`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(midcenturyteal)_1000_175_p`          | `PLA {color_name}`              | `(Mid Century Teal)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": "007377",
-    "paramount3d_pla_pla(midcenturyteal)_1000_175_p": "63D6D6"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(midcenturyteal)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(midcenturyteal)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": [
-      "ATRL50217718C"
-    ],
-    "paramount3d_pla_pla(midcenturyteal)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": "007377",
+        "paramount3d_pla_pla(midcenturyteal)_1000_175_p": "63D6D6"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(midcenturyteal)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(midcenturyteal)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplamidcenturyteal_1000_175_p": [
+            "ATRL50217718C"
+        ],
+        "paramount3d_pla_pla(midcenturyteal)_1000_175_p": null
+    }
 }
 ```
 
@@ -4672,46 +3634,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplamilitarygreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplamilitarygreen_1000_175_p`|`Paramount 3D PLA {color_name}`|`Military Green`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(militarygreen)_1000_175_p`|`PLA {color_name}`|`(Military Green)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplamilitarygreen_1000_175_p` | `Paramount 3D PLA {color_name}` | `Military Green`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(militarygreen)_1000_175_p`          | `PLA {color_name}`              | `(Military Green)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": "4b5335",
-    "paramount3d_pla_pla(militarygreen)_1000_175_p": "6E8451"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(militarygreen)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(militarygreen)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": [
-      "OGRL60037764C"
-    ],
-    "paramount3d_pla_pla(militarygreen)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": "4b5335",
+        "paramount3d_pla_pla(militarygreen)_1000_175_p": "6E8451"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(militarygreen)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(militarygreen)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplamilitarygreen_1000_175_p": [
+            "OGRL60037764C"
+        ],
+        "paramount3d_pla_pla(militarygreen)_1000_175_p": null
+    }
 }
 ```
 
@@ -4719,46 +3670,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p`|`Paramount 3D PLA {color_name}`|`Military Khaki`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(militarykhaki)_1000_175_p`|`PLA {color_name}`|`(Military Khaki)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p` | `Paramount 3D PLA {color_name}` | `Military Khaki`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(militarykhaki)_1000_175_p`          | `PLA {color_name}`              | `(Military Khaki)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": "b59a6a",
-    "paramount3d_pla_pla(militarykhaki)_1000_175_p": "AE9D7E"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(militarykhaki)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(militarykhaki)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": [
-      "GBRL10197530C"
-    ],
-    "paramount3d_pla_pla(militarykhaki)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": "b59a6a",
+        "paramount3d_pla_pla(militarykhaki)_1000_175_p": "AE9D7E"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(militarykhaki)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(militarykhaki)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplamilitarykhaki_1000_175_p": [
+            "GBRL10197530C"
+        ],
+        "paramount3d_pla_pla(militarykhaki)_1000_175_p": null
+    }
 }
 ```
 
@@ -4766,46 +3706,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p`|`Paramount 3D PLA {color_name}`|`Military MBT Brown`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(militarymbtbrown)_1000_175_p`|`PLA {color_name}`|`(Military MBT Brown)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                          | Source template                 | Source color           | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------- | ------------------------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p` | `Paramount 3D PLA {color_name}` | `Military MBT Brown`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(militarymbtbrown)_1000_175_p`          | `PLA {color_name}`              | `(Military MBT Brown)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": "6b3e2e",
-    "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": "C6AD74"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": [
-      "MGRL80007560C"
-    ],
-    "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": "6b3e2e",
+        "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": "C6AD74"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplamilitarymbtbrown_1000_175_p": [
+            "MGRL80007560C"
+        ],
+        "paramount3d_pla_pla(militarymbtbrown)_1000_175_p": null
+    }
 }
 ```
 
@@ -4813,46 +3742,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaprimordialearth_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaprimordialearth_1000_175_p`|`Paramount 3D PLA {color_name}`|`Primordial Earth`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(primordialearth)_1000_175_p`|`PLA {color_name}`|`(Primordial Earth)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                         | Source template                 | Source color         | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------------- | ------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaprimordialearth_1000_175_p` | `Paramount 3D PLA {color_name}` | `Primordial Earth`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(primordialearth)_1000_175_p`          | `PLA {color_name}`              | `(Primordial Earth)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": "5c4033",
-    "paramount3d_pla_pla(primordialearth)_1000_175_p": "AE9D7E"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(primordialearth)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(primordialearth)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": [
-      "DERL7006G09C"
-    ],
-    "paramount3d_pla_pla(primordialearth)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": "5c4033",
+        "paramount3d_pla_pla(primordialearth)_1000_175_p": "AE9D7E"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(primordialearth)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(primordialearth)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaprimordialearth_1000_175_p": [
+            "DERL7006G09C"
+        ],
+        "paramount3d_pla_pla(primordialearth)_1000_175_p": null
+    }
 }
 ```
 
@@ -4860,46 +3778,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaprototypegray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaprototypegray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Prototype Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(prototypegray)_1000_175_p`|`PLA {color_name}`|`(Prototype Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaprototypegray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Prototype Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(prototypegray)_1000_175_p`          | `PLA {color_name}`              | `(Prototype Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": "a7a8aa",
-    "paramount3d_pla_pla(prototypegray)_1000_175_p": "D6D7D8"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(prototypegray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(prototypegray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": [
-      "LGRL7035421C"
-    ],
-    "paramount3d_pla_pla(prototypegray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": "a7a8aa",
+        "paramount3d_pla_pla(prototypegray)_1000_175_p": "D6D7D8"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(prototypegray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(prototypegray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaprototypegray_1000_175_p": [
+            "LGRL7035421C"
+        ],
+        "paramount3d_pla_pla(prototypegray)_1000_175_p": null
+    }
 }
 ```
 
@@ -4907,44 +3814,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplasilverdollar_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplasilverdollar_1000_175_p`|`Paramount 3D PLA {color_name}`|`Silver Dollar`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(silverdollar)_1000_175_p`|`PLA {color_name}`|`(Silver Dollar)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                      | Source template                 | Source color      | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------- | ------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplasilverdollar_1000_175_p` | `Paramount 3D PLA {color_name}` | `Silver Dollar`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(silverdollar)_1000_175_p`          | `PLA {color_name}`              | `(Silver Dollar)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": "8d9093",
-    "paramount3d_pla_pla(silverdollar)_1000_175_p": "878DA2"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(silverdollar)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(silverdollar)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": "glossy",
-    "paramount3d_pla_pla(silverdollar)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": "8d9093",
+        "paramount3d_pla_pla(silverdollar)_1000_175_p": "878DA2"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(silverdollar)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(silverdollar)_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "paramount3d_pla_paramount3dplasilverdollar_1000_175_p": "glossy",
+        "paramount3d_pla_pla(silverdollar)_1000_175_p": null
+    }
 }
 ```
 
@@ -4952,46 +3848,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p`|`Paramount 3D PLA {color_name}`|`Simpson Yellow`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(simpsonyellow)_1000_175_p`|`PLA {color_name}`|`(Simpson Yellow)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p` | `Paramount 3D PLA {color_name}` | `Simpson Yellow`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(simpsonyellow)_1000_175_p`          | `PLA {color_name}`              | `(Simpson Yellow)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": "faca30",
-    "paramount3d_pla_pla(simpsonyellow)_1000_175_p": "FADB24"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(simpsonyellow)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(simpsonyellow)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": [
-      "YRL1018129C"
-    ],
-    "paramount3d_pla_pla(simpsonyellow)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": "faca30",
+        "paramount3d_pla_pla(simpsonyellow)_1000_175_p": "FADB24"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(simpsonyellow)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(simpsonyellow)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplasimpsonyellow_1000_175_p": [
+            "YRL1018129C"
+        ],
+        "paramount3d_pla_pla(simpsonyellow)_1000_175_p": null
+    }
 }
 ```
 
@@ -4999,46 +3884,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p`|`Paramount 3D PLA {color_name}`|`Skin - Dark Complexion`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p`|`PLA {color_name}`|`(Skin - Dark Complexion)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p` | `Paramount 3D PLA {color_name}` | `Skin - Dark Complexion`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p`          | `PLA {color_name}`              | `(Skin - Dark Complexion)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": "a67c52",
-    "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": "C0894D"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": [
-      "BBRL1011729C"
-    ],
-    "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": "a67c52",
+        "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": "C0894D"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaskin-darkcomplexion_1000_175_p": [
+            "BBRL1011729C"
+        ],
+        "paramount3d_pla_pla(skin-darkcomplexion)_1000_175_p": null
+    }
 }
 ```
 
@@ -5046,46 +3922,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p`|`Paramount 3D PLA {color_name}`|`Skin - Deep Complexion`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p`|`PLA {color_name}`|`(Skin - Deep Complexion)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p` | `Paramount 3D PLA {color_name}` | `Skin - Deep Complexion`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p`          | `PLA {color_name}`              | `(Skin - Deep Complexion)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": "7a4f3b",
-    "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": "8C7547"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": [
-      "EBRL80282322C"
-    ],
-    "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": "7a4f3b",
+        "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": "8C7547"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaskin-deepcomplexion_1000_175_p": [
+            "EBRL80282322C"
+        ],
+        "paramount3d_pla_pla(skin-deepcomplexion)_1000_175_p": null
+    }
 }
 ```
 
@@ -5093,46 +3960,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p`|`Paramount 3D PLA {color_name}`|`Skin - Fair Complexion`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(skin-faircomplexion)_1000_175_p`|`PLA {color_name}`|`(Skin - Fair Complexion)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p` | `Paramount 3D PLA {color_name}` | `Skin - Fair Complexion`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(skin-faircomplexion)_1000_175_p`          | `PLA {color_name}`              | `(Skin - Fair Complexion)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": "d4b59a",
-    "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": "F0DDC2"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": [
-      "LIRL1015468C"
-    ],
-    "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": "d4b59a",
+        "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": "F0DDC2"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaskin-faircomplexion_1000_175_p": [
+            "LIRL1015468C"
+        ],
+        "paramount3d_pla_pla(skin-faircomplexion)_1000_175_p": null
+    }
 }
 ```
 
@@ -5140,46 +3998,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p`|`Paramount 3D PLA {color_name}`|`Skin - Universal Beige`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(skin-universalbeige)_1000_175_p`|`PLA {color_name}`|`(Skin - Universal Beige)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                             | Source template                 | Source color               | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------------- | ------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p` | `Paramount 3D PLA {color_name}` | `Skin - Universal Beige`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(skin-universalbeige)_1000_175_p`          | `PLA {color_name}`              | `(Skin - Universal Beige)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": "d5b59a",
-    "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": "E9CB9B"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": [
-      "UBRL10017502C"
-    ],
-    "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": "d5b59a",
+        "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": "E9CB9B"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaskin-universalbeige_1000_175_p": [
+            "UBRL10017502C"
+        ],
+        "paramount3d_pla_pla(skin-universalbeige)_1000_175_p": null
+    }
 }
 ```
 
@@ -5187,46 +4036,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p`|`Paramount 3D PLA {color_name}`|`St Andrews Green`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(standrewsgreen)_1000_175_p`|`PLA {color_name}`|`(St Andrews Green)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                        | Source template                 | Source color         | Axes / upstream                                                                                                                         |
+| --------------------------------------------------------- | ------------------------------- | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p` | `Paramount 3D PLA {color_name}` | `St Andrews Green`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(standrewsgreen)_1000_175_p`          | `PLA {color_name}`              | `(St Andrews Green)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": "4a7729",
-    "paramount3d_pla_pla(standrewsgreen)_1000_175_p": "446B20"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(standrewsgreen)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(standrewsgreen)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": [
-      "PGRL60107742C"
-    ],
-    "paramount3d_pla_pla(standrewsgreen)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": "4a7729",
+        "paramount3d_pla_pla(standrewsgreen)_1000_175_p": "446B20"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(standrewsgreen)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(standrewsgreen)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplastandrewsgreen_1000_175_p": [
+            "PGRL60107742C"
+        ],
+        "paramount3d_pla_pla(standrewsgreen)_1000_175_p": null
+    }
 }
 ```
 
@@ -5234,46 +4072,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplastealthgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplastealthgray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Stealth Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(stealthgray)_1000_175_p`|`PLA {color_name}`|`(Stealth Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplastealthgray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Stealth Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(stealthgray)_1000_175_p`          | `PLA {color_name}`              | `(Stealth Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplastealthgray_1000_175_p": "5c5f63",
-    "paramount3d_pla_pla(stealthgray)_1000_175_p": "616469"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplastealthgray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(stealthgray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplastealthgray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(stealthgray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplastealthgray_1000_175_p": [
-      "IGRL7021419C"
-    ],
-    "paramount3d_pla_pla(stealthgray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplastealthgray_1000_175_p": "5c5f63",
+        "paramount3d_pla_pla(stealthgray)_1000_175_p": "616469"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplastealthgray_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(stealthgray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplastealthgray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(stealthgray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplastealthgray_1000_175_p": [
+            "IGRL7021419C"
+        ],
+        "paramount3d_pla_pla(stealthgray)_1000_175_p": null
+    }
 }
 ```
 
@@ -5281,46 +4108,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplasteelgray_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplasteelgray_1000_175_p`|`Paramount 3D PLA {color_name}`|`Steel Gray`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(steelgray)_1000_175_p`|`PLA {color_name}`|`(Steel Gray)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                   | Source template                 | Source color   | Axes / upstream                                                                                                                         |
+| ---------------------------------------------------- | ------------------------------- | -------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplasteelgray_1000_175_p` | `Paramount 3D PLA {color_name}` | `Steel Gray`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(steelgray)_1000_175_p`          | `PLA {color_name}`              | `(Steel Gray)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplasteelgray_1000_175_p": "a8a9ad",
-    "paramount3d_pla_pla(steelgray)_1000_175_p": "818FA0"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplasteelgray_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(steelgray)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplasteelgray_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(steelgray)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplasteelgray_1000_175_p": [
-      "SGRL7000430C"
-    ],
-    "paramount3d_pla_pla(steelgray)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplasteelgray_1000_175_p": "a8a9ad",
+        "paramount3d_pla_pla(steelgray)_1000_175_p": "818FA0"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplasteelgray_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(steelgray)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplasteelgray_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(steelgray)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplasteelgray_1000_175_p": ["SGRL7000430C"],
+        "paramount3d_pla_pla(steelgray)_1000_175_p": null
+    }
 }
 ```
 
@@ -5328,50 +4142,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaterracopper_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaterracopper_1000_175_p`|`Paramount 3D PLA {color_name}`|`Terra Copper`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(terracopper)_1000_175_p`|`PLA {color_name}`|`(Terra Copper)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                     | Source template                 | Source color     | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | ------------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaterracopper_1000_175_p` | `Paramount 3D PLA {color_name}` | `Terra Copper`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(terracopper)_1000_175_p`          | `PLA {color_name}`              | `(Terra Copper)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaterracopper_1000_175_p": "b87333",
-    "paramount3d_pla_pla(terracopper)_1000_175_p": "C88582"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaterracopper_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(terracopper)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaterracopper_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(terracopper)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "paramount3d_pla_paramount3dplaterracopper_1000_175_p": "glossy",
-    "paramount3d_pla_pla(terracopper)_1000_175_p": null
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaterracopper_1000_175_p": [
-      "CBRL8004484C"
-    ],
-    "paramount3d_pla_pla(terracopper)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaterracopper_1000_175_p": "b87333",
+        "paramount3d_pla_pla(terracopper)_1000_175_p": "C88582"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaterracopper_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(terracopper)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaterracopper_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(terracopper)_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "paramount3d_pla_paramount3dplaterracopper_1000_175_p": "glossy",
+        "paramount3d_pla_pla(terracopper)_1000_175_p": null
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaterracopper_1000_175_p": [
+            "CBRL8004484C"
+        ],
+        "paramount3d_pla_pla(terracopper)_1000_175_p": null
+    }
 }
 ```
 
@@ -5379,46 +4182,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplaterracotta_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplaterracotta_1000_175_p`|`Paramount 3D PLA {color_name}`|`Terra Cotta`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(terracotta)_1000_175_p`|`PLA {color_name}`|`(Terra Cotta)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                    | Source template                 | Source color    | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------- | ------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplaterracotta_1000_175_p` | `Paramount 3D PLA {color_name}` | `Terra Cotta`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(terracotta)_1000_175_p`          | `PLA {color_name}`              | `(Terra Cotta)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplaterracotta_1000_175_p": "9f4d36",
-    "paramount3d_pla_pla(terracotta)_1000_175_p": "D99773"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplaterracotta_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(terracotta)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplaterracotta_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(terracotta)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplaterracotta_1000_175_p": [
-      "BRRL30127591C"
-    ],
-    "paramount3d_pla_pla(terracotta)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplaterracotta_1000_175_p": "9f4d36",
+        "paramount3d_pla_pla(terracotta)_1000_175_p": "D99773"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplaterracotta_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(terracotta)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplaterracotta_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(terracotta)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplaterracotta_1000_175_p": [
+            "BRRL30127591C"
+        ],
+        "paramount3d_pla_pla(terracotta)_1000_175_p": null
+    }
 }
 ```
 
@@ -5426,46 +4218,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p`|`Paramount 3D PLA {color_name}`|`Tuxedo Midnight Blue`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p`|`PLA {color_name}`|`(Tuxedo Midnight Blue)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                            | Source template                 | Source color             | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | ------------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p` | `Paramount 3D PLA {color_name}` | `Tuxedo Midnight Blue`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p`          | `PLA {color_name}`              | `(Tuxedo Midnight Blue)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": "003b5c",
-    "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": "1E2C73"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": [
-      "NBRL5011296C"
-    ],
-    "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": "003b5c",
+        "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": "1E2C73"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": [
+            195, 210
+        ],
+        "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplatuxedomidnightblue_1000_175_p": [
+            "NBRL5011296C"
+        ],
+        "paramount3d_pla_pla(tuxedomidnightblue)_1000_175_p": null
+    }
 }
 ```
 
@@ -5473,46 +4256,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplavolcanoorange_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplavolcanoorange_1000_175_p`|`Paramount 3D PLA {color_name}`|`Volcano Orange`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(volcanoorange)_1000_175_p`|`PLA {color_name}`|`(Volcano Orange)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                                       | Source template                 | Source color       | Axes / upstream                                                                                                                         |
+| -------------------------------------------------------- | ------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplavolcanoorange_1000_175_p` | `Paramount 3D PLA {color_name}` | `Volcano Orange`   | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(volcanoorange)_1000_175_p`          | `PLA {color_name}`              | `(Volcano Orange)` | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": "c74700",
-    "paramount3d_pla_pla(volcanoorange)_1000_175_p": "E0493E"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(volcanoorange)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(volcanoorange)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": [
-      "VORL20027626C"
-    ],
-    "paramount3d_pla_pla(volcanoorange)_1000_175_p": null
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": "c74700",
+        "paramount3d_pla_pla(volcanoorange)_1000_175_p": "E0493E"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(volcanoorange)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(volcanoorange)_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "paramount3d_pla_paramount3dplavolcanoorange_1000_175_p": [
+            "VORL20027626C"
+        ],
+        "paramount3d_pla_pla(volcanoorange)_1000_175_p": null
+    }
 }
 ```
 
@@ -5520,40 +4292,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `paramount3d_pla_paramount3dplawhite_1000_175_p`; owner-pattern override.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`paramount3d_pla_paramount3dplawhite_1000_175_p`|`Paramount 3D PLA {color_name}`|`White`|{"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False|
-|`paramount3d_pla_pla(white)_1000_175_p`|`PLA {color_name}`|`(White)`|{"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------ | ------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `paramount3d_pla_paramount3dplawhite_1000_175_p` | `Paramount 3D PLA {color_name}` | `White`      | {"source_file": "paramount3d.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 50, "compiled_records": 50} / False  |
+| `paramount3d_pla_pla(white)_1000_175_p`          | `PLA {color_name}`              | `(White)`    | {"source_file": "paramount3d.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 47, "compiled_records": 47} / False |
 
 Owner-pattern override explicitly approved: older well-formed prefixed family retained; OFD bracketed color names retired. Prefix cleanup deferred; no identifier transfer.
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "paramount3d_pla_paramount3dplawhite_1000_175_p": "f4f4f4",
-    "paramount3d_pla_pla(white)_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "paramount3d_pla_paramount3dplawhite_1000_175_p": [
-      195,
-      210
-    ],
-    "paramount3d_pla_pla(white)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "paramount3d_pla_paramount3dplawhite_1000_175_p": [
-      0,
-      0
-    ],
-    "paramount3d_pla_pla(white)_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "paramount3d_pla_paramount3dplawhite_1000_175_p": "f4f4f4",
+        "paramount3d_pla_pla(white)_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "paramount3d_pla_paramount3dplawhite_1000_175_p": [195, 210],
+        "paramount3d_pla_pla(white)_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "paramount3d_pla_paramount3dplawhite_1000_175_p": [0, 0],
+        "paramount3d_pla_pla(white)_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -5561,8 +4322,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

@@ -17,20 +17,20 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`tecbears_petg_tecbearspetgblack_1000_175_p`|`tecbears_petg_petgblack_1000_175_p`|`tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Black::PETG::1000::1.75::plastic::False`|
-|`tecbears_petg_tecbearspetgblue_1000_175_p`|`tecbears_petg_petgblue_1000_175_p`|`tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Blue::PETG::1000::1.75::plastic::False`|
-|`tecbears_petg_tecbearspetgwhite_1000_175_p`|`tecbears_petg_petgwhite_1000_175_p`|`tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG White::PETG::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplablack_1000_175_p`|`tecbears_pla_plablack_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Black::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplablue_1000_175_p`|`tecbears_pla_plablue_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Blue::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplagreen_1000_175_p`|`tecbears_pla_plagreen_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Green::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplagrey_1000_175_p`|`tecbears_pla_plagrey_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Grey::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplaorange_1000_175_p`|`tecbears_pla_plaorange_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Orange::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplapink_1000_175_p`|`tecbears_pla_plapink_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Pink::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplapurple_1000_175_p`|`tecbears_pla_plapurple_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Purple::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplared_1000_175_p`|`tecbears_pla_plared_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Red::PLA::1000::1.75::plastic::False`|
-|`tecbears_pla_tecbearsplawhite_1000_175_p`|`tecbears_pla_plawhite_1000_175_p`|`tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA White::PLA::1000::1.75::plastic::False`|
+| Retired ID                                   | Survivor                             | Original baseline key                                                                                        |
+| -------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `tecbears_petg_tecbearspetgblack_1000_175_p` | `tecbears_petg_petgblack_1000_175_p` | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Black::PETG::1000::1.75::plastic::False` |
+| `tecbears_petg_tecbearspetgblue_1000_175_p`  | `tecbears_petg_petgblue_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Blue::PETG::1000::1.75::plastic::False`  |
+| `tecbears_petg_tecbearspetgwhite_1000_175_p` | `tecbears_petg_petgwhite_1000_175_p` | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG White::PETG::1000::1.75::plastic::False` |
+| `tecbears_pla_tecbearsplablack_1000_175_p`   | `tecbears_pla_plablack_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Black::PLA::1000::1.75::plastic::False`    |
+| `tecbears_pla_tecbearsplablue_1000_175_p`    | `tecbears_pla_plablue_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Blue::PLA::1000::1.75::plastic::False`     |
+| `tecbears_pla_tecbearsplagreen_1000_175_p`   | `tecbears_pla_plagreen_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Green::PLA::1000::1.75::plastic::False`    |
+| `tecbears_pla_tecbearsplagrey_1000_175_p`    | `tecbears_pla_plagrey_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Grey::PLA::1000::1.75::plastic::False`     |
+| `tecbears_pla_tecbearsplaorange_1000_175_p`  | `tecbears_pla_plaorange_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Orange::PLA::1000::1.75::plastic::False`   |
+| `tecbears_pla_tecbearsplapink_1000_175_p`    | `tecbears_pla_plapink_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Pink::PLA::1000::1.75::plastic::False`     |
+| `tecbears_pla_tecbearsplapurple_1000_175_p`  | `tecbears_pla_plapurple_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Purple::PLA::1000::1.75::plastic::False`   |
+| `tecbears_pla_tecbearsplared_1000_175_p`     | `tecbears_pla_plared_1000_175_p`     | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Red::PLA::1000::1.75::plastic::False`      |
+| `tecbears_pla_tecbearsplawhite_1000_175_p`   | `tecbears_pla_plawhite_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA White::PLA::1000::1.75::plastic::False`    |
 
 ## Per-group decisions and unresolved metadata
 
@@ -38,48 +38,37 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `tecbears_petg_petgblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "tecbears.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`tecbears_petg_tecbearspetgblack_1000_175_p`|`Tecbears PETG {color_name}`|`Black`|{"source_file": "tecbears.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                           | Source template              | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------------------- | ---------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_petg_petgblack_1000_175_p`         | `PETG {color_name}`          | `Black`      | {"source_file": "tecbears.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `tecbears_petg_tecbearspetgblack_1000_175_p` | `Tecbears PETG {color_name}` | `Black`      | {"source_file": "tecbears.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_petg_petgblack_1000_175_p": 1.24,
-    "tecbears_petg_tecbearspetgblack_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "tecbears_petg_petgblack_1000_175_p": null,
-    "tecbears_petg_tecbearspetgblack_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_petg_petgblack_1000_175_p": "010101",
-    "tecbears_petg_tecbearspetgblack_1000_175_p": "1a1a1a"
-  },
-  "extruder_temp_range": {
-    "tecbears_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ],
-    "tecbears_petg_tecbearspetgblack_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ],
-    "tecbears_petg_tecbearspetgblack_1000_175_p": [
-      70,
-      85
-    ]
-  }
+    "density": {
+        "tecbears_petg_petgblack_1000_175_p": 1.24,
+        "tecbears_petg_tecbearspetgblack_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "tecbears_petg_petgblack_1000_175_p": null,
+        "tecbears_petg_tecbearspetgblack_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_petg_petgblack_1000_175_p": "010101",
+        "tecbears_petg_tecbearspetgblack_1000_175_p": "1a1a1a"
+    },
+    "extruder_temp_range": {
+        "tecbears_petg_petgblack_1000_175_p": [220, 250],
+        "tecbears_petg_tecbearspetgblack_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "tecbears_petg_petgblack_1000_175_p": [70, 90],
+        "tecbears_petg_tecbearspetgblack_1000_175_p": [70, 85]
+    }
 }
 ```
 
@@ -87,48 +76,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_petg_petgblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "tecbears.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`tecbears_petg_tecbearspetgblue_1000_175_p`|`Tecbears PETG {color_name}`|`Blue`|{"source_file": "tecbears.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                          | Source template              | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------------- | ---------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_petg_petgblue_1000_175_p`         | `PETG {color_name}`          | `Blue`       | {"source_file": "tecbears.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `tecbears_petg_tecbearspetgblue_1000_175_p` | `Tecbears PETG {color_name}` | `Blue`       | {"source_file": "tecbears.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_petg_petgblue_1000_175_p": 1.24,
-    "tecbears_petg_tecbearspetgblue_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "tecbears_petg_petgblue_1000_175_p": null,
-    "tecbears_petg_tecbearspetgblue_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_petg_petgblue_1000_175_p": "0000FF",
-    "tecbears_petg_tecbearspetgblue_1000_175_p": "1b4e9b"
-  },
-  "extruder_temp_range": {
-    "tecbears_petg_petgblue_1000_175_p": [
-      220,
-      250
-    ],
-    "tecbears_petg_tecbearspetgblue_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_petg_petgblue_1000_175_p": [
-      70,
-      90
-    ],
-    "tecbears_petg_tecbearspetgblue_1000_175_p": [
-      70,
-      85
-    ]
-  }
+    "density": {
+        "tecbears_petg_petgblue_1000_175_p": 1.24,
+        "tecbears_petg_tecbearspetgblue_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "tecbears_petg_petgblue_1000_175_p": null,
+        "tecbears_petg_tecbearspetgblue_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_petg_petgblue_1000_175_p": "0000FF",
+        "tecbears_petg_tecbearspetgblue_1000_175_p": "1b4e9b"
+    },
+    "extruder_temp_range": {
+        "tecbears_petg_petgblue_1000_175_p": [220, 250],
+        "tecbears_petg_tecbearspetgblue_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "tecbears_petg_petgblue_1000_175_p": [70, 90],
+        "tecbears_petg_tecbearspetgblue_1000_175_p": [70, 85]
+    }
 }
 ```
 
@@ -136,48 +114,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_petg_petgwhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "tecbears.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`tecbears_petg_tecbearspetgwhite_1000_175_p`|`Tecbears PETG {color_name}`|`White`|{"source_file": "tecbears.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                           | Source template              | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------------------- | ---------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_petg_petgwhite_1000_175_p`         | `PETG {color_name}`          | `White`      | {"source_file": "tecbears.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `tecbears_petg_tecbearspetgwhite_1000_175_p` | `Tecbears PETG {color_name}` | `White`      | {"source_file": "tecbears.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_petg_petgwhite_1000_175_p": 1.24,
-    "tecbears_petg_tecbearspetgwhite_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "tecbears_petg_petgwhite_1000_175_p": null,
-    "tecbears_petg_tecbearspetgwhite_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_petg_petgwhite_1000_175_p": "FFFFFF",
-    "tecbears_petg_tecbearspetgwhite_1000_175_p": "f5f5f5"
-  },
-  "extruder_temp_range": {
-    "tecbears_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ],
-    "tecbears_petg_tecbearspetgwhite_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ],
-    "tecbears_petg_tecbearspetgwhite_1000_175_p": [
-      70,
-      85
-    ]
-  }
+    "density": {
+        "tecbears_petg_petgwhite_1000_175_p": 1.24,
+        "tecbears_petg_tecbearspetgwhite_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "tecbears_petg_petgwhite_1000_175_p": null,
+        "tecbears_petg_tecbearspetgwhite_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_petg_petgwhite_1000_175_p": "FFFFFF",
+        "tecbears_petg_tecbearspetgwhite_1000_175_p": "f5f5f5"
+    },
+    "extruder_temp_range": {
+        "tecbears_petg_petgwhite_1000_175_p": [220, 250],
+        "tecbears_petg_tecbearspetgwhite_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "tecbears_petg_petgwhite_1000_175_p": [70, 90],
+        "tecbears_petg_tecbearspetgwhite_1000_175_p": [70, 85]
+    }
 }
 ```
 
@@ -185,48 +152,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plablack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplablack_1000_175_p`|`Tecbears PLA {color_name}`|`Black`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plablack_1000_175_p`         | `PLA {color_name}`          | `Black`      | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplablack_1000_175_p` | `Tecbears PLA {color_name}` | `Black`      | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plablack_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplablack_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plablack_1000_175_p": null,
-    "tecbears_pla_tecbearsplablack_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plablack_1000_175_p": "000000",
-    "tecbears_pla_tecbearsplablack_1000_175_p": "1a1a1a"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plablack_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplablack_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plablack_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplablack_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plablack_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplablack_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plablack_1000_175_p": null,
+        "tecbears_pla_tecbearsplablack_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plablack_1000_175_p": "000000",
+        "tecbears_pla_tecbearsplablack_1000_175_p": "1a1a1a"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plablack_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplablack_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plablack_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplablack_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -234,48 +190,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plablue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplablue_1000_175_p`|`Tecbears PLA {color_name}`|`Blue`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plablue_1000_175_p`         | `PLA {color_name}`          | `Blue`       | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplablue_1000_175_p` | `Tecbears PLA {color_name}` | `Blue`       | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plablue_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplablue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plablue_1000_175_p": null,
-    "tecbears_pla_tecbearsplablue_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plablue_1000_175_p": "0353BA",
-    "tecbears_pla_tecbearsplablue_1000_175_p": "1b4e9b"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plablue_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplablue_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plablue_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplablue_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plablue_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplablue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plablue_1000_175_p": null,
+        "tecbears_pla_tecbearsplablue_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plablue_1000_175_p": "0353BA",
+        "tecbears_pla_tecbearsplablue_1000_175_p": "1b4e9b"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plablue_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplablue_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plablue_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplablue_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -283,48 +228,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plagreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plagreen_1000_175_p`|`PLA {color_name}`|`Green`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplagreen_1000_175_p`|`Tecbears PLA {color_name}`|`Green`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plagreen_1000_175_p`         | `PLA {color_name}`          | `Green`      | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplagreen_1000_175_p` | `Tecbears PLA {color_name}` | `Green`      | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plagreen_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplagreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plagreen_1000_175_p": null,
-    "tecbears_pla_tecbearsplagreen_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plagreen_1000_175_p": "00FF00",
-    "tecbears_pla_tecbearsplagreen_1000_175_p": "2e7d32"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plagreen_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplagreen_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plagreen_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplagreen_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plagreen_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplagreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plagreen_1000_175_p": null,
+        "tecbears_pla_tecbearsplagreen_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plagreen_1000_175_p": "00FF00",
+        "tecbears_pla_tecbearsplagreen_1000_175_p": "2e7d32"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plagreen_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplagreen_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plagreen_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplagreen_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -332,44 +266,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plagrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplagrey_1000_175_p`|`Tecbears PLA {color_name}`|`Grey`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plagrey_1000_175_p`         | `PLA {color_name}`          | `Grey`       | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplagrey_1000_175_p` | `Tecbears PLA {color_name}` | `Grey`       | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plagrey_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplagrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plagrey_1000_175_p": null,
-    "tecbears_pla_tecbearsplagrey_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plagrey_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplagrey_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plagrey_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplagrey_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plagrey_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplagrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plagrey_1000_175_p": null,
+        "tecbears_pla_tecbearsplagrey_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plagrey_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplagrey_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plagrey_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplagrey_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -377,48 +300,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plaorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plaorange_1000_175_p`|`PLA {color_name}`|`Orange`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplaorange_1000_175_p`|`Tecbears PLA {color_name}`|`Orange`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plaorange_1000_175_p`         | `PLA {color_name}`          | `Orange`     | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplaorange_1000_175_p` | `Tecbears PLA {color_name}` | `Orange`     | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plaorange_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplaorange_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plaorange_1000_175_p": null,
-    "tecbears_pla_tecbearsplaorange_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plaorange_1000_175_p": "F67405",
-    "tecbears_pla_tecbearsplaorange_1000_175_p": "f57c00"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plaorange_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplaorange_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plaorange_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplaorange_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plaorange_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplaorange_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plaorange_1000_175_p": null,
+        "tecbears_pla_tecbearsplaorange_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plaorange_1000_175_p": "F67405",
+        "tecbears_pla_tecbearsplaorange_1000_175_p": "f57c00"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plaorange_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplaorange_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plaorange_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplaorange_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -426,48 +338,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plapink_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plapink_1000_175_p`|`PLA {color_name}`|`Pink`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplapink_1000_175_p`|`Tecbears PLA {color_name}`|`Pink`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plapink_1000_175_p`         | `PLA {color_name}`          | `Pink`       | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplapink_1000_175_p` | `Tecbears PLA {color_name}` | `Pink`       | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plapink_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplapink_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plapink_1000_175_p": null,
-    "tecbears_pla_tecbearsplapink_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plapink_1000_175_p": "FF00CB",
-    "tecbears_pla_tecbearsplapink_1000_175_p": "f48fb1"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plapink_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplapink_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plapink_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplapink_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plapink_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplapink_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plapink_1000_175_p": null,
+        "tecbears_pla_tecbearsplapink_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plapink_1000_175_p": "FF00CB",
+        "tecbears_pla_tecbearsplapink_1000_175_p": "f48fb1"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plapink_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplapink_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plapink_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplapink_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -475,48 +376,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plapurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plapurple_1000_175_p`|`PLA {color_name}`|`Purple`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplapurple_1000_175_p`|`Tecbears PLA {color_name}`|`Purple`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plapurple_1000_175_p`         | `PLA {color_name}`          | `Purple`     | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplapurple_1000_175_p` | `Tecbears PLA {color_name}` | `Purple`     | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plapurple_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplapurple_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plapurple_1000_175_p": null,
-    "tecbears_pla_tecbearsplapurple_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plapurple_1000_175_p": "6C47B2",
-    "tecbears_pla_tecbearsplapurple_1000_175_p": "6a1b9a"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plapurple_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplapurple_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plapurple_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplapurple_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plapurple_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplapurple_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plapurple_1000_175_p": null,
+        "tecbears_pla_tecbearsplapurple_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plapurple_1000_175_p": "6C47B2",
+        "tecbears_pla_tecbearsplapurple_1000_175_p": "6a1b9a"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plapurple_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplapurple_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plapurple_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplapurple_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -524,48 +414,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plared_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplared_1000_175_p`|`Tecbears PLA {color_name}`|`Red`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plared_1000_175_p`         | `PLA {color_name}`          | `Red`        | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplared_1000_175_p` | `Tecbears PLA {color_name}` | `Red`        | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plared_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplared_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plared_1000_175_p": null,
-    "tecbears_pla_tecbearsplared_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plared_1000_175_p": "FF0000",
-    "tecbears_pla_tecbearsplared_1000_175_p": "c41e2a"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plared_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplared_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plared_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplared_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plared_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplared_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plared_1000_175_p": null,
+        "tecbears_pla_tecbearsplared_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plared_1000_175_p": "FF0000",
+        "tecbears_pla_tecbearsplared_1000_175_p": "c41e2a"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plared_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplared_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plared_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplared_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -573,48 +452,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `tecbears_pla_plawhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`tecbears_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False|
-|`tecbears_pla_tecbearsplawhite_1000_175_p`|`Tecbears PLA {color_name}`|`White`|{"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `tecbears_pla_plawhite_1000_175_p`         | `PLA {color_name}`          | `White`      | {"source_file": "tecbears.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 22, "compiled_records": 44} / False |
+| `tecbears_pla_tecbearsplawhite_1000_175_p` | `Tecbears PLA {color_name}` | `White`      | {"source_file": "tecbears.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "tecbears_pla_plawhite_1000_175_p": 1.25,
-    "tecbears_pla_tecbearsplawhite_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "tecbears_pla_plawhite_1000_175_p": null,
-    "tecbears_pla_tecbearsplawhite_1000_175_p": 230
-  },
-  "color_hex": {
-    "tecbears_pla_plawhite_1000_175_p": "FFFFFF",
-    "tecbears_pla_tecbearsplawhite_1000_175_p": "f5f5f5"
-  },
-  "extruder_temp_range": {
-    "tecbears_pla_plawhite_1000_175_p": [
-      190,
-      230
-    ],
-    "tecbears_pla_tecbearsplawhite_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "tecbears_pla_plawhite_1000_175_p": [
-      50,
-      70
-    ],
-    "tecbears_pla_tecbearsplawhite_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "density": {
+        "tecbears_pla_plawhite_1000_175_p": 1.25,
+        "tecbears_pla_tecbearsplawhite_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "tecbears_pla_plawhite_1000_175_p": null,
+        "tecbears_pla_tecbearsplawhite_1000_175_p": 230
+    },
+    "color_hex": {
+        "tecbears_pla_plawhite_1000_175_p": "FFFFFF",
+        "tecbears_pla_tecbearsplawhite_1000_175_p": "f5f5f5"
+    },
+    "extruder_temp_range": {
+        "tecbears_pla_plawhite_1000_175_p": [190, 230],
+        "tecbears_pla_tecbearsplawhite_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "tecbears_pla_plawhite_1000_175_p": [50, 70],
+        "tecbears_pla_tecbearsplawhite_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -622,177 +490,141 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "tecbears_pla_plagreen_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plablack_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plablue_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_petg_petgblack_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          240,
-          260
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-076_Tecbears_TDS_ISO_PETG_A1.pdf?v=1780993239",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plapurple_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plared_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plawhite_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plagrey_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_petg_petgblue_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          240,
-          260
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-076_Tecbears_TDS_ISO_PETG_A1.pdf?v=1780993239",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_petg_petgwhite_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          240,
-          260
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-076_Tecbears_TDS_ISO_PETG_A1.pdf?v=1780993239",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plaorange_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "tecbears_pla_plapink_1000_175_p",
-      "values": {
-        "density": 1.23,
-        "extruder_temp_range": [
-          200,
-          240
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "tecbears_pla_plagreen_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plablack_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plablue_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_petg_petgblack_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [240, 260]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-076_Tecbears_TDS_ISO_PETG_A1.pdf?v=1780993239",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plapurple_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plared_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plawhite_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plagrey_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_petg_petgblue_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [240, 260]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-076_Tecbears_TDS_ISO_PETG_A1.pdf?v=1780993239",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_petg_petgwhite_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [240, 260]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-076_Tecbears_TDS_ISO_PETG_A1.pdf?v=1780993239",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plaorange_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "tecbears_pla_plapink_1000_175_p",
+            "values": {
+                "density": 1.23,
+                "extruder_temp_range": [200, 240]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0684/8744/6698/files/TB-TE-WI-077_Tecbears_TDS_ISO_PLA_A2.pdf?v=1780739644",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

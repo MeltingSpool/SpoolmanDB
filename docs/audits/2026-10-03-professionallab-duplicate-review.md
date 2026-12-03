@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`professionallab_pla_plagray_1000_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "professionallab.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`professionallab_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "professionallab.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-
-
+| ID                                       | Source template    | Source color | Axes / upstream                                                                                                                            |
+| ---------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `professionallab_pla_plagray_1000_175_p` | `PLA {color_name}` | `Gray`       | {"source_file": "professionallab.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `professionallab_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "professionallab.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "professionallab_pla_plagray_1000_175_p": "AAAAAA",
-    "professionallab_pla_plagrey_1000_175_p": "808080"
-  }
+    "color_hex": {
+        "professionallab_pla_plagray_1000_175_p": "AAAAAA",
+        "professionallab_pla_plagrey_1000_175_p": "808080"
+    }
 }
 ```
 
@@ -46,8 +45,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

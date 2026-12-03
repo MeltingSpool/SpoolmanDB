@@ -18,37 +18,37 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`extrudr_pla_basicplablack_1000_175_p`|`extrudr_pla_basic-black_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplacmyklithocyan_1000_175_p`|`extrudr_pla_basic-cmyklithocyan_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithocyan::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplacmyklithomagenta_1000_175_p`|`extrudr_pla_basic-cmyklithomagenta_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithomagenta::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplacmyklithowhite_1000_175_p`|`extrudr_pla_basic-cmyklithowhite_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithowhite::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplacmyklithoyellow_1000_175_p`|`extrudr_pla_basic-cmyklithoyellow_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithoyellow::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplagold_1000_175_p`|`extrudr_pla_basic-gold_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA Gold::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplatransparent_1000_175_p`|`extrudr_pla_basic-transparent_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA Transparent::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_basicplawhite_1000_175_p`|`extrudr_pla_basic-white_1000_175_p`|`extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattanthracite_1000_175_p`|`extrudr_pla_nx2-matt-anthracite_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Anthracite::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattblack_1000_175_p`|`extrudr_pla_nx2-matt-black_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Black::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattbluesteel_1000_175_p`|`extrudr_pla_nx2-matt-bluesteel_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Blue Steel::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattbrown_1000_175_p`|`extrudr_pla_nx2-matt-brown_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Brown::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattemeraldgreen_1000_175_p`|`extrudr_pla_nx2-matt-emeraldgreen_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Emerald Green::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattepicpurple_1000_175_p`|`extrudr_pla_nx2-matt-epicpurple_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Epic Purple::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattgrey_1000_175_p`|`extrudr_pla_nx2-matt-grey_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Grey::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2matthellfirered_1000_175_p`|`extrudr_pla_nx2-matt-hellfirered_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Hellfire Red::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattlightblue_1000_175_p`|`extrudr_pla_nx2-matt-lightblue_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Light Blue::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattmetallicgrey_1000_175_p`|`extrudr_pla_nx2-matt-metallicgrey_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Metallic Grey::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattmilitarybeige_1000_175_p`|`extrudr_pla_nx2-matt-militarybeige_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Military Beige::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattmilitarygreen_1000_175_p`|`extrudr_pla_nx2-matt-militarygreen_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Military Green::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattnavyblue_1000_175_p`|`extrudr_pla_nx2-matt-navyblue_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Navy Blue::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattneonorange_1000_175_p`|`extrudr_pla_nx2-matt-neonorange_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Neon Orange::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattorange_1000_175_p`|`extrudr_pla_nx2-matt-orange_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Orange::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattpurple_1000_175_p`|`extrudr_pla_nx2-matt-purple_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Purple::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattsignalgreen_1000_175_p`|`extrudr_pla_nx2-matt-signalgreen_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Signal Green::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattsilver_1000_175_p`|`extrudr_pla_nx2-matt-silver_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Silver::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattturquoise_1000_175_p`|`extrudr_pla_nx2-matt-turquoise_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Turquoise::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattwhite_1000_175_p`|`extrudr_pla_nx2-matt-white_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt White::PLA::1000::1.75::plastic::False`|
-|`extrudr_pla_planx2mattyellow_1000_175_p`|`extrudr_pla_nx2-matt-yellow_1000_175_p`|`extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Yellow::PLA::1000::1.75::plastic::False`|
+| Retired ID                                        | Survivor                                        | Original baseline key                                                                                            |
+| ------------------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basicplablack_1000_175_p`            | `extrudr_pla_basic-black_1000_175_p`            | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::plastic::False`                |
+| `extrudr_pla_basicplacmyklithocyan_1000_175_p`    | `extrudr_pla_basic-cmyklithocyan_1000_175_p`    | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithocyan::PLA::1000::1.75::plastic::False`       |
+| `extrudr_pla_basicplacmyklithomagenta_1000_175_p` | `extrudr_pla_basic-cmyklithomagenta_1000_175_p` | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithomagenta::PLA::1000::1.75::plastic::False`    |
+| `extrudr_pla_basicplacmyklithowhite_1000_175_p`   | `extrudr_pla_basic-cmyklithowhite_1000_175_p`   | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithowhite::PLA::1000::1.75::plastic::False`      |
+| `extrudr_pla_basicplacmyklithoyellow_1000_175_p`  | `extrudr_pla_basic-cmyklithoyellow_1000_175_p`  | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA CMYK Lithoyellow::PLA::1000::1.75::plastic::False`     |
+| `extrudr_pla_basicplagold_1000_175_p`             | `extrudr_pla_basic-gold_1000_175_p`             | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA Gold::PLA::1000::1.75::plastic::False`                 |
+| `extrudr_pla_basicplatransparent_1000_175_p`      | `extrudr_pla_basic-transparent_1000_175_p`      | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA Transparent::PLA::1000::1.75::plastic::False`          |
+| `extrudr_pla_basicplawhite_1000_175_p`            | `extrudr_pla_basic-white_1000_175_p`            | `extrudr.json::Extrudr::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::plastic::False`                |
+| `extrudr_pla_planx2mattanthracite_1000_175_p`     | `extrudr_pla_nx2-matt-anthracite_1000_175_p`    | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Anthracite::PLA::1000::1.75::plastic::False`     |
+| `extrudr_pla_planx2mattblack_1000_175_p`          | `extrudr_pla_nx2-matt-black_1000_175_p`         | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Black::PLA::1000::1.75::plastic::False`          |
+| `extrudr_pla_planx2mattbluesteel_1000_175_p`      | `extrudr_pla_nx2-matt-bluesteel_1000_175_p`     | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Blue Steel::PLA::1000::1.75::plastic::False`     |
+| `extrudr_pla_planx2mattbrown_1000_175_p`          | `extrudr_pla_nx2-matt-brown_1000_175_p`         | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Brown::PLA::1000::1.75::plastic::False`          |
+| `extrudr_pla_planx2mattemeraldgreen_1000_175_p`   | `extrudr_pla_nx2-matt-emeraldgreen_1000_175_p`  | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Emerald Green::PLA::1000::1.75::plastic::False`  |
+| `extrudr_pla_planx2mattepicpurple_1000_175_p`     | `extrudr_pla_nx2-matt-epicpurple_1000_175_p`    | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Epic Purple::PLA::1000::1.75::plastic::False`    |
+| `extrudr_pla_planx2mattgrey_1000_175_p`           | `extrudr_pla_nx2-matt-grey_1000_175_p`          | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Grey::PLA::1000::1.75::plastic::False`           |
+| `extrudr_pla_planx2matthellfirered_1000_175_p`    | `extrudr_pla_nx2-matt-hellfirered_1000_175_p`   | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Hellfire Red::PLA::1000::1.75::plastic::False`   |
+| `extrudr_pla_planx2mattlightblue_1000_175_p`      | `extrudr_pla_nx2-matt-lightblue_1000_175_p`     | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Light Blue::PLA::1000::1.75::plastic::False`     |
+| `extrudr_pla_planx2mattmetallicgrey_1000_175_p`   | `extrudr_pla_nx2-matt-metallicgrey_1000_175_p`  | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Metallic Grey::PLA::1000::1.75::plastic::False`  |
+| `extrudr_pla_planx2mattmilitarybeige_1000_175_p`  | `extrudr_pla_nx2-matt-militarybeige_1000_175_p` | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Military Beige::PLA::1000::1.75::plastic::False` |
+| `extrudr_pla_planx2mattmilitarygreen_1000_175_p`  | `extrudr_pla_nx2-matt-militarygreen_1000_175_p` | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Military Green::PLA::1000::1.75::plastic::False` |
+| `extrudr_pla_planx2mattnavyblue_1000_175_p`       | `extrudr_pla_nx2-matt-navyblue_1000_175_p`      | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Navy Blue::PLA::1000::1.75::plastic::False`      |
+| `extrudr_pla_planx2mattneonorange_1000_175_p`     | `extrudr_pla_nx2-matt-neonorange_1000_175_p`    | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Neon Orange::PLA::1000::1.75::plastic::False`    |
+| `extrudr_pla_planx2mattorange_1000_175_p`         | `extrudr_pla_nx2-matt-orange_1000_175_p`        | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Orange::PLA::1000::1.75::plastic::False`         |
+| `extrudr_pla_planx2mattpurple_1000_175_p`         | `extrudr_pla_nx2-matt-purple_1000_175_p`        | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Purple::PLA::1000::1.75::plastic::False`         |
+| `extrudr_pla_planx2mattsignalgreen_1000_175_p`    | `extrudr_pla_nx2-matt-signalgreen_1000_175_p`   | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Signal Green::PLA::1000::1.75::plastic::False`   |
+| `extrudr_pla_planx2mattsilver_1000_175_p`         | `extrudr_pla_nx2-matt-silver_1000_175_p`        | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Silver::PLA::1000::1.75::plastic::False`         |
+| `extrudr_pla_planx2mattturquoise_1000_175_p`      | `extrudr_pla_nx2-matt-turquoise_1000_175_p`     | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Turquoise::PLA::1000::1.75::plastic::False`      |
+| `extrudr_pla_planx2mattwhite_1000_175_p`          | `extrudr_pla_nx2-matt-white_1000_175_p`         | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt White::PLA::1000::1.75::plastic::False`          |
+| `extrudr_pla_planx2mattyellow_1000_175_p`         | `extrudr_pla_nx2-matt-yellow_1000_175_p`        | `extrudr.json::Extrudr::PLA NX2 Matt {color_name}::PLA NX2 Matt Yellow::PLA::1000::1.75::plastic::False`         |
 
 ## Per-group decisions and unresolved metadata
 
@@ -56,46 +56,41 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `extrudr_pla_basic-black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-black_1000_175_p`|`Basic - {color_name}`|`Black `|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplablack_1000_175_p`|`Basic PLA {color_name}`|`Black`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------------- | ------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-black_1000_175_p`   | `Basic - {color_name}`   | `Black `     | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplablack_1000_175_p` | `Basic PLA {color_name}` | `Black`      | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-black_1000_175_p": 260.0,
-    "extrudr_pla_basicplablack_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-black_1000_175_p": "1E1E1E",
-    "extrudr_pla_basicplablack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-black_1000_175_p": 250,
-    "extrudr_pla_basicplablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-black_1000_175_p": null,
-    "extrudr_pla_basicplablack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-black_1000_175_p": 110,
-    "extrudr_pla_basicplablack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-black_1000_175_p": null,
-    "extrudr_pla_basicplablack_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-black_1000_175_p": 260.0,
+        "extrudr_pla_basicplablack_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-black_1000_175_p": "1E1E1E",
+        "extrudr_pla_basicplablack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-black_1000_175_p": 250,
+        "extrudr_pla_basicplablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-black_1000_175_p": null,
+        "extrudr_pla_basicplablack_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-black_1000_175_p": 110,
+        "extrudr_pla_basicplablack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-black_1000_175_p": null,
+        "extrudr_pla_basicplablack_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -103,46 +98,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-cmyklithocyan_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-cmyklithocyan_1000_175_p`|`Basic - {color_name}`|`CMYK Lithocyan`|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplacmyklithocyan_1000_175_p`|`Basic PLA {color_name}`|`CMYK Lithocyan`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                             | Source template          | Source color     | Axes / upstream                                                                                                                   |
+| ---------------------------------------------- | ------------------------ | ---------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-cmyklithocyan_1000_175_p`   | `Basic - {color_name}`   | `CMYK Lithocyan` | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplacmyklithocyan_1000_175_p` | `Basic PLA {color_name}` | `CMYK Lithocyan` | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-cmyklithocyan_1000_175_p": 260.0,
-    "extrudr_pla_basicplacmyklithocyan_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-cmyklithocyan_1000_175_p": "84C3BE",
-    "extrudr_pla_basicplacmyklithocyan_1000_175_p": "0099E6"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-cmyklithocyan_1000_175_p": 250,
-    "extrudr_pla_basicplacmyklithocyan_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-cmyklithocyan_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithocyan_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-cmyklithocyan_1000_175_p": 110,
-    "extrudr_pla_basicplacmyklithocyan_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-cmyklithocyan_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithocyan_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-cmyklithocyan_1000_175_p": 260.0,
+        "extrudr_pla_basicplacmyklithocyan_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-cmyklithocyan_1000_175_p": "84C3BE",
+        "extrudr_pla_basicplacmyklithocyan_1000_175_p": "0099E6"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-cmyklithocyan_1000_175_p": 250,
+        "extrudr_pla_basicplacmyklithocyan_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-cmyklithocyan_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithocyan_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-cmyklithocyan_1000_175_p": 110,
+        "extrudr_pla_basicplacmyklithocyan_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-cmyklithocyan_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithocyan_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -150,46 +140,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-cmyklithomagenta_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-cmyklithomagenta_1000_175_p`|`Basic - {color_name}`|`CMYK Lithomagenta`|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplacmyklithomagenta_1000_175_p`|`Basic PLA {color_name}`|`CMYK Lithomagenta`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                                | Source template          | Source color        | Axes / upstream                                                                                                                   |
+| ------------------------------------------------- | ------------------------ | ------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-cmyklithomagenta_1000_175_p`   | `Basic - {color_name}`   | `CMYK Lithomagenta` | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplacmyklithomagenta_1000_175_p` | `Basic PLA {color_name}` | `CMYK Lithomagenta` | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-cmyklithomagenta_1000_175_p": 260.0,
-    "extrudr_pla_basicplacmyklithomagenta_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-cmyklithomagenta_1000_175_p": "CF3476",
-    "extrudr_pla_basicplacmyklithomagenta_1000_175_p": "C75072"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-cmyklithomagenta_1000_175_p": 250,
-    "extrudr_pla_basicplacmyklithomagenta_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-cmyklithomagenta_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithomagenta_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-cmyklithomagenta_1000_175_p": 110,
-    "extrudr_pla_basicplacmyklithomagenta_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-cmyklithomagenta_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithomagenta_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-cmyklithomagenta_1000_175_p": 260.0,
+        "extrudr_pla_basicplacmyklithomagenta_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-cmyklithomagenta_1000_175_p": "CF3476",
+        "extrudr_pla_basicplacmyklithomagenta_1000_175_p": "C75072"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-cmyklithomagenta_1000_175_p": 250,
+        "extrudr_pla_basicplacmyklithomagenta_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-cmyklithomagenta_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithomagenta_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-cmyklithomagenta_1000_175_p": 110,
+        "extrudr_pla_basicplacmyklithomagenta_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-cmyklithomagenta_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithomagenta_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -197,46 +182,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-cmyklithowhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-cmyklithowhite_1000_175_p`|`Basic - {color_name}`|`CMYK Lithowhite`|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplacmyklithowhite_1000_175_p`|`Basic PLA {color_name}`|`CMYK Lithowhite`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                              | Source template          | Source color      | Axes / upstream                                                                                                                   |
+| ----------------------------------------------- | ------------------------ | ----------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-cmyklithowhite_1000_175_p`   | `Basic - {color_name}`   | `CMYK Lithowhite` | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplacmyklithowhite_1000_175_p` | `Basic PLA {color_name}` | `CMYK Lithowhite` | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-cmyklithowhite_1000_175_p": 260.0,
-    "extrudr_pla_basicplacmyklithowhite_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-cmyklithowhite_1000_175_p": "F4F4F4",
-    "extrudr_pla_basicplacmyklithowhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-cmyklithowhite_1000_175_p": 250,
-    "extrudr_pla_basicplacmyklithowhite_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-cmyklithowhite_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithowhite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-cmyklithowhite_1000_175_p": 110,
-    "extrudr_pla_basicplacmyklithowhite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-cmyklithowhite_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithowhite_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-cmyklithowhite_1000_175_p": 260.0,
+        "extrudr_pla_basicplacmyklithowhite_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-cmyklithowhite_1000_175_p": "F4F4F4",
+        "extrudr_pla_basicplacmyklithowhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-cmyklithowhite_1000_175_p": 250,
+        "extrudr_pla_basicplacmyklithowhite_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-cmyklithowhite_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithowhite_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-cmyklithowhite_1000_175_p": 110,
+        "extrudr_pla_basicplacmyklithowhite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-cmyklithowhite_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithowhite_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -244,46 +224,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-cmyklithoyellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-cmyklithoyellow_1000_175_p`|`Basic - {color_name}`|`CMYK Lithoyellow`|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplacmyklithoyellow_1000_175_p`|`Basic PLA {color_name}`|`CMYK Lithoyellow`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                               | Source template          | Source color       | Axes / upstream                                                                                                                   |
+| ------------------------------------------------ | ------------------------ | ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-cmyklithoyellow_1000_175_p`   | `Basic - {color_name}`   | `CMYK Lithoyellow` | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplacmyklithoyellow_1000_175_p` | `Basic PLA {color_name}` | `CMYK Lithoyellow` | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-cmyklithoyellow_1000_175_p": 260.0,
-    "extrudr_pla_basicplacmyklithoyellow_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-cmyklithoyellow_1000_175_p": "FFFF00",
-    "extrudr_pla_basicplacmyklithoyellow_1000_175_p": "FAD61B"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-cmyklithoyellow_1000_175_p": 250,
-    "extrudr_pla_basicplacmyklithoyellow_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-cmyklithoyellow_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithoyellow_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-cmyklithoyellow_1000_175_p": 110,
-    "extrudr_pla_basicplacmyklithoyellow_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-cmyklithoyellow_1000_175_p": null,
-    "extrudr_pla_basicplacmyklithoyellow_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-cmyklithoyellow_1000_175_p": 260.0,
+        "extrudr_pla_basicplacmyklithoyellow_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-cmyklithoyellow_1000_175_p": "FFFF00",
+        "extrudr_pla_basicplacmyklithoyellow_1000_175_p": "FAD61B"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-cmyklithoyellow_1000_175_p": 250,
+        "extrudr_pla_basicplacmyklithoyellow_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-cmyklithoyellow_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithoyellow_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-cmyklithoyellow_1000_175_p": 110,
+        "extrudr_pla_basicplacmyklithoyellow_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-cmyklithoyellow_1000_175_p": null,
+        "extrudr_pla_basicplacmyklithoyellow_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -291,46 +266,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-gold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-gold_1000_175_p`|`Basic - {color_name}`|`Gold`|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplagold_1000_175_p`|`Basic PLA {color_name}`|`Gold`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                    | Source template          | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------- | ------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-gold_1000_175_p`   | `Basic - {color_name}`   | `Gold`       | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplagold_1000_175_p` | `Basic PLA {color_name}` | `Gold`       | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-gold_1000_175_p": 260.0,
-    "extrudr_pla_basicplagold_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-gold_1000_175_p": "705335",
-    "extrudr_pla_basicplagold_1000_175_p": "E3B145"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-gold_1000_175_p": 250,
-    "extrudr_pla_basicplagold_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-gold_1000_175_p": null,
-    "extrudr_pla_basicplagold_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-gold_1000_175_p": 110,
-    "extrudr_pla_basicplagold_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-gold_1000_175_p": null,
-    "extrudr_pla_basicplagold_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-gold_1000_175_p": 260.0,
+        "extrudr_pla_basicplagold_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-gold_1000_175_p": "705335",
+        "extrudr_pla_basicplagold_1000_175_p": "E3B145"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-gold_1000_175_p": 250,
+        "extrudr_pla_basicplagold_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-gold_1000_175_p": null,
+        "extrudr_pla_basicplagold_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-gold_1000_175_p": 110,
+        "extrudr_pla_basicplagold_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-gold_1000_175_p": null,
+        "extrudr_pla_basicplagold_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -338,46 +308,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-transparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-transparent_1000_175_p`|`Basic - {color_name}`|`Transparent `|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplatransparent_1000_175_p`|`Basic PLA {color_name}`|`Transparent`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                           | Source template          | Source color   | Axes / upstream                                                                                                                   |
+| -------------------------------------------- | ------------------------ | -------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-transparent_1000_175_p`   | `Basic - {color_name}`   | `Transparent ` | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplatransparent_1000_175_p` | `Basic PLA {color_name}` | `Transparent`  | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-transparent_1000_175_p": 260.0,
-    "extrudr_pla_basicplatransparent_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-transparent_1000_175_p": "FFFFFF",
-    "extrudr_pla_basicplatransparent_1000_175_p": "EFE8D8"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-transparent_1000_175_p": 250,
-    "extrudr_pla_basicplatransparent_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-transparent_1000_175_p": null,
-    "extrudr_pla_basicplatransparent_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-transparent_1000_175_p": 110,
-    "extrudr_pla_basicplatransparent_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-transparent_1000_175_p": null,
-    "extrudr_pla_basicplatransparent_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-transparent_1000_175_p": 260.0,
+        "extrudr_pla_basicplatransparent_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-transparent_1000_175_p": "FFFFFF",
+        "extrudr_pla_basicplatransparent_1000_175_p": "EFE8D8"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-transparent_1000_175_p": 250,
+        "extrudr_pla_basicplatransparent_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-transparent_1000_175_p": null,
+        "extrudr_pla_basicplatransparent_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-transparent_1000_175_p": 110,
+        "extrudr_pla_basicplatransparent_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-transparent_1000_175_p": null,
+        "extrudr_pla_basicplatransparent_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -385,46 +350,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_basic-white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_basic-white_1000_175_p`|`Basic - {color_name}`|`White`|{"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True|
-|`extrudr_pla_basicplawhite_1000_175_p`|`Basic PLA {color_name}`|`White`|{"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                   |
+| -------------------------------------- | ------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_basic-white_1000_175_p`   | `Basic - {color_name}`   | `White`      | {"source_file": "extrudr.json", "definition_index": 16, "weights": 4, "diameters": 2, "colors": 8, "compiled_records": 64} / True |
+| `extrudr_pla_basicplawhite_1000_175_p` | `Basic PLA {color_name}` | `White`      | {"source_file": "extrudr.json", "definition_index": 37, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "extrudr_pla_basic-white_1000_175_p": 260.0,
-    "extrudr_pla_basicplawhite_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_basic-white_1000_175_p": "F4F4F4",
-    "extrudr_pla_basicplawhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "extrudr_pla_basic-white_1000_175_p": 250,
-    "extrudr_pla_basicplawhite_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_basic-white_1000_175_p": null,
-    "extrudr_pla_basicplawhite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_basic-white_1000_175_p": 110,
-    "extrudr_pla_basicplawhite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_basic-white_1000_175_p": null,
-    "extrudr_pla_basicplawhite_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "extrudr_pla_basic-white_1000_175_p": 260.0,
+        "extrudr_pla_basicplawhite_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_basic-white_1000_175_p": "F4F4F4",
+        "extrudr_pla_basicplawhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "extrudr_pla_basic-white_1000_175_p": 250,
+        "extrudr_pla_basicplawhite_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_basic-white_1000_175_p": null,
+        "extrudr_pla_basicplawhite_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_basic-white_1000_175_p": 110,
+        "extrudr_pla_basicplawhite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_basic-white_1000_175_p": null,
+        "extrudr_pla_basicplawhite_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -432,54 +392,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-anthracite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-anthracite_1000_175_p`|`NX2-MATT - {color_name}`|`Anthracite`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattanthracite_1000_175_p`|`PLA NX2 Matt {color_name}`|`Anthracite`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                            | Source template             | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-anthracite_1000_175_p`  | `NX2-MATT - {color_name}`   | `Anthracite` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattanthracite_1000_175_p` | `PLA NX2 Matt {color_name}` | `Anthracite` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattanthracite_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattanthracite_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": "293133",
-    "extrudr_pla_planx2mattanthracite_1000_175_p": "697272"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": 230,
-    "extrudr_pla_planx2mattanthracite_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": null,
-    "extrudr_pla_planx2mattanthracite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": 60,
-    "extrudr_pla_planx2mattanthracite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": null,
-    "extrudr_pla_planx2mattanthracite_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-anthracite_1000_175_p": "matte",
-    "extrudr_pla_planx2mattanthracite_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattanthracite_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattanthracite_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": "293133",
+        "extrudr_pla_planx2mattanthracite_1000_175_p": "697272"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": 230,
+        "extrudr_pla_planx2mattanthracite_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": null,
+        "extrudr_pla_planx2mattanthracite_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": 60,
+        "extrudr_pla_planx2mattanthracite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": null,
+        "extrudr_pla_planx2mattanthracite_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-anthracite_1000_175_p": "matte",
+        "extrudr_pla_planx2mattanthracite_1000_175_p": null
+    }
 }
 ```
 
@@ -487,54 +442,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-black_1000_175_p`|`NX2-MATT - {color_name}`|`Black`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattblack_1000_175_p`|`PLA NX2 Matt {color_name}`|`Black`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-black_1000_175_p`  | `NX2-MATT - {color_name}`   | `Black`      | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattblack_1000_175_p` | `PLA NX2 Matt {color_name}` | `Black`      | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattblack_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattblack_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": "1E1E1E",
-    "extrudr_pla_planx2mattblack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": 230,
-    "extrudr_pla_planx2mattblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": null,
-    "extrudr_pla_planx2mattblack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": 60,
-    "extrudr_pla_planx2mattblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": null,
-    "extrudr_pla_planx2mattblack_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-black_1000_175_p": "matte",
-    "extrudr_pla_planx2mattblack_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattblack_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattblack_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": "1E1E1E",
+        "extrudr_pla_planx2mattblack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": 230,
+        "extrudr_pla_planx2mattblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": null,
+        "extrudr_pla_planx2mattblack_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": 60,
+        "extrudr_pla_planx2mattblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": null,
+        "extrudr_pla_planx2mattblack_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-black_1000_175_p": "matte",
+        "extrudr_pla_planx2mattblack_1000_175_p": null
+    }
 }
 ```
 
@@ -542,54 +492,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-bluesteel_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-bluesteel_1000_175_p`|`NX2-MATT - {color_name}`|`Blue Steel`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattbluesteel_1000_175_p`|`PLA NX2 Matt {color_name}`|`Blue Steel`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-bluesteel_1000_175_p`  | `NX2-MATT - {color_name}`   | `Blue Steel` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattbluesteel_1000_175_p` | `PLA NX2 Matt {color_name}` | `Blue Steel` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": "1E213D",
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": "033877"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 230,
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": null,
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 60,
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": null,
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-bluesteel_1000_175_p": "matte",
-    "extrudr_pla_planx2mattbluesteel_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": "1E213D",
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": "033877"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 230,
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": null,
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": 60,
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": null,
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-bluesteel_1000_175_p": "matte",
+        "extrudr_pla_planx2mattbluesteel_1000_175_p": null
+    }
 }
 ```
 
@@ -597,54 +542,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-brown_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-brown_1000_175_p`|`NX2-MATT - {color_name}`|`Brown`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattbrown_1000_175_p`|`PLA NX2 Matt {color_name}`|`Brown`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-brown_1000_175_p`  | `NX2-MATT - {color_name}`   | `Brown`      | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattbrown_1000_175_p` | `PLA NX2 Matt {color_name}` | `Brown`      | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattbrown_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattbrown_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": "59351F",
-    "extrudr_pla_planx2mattbrown_1000_175_p": "A47C48"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": 230,
-    "extrudr_pla_planx2mattbrown_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": null,
-    "extrudr_pla_planx2mattbrown_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": 60,
-    "extrudr_pla_planx2mattbrown_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": null,
-    "extrudr_pla_planx2mattbrown_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-brown_1000_175_p": "matte",
-    "extrudr_pla_planx2mattbrown_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattbrown_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattbrown_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": "59351F",
+        "extrudr_pla_planx2mattbrown_1000_175_p": "A47C48"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": 230,
+        "extrudr_pla_planx2mattbrown_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": null,
+        "extrudr_pla_planx2mattbrown_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": 60,
+        "extrudr_pla_planx2mattbrown_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": null,
+        "extrudr_pla_planx2mattbrown_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-brown_1000_175_p": "matte",
+        "extrudr_pla_planx2mattbrown_1000_175_p": null
+    }
 }
 ```
 
@@ -652,54 +592,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-emeraldgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-emeraldgreen_1000_175_p`|`NX2-MATT - {color_name}`|`Emerald Green`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattemeraldgreen_1000_175_p`|`PLA NX2 Matt {color_name}`|`Emerald Green`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                              | Source template             | Source color    | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | --------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-emeraldgreen_1000_175_p`  | `NX2-MATT - {color_name}`   | `Emerald Green` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattemeraldgreen_1000_175_p` | `PLA NX2 Matt {color_name}` | `Emerald Green` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": "287233",
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": "41A840"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 230,
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": null,
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 60,
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": null,
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": "matte",
-    "extrudr_pla_planx2mattemeraldgreen_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": "287233",
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": "41A840"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 230,
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": null,
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": 60,
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": null,
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-emeraldgreen_1000_175_p": "matte",
+        "extrudr_pla_planx2mattemeraldgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -707,54 +642,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-epicpurple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-epicpurple_1000_175_p`|`NX2-MATT - {color_name}`|`Epic Purple`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattepicpurple_1000_175_p`|`PLA NX2 Matt {color_name}`|`Epic Purple`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                            | Source template             | Source color  | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | --------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-epicpurple_1000_175_p`  | `NX2-MATT - {color_name}`   | `Epic Purple` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattepicpurple_1000_175_p` | `PLA NX2 Matt {color_name}` | `Epic Purple` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": "4A192C",
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": "7142A3"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 230,
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": null,
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 60,
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": null,
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-epicpurple_1000_175_p": "matte",
-    "extrudr_pla_planx2mattepicpurple_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": "4A192C",
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": "7142A3"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 230,
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": null,
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": 60,
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": null,
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-epicpurple_1000_175_p": "matte",
+        "extrudr_pla_planx2mattepicpurple_1000_175_p": null
+    }
 }
 ```
 
@@ -762,54 +692,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-grey_1000_175_p`|`NX2-MATT - {color_name}`|`Grey`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattgrey_1000_175_p`|`PLA NX2 Matt {color_name}`|`Grey`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                      | Source template             | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-grey_1000_175_p`  | `NX2-MATT - {color_name}`   | `Grey`       | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattgrey_1000_175_p` | `PLA NX2 Matt {color_name}` | `Grey`       | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattgrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattgrey_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": "CAC4B0",
-    "extrudr_pla_planx2mattgrey_1000_175_p": "C5C5BF"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": 230,
-    "extrudr_pla_planx2mattgrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": null,
-    "extrudr_pla_planx2mattgrey_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": 60,
-    "extrudr_pla_planx2mattgrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": null,
-    "extrudr_pla_planx2mattgrey_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-grey_1000_175_p": "matte",
-    "extrudr_pla_planx2mattgrey_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattgrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattgrey_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": "CAC4B0",
+        "extrudr_pla_planx2mattgrey_1000_175_p": "C5C5BF"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": 230,
+        "extrudr_pla_planx2mattgrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": null,
+        "extrudr_pla_planx2mattgrey_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": 60,
+        "extrudr_pla_planx2mattgrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": null,
+        "extrudr_pla_planx2mattgrey_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-grey_1000_175_p": "matte",
+        "extrudr_pla_planx2mattgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -817,54 +742,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-hellfirered_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-hellfirered_1000_175_p`|`NX2-MATT - {color_name}`|`Hellfire Red `|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2matthellfirered_1000_175_p`|`PLA NX2 Matt {color_name}`|`Hellfire Red`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                             | Source template             | Source color    | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | --------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-hellfirered_1000_175_p`  | `NX2-MATT - {color_name}`   | `Hellfire Red ` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2matthellfirered_1000_175_p` | `PLA NX2 Matt {color_name}` | `Hellfire Red`  | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 1.3,
-    "extrudr_pla_planx2matthellfirered_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 260.0,
-    "extrudr_pla_planx2matthellfirered_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": "F80000",
-    "extrudr_pla_planx2matthellfirered_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 230,
-    "extrudr_pla_planx2matthellfirered_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": null,
-    "extrudr_pla_planx2matthellfirered_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 60,
-    "extrudr_pla_planx2matthellfirered_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": null,
-    "extrudr_pla_planx2matthellfirered_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-hellfirered_1000_175_p": "matte",
-    "extrudr_pla_planx2matthellfirered_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 1.3,
+        "extrudr_pla_planx2matthellfirered_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 260.0,
+        "extrudr_pla_planx2matthellfirered_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": "F80000",
+        "extrudr_pla_planx2matthellfirered_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 230,
+        "extrudr_pla_planx2matthellfirered_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": null,
+        "extrudr_pla_planx2matthellfirered_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": 60,
+        "extrudr_pla_planx2matthellfirered_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": null,
+        "extrudr_pla_planx2matthellfirered_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-hellfirered_1000_175_p": "matte",
+        "extrudr_pla_planx2matthellfirered_1000_175_p": null
+    }
 }
 ```
 
@@ -872,54 +792,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-lightblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-lightblue_1000_175_p`|`NX2-MATT - {color_name}`|`Light Blue`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattlightblue_1000_175_p`|`PLA NX2 Matt {color_name}`|`Light Blue`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-lightblue_1000_175_p`  | `NX2-MATT - {color_name}`   | `Light Blue` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattlightblue_1000_175_p` | `PLA NX2 Matt {color_name}` | `Light Blue` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattlightblue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattlightblue_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": "3B83BD",
-    "extrudr_pla_planx2mattlightblue_1000_175_p": "0099E6"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": 230,
-    "extrudr_pla_planx2mattlightblue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": null,
-    "extrudr_pla_planx2mattlightblue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": 60,
-    "extrudr_pla_planx2mattlightblue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": null,
-    "extrudr_pla_planx2mattlightblue_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-lightblue_1000_175_p": "matte",
-    "extrudr_pla_planx2mattlightblue_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattlightblue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattlightblue_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": "3B83BD",
+        "extrudr_pla_planx2mattlightblue_1000_175_p": "0099E6"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": 230,
+        "extrudr_pla_planx2mattlightblue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": null,
+        "extrudr_pla_planx2mattlightblue_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": 60,
+        "extrudr_pla_planx2mattlightblue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": null,
+        "extrudr_pla_planx2mattlightblue_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-lightblue_1000_175_p": "matte",
+        "extrudr_pla_planx2mattlightblue_1000_175_p": null
+    }
 }
 ```
 
@@ -927,54 +842,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-metallicgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-metallicgrey_1000_175_p`|`NX2-MATT - {color_name}`|`Metallic Grey`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattmetallicgrey_1000_175_p`|`PLA NX2 Matt {color_name}`|`Metallic Grey`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                              | Source template             | Source color    | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | --------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-metallicgrey_1000_175_p`  | `NX2-MATT - {color_name}`   | `Metallic Grey` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattmetallicgrey_1000_175_p` | `PLA NX2 Matt {color_name}` | `Metallic Grey` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": "828282",
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": "6A6C6E"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 230,
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": null,
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 60,
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": null,
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": "matte",
-    "extrudr_pla_planx2mattmetallicgrey_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": "828282",
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": "6A6C6E"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 230,
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": null,
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": 60,
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": null,
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-metallicgrey_1000_175_p": "matte",
+        "extrudr_pla_planx2mattmetallicgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -982,54 +892,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-militarybeige_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-militarybeige_1000_175_p`|`NX2-MATT - {color_name}`|`Military Beige`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattmilitarybeige_1000_175_p`|`PLA NX2 Matt {color_name}`|`Military Beige`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                               | Source template             | Source color     | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | --------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-militarybeige_1000_175_p`  | `NX2-MATT - {color_name}`   | `Military Beige` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattmilitarybeige_1000_175_p` | `PLA NX2 Matt {color_name}` | `Military Beige` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": "C2B078",
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": "D4B6A3"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 230,
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": null,
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 60,
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": null,
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-militarybeige_1000_175_p": "matte",
-    "extrudr_pla_planx2mattmilitarybeige_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": "C2B078",
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": "D4B6A3"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 230,
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": null,
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": 60,
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": null,
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-militarybeige_1000_175_p": "matte",
+        "extrudr_pla_planx2mattmilitarybeige_1000_175_p": null
+    }
 }
 ```
 
@@ -1037,54 +942,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-militarygreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-militarygreen_1000_175_p`|`NX2-MATT - {color_name}`|`Military Green`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattmilitarygreen_1000_175_p`|`PLA NX2 Matt {color_name}`|`Military Green`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                               | Source template             | Source color     | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | --------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-militarygreen_1000_175_p`  | `NX2-MATT - {color_name}`   | `Military Green` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattmilitarygreen_1000_175_p` | `PLA NX2 Matt {color_name}` | `Military Green` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": "424632",
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": "4C645B"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 230,
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": null,
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 60,
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": null,
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-militarygreen_1000_175_p": "matte",
-    "extrudr_pla_planx2mattmilitarygreen_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": "424632",
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": "4C645B"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 230,
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": null,
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": 60,
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": null,
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-militarygreen_1000_175_p": "matte",
+        "extrudr_pla_planx2mattmilitarygreen_1000_175_p": null
+    }
 }
 ```
 
@@ -1092,54 +992,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-navyblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-navyblue_1000_175_p`|`NX2-MATT - {color_name}`|`Navy Blue`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattnavyblue_1000_175_p`|`PLA NX2 Matt {color_name}`|`Navy Blue`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-navyblue_1000_175_p`  | `NX2-MATT - {color_name}`   | `Navy Blue`  | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattnavyblue_1000_175_p` | `PLA NX2 Matt {color_name}` | `Navy Blue`  | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": "1D1E33",
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": "2E56F1"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": 230,
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": null,
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": 60,
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": null,
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-navyblue_1000_175_p": "matte",
-    "extrudr_pla_planx2mattnavyblue_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": "1D1E33",
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": "2E56F1"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": 230,
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": null,
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": 60,
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": null,
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-navyblue_1000_175_p": "matte",
+        "extrudr_pla_planx2mattnavyblue_1000_175_p": null
+    }
 }
 ```
 
@@ -1147,54 +1042,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-neonorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-neonorange_1000_175_p`|`NX2-MATT - {color_name}`|`Neon Orange`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattneonorange_1000_175_p`|`PLA NX2 Matt {color_name}`|`Neon Orange`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                            | Source template             | Source color  | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | --------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-neonorange_1000_175_p`  | `NX2-MATT - {color_name}`   | `Neon Orange` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattneonorange_1000_175_p` | `PLA NX2 Matt {color_name}` | `Neon Orange` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattneonorange_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattneonorange_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": "FF2301",
-    "extrudr_pla_planx2mattneonorange_1000_175_p": "F67405"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": 230,
-    "extrudr_pla_planx2mattneonorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": null,
-    "extrudr_pla_planx2mattneonorange_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": 60,
-    "extrudr_pla_planx2mattneonorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": null,
-    "extrudr_pla_planx2mattneonorange_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-neonorange_1000_175_p": "matte",
-    "extrudr_pla_planx2mattneonorange_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattneonorange_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattneonorange_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": "FF2301",
+        "extrudr_pla_planx2mattneonorange_1000_175_p": "F67405"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": 230,
+        "extrudr_pla_planx2mattneonorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": null,
+        "extrudr_pla_planx2mattneonorange_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": 60,
+        "extrudr_pla_planx2mattneonorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": null,
+        "extrudr_pla_planx2mattneonorange_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-neonorange_1000_175_p": "matte",
+        "extrudr_pla_planx2mattneonorange_1000_175_p": null
+    }
 }
 ```
 
@@ -1202,54 +1092,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-orange_1000_175_p`|`NX2-MATT - {color_name}`|`Orange`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattorange_1000_175_p`|`PLA NX2 Matt {color_name}`|`Orange`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-orange_1000_175_p`  | `NX2-MATT - {color_name}`   | `Orange`     | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattorange_1000_175_p` | `PLA NX2 Matt {color_name}` | `Orange`     | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattorange_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattorange_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": "F54021",
-    "extrudr_pla_planx2mattorange_1000_175_p": "FF9A14"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": 230,
-    "extrudr_pla_planx2mattorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": null,
-    "extrudr_pla_planx2mattorange_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": 60,
-    "extrudr_pla_planx2mattorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": null,
-    "extrudr_pla_planx2mattorange_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-orange_1000_175_p": "matte",
-    "extrudr_pla_planx2mattorange_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattorange_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattorange_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": "F54021",
+        "extrudr_pla_planx2mattorange_1000_175_p": "FF9A14"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": 230,
+        "extrudr_pla_planx2mattorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": null,
+        "extrudr_pla_planx2mattorange_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": 60,
+        "extrudr_pla_planx2mattorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": null,
+        "extrudr_pla_planx2mattorange_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-orange_1000_175_p": "matte",
+        "extrudr_pla_planx2mattorange_1000_175_p": null
+    }
 }
 ```
 
@@ -1257,54 +1142,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-purple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-purple_1000_175_p`|`NX2-MATT - {color_name}`|`Purple`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattpurple_1000_175_p`|`PLA NX2 Matt {color_name}`|`Purple`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-purple_1000_175_p`  | `NX2-MATT - {color_name}`   | `Purple`     | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattpurple_1000_175_p` | `PLA NX2 Matt {color_name}` | `Purple`     | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattpurple_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattpurple_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": "924E7D",
-    "extrudr_pla_planx2mattpurple_1000_175_p": "C63DBA"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": 230,
-    "extrudr_pla_planx2mattpurple_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": null,
-    "extrudr_pla_planx2mattpurple_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": 60,
-    "extrudr_pla_planx2mattpurple_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": null,
-    "extrudr_pla_planx2mattpurple_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-purple_1000_175_p": "matte",
-    "extrudr_pla_planx2mattpurple_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattpurple_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattpurple_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": "924E7D",
+        "extrudr_pla_planx2mattpurple_1000_175_p": "C63DBA"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": 230,
+        "extrudr_pla_planx2mattpurple_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": null,
+        "extrudr_pla_planx2mattpurple_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": 60,
+        "extrudr_pla_planx2mattpurple_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": null,
+        "extrudr_pla_planx2mattpurple_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-purple_1000_175_p": "matte",
+        "extrudr_pla_planx2mattpurple_1000_175_p": null
+    }
 }
 ```
 
@@ -1312,54 +1192,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-signalgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-signalgreen_1000_175_p`|`NX2-MATT - {color_name}`|`Signal Green`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattsignalgreen_1000_175_p`|`PLA NX2 Matt {color_name}`|`Signal Green`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                             | Source template             | Source color   | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | --------------------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-signalgreen_1000_175_p`  | `NX2-MATT - {color_name}`   | `Signal Green` | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattsignalgreen_1000_175_p` | `PLA NX2 Matt {color_name}` | `Signal Green` | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": "008F39",
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": "7CEF83"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 230,
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": null,
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 60,
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": null,
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-signalgreen_1000_175_p": "matte",
-    "extrudr_pla_planx2mattsignalgreen_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": "008F39",
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": "7CEF83"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 230,
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": null,
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": 60,
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": null,
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-signalgreen_1000_175_p": "matte",
+        "extrudr_pla_planx2mattsignalgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -1367,54 +1242,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-silver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-silver_1000_175_p`|`NX2-MATT - {color_name}`|`Silver`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattsilver_1000_175_p`|`PLA NX2 Matt {color_name}`|`Silver`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-silver_1000_175_p`  | `NX2-MATT - {color_name}`   | `Silver`     | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattsilver_1000_175_p` | `PLA NX2 Matt {color_name}` | `Silver`     | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattsilver_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattsilver_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": "A5A5A5",
-    "extrudr_pla_planx2mattsilver_1000_175_p": "A8B0BD"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": 230,
-    "extrudr_pla_planx2mattsilver_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": null,
-    "extrudr_pla_planx2mattsilver_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": 60,
-    "extrudr_pla_planx2mattsilver_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": null,
-    "extrudr_pla_planx2mattsilver_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-silver_1000_175_p": "matte",
-    "extrudr_pla_planx2mattsilver_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattsilver_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattsilver_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": "A5A5A5",
+        "extrudr_pla_planx2mattsilver_1000_175_p": "A8B0BD"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": 230,
+        "extrudr_pla_planx2mattsilver_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": null,
+        "extrudr_pla_planx2mattsilver_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": 60,
+        "extrudr_pla_planx2mattsilver_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": null,
+        "extrudr_pla_planx2mattsilver_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-silver_1000_175_p": "matte",
+        "extrudr_pla_planx2mattsilver_1000_175_p": null
+    }
 }
 ```
 
@@ -1422,54 +1292,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-turquoise_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-turquoise_1000_175_p`|`NX2-MATT - {color_name}`|`Turquoise`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattturquoise_1000_175_p`|`PLA NX2 Matt {color_name}`|`Turquoise`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-turquoise_1000_175_p`  | `NX2-MATT - {color_name}`   | `Turquoise`  | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattturquoise_1000_175_p` | `PLA NX2 Matt {color_name}` | `Turquoise`  | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattturquoise_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattturquoise_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": "3F888F",
-    "extrudr_pla_planx2mattturquoise_1000_175_p": "6AC4CD"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": 230,
-    "extrudr_pla_planx2mattturquoise_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": null,
-    "extrudr_pla_planx2mattturquoise_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": 60,
-    "extrudr_pla_planx2mattturquoise_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": null,
-    "extrudr_pla_planx2mattturquoise_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-turquoise_1000_175_p": "matte",
-    "extrudr_pla_planx2mattturquoise_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattturquoise_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattturquoise_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": "3F888F",
+        "extrudr_pla_planx2mattturquoise_1000_175_p": "6AC4CD"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": 230,
+        "extrudr_pla_planx2mattturquoise_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": null,
+        "extrudr_pla_planx2mattturquoise_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": 60,
+        "extrudr_pla_planx2mattturquoise_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": null,
+        "extrudr_pla_planx2mattturquoise_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-turquoise_1000_175_p": "matte",
+        "extrudr_pla_planx2mattturquoise_1000_175_p": null
+    }
 }
 ```
 
@@ -1477,54 +1342,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-white_1000_175_p`|`NX2-MATT - {color_name}`|`White`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattwhite_1000_175_p`|`PLA NX2 Matt {color_name}`|`White`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-white_1000_175_p`  | `NX2-MATT - {color_name}`   | `White`      | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattwhite_1000_175_p` | `PLA NX2 Matt {color_name}` | `White`      | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattwhite_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattwhite_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": "F4F4F4",
-    "extrudr_pla_planx2mattwhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": 230,
-    "extrudr_pla_planx2mattwhite_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": null,
-    "extrudr_pla_planx2mattwhite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": 60,
-    "extrudr_pla_planx2mattwhite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": null,
-    "extrudr_pla_planx2mattwhite_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-white_1000_175_p": "matte",
-    "extrudr_pla_planx2mattwhite_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattwhite_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattwhite_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": "F4F4F4",
+        "extrudr_pla_planx2mattwhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": 230,
+        "extrudr_pla_planx2mattwhite_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": null,
+        "extrudr_pla_planx2mattwhite_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": 60,
+        "extrudr_pla_planx2mattwhite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": null,
+        "extrudr_pla_planx2mattwhite_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-white_1000_175_p": "matte",
+        "extrudr_pla_planx2mattwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -1532,54 +1392,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `extrudr_pla_nx2-matt-yellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`extrudr_pla_nx2-matt-yellow_1000_175_p`|`NX2-MATT - {color_name}`|`Yellow`|{"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True|
-|`extrudr_pla_planx2mattyellow_1000_175_p`|`PLA NX2 Matt {color_name}`|`Yellow`|{"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | --------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `extrudr_pla_nx2-matt-yellow_1000_175_p`  | `NX2-MATT - {color_name}`   | `Yellow`     | {"source_file": "extrudr.json", "definition_index": 17, "weights": 4, "diameters": 2, "colors": 22, "compiled_records": 176} / True |
+| `extrudr_pla_planx2mattyellow_1000_175_p` | `PLA NX2 Matt {color_name}` | `Yellow`     | {"source_file": "extrudr.json", "definition_index": 43, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": 1.3,
-    "extrudr_pla_planx2mattyellow_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": 260.0,
-    "extrudr_pla_planx2mattyellow_1000_175_p": 250
-  },
-  "color_hex": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": "FAD201",
-    "extrudr_pla_planx2mattyellow_1000_175_p": "E4FF33"
-  },
-  "extruder_temp": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": 230,
-    "extrudr_pla_planx2mattyellow_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": null,
-    "extrudr_pla_planx2mattyellow_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": 60,
-    "extrudr_pla_planx2mattyellow_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": null,
-    "extrudr_pla_planx2mattyellow_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "extrudr_pla_nx2-matt-yellow_1000_175_p": "matte",
-    "extrudr_pla_planx2mattyellow_1000_175_p": null
-  }
+    "density": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": 1.3,
+        "extrudr_pla_planx2mattyellow_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": 260.0,
+        "extrudr_pla_planx2mattyellow_1000_175_p": 250
+    },
+    "color_hex": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": "FAD201",
+        "extrudr_pla_planx2mattyellow_1000_175_p": "E4FF33"
+    },
+    "extruder_temp": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": 230,
+        "extrudr_pla_planx2mattyellow_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": null,
+        "extrudr_pla_planx2mattyellow_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": 60,
+        "extrudr_pla_planx2mattyellow_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": null,
+        "extrudr_pla_planx2mattyellow_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "extrudr_pla_nx2-matt-yellow_1000_175_p": "matte",
+        "extrudr_pla_planx2mattyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -1587,161 +1442,113 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "extrudr_pla_basic-cmyklithocyan_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-white_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-gold_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-transparent_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-cmyklithomagenta_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-black_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-cmyklithowhite_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "extrudr_pla_basic-cmyklithoyellow_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          20,
-          60
-        ]
-      },
-      "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "extrudr_pla_basic-cmyklithocyan_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-white_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-gold_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-transparent_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-cmyklithomagenta_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-black_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-cmyklithowhite_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "extrudr_pla_basic-cmyklithoyellow_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [20, 60]
+            },
+            "source": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 
@@ -2637,7 +2444,7 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 - `extrudr_tpu_flex-black-medium_750_175_p` — FLEX - Black - Medium
 - `extrudr_tpu_flex-anthracite-medium_750_175_p` — FLEX - Anthracite - Medium
 - `extrudr_tpu_flex-neonred-medium_750_175_p` — FLEX - Neon Red - Medium
-- `extrudr_tpu_flex-hellfirered-medium_750_175_p` — FLEX - Hellfire Red  - Medium
+- `extrudr_tpu_flex-hellfirered-medium_750_175_p` — FLEX - Hellfire Red - Medium
 - `extrudr_tpu_flex-neonorange-medium_750_175_p` — FLEX - Neon Orange - Medium
 - `extrudr_tpu_flex-neonyellow-medium_750_175_p` — FLEX - Neon Yellow - Medium
 - `extrudr_tpu_flex-transparent-medium_750_285_p` — FLEX - Transparent - Medium
@@ -2647,7 +2454,7 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 - `extrudr_tpu_flex-black-medium_750_285_p` — FLEX - Black - Medium
 - `extrudr_tpu_flex-anthracite-medium_750_285_p` — FLEX - Anthracite - Medium
 - `extrudr_tpu_flex-neonred-medium_750_285_p` — FLEX - Neon Red - Medium
-- `extrudr_tpu_flex-hellfirered-medium_750_285_p` — FLEX - Hellfire Red  - Medium
+- `extrudr_tpu_flex-hellfirered-medium_750_285_p` — FLEX - Hellfire Red - Medium
 - `extrudr_tpu_flex-neonorange-medium_750_285_p` — FLEX - Neon Orange - Medium
 - `extrudr_tpu_flex-neonyellow-medium_750_285_p` — FLEX - Neon Yellow - Medium
 - `extrudr_tpu_flex-transparent-medium_2000_175_p` — FLEX - Transparent - Medium
@@ -2657,7 +2464,7 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 - `extrudr_tpu_flex-black-medium_2000_175_p` — FLEX - Black - Medium
 - `extrudr_tpu_flex-anthracite-medium_2000_175_p` — FLEX - Anthracite - Medium
 - `extrudr_tpu_flex-neonred-medium_2000_175_p` — FLEX - Neon Red - Medium
-- `extrudr_tpu_flex-hellfirered-medium_2000_175_p` — FLEX - Hellfire Red  - Medium
+- `extrudr_tpu_flex-hellfirered-medium_2000_175_p` — FLEX - Hellfire Red - Medium
 - `extrudr_tpu_flex-neonorange-medium_2000_175_p` — FLEX - Neon Orange - Medium
 - `extrudr_tpu_flex-neonyellow-medium_2000_175_p` — FLEX - Neon Yellow - Medium
 - `extrudr_tpu_flex-transparent-medium_2000_285_p` — FLEX - Transparent - Medium
@@ -2667,7 +2474,7 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 - `extrudr_tpu_flex-black-medium_2000_285_p` — FLEX - Black - Medium
 - `extrudr_tpu_flex-anthracite-medium_2000_285_p` — FLEX - Anthracite - Medium
 - `extrudr_tpu_flex-neonred-medium_2000_285_p` — FLEX - Neon Red - Medium
-- `extrudr_tpu_flex-hellfirered-medium_2000_285_p` — FLEX - Hellfire Red  - Medium
+- `extrudr_tpu_flex-hellfirered-medium_2000_285_p` — FLEX - Hellfire Red - Medium
 - `extrudr_tpu_flex-neonorange-medium_2000_285_p` — FLEX - Neon Orange - Medium
 - `extrudr_tpu_flex-neonyellow-medium_2000_285_p` — FLEX - Neon Yellow - Medium
 - `extrudr_tpu_flex-transparent-medium_5000_175_p` — FLEX - Transparent - Medium
@@ -2677,7 +2484,7 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 - `extrudr_tpu_flex-black-medium_5000_175_p` — FLEX - Black - Medium
 - `extrudr_tpu_flex-anthracite-medium_5000_175_p` — FLEX - Anthracite - Medium
 - `extrudr_tpu_flex-neonred-medium_5000_175_p` — FLEX - Neon Red - Medium
-- `extrudr_tpu_flex-hellfirered-medium_5000_175_p` — FLEX - Hellfire Red  - Medium
+- `extrudr_tpu_flex-hellfirered-medium_5000_175_p` — FLEX - Hellfire Red - Medium
 - `extrudr_tpu_flex-neonorange-medium_5000_175_p` — FLEX - Neon Orange - Medium
 - `extrudr_tpu_flex-neonyellow-medium_5000_175_p` — FLEX - Neon Yellow - Medium
 - `extrudr_tpu_flex-transparent-medium_5000_285_p` — FLEX - Transparent - Medium
@@ -2687,7 +2494,7 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 - `extrudr_tpu_flex-black-medium_5000_285_p` — FLEX - Black - Medium
 - `extrudr_tpu_flex-anthracite-medium_5000_285_p` — FLEX - Anthracite - Medium
 - `extrudr_tpu_flex-neonred-medium_5000_285_p` — FLEX - Neon Red - Medium
-- `extrudr_tpu_flex-hellfirered-medium_5000_285_p` — FLEX - Hellfire Red  - Medium
+- `extrudr_tpu_flex-hellfirered-medium_5000_285_p` — FLEX - Hellfire Red - Medium
 - `extrudr_tpu_flex-neonorange-medium_5000_285_p` — FLEX - Neon Orange - Medium
 - `extrudr_tpu_flex-neonyellow-medium_5000_285_p` — FLEX - Neon Yellow - Medium
 - `extrudr_tpu_flex-black-medium-esd_500_175_p` — FLEX - Black - Medium-ESD

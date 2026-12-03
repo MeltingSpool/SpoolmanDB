@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`splice3d_pla_plaindustrialgray_1000_175_p`|`PLA {color_name}`|`Industrial Gray`|{"source_file": "splice3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`splice3d_pla_plaindustrialgrey_1000_175_p`|`PLA {color_name}`|`Industrial Grey`|{"source_file": "splice3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-
-
+| ID                                          | Source template    | Source color      | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ------------------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `splice3d_pla_plaindustrialgray_1000_175_p` | `PLA {color_name}` | `Industrial Gray` | {"source_file": "splice3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `splice3d_pla_plaindustrialgrey_1000_175_p` | `PLA {color_name}` | `Industrial Grey` | {"source_file": "splice3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "splice3d_pla_plaindustrialgray_1000_175_p": "bdb7b9",
-    "splice3d_pla_plaindustrialgrey_1000_175_p": "5a5955"
-  }
+    "color_hex": {
+        "splice3d_pla_plaindustrialgray_1000_175_p": "bdb7b9",
+        "splice3d_pla_plaindustrialgrey_1000_175_p": "5a5955"
+    }
 }
 ```
 
@@ -46,8 +45,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

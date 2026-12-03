@@ -18,7 +18,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -26,20 +26,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`smartprint_tpu_tpugray_1000_175_p`|`TPU {color_name}`|`Gray`|{"source_file": "smartprint.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`smartprint_tpu_tpugrey_1000_175_p`|`TPU {color_name}`|`Grey`|{"source_file": "smartprint.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-
-
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `smartprint_tpu_tpugray_1000_175_p` | `TPU {color_name}` | `Gray`       | {"source_file": "smartprint.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `smartprint_tpu_tpugrey_1000_175_p` | `TPU {color_name}` | `Grey`       | {"source_file": "smartprint.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "smartprint_tpu_tpugray_1000_175_p": "7A7A7A",
-    "smartprint_tpu_tpugrey_1000_175_p": "808080"
-  }
+    "color_hex": {
+        "smartprint_tpu_tpugray_1000_175_p": "7A7A7A",
+        "smartprint_tpu_tpugrey_1000_175_p": "808080"
+    }
 }
 ```
 
@@ -47,8 +46,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

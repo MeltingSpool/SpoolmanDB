@@ -12,14 +12,13 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Current first-party evidence
 
-
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`amazonbasics_pla_silkplablue_1000_175_p`|`amazonbasics_pla_silkblue_1000_175_p`|`AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Blue::PLA::1000::1.75::plastic::False`|
-|`amazonbasics_pla_silkplagold_1000_175_p`|`amazonbasics_pla_silkgold_1000_175_p`|`AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`|
-|`amazonbasics_pla_silkplasilver_1000_175_p`|`amazonbasics_pla_silksilver_1000_175_p`|`AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False`|
+| Retired ID                                  | Survivor                                 | Original baseline key                                                                                      |
+| ------------------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `amazonbasics_pla_silkplablue_1000_175_p`   | `amazonbasics_pla_silkblue_1000_175_p`   | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Blue::PLA::1000::1.75::plastic::False`   |
+| `amazonbasics_pla_silkplagold_1000_175_p`   | `amazonbasics_pla_silkgold_1000_175_p`   | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`   |
+| `amazonbasics_pla_silkplasilver_1000_175_p` | `amazonbasics_pla_silksilver_1000_175_p` | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -27,50 +26,45 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `amazonbasics_pla_silkblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`amazonbasics_pla_silkblue_1000_175_p`|`Silk {color_name}`|`Blue`|{"source_file": "AmazonBasics.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`amazonbasics_pla_silkplablue_1000_175_p`|`Silk PLA {color_name}`|`Blue`|{"source_file": "AmazonBasics.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                        | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `amazonbasics_pla_silkblue_1000_175_p`    | `Silk {color_name}`     | `Blue`       | {"source_file": "AmazonBasics.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True  |
+| `amazonbasics_pla_silkplablue_1000_175_p` | `Silk PLA {color_name}` | `Blue`       | {"source_file": "AmazonBasics.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "amazonbasics_pla_silkblue_1000_175_p": 1.25,
-    "amazonbasics_pla_silkplablue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "amazonbasics_pla_silkblue_1000_175_p": 266,
-    "amazonbasics_pla_silkplablue_1000_175_p": null
-  },
-  "color_hex": {
-    "amazonbasics_pla_silkblue_1000_175_p": "1E90EC",
-    "amazonbasics_pla_silkplablue_1000_175_p": "0099E6"
-  },
-  "extruder_temp": {
-    "amazonbasics_pla_silkblue_1000_175_p": 220,
-    "amazonbasics_pla_silkplablue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "amazonbasics_pla_silkblue_1000_175_p": null,
-    "amazonbasics_pla_silkplablue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "amazonbasics_pla_silkblue_1000_175_p": 60,
-    "amazonbasics_pla_silkplablue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "amazonbasics_pla_silkblue_1000_175_p": null,
-    "amazonbasics_pla_silkplablue_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "amazonbasics_pla_silkblue_1000_175_p": 1.25,
+        "amazonbasics_pla_silkplablue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "amazonbasics_pla_silkblue_1000_175_p": 266,
+        "amazonbasics_pla_silkplablue_1000_175_p": null
+    },
+    "color_hex": {
+        "amazonbasics_pla_silkblue_1000_175_p": "1E90EC",
+        "amazonbasics_pla_silkplablue_1000_175_p": "0099E6"
+    },
+    "extruder_temp": {
+        "amazonbasics_pla_silkblue_1000_175_p": 220,
+        "amazonbasics_pla_silkplablue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "amazonbasics_pla_silkblue_1000_175_p": null,
+        "amazonbasics_pla_silkplablue_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "amazonbasics_pla_silkblue_1000_175_p": 60,
+        "amazonbasics_pla_silkplablue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "amazonbasics_pla_silkblue_1000_175_p": null,
+        "amazonbasics_pla_silkplablue_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -78,50 +72,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `amazonbasics_pla_silkgold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`amazonbasics_pla_silkgold_1000_175_p`|`Silk {color_name}`|`Gold`|{"source_file": "AmazonBasics.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`amazonbasics_pla_silkplagold_1000_175_p`|`Silk PLA {color_name}`|`Gold`|{"source_file": "AmazonBasics.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                        | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `amazonbasics_pla_silkgold_1000_175_p`    | `Silk {color_name}`     | `Gold`       | {"source_file": "AmazonBasics.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True  |
+| `amazonbasics_pla_silkplagold_1000_175_p` | `Silk PLA {color_name}` | `Gold`       | {"source_file": "AmazonBasics.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "amazonbasics_pla_silkgold_1000_175_p": 1.25,
-    "amazonbasics_pla_silkplagold_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "amazonbasics_pla_silkgold_1000_175_p": 266,
-    "amazonbasics_pla_silkplagold_1000_175_p": null
-  },
-  "color_hex": {
-    "amazonbasics_pla_silkgold_1000_175_p": "F8CC6D",
-    "amazonbasics_pla_silkplagold_1000_175_p": "DDB95D"
-  },
-  "extruder_temp": {
-    "amazonbasics_pla_silkgold_1000_175_p": 220,
-    "amazonbasics_pla_silkplagold_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "amazonbasics_pla_silkgold_1000_175_p": null,
-    "amazonbasics_pla_silkplagold_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "amazonbasics_pla_silkgold_1000_175_p": 60,
-    "amazonbasics_pla_silkplagold_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "amazonbasics_pla_silkgold_1000_175_p": null,
-    "amazonbasics_pla_silkplagold_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "amazonbasics_pla_silkgold_1000_175_p": 1.25,
+        "amazonbasics_pla_silkplagold_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "amazonbasics_pla_silkgold_1000_175_p": 266,
+        "amazonbasics_pla_silkplagold_1000_175_p": null
+    },
+    "color_hex": {
+        "amazonbasics_pla_silkgold_1000_175_p": "F8CC6D",
+        "amazonbasics_pla_silkplagold_1000_175_p": "DDB95D"
+    },
+    "extruder_temp": {
+        "amazonbasics_pla_silkgold_1000_175_p": 220,
+        "amazonbasics_pla_silkplagold_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "amazonbasics_pla_silkgold_1000_175_p": null,
+        "amazonbasics_pla_silkplagold_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "amazonbasics_pla_silkgold_1000_175_p": 60,
+        "amazonbasics_pla_silkplagold_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "amazonbasics_pla_silkgold_1000_175_p": null,
+        "amazonbasics_pla_silkplagold_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -129,50 +118,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `amazonbasics_pla_silksilver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`amazonbasics_pla_silkplasilver_1000_175_p`|`Silk PLA {color_name}`|`Silver`|{"source_file": "AmazonBasics.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`amazonbasics_pla_silksilver_1000_175_p`|`Silk {color_name}`|`Silver`|{"source_file": "AmazonBasics.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                          | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `amazonbasics_pla_silkplasilver_1000_175_p` | `Silk PLA {color_name}` | `Silver`     | {"source_file": "AmazonBasics.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `amazonbasics_pla_silksilver_1000_175_p`    | `Silk {color_name}`     | `Silver`     | {"source_file": "AmazonBasics.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": 1.24,
-    "amazonbasics_pla_silksilver_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": null,
-    "amazonbasics_pla_silksilver_1000_175_p": 266
-  },
-  "color_hex": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": "C9D0D4",
-    "amazonbasics_pla_silksilver_1000_175_p": "A0AAB1"
-  },
-  "extruder_temp": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": null,
-    "amazonbasics_pla_silksilver_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": [
-      190,
-      230
-    ],
-    "amazonbasics_pla_silksilver_1000_175_p": null
-  },
-  "bed_temp": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": null,
-    "amazonbasics_pla_silksilver_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "amazonbasics_pla_silkplasilver_1000_175_p": [
-      50,
-      70
-    ],
-    "amazonbasics_pla_silksilver_1000_175_p": null
-  }
+    "density": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": 1.24,
+        "amazonbasics_pla_silksilver_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": null,
+        "amazonbasics_pla_silksilver_1000_175_p": 266
+    },
+    "color_hex": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": "C9D0D4",
+        "amazonbasics_pla_silksilver_1000_175_p": "A0AAB1"
+    },
+    "extruder_temp": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": null,
+        "amazonbasics_pla_silksilver_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": [190, 230],
+        "amazonbasics_pla_silksilver_1000_175_p": null
+    },
+    "bed_temp": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": null,
+        "amazonbasics_pla_silksilver_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "amazonbasics_pla_silkplasilver_1000_175_p": [50, 70],
+        "amazonbasics_pla_silksilver_1000_175_p": null
+    }
 }
 ```
 
@@ -180,8 +164,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

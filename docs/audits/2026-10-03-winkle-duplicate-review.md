@@ -19,35 +19,35 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`winkle_pla_hdplaashgray_1000_175_c`|`winkle_pla_plahdashgray_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Ash Gray::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplaavocadogreen_1000_175_c`|`winkle_pla_plahdavocadogreen_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Avocado Green::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplabeige_1000_175_c`|`winkle_pla_plahdbeige_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Beige::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplacanaryyellow_1000_175_c`|`winkle_pla_plahdcanaryyellow_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Canary Yellow::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplacopper_1000_175_c`|`winkle_pla_plahdcopper_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Copper::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdpladevilred_1000_175_c`|`winkle_pla_plahddevilred_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Devil Red::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplaebonybrown_1000_175_c`|`winkle_pla_plahdebonybrown_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Ebony Brown::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplaecotisagreen_1000_175_c`|`winkle_pla_plahdecotisagreen_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Ecotisa Green::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplaglacierwhite_1000_175_c`|`winkle_pla_plahdglacierwhite_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Glacier White::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplagold_1000_175_c`|`winkle_pla_plahdgold_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Gold::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplajetblack_1000_175_c`|`winkle_pla_plahdjetblack_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Jet Black::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplamahoganybrown_1000_175_c`|`winkle_pla_plahdmahoganybrown_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Mahogany Brown::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplamauve_1000_175_c`|`winkle_pla_plahdmauve_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Mauve::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplanemoorange_1000_175_c`|`winkle_pla_plahdnemoorange_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Nemo Orange::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplapacificblue_1000_175_c`|`winkle_pla_plahdpacificblue_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Pacific Blue::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplaroyalblue_1000_175_c`|`winkle_pla_plahdroyalblue_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Royal Blue::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplasilver_1000_175_c`|`winkle_pla_plahdsilver_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Silver::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplaskyblue_1000_175_c`|`winkle_pla_plahdskyblue_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Sky Blue::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_hdplatransparent_1000_175_c`|`winkle_pla_plahdtransparent_1000_175_c`|`winkle.json::Winkle::HD PLA {color_name}::HD PLA Transparent::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplairishgreen_1000_175_c`|`winkle_pla_plasilkirishgreen_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Irish Green::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplakinggold_1000_175_c`|`winkle_pla_plasilkkinggold_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA King Gold::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplamercurysilver_1000_175_c`|`winkle_pla_plasilkmercurysilver_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Mercury Silver::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplarubypink_1000_175_c`|`winkle_pla_plasilkrubypink_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Pink::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplarubyred_1000_175_c`|`winkle_pla_plasilkrubyred_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Red::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplasnowwhite_1000_175_c`|`winkle_pla_plasilksnowwhite_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Snow White::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplasteelblue_1000_175_c`|`winkle_pla_plasilksteelblue_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Steel Blue::PLA::1000::1.75::cardboard::False`|
-|`winkle_pla_silkplawhitegold_1000_175_c`|`winkle_pla_plasilkwhitegold_1000_175_c`|`winkle.json::Winkle::Silk PLA {color_name}::Silk PLA White Gold::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                   | Survivor                                     | Original baseline key                                                                                    |
+| -------------------------------------------- | -------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaashgray_1000_175_c`         | `winkle_pla_plahdashgray_1000_175_c`         | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ash Gray::PLA::1000::1.75::cardboard::False`           |
+| `winkle_pla_hdplaavocadogreen_1000_175_c`    | `winkle_pla_plahdavocadogreen_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Avocado Green::PLA::1000::1.75::cardboard::False`      |
+| `winkle_pla_hdplabeige_1000_175_c`           | `winkle_pla_plahdbeige_1000_175_c`           | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Beige::PLA::1000::1.75::cardboard::False`              |
+| `winkle_pla_hdplacanaryyellow_1000_175_c`    | `winkle_pla_plahdcanaryyellow_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Canary Yellow::PLA::1000::1.75::cardboard::False`      |
+| `winkle_pla_hdplacopper_1000_175_c`          | `winkle_pla_plahdcopper_1000_175_c`          | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Copper::PLA::1000::1.75::cardboard::False`             |
+| `winkle_pla_hdpladevilred_1000_175_c`        | `winkle_pla_plahddevilred_1000_175_c`        | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Devil Red::PLA::1000::1.75::cardboard::False`          |
+| `winkle_pla_hdplaebonybrown_1000_175_c`      | `winkle_pla_plahdebonybrown_1000_175_c`      | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ebony Brown::PLA::1000::1.75::cardboard::False`        |
+| `winkle_pla_hdplaecotisagreen_1000_175_c`    | `winkle_pla_plahdecotisagreen_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ecotisa Green::PLA::1000::1.75::cardboard::False`      |
+| `winkle_pla_hdplaglacierwhite_1000_175_c`    | `winkle_pla_plahdglacierwhite_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Glacier White::PLA::1000::1.75::cardboard::False`      |
+| `winkle_pla_hdplagold_1000_175_c`            | `winkle_pla_plahdgold_1000_175_c`            | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Gold::PLA::1000::1.75::cardboard::False`               |
+| `winkle_pla_hdplajetblack_1000_175_c`        | `winkle_pla_plahdjetblack_1000_175_c`        | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Jet Black::PLA::1000::1.75::cardboard::False`          |
+| `winkle_pla_hdplamahoganybrown_1000_175_c`   | `winkle_pla_plahdmahoganybrown_1000_175_c`   | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Mahogany Brown::PLA::1000::1.75::cardboard::False`     |
+| `winkle_pla_hdplamauve_1000_175_c`           | `winkle_pla_plahdmauve_1000_175_c`           | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Mauve::PLA::1000::1.75::cardboard::False`              |
+| `winkle_pla_hdplanemoorange_1000_175_c`      | `winkle_pla_plahdnemoorange_1000_175_c`      | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Nemo Orange::PLA::1000::1.75::cardboard::False`        |
+| `winkle_pla_hdplapacificblue_1000_175_c`     | `winkle_pla_plahdpacificblue_1000_175_c`     | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Pacific Blue::PLA::1000::1.75::cardboard::False`       |
+| `winkle_pla_hdplaroyalblue_1000_175_c`       | `winkle_pla_plahdroyalblue_1000_175_c`       | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Royal Blue::PLA::1000::1.75::cardboard::False`         |
+| `winkle_pla_hdplasilver_1000_175_c`          | `winkle_pla_plahdsilver_1000_175_c`          | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Silver::PLA::1000::1.75::cardboard::False`             |
+| `winkle_pla_hdplaskyblue_1000_175_c`         | `winkle_pla_plahdskyblue_1000_175_c`         | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Sky Blue::PLA::1000::1.75::cardboard::False`           |
+| `winkle_pla_hdplatransparent_1000_175_c`     | `winkle_pla_plahdtransparent_1000_175_c`     | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Transparent::PLA::1000::1.75::cardboard::False`        |
+| `winkle_pla_silkplairishgreen_1000_175_c`    | `winkle_pla_plasilkirishgreen_1000_175_c`    | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Irish Green::PLA::1000::1.75::cardboard::False`    |
+| `winkle_pla_silkplakinggold_1000_175_c`      | `winkle_pla_plasilkkinggold_1000_175_c`      | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA King Gold::PLA::1000::1.75::cardboard::False`      |
+| `winkle_pla_silkplamercurysilver_1000_175_c` | `winkle_pla_plasilkmercurysilver_1000_175_c` | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Mercury Silver::PLA::1000::1.75::cardboard::False` |
+| `winkle_pla_silkplarubypink_1000_175_c`      | `winkle_pla_plasilkrubypink_1000_175_c`      | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Pink::PLA::1000::1.75::cardboard::False`      |
+| `winkle_pla_silkplarubyred_1000_175_c`       | `winkle_pla_plasilkrubyred_1000_175_c`       | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Red::PLA::1000::1.75::cardboard::False`       |
+| `winkle_pla_silkplasnowwhite_1000_175_c`     | `winkle_pla_plasilksnowwhite_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Snow White::PLA::1000::1.75::cardboard::False`     |
+| `winkle_pla_silkplasteelblue_1000_175_c`     | `winkle_pla_plasilksteelblue_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Steel Blue::PLA::1000::1.75::cardboard::False`     |
+| `winkle_pla_silkplawhitegold_1000_175_c`     | `winkle_pla_plasilkwhitegold_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA White Gold::PLA::1000::1.75::cardboard::False`     |
 
 ## Per-group decisions and unresolved metadata
 
@@ -55,26 +55,25 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: DEFERRED; survivor `None`; Ash Gray/Grey spelling tie has visibly different HEX and no same-SKU binding; current official spelling alone insufficient.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_petg_petgashgray_1000_175_c`|`PETG {color_name}`|`Ash Gray`|{"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`winkle_petg_petgashgrey_1000_175_c`|`PETG {color_name}`|`Ash Grey`|{"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-
-
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------ | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_petg_petgashgray_1000_175_c` | `PETG {color_name}` | `Ash Gray`   | {"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `winkle_petg_petgashgrey_1000_175_c` | `PETG {color_name}` | `Ash Grey`   | {"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_petg_petgashgray_1000_175_c": "b2beb5",
-    "winkle_petg_petgashgrey_1000_175_c": "9C9D9D"
-  },
-  "codes": {
-    "winkle_petg_petgashgray_1000_175_c": [
-      "winkle-petg-filament-175-mm-ash-gray-0300-kg"
-    ],
-    "winkle_petg_petgashgrey_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_petg_petgashgray_1000_175_c": "b2beb5",
+        "winkle_petg_petgashgrey_1000_175_c": "9C9D9D"
+    },
+    "codes": {
+        "winkle_petg_petgashgray_1000_175_c": [
+            "winkle-petg-filament-175-mm-ash-gray-0300-kg"
+        ],
+        "winkle_petg_petgashgrey_1000_175_c": null
+    }
 }
 ```
 
@@ -82,26 +81,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Ash Gray/Grey spelling tie has visibly different HEX and no same-SKU binding; current official spelling alone insufficient.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_petg_petgashgray_300_175_c`|`PETG {color_name}`|`Ash Gray`|{"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-|`winkle_petg_petgashgrey_300_175_c`|`PETG {color_name}`|`Ash Grey`|{"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False|
-
-
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                   |
+| ----------------------------------- | ------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_petg_petgashgray_300_175_c` | `PETG {color_name}` | `Ash Gray`   | {"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
+| `winkle_petg_petgashgrey_300_175_c` | `PETG {color_name}` | `Ash Grey`   | {"source_file": "winkle.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 25, "compiled_records": 50} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_petg_petgashgray_300_175_c": "b2beb5",
-    "winkle_petg_petgashgrey_300_175_c": "9C9D9D"
-  },
-  "codes": {
-    "winkle_petg_petgashgray_300_175_c": [
-      "winkle-petg-filament-175-mm-ash-gray-0300-kg"
-    ],
-    "winkle_petg_petgashgrey_300_175_c": null
-  }
+    "color_hex": {
+        "winkle_petg_petgashgray_300_175_c": "b2beb5",
+        "winkle_petg_petgashgrey_300_175_c": "9C9D9D"
+    },
+    "codes": {
+        "winkle_petg_petgashgray_300_175_c": [
+            "winkle-petg-filament-175-mm-ash-gray-0300-kg"
+        ],
+        "winkle_petg_petgashgrey_300_175_c": null
+    }
 }
 ```
 
@@ -109,26 +107,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdashgray_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaashgray_1000_175_c`|`HD PLA {color_name}`|`Ash Gray`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdashgray_1000_175_c`|`PLA HD {color_name}`|`Ash Gray`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                   | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------ | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaashgray_1000_175_c` | `HD PLA {color_name}` | `Ash Gray`   | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdashgray_1000_175_c` | `PLA HD {color_name}` | `Ash Gray`   | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaashgray_1000_175_c": "9C9D9D",
-    "winkle_pla_plahdashgray_1000_175_c": "b2beb5"
-  },
-  "codes": {
-    "winkle_pla_hdplaashgray_1000_175_c": null,
-    "winkle_pla_plahdashgray_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-ash-gray-0300-kg"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaashgray_1000_175_c": "9C9D9D",
+        "winkle_pla_plahdashgray_1000_175_c": "b2beb5"
+    },
+    "codes": {
+        "winkle_pla_hdplaashgray_1000_175_c": null,
+        "winkle_pla_plahdashgray_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-ash-gray-0300-kg"
+        ]
+    }
 }
 ```
 
@@ -136,26 +135,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdavocadogreen_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaavocadogreen_1000_175_c`|`HD PLA {color_name}`|`Avocado Green`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdavocadogreen_1000_175_c`|`PLA HD {color_name}`|`Avocado Green`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                        | Source template       | Source color    | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | --------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaavocadogreen_1000_175_c` | `HD PLA {color_name}` | `Avocado Green` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdavocadogreen_1000_175_c` | `PLA HD {color_name}` | `Avocado Green` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaavocadogreen_1000_175_c": "26A648",
-    "winkle_pla_plahdavocadogreen_1000_175_c": "568203"
-  },
-  "codes": {
-    "winkle_pla_hdplaavocadogreen_1000_175_c": null,
-    "winkle_pla_plahdavocadogreen_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-avocado-green-0300-kg"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaavocadogreen_1000_175_c": "26A648",
+        "winkle_pla_plahdavocadogreen_1000_175_c": "568203"
+    },
+    "codes": {
+        "winkle_pla_hdplaavocadogreen_1000_175_c": null,
+        "winkle_pla_plahdavocadogreen_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-avocado-green-0300-kg"
+        ]
+    }
 }
 ```
 
@@ -163,26 +163,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdbeige_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplabeige_1000_175_c`|`HD PLA {color_name}`|`Beige`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdbeige_1000_175_c`|`PLA HD {color_name}`|`Beige`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                 | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplabeige_1000_175_c` | `HD PLA {color_name}` | `Beige`      | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdbeige_1000_175_c` | `PLA HD {color_name}` | `Beige`      | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplabeige_1000_175_c": "E3B899",
-    "winkle_pla_plahdbeige_1000_175_c": "d4c4a8"
-  },
-  "codes": {
-    "winkle_pla_hdplabeige_1000_175_c": null,
-    "winkle_pla_plahdbeige_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-beige"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplabeige_1000_175_c": "E3B899",
+        "winkle_pla_plahdbeige_1000_175_c": "d4c4a8"
+    },
+    "codes": {
+        "winkle_pla_hdplabeige_1000_175_c": null,
+        "winkle_pla_plahdbeige_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-beige"
+        ]
+    }
 }
 ```
 
@@ -190,26 +191,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdcanaryyellow_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplacanaryyellow_1000_175_c`|`HD PLA {color_name}`|`Canary Yellow`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdcanaryyellow_1000_175_c`|`PLA HD {color_name}`|`Canary Yellow`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                        | Source template       | Source color    | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | --------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplacanaryyellow_1000_175_c` | `HD PLA {color_name}` | `Canary Yellow` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdcanaryyellow_1000_175_c` | `PLA HD {color_name}` | `Canary Yellow` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplacanaryyellow_1000_175_c": "F2B70A",
-    "winkle_pla_plahdcanaryyellow_1000_175_c": "ffef00"
-  },
-  "codes": {
-    "winkle_pla_hdplacanaryyellow_1000_175_c": null,
-    "winkle_pla_plahdcanaryyellow_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-canary-yellow-0300-kg"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplacanaryyellow_1000_175_c": "F2B70A",
+        "winkle_pla_plahdcanaryyellow_1000_175_c": "ffef00"
+    },
+    "codes": {
+        "winkle_pla_hdplacanaryyellow_1000_175_c": null,
+        "winkle_pla_plahdcanaryyellow_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-canary-yellow-0300-kg"
+        ]
+    }
 }
 ```
 
@@ -217,26 +219,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdcopper_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplacopper_1000_175_c`|`HD PLA {color_name}`|`Copper`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdcopper_1000_175_c`|`PLA HD {color_name}`|`Copper`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                  | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplacopper_1000_175_c` | `HD PLA {color_name}` | `Copper`     | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdcopper_1000_175_c` | `PLA HD {color_name}` | `Copper`     | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplacopper_1000_175_c": "845239",
-    "winkle_pla_plahdcopper_1000_175_c": "b87333"
-  },
-  "codes": {
-    "winkle_pla_hdplacopper_1000_175_c": null,
-    "winkle_pla_plahdcopper_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-copper"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplacopper_1000_175_c": "845239",
+        "winkle_pla_plahdcopper_1000_175_c": "b87333"
+    },
+    "codes": {
+        "winkle_pla_hdplacopper_1000_175_c": null,
+        "winkle_pla_plahdcopper_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-copper"
+        ]
+    }
 }
 ```
 
@@ -244,26 +247,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahddevilred_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdpladevilred_1000_175_c`|`HD PLA {color_name}`|`Devil Red`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahddevilred_1000_175_c`|`PLA HD {color_name}`|`Devil Red`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                    | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdpladevilred_1000_175_c` | `HD PLA {color_name}` | `Devil Red`  | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahddevilred_1000_175_c` | `PLA HD {color_name}` | `Devil Red`  | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdpladevilred_1000_175_c": "EC0000",
-    "winkle_pla_plahddevilred_1000_175_c": "cc0000"
-  },
-  "codes": {
-    "winkle_pla_hdpladevilred_1000_175_c": null,
-    "winkle_pla_plahddevilred_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-devil-red"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdpladevilred_1000_175_c": "EC0000",
+        "winkle_pla_plahddevilred_1000_175_c": "cc0000"
+    },
+    "codes": {
+        "winkle_pla_hdpladevilred_1000_175_c": null,
+        "winkle_pla_plahddevilred_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-devil-red"
+        ]
+    }
 }
 ```
 
@@ -271,26 +275,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdebonybrown_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaebonybrown_1000_175_c`|`HD PLA {color_name}`|`Ebony Brown`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdebonybrown_1000_175_c`|`PLA HD {color_name}`|`Ebony Brown`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                      | Source template       | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | --------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaebonybrown_1000_175_c` | `HD PLA {color_name}` | `Ebony Brown` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdebonybrown_1000_175_c` | `PLA HD {color_name}` | `Ebony Brown` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaebonybrown_1000_175_c": "543C27",
-    "winkle_pla_plahdebonybrown_1000_175_c": "3d2314"
-  },
-  "codes": {
-    "winkle_pla_hdplaebonybrown_1000_175_c": null,
-    "winkle_pla_plahdebonybrown_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-ebony-brown"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaebonybrown_1000_175_c": "543C27",
+        "winkle_pla_plahdebonybrown_1000_175_c": "3d2314"
+    },
+    "codes": {
+        "winkle_pla_hdplaebonybrown_1000_175_c": null,
+        "winkle_pla_plahdebonybrown_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-ebony-brown"
+        ]
+    }
 }
 ```
 
@@ -298,26 +303,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdecotisagreen_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaecotisagreen_1000_175_c`|`HD PLA {color_name}`|`Ecotisa Green`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdecotisagreen_1000_175_c`|`PLA HD {color_name}`|`Ecotisa Green`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                        | Source template       | Source color    | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | --------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaecotisagreen_1000_175_c` | `HD PLA {color_name}` | `Ecotisa Green` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdecotisagreen_1000_175_c` | `PLA HD {color_name}` | `Ecotisa Green` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaecotisagreen_1000_175_c": "9AED51",
-    "winkle_pla_plahdecotisagreen_1000_175_c": "228b22"
-  },
-  "codes": {
-    "winkle_pla_hdplaecotisagreen_1000_175_c": null,
-    "winkle_pla_plahdecotisagreen_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-ecotisa-green"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaecotisagreen_1000_175_c": "9AED51",
+        "winkle_pla_plahdecotisagreen_1000_175_c": "228b22"
+    },
+    "codes": {
+        "winkle_pla_hdplaecotisagreen_1000_175_c": null,
+        "winkle_pla_plahdecotisagreen_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-ecotisa-green"
+        ]
+    }
 }
 ```
 
@@ -325,26 +331,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdglacierwhite_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaglacierwhite_1000_175_c`|`HD PLA {color_name}`|`Glacier White`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdglacierwhite_1000_175_c`|`PLA HD {color_name}`|`Glacier White`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                        | Source template       | Source color    | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | --------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaglacierwhite_1000_175_c` | `HD PLA {color_name}` | `Glacier White` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdglacierwhite_1000_175_c` | `PLA HD {color_name}` | `Glacier White` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaglacierwhite_1000_175_c": "FFFFFF",
-    "winkle_pla_plahdglacierwhite_1000_175_c": "f0f8ff"
-  },
-  "codes": {
-    "winkle_pla_hdplaglacierwhite_1000_175_c": null,
-    "winkle_pla_plahdglacierwhite_1000_175_c": [
-      "hd-winkle-pla-filament-glacier-white-175-mm-0300-kg"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaglacierwhite_1000_175_c": "FFFFFF",
+        "winkle_pla_plahdglacierwhite_1000_175_c": "f0f8ff"
+    },
+    "codes": {
+        "winkle_pla_hdplaglacierwhite_1000_175_c": null,
+        "winkle_pla_plahdglacierwhite_1000_175_c": [
+            "hd-winkle-pla-filament-glacier-white-175-mm-0300-kg"
+        ]
+    }
 }
 ```
 
@@ -352,26 +359,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdgold_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplagold_1000_175_c`|`HD PLA {color_name}`|`Gold`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdgold_1000_175_c`|`PLA HD {color_name}`|`Gold`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                | Source template       | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplagold_1000_175_c` | `HD PLA {color_name}` | `Gold`       | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdgold_1000_175_c` | `PLA HD {color_name}` | `Gold`       | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplagold_1000_175_c": "CE9F2E",
-    "winkle_pla_plahdgold_1000_175_c": "daa520"
-  },
-  "codes": {
-    "winkle_pla_hdplagold_1000_175_c": null,
-    "winkle_pla_plahdgold_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-gold"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplagold_1000_175_c": "CE9F2E",
+        "winkle_pla_plahdgold_1000_175_c": "daa520"
+    },
+    "codes": {
+        "winkle_pla_hdplagold_1000_175_c": null,
+        "winkle_pla_plahdgold_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-gold"
+        ]
+    }
 }
 ```
 
@@ -379,26 +387,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdjetblack_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplajetblack_1000_175_c`|`HD PLA {color_name}`|`Jet Black`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdjetblack_1000_175_c`|`PLA HD {color_name}`|`Jet Black`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                    | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplajetblack_1000_175_c` | `HD PLA {color_name}` | `Jet Black`  | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdjetblack_1000_175_c` | `PLA HD {color_name}` | `Jet Black`  | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplajetblack_1000_175_c": "292824",
-    "winkle_pla_plahdjetblack_1000_175_c": "1a1a1a"
-  },
-  "codes": {
-    "winkle_pla_hdplajetblack_1000_175_c": null,
-    "winkle_pla_plahdjetblack_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-jet-black-0300-kg"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplajetblack_1000_175_c": "292824",
+        "winkle_pla_plahdjetblack_1000_175_c": "1a1a1a"
+    },
+    "codes": {
+        "winkle_pla_hdplajetblack_1000_175_c": null,
+        "winkle_pla_plahdjetblack_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-jet-black-0300-kg"
+        ]
+    }
 }
 ```
 
@@ -406,26 +415,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdmahoganybrown_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplamahoganybrown_1000_175_c`|`HD PLA {color_name}`|`Mahogany Brown`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdmahoganybrown_1000_175_c`|`PLA HD {color_name}`|`Mahogany Brown`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                         | Source template       | Source color     | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplamahoganybrown_1000_175_c` | `HD PLA {color_name}` | `Mahogany Brown` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdmahoganybrown_1000_175_c` | `PLA HD {color_name}` | `Mahogany Brown` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplamahoganybrown_1000_175_c": "9F2F0D",
-    "winkle_pla_plahdmahoganybrown_1000_175_c": "6d2e1f"
-  },
-  "codes": {
-    "winkle_pla_hdplamahoganybrown_1000_175_c": null,
-    "winkle_pla_plahdmahoganybrown_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-mahogany-brown"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplamahoganybrown_1000_175_c": "9F2F0D",
+        "winkle_pla_plahdmahoganybrown_1000_175_c": "6d2e1f"
+    },
+    "codes": {
+        "winkle_pla_hdplamahoganybrown_1000_175_c": null,
+        "winkle_pla_plahdmahoganybrown_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-mahogany-brown"
+        ]
+    }
 }
 ```
 
@@ -433,26 +443,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdmauve_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplamauve_1000_175_c`|`HD PLA {color_name}`|`Mauve`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdmauve_1000_175_c`|`PLA HD {color_name}`|`Mauve`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                 | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplamauve_1000_175_c` | `HD PLA {color_name}` | `Mauve`      | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdmauve_1000_175_c` | `PLA HD {color_name}` | `Mauve`      | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplamauve_1000_175_c": "B33174",
-    "winkle_pla_plahdmauve_1000_175_c": "e0b0ff"
-  },
-  "codes": {
-    "winkle_pla_hdplamauve_1000_175_c": null,
-    "winkle_pla_plahdmauve_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-mauve"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplamauve_1000_175_c": "B33174",
+        "winkle_pla_plahdmauve_1000_175_c": "e0b0ff"
+    },
+    "codes": {
+        "winkle_pla_hdplamauve_1000_175_c": null,
+        "winkle_pla_plahdmauve_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-mauve"
+        ]
+    }
 }
 ```
 
@@ -460,26 +471,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdnemoorange_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplanemoorange_1000_175_c`|`HD PLA {color_name}`|`Nemo Orange`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdnemoorange_1000_175_c`|`PLA HD {color_name}`|`Nemo Orange`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                      | Source template       | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | --------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplanemoorange_1000_175_c` | `HD PLA {color_name}` | `Nemo Orange` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdnemoorange_1000_175_c` | `PLA HD {color_name}` | `Nemo Orange` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplanemoorange_1000_175_c": "FF5F2E",
-    "winkle_pla_plahdnemoorange_1000_175_c": "ff6600"
-  },
-  "codes": {
-    "winkle_pla_hdplanemoorange_1000_175_c": null,
-    "winkle_pla_plahdnemoorange_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-nemo-orange"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplanemoorange_1000_175_c": "FF5F2E",
+        "winkle_pla_plahdnemoorange_1000_175_c": "ff6600"
+    },
+    "codes": {
+        "winkle_pla_hdplanemoorange_1000_175_c": null,
+        "winkle_pla_plahdnemoorange_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-nemo-orange"
+        ]
+    }
 }
 ```
 
@@ -487,26 +499,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdpacificblue_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplapacificblue_1000_175_c`|`HD PLA {color_name}`|`Pacific Blue`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdpacificblue_1000_175_c`|`PLA HD {color_name}`|`Pacific Blue`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                       | Source template       | Source color   | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | --------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplapacificblue_1000_175_c` | `HD PLA {color_name}` | `Pacific Blue` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdpacificblue_1000_175_c` | `PLA HD {color_name}` | `Pacific Blue` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplapacificblue_1000_175_c": "0066D9",
-    "winkle_pla_plahdpacificblue_1000_175_c": "1e90ff"
-  },
-  "codes": {
-    "winkle_pla_hdplapacificblue_1000_175_c": null,
-    "winkle_pla_plahdpacificblue_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-pacific-blue"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplapacificblue_1000_175_c": "0066D9",
+        "winkle_pla_plahdpacificblue_1000_175_c": "1e90ff"
+    },
+    "codes": {
+        "winkle_pla_hdplapacificblue_1000_175_c": null,
+        "winkle_pla_plahdpacificblue_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-pacific-blue"
+        ]
+    }
 }
 ```
 
@@ -514,26 +527,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `winkle_pla_plahdpurple_1000_175_c`; Identity-only uncertainty: ordinary Purple versus explicit glitter-particles product code; current official handout separates colors, no same-SKU proof.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplapurple_1000_175_c`|`HD PLA {color_name}`|`Purple`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdpurple_1000_175_c`|`PLA HD {color_name}`|`Purple`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
-
-
+| ID                                  | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplapurple_1000_175_c` | `HD PLA {color_name}` | `Purple`     | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdpurple_1000_175_c` | `PLA HD {color_name}` | `Purple`     | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplapurple_1000_175_c": "A368BB",
-    "winkle_pla_plahdpurple_1000_175_c": "800080"
-  },
-  "codes": {
-    "winkle_pla_hdplapurple_1000_175_c": null,
-    "winkle_pla_plahdpurple_1000_175_c": [
-      "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-purple"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplapurple_1000_175_c": "A368BB",
+        "winkle_pla_plahdpurple_1000_175_c": "800080"
+    },
+    "codes": {
+        "winkle_pla_hdplapurple_1000_175_c": null,
+        "winkle_pla_plahdpurple_1000_175_c": [
+            "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-purple"
+        ]
+    }
 }
 ```
 
@@ -541,26 +553,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdroyalblue_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaroyalblue_1000_175_c`|`HD PLA {color_name}`|`Royal Blue`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdroyalblue_1000_175_c`|`PLA HD {color_name}`|`Royal Blue`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                     | Source template       | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaroyalblue_1000_175_c` | `HD PLA {color_name}` | `Royal Blue` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdroyalblue_1000_175_c` | `PLA HD {color_name}` | `Royal Blue` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaroyalblue_1000_175_c": "2C3294",
-    "winkle_pla_plahdroyalblue_1000_175_c": "4169e1"
-  },
-  "codes": {
-    "winkle_pla_hdplaroyalblue_1000_175_c": null,
-    "winkle_pla_plahdroyalblue_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-royal-blue"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaroyalblue_1000_175_c": "2C3294",
+        "winkle_pla_plahdroyalblue_1000_175_c": "4169e1"
+    },
+    "codes": {
+        "winkle_pla_hdplaroyalblue_1000_175_c": null,
+        "winkle_pla_plahdroyalblue_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-royal-blue"
+        ]
+    }
 }
 ```
 
@@ -568,26 +581,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdsilver_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplasilver_1000_175_c`|`HD PLA {color_name}`|`Silver`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdsilver_1000_175_c`|`PLA HD {color_name}`|`Silver`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                  | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplasilver_1000_175_c` | `HD PLA {color_name}` | `Silver`     | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdsilver_1000_175_c` | `PLA HD {color_name}` | `Silver`     | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplasilver_1000_175_c": "9C9D9D",
-    "winkle_pla_plahdsilver_1000_175_c": "c0c0c0"
-  },
-  "codes": {
-    "winkle_pla_hdplasilver_1000_175_c": null,
-    "winkle_pla_plahdsilver_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-silver"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplasilver_1000_175_c": "9C9D9D",
+        "winkle_pla_plahdsilver_1000_175_c": "c0c0c0"
+    },
+    "codes": {
+        "winkle_pla_hdplasilver_1000_175_c": null,
+        "winkle_pla_plahdsilver_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-silver"
+        ]
+    }
 }
 ```
 
@@ -595,26 +609,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdskyblue_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplaskyblue_1000_175_c`|`HD PLA {color_name}`|`Sky Blue`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdskyblue_1000_175_c`|`PLA HD {color_name}`|`Sky Blue`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                   | Source template       | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------ | --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplaskyblue_1000_175_c` | `HD PLA {color_name}` | `Sky Blue`   | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdskyblue_1000_175_c` | `PLA HD {color_name}` | `Sky Blue`   | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplaskyblue_1000_175_c": "0099E6",
-    "winkle_pla_plahdskyblue_1000_175_c": "87ceeb"
-  },
-  "codes": {
-    "winkle_pla_hdplaskyblue_1000_175_c": null,
-    "winkle_pla_plahdskyblue_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-0300-kg-sky-blue"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplaskyblue_1000_175_c": "0099E6",
+        "winkle_pla_plahdskyblue_1000_175_c": "87ceeb"
+    },
+    "codes": {
+        "winkle_pla_hdplaskyblue_1000_175_c": null,
+        "winkle_pla_plahdskyblue_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-0300-kg-sky-blue"
+        ]
+    }
 }
 ```
 
@@ -622,26 +637,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plahdtransparent_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_hdplatransparent_1000_175_c`|`HD PLA {color_name}`|`Transparent`|{"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`winkle_pla_plahdtransparent_1000_175_c`|`PLA HD {color_name}`|`Transparent`|{"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False|
+| ID                                       | Source template       | Source color  | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | --------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_hdplatransparent_1000_175_c` | `HD PLA {color_name}` | `Transparent` | {"source_file": "winkle.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `winkle_pla_plahdtransparent_1000_175_c` | `PLA HD {color_name}` | `Transparent` | {"source_file": "winkle.json", "definition_index": 4, "weights": 2, "diameters": 1, "colors": 52, "compiled_records": 104} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_hdplatransparent_1000_175_c": "F2ECE9",
-    "winkle_pla_plahdtransparent_1000_175_c": "ffffff"
-  },
-  "codes": {
-    "winkle_pla_hdplatransparent_1000_175_c": null,
-    "winkle_pla_plahdtransparent_1000_175_c": [
-      "hd-winkle-pla-filament-175-mm-transparent-0300-kg"
-    ]
-  }
+    "color_hex": {
+        "winkle_pla_hdplatransparent_1000_175_c": "F2ECE9",
+        "winkle_pla_plahdtransparent_1000_175_c": "ffffff"
+    },
+    "codes": {
+        "winkle_pla_hdplatransparent_1000_175_c": null,
+        "winkle_pla_plahdtransparent_1000_175_c": [
+            "hd-winkle-pla-filament-175-mm-transparent-0300-kg"
+        ]
+    }
 }
 ```
 
@@ -649,30 +665,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilkirishgreen_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilkirishgreen_1000_175_c`|`PLA Silk {color_name}`|`Irish green`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplairishgreen_1000_175_c`|`Silk PLA {color_name}`|`Irish Green`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilkirishgreen_1000_175_c` | `PLA Silk {color_name}` | `Irish green` | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplairishgreen_1000_175_c` | `Silk PLA {color_name}` | `Irish Green` | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilkirishgreen_1000_175_c": "2e7d32",
-    "winkle_pla_silkplairishgreen_1000_175_c": "3D9441"
-  },
-  "finish": {
-    "winkle_pla_plasilkirishgreen_1000_175_c": "glossy",
-    "winkle_pla_silkplairishgreen_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilkirishgreen_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-irish-green"
-    ],
-    "winkle_pla_silkplairishgreen_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilkirishgreen_1000_175_c": "2e7d32",
+        "winkle_pla_silkplairishgreen_1000_175_c": "3D9441"
+    },
+    "finish": {
+        "winkle_pla_plasilkirishgreen_1000_175_c": "glossy",
+        "winkle_pla_silkplairishgreen_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilkirishgreen_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-irish-green"
+        ],
+        "winkle_pla_silkplairishgreen_1000_175_c": null
+    }
 }
 ```
 
@@ -680,30 +697,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilkkinggold_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilkkinggold_1000_175_c`|`PLA Silk {color_name}`|`King Gold`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplakinggold_1000_175_c`|`Silk PLA {color_name}`|`King Gold`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilkkinggold_1000_175_c` | `PLA Silk {color_name}` | `King Gold`  | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplakinggold_1000_175_c` | `Silk PLA {color_name}` | `King Gold`  | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilkkinggold_1000_175_c": "daa520",
-    "winkle_pla_silkplakinggold_1000_175_c": "F4AC23"
-  },
-  "finish": {
-    "winkle_pla_plasilkkinggold_1000_175_c": "glossy",
-    "winkle_pla_silkplakinggold_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilkkinggold_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-king-gold"
-    ],
-    "winkle_pla_silkplakinggold_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilkkinggold_1000_175_c": "daa520",
+        "winkle_pla_silkplakinggold_1000_175_c": "F4AC23"
+    },
+    "finish": {
+        "winkle_pla_plasilkkinggold_1000_175_c": "glossy",
+        "winkle_pla_silkplakinggold_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilkkinggold_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-king-gold"
+        ],
+        "winkle_pla_silkplakinggold_1000_175_c": null
+    }
 }
 ```
 
@@ -711,30 +729,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilkmercurysilver_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilkmercurysilver_1000_175_c`|`PLA Silk {color_name}`|`Mercury Silver`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplamercurysilver_1000_175_c`|`Silk PLA {color_name}`|`Mercury Silver`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                           | Source template         | Source color     | Axes / upstream                                                                                                                    |
+| -------------------------------------------- | ----------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilkmercurysilver_1000_175_c` | `PLA Silk {color_name}` | `Mercury Silver` | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplamercurysilver_1000_175_c` | `Silk PLA {color_name}` | `Mercury Silver` | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilkmercurysilver_1000_175_c": "c0c0c0",
-    "winkle_pla_silkplamercurysilver_1000_175_c": "949597"
-  },
-  "finish": {
-    "winkle_pla_plasilkmercurysilver_1000_175_c": "glossy",
-    "winkle_pla_silkplamercurysilver_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilkmercurysilver_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-mercury-silver"
-    ],
-    "winkle_pla_silkplamercurysilver_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilkmercurysilver_1000_175_c": "c0c0c0",
+        "winkle_pla_silkplamercurysilver_1000_175_c": "949597"
+    },
+    "finish": {
+        "winkle_pla_plasilkmercurysilver_1000_175_c": "glossy",
+        "winkle_pla_silkplamercurysilver_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilkmercurysilver_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-mercury-silver"
+        ],
+        "winkle_pla_silkplamercurysilver_1000_175_c": null
+    }
 }
 ```
 
@@ -742,30 +761,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilkrubypink_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilkrubypink_1000_175_c`|`PLA Silk {color_name}`|`Ruby Pink`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplarubypink_1000_175_c`|`Silk PLA {color_name}`|`Ruby Pink`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilkrubypink_1000_175_c` | `PLA Silk {color_name}` | `Ruby Pink`  | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplarubypink_1000_175_c` | `Silk PLA {color_name}` | `Ruby Pink`  | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilkrubypink_1000_175_c": "ff69b4",
-    "winkle_pla_silkplarubypink_1000_175_c": "C60F3E"
-  },
-  "finish": {
-    "winkle_pla_plasilkrubypink_1000_175_c": "glossy",
-    "winkle_pla_silkplarubypink_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilkrubypink_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-ruby-pink"
-    ],
-    "winkle_pla_silkplarubypink_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilkrubypink_1000_175_c": "ff69b4",
+        "winkle_pla_silkplarubypink_1000_175_c": "C60F3E"
+    },
+    "finish": {
+        "winkle_pla_plasilkrubypink_1000_175_c": "glossy",
+        "winkle_pla_silkplarubypink_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilkrubypink_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-ruby-pink"
+        ],
+        "winkle_pla_silkplarubypink_1000_175_c": null
+    }
 }
 ```
 
@@ -773,30 +793,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilkrubyred_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilkrubyred_1000_175_c`|`PLA Silk {color_name}`|`Ruby Red`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplarubyred_1000_175_c`|`Silk PLA {color_name}`|`Ruby Red`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilkrubyred_1000_175_c` | `PLA Silk {color_name}` | `Ruby Red`   | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplarubyred_1000_175_c` | `Silk PLA {color_name}` | `Ruby Red`   | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilkrubyred_1000_175_c": "c41e2a",
-    "winkle_pla_silkplarubyred_1000_175_c": "F14147"
-  },
-  "finish": {
-    "winkle_pla_plasilkrubyred_1000_175_c": "glossy",
-    "winkle_pla_silkplarubyred_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilkrubyred_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-ruby-red"
-    ],
-    "winkle_pla_silkplarubyred_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilkrubyred_1000_175_c": "c41e2a",
+        "winkle_pla_silkplarubyred_1000_175_c": "F14147"
+    },
+    "finish": {
+        "winkle_pla_plasilkrubyred_1000_175_c": "glossy",
+        "winkle_pla_silkplarubyred_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilkrubyred_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-ruby-red"
+        ],
+        "winkle_pla_silkplarubyred_1000_175_c": null
+    }
 }
 ```
 
@@ -804,30 +825,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilksnowwhite_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilksnowwhite_1000_175_c`|`PLA Silk {color_name}`|`Snow White`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplasnowwhite_1000_175_c`|`Silk PLA {color_name}`|`Snow White`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilksnowwhite_1000_175_c` | `PLA Silk {color_name}` | `Snow White` | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplasnowwhite_1000_175_c` | `Silk PLA {color_name}` | `Snow White` | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilksnowwhite_1000_175_c": "f5f5f5",
-    "winkle_pla_silkplasnowwhite_1000_175_c": "EDF0F2"
-  },
-  "finish": {
-    "winkle_pla_plasilksnowwhite_1000_175_c": "glossy",
-    "winkle_pla_silkplasnowwhite_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilksnowwhite_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-snow-white"
-    ],
-    "winkle_pla_silkplasnowwhite_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilksnowwhite_1000_175_c": "f5f5f5",
+        "winkle_pla_silkplasnowwhite_1000_175_c": "EDF0F2"
+    },
+    "finish": {
+        "winkle_pla_plasilksnowwhite_1000_175_c": "glossy",
+        "winkle_pla_silkplasnowwhite_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilksnowwhite_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-snow-white"
+        ],
+        "winkle_pla_silkplasnowwhite_1000_175_c": null
+    }
 }
 ```
 
@@ -835,30 +857,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilksteelblue_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilksteelblue_1000_175_c`|`PLA Silk {color_name}`|`Steel Blue`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplasteelblue_1000_175_c`|`Silk PLA {color_name}`|`Steel Blue`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilksteelblue_1000_175_c` | `PLA Silk {color_name}` | `Steel Blue` | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplasteelblue_1000_175_c` | `Silk PLA {color_name}` | `Steel Blue` | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilksteelblue_1000_175_c": "1b4e9b",
-    "winkle_pla_silkplasteelblue_1000_175_c": "0066D9"
-  },
-  "finish": {
-    "winkle_pla_plasilksteelblue_1000_175_c": "glossy",
-    "winkle_pla_silkplasteelblue_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilksteelblue_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-steel-blue"
-    ],
-    "winkle_pla_silkplasteelblue_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilksteelblue_1000_175_c": "1b4e9b",
+        "winkle_pla_silkplasteelblue_1000_175_c": "0066D9"
+    },
+    "finish": {
+        "winkle_pla_plasilksteelblue_1000_175_c": "glossy",
+        "winkle_pla_silkplasteelblue_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilksteelblue_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-steel-blue"
+        ],
+        "winkle_pla_silkplasteelblue_1000_175_c": null
+    }
 }
 ```
 
@@ -866,30 +889,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `winkle_pla_plasilkwhitegold_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`winkle_pla_plasilkwhitegold_1000_175_c`|`PLA Silk {color_name}`|`White Gold`|{"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False|
-|`winkle_pla_silkplawhitegold_1000_175_c`|`Silk PLA {color_name}`|`White Gold`|{"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `winkle_pla_plasilkwhitegold_1000_175_c` | `PLA Silk {color_name}` | `White Gold` | {"source_file": "winkle.json", "definition_index": 6, "weights": 2, "diameters": 1, "colors": 23, "compiled_records": 46} / False  |
+| `winkle_pla_silkplawhitegold_1000_175_c` | `Silk PLA {color_name}` | `White Gold` | {"source_file": "winkle.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 11, "compiled_records": 11} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "winkle_pla_plasilkwhitegold_1000_175_c": "f5f5f5",
-    "winkle_pla_silkplawhitegold_1000_175_c": "D6D7D8"
-  },
-  "finish": {
-    "winkle_pla_plasilkwhitegold_1000_175_c": "glossy",
-    "winkle_pla_silkplawhitegold_1000_175_c": null
-  },
-  "codes": {
-    "winkle_pla_plasilkwhitegold_1000_175_c": [
-      "silk-winkle-pla-filament-175-mm-0300-kg-white-gold"
-    ],
-    "winkle_pla_silkplawhitegold_1000_175_c": null
-  }
+    "color_hex": {
+        "winkle_pla_plasilkwhitegold_1000_175_c": "f5f5f5",
+        "winkle_pla_silkplawhitegold_1000_175_c": "D6D7D8"
+    },
+    "finish": {
+        "winkle_pla_plasilkwhitegold_1000_175_c": "glossy",
+        "winkle_pla_silkplawhitegold_1000_175_c": null
+    },
+    "codes": {
+        "winkle_pla_plasilkwhitegold_1000_175_c": [
+            "silk-winkle-pla-filament-175-mm-0300-kg-white-gold"
+        ],
+        "winkle_pla_silkplawhitegold_1000_175_c": null
+    }
 }
 ```
 
@@ -897,113 +921,89 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "winkle_pla_plasilkwhitegold_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilkkinggold_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilkrubypink_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilksteelblue_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilkrubyred_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilksnowwhite_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilkmercurysilver_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "winkle_pla_plasilkirishgreen_1000_175_c",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          230
-        ]
-      },
-      "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "winkle_pla_plasilkwhitegold_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilkkinggold_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilkrubypink_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilksteelblue_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilkrubyred_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilksnowwhite_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilkmercurysilver_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "winkle_pla_plasilkirishgreen_1000_175_c",
+            "values": {
+                "extruder_temp_range": [200, 230]
+            },
+            "source": "https://winkle.shop/index.php?controller=attachment&id_attachment=18",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

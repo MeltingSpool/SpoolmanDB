@@ -75,6 +75,7 @@ To leave a color out of a group rename, pass `--keep TEMPLATE COLOR` (repeatable
 The helper refuses to run with uncommitted or untracked changes under `filaments/`, `contracts/` or `docs/audits/`. The dry run already builds the complete source, registry and baseline result in a scratch copy and validates it: the trusted baseline and registry checks, plus the rename-only scope check below. Both compare against `--base-ref` as read from git, not against the working tree, so any other change since that commit fails, whether committed or not. `--apply` writes only after the same validation passes, and restores every original file if a write fails. A failed run writes nothing.
 
 The baseline check alone does not prove that a change is rename-only: it accepts unrelated additions and rekeys of unchanged IDs. The scope check does. It requires:
+
 - only new `rename` or `reclassification` retirements, plus existing entries re-pointed onto the final ID of a newly renamed target, with no other registry change;
 - exactly the retired old IDs removed and exactly their one-to-one replacements added;
 - no key or field change on any other record;
@@ -91,12 +92,14 @@ CI runs the same check, with `--if-renames`, on every change that adds a `rename
 Report every old → new mapping in the change, and keep ordinary data additions in separate changes.
 
 Two things are never part of a rename migration:
+
 - **`display_name` overrides:** the helper never edits `display_name`, and it refuses to rename a group whose colors have one. Overrides stay as they are; changing such a group needs its own review.
 - **Baseline key changes:** a rename migration may not change the identity key of any record that keeps its public ID, and the scope check rejects it. Any baseline key change (rekey) still needs separate approval through its own change.
 
 ### Material reclassifications
 
 A `reclassification` entry retires an ID whose group moved from a generic material code to a more specific one for the same physical product (agreed in Icezaza2543/SpoolmanDB-Community#86). Generic codes such as `TPU` stay valid (a filler alone, such as `CF` or `GF`, does not); a record moves only when product-specific evidence confirms the detail the new code adds:
+
 - a hardness (`TPU` → `TPU-85A`) needs a confirmed Shore hardness for that product;
 - a base polymer (`CF` → `PETG-CF`, `PC` → `PC+ABS`) needs a confirmed base polymer. A fiber percentage is not required.
 
@@ -124,11 +127,13 @@ Some changes are right but cannot be proven by a rule: merging two names of one 
 Make the data edits first, then list a decision for every removed ID in a JSON file outside the repository directories:
 
 ```json
-{"approved": true,
- "notes": {"plus": "The manufacturer lists it as PLA+: https://..."},
- "pairs": {"OLD_ID": "NEW_ID"},
- "cleanup": {"OLD_ID": ["NEW_ID", "plus"]},
- "removed": {"OLD_ID": "NOTE_CODE"}}
+{
+    "approved": true,
+    "notes": { "plus": "The manufacturer lists it as PLA+: https://..." },
+    "pairs": { "OLD_ID": "NEW_ID" },
+    "cleanup": { "OLD_ID": ["NEW_ID", "plus"] },
+    "removed": { "OLD_ID": "NOTE_CODE" }
+}
 ```
 
 ```bash
@@ -138,7 +143,7 @@ python scripts/reviewed_cleanup.py --base-ref STARTING_MAIN_SHA --decisions deci
 python scripts/reviewed_cleanup.py ... --apply
 ```
 
-`pairs` must pass an automatic rule: a rename, a reclassification, or a duplicate of an existing record. The tool never chooses a pair. A rule proves that a pair is *consistent*, not that it is the *right* product, so check pairs against the source diff. Existing retirements are re-pointed, and become `null` when their target is removed.
+`pairs` must pass an automatic rule: a rename, a reclassification, or a duplicate of an existing record. The tool never chooses a pair. A rule proves that a pair is _consistent_, not that it is the _right_ product, so check pairs against the source diff. Existing retirements are re-pointed, and become `null` when their target is removed.
 
 A cleanup may rename a record back to the name of a twin that was retired in its favor. The retired ID then returns: the tool deletes its registry entry, but only when the record's identity key is byte-identical to the `retired_key`, including details such as `750.0` against `750` or which words are in the template. Anything else is a reuse of a retired ID and fails.
 

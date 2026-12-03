@@ -17,19 +17,19 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`ldo_abs_absblack_1000_175_p`|`ldo_abs_black_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_absdarkteal_1000_175_p`|`ldo_abs_darkteal_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Dark Teal::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_abslemonlime_1000_175_p`|`ldo_abs_lemonlime_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Lemon Lime::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_abslightblue_1000_175_p`|`ldo_abs_lightblue_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Light Blue::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_abspurple_1000_175_p`|`ldo_abs_purple_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Purple::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_absred_1000_175_p`|`ldo_abs_red_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_abssmokegray_1000_175_p`|`ldo_abs_smokegray_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Smoke Gray::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_absstardustgray_1000_175_p`|`ldo_abs_stardustgray_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS Stardust Gray::ABS::1000::1.75::plastic::False`|
-|`ldo_abs_abswhite_1000_175_p`|`ldo_abs_white_1000_175_p`|`ldo.json::LDO::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`|
-|`ldo_asa_asaolivegreen_1000_175_p`|`ldo_asa_olivegreen_1000_175_p`|`ldo.json::LDO::ASA {color_name}::ASA Olive Green::ASA::1000::1.75::plastic::False`|
-|`ldo_asa_asaorange_1000_175_p`|`ldo_asa_orange_1000_175_p`|`ldo.json::LDO::ASA {color_name}::ASA Orange::ASA::1000::1.75::plastic::False`|
+| Retired ID                           | Survivor                          | Original baseline key                                                                 |
+| ------------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------- |
+| `ldo_abs_absblack_1000_175_p`        | `ldo_abs_black_1000_175_p`        | `ldo.json::LDO::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`         |
+| `ldo_abs_absdarkteal_1000_175_p`     | `ldo_abs_darkteal_1000_175_p`     | `ldo.json::LDO::ABS {color_name}::ABS Dark Teal::ABS::1000::1.75::plastic::False`     |
+| `ldo_abs_abslemonlime_1000_175_p`    | `ldo_abs_lemonlime_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Lemon Lime::ABS::1000::1.75::plastic::False`    |
+| `ldo_abs_abslightblue_1000_175_p`    | `ldo_abs_lightblue_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Light Blue::ABS::1000::1.75::plastic::False`    |
+| `ldo_abs_abspurple_1000_175_p`       | `ldo_abs_purple_1000_175_p`       | `ldo.json::LDO::ABS {color_name}::ABS Purple::ABS::1000::1.75::plastic::False`        |
+| `ldo_abs_absred_1000_175_p`          | `ldo_abs_red_1000_175_p`          | `ldo.json::LDO::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic::False`           |
+| `ldo_abs_abssmokegray_1000_175_p`    | `ldo_abs_smokegray_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Smoke Gray::ABS::1000::1.75::plastic::False`    |
+| `ldo_abs_absstardustgray_1000_175_p` | `ldo_abs_stardustgray_1000_175_p` | `ldo.json::LDO::ABS {color_name}::ABS Stardust Gray::ABS::1000::1.75::plastic::False` |
+| `ldo_abs_abswhite_1000_175_p`        | `ldo_abs_white_1000_175_p`        | `ldo.json::LDO::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`         |
+| `ldo_asa_asaolivegreen_1000_175_p`   | `ldo_asa_olivegreen_1000_175_p`   | `ldo.json::LDO::ASA {color_name}::ASA Olive Green::ASA::1000::1.75::plastic::False`   |
+| `ldo_asa_asaorange_1000_175_p`       | `ldo_asa_orange_1000_175_p`       | `ldo.json::LDO::ASA {color_name}::ASA Orange::ASA::1000::1.75::plastic::False`        |
 
 ## Per-group decisions and unresolved metadata
 
@@ -37,27 +37,25 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `ldo_abs_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                            | Source template    | Source color | Axes / upstream                                                                                                                |
+| ----------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_absblack_1000_175_p` | `ABS {color_name}` | `Black`      | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "ldo_abs_absblack_1000_175_p": null,
-    "ldo_abs_black_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_absblack_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_black_1000_175_p": null
-  }
+    "extruder_temp": {
+        "ldo_abs_absblack_1000_175_p": null,
+        "ldo_abs_black_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_absblack_1000_175_p": [250, 270],
+        "ldo_abs_black_1000_175_p": null
+    }
 }
 ```
 
@@ -65,31 +63,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_darkteal_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_absdarkteal_1000_175_p`|`ABS {color_name}`|`Dark Teal`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_darkteal_1000_175_p`|`{color_name}`|`Dark Teal`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                |
+| -------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_absdarkteal_1000_175_p` | `ABS {color_name}` | `Dark Teal`  | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_darkteal_1000_175_p`    | `{color_name}`     | `Dark Teal`  | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ldo_abs_absdarkteal_1000_175_p": "00677F",
-    "ldo_abs_darkteal_1000_175_p": "00677f"
-  },
-  "extruder_temp": {
-    "ldo_abs_absdarkteal_1000_175_p": null,
-    "ldo_abs_darkteal_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_absdarkteal_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_darkteal_1000_175_p": null
-  }
+    "color_hex": {
+        "ldo_abs_absdarkteal_1000_175_p": "00677F",
+        "ldo_abs_darkteal_1000_175_p": "00677f"
+    },
+    "extruder_temp": {
+        "ldo_abs_absdarkteal_1000_175_p": null,
+        "ldo_abs_darkteal_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_absdarkteal_1000_175_p": [250, 270],
+        "ldo_abs_darkteal_1000_175_p": null
+    }
 }
 ```
 
@@ -97,31 +93,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_lemonlime_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_abslemonlime_1000_175_p`|`ABS {color_name}`|`Lemon Lime`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_lemonlime_1000_175_p`|`{color_name}`|`Lemon Lime`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_abslemonlime_1000_175_p` | `ABS {color_name}` | `Lemon Lime` | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_lemonlime_1000_175_p`    | `{color_name}`     | `Lemon Lime` | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ldo_abs_abslemonlime_1000_175_p": "D6E865",
-    "ldo_abs_lemonlime_1000_175_p": "d6e865"
-  },
-  "extruder_temp": {
-    "ldo_abs_abslemonlime_1000_175_p": null,
-    "ldo_abs_lemonlime_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_abslemonlime_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_lemonlime_1000_175_p": null
-  }
+    "color_hex": {
+        "ldo_abs_abslemonlime_1000_175_p": "D6E865",
+        "ldo_abs_lemonlime_1000_175_p": "d6e865"
+    },
+    "extruder_temp": {
+        "ldo_abs_abslemonlime_1000_175_p": null,
+        "ldo_abs_lemonlime_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_abslemonlime_1000_175_p": [250, 270],
+        "ldo_abs_lemonlime_1000_175_p": null
+    }
 }
 ```
 
@@ -129,31 +123,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_lightblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_abslightblue_1000_175_p`|`ABS {color_name}`|`Light Blue`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_lightblue_1000_175_p`|`{color_name}`|`Light Blue`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_abslightblue_1000_175_p` | `ABS {color_name}` | `Light Blue` | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_lightblue_1000_175_p`    | `{color_name}`     | `Light Blue` | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ldo_abs_abslightblue_1000_175_p": "6AD1E3",
-    "ldo_abs_lightblue_1000_175_p": "6ad1e3"
-  },
-  "extruder_temp": {
-    "ldo_abs_abslightblue_1000_175_p": null,
-    "ldo_abs_lightblue_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_abslightblue_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_lightblue_1000_175_p": null
-  }
+    "color_hex": {
+        "ldo_abs_abslightblue_1000_175_p": "6AD1E3",
+        "ldo_abs_lightblue_1000_175_p": "6ad1e3"
+    },
+    "extruder_temp": {
+        "ldo_abs_abslightblue_1000_175_p": null,
+        "ldo_abs_lightblue_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_abslightblue_1000_175_p": [250, 270],
+        "ldo_abs_lightblue_1000_175_p": null
+    }
 }
 ```
 
@@ -161,27 +153,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_purple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_abspurple_1000_175_p`|`ABS {color_name}`|`Purple`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_purple_1000_175_p`|`{color_name}`|`Purple`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                                |
+| ------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_abspurple_1000_175_p` | `ABS {color_name}` | `Purple`     | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_purple_1000_175_p`    | `{color_name}`     | `Purple`     | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "ldo_abs_abspurple_1000_175_p": null,
-    "ldo_abs_purple_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_abspurple_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_purple_1000_175_p": null
-  }
+    "extruder_temp": {
+        "ldo_abs_abspurple_1000_175_p": null,
+        "ldo_abs_purple_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_abspurple_1000_175_p": [250, 270],
+        "ldo_abs_purple_1000_175_p": null
+    }
 }
 ```
 
@@ -189,27 +179,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_red_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_absred_1000_175_p`|`ABS {color_name}`|`Red`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                          | Source template    | Source color | Axes / upstream                                                                                                                |
+| --------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_absred_1000_175_p` | `ABS {color_name}` | `Red`        | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "ldo_abs_absred_1000_175_p": null,
-    "ldo_abs_red_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_absred_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_red_1000_175_p": null
-  }
+    "extruder_temp": {
+        "ldo_abs_absred_1000_175_p": null,
+        "ldo_abs_red_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_absred_1000_175_p": [250, 270],
+        "ldo_abs_red_1000_175_p": null
+    }
 }
 ```
 
@@ -217,27 +205,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_smokegray_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_abssmokegray_1000_175_p`|`ABS {color_name}`|`Smoke Gray`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_smokegray_1000_175_p`|`{color_name}`|`Smoke Gray`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_abssmokegray_1000_175_p` | `ABS {color_name}` | `Smoke Gray` | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_smokegray_1000_175_p`    | `{color_name}`     | `Smoke Gray` | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "ldo_abs_abssmokegray_1000_175_p": null,
-    "ldo_abs_smokegray_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_abssmokegray_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_smokegray_1000_175_p": null
-  }
+    "extruder_temp": {
+        "ldo_abs_abssmokegray_1000_175_p": null,
+        "ldo_abs_smokegray_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_abssmokegray_1000_175_p": [250, 270],
+        "ldo_abs_smokegray_1000_175_p": null
+    }
 }
 ```
 
@@ -245,27 +231,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_stardustgray_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_absstardustgray_1000_175_p`|`ABS {color_name}`|`Stardust Gray`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_stardustgray_1000_175_p`|`{color_name}`|`Stardust Gray`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                   | Source template    | Source color    | Axes / upstream                                                                                                                |
+| ------------------------------------ | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_absstardustgray_1000_175_p` | `ABS {color_name}` | `Stardust Gray` | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_stardustgray_1000_175_p`    | `{color_name}`     | `Stardust Gray` | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "ldo_abs_absstardustgray_1000_175_p": null,
-    "ldo_abs_stardustgray_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_absstardustgray_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_stardustgray_1000_175_p": null
-  }
+    "extruder_temp": {
+        "ldo_abs_absstardustgray_1000_175_p": null,
+        "ldo_abs_stardustgray_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_absstardustgray_1000_175_p": [250, 270],
+        "ldo_abs_stardustgray_1000_175_p": null
+    }
 }
 ```
 
@@ -273,31 +257,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_abs_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ldo_abs_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                            | Source template    | Source color | Axes / upstream                                                                                                                |
+| ----------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ldo_abs_abswhite_1000_175_p` | `ABS {color_name}` | `White`      | {"source_file": "ldo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ldo_abs_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "ldo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ldo_abs_abswhite_1000_175_p": "F7F9EF",
-    "ldo_abs_white_1000_175_p": "f7f9ef"
-  },
-  "extruder_temp": {
-    "ldo_abs_abswhite_1000_175_p": null,
-    "ldo_abs_white_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_abs_abswhite_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_abs_white_1000_175_p": null
-  }
+    "color_hex": {
+        "ldo_abs_abswhite_1000_175_p": "F7F9EF",
+        "ldo_abs_white_1000_175_p": "f7f9ef"
+    },
+    "extruder_temp": {
+        "ldo_abs_abswhite_1000_175_p": null,
+        "ldo_abs_white_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_abs_abswhite_1000_175_p": [250, 270],
+        "ldo_abs_white_1000_175_p": null
+    }
 }
 ```
 
@@ -305,31 +287,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_asa_olivegreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_asa_asaolivegreen_1000_175_p`|`ASA {color_name}`|`Olive Green`|{"source_file": "ldo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`ldo_asa_olivegreen_1000_175_p`|`{color_name}`|`Olive Green`|{"source_file": "ldo.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
+| ID                                 | Source template    | Source color  | Axes / upstream                                                                                                              |
+| ---------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| `ldo_asa_asaolivegreen_1000_175_p` | `ASA {color_name}` | `Olive Green` | {"source_file": "ldo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
+| `ldo_asa_olivegreen_1000_175_p`    | `{color_name}`     | `Olive Green` | {"source_file": "ldo.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ldo_asa_asaolivegreen_1000_175_p": "4B5E23",
-    "ldo_asa_olivegreen_1000_175_p": "4b5e23"
-  },
-  "extruder_temp": {
-    "ldo_asa_asaolivegreen_1000_175_p": null,
-    "ldo_asa_olivegreen_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_asa_asaolivegreen_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_asa_olivegreen_1000_175_p": null
-  }
+    "color_hex": {
+        "ldo_asa_asaolivegreen_1000_175_p": "4B5E23",
+        "ldo_asa_olivegreen_1000_175_p": "4b5e23"
+    },
+    "extruder_temp": {
+        "ldo_asa_asaolivegreen_1000_175_p": null,
+        "ldo_asa_olivegreen_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_asa_asaolivegreen_1000_175_p": [250, 270],
+        "ldo_asa_olivegreen_1000_175_p": null
+    }
 }
 ```
 
@@ -337,31 +317,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ldo_asa_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ldo_asa_asaorange_1000_175_p`|`ASA {color_name}`|`Orange`|{"source_file": "ldo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`ldo_asa_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "ldo.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                              |
+| ------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `ldo_asa_asaorange_1000_175_p` | `ASA {color_name}` | `Orange`     | {"source_file": "ldo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
+| `ldo_asa_orange_1000_175_p`    | `{color_name}`     | `Orange`     | {"source_file": "ldo.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ldo_asa_asaorange_1000_175_p": "F93822",
-    "ldo_asa_orange_1000_175_p": "f93822"
-  },
-  "extruder_temp": {
-    "ldo_asa_asaorange_1000_175_p": null,
-    "ldo_asa_orange_1000_175_p": 260
-  },
-  "extruder_temp_range": {
-    "ldo_asa_asaorange_1000_175_p": [
-      250,
-      270
-    ],
-    "ldo_asa_orange_1000_175_p": null
-  }
+    "color_hex": {
+        "ldo_asa_asaorange_1000_175_p": "F93822",
+        "ldo_asa_orange_1000_175_p": "f93822"
+    },
+    "extruder_temp": {
+        "ldo_asa_asaorange_1000_175_p": null,
+        "ldo_asa_orange_1000_175_p": 260
+    },
+    "extruder_temp_range": {
+        "ldo_asa_asaorange_1000_175_p": [250, 270],
+        "ldo_asa_orange_1000_175_p": null
+    }
 }
 ```
 
@@ -369,8 +347,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

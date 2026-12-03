@@ -6,11 +6,11 @@
 
 Published `spool_type` is Spoolman's physical-spool enum. `is_refill` carries community refill metadata.
 
-| Source weight metadata | Published `spool_type` | Published `is_refill` |
-| --- | --- | ---: |
-| `plastic`, `cardboard`, or `metal` | same value | `false` |
-| legacy `refill` or `is_refill: true` | `null` | `true` |
-| legacy `unknow`, `null`, or omitted | `null` | `false` |
+| Source weight metadata               | Published `spool_type` | Published `is_refill` |
+| ------------------------------------ | ---------------------- | --------------------: |
+| `plastic`, `cardboard`, or `metal`   | same value             |               `false` |
+| legacy `refill` or `is_refill: true` | `null`                 |                `true` |
+| legacy `unknow`, `null`, or omitted  | `null`                 |               `false` |
 
 Compatibility is checked in three layers:
 
@@ -86,26 +86,26 @@ The source files in `filaments/` are intentionally compact. Deployment expands t
 <details>
 <summary>Filament source fields</summary>
 
-| Field | Required | Notes |
-| --- | --- | --- |
-| `name` | yes | Product or product-line name. Usually contains `{color_name}` so each color expands into a readable compiled name. Follow manufacturer naming; do not add `material` here unless it is part of the official product name. |
-| `material` | yes | Authoritative material code, such as `PLA`, `PETG`, `ABS`, `TPU-95A`, or schema-supported composites. |
-| `density` | yes | Material density in g/cm3. |
-| `weights` | yes | Array of `weight`, optional `spool_weight`, optional physical `spool_type`, and optional `is_refill`. Prefer `is_refill: true` for spoolless products; legacy `spool_type: "refill"` remains accepted for ID stability. |
-| `diameters` | yes | Filament diameters in mm, commonly `1.75` or `2.85`. |
-| `colors` | yes | Color objects with `name` plus either `hex` or `hexes`. |
-| `extruder_temp` | optional | Recommended extruder temperature in degrees Celsius. |
-| `extruder_temp_range` | optional | Two-value temperature range, such as `[190, 230]`. |
-| `bed_temp` | optional | Recommended bed temperature in degrees Celsius. |
-| `bed_temp_range` | optional | Two-value bed temperature range. |
-| `finish` | optional | `matte` or `glossy`; only set when the product is designed that way. |
-| `multi_color_direction` | optional | `coaxial` for split/side-by-side colors or `longitudinal` for color changes along the filament length. |
-| `pattern` | optional | Currently `marble` or `sparkle`. |
-| `translucent` | optional | Boolean for partially see-through filament. |
-| `glow` | optional | Boolean for glow-in-the-dark filament. |
-| `country_of_origin` | optional | Manufacturing country as ISO 3166-1 alpha-2 (`US`, `CN`, `DE`, …). Full names and non-ISO strings are rejected. |
-| `sds_url` | optional | Safety Data Sheet URL. |
-| `tds_url` | optional | Technical Data Sheet URL. |
+| Field                   | Required | Notes                                                                                                                                                                                                                     |
+| ----------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `name`                  | yes      | Product or product-line name. Usually contains `{color_name}` so each color expands into a readable compiled name. Follow manufacturer naming; do not add `material` here unless it is part of the official product name. |
+| `material`              | yes      | Authoritative material code, such as `PLA`, `PETG`, `ABS`, `TPU-95A`, or schema-supported composites.                                                                                                                     |
+| `density`               | yes      | Material density in g/cm3.                                                                                                                                                                                                |
+| `weights`               | yes      | Array of `weight`, optional `spool_weight`, optional physical `spool_type`, and optional `is_refill`. Prefer `is_refill: true` for spoolless products; legacy `spool_type: "refill"` remains accepted for ID stability.   |
+| `diameters`             | yes      | Filament diameters in mm, commonly `1.75` or `2.85`.                                                                                                                                                                      |
+| `colors`                | yes      | Color objects with `name` plus either `hex` or `hexes`.                                                                                                                                                                   |
+| `extruder_temp`         | optional | Recommended extruder temperature in degrees Celsius.                                                                                                                                                                      |
+| `extruder_temp_range`   | optional | Two-value temperature range, such as `[190, 230]`.                                                                                                                                                                        |
+| `bed_temp`              | optional | Recommended bed temperature in degrees Celsius.                                                                                                                                                                           |
+| `bed_temp_range`        | optional | Two-value bed temperature range.                                                                                                                                                                                          |
+| `finish`                | optional | `matte` or `glossy`; only set when the product is designed that way.                                                                                                                                                      |
+| `multi_color_direction` | optional | `coaxial` for split/side-by-side colors or `longitudinal` for color changes along the filament length.                                                                                                                    |
+| `pattern`               | optional | Currently `marble` or `sparkle`.                                                                                                                                                                                          |
+| `translucent`           | optional | Boolean for partially see-through filament.                                                                                                                                                                               |
+| `glow`                  | optional | Boolean for glow-in-the-dark filament.                                                                                                                                                                                    |
+| `country_of_origin`     | optional | Manufacturing country as ISO 3166-1 alpha-2 (`US`, `CN`, `DE`, …). Full names and non-ISO strings are rejected.                                                                                                           |
+| `sds_url`               | optional | Safety Data Sheet URL.                                                                                                                                                                                                    |
+| `tds_url`               | optional | Technical Data Sheet URL.                                                                                                                                                                                                 |
 
 Color entries can override `finish`, `multi_color_direction`, `pattern`, `translucent`, and `glow` when a specific color differs from the product default. They can also include `codes`, `eans`, and `eans_refill` arrays for manufacturer product codes, SKUs, or platform variant IDs and spooled/refill EAN or GTIN barcodes.
 
@@ -120,11 +120,11 @@ Compiled `name` values stay upstream-compatible with [Donkie/SpoolmanDB](https:/
 
 All shared material defaults live in `materials.json`.
 
-| Field | Required | Notes |
-| --- | --- | --- |
-| `material` | yes | Material name, such as `PLA`. |
-| `density` | yes | Density in g/cm3. |
+| Field           | Required | Notes                         |
+| --------------- | -------- | ----------------------------- |
+| `material`      | yes      | Material name, such as `PLA`. |
+| `density`       | yes      | Density in g/cm3.             |
 | `extruder_temp` | optional | General extruder temperature. |
-| `bed_temp` | optional | General bed temperature. |
+| `bed_temp`      | optional | General bed temperature.      |
 
 </details>

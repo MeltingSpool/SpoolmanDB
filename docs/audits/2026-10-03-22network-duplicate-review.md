@@ -17,20 +17,20 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`22network_pla_plablack_1000_175_p`|`22network_pla_black_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plabrown_1000_175_p`|`22network_pla_brown_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plagold_1000_175_p`|`22network_pla_gold_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Gold::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plagrey_1000_175_p`|`22network_pla_grey_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plaorange_1000_175_p`|`22network_pla_orange_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plapink_1000_175_p`|`22network_pla_pink_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Pink::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plapurple_1000_175_p`|`22network_pla_purple_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Purple::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plared_1000_175_p`|`22network_pla_red_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`|
-|`22network_pla_plasilver_1000_175_p`|`22network_pla_silver_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Silver::PLA::1000::1.75::plastic::False`|
-|`22network_pla_playellow_1000_175_p`|`22network_pla_yellow_1000_175_p`|`22network.json::22 Network::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False`|
-|`22network_pla_silkplabronze_1000_175_p`|`22network_pla_silkbronze_1000_175_p`|`22network.json::22 Network::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::plastic::False`|
-|`22network_pla_silkplasilver_1000_175_p`|`22network_pla_silksilver_1000_175_p`|`22network.json::22 Network::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False`|
+| Retired ID                               | Survivor                              | Original baseline key                                                                                 |
+| ---------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `22network_pla_plablack_1000_175_p`      | `22network_pla_black_1000_175_p`      | `22network.json::22 Network::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`            |
+| `22network_pla_plabrown_1000_175_p`      | `22network_pla_brown_1000_175_p`      | `22network.json::22 Network::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False`            |
+| `22network_pla_plagold_1000_175_p`       | `22network_pla_gold_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Gold::PLA::1000::1.75::plastic::False`             |
+| `22network_pla_plagrey_1000_175_p`       | `22network_pla_grey_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`             |
+| `22network_pla_plaorange_1000_175_p`     | `22network_pla_orange_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`           |
+| `22network_pla_plapink_1000_175_p`       | `22network_pla_pink_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Pink::PLA::1000::1.75::plastic::False`             |
+| `22network_pla_plapurple_1000_175_p`     | `22network_pla_purple_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Purple::PLA::1000::1.75::plastic::False`           |
+| `22network_pla_plared_1000_175_p`        | `22network_pla_red_1000_175_p`        | `22network.json::22 Network::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`              |
+| `22network_pla_plasilver_1000_175_p`     | `22network_pla_silver_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Silver::PLA::1000::1.75::plastic::False`           |
+| `22network_pla_playellow_1000_175_p`     | `22network_pla_yellow_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False`           |
+| `22network_pla_silkplabronze_1000_175_p` | `22network_pla_silkbronze_1000_175_p` | `22network.json::22 Network::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::plastic::False` |
+| `22network_pla_silkplasilver_1000_175_p` | `22network_pla_silksilver_1000_175_p` | `22network.json::22 Network::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -38,46 +38,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `22network_pla_black_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
-|`22network_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
+| `22network_pla_plablack_1000_175_p` | `PLA {color_name}` | `Black`      | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_black_1000_175_p": 220,
-    "22network_pla_plablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_black_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_plablack_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_black_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_plablack_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "codes": {
-    "22network_pla_black_1000_175_p": [
-      "10101"
-    ],
-    "22network_pla_plablack_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_black_1000_175_p": 220,
+        "22network_pla_plablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_black_1000_175_p": [190, 220],
+        "22network_pla_plablack_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_black_1000_175_p": [50, 65],
+        "22network_pla_plablack_1000_175_p": [22, 60]
+    },
+    "codes": {
+        "22network_pla_black_1000_175_p": ["10101"],
+        "22network_pla_plablack_1000_175_p": null
+    }
 }
 ```
 
@@ -85,46 +72,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_brown_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_brown_1000_175_p`|`{color_name}`|`Brown`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
-|`22network_pla_plabrown_1000_175_p`|`PLA {color_name}`|`Brown`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_brown_1000_175_p`    | `{color_name}`     | `Brown`      | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
+| `22network_pla_plabrown_1000_175_p` | `PLA {color_name}` | `Brown`      | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_brown_1000_175_p": 220,
-    "22network_pla_plabrown_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_brown_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_plabrown_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_brown_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_plabrown_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "codes": {
-    "22network_pla_brown_1000_175_p": [
-      "10800"
-    ],
-    "22network_pla_plabrown_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_brown_1000_175_p": 220,
+        "22network_pla_plabrown_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_brown_1000_175_p": [190, 220],
+        "22network_pla_plabrown_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_brown_1000_175_p": [50, 65],
+        "22network_pla_plabrown_1000_175_p": [22, 60]
+    },
+    "codes": {
+        "22network_pla_brown_1000_175_p": ["10800"],
+        "22network_pla_plabrown_1000_175_p": null
+    }
 }
 ```
 
@@ -132,46 +106,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_gold_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_gold_1000_175_p`|`{color_name}`|`Gold`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
-|`22network_pla_plagold_1000_175_p`|`PLA {color_name}`|`Gold`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_gold_1000_175_p`    | `{color_name}`     | `Gold`       | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
+| `22network_pla_plagold_1000_175_p` | `PLA {color_name}` | `Gold`       | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_gold_1000_175_p": 220,
-    "22network_pla_plagold_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_gold_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_plagold_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_gold_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_plagold_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "codes": {
-    "22network_pla_gold_1000_175_p": [
-      "10401"
-    ],
-    "22network_pla_plagold_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_gold_1000_175_p": 220,
+        "22network_pla_plagold_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_gold_1000_175_p": [190, 220],
+        "22network_pla_plagold_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_gold_1000_175_p": [50, 65],
+        "22network_pla_plagold_1000_175_p": [22, 60]
+    },
+    "codes": {
+        "22network_pla_gold_1000_175_p": ["10401"],
+        "22network_pla_plagold_1000_175_p": null
+    }
 }
 ```
 
@@ -179,46 +140,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_grey_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
-|`22network_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
+| `22network_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_grey_1000_175_p": 220,
-    "22network_pla_plagrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_grey_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_plagrey_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_grey_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_plagrey_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "codes": {
-    "22network_pla_grey_1000_175_p": [
-      "10103"
-    ],
-    "22network_pla_plagrey_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_grey_1000_175_p": 220,
+        "22network_pla_plagrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_grey_1000_175_p": [190, 220],
+        "22network_pla_plagrey_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_grey_1000_175_p": [50, 65],
+        "22network_pla_plagrey_1000_175_p": [22, 60]
+    },
+    "codes": {
+        "22network_pla_grey_1000_175_p": ["10103"],
+        "22network_pla_plagrey_1000_175_p": null
+    }
 }
 ```
 
@@ -226,46 +174,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_orange_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
-|`22network_pla_plaorange_1000_175_p`|`PLA {color_name}`|`Orange`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_orange_1000_175_p`    | `{color_name}`     | `Orange`     | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
+| `22network_pla_plaorange_1000_175_p` | `PLA {color_name}` | `Orange`     | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_orange_1000_175_p": 220,
-    "22network_pla_plaorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_orange_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_plaorange_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_orange_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_plaorange_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "codes": {
-    "22network_pla_orange_1000_175_p": [
-      "10300"
-    ],
-    "22network_pla_plaorange_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_orange_1000_175_p": 220,
+        "22network_pla_plaorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_orange_1000_175_p": [190, 220],
+        "22network_pla_plaorange_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_orange_1000_175_p": [50, 65],
+        "22network_pla_plaorange_1000_175_p": [22, 60]
+    },
+    "codes": {
+        "22network_pla_orange_1000_175_p": ["10300"],
+        "22network_pla_plaorange_1000_175_p": null
+    }
 }
 ```
 
@@ -273,50 +208,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_pink_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_pink_1000_175_p`|`{color_name}`|`Pink`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
-|`22network_pla_plapink_1000_175_p`|`PLA {color_name}`|`Pink`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_pink_1000_175_p`    | `{color_name}`     | `Pink`       | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
+| `22network_pla_plapink_1000_175_p` | `PLA {color_name}` | `Pink`       | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_pink_1000_175_p": 220,
-    "22network_pla_plapink_1000_175_p": null
-  },
-  "color_hex": {
-    "22network_pla_pink_1000_175_p": "FFC0CB",
-    "22network_pla_plapink_1000_175_p": "FF69B4"
-  },
-  "extruder_temp_range": {
-    "22network_pla_pink_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_plapink_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_pink_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_plapink_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "codes": {
-    "22network_pla_pink_1000_175_p": [
-      "10203"
-    ],
-    "22network_pla_plapink_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_pink_1000_175_p": 220,
+        "22network_pla_plapink_1000_175_p": null
+    },
+    "color_hex": {
+        "22network_pla_pink_1000_175_p": "FFC0CB",
+        "22network_pla_plapink_1000_175_p": "FF69B4"
+    },
+    "extruder_temp_range": {
+        "22network_pla_pink_1000_175_p": [190, 220],
+        "22network_pla_plapink_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_pink_1000_175_p": [50, 65],
+        "22network_pla_plapink_1000_175_p": [22, 60]
+    },
+    "codes": {
+        "22network_pla_pink_1000_175_p": ["10203"],
+        "22network_pla_plapink_1000_175_p": null
+    }
 }
 ```
 
@@ -324,46 +246,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_purple_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_plapurple_1000_175_p`|`PLA {color_name}`|`Purple`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`22network_pla_purple_1000_175_p`|`{color_name}`|`Purple`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_plapurple_1000_175_p` | `PLA {color_name}` | `Purple`     | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `22network_pla_purple_1000_175_p`    | `{color_name}`     | `Purple`     | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_plapurple_1000_175_p": null,
-    "22network_pla_purple_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "22network_pla_plapurple_1000_175_p": [
-      200,
-      220
-    ],
-    "22network_pla_purple_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_plapurple_1000_175_p": [
-      22,
-      60
-    ],
-    "22network_pla_purple_1000_175_p": [
-      50,
-      65
-    ]
-  },
-  "codes": {
-    "22network_pla_plapurple_1000_175_p": null,
-    "22network_pla_purple_1000_175_p": [
-      "10700"
-    ]
-  }
+    "spool_weight": {
+        "22network_pla_plapurple_1000_175_p": null,
+        "22network_pla_purple_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "22network_pla_plapurple_1000_175_p": [200, 220],
+        "22network_pla_purple_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_plapurple_1000_175_p": [22, 60],
+        "22network_pla_purple_1000_175_p": [50, 65]
+    },
+    "codes": {
+        "22network_pla_plapurple_1000_175_p": null,
+        "22network_pla_purple_1000_175_p": ["10700"]
+    }
 }
 ```
 
@@ -371,50 +280,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_red_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`22network_pla_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_plared_1000_175_p` | `PLA {color_name}` | `Red`        | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `22network_pla_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_plared_1000_175_p": null,
-    "22network_pla_red_1000_175_p": 220
-  },
-  "color_hex": {
-    "22network_pla_plared_1000_175_p": "CC0000",
-    "22network_pla_red_1000_175_p": "E30613"
-  },
-  "extruder_temp_range": {
-    "22network_pla_plared_1000_175_p": [
-      200,
-      220
-    ],
-    "22network_pla_red_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_plared_1000_175_p": [
-      22,
-      60
-    ],
-    "22network_pla_red_1000_175_p": [
-      50,
-      65
-    ]
-  },
-  "codes": {
-    "22network_pla_plared_1000_175_p": null,
-    "22network_pla_red_1000_175_p": [
-      "10200"
-    ]
-  }
+    "spool_weight": {
+        "22network_pla_plared_1000_175_p": null,
+        "22network_pla_red_1000_175_p": 220
+    },
+    "color_hex": {
+        "22network_pla_plared_1000_175_p": "CC0000",
+        "22network_pla_red_1000_175_p": "E30613"
+    },
+    "extruder_temp_range": {
+        "22network_pla_plared_1000_175_p": [200, 220],
+        "22network_pla_red_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_plared_1000_175_p": [22, 60],
+        "22network_pla_red_1000_175_p": [50, 65]
+    },
+    "codes": {
+        "22network_pla_plared_1000_175_p": null,
+        "22network_pla_red_1000_175_p": ["10200"]
+    }
 }
 ```
 
@@ -422,46 +318,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_silver_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_plasilver_1000_175_p`|`PLA {color_name}`|`Silver`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`22network_pla_silver_1000_175_p`|`{color_name}`|`Silver`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_plasilver_1000_175_p` | `PLA {color_name}` | `Silver`     | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `22network_pla_silver_1000_175_p`    | `{color_name}`     | `Silver`     | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_plasilver_1000_175_p": null,
-    "22network_pla_silver_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "22network_pla_plasilver_1000_175_p": [
-      200,
-      220
-    ],
-    "22network_pla_silver_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_plasilver_1000_175_p": [
-      22,
-      60
-    ],
-    "22network_pla_silver_1000_175_p": [
-      50,
-      65
-    ]
-  },
-  "codes": {
-    "22network_pla_plasilver_1000_175_p": null,
-    "22network_pla_silver_1000_175_p": [
-      "10102"
-    ]
-  }
+    "spool_weight": {
+        "22network_pla_plasilver_1000_175_p": null,
+        "22network_pla_silver_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "22network_pla_plasilver_1000_175_p": [200, 220],
+        "22network_pla_silver_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_plasilver_1000_175_p": [22, 60],
+        "22network_pla_silver_1000_175_p": [50, 65]
+    },
+    "codes": {
+        "22network_pla_plasilver_1000_175_p": null,
+        "22network_pla_silver_1000_175_p": ["10102"]
+    }
 }
 ```
 
@@ -469,46 +352,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_yellow_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_playellow_1000_175_p`|`PLA {color_name}`|`Yellow`|{"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`22network_pla_yellow_1000_175_p`|`{color_name}`|`Yellow`|{"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_playellow_1000_175_p` | `PLA {color_name}` | `Yellow`     | {"source_file": "22network.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `22network_pla_yellow_1000_175_p`    | `{color_name}`     | `Yellow`     | {"source_file": "22network.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 53, "compiled_records": 53} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_playellow_1000_175_p": null,
-    "22network_pla_yellow_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "22network_pla_playellow_1000_175_p": [
-      200,
-      220
-    ],
-    "22network_pla_yellow_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_playellow_1000_175_p": [
-      22,
-      60
-    ],
-    "22network_pla_yellow_1000_175_p": [
-      50,
-      65
-    ]
-  },
-  "codes": {
-    "22network_pla_playellow_1000_175_p": null,
-    "22network_pla_yellow_1000_175_p": [
-      "10400"
-    ]
-  }
+    "spool_weight": {
+        "22network_pla_playellow_1000_175_p": null,
+        "22network_pla_yellow_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "22network_pla_playellow_1000_175_p": [200, 220],
+        "22network_pla_yellow_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_playellow_1000_175_p": [22, 60],
+        "22network_pla_yellow_1000_175_p": [50, 65]
+    },
+    "codes": {
+        "22network_pla_playellow_1000_175_p": null,
+        "22network_pla_yellow_1000_175_p": ["10400"]
+    }
 }
 ```
 
@@ -516,50 +386,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_silkbronze_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_silkbronze_1000_175_p`|`Silk {color_name}`|`Bronze`|{"source_file": "22network.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-|`22network_pla_silkplabronze_1000_175_p`|`Silk PLA {color_name}`|`Bronze`|{"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_silkbronze_1000_175_p`    | `Silk {color_name}`     | `Bronze`     | {"source_file": "22network.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
+| `22network_pla_silkplabronze_1000_175_p` | `Silk PLA {color_name}` | `Bronze`     | {"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_silkbronze_1000_175_p": 220,
-    "22network_pla_silkplabronze_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_silkbronze_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_silkplabronze_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_silkbronze_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_silkplabronze_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "finish": {
-    "22network_pla_silkbronze_1000_175_p": "glossy",
-    "22network_pla_silkplabronze_1000_175_p": null
-  },
-  "codes": {
-    "22network_pla_silkbronze_1000_175_p": [
-      "silk010"
-    ],
-    "22network_pla_silkplabronze_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_silkbronze_1000_175_p": 220,
+        "22network_pla_silkplabronze_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_silkbronze_1000_175_p": [190, 220],
+        "22network_pla_silkplabronze_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_silkbronze_1000_175_p": [50, 65],
+        "22network_pla_silkplabronze_1000_175_p": [22, 60]
+    },
+    "finish": {
+        "22network_pla_silkbronze_1000_175_p": "glossy",
+        "22network_pla_silkplabronze_1000_175_p": null
+    },
+    "codes": {
+        "22network_pla_silkbronze_1000_175_p": ["silk010"],
+        "22network_pla_silkplabronze_1000_175_p": null
+    }
 }
 ```
 
@@ -567,65 +424,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `22network_pla_silkdualblue/green_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_silkdualblue/green_1000_175_p`|`Silk Dual {color_name}`|`Blue/Green`|{"source_file": "22network.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`22network_pla_silkpladualbluegreen_1000_175_p`|`Silk PLA {color_name}`|`Dual Blue Green`|{"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-
-
+| ID                                              | Source template          | Source color      | Axes / upstream                                                                                                                      |
+| ----------------------------------------------- | ------------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_silkdualblue/green_1000_175_p`   | `Silk Dual {color_name}` | `Blue/Green`      | {"source_file": "22network.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `22network_pla_silkpladualbluegreen_1000_175_p` | `Silk PLA {color_name}`  | `Dual Blue Green` | {"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_silkdualblue/green_1000_175_p": 220,
-    "22network_pla_silkpladualbluegreen_1000_175_p": null
-  },
-  "color_hex": {
-    "22network_pla_silkdualblue/green_1000_175_p": null,
-    "22network_pla_silkpladualbluegreen_1000_175_p": "0000FF"
-  },
-  "color_hexes": {
-    "22network_pla_silkdualblue/green_1000_175_p": [
-      "0000FF",
-      "008000"
-    ],
-    "22network_pla_silkpladualbluegreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_silkdualblue/green_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_silkpladualbluegreen_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_silkdualblue/green_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_silkpladualbluegreen_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "finish": {
-    "22network_pla_silkdualblue/green_1000_175_p": "glossy",
-    "22network_pla_silkpladualbluegreen_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "22network_pla_silkdualblue/green_1000_175_p": "coaxial",
-    "22network_pla_silkpladualbluegreen_1000_175_p": null
-  },
-  "codes": {
-    "22network_pla_silkdualblue/green_1000_175_p": [
-      "Dual 03"
-    ],
-    "22network_pla_silkpladualbluegreen_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_silkdualblue/green_1000_175_p": 220,
+        "22network_pla_silkpladualbluegreen_1000_175_p": null
+    },
+    "color_hex": {
+        "22network_pla_silkdualblue/green_1000_175_p": null,
+        "22network_pla_silkpladualbluegreen_1000_175_p": "0000FF"
+    },
+    "color_hexes": {
+        "22network_pla_silkdualblue/green_1000_175_p": ["0000FF", "008000"],
+        "22network_pla_silkpladualbluegreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_silkdualblue/green_1000_175_p": [190, 220],
+        "22network_pla_silkpladualbluegreen_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_silkdualblue/green_1000_175_p": [50, 65],
+        "22network_pla_silkpladualbluegreen_1000_175_p": [22, 60]
+    },
+    "finish": {
+        "22network_pla_silkdualblue/green_1000_175_p": "glossy",
+        "22network_pla_silkpladualbluegreen_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "22network_pla_silkdualblue/green_1000_175_p": "coaxial",
+        "22network_pla_silkpladualbluegreen_1000_175_p": null
+    },
+    "codes": {
+        "22network_pla_silkdualblue/green_1000_175_p": ["Dual 03"],
+        "22network_pla_silkpladualbluegreen_1000_175_p": null
+    }
 }
 ```
 
@@ -633,65 +472,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `22network_pla_silkdualpurple/gold_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_silkdualpurple/gold_1000_175_p`|`Silk Dual {color_name}`|`Purple/Gold`|{"source_file": "22network.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`22network_pla_silkpladualpurplegold_1000_175_p`|`Silk PLA {color_name}`|`Dual Purple Gold`|{"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-
-
+| ID                                               | Source template          | Source color       | Axes / upstream                                                                                                                      |
+| ------------------------------------------------ | ------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_silkdualpurple/gold_1000_175_p`   | `Silk Dual {color_name}` | `Purple/Gold`      | {"source_file": "22network.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `22network_pla_silkpladualpurplegold_1000_175_p` | `Silk PLA {color_name}`  | `Dual Purple Gold` | {"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": 220,
-    "22network_pla_silkpladualpurplegold_1000_175_p": null
-  },
-  "color_hex": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": null,
-    "22network_pla_silkpladualpurplegold_1000_175_p": "800080"
-  },
-  "color_hexes": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": [
-      "800080",
-      "FFD700"
-    ],
-    "22network_pla_silkpladualpurplegold_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_silkpladualpurplegold_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_silkpladualpurplegold_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "finish": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": "glossy",
-    "22network_pla_silkpladualpurplegold_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": "coaxial",
-    "22network_pla_silkpladualpurplegold_1000_175_p": null
-  },
-  "codes": {
-    "22network_pla_silkdualpurple/gold_1000_175_p": [
-      "Dual 07"
-    ],
-    "22network_pla_silkpladualpurplegold_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": 220,
+        "22network_pla_silkpladualpurplegold_1000_175_p": null
+    },
+    "color_hex": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": null,
+        "22network_pla_silkpladualpurplegold_1000_175_p": "800080"
+    },
+    "color_hexes": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": ["800080", "FFD700"],
+        "22network_pla_silkpladualpurplegold_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": [190, 220],
+        "22network_pla_silkpladualpurplegold_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": [50, 65],
+        "22network_pla_silkpladualpurplegold_1000_175_p": [22, 60]
+    },
+    "finish": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": "glossy",
+        "22network_pla_silkpladualpurplegold_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": "coaxial",
+        "22network_pla_silkpladualpurplegold_1000_175_p": null
+    },
+    "codes": {
+        "22network_pla_silkdualpurple/gold_1000_175_p": ["Dual 07"],
+        "22network_pla_silkpladualpurplegold_1000_175_p": null
+    }
 }
 ```
 
@@ -699,65 +520,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `22network_pla_silkdualred/gold_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_silkdualred/gold_1000_175_p`|`Silk Dual {color_name}`|`Red/Gold`|{"source_file": "22network.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`22network_pla_silkpladualredgold_1000_175_p`|`Silk PLA {color_name}`|`Dual Red Gold`|{"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-
-
+| ID                                            | Source template          | Source color    | Axes / upstream                                                                                                                      |
+| --------------------------------------------- | ------------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_silkdualred/gold_1000_175_p`   | `Silk Dual {color_name}` | `Red/Gold`      | {"source_file": "22network.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `22network_pla_silkpladualredgold_1000_175_p` | `Silk PLA {color_name}`  | `Dual Red Gold` | {"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_silkdualred/gold_1000_175_p": 220,
-    "22network_pla_silkpladualredgold_1000_175_p": null
-  },
-  "color_hex": {
-    "22network_pla_silkdualred/gold_1000_175_p": null,
-    "22network_pla_silkpladualredgold_1000_175_p": "CC0000"
-  },
-  "color_hexes": {
-    "22network_pla_silkdualred/gold_1000_175_p": [
-      "E30613",
-      "FFD700"
-    ],
-    "22network_pla_silkpladualredgold_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "22network_pla_silkdualred/gold_1000_175_p": [
-      190,
-      220
-    ],
-    "22network_pla_silkpladualredgold_1000_175_p": [
-      200,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_silkdualred/gold_1000_175_p": [
-      50,
-      65
-    ],
-    "22network_pla_silkpladualredgold_1000_175_p": [
-      22,
-      60
-    ]
-  },
-  "finish": {
-    "22network_pla_silkdualred/gold_1000_175_p": "glossy",
-    "22network_pla_silkpladualredgold_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "22network_pla_silkdualred/gold_1000_175_p": "coaxial",
-    "22network_pla_silkpladualredgold_1000_175_p": null
-  },
-  "codes": {
-    "22network_pla_silkdualred/gold_1000_175_p": [
-      "Dual 04"
-    ],
-    "22network_pla_silkpladualredgold_1000_175_p": null
-  }
+    "spool_weight": {
+        "22network_pla_silkdualred/gold_1000_175_p": 220,
+        "22network_pla_silkpladualredgold_1000_175_p": null
+    },
+    "color_hex": {
+        "22network_pla_silkdualred/gold_1000_175_p": null,
+        "22network_pla_silkpladualredgold_1000_175_p": "CC0000"
+    },
+    "color_hexes": {
+        "22network_pla_silkdualred/gold_1000_175_p": ["E30613", "FFD700"],
+        "22network_pla_silkpladualredgold_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "22network_pla_silkdualred/gold_1000_175_p": [190, 220],
+        "22network_pla_silkpladualredgold_1000_175_p": [200, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_silkdualred/gold_1000_175_p": [50, 65],
+        "22network_pla_silkpladualredgold_1000_175_p": [22, 60]
+    },
+    "finish": {
+        "22network_pla_silkdualred/gold_1000_175_p": "glossy",
+        "22network_pla_silkpladualredgold_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "22network_pla_silkdualred/gold_1000_175_p": "coaxial",
+        "22network_pla_silkpladualredgold_1000_175_p": null
+    },
+    "codes": {
+        "22network_pla_silkdualred/gold_1000_175_p": ["Dual 04"],
+        "22network_pla_silkpladualredgold_1000_175_p": null
+    }
 }
 ```
 
@@ -765,50 +568,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `22network_pla_silksilver_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`22network_pla_silkplasilver_1000_175_p`|`Silk PLA {color_name}`|`Silver`|{"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`22network_pla_silksilver_1000_175_p`|`Silk {color_name}`|`Silver`|{"source_file": "22network.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `22network_pla_silkplasilver_1000_175_p` | `Silk PLA {color_name}` | `Silver`     | {"source_file": "22network.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `22network_pla_silksilver_1000_175_p`    | `Silk {color_name}`     | `Silver`     | {"source_file": "22network.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "22network_pla_silkplasilver_1000_175_p": null,
-    "22network_pla_silksilver_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "22network_pla_silkplasilver_1000_175_p": [
-      200,
-      220
-    ],
-    "22network_pla_silksilver_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "22network_pla_silkplasilver_1000_175_p": [
-      22,
-      60
-    ],
-    "22network_pla_silksilver_1000_175_p": [
-      50,
-      65
-    ]
-  },
-  "finish": {
-    "22network_pla_silkplasilver_1000_175_p": null,
-    "22network_pla_silksilver_1000_175_p": "glossy"
-  },
-  "codes": {
-    "22network_pla_silkplasilver_1000_175_p": null,
-    "22network_pla_silksilver_1000_175_p": [
-      "silk006"
-    ]
-  }
+    "spool_weight": {
+        "22network_pla_silkplasilver_1000_175_p": null,
+        "22network_pla_silksilver_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "22network_pla_silkplasilver_1000_175_p": [200, 220],
+        "22network_pla_silksilver_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "22network_pla_silkplasilver_1000_175_p": [22, 60],
+        "22network_pla_silksilver_1000_175_p": [50, 65]
+    },
+    "finish": {
+        "22network_pla_silkplasilver_1000_175_p": null,
+        "22network_pla_silksilver_1000_175_p": "glossy"
+    },
+    "codes": {
+        "22network_pla_silkplasilver_1000_175_p": null,
+        "22network_pla_silksilver_1000_175_p": ["silk006"]
+    }
 }
 ```
 
@@ -816,8 +606,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

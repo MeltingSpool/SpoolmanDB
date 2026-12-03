@@ -8,13 +8,13 @@ Exact decisions, retired IDs/keys, bindings, both-value conflicts, unresolved de
 
 ```json
 {
-  "groups": 2,
-  "approved_groups": 0,
-  "retired": 0,
-  "deferred": 2,
-  "before_count": 51661,
-  "after_count": 51661,
-  "metadata_fields_changed": 0,
-  "code_transfers": 0
+    "groups": 2,
+    "approved_groups": 0,
+    "retired": 0,
+    "deferred": 2,
+    "before_count": 51661,
+    "after_count": 51661,
+    "metadata_fields_changed": 0,
+    "code_transfers": 0
 }
 ```

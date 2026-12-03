@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,14 +25,13 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sirayatech_petg-cf_cfhf-black_1000_175_p`|`Cf {color_name}`|`HF - Black`|{"source_file": "sirayatech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`sirayatech_petg-cf_cfhfblack_1000_175_p`|`Cf {color_name}`|`HF Black`|{"source_file": "sirayatech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-
-
+| ID                                         | Source template   | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ----------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sirayatech_petg-cf_cfhf-black_1000_175_p` | `Cf {color_name}` | `HF - Black` | {"source_file": "sirayatech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `sirayatech_petg-cf_cfhfblack_1000_175_p`  | `Cf {color_name}` | `HF Black`   | {"source_file": "sirayatech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {}
 ```
@@ -41,8 +40,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

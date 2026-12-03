@@ -17,12 +17,12 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`gst3d_abs_absblack_1000_175_p`|`gst3d_abs_black_1000_175_p`|`gst3d.json::GST3D::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`|
-|`gst3d_abs_abswhite_1000_175_p`|`gst3d_abs_white_1000_175_p`|`gst3d.json::GST3D::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`|
-|`gst3d_petg_petgblack_1000_175_p`|`gst3d_petg_black_1000_175_p`|`gst3d.json::GST3D::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`|
-|`gst3d_petg_petgwhite_1000_175_p`|`gst3d_petg_white_1000_175_p`|`gst3d.json::GST3D::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`|
+| Retired ID                        | Survivor                      | Original baseline key                                                                |
+| --------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------ |
+| `gst3d_abs_absblack_1000_175_p`   | `gst3d_abs_black_1000_175_p`  | `gst3d.json::GST3D::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`    |
+| `gst3d_abs_abswhite_1000_175_p`   | `gst3d_abs_white_1000_175_p`  | `gst3d.json::GST3D::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`    |
+| `gst3d_petg_petgblack_1000_175_p` | `gst3d_petg_black_1000_175_p` | `gst3d.json::GST3D::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False` |
+| `gst3d_petg_petgwhite_1000_175_p` | `gst3d_petg_white_1000_175_p` | `gst3d.json::GST3D::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -30,32 +30,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `gst3d_abs_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gst3d_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "gst3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`gst3d_abs_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "gst3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                |
+| ------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `gst3d_abs_absblack_1000_175_p` | `ABS {color_name}` | `Black`      | {"source_file": "gst3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
+| `gst3d_abs_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "gst3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "gst3d_abs_absblack_1000_175_p": 1.25,
-    "gst3d_abs_black_1000_175_p": 1.04
-  },
-  "spool_weight": {
-    "gst3d_abs_absblack_1000_175_p": null,
-    "gst3d_abs_black_1000_175_p": 200
-  },
-  "bed_temp": {
-    "gst3d_abs_absblack_1000_175_p": 100,
-    "gst3d_abs_black_1000_175_p": 90
-  },
-  "country_of_origin": {
-    "gst3d_abs_absblack_1000_175_p": "ES",
-    "gst3d_abs_black_1000_175_p": "AR"
-  }
+    "density": {
+        "gst3d_abs_absblack_1000_175_p": 1.25,
+        "gst3d_abs_black_1000_175_p": 1.04
+    },
+    "spool_weight": {
+        "gst3d_abs_absblack_1000_175_p": null,
+        "gst3d_abs_black_1000_175_p": 200
+    },
+    "bed_temp": {
+        "gst3d_abs_absblack_1000_175_p": 100,
+        "gst3d_abs_black_1000_175_p": 90
+    },
+    "country_of_origin": {
+        "gst3d_abs_absblack_1000_175_p": "ES",
+        "gst3d_abs_black_1000_175_p": "AR"
+    }
 }
 ```
 
@@ -63,32 +64,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gst3d_abs_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gst3d_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "gst3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`gst3d_abs_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "gst3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                |
+| ------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `gst3d_abs_abswhite_1000_175_p` | `ABS {color_name}` | `White`      | {"source_file": "gst3d.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
+| `gst3d_abs_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "gst3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "gst3d_abs_abswhite_1000_175_p": 1.25,
-    "gst3d_abs_white_1000_175_p": 1.04
-  },
-  "spool_weight": {
-    "gst3d_abs_abswhite_1000_175_p": null,
-    "gst3d_abs_white_1000_175_p": 200
-  },
-  "bed_temp": {
-    "gst3d_abs_abswhite_1000_175_p": 100,
-    "gst3d_abs_white_1000_175_p": 90
-  },
-  "country_of_origin": {
-    "gst3d_abs_abswhite_1000_175_p": "ES",
-    "gst3d_abs_white_1000_175_p": "AR"
-  }
+    "density": {
+        "gst3d_abs_abswhite_1000_175_p": 1.25,
+        "gst3d_abs_white_1000_175_p": 1.04
+    },
+    "spool_weight": {
+        "gst3d_abs_abswhite_1000_175_p": null,
+        "gst3d_abs_white_1000_175_p": 200
+    },
+    "bed_temp": {
+        "gst3d_abs_abswhite_1000_175_p": 100,
+        "gst3d_abs_white_1000_175_p": 90
+    },
+    "country_of_origin": {
+        "gst3d_abs_abswhite_1000_175_p": "ES",
+        "gst3d_abs_white_1000_175_p": "AR"
+    }
 }
 ```
 
@@ -96,32 +98,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gst3d_petg_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gst3d_petg_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "gst3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
-|`gst3d_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "gst3d.json", "definition_index": 9, "weights": 3, "diameters": 1, "colors": 3, "compiled_records": 9} / False|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `gst3d_petg_black_1000_175_p`     | `{color_name}`      | `Black`      | {"source_file": "gst3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True  |
+| `gst3d_petg_petgblack_1000_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "gst3d.json", "definition_index": 9, "weights": 3, "diameters": 1, "colors": 3, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "gst3d_petg_black_1000_175_p": 1.26,
-    "gst3d_petg_petgblack_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "gst3d_petg_black_1000_175_p": 200,
-    "gst3d_petg_petgblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "gst3d_petg_black_1000_175_p": 70,
-    "gst3d_petg_petgblack_1000_175_p": 75
-  },
-  "country_of_origin": {
-    "gst3d_petg_black_1000_175_p": "AR",
-    "gst3d_petg_petgblack_1000_175_p": "ES"
-  }
+    "density": {
+        "gst3d_petg_black_1000_175_p": 1.26,
+        "gst3d_petg_petgblack_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "gst3d_petg_black_1000_175_p": 200,
+        "gst3d_petg_petgblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "gst3d_petg_black_1000_175_p": 70,
+        "gst3d_petg_petgblack_1000_175_p": 75
+    },
+    "country_of_origin": {
+        "gst3d_petg_black_1000_175_p": "AR",
+        "gst3d_petg_petgblack_1000_175_p": "ES"
+    }
 }
 ```
 
@@ -129,32 +132,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gst3d_petg_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gst3d_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "gst3d.json", "definition_index": 9, "weights": 3, "diameters": 1, "colors": 3, "compiled_records": 9} / False|
-|`gst3d_petg_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "gst3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `gst3d_petg_petgwhite_1000_175_p` | `PETG {color_name}` | `White`      | {"source_file": "gst3d.json", "definition_index": 9, "weights": 3, "diameters": 1, "colors": 3, "compiled_records": 9} / False |
+| `gst3d_petg_white_1000_175_p`     | `{color_name}`      | `White`      | {"source_file": "gst3d.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "gst3d_petg_petgwhite_1000_175_p": 1.25,
-    "gst3d_petg_white_1000_175_p": 1.26
-  },
-  "spool_weight": {
-    "gst3d_petg_petgwhite_1000_175_p": null,
-    "gst3d_petg_white_1000_175_p": 200
-  },
-  "bed_temp": {
-    "gst3d_petg_petgwhite_1000_175_p": 75,
-    "gst3d_petg_white_1000_175_p": 70
-  },
-  "country_of_origin": {
-    "gst3d_petg_petgwhite_1000_175_p": "ES",
-    "gst3d_petg_white_1000_175_p": "AR"
-  }
+    "density": {
+        "gst3d_petg_petgwhite_1000_175_p": 1.25,
+        "gst3d_petg_white_1000_175_p": 1.26
+    },
+    "spool_weight": {
+        "gst3d_petg_petgwhite_1000_175_p": null,
+        "gst3d_petg_white_1000_175_p": 200
+    },
+    "bed_temp": {
+        "gst3d_petg_petgwhite_1000_175_p": 75,
+        "gst3d_petg_white_1000_175_p": 70
+    },
+    "country_of_origin": {
+        "gst3d_petg_petgwhite_1000_175_p": "ES",
+        "gst3d_petg_white_1000_175_p": "AR"
+    }
 }
 ```
 
@@ -162,29 +166,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "gst3d_petg_white_1000_175_p",
-      "values": {
-        "density": 1.27
-      },
-      "source": "https://gst3d.eu/products/petg-transluscent",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gst3d_petg_black_1000_175_p",
-      "values": {
-        "density": 1.27
-      },
-      "source": "https://gst3d.eu/products/petg-transluscent",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "gst3d_petg_white_1000_175_p",
+            "values": {
+                "density": 1.27
+            },
+            "source": "https://gst3d.eu/products/petg-transluscent",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gst3d_petg_black_1000_175_p",
+            "values": {
+                "density": 1.27
+            },
+            "source": "https://gst3d.eu/products/petg-transluscent",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

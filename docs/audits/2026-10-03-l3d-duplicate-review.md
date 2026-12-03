@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,32 +25,27 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`l3d_petg_petggray_3000_175_c`|`PETG {color_name}`|`Gray`|{"source_file": "l3d.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`l3d_petg_petggrey_3000_175_c`|`PETG {color_name}`|`Grey`|{"source_file": "l3d.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-
-
+| ID                             | Source template     | Source color | Axes / upstream                                                                                                              |
+| ------------------------------ | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `l3d_petg_petggray_3000_175_c` | `PETG {color_name}` | `Gray`       | {"source_file": "l3d.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
+| `l3d_petg_petggrey_3000_175_c` | `PETG {color_name}` | `Grey`       | {"source_file": "l3d.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "l3d_petg_petggray_3000_175_c": "808080",
-    "l3d_petg_petggrey_3000_175_c": "A3A3A3"
-  },
-  "codes": {
-    "l3d_petg_petggray_3000_175_c": [
-      "PETG-GREY-03"
-    ],
-    "l3d_petg_petggrey_3000_175_c": null
-  },
-  "eans": {
-    "l3d_petg_petggray_3000_175_c": [
-      "5744006030696"
-    ],
-    "l3d_petg_petggrey_3000_175_c": null
-  }
+    "color_hex": {
+        "l3d_petg_petggray_3000_175_c": "808080",
+        "l3d_petg_petggrey_3000_175_c": "A3A3A3"
+    },
+    "codes": {
+        "l3d_petg_petggray_3000_175_c": ["PETG-GREY-03"],
+        "l3d_petg_petggrey_3000_175_c": null
+    },
+    "eans": {
+        "l3d_petg_petggray_3000_175_c": ["5744006030696"],
+        "l3d_petg_petggrey_3000_175_c": null
+    }
 }
 ```
 
@@ -58,8 +53,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

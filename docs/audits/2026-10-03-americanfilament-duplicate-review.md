@@ -20,21 +20,21 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p`|`americanfilament_pla_silkplaamethystpurple_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Amethyst Purple::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p`|`americanfilament_pla_silkplaarcticwhite_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Arctic White::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplablue_1000_175_p`|`americanfilament_pla_silkplablue_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Blue::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p`|`americanfilament_pla_silkplaemeraldgreen_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Emerald Green::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p`|`americanfilament_pla_silkplagraphite_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Graphite::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p`|`americanfilament_pla_silkplaneongreen_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Neon Green::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p`|`americanfilament_pla_silkplaneonorange_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Neon Orange::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p`|`americanfilament_pla_silkplaneonpink_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Neon Pink::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplapurple_1000_175_p`|`americanfilament_pla_silkplapurple_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Purple::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplared_1000_175_p`|`americanfilament_pla_silkplared_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Red::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p`|`americanfilament_pla_silkplarosegold_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Rose Gold::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplateal_1000_175_p`|`americanfilament_pla_silkplateal_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Teal::PLA::1000::1.75::plastic::False`|
-|`americanfilament_pla_americanfilamentsilkplayellow_1000_175_p`|`americanfilament_pla_silkplayellow_1000_175_p`|`americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Yellow::PLA::1000::1.75::plastic::False`|
+| Retired ID                                                              | Survivor                                                | Original baseline key                                                                                                                                            |
+| ----------------------------------------------------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p` | `americanfilament_pla_silkplaamethystpurple_1000_175_p` | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Amethyst Purple::PLA::1000::1.75::plastic::False` |
+| `americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p`    | `americanfilament_pla_silkplaarcticwhite_1000_175_p`    | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Arctic White::PLA::1000::1.75::plastic::False`    |
+| `americanfilament_pla_americanfilamentsilkplablue_1000_175_p`           | `americanfilament_pla_silkplablue_1000_175_p`           | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Blue::PLA::1000::1.75::plastic::False`            |
+| `americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p`   | `americanfilament_pla_silkplaemeraldgreen_1000_175_p`   | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Emerald Green::PLA::1000::1.75::plastic::False`   |
+| `americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p`       | `americanfilament_pla_silkplagraphite_1000_175_p`       | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Graphite::PLA::1000::1.75::plastic::False`        |
+| `americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p`      | `americanfilament_pla_silkplaneongreen_1000_175_p`      | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Neon Green::PLA::1000::1.75::plastic::False`      |
+| `americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p`     | `americanfilament_pla_silkplaneonorange_1000_175_p`     | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Neon Orange::PLA::1000::1.75::plastic::False`     |
+| `americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p`       | `americanfilament_pla_silkplaneonpink_1000_175_p`       | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Neon Pink::PLA::1000::1.75::plastic::False`       |
+| `americanfilament_pla_americanfilamentsilkplapurple_1000_175_p`         | `americanfilament_pla_silkplapurple_1000_175_p`         | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Purple::PLA::1000::1.75::plastic::False`          |
+| `americanfilament_pla_americanfilamentsilkplared_1000_175_p`            | `americanfilament_pla_silkplared_1000_175_p`            | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Red::PLA::1000::1.75::plastic::False`             |
+| `americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p`       | `americanfilament_pla_silkplarosegold_1000_175_p`       | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Rose Gold::PLA::1000::1.75::plastic::False`       |
+| `americanfilament_pla_americanfilamentsilkplateal_1000_175_p`           | `americanfilament_pla_silkplateal_1000_175_p`           | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Teal::PLA::1000::1.75::plastic::False`            |
+| `americanfilament_pla_americanfilamentsilkplayellow_1000_175_p`         | `americanfilament_pla_silkplayellow_1000_175_p`         | `americanfilament.json::American Filament::American Filament Silk PLA {color_name}::American Filament Silk PLA Yellow::PLA::1000::1.75::plastic::False`          |
 
 ## Per-group decisions and unresolved metadata
 
@@ -42,63 +42,54 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: DEFERRED; survivor `americanfilament_pctg_pctgarmygreen_1000_175_p`; PCTG source arrays replicate1KG and4KG codes across weights; live exact SKU binding unavailable. Do not transfer4KG to1000g; retain both records pending exact package-scoped review/tooling..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p`|`American Filament PCTG {color_name}`|`Army Green`|{"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-|`americanfilament_pctg_pctgarmygreen_1000_175_p`|`PCTG {color_name}`|`Army Green`|{"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-
-
+| ID                                                               | Source template                       | Source color | Axes / upstream                                                                                                                             |
+| ---------------------------------------------------------------- | ------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p` | `American Filament PCTG {color_name}` | `Army Green` | {"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
+| `americanfilament_pctg_pctgarmygreen_1000_175_p`                 | `PCTG {color_name}`                   | `Army Green` | {"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": 1.27,
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": 220,
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": "36361e",
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": "515234"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": [
-      240,
-      270
-    ],
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": [
-      70,
-      100
-    ],
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": [
-      "PCTG_1KG_ARMYG",
-      "PCTG_4KG_ARMYG"
-    ],
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": null
-  },
-  "sds_url": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": null
-  },
-  "tds_url": {
-    "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-    "americanfilament_pctg_pctgarmygreen_1000_175_p": null
-  }
+    "density": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": 1.27,
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": 220,
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": "36361e",
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": "515234"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": [
+            240, 270
+        ],
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": [230, 260]
+    },
+    "bed_temp_range": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": [
+            70, 100
+        ],
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": [
+            "PCTG_1KG_ARMYG",
+            "PCTG_4KG_ARMYG"
+        ],
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": null
+    },
+    "sds_url": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": null
+    },
+    "tds_url": {
+        "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+        "americanfilament_pctg_pctgarmygreen_1000_175_p": null
+    }
 }
 ```
 
@@ -106,63 +97,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `americanfilament_pctg_pctgblizzardwhite_1000_175_p`; PCTG source arrays replicate1KG and4KG codes across weights; live exact SKU binding unavailable. Do not transfer4KG to1000g; retain both records pending exact package-scoped review/tooling..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p`|`American Filament PCTG {color_name}`|`Blizzard White`|{"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-|`americanfilament_pctg_pctgblizzardwhite_1000_175_p`|`PCTG {color_name}`|`Blizzard White`|{"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-
-
+| ID                                                                   | Source template                       | Source color     | Axes / upstream                                                                                                                             |
+| -------------------------------------------------------------------- | ------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p` | `American Filament PCTG {color_name}` | `Blizzard White` | {"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
+| `americanfilament_pctg_pctgblizzardwhite_1000_175_p`                 | `PCTG {color_name}`                   | `Blizzard White` | {"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": 1.27,
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": 220,
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": "e8e8e8",
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": [
-      240,
-      270
-    ],
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": [
-      70,
-      100
-    ],
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": [
-      "PCTG_1KG_WHITE",
-      "PCTG_4KG_WHITE"
-    ],
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
-  },
-  "sds_url": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
-  },
-  "tds_url": {
-    "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-    "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
-  }
+    "density": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": 1.27,
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": 220,
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": "e8e8e8",
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": [
+            240, 270
+        ],
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": [230, 260]
+    },
+    "bed_temp_range": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": [
+            70, 100
+        ],
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": [
+            "PCTG_1KG_WHITE",
+            "PCTG_4KG_WHITE"
+        ],
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
+    },
+    "sds_url": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
+    },
+    "tds_url": {
+        "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+        "americanfilament_pctg_pctgblizzardwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -170,63 +152,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `americanfilament_pctg_pctggunmetalgray_1000_175_p`; PCTG source arrays replicate1KG and4KG codes across weights; live exact SKU binding unavailable. Do not transfer4KG to1000g; retain both records pending exact package-scoped review/tooling..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p`|`American Filament PCTG {color_name}`|`Gunmetal Gray`|{"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-|`americanfilament_pctg_pctggunmetalgray_1000_175_p`|`PCTG {color_name}`|`Gunmetal Gray`|{"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-
-
+| ID                                                                  | Source template                       | Source color    | Axes / upstream                                                                                                                             |
+| ------------------------------------------------------------------- | ------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p` | `American Filament PCTG {color_name}` | `Gunmetal Gray` | {"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
+| `americanfilament_pctg_pctggunmetalgray_1000_175_p`                 | `PCTG {color_name}`                   | `Gunmetal Gray` | {"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": 1.27,
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": 220,
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": "363636",
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": "6A6C6E"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": [
-      240,
-      270
-    ],
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": [
-      70,
-      100
-    ],
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": [
-      "PCTG_1KG_GUNMETAL",
-      "PCTG_4KG_GUNMETAL"
-    ],
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
-  },
-  "sds_url": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
-  },
-  "tds_url": {
-    "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-    "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
-  }
+    "density": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": 1.27,
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": 220,
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": "363636",
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": "6A6C6E"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": [
+            240, 270
+        ],
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": [230, 260]
+    },
+    "bed_temp_range": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": [
+            70, 100
+        ],
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": [
+            "PCTG_1KG_GUNMETAL",
+            "PCTG_4KG_GUNMETAL"
+        ],
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
+    },
+    "sds_url": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
+    },
+    "tds_url": {
+        "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+        "americanfilament_pctg_pctggunmetalgray_1000_175_p": null
+    }
 }
 ```
 
@@ -234,63 +207,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `americanfilament_pctg_pctgobsidianblack_1000_175_p`; PCTG source arrays replicate1KG and4KG codes across weights; live exact SKU binding unavailable. Do not transfer4KG to1000g; retain both records pending exact package-scoped review/tooling..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p`|`American Filament PCTG {color_name}`|`Obsidian Black`|{"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-|`americanfilament_pctg_pctgobsidianblack_1000_175_p`|`PCTG {color_name}`|`Obsidian Black`|{"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-
-
+| ID                                                                   | Source template                       | Source color     | Axes / upstream                                                                                                                             |
+| -------------------------------------------------------------------- | ------------------------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p` | `American Filament PCTG {color_name}` | `Obsidian Black` | {"source_file": "americanfilament.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
+| `americanfilament_pctg_pctgobsidianblack_1000_175_p`                 | `PCTG {color_name}`                   | `Obsidian Black` | {"source_file": "americanfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": 1.27,
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": 220,
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": "2a2a2a",
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": [
-      240,
-      270
-    ],
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": [
-      70,
-      100
-    ],
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": [
-      "PCTG_1KG_BLACK",
-      "PCTG_4KG_BLACK"
-    ],
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
-  },
-  "sds_url": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
-  },
-  "tds_url": {
-    "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-    "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
-  }
+    "density": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": 1.27,
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": 220,
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": "2a2a2a",
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": [
+            240, 270
+        ],
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": [230, 260]
+    },
+    "bed_temp_range": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": [
+            70, 100
+        ],
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": [
+            "PCTG_1KG_BLACK",
+            "PCTG_4KG_BLACK"
+        ],
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
+    },
+    "sds_url": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
+    },
+    "tds_url": {
+        "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+        "americanfilament_pctg_pctgobsidianblack_1000_175_p": null
+    }
 }
 ```
 
@@ -298,54 +262,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplaamethystpurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p`|`American Filament Silk PLA {color_name}`|`Amethyst Purple`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplaamethystpurple_1000_175_p`|`Silk PLA {color_name}`|`Amethyst Purple`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                      | Source template                           | Source color      | Axes / upstream                                                                                                                              |
+| ----------------------------------------------------------------------- | ----------------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p` | `American Filament Silk PLA {color_name}` | `Amethyst Purple` | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplaamethystpurple_1000_175_p`                 | `Silk PLA {color_name}`                   | `Amethyst Purple` | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": 220,
-    "americanfilament_pla_silkplaamethystpurple_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": "ae8ac6",
-    "americanfilament_pla_silkplaamethystpurple_1000_175_p": "8D65C7"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplaamethystpurple_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplaamethystpurple_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": "glossy",
-    "americanfilament_pla_silkplaamethystpurple_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": [
-      "SILK_1KG_AMETHYST"
-    ],
-    "americanfilament_pla_silkplaamethystpurple_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": 220,
+        "americanfilament_pla_silkplaamethystpurple_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": "ae8ac6",
+        "americanfilament_pla_silkplaamethystpurple_1000_175_p": "8D65C7"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplaamethystpurple_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplaamethystpurple_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": "glossy",
+        "americanfilament_pla_silkplaamethystpurple_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p": [
+            "SILK_1KG_AMETHYST"
+        ],
+        "americanfilament_pla_silkplaamethystpurple_1000_175_p": null
+    }
 }
 ```
 
@@ -353,54 +310,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplaarcticwhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p`|`American Filament Silk PLA {color_name}`|`Arctic White`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplaarcticwhite_1000_175_p`|`Silk PLA {color_name}`|`Arctic White`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                   | Source template                           | Source color   | Axes / upstream                                                                                                                              |
+| -------------------------------------------------------------------- | ----------------------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p` | `American Filament Silk PLA {color_name}` | `Arctic White` | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplaarcticwhite_1000_175_p`                 | `Silk PLA {color_name}`                   | `Arctic White` | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": 220,
-    "americanfilament_pla_silkplaarcticwhite_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": "e8e8e8",
-    "americanfilament_pla_silkplaarcticwhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplaarcticwhite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplaarcticwhite_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": "glossy",
-    "americanfilament_pla_silkplaarcticwhite_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": [
-      "SILK_1KG_WHITE"
-    ],
-    "americanfilament_pla_silkplaarcticwhite_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": 220,
+        "americanfilament_pla_silkplaarcticwhite_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": "e8e8e8",
+        "americanfilament_pla_silkplaarcticwhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplaarcticwhite_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplaarcticwhite_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": "glossy",
+        "americanfilament_pla_silkplaarcticwhite_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p": [
+            "SILK_1KG_WHITE"
+        ],
+        "americanfilament_pla_silkplaarcticwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -408,54 +358,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplablue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplablue_1000_175_p`|`American Filament Silk PLA {color_name}`|`Blue`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplablue_1000_175_p`|`Silk PLA {color_name}`|`Blue`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                            | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplablue_1000_175_p` | `American Filament Silk PLA {color_name}` | `Blue`       | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplablue_1000_175_p`                 | `Silk PLA {color_name}`                   | `Blue`       | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": 220,
-    "americanfilament_pla_silkplablue_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": "1565c0",
-    "americanfilament_pla_silkplablue_1000_175_p": "0066D9"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplablue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplablue_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": "glossy",
-    "americanfilament_pla_silkplablue_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": [
-      "SILK_1KG_BLUE"
-    ],
-    "americanfilament_pla_silkplablue_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": 220,
+        "americanfilament_pla_silkplablue_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": "1565c0",
+        "americanfilament_pla_silkplablue_1000_175_p": "0066D9"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplablue_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": [45, 60],
+        "americanfilament_pla_silkplablue_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": "glossy",
+        "americanfilament_pla_silkplablue_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplablue_1000_175_p": [
+            "SILK_1KG_BLUE"
+        ],
+        "americanfilament_pla_silkplablue_1000_175_p": null
+    }
 }
 ```
 
@@ -463,54 +404,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplaemeraldgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p`|`American Filament Silk PLA {color_name}`|`Emerald Green`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplaemeraldgreen_1000_175_p`|`Silk PLA {color_name}`|`Emerald Green`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                    | Source template                           | Source color    | Axes / upstream                                                                                                                              |
+| --------------------------------------------------------------------- | ----------------------------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p` | `American Filament Silk PLA {color_name}` | `Emerald Green` | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplaemeraldgreen_1000_175_p`                 | `Silk PLA {color_name}`                   | `Emerald Green` | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": 220,
-    "americanfilament_pla_silkplaemeraldgreen_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": "06de96",
-    "americanfilament_pla_silkplaemeraldgreen_1000_175_p": "0CCF81"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplaemeraldgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplaemeraldgreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": "glossy",
-    "americanfilament_pla_silkplaemeraldgreen_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": [
-      "SILK_1KG_EMERALD"
-    ],
-    "americanfilament_pla_silkplaemeraldgreen_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": 220,
+        "americanfilament_pla_silkplaemeraldgreen_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": "06de96",
+        "americanfilament_pla_silkplaemeraldgreen_1000_175_p": "0CCF81"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplaemeraldgreen_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplaemeraldgreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": "glossy",
+        "americanfilament_pla_silkplaemeraldgreen_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p": [
+            "SILK_1KG_EMERALD"
+        ],
+        "americanfilament_pla_silkplaemeraldgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -518,54 +452,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplagraphite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p`|`American Filament Silk PLA {color_name}`|`Graphite`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplagraphite_1000_175_p`|`Silk PLA {color_name}`|`Graphite`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ----------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p` | `American Filament Silk PLA {color_name}` | `Graphite`   | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplagraphite_1000_175_p`                 | `Silk PLA {color_name}`                   | `Graphite`   | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": 220,
-    "americanfilament_pla_silkplagraphite_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": "4a4a4a",
-    "americanfilament_pla_silkplagraphite_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplagraphite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplagraphite_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": "glossy",
-    "americanfilament_pla_silkplagraphite_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": [
-      "SILK_1KG_GRAPHITE"
-    ],
-    "americanfilament_pla_silkplagraphite_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": 220,
+        "americanfilament_pla_silkplagraphite_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": "4a4a4a",
+        "americanfilament_pla_silkplagraphite_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplagraphite_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplagraphite_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": "glossy",
+        "americanfilament_pla_silkplagraphite_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p": [
+            "SILK_1KG_GRAPHITE"
+        ],
+        "americanfilament_pla_silkplagraphite_1000_175_p": null
+    }
 }
 ```
 
@@ -573,54 +500,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplaneongreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p`|`American Filament Silk PLA {color_name}`|`Neon Green`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplaneongreen_1000_175_p`|`Silk PLA {color_name}`|`Neon Green`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                 | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ------------------------------------------------------------------ | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p` | `American Filament Silk PLA {color_name}` | `Neon Green` | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplaneongreen_1000_175_p`                 | `Silk PLA {color_name}`                   | `Neon Green` | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": 220,
-    "americanfilament_pla_silkplaneongreen_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": "7edea2",
-    "americanfilament_pla_silkplaneongreen_1000_175_p": "62E480"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplaneongreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplaneongreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": "glossy",
-    "americanfilament_pla_silkplaneongreen_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": [
-      "SILK_1KG_NGREEN"
-    ],
-    "americanfilament_pla_silkplaneongreen_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": 220,
+        "americanfilament_pla_silkplaneongreen_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": "7edea2",
+        "americanfilament_pla_silkplaneongreen_1000_175_p": "62E480"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplaneongreen_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplaneongreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": "glossy",
+        "americanfilament_pla_silkplaneongreen_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p": [
+            "SILK_1KG_NGREEN"
+        ],
+        "americanfilament_pla_silkplaneongreen_1000_175_p": null
+    }
 }
 ```
 
@@ -628,54 +548,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplaneonorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p`|`American Filament Silk PLA {color_name}`|`Neon Orange`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplaneonorange_1000_175_p`|`Silk PLA {color_name}`|`Neon Orange`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                  | Source template                           | Source color  | Axes / upstream                                                                                                                              |
+| ------------------------------------------------------------------- | ----------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p` | `American Filament Silk PLA {color_name}` | `Neon Orange` | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplaneonorange_1000_175_p`                 | `Silk PLA {color_name}`                   | `Neon Orange` | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": 220,
-    "americanfilament_pla_silkplaneonorange_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": "f6ba96",
-    "americanfilament_pla_silkplaneonorange_1000_175_p": "F6A25C"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplaneonorange_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplaneonorange_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": "glossy",
-    "americanfilament_pla_silkplaneonorange_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": [
-      "SILK_1KG_NORANGE"
-    ],
-    "americanfilament_pla_silkplaneonorange_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": 220,
+        "americanfilament_pla_silkplaneonorange_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": "f6ba96",
+        "americanfilament_pla_silkplaneonorange_1000_175_p": "F6A25C"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplaneonorange_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplaneonorange_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": "glossy",
+        "americanfilament_pla_silkplaneonorange_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p": [
+            "SILK_1KG_NORANGE"
+        ],
+        "americanfilament_pla_silkplaneonorange_1000_175_p": null
+    }
 }
 ```
 
@@ -683,54 +596,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplaneonpink_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p`|`American Filament Silk PLA {color_name}`|`Neon Pink`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplaneonpink_1000_175_p`|`Silk PLA {color_name}`|`Neon Pink`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ----------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p` | `American Filament Silk PLA {color_name}` | `Neon Pink`  | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplaneonpink_1000_175_p`                 | `Silk PLA {color_name}`                   | `Neon Pink`  | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": 220,
-    "americanfilament_pla_silkplaneonpink_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": "ff96ba",
-    "americanfilament_pla_silkplaneonpink_1000_175_p": "F092B3"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplaneonpink_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplaneonpink_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": "glossy",
-    "americanfilament_pla_silkplaneonpink_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": [
-      "SILK_1KG_NPINK"
-    ],
-    "americanfilament_pla_silkplaneonpink_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": 220,
+        "americanfilament_pla_silkplaneonpink_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": "ff96ba",
+        "americanfilament_pla_silkplaneonpink_1000_175_p": "F092B3"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplaneonpink_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplaneonpink_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": "glossy",
+        "americanfilament_pla_silkplaneonpink_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p": [
+            "SILK_1KG_NPINK"
+        ],
+        "americanfilament_pla_silkplaneonpink_1000_175_p": null
+    }
 }
 ```
 
@@ -738,54 +644,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplapurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplapurple_1000_175_p`|`American Filament Silk PLA {color_name}`|`Purple`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplapurple_1000_175_p`|`Silk PLA {color_name}`|`Purple`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                              | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| --------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplapurple_1000_175_p` | `American Filament Silk PLA {color_name}` | `Purple`     | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplapurple_1000_175_p`                 | `Silk PLA {color_name}`                   | `Purple`     | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": 220,
-    "americanfilament_pla_silkplapurple_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": "ba72ba",
-    "americanfilament_pla_silkplapurple_1000_175_p": "CE92CE"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplapurple_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplapurple_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": "glossy",
-    "americanfilament_pla_silkplapurple_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": [
-      "SILK_1KG_PURPLE"
-    ],
-    "americanfilament_pla_silkplapurple_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": 220,
+        "americanfilament_pla_silkplapurple_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": "ba72ba",
+        "americanfilament_pla_silkplapurple_1000_175_p": "CE92CE"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplapurple_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplapurple_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": "glossy",
+        "americanfilament_pla_silkplapurple_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p": [
+            "SILK_1KG_PURPLE"
+        ],
+        "americanfilament_pla_silkplapurple_1000_175_p": null
+    }
 }
 ```
 
@@ -793,54 +692,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplared_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplared_1000_175_p`|`American Filament Silk PLA {color_name}`|`Red`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplared_1000_175_p`|`Silk PLA {color_name}`|`Red`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                           | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ------------------------------------------------------------ | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplared_1000_175_p` | `American Filament Silk PLA {color_name}` | `Red`        | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplared_1000_175_p`                 | `Silk PLA {color_name}`                   | `Red`        | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplared_1000_175_p": 220,
-    "americanfilament_pla_silkplared_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplared_1000_175_p": "de728a",
-    "americanfilament_pla_silkplared_1000_175_p": "FC8397"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplared_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplared_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplared_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplared_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplared_1000_175_p": "glossy",
-    "americanfilament_pla_silkplared_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplared_1000_175_p": [
-      "SILK_1KG_RED"
-    ],
-    "americanfilament_pla_silkplared_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplared_1000_175_p": 220,
+        "americanfilament_pla_silkplared_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplared_1000_175_p": "de728a",
+        "americanfilament_pla_silkplared_1000_175_p": "FC8397"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplared_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplared_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplared_1000_175_p": [45, 60],
+        "americanfilament_pla_silkplared_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplared_1000_175_p": "glossy",
+        "americanfilament_pla_silkplared_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplared_1000_175_p": [
+            "SILK_1KG_RED"
+        ],
+        "americanfilament_pla_silkplared_1000_175_p": null
+    }
 }
 ```
 
@@ -848,54 +738,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplarosegold_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p`|`American Filament Silk PLA {color_name}`|`Rose Gold`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplarosegold_1000_175_p`|`Silk PLA {color_name}`|`Rose Gold`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                                | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ----------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p` | `American Filament Silk PLA {color_name}` | `Rose Gold`  | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplarosegold_1000_175_p`                 | `Silk PLA {color_name}`                   | `Rose Gold`  | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": 220,
-    "americanfilament_pla_silkplarosegold_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": "c9877a",
-    "americanfilament_pla_silkplarosegold_1000_175_p": "E69E7A"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplarosegold_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplarosegold_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": "glossy",
-    "americanfilament_pla_silkplarosegold_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": [
-      "SILK_1KG_ROSE"
-    ],
-    "americanfilament_pla_silkplarosegold_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": 220,
+        "americanfilament_pla_silkplarosegold_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": "c9877a",
+        "americanfilament_pla_silkplarosegold_1000_175_p": "E69E7A"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplarosegold_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplarosegold_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": "glossy",
+        "americanfilament_pla_silkplarosegold_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p": [
+            "SILK_1KG_ROSE"
+        ],
+        "americanfilament_pla_silkplarosegold_1000_175_p": null
+    }
 }
 ```
 
@@ -903,54 +786,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplateal_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplateal_1000_175_p`|`American Filament Silk PLA {color_name}`|`Teal`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplateal_1000_175_p`|`Silk PLA {color_name}`|`Teal`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                            | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| ------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplateal_1000_175_p` | `American Filament Silk PLA {color_name}` | `Teal`       | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplateal_1000_175_p`                 | `Silk PLA {color_name}`                   | `Teal`       | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": 220,
-    "americanfilament_pla_silkplateal_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": "2ad2d2",
-    "americanfilament_pla_silkplateal_1000_175_p": "00B4BC"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplateal_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplateal_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": "glossy",
-    "americanfilament_pla_silkplateal_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": [
-      "SILK_1KG_TEAL"
-    ],
-    "americanfilament_pla_silkplateal_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": 220,
+        "americanfilament_pla_silkplateal_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": "2ad2d2",
+        "americanfilament_pla_silkplateal_1000_175_p": "00B4BC"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplateal_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": [45, 60],
+        "americanfilament_pla_silkplateal_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": "glossy",
+        "americanfilament_pla_silkplateal_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplateal_1000_175_p": [
+            "SILK_1KG_TEAL"
+        ],
+        "americanfilament_pla_silkplateal_1000_175_p": null
+    }
 }
 ```
 
@@ -958,54 +832,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `americanfilament_pla_silkplayellow_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`americanfilament_pla_americanfilamentsilkplayellow_1000_175_p`|`American Filament Silk PLA {color_name}`|`Yellow`|{"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`americanfilament_pla_silkplayellow_1000_175_p`|`Silk PLA {color_name}`|`Yellow`|{"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
+| ID                                                              | Source template                           | Source color | Axes / upstream                                                                                                                              |
+| --------------------------------------------------------------- | ----------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `americanfilament_pla_americanfilamentsilkplayellow_1000_175_p` | `American Filament Silk PLA {color_name}` | `Yellow`     | {"source_file": "americanfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False  |
+| `americanfilament_pla_silkplayellow_1000_175_p`                 | `Silk PLA {color_name}`                   | `Yellow`     | {"source_file": "americanfilament.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": 220,
-    "americanfilament_pla_silkplayellow_1000_175_p": null
-  },
-  "color_hex": {
-    "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": "ffd700",
-    "americanfilament_pla_silkplayellow_1000_175_p": "EFDC4C"
-  },
-  "extruder_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": [
-      205,
-      220
-    ],
-    "americanfilament_pla_silkplayellow_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": [
-      45,
-      60
-    ],
-    "americanfilament_pla_silkplayellow_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": "glossy",
-    "americanfilament_pla_silkplayellow_1000_175_p": null
-  },
-  "codes": {
-    "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": [
-      "SILK_1KG_YELLOW"
-    ],
-    "americanfilament_pla_silkplayellow_1000_175_p": null
-  }
+    "spool_weight": {
+        "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": 220,
+        "americanfilament_pla_silkplayellow_1000_175_p": null
+    },
+    "color_hex": {
+        "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": "ffd700",
+        "americanfilament_pla_silkplayellow_1000_175_p": "EFDC4C"
+    },
+    "extruder_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": [
+            205, 220
+        ],
+        "americanfilament_pla_silkplayellow_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": [
+            45, 60
+        ],
+        "americanfilament_pla_silkplayellow_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": "glossy",
+        "americanfilament_pla_silkplayellow_1000_175_p": null
+    },
+    "codes": {
+        "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p": [
+            "SILK_1KG_YELLOW"
+        ],
+        "americanfilament_pla_silkplayellow_1000_175_p": null
+    }
 }
 ```
 
@@ -1013,374 +880,283 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "americanfilament_pla_silkplaneonorange_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_NORANGE"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplaneongreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_NGREEN"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplapurple_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_PURPLE"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplarosegold_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_ROSE"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplaamethystpurple_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_AMETHYST"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplablue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_BLUE"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplayellow_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_YELLOW"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplateal_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_TEAL"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplaneonpink_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_NPINK"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplagraphite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_GRAPHITE"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplaemeraldgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_EMERALD"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplared_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_RED"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    },
-    {
-      "id": "americanfilament_pla_silkplaarcticwhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          235
-        ],
-        "codes": [
-          "SILK_1KG_WHITE"
-        ]
-      },
-      "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-      }
-    }
-  ],
-  "transfers": [
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p",
-      "target_id": "americanfilament_pla_silkplaamethystpurple_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_AMETHYST"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p",
-      "target_id": "americanfilament_pla_silkplaarcticwhite_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_WHITE"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplablue_1000_175_p",
-      "target_id": "americanfilament_pla_silkplablue_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_BLUE"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p",
-      "target_id": "americanfilament_pla_silkplaemeraldgreen_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_EMERALD"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p",
-      "target_id": "americanfilament_pla_silkplagraphite_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_GRAPHITE"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p",
-      "target_id": "americanfilament_pla_silkplaneongreen_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_NGREEN"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p",
-      "target_id": "americanfilament_pla_silkplaneonorange_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_NORANGE"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p",
-      "target_id": "americanfilament_pla_silkplaneonpink_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_NPINK"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p",
-      "target_id": "americanfilament_pla_silkplapurple_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_PURPLE"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplared_1000_175_p",
-      "target_id": "americanfilament_pla_silkplared_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_RED"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p",
-      "target_id": "americanfilament_pla_silkplarosegold_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_ROSE"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplateal_1000_175_p",
-      "target_id": "americanfilament_pla_silkplateal_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_TEAL"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    },
-    {
-      "old_id": "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p",
-      "target_id": "americanfilament_pla_silkplayellow_1000_175_p",
-      "field": "codes",
-      "values": [
-        "SILK_1KG_YELLOW"
-      ],
-      "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
-    }
-  ]
+    "metadata": [
+        {
+            "id": "americanfilament_pla_silkplaneonorange_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_NORANGE"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplaneongreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_NGREEN"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplapurple_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_PURPLE"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplarosegold_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_ROSE"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplaamethystpurple_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_AMETHYST"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplablue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_BLUE"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplayellow_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_YELLOW"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplateal_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_TEAL"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplaneonpink_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_NPINK"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplagraphite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_GRAPHITE"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplaemeraldgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_EMERALD"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplared_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_RED"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        },
+        {
+            "id": "americanfilament_pla_silkplaarcticwhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 235],
+                "codes": ["SILK_1KG_WHITE"]
+            },
+            "source": "https://americanfilament.us/products/silky-arctic-white-1-75mm-pla-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+            }
+        }
+    ],
+    "transfers": [
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplaamethystpurple_1000_175_p",
+            "target_id": "americanfilament_pla_silkplaamethystpurple_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_AMETHYST"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplaarcticwhite_1000_175_p",
+            "target_id": "americanfilament_pla_silkplaarcticwhite_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_WHITE"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplablue_1000_175_p",
+            "target_id": "americanfilament_pla_silkplablue_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_BLUE"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplaemeraldgreen_1000_175_p",
+            "target_id": "americanfilament_pla_silkplaemeraldgreen_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_EMERALD"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplagraphite_1000_175_p",
+            "target_id": "americanfilament_pla_silkplagraphite_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_GRAPHITE"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplaneongreen_1000_175_p",
+            "target_id": "americanfilament_pla_silkplaneongreen_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_NGREEN"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplaneonorange_1000_175_p",
+            "target_id": "americanfilament_pla_silkplaneonorange_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_NORANGE"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplaneonpink_1000_175_p",
+            "target_id": "americanfilament_pla_silkplaneonpink_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_NPINK"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplapurple_1000_175_p",
+            "target_id": "americanfilament_pla_silkplapurple_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_PURPLE"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplared_1000_175_p",
+            "target_id": "americanfilament_pla_silkplared_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_RED"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplarosegold_1000_175_p",
+            "target_id": "americanfilament_pla_silkplarosegold_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_ROSE"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplateal_1000_175_p",
+            "target_id": "americanfilament_pla_silkplateal_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_TEAL"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        },
+        {
+            "old_id": "americanfilament_pla_americanfilamentsilkplayellow_1000_175_p",
+            "target_id": "americanfilament_pla_silkplayellow_1000_175_p",
+            "field": "codes",
+            "values": ["SILK_1KG_YELLOW"],
+            "source": "bd94f1d0a6c3fab56b1d50636522ab6c427016c4"
+        }
+    ]
 }
 ```
 

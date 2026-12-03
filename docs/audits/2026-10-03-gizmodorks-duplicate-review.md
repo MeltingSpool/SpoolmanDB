@@ -18,63 +18,63 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`gizmodorks_abs_gizmodorksabsbeige_1000_175_p`|`gizmodorks_abs_absbeige_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Beige::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsblack_1000_175_p`|`gizmodorks_abs_absblack_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Black::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsblue_1000_175_p`|`gizmodorks_abs_absblue_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Blue::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsbrown_1000_175_p`|`gizmodorks_abs_absbrown_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Brown::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p`|`gizmodorks_abs_absconductiveblack_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Conductive Black::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p`|`gizmodorks_abs_absdarkblue_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Dark Blue::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p`|`gizmodorks_abs_absdarkpurple_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Dark Purple::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsgold_1000_175_p`|`gizmodorks_abs_absgold_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Gold::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p`|`gizmodorks_abs_absgrassgreen_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Grass Green::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsgreen_1000_175_p`|`gizmodorks_abs_absgreen_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Green::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsgrey_1000_175_p`|`gizmodorks_abs_absgrey_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Grey::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsorange_1000_175_p`|`gizmodorks_abs_absorange_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Orange::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabspink_1000_175_p`|`gizmodorks_abs_abspink_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Pink::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabspinkrose_1000_175_p`|`gizmodorks_abs_abspinkrose_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Pink Rose::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabspurple_1000_175_p`|`gizmodorks_abs_abspurple_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Purple::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsred_1000_175_p`|`gizmodorks_abs_absred_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Red::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsredlava_1000_175_p`|`gizmodorks_abs_absredlava_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Red Lava::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabssilver_1000_175_p`|`gizmodorks_abs_abssilver_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Silver::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabstransparent_1000_175_p`|`gizmodorks_abs_abstransparent_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Transparent::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsviolet_1000_175_p`|`gizmodorks_abs_absviolet_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Violet::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabswhite_1000_175_p`|`gizmodorks_abs_abswhite_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS White::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_abs_gizmodorksabsyellow_1000_175_p`|`gizmodorks_abs_absyellow_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Yellow::ABS::1000::1.75::plastic::False`|
-|`gizmodorks_petg_gizmodorkspetgblack_1000_175_p`|`gizmodorks_petg_petgblack_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Black::PETG::1000::1.75::plastic::False`|
-|`gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p`|`gizmodorks_petg_petgtranslucentblue_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Translucent Blue::PETG::1000::1.75::plastic::False`|
-|`gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p`|`gizmodorks_petg_petgtranslucentgreen_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Translucent Green::PETG::1000::1.75::plastic::False`|
-|`gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p`|`gizmodorks_petg_petgtranslucentred_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Translucent Red::PETG::1000::1.75::plastic::False`|
-|`gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p`|`gizmodorks_petg_petgtransparent_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Transparent::PETG::1000::1.75::plastic::False`|
-|`gizmodorks_petg_gizmodorkspetgwhite_1000_175_p`|`gizmodorks_petg_petgwhite_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG White::PETG::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplabeige_1000_175_p`|`gizmodorks_pla_plabeige_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Beige::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplablack_1000_175_p`|`gizmodorks_pla_plablack_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Black::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplablue_1000_175_p`|`gizmodorks_pla_plablue_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Blue::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplabrown_1000_175_p`|`gizmodorks_pla_plabrown_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Brown::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorkspladarkblue_1000_175_p`|`gizmodorks_pla_pladarkblue_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Dark Blue::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p`|`gizmodorks_pla_pladarkbrown_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Dark Brown::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplagold_1000_175_p`|`gizmodorks_pla_plagold_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Gold::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p`|`gizmodorks_pla_plagrassgreen_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Grass Green::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p`|`gizmodorks_pla_plagreen(translucent)_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Green (Translucent)::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplagreen_1000_175_p`|`gizmodorks_pla_plagreen_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Green::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplagrey_1000_175_p`|`gizmodorks_pla_plagrey_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Grey::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplalightyellow_1000_175_p`|`gizmodorks_pla_plalightyellow_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Light Yellow::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p`|`gizmodorks_pla_plaorange(translucent)_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Orange (Translucent)::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplaorange_1000_175_p`|`gizmodorks_pla_plaorange_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Orange::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p`|`gizmodorks_pla_plapink(translucent)_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Pink (Translucent)::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplapink_1000_175_p`|`gizmodorks_pla_plapink_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Pink::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplapinkrose_1000_175_p`|`gizmodorks_pla_plapinkrose_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Pink Rose::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p`|`gizmodorks_pla_plapurple(translucent)_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Purple (Translucent)::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplapurple_1000_175_p`|`gizmodorks_pla_plapurple_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Purple::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p`|`gizmodorks_pla_plared(translucent)_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Red (Translucent)::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplared_1000_175_p`|`gizmodorks_pla_plared_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Red::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplaredlava_1000_175_p`|`gizmodorks_pla_plaredlava_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Red Lava::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplasilver_1000_175_p`|`gizmodorks_pla_plasilver_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Silver::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplatransparent_1000_175_p`|`gizmodorks_pla_platransparent_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Transparent::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplaviolet_1000_175_p`|`gizmodorks_pla_plaviolet_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Violet::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplawhite_1000_175_p`|`gizmodorks_pla_plawhite_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA White::PLA::1000::1.75::plastic::False`|
-|`gizmodorks_pla_gizmodorksplayellow_1000_175_p`|`gizmodorks_pla_playellow_1000_175_p`|`gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Yellow::PLA::1000::1.75::plastic::False`|
+| Retired ID                                                   | Survivor                                           | Original baseline key                                                                                                               |
+| ------------------------------------------------------------ | -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_gizmodorksabsbeige_1000_175_p`               | `gizmodorks_abs_absbeige_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Beige::ABS::1000::1.75::plastic::False`                |
+| `gizmodorks_abs_gizmodorksabsblack_1000_175_p`               | `gizmodorks_abs_absblack_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Black::ABS::1000::1.75::plastic::False`                |
+| `gizmodorks_abs_gizmodorksabsblue_1000_175_p`                | `gizmodorks_abs_absblue_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Blue::ABS::1000::1.75::plastic::False`                 |
+| `gizmodorks_abs_gizmodorksabsbrown_1000_175_p`               | `gizmodorks_abs_absbrown_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Brown::ABS::1000::1.75::plastic::False`                |
+| `gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p`     | `gizmodorks_abs_absconductiveblack_1000_175_p`     | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Conductive Black::ABS::1000::1.75::plastic::False`     |
+| `gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p`            | `gizmodorks_abs_absdarkblue_1000_175_p`            | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Dark Blue::ABS::1000::1.75::plastic::False`            |
+| `gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p`          | `gizmodorks_abs_absdarkpurple_1000_175_p`          | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Dark Purple::ABS::1000::1.75::plastic::False`          |
+| `gizmodorks_abs_gizmodorksabsgold_1000_175_p`                | `gizmodorks_abs_absgold_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Gold::ABS::1000::1.75::plastic::False`                 |
+| `gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p`          | `gizmodorks_abs_absgrassgreen_1000_175_p`          | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Grass Green::ABS::1000::1.75::plastic::False`          |
+| `gizmodorks_abs_gizmodorksabsgreen_1000_175_p`               | `gizmodorks_abs_absgreen_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Green::ABS::1000::1.75::plastic::False`                |
+| `gizmodorks_abs_gizmodorksabsgrey_1000_175_p`                | `gizmodorks_abs_absgrey_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Grey::ABS::1000::1.75::plastic::False`                 |
+| `gizmodorks_abs_gizmodorksabsorange_1000_175_p`              | `gizmodorks_abs_absorange_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Orange::ABS::1000::1.75::plastic::False`               |
+| `gizmodorks_abs_gizmodorksabspink_1000_175_p`                | `gizmodorks_abs_abspink_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Pink::ABS::1000::1.75::plastic::False`                 |
+| `gizmodorks_abs_gizmodorksabspinkrose_1000_175_p`            | `gizmodorks_abs_abspinkrose_1000_175_p`            | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Pink Rose::ABS::1000::1.75::plastic::False`            |
+| `gizmodorks_abs_gizmodorksabspurple_1000_175_p`              | `gizmodorks_abs_abspurple_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Purple::ABS::1000::1.75::plastic::False`               |
+| `gizmodorks_abs_gizmodorksabsred_1000_175_p`                 | `gizmodorks_abs_absred_1000_175_p`                 | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Red::ABS::1000::1.75::plastic::False`                  |
+| `gizmodorks_abs_gizmodorksabsredlava_1000_175_p`             | `gizmodorks_abs_absredlava_1000_175_p`             | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Red Lava::ABS::1000::1.75::plastic::False`             |
+| `gizmodorks_abs_gizmodorksabssilver_1000_175_p`              | `gizmodorks_abs_abssilver_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Silver::ABS::1000::1.75::plastic::False`               |
+| `gizmodorks_abs_gizmodorksabstransparent_1000_175_p`         | `gizmodorks_abs_abstransparent_1000_175_p`         | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Transparent::ABS::1000::1.75::plastic::False`          |
+| `gizmodorks_abs_gizmodorksabsviolet_1000_175_p`              | `gizmodorks_abs_absviolet_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Violet::ABS::1000::1.75::plastic::False`               |
+| `gizmodorks_abs_gizmodorksabswhite_1000_175_p`               | `gizmodorks_abs_abswhite_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS White::ABS::1000::1.75::plastic::False`                |
+| `gizmodorks_abs_gizmodorksabsyellow_1000_175_p`              | `gizmodorks_abs_absyellow_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Yellow::ABS::1000::1.75::plastic::False`               |
+| `gizmodorks_petg_gizmodorkspetgblack_1000_175_p`             | `gizmodorks_petg_petgblack_1000_175_p`             | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Black::PETG::1000::1.75::plastic::False`             |
+| `gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p`   | `gizmodorks_petg_petgtranslucentblue_1000_175_p`   | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Translucent Blue::PETG::1000::1.75::plastic::False`  |
+| `gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p`  | `gizmodorks_petg_petgtranslucentgreen_1000_175_p`  | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Translucent Green::PETG::1000::1.75::plastic::False` |
+| `gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p`    | `gizmodorks_petg_petgtranslucentred_1000_175_p`    | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Translucent Red::PETG::1000::1.75::plastic::False`   |
+| `gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p`       | `gizmodorks_petg_petgtransparent_1000_175_p`       | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG Transparent::PETG::1000::1.75::plastic::False`       |
+| `gizmodorks_petg_gizmodorkspetgwhite_1000_175_p`             | `gizmodorks_petg_petgwhite_1000_175_p`             | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PETG {color_name}::Gizmo Dorks PETG White::PETG::1000::1.75::plastic::False`             |
+| `gizmodorks_pla_gizmodorksplabeige_1000_175_p`               | `gizmodorks_pla_plabeige_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Beige::PLA::1000::1.75::plastic::False`                |
+| `gizmodorks_pla_gizmodorksplablack_1000_175_p`               | `gizmodorks_pla_plablack_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Black::PLA::1000::1.75::plastic::False`                |
+| `gizmodorks_pla_gizmodorksplablue_1000_175_p`                | `gizmodorks_pla_plablue_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Blue::PLA::1000::1.75::plastic::False`                 |
+| `gizmodorks_pla_gizmodorksplabrown_1000_175_p`               | `gizmodorks_pla_plabrown_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Brown::PLA::1000::1.75::plastic::False`                |
+| `gizmodorks_pla_gizmodorkspladarkblue_1000_175_p`            | `gizmodorks_pla_pladarkblue_1000_175_p`            | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Dark Blue::PLA::1000::1.75::plastic::False`            |
+| `gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p`           | `gizmodorks_pla_pladarkbrown_1000_175_p`           | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Dark Brown::PLA::1000::1.75::plastic::False`           |
+| `gizmodorks_pla_gizmodorksplagold_1000_175_p`                | `gizmodorks_pla_plagold_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Gold::PLA::1000::1.75::plastic::False`                 |
+| `gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p`          | `gizmodorks_pla_plagrassgreen_1000_175_p`          | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Grass Green::PLA::1000::1.75::plastic::False`          |
+| `gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p`  | `gizmodorks_pla_plagreen(translucent)_1000_175_p`  | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Green (Translucent)::PLA::1000::1.75::plastic::False`  |
+| `gizmodorks_pla_gizmodorksplagreen_1000_175_p`               | `gizmodorks_pla_plagreen_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Green::PLA::1000::1.75::plastic::False`                |
+| `gizmodorks_pla_gizmodorksplagrey_1000_175_p`                | `gizmodorks_pla_plagrey_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Grey::PLA::1000::1.75::plastic::False`                 |
+| `gizmodorks_pla_gizmodorksplalightyellow_1000_175_p`         | `gizmodorks_pla_plalightyellow_1000_175_p`         | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Light Yellow::PLA::1000::1.75::plastic::False`         |
+| `gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p` | `gizmodorks_pla_plaorange(translucent)_1000_175_p` | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Orange (Translucent)::PLA::1000::1.75::plastic::False` |
+| `gizmodorks_pla_gizmodorksplaorange_1000_175_p`              | `gizmodorks_pla_plaorange_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Orange::PLA::1000::1.75::plastic::False`               |
+| `gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p`   | `gizmodorks_pla_plapink(translucent)_1000_175_p`   | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Pink (Translucent)::PLA::1000::1.75::plastic::False`   |
+| `gizmodorks_pla_gizmodorksplapink_1000_175_p`                | `gizmodorks_pla_plapink_1000_175_p`                | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Pink::PLA::1000::1.75::plastic::False`                 |
+| `gizmodorks_pla_gizmodorksplapinkrose_1000_175_p`            | `gizmodorks_pla_plapinkrose_1000_175_p`            | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Pink Rose::PLA::1000::1.75::plastic::False`            |
+| `gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p` | `gizmodorks_pla_plapurple(translucent)_1000_175_p` | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Purple (Translucent)::PLA::1000::1.75::plastic::False` |
+| `gizmodorks_pla_gizmodorksplapurple_1000_175_p`              | `gizmodorks_pla_plapurple_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Purple::PLA::1000::1.75::plastic::False`               |
+| `gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p`    | `gizmodorks_pla_plared(translucent)_1000_175_p`    | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Red (Translucent)::PLA::1000::1.75::plastic::False`    |
+| `gizmodorks_pla_gizmodorksplared_1000_175_p`                 | `gizmodorks_pla_plared_1000_175_p`                 | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Red::PLA::1000::1.75::plastic::False`                  |
+| `gizmodorks_pla_gizmodorksplaredlava_1000_175_p`             | `gizmodorks_pla_plaredlava_1000_175_p`             | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Red Lava::PLA::1000::1.75::plastic::False`             |
+| `gizmodorks_pla_gizmodorksplasilver_1000_175_p`              | `gizmodorks_pla_plasilver_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Silver::PLA::1000::1.75::plastic::False`               |
+| `gizmodorks_pla_gizmodorksplatransparent_1000_175_p`         | `gizmodorks_pla_platransparent_1000_175_p`         | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Transparent::PLA::1000::1.75::plastic::False`          |
+| `gizmodorks_pla_gizmodorksplaviolet_1000_175_p`              | `gizmodorks_pla_plaviolet_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Violet::PLA::1000::1.75::plastic::False`               |
+| `gizmodorks_pla_gizmodorksplawhite_1000_175_p`               | `gizmodorks_pla_plawhite_1000_175_p`               | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA White::PLA::1000::1.75::plastic::False`                |
+| `gizmodorks_pla_gizmodorksplayellow_1000_175_p`              | `gizmodorks_pla_playellow_1000_175_p`              | `gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Yellow::PLA::1000::1.75::plastic::False`               |
 
 ## Per-group decisions and unresolved metadata
 
@@ -82,41 +82,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `gizmodorks_abs_absbeige_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absbeige_1000_175_p`|`ABS {color_name}`|`Beige`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsbeige_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Beige`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absbeige_1000_175_p`           | `ABS {color_name}`             | `Beige`      | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsbeige_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Beige`      | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absbeige_1000_175_p": "E2C077",
-    "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": "f5f5dc"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absbeige_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absbeige_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absbeige_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absbeige_1000_175_p": "E2C077",
+        "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": "f5f5dc"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absbeige_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absbeige_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absbeige_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsbeige_1000_175_p": null
+    }
 }
 ```
 
@@ -124,37 +116,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsblack_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Black`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absblack_1000_175_p`           | `ABS {color_name}`             | `Black`      | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsblack_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Black`      | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp_range": {
-    "gizmodorks_abs_absblack_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsblack_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absblack_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsblack_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absblack_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsblack_1000_175_p": null
-  }
+    "extruder_temp_range": {
+        "gizmodorks_abs_absblack_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsblack_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absblack_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsblack_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absblack_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsblack_1000_175_p": null
+    }
 }
 ```
 
@@ -162,41 +146,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absblue_1000_175_p`|`ABS {color_name}`|`Blue`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsblue_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Blue`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absblue_1000_175_p`           | `ABS {color_name}`             | `Blue`       | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsblue_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Blue`       | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absblue_1000_175_p": "2E56F1",
-    "gizmodorks_abs_gizmodorksabsblue_1000_175_p": "0066cc"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absblue_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsblue_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absblue_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsblue_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absblue_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsblue_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absblue_1000_175_p": "2E56F1",
+        "gizmodorks_abs_gizmodorksabsblue_1000_175_p": "0066cc"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absblue_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsblue_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absblue_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsblue_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absblue_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsblue_1000_175_p": null
+    }
 }
 ```
 
@@ -204,41 +180,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absbrown_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absbrown_1000_175_p`|`ABS {color_name}`|`Brown`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsbrown_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Brown`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absbrown_1000_175_p`           | `ABS {color_name}`             | `Brown`      | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsbrown_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Brown`      | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absbrown_1000_175_p": "A45B27",
-    "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": "8b4513"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absbrown_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absbrown_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absbrown_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absbrown_1000_175_p": "A45B27",
+        "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": "8b4513"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absbrown_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absbrown_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absbrown_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsbrown_1000_175_p": null
+    }
 }
 ```
 
@@ -246,41 +214,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absconductiveblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absconductiveblack_1000_175_p`|`ABS {color_name}`|`Conductive Black`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Conductive Black`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                                       | Source template                | Source color       | Axes / upstream                                                                                                                       |
+| -------------------------------------------------------- | ------------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absconductiveblack_1000_175_p`           | `ABS {color_name}`             | `Conductive Black` | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Conductive Black` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absconductiveblack_1000_175_p": "000000",
-    "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": "1a1a1a"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absconductiveblack_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absconductiveblack_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absconductiveblack_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absconductiveblack_1000_175_p": "000000",
+        "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": "1a1a1a"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absconductiveblack_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absconductiveblack_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absconductiveblack_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsconductiveblack_1000_175_p": null
+    }
 }
 ```
 
@@ -288,41 +248,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absdarkblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absdarkblue_1000_175_p`|`ABS {color_name}`|`Dark Blue`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Dark Blue`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                                | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absdarkblue_1000_175_p`           | `ABS {color_name}`             | `Dark Blue`  | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Dark Blue`  | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absdarkblue_1000_175_p": "003287",
-    "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": "00008b"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absdarkblue_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absdarkblue_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absdarkblue_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absdarkblue_1000_175_p": "003287",
+        "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": "00008b"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absdarkblue_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absdarkblue_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absdarkblue_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsdarkblue_1000_175_p": null
+    }
 }
 ```
 
@@ -330,41 +282,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absdarkpurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absdarkpurple_1000_175_p`|`ABS {color_name}`|`Dark Purple`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Dark Purple`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                                  | Source template                | Source color  | Axes / upstream                                                                                                                       |
+| --------------------------------------------------- | ------------------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absdarkpurple_1000_175_p`           | `ABS {color_name}`             | `Dark Purple` | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Dark Purple` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absdarkpurple_1000_175_p": "663D7E",
-    "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": "4b0082"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absdarkpurple_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absdarkpurple_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absdarkpurple_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absdarkpurple_1000_175_p": "663D7E",
+        "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": "4b0082"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absdarkpurple_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absdarkpurple_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absdarkpurple_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsdarkpurple_1000_175_p": null
+    }
 }
 ```
 
@@ -372,41 +316,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absgold_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absgold_1000_175_p`|`ABS {color_name}`|`Gold`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsgold_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Gold`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absgold_1000_175_p`           | `ABS {color_name}`             | `Gold`       | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsgold_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Gold`       | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absgold_1000_175_p": "E3B145",
-    "gizmodorks_abs_gizmodorksabsgold_1000_175_p": "d4af37"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absgold_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsgold_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absgold_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsgold_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absgold_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsgold_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absgold_1000_175_p": "E3B145",
+        "gizmodorks_abs_gizmodorksabsgold_1000_175_p": "d4af37"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absgold_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsgold_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absgold_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsgold_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absgold_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsgold_1000_175_p": null
+    }
 }
 ```
 
@@ -414,41 +350,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absgrassgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absgrassgreen_1000_175_p`|`ABS {color_name}`|`Grass Green`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Grass Green`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                                  | Source template                | Source color  | Axes / upstream                                                                                                                       |
+| --------------------------------------------------- | ------------------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absgrassgreen_1000_175_p`           | `ABS {color_name}`             | `Grass Green` | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Grass Green` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absgrassgreen_1000_175_p": "26A648",
-    "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": "7cba3c"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absgrassgreen_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absgrassgreen_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absgrassgreen_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absgrassgreen_1000_175_p": "26A648",
+        "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": "7cba3c"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absgrassgreen_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absgrassgreen_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absgrassgreen_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsgrassgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -456,41 +384,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absgreen_1000_175_p`|`ABS {color_name}`|`Green`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsgreen_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Green`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absgreen_1000_175_p`           | `ABS {color_name}`             | `Green`      | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsgreen_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Green`      | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absgreen_1000_175_p": "83E665",
-    "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": "228b22"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absgreen_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absgreen_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absgreen_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absgreen_1000_175_p": "83E665",
+        "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": "228b22"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absgreen_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absgreen_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absgreen_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -498,41 +418,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absgrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absgrey_1000_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsgrey_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Grey`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absgrey_1000_175_p`           | `ABS {color_name}`             | `Grey`       | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsgrey_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Grey`       | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absgrey_1000_175_p": "55555E",
-    "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": "808080"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absgrey_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absgrey_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absgrey_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absgrey_1000_175_p": "55555E",
+        "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": "808080"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absgrey_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absgrey_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absgrey_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -540,41 +452,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absorange_1000_175_p`|`ABS {color_name}`|`Orange`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsorange_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Orange`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absorange_1000_175_p`           | `ABS {color_name}`             | `Orange`     | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsorange_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Orange`     | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absorange_1000_175_p": "FD9106",
-    "gizmodorks_abs_gizmodorksabsorange_1000_175_p": "ff8c00"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absorange_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsorange_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absorange_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsorange_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absorange_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsorange_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absorange_1000_175_p": "FD9106",
+        "gizmodorks_abs_gizmodorksabsorange_1000_175_p": "ff8c00"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absorange_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsorange_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absorange_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsorange_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absorange_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsorange_1000_175_p": null
+    }
 }
 ```
 
@@ -582,41 +486,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_abspink_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_abspink_1000_175_p`|`ABS {color_name}`|`Pink`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabspink_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Pink`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_abspink_1000_175_p`           | `ABS {color_name}`             | `Pink`       | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabspink_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Pink`       | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_abspink_1000_175_p": "E23288",
-    "gizmodorks_abs_gizmodorksabspink_1000_175_p": "ff69b4"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_abspink_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabspink_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_abspink_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabspink_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_abspink_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabspink_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_abspink_1000_175_p": "E23288",
+        "gizmodorks_abs_gizmodorksabspink_1000_175_p": "ff69b4"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_abspink_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabspink_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_abspink_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabspink_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_abspink_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabspink_1000_175_p": null
+    }
 }
 ```
 
@@ -624,41 +520,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_abspinkrose_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_abspinkrose_1000_175_p`|`ABS {color_name}`|`Pink Rose`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabspinkrose_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Pink Rose`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                                | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_abspinkrose_1000_175_p`           | `ABS {color_name}`             | `Pink Rose`  | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabspinkrose_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Pink Rose`  | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_abspinkrose_1000_175_p": "C90D6E",
-    "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": "e75480"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_abspinkrose_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_abspinkrose_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_abspinkrose_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_abspinkrose_1000_175_p": "C90D6E",
+        "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": "e75480"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_abspinkrose_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_abspinkrose_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_abspinkrose_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabspinkrose_1000_175_p": null
+    }
 }
 ```
 
@@ -666,41 +554,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_abspurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_abspurple_1000_175_p`|`ABS {color_name}`|`Purple`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabspurple_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Purple`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_abspurple_1000_175_p`           | `ABS {color_name}`             | `Purple`     | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabspurple_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Purple`     | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_abspurple_1000_175_p": "963877",
-    "gizmodorks_abs_gizmodorksabspurple_1000_175_p": "800080"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_abspurple_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabspurple_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_abspurple_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabspurple_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_abspurple_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabspurple_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_abspurple_1000_175_p": "963877",
+        "gizmodorks_abs_gizmodorksabspurple_1000_175_p": "800080"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_abspurple_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabspurple_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_abspurple_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabspurple_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_abspurple_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabspurple_1000_175_p": null
+    }
 }
 ```
 
@@ -708,41 +588,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absred_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absred_1000_175_p`|`ABS {color_name}`|`Red`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsred_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Red`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                           | Source template                | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absred_1000_175_p`           | `ABS {color_name}`             | `Red`        | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsred_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Red`        | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absred_1000_175_p": "E03F26",
-    "gizmodorks_abs_gizmodorksabsred_1000_175_p": "cc0000"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absred_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsred_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absred_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsred_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absred_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsred_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absred_1000_175_p": "E03F26",
+        "gizmodorks_abs_gizmodorksabsred_1000_175_p": "cc0000"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absred_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsred_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absred_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsred_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absred_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsred_1000_175_p": null
+    }
 }
 ```
 
@@ -750,41 +622,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absredlava_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absredlava_1000_175_p`|`ABS {color_name}`|`Red Lava`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsredlava_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Red Lava`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                               | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------------ | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absredlava_1000_175_p`           | `ABS {color_name}`             | `Red Lava`   | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsredlava_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Red Lava`   | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absredlava_1000_175_p": "DF3303",
-    "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": "b22222"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absredlava_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absredlava_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absredlava_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absredlava_1000_175_p": "DF3303",
+        "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": "b22222"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absredlava_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absredlava_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absredlava_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsredlava_1000_175_p": null
+    }
 }
 ```
 
@@ -792,41 +656,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_abssilver_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_abssilver_1000_175_p`|`ABS {color_name}`|`Silver`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabssilver_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Silver`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_abssilver_1000_175_p`           | `ABS {color_name}`             | `Silver`     | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabssilver_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Silver`     | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_abssilver_1000_175_p": "949A9E",
-    "gizmodorks_abs_gizmodorksabssilver_1000_175_p": "c0c0c0"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_abssilver_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabssilver_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_abssilver_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabssilver_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_abssilver_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabssilver_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_abssilver_1000_175_p": "949A9E",
+        "gizmodorks_abs_gizmodorksabssilver_1000_175_p": "c0c0c0"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_abssilver_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabssilver_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_abssilver_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabssilver_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_abssilver_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabssilver_1000_175_p": null
+    }
 }
 ```
 
@@ -834,41 +690,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_abstransparent_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_abstransparent_1000_175_p`|`ABS {color_name}`|`Transparent`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabstransparent_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Transparent`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                                   | Source template                | Source color  | Axes / upstream                                                                                                                       |
+| ---------------------------------------------------- | ------------------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_abstransparent_1000_175_p`           | `ABS {color_name}`             | `Transparent` | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabstransparent_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Transparent` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_abstransparent_1000_175_p": "E4E7E5",
-    "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": "f0f8ff"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_abstransparent_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_abstransparent_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_abstransparent_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_abstransparent_1000_175_p": "E4E7E5",
+        "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": "f0f8ff"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_abstransparent_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_abstransparent_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_abstransparent_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabstransparent_1000_175_p": null
+    }
 }
 ```
 
@@ -876,41 +724,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absviolet_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absviolet_1000_175_p`|`ABS {color_name}`|`Violet`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsviolet_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Violet`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absviolet_1000_175_p`           | `ABS {color_name}`             | `Violet`     | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsviolet_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Violet`     | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absviolet_1000_175_p": "D6ABFF",
-    "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": "8f00ff"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absviolet_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absviolet_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absviolet_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absviolet_1000_175_p": "D6ABFF",
+        "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": "8f00ff"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absviolet_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absviolet_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absviolet_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsviolet_1000_175_p": null
+    }
 }
 ```
 
@@ -918,41 +758,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_abswhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabswhite_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`White`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_abswhite_1000_175_p`           | `ABS {color_name}`             | `White`      | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabswhite_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `White`      | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_abswhite_1000_175_p": "EFE8D8",
-    "gizmodorks_abs_gizmodorksabswhite_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_abswhite_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabswhite_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_abswhite_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabswhite_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_abswhite_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabswhite_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_abswhite_1000_175_p": "EFE8D8",
+        "gizmodorks_abs_gizmodorksabswhite_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_abswhite_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabswhite_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_abswhite_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabswhite_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_abswhite_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabswhite_1000_175_p": null
+    }
 }
 ```
 
@@ -960,41 +792,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_abs_absyellow_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_absyellow_1000_175_p`|`ABS {color_name}`|`Yellow`|{"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
-|`gizmodorks_abs_gizmodorksabsyellow_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Yellow`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------------- | ------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_absyellow_1000_175_p`           | `ABS {color_name}`             | `Yellow`     | {"source_file": "gizmodorks.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
+| `gizmodorks_abs_gizmodorksabsyellow_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Yellow`     | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_absyellow_1000_175_p": "FFD342",
-    "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": "ffd700"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_absyellow_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_absyellow_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_absyellow_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_absyellow_1000_175_p": "FFD342",
+        "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": "ffd700"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_absyellow_1000_175_p": [230, 260],
+        "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": [230, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_absyellow_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_absyellow_1000_175_p": [90, 110],
+        "gizmodorks_abs_gizmodorksabsyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -1002,41 +826,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p`|`Fluorescent ABS {color_name}`|`Green (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Fluorescent Green (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                                                            | Source template                | Source color                               | Axes / upstream                                                                                                                       |
+| ----------------------------------------------------------------------------- | ------------------------------ | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p`           | `Fluorescent ABS {color_name}` | `Green (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
+| `gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Fluorescent Green (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": "9FEC41",
-    "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": "39ff14"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": "9FEC41",
+        "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": "39ff14"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": [
+            230, 260
+        ],
+        "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": [
+            230, 250
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": [
+            90, 110
+        ],
+        "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1044,41 +864,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p`|`Fluorescent ABS {color_name}`|`Orange (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Fluorescent Orange (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                                                             | Source template                | Source color                                | Axes / upstream                                                                                                                       |
+| ------------------------------------------------------------------------------ | ------------------------------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p`           | `Fluorescent ABS {color_name}` | `Orange (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
+| `gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Fluorescent Orange (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": "FF5F2E",
-    "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": "ff6600"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": "FF5F2E",
+        "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": "ff6600"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": [
+            230, 260
+        ],
+        "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": [
+            230, 250
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": [
+            90, 110
+        ],
+        "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1086,41 +902,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p`|`Fluorescent ABS {color_name}`|`Yellow (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Fluorescent Yellow (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
-
-
+| ID                                                                             | Source template                | Source color                                | Axes / upstream                                                                                                                       |
+| ------------------------------------------------------------------------------ | ------------------------------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p`           | `Fluorescent ABS {color_name}` | `Yellow (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
+| `gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Fluorescent Yellow (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": "FFFB00",
-    "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": "ccff00"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": [
-      90,
-      110
-    ],
-    "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": "FFFB00",
+        "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": "ccff00"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": [
+            230, 260
+        ],
+        "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": [
+            230, 250
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": [
+            90, 110
+        ],
+        "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1128,41 +940,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_abs_glowabsinthedark_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p`|`Gizmo Dorks ABS {color_name}`|`Glow in the Dark`|{"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False|
-|`gizmodorks_abs_glowabsinthedark_1000_175_p`|`Glow ABS {color_name}`|`In the Dark`|{"source_file": "gizmodorks.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-
-
+| ID                                                     | Source template                | Source color       | Axes / upstream                                                                                                                       |
+| ------------------------------------------------------ | ------------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p` | `Gizmo Dorks ABS {color_name}` | `Glow in the Dark` | {"source_file": "gizmodorks.json", "definition_index": 2, "weights": 1, "diameters": 2, "colors": 33, "compiled_records": 66} / False |
+| `gizmodorks_abs_glowabsinthedark_1000_175_p`           | `Glow ABS {color_name}`        | `In the Dark`      | {"source_file": "gizmodorks.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": "c8e6c9",
-    "gizmodorks_abs_glowabsinthedark_1000_175_p": "58C91B"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": [
-      230,
-      250
-    ],
-    "gizmodorks_abs_glowabsinthedark_1000_175_p": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": 110,
-    "gizmodorks_abs_glowabsinthedark_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": null,
-    "gizmodorks_abs_glowabsinthedark_1000_175_p": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": "c8e6c9",
+        "gizmodorks_abs_glowabsinthedark_1000_175_p": "58C91B"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": [230, 250],
+        "gizmodorks_abs_glowabsinthedark_1000_175_p": [230, 260]
+    },
+    "bed_temp": {
+        "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": 110,
+        "gizmodorks_abs_glowabsinthedark_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": null,
+        "gizmodorks_abs_glowabsinthedark_1000_175_p": [90, 110]
+    }
 }
 ```
 
@@ -1170,37 +972,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_petg_petgblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_petg_gizmodorkspetgblack_1000_175_p`|`Gizmo Dorks PETG {color_name}`|`Black`|{"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False|
-|`gizmodorks_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------------ | ------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `gizmodorks_petg_gizmodorkspetgblack_1000_175_p` | `Gizmo Dorks PETG {color_name}` | `Black`      | {"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False |
+| `gizmodorks_petg_petgblack_1000_175_p`           | `PETG {color_name}`             | `Black`      | {"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgblack_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_petg_gizmodorkspetgblack_1000_175_p": 80,
-    "gizmodorks_petg_petgblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgblack_1000_175_p": null,
-    "gizmodorks_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "extruder_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgblack_1000_175_p": [230, 260],
+        "gizmodorks_petg_petgblack_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_petg_gizmodorkspetgblack_1000_175_p": 80,
+        "gizmodorks_petg_petgblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgblack_1000_175_p": null,
+        "gizmodorks_petg_petgblack_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -1208,41 +1002,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_petg_petgtranslucentblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p`|`Gizmo Dorks PETG {color_name}`|`Translucent Blue`|{"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False|
-|`gizmodorks_petg_petgtranslucentblue_1000_175_p`|`PETG {color_name}`|`Translucent Blue`|{"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                                         | Source template                 | Source color       | Axes / upstream                                                                                                                      |
+| ---------------------------------------------------------- | ------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p` | `Gizmo Dorks PETG {color_name}` | `Translucent Blue` | {"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False |
+| `gizmodorks_petg_petgtranslucentblue_1000_175_p`           | `PETG {color_name}`             | `Translucent Blue` | {"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": "3399ff",
-    "gizmodorks_petg_petgtranslucentblue_1000_175_p": "2E56F1"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_petg_petgtranslucentblue_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": 80,
-    "gizmodorks_petg_petgtranslucentblue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": null,
-    "gizmodorks_petg_petgtranslucentblue_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": "3399ff",
+        "gizmodorks_petg_petgtranslucentblue_1000_175_p": "2E56F1"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": [230, 260],
+        "gizmodorks_petg_petgtranslucentblue_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": 80,
+        "gizmodorks_petg_petgtranslucentblue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentblue_1000_175_p": null,
+        "gizmodorks_petg_petgtranslucentblue_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -1250,41 +1036,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_petg_petgtranslucentgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p`|`Gizmo Dorks PETG {color_name}`|`Translucent Green`|{"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False|
-|`gizmodorks_petg_petgtranslucentgreen_1000_175_p`|`PETG {color_name}`|`Translucent Green`|{"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                                          | Source template                 | Source color        | Axes / upstream                                                                                                                      |
+| ----------------------------------------------------------- | ------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p` | `Gizmo Dorks PETG {color_name}` | `Translucent Green` | {"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False |
+| `gizmodorks_petg_petgtranslucentgreen_1000_175_p`           | `PETG {color_name}`             | `Translucent Green` | {"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": "66cc66",
-    "gizmodorks_petg_petgtranslucentgreen_1000_175_p": "58C91B"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_petg_petgtranslucentgreen_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": 80,
-    "gizmodorks_petg_petgtranslucentgreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": null,
-    "gizmodorks_petg_petgtranslucentgreen_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": "66cc66",
+        "gizmodorks_petg_petgtranslucentgreen_1000_175_p": "58C91B"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": [230, 260],
+        "gizmodorks_petg_petgtranslucentgreen_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": 80,
+        "gizmodorks_petg_petgtranslucentgreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentgreen_1000_175_p": null,
+        "gizmodorks_petg_petgtranslucentgreen_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -1292,41 +1070,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_petg_petgtranslucentred_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p`|`Gizmo Dorks PETG {color_name}`|`Translucent Red`|{"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False|
-|`gizmodorks_petg_petgtranslucentred_1000_175_p`|`PETG {color_name}`|`Translucent Red`|{"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                                        | Source template                 | Source color      | Axes / upstream                                                                                                                      |
+| --------------------------------------------------------- | ------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p` | `Gizmo Dorks PETG {color_name}` | `Translucent Red` | {"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False |
+| `gizmodorks_petg_petgtranslucentred_1000_175_p`           | `PETG {color_name}`             | `Translucent Red` | {"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": "ff4444",
-    "gizmodorks_petg_petgtranslucentred_1000_175_p": "E20010"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_petg_petgtranslucentred_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": 80,
-    "gizmodorks_petg_petgtranslucentred_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": null,
-    "gizmodorks_petg_petgtranslucentred_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": "ff4444",
+        "gizmodorks_petg_petgtranslucentred_1000_175_p": "E20010"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": [230, 260],
+        "gizmodorks_petg_petgtranslucentred_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": 80,
+        "gizmodorks_petg_petgtranslucentred_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtranslucentred_1000_175_p": null,
+        "gizmodorks_petg_petgtranslucentred_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -1334,41 +1104,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_petg_petgtransparent_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p`|`Gizmo Dorks PETG {color_name}`|`Transparent`|{"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False|
-|`gizmodorks_petg_petgtransparent_1000_175_p`|`PETG {color_name}`|`Transparent`|{"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                                     | Source template                 | Source color  | Axes / upstream                                                                                                                      |
+| ------------------------------------------------------ | ------------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p` | `Gizmo Dorks PETG {color_name}` | `Transparent` | {"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False |
+| `gizmodorks_petg_petgtransparent_1000_175_p`           | `PETG {color_name}`             | `Transparent` | {"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": "f0f8ff",
-    "gizmodorks_petg_petgtransparent_1000_175_p": "E4E7E5"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_petg_petgtransparent_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": 80,
-    "gizmodorks_petg_petgtransparent_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": null,
-    "gizmodorks_petg_petgtransparent_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": "f0f8ff",
+        "gizmodorks_petg_petgtransparent_1000_175_p": "E4E7E5"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": [230, 260],
+        "gizmodorks_petg_petgtransparent_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": 80,
+        "gizmodorks_petg_petgtransparent_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgtransparent_1000_175_p": null,
+        "gizmodorks_petg_petgtransparent_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -1376,41 +1138,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_petg_petgwhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_petg_gizmodorkspetgwhite_1000_175_p`|`Gizmo Dorks PETG {color_name}`|`White`|{"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False|
-|`gizmodorks_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------------ | ------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `gizmodorks_petg_gizmodorkspetgwhite_1000_175_p` | `Gizmo Dorks PETG {color_name}` | `White`      | {"source_file": "gizmodorks.json", "definition_index": 1, "weights": 1, "diameters": 2, "colors": 6, "compiled_records": 12} / False |
+| `gizmodorks_petg_petgwhite_1000_175_p`           | `PETG {color_name}`             | `White`      | {"source_file": "gizmodorks.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": "ffffff",
-    "gizmodorks_petg_petgwhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": [
-      230,
-      260
-    ],
-    "gizmodorks_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": 80,
-    "gizmodorks_petg_petgwhite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": null,
-    "gizmodorks_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": "ffffff",
+        "gizmodorks_petg_petgwhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": [230, 260],
+        "gizmodorks_petg_petgwhite_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": 80,
+        "gizmodorks_petg_petgwhite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_petg_gizmodorkspetgwhite_1000_175_p": null,
+        "gizmodorks_petg_petgwhite_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -1418,41 +1172,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p`|`Fluorescent PLA {color_name}`|`Blue (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Fluorescent Blue (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-
-
+| ID                                                                           | Source template                | Source color                              | Axes / upstream                                                                                                                       |
+| ---------------------------------------------------------------------------- | ------------------------------ | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p`           | `Fluorescent PLA {color_name}` | `Blue (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False  |
+| `gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Fluorescent Blue (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": "2E56F1",
-    "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": "00bfff"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": [
-      190,
-      230
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": [
-      190,
-      225
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": [
-      50,
-      70
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": "2E56F1",
+        "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": "00bfff"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": [
+            190, 230
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": [
+            190, 225
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": [
+            50, 70
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1460,41 +1210,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p`|`Fluorescent PLA {color_name}`|`Green (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Fluorescent Green (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-
-
+| ID                                                                            | Source template                | Source color                               | Axes / upstream                                                                                                                       |
+| ----------------------------------------------------------------------------- | ------------------------------ | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p`           | `Fluorescent PLA {color_name}` | `Green (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False  |
+| `gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Fluorescent Green (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": "9AEE6C",
-    "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": "39ff14"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": [
-      190,
-      230
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": [
-      190,
-      225
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": [
-      50,
-      70
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": "9AEE6C",
+        "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": "39ff14"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": [
+            190, 230
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": [
+            190, 225
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": [
+            50, 70
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1502,41 +1248,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p`|`Fluorescent PLA {color_name}`|`Orange (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Fluorescent Orange (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-
-
+| ID                                                                             | Source template                | Source color                                | Axes / upstream                                                                                                                       |
+| ------------------------------------------------------------------------------ | ------------------------------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p`           | `Fluorescent PLA {color_name}` | `Orange (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False  |
+| `gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Fluorescent Orange (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": "FF5F2E",
-    "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": "ff6600"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": [
-      190,
-      230
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": [
-      190,
-      225
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": [
-      50,
-      70
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": "FF5F2E",
+        "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": "ff6600"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": [
+            190, 230
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": [
+            190, 225
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": [
+            50, 70
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1544,41 +1286,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p`|`Fluorescent PLA {color_name}`|`Red (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Fluorescent Red (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-
-
+| ID                                                                          | Source template                | Source color                             | Axes / upstream                                                                                                                       |
+| --------------------------------------------------------------------------- | ------------------------------ | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p`           | `Fluorescent PLA {color_name}` | `Red (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False  |
+| `gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Fluorescent Red (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": "ED1536",
-    "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": "ff0040"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": [
-      190,
-      230
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": [
-      190,
-      225
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": [
-      50,
-      70
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": "ED1536",
+        "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": "ff0040"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": [
+            190, 230
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": [
+            190, 225
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": [
+            50, 70
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1586,41 +1324,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p`|`Fluorescent PLA {color_name}`|`Yellow (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Fluorescent Yellow (Black Light Reactive)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-
-
+| ID                                                                             | Source template                | Source color                                | Axes / upstream                                                                                                                       |
+| ------------------------------------------------------------------------------ | ------------------------------ | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p`           | `Fluorescent PLA {color_name}` | `Yellow (Black Light Reactive)`             | {"source_file": "gizmodorks.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False  |
+| `gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Fluorescent Yellow (Black Light Reactive)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": "FFFB00",
-    "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": "ccff00"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": [
-      190,
-      230
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": [
-      190,
-      225
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": null,
-    "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": [
-      50,
-      70
-    ],
-    "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": null
-  }
+    "color_hex": {
+        "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": "FFFB00",
+        "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": "ccff00"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": [
+            190, 230
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": [
+            190, 225
+        ]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": null,
+        "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": [
+            50, 70
+        ],
+        "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": null
+    }
 }
 ```
 
@@ -1628,41 +1362,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plabeige_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplabeige_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Beige`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plabeige_1000_175_p`|`PLA {color_name}`|`Beige`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplabeige_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Beige`      | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plabeige_1000_175_p`           | `PLA {color_name}`             | `Beige`      | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplabeige_1000_175_p": "f5f5dc",
-    "gizmodorks_pla_plabeige_1000_175_p": "E2C077"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplabeige_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plabeige_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplabeige_1000_175_p": 60,
-    "gizmodorks_pla_plabeige_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplabeige_1000_175_p": null,
-    "gizmodorks_pla_plabeige_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplabeige_1000_175_p": "f5f5dc",
+        "gizmodorks_pla_plabeige_1000_175_p": "E2C077"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplabeige_1000_175_p": [190, 225],
+        "gizmodorks_pla_plabeige_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplabeige_1000_175_p": 60,
+        "gizmodorks_pla_plabeige_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplabeige_1000_175_p": null,
+        "gizmodorks_pla_plabeige_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1670,37 +1396,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plablack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplablack_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Black`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplablack_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Black`      | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plablack_1000_175_p`           | `PLA {color_name}`             | `Black`      | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplablack_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plablack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplablack_1000_175_p": 60,
-    "gizmodorks_pla_plablack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplablack_1000_175_p": null,
-    "gizmodorks_pla_plablack_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplablack_1000_175_p": [190, 225],
+        "gizmodorks_pla_plablack_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplablack_1000_175_p": 60,
+        "gizmodorks_pla_plablack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplablack_1000_175_p": null,
+        "gizmodorks_pla_plablack_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1708,41 +1426,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plablue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplablue_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Blue`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplablue_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Blue`       | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plablue_1000_175_p`           | `PLA {color_name}`             | `Blue`       | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplablue_1000_175_p": "0066cc",
-    "gizmodorks_pla_plablue_1000_175_p": "2E56F1"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplablue_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plablue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplablue_1000_175_p": 60,
-    "gizmodorks_pla_plablue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplablue_1000_175_p": null,
-    "gizmodorks_pla_plablue_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplablue_1000_175_p": "0066cc",
+        "gizmodorks_pla_plablue_1000_175_p": "2E56F1"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplablue_1000_175_p": [190, 225],
+        "gizmodorks_pla_plablue_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplablue_1000_175_p": 60,
+        "gizmodorks_pla_plablue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplablue_1000_175_p": null,
+        "gizmodorks_pla_plablue_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1750,41 +1460,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plabrown_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplabrown_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Brown`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plabrown_1000_175_p`|`PLA {color_name}`|`Brown`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplabrown_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Brown`      | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plabrown_1000_175_p`           | `PLA {color_name}`             | `Brown`      | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplabrown_1000_175_p": "8b4513",
-    "gizmodorks_pla_plabrown_1000_175_p": "A6662E"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplabrown_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plabrown_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplabrown_1000_175_p": 60,
-    "gizmodorks_pla_plabrown_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplabrown_1000_175_p": null,
-    "gizmodorks_pla_plabrown_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplabrown_1000_175_p": "8b4513",
+        "gizmodorks_pla_plabrown_1000_175_p": "A6662E"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplabrown_1000_175_p": [190, 225],
+        "gizmodorks_pla_plabrown_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplabrown_1000_175_p": 60,
+        "gizmodorks_pla_plabrown_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplabrown_1000_175_p": null,
+        "gizmodorks_pla_plabrown_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1792,41 +1494,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_pladarkblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorkspladarkblue_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Dark Blue`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_pladarkblue_1000_175_p`|`PLA {color_name}`|`Dark Blue`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorkspladarkblue_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Dark Blue`  | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_pladarkblue_1000_175_p`           | `PLA {color_name}`             | `Dark Blue`  | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": "00008b",
-    "gizmodorks_pla_pladarkblue_1000_175_p": "2C3294"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_pladarkblue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": 60,
-    "gizmodorks_pla_pladarkblue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": null,
-    "gizmodorks_pla_pladarkblue_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": "00008b",
+        "gizmodorks_pla_pladarkblue_1000_175_p": "2C3294"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": [190, 225],
+        "gizmodorks_pla_pladarkblue_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": 60,
+        "gizmodorks_pla_pladarkblue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorkspladarkblue_1000_175_p": null,
+        "gizmodorks_pla_pladarkblue_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1834,41 +1528,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_pladarkbrown_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Dark Brown`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_pladarkbrown_1000_175_p`|`PLA {color_name}`|`Dark Brown`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                 | Source template                | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Dark Brown` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_pladarkbrown_1000_175_p`           | `PLA {color_name}`             | `Dark Brown` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": "654321",
-    "gizmodorks_pla_pladarkbrown_1000_175_p": "503529"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_pladarkbrown_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": 60,
-    "gizmodorks_pla_pladarkbrown_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": null,
-    "gizmodorks_pla_pladarkbrown_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": "654321",
+        "gizmodorks_pla_pladarkbrown_1000_175_p": "503529"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": [190, 225],
+        "gizmodorks_pla_pladarkbrown_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": 60,
+        "gizmodorks_pla_pladarkbrown_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorkspladarkbrown_1000_175_p": null,
+        "gizmodorks_pla_pladarkbrown_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1876,41 +1562,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `gizmodorks_pla_glowplainthedark_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Glow in the Dark`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_glowplainthedark_1000_175_p`|`Glow PLA {color_name}`|`In the Dark`|{"source_file": "gizmodorks.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-
-
+| ID                                                     | Source template                | Source color       | Axes / upstream                                                                                                                       |
+| ------------------------------------------------------ | ------------------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Glow in the Dark` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False |
+| `gizmodorks_pla_glowplainthedark_1000_175_p`           | `Glow PLA {color_name}`        | `In the Dark`      | {"source_file": "gizmodorks.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": "c8e6c9",
-    "gizmodorks_pla_glowplainthedark_1000_175_p": "F1E6B2"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_glowplainthedark_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": 60,
-    "gizmodorks_pla_glowplainthedark_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": null,
-    "gizmodorks_pla_glowplainthedark_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": "c8e6c9",
+        "gizmodorks_pla_glowplainthedark_1000_175_p": "F1E6B2"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": [190, 225],
+        "gizmodorks_pla_glowplainthedark_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": 60,
+        "gizmodorks_pla_glowplainthedark_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": null,
+        "gizmodorks_pla_glowplainthedark_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1918,41 +1594,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plagold_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplagold_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Gold`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plagold_1000_175_p`|`PLA {color_name}`|`Gold`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplagold_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Gold`       | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plagold_1000_175_p`           | `PLA {color_name}`             | `Gold`       | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplagold_1000_175_p": "d4af37",
-    "gizmodorks_pla_plagold_1000_175_p": "E3B145"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplagold_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plagold_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplagold_1000_175_p": 60,
-    "gizmodorks_pla_plagold_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplagold_1000_175_p": null,
-    "gizmodorks_pla_plagold_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplagold_1000_175_p": "d4af37",
+        "gizmodorks_pla_plagold_1000_175_p": "E3B145"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplagold_1000_175_p": [190, 225],
+        "gizmodorks_pla_plagold_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplagold_1000_175_p": 60,
+        "gizmodorks_pla_plagold_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplagold_1000_175_p": null,
+        "gizmodorks_pla_plagold_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -1960,41 +1628,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plagrassgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Grass Green`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plagrassgreen_1000_175_p`|`PLA {color_name}`|`Grass Green`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                  | Source template                | Source color  | Axes / upstream                                                                                                                        |
+| --------------------------------------------------- | ------------------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Grass Green` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plagrassgreen_1000_175_p`           | `PLA {color_name}`             | `Grass Green` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": "7cba3c",
-    "gizmodorks_pla_plagrassgreen_1000_175_p": "26A648"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plagrassgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": 60,
-    "gizmodorks_pla_plagrassgreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": null,
-    "gizmodorks_pla_plagrassgreen_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": "7cba3c",
+        "gizmodorks_pla_plagrassgreen_1000_175_p": "26A648"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": [190, 225],
+        "gizmodorks_pla_plagrassgreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": 60,
+        "gizmodorks_pla_plagrassgreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplagrassgreen_1000_175_p": null,
+        "gizmodorks_pla_plagrassgreen_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2002,41 +1662,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plagreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplagreen_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Green`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plagreen_1000_175_p`|`PLA {color_name}`|`Green`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplagreen_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Green`      | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plagreen_1000_175_p`           | `PLA {color_name}`             | `Green`      | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplagreen_1000_175_p": "228b22",
-    "gizmodorks_pla_plagreen_1000_175_p": "58C91B"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplagreen_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plagreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplagreen_1000_175_p": 60,
-    "gizmodorks_pla_plagreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplagreen_1000_175_p": null,
-    "gizmodorks_pla_plagreen_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplagreen_1000_175_p": "228b22",
+        "gizmodorks_pla_plagreen_1000_175_p": "58C91B"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplagreen_1000_175_p": [190, 225],
+        "gizmodorks_pla_plagreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplagreen_1000_175_p": 60,
+        "gizmodorks_pla_plagreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplagreen_1000_175_p": null,
+        "gizmodorks_pla_plagreen_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2044,41 +1696,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plagreen(translucent)_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Green (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plagreen(translucent)_1000_175_p`|`PLA {color_name}`|`Green (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                          | Source template                | Source color          | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------------- | ------------------------------ | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Green (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plagreen(translucent)_1000_175_p`           | `PLA {color_name}`             | `Green (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": "66cc66",
-    "gizmodorks_pla_plagreen(translucent)_1000_175_p": "58C91B"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plagreen(translucent)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": 60,
-    "gizmodorks_pla_plagreen(translucent)_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": null,
-    "gizmodorks_pla_plagreen(translucent)_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": "66cc66",
+        "gizmodorks_pla_plagreen(translucent)_1000_175_p": "58C91B"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": [190, 225],
+        "gizmodorks_pla_plagreen(translucent)_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": 60,
+        "gizmodorks_pla_plagreen(translucent)_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplagreen(translucent)_1000_175_p": null,
+        "gizmodorks_pla_plagreen(translucent)_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2086,41 +1730,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plagrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplagrey_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Grey`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplagrey_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Grey`       | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plagrey_1000_175_p`           | `PLA {color_name}`             | `Grey`       | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplagrey_1000_175_p": "808080",
-    "gizmodorks_pla_plagrey_1000_175_p": "6A6C6E"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplagrey_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plagrey_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplagrey_1000_175_p": 60,
-    "gizmodorks_pla_plagrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplagrey_1000_175_p": null,
-    "gizmodorks_pla_plagrey_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplagrey_1000_175_p": "808080",
+        "gizmodorks_pla_plagrey_1000_175_p": "6A6C6E"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplagrey_1000_175_p": [190, 225],
+        "gizmodorks_pla_plagrey_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplagrey_1000_175_p": 60,
+        "gizmodorks_pla_plagrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplagrey_1000_175_p": null,
+        "gizmodorks_pla_plagrey_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2128,41 +1764,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plalightyellow_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplalightyellow_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Light Yellow`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plalightyellow_1000_175_p`|`PLA {color_name}`|`Light Yellow`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                   | Source template                | Source color   | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplalightyellow_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Light Yellow` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plalightyellow_1000_175_p`           | `PLA {color_name}`             | `Light Yellow` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": "fffacd",
-    "gizmodorks_pla_plalightyellow_1000_175_p": "E4FF33"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plalightyellow_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": 60,
-    "gizmodorks_pla_plalightyellow_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": null,
-    "gizmodorks_pla_plalightyellow_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": "fffacd",
+        "gizmodorks_pla_plalightyellow_1000_175_p": "E4FF33"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": [190, 225],
+        "gizmodorks_pla_plalightyellow_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": 60,
+        "gizmodorks_pla_plalightyellow_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplalightyellow_1000_175_p": null,
+        "gizmodorks_pla_plalightyellow_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2170,41 +1798,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plaorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplaorange_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Orange`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plaorange_1000_175_p`|`PLA {color_name}`|`Orange`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplaorange_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Orange`     | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plaorange_1000_175_p`           | `PLA {color_name}`             | `Orange`     | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplaorange_1000_175_p": "ff8c00",
-    "gizmodorks_pla_plaorange_1000_175_p": "FD9106"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplaorange_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plaorange_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplaorange_1000_175_p": 60,
-    "gizmodorks_pla_plaorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplaorange_1000_175_p": null,
-    "gizmodorks_pla_plaorange_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplaorange_1000_175_p": "ff8c00",
+        "gizmodorks_pla_plaorange_1000_175_p": "FD9106"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplaorange_1000_175_p": [190, 225],
+        "gizmodorks_pla_plaorange_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplaorange_1000_175_p": 60,
+        "gizmodorks_pla_plaorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplaorange_1000_175_p": null,
+        "gizmodorks_pla_plaorange_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2212,45 +1832,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plaorange(translucent)_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Orange (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plaorange(translucent)_1000_175_p`|`PLA {color_name}`|`Orange (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                           | Source template                | Source color           | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------------ | ------------------------------ | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Orange (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plaorange(translucent)_1000_175_p`           | `PLA {color_name}`             | `Orange (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": "ffaa55",
-    "gizmodorks_pla_plaorange(translucent)_1000_175_p": "F67405"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plaorange(translucent)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": 60,
-    "gizmodorks_pla_plaorange(translucent)_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": null,
-    "gizmodorks_pla_plaorange(translucent)_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "translucent": {
-    "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": true,
-    "gizmodorks_pla_plaorange(translucent)_1000_175_p": false
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": "ffaa55",
+        "gizmodorks_pla_plaorange(translucent)_1000_175_p": "F67405"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": [
+            190, 225
+        ],
+        "gizmodorks_pla_plaorange(translucent)_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": 60,
+        "gizmodorks_pla_plaorange(translucent)_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": null,
+        "gizmodorks_pla_plaorange(translucent)_1000_175_p": [50, 70]
+    },
+    "translucent": {
+        "gizmodorks_pla_gizmodorksplaorange(translucent)_1000_175_p": true,
+        "gizmodorks_pla_plaorange(translucent)_1000_175_p": false
+    }
 }
 ```
 
@@ -2258,41 +1872,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plapink_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplapink_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Pink`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plapink_1000_175_p`|`PLA {color_name}`|`Pink`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                            | Source template                | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplapink_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Pink`       | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plapink_1000_175_p`           | `PLA {color_name}`             | `Pink`       | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplapink_1000_175_p": "ff69b4",
-    "gizmodorks_pla_plapink_1000_175_p": "FFC8C9"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplapink_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plapink_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplapink_1000_175_p": 60,
-    "gizmodorks_pla_plapink_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplapink_1000_175_p": null,
-    "gizmodorks_pla_plapink_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplapink_1000_175_p": "ff69b4",
+        "gizmodorks_pla_plapink_1000_175_p": "FFC8C9"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplapink_1000_175_p": [190, 225],
+        "gizmodorks_pla_plapink_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplapink_1000_175_p": 60,
+        "gizmodorks_pla_plapink_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplapink_1000_175_p": null,
+        "gizmodorks_pla_plapink_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2300,41 +1906,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plapink(translucent)_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Pink (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plapink(translucent)_1000_175_p`|`PLA {color_name}`|`Pink (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                         | Source template                | Source color         | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------------- | ------------------------------ | -------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Pink (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plapink(translucent)_1000_175_p`           | `PLA {color_name}`             | `Pink (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": "ff99cc",
-    "gizmodorks_pla_plapink(translucent)_1000_175_p": "FF72B6"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plapink(translucent)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": 60,
-    "gizmodorks_pla_plapink(translucent)_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": null,
-    "gizmodorks_pla_plapink(translucent)_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": "ff99cc",
+        "gizmodorks_pla_plapink(translucent)_1000_175_p": "FF72B6"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": [190, 225],
+        "gizmodorks_pla_plapink(translucent)_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": 60,
+        "gizmodorks_pla_plapink(translucent)_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplapink(translucent)_1000_175_p": null,
+        "gizmodorks_pla_plapink(translucent)_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2342,41 +1940,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plapinkrose_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplapinkrose_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Pink Rose`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plapinkrose_1000_175_p`|`PLA {color_name}`|`Pink Rose`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplapinkrose_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Pink Rose`  | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plapinkrose_1000_175_p`           | `PLA {color_name}`             | `Pink Rose`  | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": "e75480",
-    "gizmodorks_pla_plapinkrose_1000_175_p": "C90D6E"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plapinkrose_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": 60,
-    "gizmodorks_pla_plapinkrose_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": null,
-    "gizmodorks_pla_plapinkrose_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": "e75480",
+        "gizmodorks_pla_plapinkrose_1000_175_p": "C90D6E"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": [190, 225],
+        "gizmodorks_pla_plapinkrose_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": 60,
+        "gizmodorks_pla_plapinkrose_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplapinkrose_1000_175_p": null,
+        "gizmodorks_pla_plapinkrose_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2384,41 +1974,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plapurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplapurple_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Purple`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plapurple_1000_175_p`|`PLA {color_name}`|`Purple`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplapurple_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Purple`     | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plapurple_1000_175_p`           | `PLA {color_name}`             | `Purple`     | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplapurple_1000_175_p": "800080",
-    "gizmodorks_pla_plapurple_1000_175_p": "963877"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplapurple_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plapurple_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplapurple_1000_175_p": 60,
-    "gizmodorks_pla_plapurple_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplapurple_1000_175_p": null,
-    "gizmodorks_pla_plapurple_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplapurple_1000_175_p": "800080",
+        "gizmodorks_pla_plapurple_1000_175_p": "963877"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplapurple_1000_175_p": [190, 225],
+        "gizmodorks_pla_plapurple_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplapurple_1000_175_p": 60,
+        "gizmodorks_pla_plapurple_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplapurple_1000_175_p": null,
+        "gizmodorks_pla_plapurple_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2426,41 +2008,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plapurple(translucent)_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Purple (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plapurple(translucent)_1000_175_p`|`PLA {color_name}`|`Purple (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                           | Source template                | Source color           | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------------ | ------------------------------ | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Purple (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plapurple(translucent)_1000_175_p`           | `PLA {color_name}`             | `Purple (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": "bb66bb",
-    "gizmodorks_pla_plapurple(translucent)_1000_175_p": "C80181"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plapurple(translucent)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": 60,
-    "gizmodorks_pla_plapurple(translucent)_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": null,
-    "gizmodorks_pla_plapurple(translucent)_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": "bb66bb",
+        "gizmodorks_pla_plapurple(translucent)_1000_175_p": "C80181"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": [
+            190, 225
+        ],
+        "gizmodorks_pla_plapurple(translucent)_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": 60,
+        "gizmodorks_pla_plapurple(translucent)_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplapurple(translucent)_1000_175_p": null,
+        "gizmodorks_pla_plapurple(translucent)_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2468,41 +2044,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plared_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplared_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Red`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                           | Source template                | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplared_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Red`        | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plared_1000_175_p`           | `PLA {color_name}`             | `Red`        | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplared_1000_175_p": "cc0000",
-    "gizmodorks_pla_plared_1000_175_p": "E20010"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplared_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plared_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplared_1000_175_p": 60,
-    "gizmodorks_pla_plared_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplared_1000_175_p": null,
-    "gizmodorks_pla_plared_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplared_1000_175_p": "cc0000",
+        "gizmodorks_pla_plared_1000_175_p": "E20010"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplared_1000_175_p": [190, 225],
+        "gizmodorks_pla_plared_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplared_1000_175_p": 60,
+        "gizmodorks_pla_plared_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplared_1000_175_p": null,
+        "gizmodorks_pla_plared_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2510,41 +2078,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plared(translucent)_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Red (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plared(translucent)_1000_175_p`|`PLA {color_name}`|`Red (Translucent)`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                        | Source template                | Source color        | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------- | ------------------------------ | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Red (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plared(translucent)_1000_175_p`           | `PLA {color_name}`             | `Red (Translucent)` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": "ff4444",
-    "gizmodorks_pla_plared(translucent)_1000_175_p": "C01616"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plared(translucent)_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": 60,
-    "gizmodorks_pla_plared(translucent)_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": null,
-    "gizmodorks_pla_plared(translucent)_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": "ff4444",
+        "gizmodorks_pla_plared(translucent)_1000_175_p": "C01616"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": [190, 225],
+        "gizmodorks_pla_plared(translucent)_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": 60,
+        "gizmodorks_pla_plared(translucent)_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplared(translucent)_1000_175_p": null,
+        "gizmodorks_pla_plared(translucent)_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2552,41 +2112,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plaredlava_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplaredlava_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Red Lava`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plaredlava_1000_175_p`|`PLA {color_name}`|`Red Lava`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                               | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplaredlava_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Red Lava`   | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plaredlava_1000_175_p`           | `PLA {color_name}`             | `Red Lava`   | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": "b22222",
-    "gizmodorks_pla_plaredlava_1000_175_p": "DF3303"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plaredlava_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": 60,
-    "gizmodorks_pla_plaredlava_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": null,
-    "gizmodorks_pla_plaredlava_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": "b22222",
+        "gizmodorks_pla_plaredlava_1000_175_p": "DF3303"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": [190, 225],
+        "gizmodorks_pla_plaredlava_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": 60,
+        "gizmodorks_pla_plaredlava_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplaredlava_1000_175_p": null,
+        "gizmodorks_pla_plaredlava_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2594,41 +2146,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plasilver_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplasilver_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Silver`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plasilver_1000_175_p`|`PLA {color_name}`|`Silver`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplasilver_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Silver`     | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plasilver_1000_175_p`           | `PLA {color_name}`             | `Silver`     | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplasilver_1000_175_p": "c0c0c0",
-    "gizmodorks_pla_plasilver_1000_175_p": "818184"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplasilver_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plasilver_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplasilver_1000_175_p": 60,
-    "gizmodorks_pla_plasilver_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplasilver_1000_175_p": null,
-    "gizmodorks_pla_plasilver_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplasilver_1000_175_p": "c0c0c0",
+        "gizmodorks_pla_plasilver_1000_175_p": "818184"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplasilver_1000_175_p": [190, 225],
+        "gizmodorks_pla_plasilver_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplasilver_1000_175_p": 60,
+        "gizmodorks_pla_plasilver_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplasilver_1000_175_p": null,
+        "gizmodorks_pla_plasilver_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2636,41 +2180,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_platransparent_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplatransparent_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Transparent`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_platransparent_1000_175_p`|`PLA {color_name}`|`Transparent`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                                   | Source template                | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplatransparent_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Transparent` | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_platransparent_1000_175_p`           | `PLA {color_name}`             | `Transparent` | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": "f0f8ff",
-    "gizmodorks_pla_platransparent_1000_175_p": "E4E7E5"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_platransparent_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": 60,
-    "gizmodorks_pla_platransparent_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": null,
-    "gizmodorks_pla_platransparent_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": "f0f8ff",
+        "gizmodorks_pla_platransparent_1000_175_p": "E4E7E5"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": [190, 225],
+        "gizmodorks_pla_platransparent_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": 60,
+        "gizmodorks_pla_platransparent_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplatransparent_1000_175_p": null,
+        "gizmodorks_pla_platransparent_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2678,41 +2214,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plaviolet_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplaviolet_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Violet`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plaviolet_1000_175_p`|`PLA {color_name}`|`Violet`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplaviolet_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Violet`     | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plaviolet_1000_175_p`           | `PLA {color_name}`             | `Violet`     | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": "8f00ff",
-    "gizmodorks_pla_plaviolet_1000_175_p": "D6ABFF"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plaviolet_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": 60,
-    "gizmodorks_pla_plaviolet_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": null,
-    "gizmodorks_pla_plaviolet_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": "8f00ff",
+        "gizmodorks_pla_plaviolet_1000_175_p": "D6ABFF"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": [190, 225],
+        "gizmodorks_pla_plaviolet_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": 60,
+        "gizmodorks_pla_plaviolet_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplaviolet_1000_175_p": null,
+        "gizmodorks_pla_plaviolet_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2720,41 +2248,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_plawhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplawhite_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`White`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                             | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplawhite_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `White`      | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_plawhite_1000_175_p`           | `PLA {color_name}`             | `White`      | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplawhite_1000_175_p": "ffffff",
-    "gizmodorks_pla_plawhite_1000_175_p": "EFE8D8"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplawhite_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_plawhite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplawhite_1000_175_p": 60,
-    "gizmodorks_pla_plawhite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplawhite_1000_175_p": null,
-    "gizmodorks_pla_plawhite_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplawhite_1000_175_p": "ffffff",
+        "gizmodorks_pla_plawhite_1000_175_p": "EFE8D8"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplawhite_1000_175_p": [190, 225],
+        "gizmodorks_pla_plawhite_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplawhite_1000_175_p": 60,
+        "gizmodorks_pla_plawhite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplawhite_1000_175_p": null,
+        "gizmodorks_pla_plawhite_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2762,41 +2282,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `gizmodorks_pla_playellow_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`gizmodorks_pla_gizmodorksplayellow_1000_175_p`|`Gizmo Dorks PLA {color_name}`|`Yellow`|{"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False|
-|`gizmodorks_pla_playellow_1000_175_p`|`PLA {color_name}`|`Yellow`|{"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False|
+| ID                                              | Source template                | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `gizmodorks_pla_gizmodorksplayellow_1000_175_p` | `Gizmo Dorks PLA {color_name}` | `Yellow`     | {"source_file": "gizmodorks.json", "definition_index": 0, "weights": 1, "diameters": 2, "colors": 41, "compiled_records": 82} / False  |
+| `gizmodorks_pla_playellow_1000_175_p`           | `PLA {color_name}`             | `Yellow`     | {"source_file": "gizmodorks.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 34, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "gizmodorks_pla_gizmodorksplayellow_1000_175_p": "ffd700",
-    "gizmodorks_pla_playellow_1000_175_p": "FBE200"
-  },
-  "extruder_temp_range": {
-    "gizmodorks_pla_gizmodorksplayellow_1000_175_p": [
-      190,
-      225
-    ],
-    "gizmodorks_pla_playellow_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "gizmodorks_pla_gizmodorksplayellow_1000_175_p": 60,
-    "gizmodorks_pla_playellow_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "gizmodorks_pla_gizmodorksplayellow_1000_175_p": null,
-    "gizmodorks_pla_playellow_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "gizmodorks_pla_gizmodorksplayellow_1000_175_p": "ffd700",
+        "gizmodorks_pla_playellow_1000_175_p": "FBE200"
+    },
+    "extruder_temp_range": {
+        "gizmodorks_pla_gizmodorksplayellow_1000_175_p": [190, 225],
+        "gizmodorks_pla_playellow_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "gizmodorks_pla_gizmodorksplayellow_1000_175_p": 60,
+        "gizmodorks_pla_playellow_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "gizmodorks_pla_gizmodorksplayellow_1000_175_p": null,
+        "gizmodorks_pla_playellow_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -2804,834 +2316,669 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "gizmodorks_abs_absblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_abspurple_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plagold_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absdarkblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_petg_petgblack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": 80,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/petg-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_petg_petgtransparent_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": 80,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/petg-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_abssilver_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plaviolet_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_petg_petgtranslucentblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": 80,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/petg-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plawhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absredlava_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absdarkpurple_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absyellow_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plaorange_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_playellow_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_abspink_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plaredlava_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plapurple(translucent)_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_abswhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plagreen(translucent)_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_abstransparent_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plapink(translucent)_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plablue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absred_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plared_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_petg_petgtranslucentgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": 80,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/petg-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plagrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_pladarkblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absgrassgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_petg_petgwhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": 80,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/petg-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absgrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plasilver_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plabrown_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absbeige_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plapinkrose_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plablack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_pladarkbrown_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plagreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absblack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_petg_petgtranslucentred_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": 80,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/petg-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_platransparent_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plapink_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absbrown_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plabeige_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absconductiveblack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_abspinkrose_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plalightyellow_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plagrassgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absviolet_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plaorange(translucent)_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plapurple_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absgold_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_pla_plared(translucent)_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          190,
-          225
-        ],
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/pla-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "gizmodorks_abs_absorange_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": 110,
-        "bed_temp_range": null
-      },
-      "source": "https://gizmodorks.com/abs-3d-printer-filament/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "gizmodorks_abs_absblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_abspurple_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plagold_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absdarkblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_petg_petgblack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 260],
+                "bed_temp": 80,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/petg-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_petg_petgtransparent_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 260],
+                "bed_temp": 80,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/petg-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_abssilver_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plaviolet_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_petg_petgtranslucentblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 260],
+                "bed_temp": 80,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/petg-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plawhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absredlava_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absdarkpurple_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absyellow_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plaorange_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_playellow_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_abspink_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plaredlava_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plapurple(translucent)_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_abswhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plagreen(translucent)_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_abstransparent_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plapink(translucent)_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plablue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absred_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plared_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_petg_petgtranslucentgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 260],
+                "bed_temp": 80,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/petg-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plagrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_pladarkblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absgrassgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_petg_petgwhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 260],
+                "bed_temp": 80,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/petg-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absgrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plasilver_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plabrown_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absbeige_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plapinkrose_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plablack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_pladarkbrown_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plagreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absblack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_petg_petgtranslucentred_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 260],
+                "bed_temp": 80,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/petg-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_platransparent_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plapink_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absbrown_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plabeige_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absconductiveblack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_abspinkrose_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plalightyellow_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plagrassgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absviolet_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plaorange(translucent)_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plapurple_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absgold_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_pla_plared(translucent)_1000_175_p",
+            "values": {
+                "extruder_temp_range": [190, 225],
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/pla-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "gizmodorks_abs_absorange_1000_175_p",
+            "values": {
+                "extruder_temp_range": [230, 250],
+                "bed_temp": 110,
+                "bed_temp_range": null
+            },
+            "source": "https://gizmodorks.com/abs-3d-printer-filament/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,26 +25,23 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_10000_285_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_10000_285_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                          | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_10000_285_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_10000_285_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_10000_285_p": "FF5786",
-    "francofil_pla_plapinkral4003_10000_285_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_10000_285_p": null,
-    "francofil_pla_plapinkral4003_10000_285_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_10000_285_p": "FF5786",
+        "francofil_pla_plapinkral4003_10000_285_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_10000_285_p": null,
+        "francofil_pla_plapinkral4003_10000_285_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -52,26 +49,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_500_175_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_500_175_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                        | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_500_175_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_500_175_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_500_175_p": "FF5786",
-    "francofil_pla_plapinkral4003_500_175_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_500_175_p": null,
-    "francofil_pla_plapinkral4003_500_175_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_500_175_p": "FF5786",
+        "francofil_pla_plapinkral4003_500_175_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_500_175_p": null,
+        "francofil_pla_plapinkral4003_500_175_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -79,26 +73,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_500_285_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_500_285_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                        | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_500_285_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_500_285_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_500_285_p": "FF5786",
-    "francofil_pla_plapinkral4003_500_285_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_500_285_p": null,
-    "francofil_pla_plapinkral4003_500_285_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_500_285_p": "FF5786",
+        "francofil_pla_plapinkral4003_500_285_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_500_285_p": null,
+        "francofil_pla_plapinkral4003_500_285_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -106,26 +97,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_750_175_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_750_175_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                        | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_750_175_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_750_175_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_750_175_p": "FF5786",
-    "francofil_pla_plapinkral4003_750_175_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_750_175_p": null,
-    "francofil_pla_plapinkral4003_750_175_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_750_175_p": "FF5786",
+        "francofil_pla_plapinkral4003_750_175_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_750_175_p": null,
+        "francofil_pla_plapinkral4003_750_175_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -133,26 +121,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_5000_285_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_5000_285_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                         | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_5000_285_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_5000_285_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_5000_285_p": "FF5786",
-    "francofil_pla_plapinkral4003_5000_285_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_5000_285_p": null,
-    "francofil_pla_plapinkral4003_5000_285_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_5000_285_p": "FF5786",
+        "francofil_pla_plapinkral4003_5000_285_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_5000_285_p": null,
+        "francofil_pla_plapinkral4003_5000_285_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -160,26 +145,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_1000_285_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_1000_285_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                         | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_1000_285_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_1000_285_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_1000_285_p": "FF5786",
-    "francofil_pla_plapinkral4003_1000_285_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_1000_285_p": null,
-    "francofil_pla_plapinkral4003_1000_285_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_1000_285_p": "FF5786",
+        "francofil_pla_plapinkral4003_1000_285_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_1000_285_p": null,
+        "francofil_pla_plapinkral4003_1000_285_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -187,26 +169,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_750_285_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_750_285_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                        | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_750_285_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_750_285_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_750_285_p": "FF5786",
-    "francofil_pla_plapinkral4003_750_285_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_750_285_p": null,
-    "francofil_pla_plapinkral4003_750_285_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_750_285_p": "FF5786",
+        "francofil_pla_plapinkral4003_750_285_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_750_285_p": null,
+        "francofil_pla_plapinkral4003_750_285_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -214,26 +193,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_5000_175_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_5000_175_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                         | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_5000_175_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_5000_175_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_5000_175_p": "FF5786",
-    "francofil_pla_plapinkral4003_5000_175_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_5000_175_p": null,
-    "francofil_pla_plapinkral4003_5000_175_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_5000_175_p": "FF5786",
+        "francofil_pla_plapinkral4003_5000_175_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_5000_175_p": null,
+        "francofil_pla_plapinkral4003_5000_175_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -241,26 +217,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_1000_175_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_1000_175_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                         | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_1000_175_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_1000_175_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_1000_175_p": "FF5786",
-    "francofil_pla_plapinkral4003_1000_175_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_1000_175_p": null,
-    "francofil_pla_plapinkral4003_1000_175_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_1000_175_p": "FF5786",
+        "francofil_pla_plapinkral4003_1000_175_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_1000_175_p": null,
+        "francofil_pla_plapinkral4003_1000_175_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -268,26 +241,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`francofil_pla_plapink-ral4003_10000_175_p`|`PLA {color_name}`|`Pink - RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-|`francofil_pla_plapinkral4003_10000_175_p`|`PLA {color_name}`|`Pink RAL 4003`|{"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False|
-
-
+| ID                                          | Source template    | Source color      | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------ | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `francofil_pla_plapink-ral4003_10000_175_p` | `PLA {color_name}` | `Pink - RAL 4003` | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
+| `francofil_pla_plapinkral4003_10000_175_p`  | `PLA {color_name}` | `Pink RAL 4003`   | {"source_file": "francofil.json", "definition_index": 0, "weights": 5, "diameters": 2, "colors": 58, "compiled_records": 580} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "francofil_pla_plapink-ral4003_10000_175_p": "FF5786",
-    "francofil_pla_plapinkral4003_10000_175_p": "C63678"
-  },
-  "codes": {
-    "francofil_pla_plapink-ral4003_10000_175_p": null,
-    "francofil_pla_plapinkral4003_10000_175_p": [
-      "PLA-6019-1"
-    ]
-  }
+    "color_hex": {
+        "francofil_pla_plapink-ral4003_10000_175_p": "FF5786",
+        "francofil_pla_plapinkral4003_10000_175_p": "C63678"
+    },
+    "codes": {
+        "francofil_pla_plapink-ral4003_10000_175_p": null,
+        "francofil_pla_plapinkral4003_10000_175_p": ["PLA-6019-1"]
+    }
 }
 ```
 
@@ -295,8 +265,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

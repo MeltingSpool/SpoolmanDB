@@ -12,17 +12,16 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Current first-party evidence
 
-
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`teqstone_pla_glowplagreen_1000_175_p`|`teqstone_pla_glowgreen_1000_175_p`|`teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Green::PLA::1000::1.75::plastic::False`|
-|`teqstone_pla_glowplaorange_1000_175_p`|`teqstone_pla_gloworange_1000_175_p`|`teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Orange::PLA::1000::1.75::plastic::False`|
-|`teqstone_pla_marbleplabrown_1000_175_p`|`teqstone_pla_marblebrown_1000_175_p`|`teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Brown::PLA::1000::1.75::plastic::False`|
-|`teqstone_pla_marbleplagrey_1000_175_p`|`teqstone_pla_marblegrey_1000_175_p`|`teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Grey::PLA::1000::1.75::plastic::False`|
-|`teqstone_pla_silkplacopper_1000_175_p`|`teqstone_pla_silkcopper_1000_175_p`|`teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Copper::PLA::1000::1.75::plastic::False`|
-|`teqstone_pla_silkplagold_1000_175_p`|`teqstone_pla_silkgold_1000_175_p`|`teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`|
+| Retired ID                               | Survivor                              | Original baseline key                                                                                 |
+| ---------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_glowplagreen_1000_175_p`   | `teqstone_pla_glowgreen_1000_175_p`   | `teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Green::PLA::1000::1.75::plastic::False`     |
+| `teqstone_pla_glowplaorange_1000_175_p`  | `teqstone_pla_gloworange_1000_175_p`  | `teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Orange::PLA::1000::1.75::plastic::False`    |
+| `teqstone_pla_marbleplabrown_1000_175_p` | `teqstone_pla_marblebrown_1000_175_p` | `teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Brown::PLA::1000::1.75::plastic::False` |
+| `teqstone_pla_marbleplagrey_1000_175_p`  | `teqstone_pla_marblegrey_1000_175_p`  | `teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Grey::PLA::1000::1.75::plastic::False`  |
+| `teqstone_pla_silkplacopper_1000_175_p`  | `teqstone_pla_silkcopper_1000_175_p`  | `teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Copper::PLA::1000::1.75::plastic::False`    |
+| `teqstone_pla_silkplagold_1000_175_p`    | `teqstone_pla_silkgold_1000_175_p`    | `teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`      |
 
 ## Per-group decisions and unresolved metadata
 
@@ -30,40 +29,29 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `teqstone_pla_glowgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`teqstone_pla_glowgreen_1000_175_p`|`Glow {color_name}`|`Green`|{"source_file": "teqstone.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`teqstone_pla_glowplagreen_1000_175_p`|`Glow PLA {color_name}`|`Green`|{"source_file": "teqstone.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_glowgreen_1000_175_p`    | `Glow {color_name}`     | `Green`      | {"source_file": "teqstone.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True   |
+| `teqstone_pla_glowplagreen_1000_175_p` | `Glow PLA {color_name}` | `Green`      | {"source_file": "teqstone.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "teqstone_pla_glowgreen_1000_175_p": "ADFF2F",
-    "teqstone_pla_glowplagreen_1000_175_p": "39FF14"
-  },
-  "extruder_temp_range": {
-    "teqstone_pla_glowgreen_1000_175_p": [
-      190,
-      230
-    ],
-    "teqstone_pla_glowplagreen_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "teqstone_pla_glowgreen_1000_175_p": [
-      50,
-      70
-    ],
-    "teqstone_pla_glowplagreen_1000_175_p": [
-      0,
-      60
-    ]
-  }
+    "color_hex": {
+        "teqstone_pla_glowgreen_1000_175_p": "ADFF2F",
+        "teqstone_pla_glowplagreen_1000_175_p": "39FF14"
+    },
+    "extruder_temp_range": {
+        "teqstone_pla_glowgreen_1000_175_p": [190, 230],
+        "teqstone_pla_glowplagreen_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "teqstone_pla_glowgreen_1000_175_p": [50, 70],
+        "teqstone_pla_glowplagreen_1000_175_p": [0, 60]
+    }
 }
 ```
 
@@ -71,40 +59,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `teqstone_pla_gloworange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`teqstone_pla_gloworange_1000_175_p`|`Glow {color_name}`|`Orange`|{"source_file": "teqstone.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`teqstone_pla_glowplaorange_1000_175_p`|`Glow PLA {color_name}`|`Orange`|{"source_file": "teqstone.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_gloworange_1000_175_p`    | `Glow {color_name}`     | `Orange`     | {"source_file": "teqstone.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True   |
+| `teqstone_pla_glowplaorange_1000_175_p` | `Glow PLA {color_name}` | `Orange`     | {"source_file": "teqstone.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "teqstone_pla_gloworange_1000_175_p": "FFAA00",
-    "teqstone_pla_glowplaorange_1000_175_p": "FF4500"
-  },
-  "extruder_temp_range": {
-    "teqstone_pla_gloworange_1000_175_p": [
-      190,
-      230
-    ],
-    "teqstone_pla_glowplaorange_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "teqstone_pla_gloworange_1000_175_p": [
-      50,
-      70
-    ],
-    "teqstone_pla_glowplaorange_1000_175_p": [
-      0,
-      60
-    ]
-  }
+    "color_hex": {
+        "teqstone_pla_gloworange_1000_175_p": "FFAA00",
+        "teqstone_pla_glowplaorange_1000_175_p": "FF4500"
+    },
+    "extruder_temp_range": {
+        "teqstone_pla_gloworange_1000_175_p": [190, 230],
+        "teqstone_pla_glowplaorange_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "teqstone_pla_gloworange_1000_175_p": [50, 70],
+        "teqstone_pla_glowplaorange_1000_175_p": [0, 60]
+    }
 }
 ```
 
@@ -112,34 +89,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `teqstone_pla_marblebrown_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`teqstone_pla_marblebrown_1000_175_p`|`Marble {color_name}`|`Brown`|{"source_file": "teqstone.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
-|`teqstone_pla_marbleplabrown_1000_175_p`|`Marble PLA {color_name}`|`Brown`|{"source_file": "teqstone.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                       | Source template           | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_marblebrown_1000_175_p`    | `Marble {color_name}`     | `Brown`      | {"source_file": "teqstone.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True   |
+| `teqstone_pla_marbleplabrown_1000_175_p` | `Marble PLA {color_name}` | `Brown`      | {"source_file": "teqstone.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "teqstone_pla_marblebrown_1000_175_p": "8B6914",
-    "teqstone_pla_marbleplabrown_1000_175_p": "D2B48C"
-  },
-  "bed_temp_range": {
-    "teqstone_pla_marblebrown_1000_175_p": [
-      50,
-      60
-    ],
-    "teqstone_pla_marbleplabrown_1000_175_p": [
-      0,
-      60
-    ]
-  },
-  "pattern": {
-    "teqstone_pla_marblebrown_1000_175_p": "marble",
-    "teqstone_pla_marbleplabrown_1000_175_p": null
-  }
+    "color_hex": {
+        "teqstone_pla_marblebrown_1000_175_p": "8B6914",
+        "teqstone_pla_marbleplabrown_1000_175_p": "D2B48C"
+    },
+    "bed_temp_range": {
+        "teqstone_pla_marblebrown_1000_175_p": [50, 60],
+        "teqstone_pla_marbleplabrown_1000_175_p": [0, 60]
+    },
+    "pattern": {
+        "teqstone_pla_marblebrown_1000_175_p": "marble",
+        "teqstone_pla_marbleplabrown_1000_175_p": null
+    }
 }
 ```
 
@@ -147,34 +119,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `teqstone_pla_marblegrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`teqstone_pla_marblegrey_1000_175_p`|`Marble {color_name}`|`Grey`|{"source_file": "teqstone.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
-|`teqstone_pla_marbleplagrey_1000_175_p`|`Marble PLA {color_name}`|`Grey`|{"source_file": "teqstone.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                      | Source template           | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_marblegrey_1000_175_p`    | `Marble {color_name}`     | `Grey`       | {"source_file": "teqstone.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True   |
+| `teqstone_pla_marbleplagrey_1000_175_p` | `Marble PLA {color_name}` | `Grey`       | {"source_file": "teqstone.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "teqstone_pla_marblegrey_1000_175_p": "808080",
-    "teqstone_pla_marbleplagrey_1000_175_p": "B0B0B0"
-  },
-  "bed_temp_range": {
-    "teqstone_pla_marblegrey_1000_175_p": [
-      50,
-      60
-    ],
-    "teqstone_pla_marbleplagrey_1000_175_p": [
-      0,
-      60
-    ]
-  },
-  "pattern": {
-    "teqstone_pla_marblegrey_1000_175_p": "marble",
-    "teqstone_pla_marbleplagrey_1000_175_p": null
-  }
+    "color_hex": {
+        "teqstone_pla_marblegrey_1000_175_p": "808080",
+        "teqstone_pla_marbleplagrey_1000_175_p": "B0B0B0"
+    },
+    "bed_temp_range": {
+        "teqstone_pla_marblegrey_1000_175_p": [50, 60],
+        "teqstone_pla_marbleplagrey_1000_175_p": [0, 60]
+    },
+    "pattern": {
+        "teqstone_pla_marblegrey_1000_175_p": "marble",
+        "teqstone_pla_marbleplagrey_1000_175_p": null
+    }
 }
 ```
 
@@ -182,30 +149,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `teqstone_pla_silkcopper_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`teqstone_pla_silkcopper_1000_175_p`|`Silk {color_name}`|`Copper`|{"source_file": "teqstone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`teqstone_pla_silkplacopper_1000_175_p`|`Silk PLA {color_name}`|`Copper`|{"source_file": "teqstone.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_silkcopper_1000_175_p`    | `Silk {color_name}`     | `Copper`     | {"source_file": "teqstone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True   |
+| `teqstone_pla_silkplacopper_1000_175_p` | `Silk PLA {color_name}` | `Copper`     | {"source_file": "teqstone.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "bed_temp_range": {
-    "teqstone_pla_silkcopper_1000_175_p": [
-      50,
-      60
-    ],
-    "teqstone_pla_silkplacopper_1000_175_p": [
-      0,
-      60
-    ]
-  },
-  "finish": {
-    "teqstone_pla_silkcopper_1000_175_p": "glossy",
-    "teqstone_pla_silkplacopper_1000_175_p": null
-  }
+    "bed_temp_range": {
+        "teqstone_pla_silkcopper_1000_175_p": [50, 60],
+        "teqstone_pla_silkplacopper_1000_175_p": [0, 60]
+    },
+    "finish": {
+        "teqstone_pla_silkcopper_1000_175_p": "glossy",
+        "teqstone_pla_silkplacopper_1000_175_p": null
+    }
 }
 ```
 
@@ -213,34 +175,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `teqstone_pla_silkgold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`teqstone_pla_silkgold_1000_175_p`|`Silk {color_name}`|`Gold`|{"source_file": "teqstone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`teqstone_pla_silkplagold_1000_175_p`|`Silk PLA {color_name}`|`Gold`|{"source_file": "teqstone.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `teqstone_pla_silkgold_1000_175_p`    | `Silk {color_name}`     | `Gold`       | {"source_file": "teqstone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True   |
+| `teqstone_pla_silkplagold_1000_175_p` | `Silk PLA {color_name}` | `Gold`       | {"source_file": "teqstone.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "teqstone_pla_silkgold_1000_175_p": "D4AF37",
-    "teqstone_pla_silkplagold_1000_175_p": "D4A017"
-  },
-  "bed_temp_range": {
-    "teqstone_pla_silkgold_1000_175_p": [
-      50,
-      60
-    ],
-    "teqstone_pla_silkplagold_1000_175_p": [
-      0,
-      60
-    ]
-  },
-  "finish": {
-    "teqstone_pla_silkgold_1000_175_p": "glossy",
-    "teqstone_pla_silkplagold_1000_175_p": null
-  }
+    "color_hex": {
+        "teqstone_pla_silkgold_1000_175_p": "D4AF37",
+        "teqstone_pla_silkplagold_1000_175_p": "D4A017"
+    },
+    "bed_temp_range": {
+        "teqstone_pla_silkgold_1000_175_p": [50, 60],
+        "teqstone_pla_silkplagold_1000_175_p": [0, 60]
+    },
+    "finish": {
+        "teqstone_pla_silkgold_1000_175_p": "glossy",
+        "teqstone_pla_silkplagold_1000_175_p": null
+    }
 }
 ```
 
@@ -248,8 +205,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

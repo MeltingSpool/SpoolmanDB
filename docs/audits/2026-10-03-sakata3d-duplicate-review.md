@@ -17,36 +17,36 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`sakata3d_pla_go&printplablack_1000_175_c`|`sakata3d_pla_plago&printblack_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Black::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplablue_1000_175_c`|`sakata3d_pla_plago&printblue_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Blue::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplachocolate_1000_175_c`|`sakata3d_pla_plago&printchocolate_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Chocolate::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplafuchsia_1000_175_c`|`sakata3d_pla_plago&printfuchsia_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Fuchsia::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplagreen_1000_175_c`|`sakata3d_pla_plago&printgreen_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Green::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplagrey_1000_175_c`|`sakata3d_pla_plago&printgrey_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Grey::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplaorange_1000_175_c`|`sakata3d_pla_plago&printorange_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Orange::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplapastelpink_1000_175_c`|`sakata3d_pla_plago&printpastelpink_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Pastel Pink::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplapastelyellow_1000_175_c`|`sakata3d_pla_plago&printpastelyellow_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Pastel Yellow::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplapink_1000_175_c`|`sakata3d_pla_plago&printpink_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Pink::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplapurple_1000_175_c`|`sakata3d_pla_plago&printpurple_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Purple::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplared_1000_175_c`|`sakata3d_pla_plago&printred_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Red::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplasilver_1000_175_c`|`sakata3d_pla_plago&printsilver_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Silver::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplawhite_1000_175_c`|`sakata3d_pla_plago&printwhite_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA White::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_go&printplayellow_1000_175_c`|`sakata3d_pla_plago&printyellow_1000_175_c`|`sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Yellow::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plablack_1000_175_c`|`sakata3d_pla_plahr-870black_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Black::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plablue_1000_175_c`|`sakata3d_pla_plahr-870blue_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Blue::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plagreen_1000_175_c`|`sakata3d_pla_plahr-870green_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Green::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plagrey_1000_175_c`|`sakata3d_pla_plahr-870grey_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Grey::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870planatural_1000_175_c`|`sakata3d_pla_plahr-870natural_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Natural::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plaorange_1000_175_c`|`sakata3d_pla_plahr-870orange_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Orange::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plared_1000_175_c`|`sakata3d_pla_plahr-870red_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Red::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plasilver_1000_175_c`|`sakata3d_pla_plahr-870silver_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Silver::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870plawhite_1000_175_c`|`sakata3d_pla_plahr-870white_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA White::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_hr-870playellow_1000_175_c`|`sakata3d_pla_plahr-870yellow_1000_175_c`|`sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Yellow::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_woodplaarce_1000_175_c`|`sakata3d_pla_plawoodarce_1000_175_c`|`sakata3d.json::Sakata 3D::Wood PLA {color_name}::Wood PLA Arce::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_woodplaoak_1000_175_c`|`sakata3d_pla_plawoodoak_1000_175_c`|`sakata3d.json::Sakata 3D::Wood PLA {color_name}::Wood PLA Oak::PLA::1000::1.75::cardboard::False`|
-|`sakata3d_pla_woodplawhite_1000_175_c`|`sakata3d_pla_plawoodwhite_1000_175_c`|`sakata3d.json::Sakata 3D::Wood PLA {color_name}::Wood PLA White::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                        | Survivor                                          | Original baseline key                                                                                                |
+| ------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `sakata3d_pla_go&printplablack_1000_175_c`        | `sakata3d_pla_plago&printblack_1000_175_c`        | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Black::PLA::1000::1.75::cardboard::False`         |
+| `sakata3d_pla_go&printplablue_1000_175_c`         | `sakata3d_pla_plago&printblue_1000_175_c`         | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Blue::PLA::1000::1.75::cardboard::False`          |
+| `sakata3d_pla_go&printplachocolate_1000_175_c`    | `sakata3d_pla_plago&printchocolate_1000_175_c`    | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Chocolate::PLA::1000::1.75::cardboard::False`     |
+| `sakata3d_pla_go&printplafuchsia_1000_175_c`      | `sakata3d_pla_plago&printfuchsia_1000_175_c`      | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Fuchsia::PLA::1000::1.75::cardboard::False`       |
+| `sakata3d_pla_go&printplagreen_1000_175_c`        | `sakata3d_pla_plago&printgreen_1000_175_c`        | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Green::PLA::1000::1.75::cardboard::False`         |
+| `sakata3d_pla_go&printplagrey_1000_175_c`         | `sakata3d_pla_plago&printgrey_1000_175_c`         | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Grey::PLA::1000::1.75::cardboard::False`          |
+| `sakata3d_pla_go&printplaorange_1000_175_c`       | `sakata3d_pla_plago&printorange_1000_175_c`       | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Orange::PLA::1000::1.75::cardboard::False`        |
+| `sakata3d_pla_go&printplapastelpink_1000_175_c`   | `sakata3d_pla_plago&printpastelpink_1000_175_c`   | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Pastel Pink::PLA::1000::1.75::cardboard::False`   |
+| `sakata3d_pla_go&printplapastelyellow_1000_175_c` | `sakata3d_pla_plago&printpastelyellow_1000_175_c` | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Pastel Yellow::PLA::1000::1.75::cardboard::False` |
+| `sakata3d_pla_go&printplapink_1000_175_c`         | `sakata3d_pla_plago&printpink_1000_175_c`         | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Pink::PLA::1000::1.75::cardboard::False`          |
+| `sakata3d_pla_go&printplapurple_1000_175_c`       | `sakata3d_pla_plago&printpurple_1000_175_c`       | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Purple::PLA::1000::1.75::cardboard::False`        |
+| `sakata3d_pla_go&printplared_1000_175_c`          | `sakata3d_pla_plago&printred_1000_175_c`          | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Red::PLA::1000::1.75::cardboard::False`           |
+| `sakata3d_pla_go&printplasilver_1000_175_c`       | `sakata3d_pla_plago&printsilver_1000_175_c`       | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Silver::PLA::1000::1.75::cardboard::False`        |
+| `sakata3d_pla_go&printplawhite_1000_175_c`        | `sakata3d_pla_plago&printwhite_1000_175_c`        | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA White::PLA::1000::1.75::cardboard::False`         |
+| `sakata3d_pla_go&printplayellow_1000_175_c`       | `sakata3d_pla_plago&printyellow_1000_175_c`       | `sakata3d.json::Sakata 3D::Go&Print PLA {color_name}::Go&Print PLA Yellow::PLA::1000::1.75::cardboard::False`        |
+| `sakata3d_pla_hr-870plablack_1000_175_c`          | `sakata3d_pla_plahr-870black_1000_175_c`          | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Black::PLA::1000::1.75::cardboard::False`             |
+| `sakata3d_pla_hr-870plablue_1000_175_c`           | `sakata3d_pla_plahr-870blue_1000_175_c`           | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Blue::PLA::1000::1.75::cardboard::False`              |
+| `sakata3d_pla_hr-870plagreen_1000_175_c`          | `sakata3d_pla_plahr-870green_1000_175_c`          | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Green::PLA::1000::1.75::cardboard::False`             |
+| `sakata3d_pla_hr-870plagrey_1000_175_c`           | `sakata3d_pla_plahr-870grey_1000_175_c`           | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Grey::PLA::1000::1.75::cardboard::False`              |
+| `sakata3d_pla_hr-870planatural_1000_175_c`        | `sakata3d_pla_plahr-870natural_1000_175_c`        | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Natural::PLA::1000::1.75::cardboard::False`           |
+| `sakata3d_pla_hr-870plaorange_1000_175_c`         | `sakata3d_pla_plahr-870orange_1000_175_c`         | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Orange::PLA::1000::1.75::cardboard::False`            |
+| `sakata3d_pla_hr-870plared_1000_175_c`            | `sakata3d_pla_plahr-870red_1000_175_c`            | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Red::PLA::1000::1.75::cardboard::False`               |
+| `sakata3d_pla_hr-870plasilver_1000_175_c`         | `sakata3d_pla_plahr-870silver_1000_175_c`         | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Silver::PLA::1000::1.75::cardboard::False`            |
+| `sakata3d_pla_hr-870plawhite_1000_175_c`          | `sakata3d_pla_plahr-870white_1000_175_c`          | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA White::PLA::1000::1.75::cardboard::False`             |
+| `sakata3d_pla_hr-870playellow_1000_175_c`         | `sakata3d_pla_plahr-870yellow_1000_175_c`         | `sakata3d.json::Sakata 3D::HR-870 PLA {color_name}::HR-870 PLA Yellow::PLA::1000::1.75::cardboard::False`            |
+| `sakata3d_pla_woodplaarce_1000_175_c`             | `sakata3d_pla_plawoodarce_1000_175_c`             | `sakata3d.json::Sakata 3D::Wood PLA {color_name}::Wood PLA Arce::PLA::1000::1.75::cardboard::False`                  |
+| `sakata3d_pla_woodplaoak_1000_175_c`              | `sakata3d_pla_plawoodoak_1000_175_c`              | `sakata3d.json::Sakata 3D::Wood PLA {color_name}::Wood PLA Oak::PLA::1000::1.75::cardboard::False`                   |
+| `sakata3d_pla_woodplawhite_1000_175_c`            | `sakata3d_pla_plawoodwhite_1000_175_c`            | `sakata3d.json::Sakata 3D::Wood PLA {color_name}::Wood PLA White::PLA::1000::1.75::cardboard::False`                 |
 
 ## Per-group decisions and unresolved metadata
 
@@ -54,40 +54,27 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-eblack_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-eblack_1000_175_c`|`ABS-E {color_name}`|`Black`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_abseblack_1000_175_c`|`ABS {color_name}`|`E Black`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                   | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-eblack_1000_175_c` | `ABS-E {color_name}` | `Black`      | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_abseblack_1000_175_c`  | `ABS {color_name}`   | `E Black`    | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-eblack_1000_175_c": "211F20",
-    "sakata3d_abs_abseblack_1000_175_c": "000000"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-eblack_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_abseblack_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-eblack_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_abseblack_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-eblack_1000_175_c": "211F20",
+        "sakata3d_abs_abseblack_1000_175_c": "000000"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-eblack_1000_175_c": [235, 250],
+        "sakata3d_abs_abseblack_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-eblack_1000_175_c": [60, 100],
+        "sakata3d_abs_abseblack_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -95,40 +82,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-eblue_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-eblue_1000_175_c`|`ABS-E {color_name}`|`Blue`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_abseblue_1000_175_c`|`ABS {color_name}`|`E Blue`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                  | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-eblue_1000_175_c` | `ABS-E {color_name}` | `Blue`       | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_abseblue_1000_175_c`  | `ABS {color_name}`   | `E Blue`     | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-eblue_1000_175_c": "1E2460",
-    "sakata3d_abs_abseblue_1000_175_c": "2E56F1"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-eblue_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_abseblue_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-eblue_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_abseblue_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-eblue_1000_175_c": "1E2460",
+        "sakata3d_abs_abseblue_1000_175_c": "2E56F1"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-eblue_1000_175_c": [235, 250],
+        "sakata3d_abs_abseblue_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-eblue_1000_175_c": [60, 100],
+        "sakata3d_abs_abseblue_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -136,40 +110,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-ecaramel_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-ecaramel_1000_175_c`|`ABS-E {color_name}`|`Caramel`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absecaramel_1000_175_c`|`ABS {color_name}`|`E Caramel`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                     | Source template      | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-ecaramel_1000_175_c` | `ABS-E {color_name}` | `Caramel`    | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absecaramel_1000_175_c`  | `ABS {color_name}`   | `E Caramel`  | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-ecaramel_1000_175_c": "755847",
-    "sakata3d_abs_absecaramel_1000_175_c": "D8BA64"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-ecaramel_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absecaramel_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-ecaramel_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absecaramel_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-ecaramel_1000_175_c": "755847",
+        "sakata3d_abs_absecaramel_1000_175_c": "D8BA64"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-ecaramel_1000_175_c": [235, 250],
+        "sakata3d_abs_absecaramel_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-ecaramel_1000_175_c": [60, 100],
+        "sakata3d_abs_absecaramel_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -177,40 +138,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-egreen_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-egreen_1000_175_c`|`ABS-E {color_name}`|`Green`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absegreen_1000_175_c`|`ABS {color_name}`|`E Green`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                   | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-egreen_1000_175_c` | `ABS-E {color_name}` | `Green`      | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absegreen_1000_175_c`  | `ABS {color_name}`   | `E Green`    | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-egreen_1000_175_c": "57A639",
-    "sakata3d_abs_absegreen_1000_175_c": "41A840"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-egreen_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absegreen_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-egreen_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absegreen_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-egreen_1000_175_c": "57A639",
+        "sakata3d_abs_absegreen_1000_175_c": "41A840"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-egreen_1000_175_c": [235, 250],
+        "sakata3d_abs_absegreen_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-egreen_1000_175_c": [60, 100],
+        "sakata3d_abs_absegreen_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -218,40 +166,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-egrey_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-egrey_1000_175_c`|`ABS-E {color_name}`|`Grey`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absegrey_1000_175_c`|`ABS {color_name}`|`E Grey`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                  | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-egrey_1000_175_c` | `ABS-E {color_name}` | `Grey`       | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absegrey_1000_175_c`  | `ABS {color_name}`   | `E Grey`     | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-egrey_1000_175_c": "9DA3A6",
-    "sakata3d_abs_absegrey_1000_175_c": "B8BAB8"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-egrey_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absegrey_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-egrey_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absegrey_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-egrey_1000_175_c": "9DA3A6",
+        "sakata3d_abs_absegrey_1000_175_c": "B8BAB8"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-egrey_1000_175_c": [235, 250],
+        "sakata3d_abs_absegrey_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-egrey_1000_175_c": [60, 100],
+        "sakata3d_abs_absegrey_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -259,40 +194,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-elightblue_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-elightblue_1000_175_c`|`ABS-E {color_name}`|`Light Blue`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_abselightblue_1000_175_c`|`ABS {color_name}`|`E Light Blue`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                       | Source template      | Source color   | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | -------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-elightblue_1000_175_c` | `ABS-E {color_name}` | `Light Blue`   | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_abselightblue_1000_175_c`  | `ABS {color_name}`   | `E Light Blue` | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-elightblue_1000_175_c": "6A93B0",
-    "sakata3d_abs_abselightblue_1000_175_c": "40B6E4"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-elightblue_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_abselightblue_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-elightblue_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_abselightblue_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-elightblue_1000_175_c": "6A93B0",
+        "sakata3d_abs_abselightblue_1000_175_c": "40B6E4"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-elightblue_1000_175_c": [235, 250],
+        "sakata3d_abs_abselightblue_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-elightblue_1000_175_c": [60, 100],
+        "sakata3d_abs_abselightblue_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -300,44 +222,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-enatural_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-enatural_1000_175_c`|`ABS-E {color_name}`|`Natural`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absenatural_1000_175_c`|`ABS {color_name}`|`E Natural`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                     | Source template      | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-enatural_1000_175_c` | `ABS-E {color_name}` | `Natural`    | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absenatural_1000_175_c`  | `ABS {color_name}`   | `E Natural`  | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-enatural_1000_175_c": "F1F0EA",
-    "sakata3d_abs_absenatural_1000_175_c": "F2EFE9"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-enatural_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absenatural_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-enatural_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absenatural_1000_175_c": [
-      90,
-      110
-    ]
-  },
-  "translucent": {
-    "sakata3d_abs_abs-enatural_1000_175_c": true,
-    "sakata3d_abs_absenatural_1000_175_c": false
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-enatural_1000_175_c": "F1F0EA",
+        "sakata3d_abs_absenatural_1000_175_c": "F2EFE9"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-enatural_1000_175_c": [235, 250],
+        "sakata3d_abs_absenatural_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-enatural_1000_175_c": [60, 100],
+        "sakata3d_abs_absenatural_1000_175_c": [90, 110]
+    },
+    "translucent": {
+        "sakata3d_abs_abs-enatural_1000_175_c": true,
+        "sakata3d_abs_absenatural_1000_175_c": false
+    }
 }
 ```
 
@@ -345,40 +254,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-epurple_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-epurple_1000_175_c`|`ABS-E {color_name}`|`Purple`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absepurple_1000_175_c`|`ABS {color_name}`|`E Purple`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                    | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-epurple_1000_175_c` | `ABS-E {color_name}` | `Purple`     | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absepurple_1000_175_c`  | `ABS {color_name}`   | `E Purple`   | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-epurple_1000_175_c": "6D6680",
-    "sakata3d_abs_absepurple_1000_175_c": "A67DFF"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-epurple_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absepurple_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-epurple_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absepurple_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-epurple_1000_175_c": "6D6680",
+        "sakata3d_abs_absepurple_1000_175_c": "A67DFF"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-epurple_1000_175_c": [235, 250],
+        "sakata3d_abs_absepurple_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-epurple_1000_175_c": [60, 100],
+        "sakata3d_abs_absepurple_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -386,40 +282,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-ered_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-ered_1000_175_c`|`ABS-E {color_name}`|`Red`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absered_1000_175_c`|`ABS {color_name}`|`E Red`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                 | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-ered_1000_175_c` | `ABS-E {color_name}` | `Red`        | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absered_1000_175_c`  | `ABS {color_name}`   | `E Red`      | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-ered_1000_175_c": "CB2821",
-    "sakata3d_abs_absered_1000_175_c": "E72F1D"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-ered_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absered_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-ered_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absered_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-ered_1000_175_c": "CB2821",
+        "sakata3d_abs_absered_1000_175_c": "E72F1D"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-ered_1000_175_c": [235, 250],
+        "sakata3d_abs_absered_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-ered_1000_175_c": [60, 100],
+        "sakata3d_abs_absered_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -427,40 +310,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-esilver_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-esilver_1000_175_c`|`ABS-E {color_name}`|`Silver`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absesilver_1000_175_c`|`ABS {color_name}`|`E Silver`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                    | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-esilver_1000_175_c` | `ABS-E {color_name}` | `Silver`     | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absesilver_1000_175_c`  | `ABS {color_name}`   | `E Silver`   | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-esilver_1000_175_c": "8C9196",
-    "sakata3d_abs_absesilver_1000_175_c": "CACACA"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-esilver_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absesilver_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-esilver_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absesilver_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-esilver_1000_175_c": "8C9196",
+        "sakata3d_abs_absesilver_1000_175_c": "CACACA"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-esilver_1000_175_c": [235, 250],
+        "sakata3d_abs_absesilver_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-esilver_1000_175_c": [60, 100],
+        "sakata3d_abs_absesilver_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -468,40 +338,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-etile_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-etile_1000_175_c`|`ABS-E {color_name}`|`Tile`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absetile_1000_175_c`|`ABS {color_name}`|`E TILE`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                  | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-etile_1000_175_c` | `ABS-E {color_name}` | `Tile`       | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absetile_1000_175_c`  | `ABS {color_name}`   | `E TILE`     | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-etile_1000_175_c": "D05D28",
-    "sakata3d_abs_absetile_1000_175_c": "A54830"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-etile_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absetile_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-etile_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absetile_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-etile_1000_175_c": "D05D28",
+        "sakata3d_abs_absetile_1000_175_c": "A54830"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-etile_1000_175_c": [235, 250],
+        "sakata3d_abs_absetile_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-etile_1000_175_c": [60, 100],
+        "sakata3d_abs_absetile_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -509,40 +366,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-ewhite_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-ewhite_1000_175_c`|`ABS-E {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_absewhite_1000_175_c`|`ABS {color_name}`|`E White`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                   | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-ewhite_1000_175_c` | `ABS-E {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_absewhite_1000_175_c`  | `ABS {color_name}`   | `E White`    | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-ewhite_1000_175_c": "F6F6F6",
-    "sakata3d_abs_absewhite_1000_175_c": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-ewhite_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_absewhite_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-ewhite_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_absewhite_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-ewhite_1000_175_c": "F6F6F6",
+        "sakata3d_abs_absewhite_1000_175_c": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-ewhite_1000_175_c": [235, 250],
+        "sakata3d_abs_absewhite_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-ewhite_1000_175_c": [60, 100],
+        "sakata3d_abs_absewhite_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -550,40 +394,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `sakata3d_abs_abs-eyellow_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_abs_abs-eyellow_1000_175_c`|`ABS-E {color_name}`|`Yellow`|{"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False|
-|`sakata3d_abs_abseyellow_1000_175_c`|`ABS {color_name}`|`E Yellow`|{"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
-
-
+| ID                                    | Source template      | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_abs_abs-eyellow_1000_175_c` | `ABS-E {color_name}` | `Yellow`     | {"source_file": "sakata3d.json", "definition_index": 0, "weights": 4, "diameters": 2, "colors": 14, "compiled_records": 112} / False |
+| `sakata3d_abs_abseyellow_1000_175_c`  | `ABS {color_name}`   | `E Yellow`   | {"source_file": "sakata3d.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_abs_abs-eyellow_1000_175_c": "FAD201",
-    "sakata3d_abs_abseyellow_1000_175_c": "FBE200"
-  },
-  "extruder_temp_range": {
-    "sakata3d_abs_abs-eyellow_1000_175_c": [
-      235,
-      250
-    ],
-    "sakata3d_abs_abseyellow_1000_175_c": [
-      230,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_abs_abs-eyellow_1000_175_c": [
-      60,
-      100
-    ],
-    "sakata3d_abs_abseyellow_1000_175_c": [
-      90,
-      110
-    ]
-  }
+    "color_hex": {
+        "sakata3d_abs_abs-eyellow_1000_175_c": "FAD201",
+        "sakata3d_abs_abseyellow_1000_175_c": "FBE200"
+    },
+    "extruder_temp_range": {
+        "sakata3d_abs_abs-eyellow_1000_175_c": [235, 250],
+        "sakata3d_abs_abseyellow_1000_175_c": [230, 260]
+    },
+    "bed_temp_range": {
+        "sakata3d_abs_abs-eyellow_1000_175_c": [60, 100],
+        "sakata3d_abs_abseyellow_1000_175_c": [90, 110]
+    }
 }
 ```
 
@@ -591,40 +422,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printblack_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplablack_1000_175_c`|`Go&Print PLA {color_name}`|`Black`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printblack_1000_175_c`|`PLA GO&PRINT {color_name}`|`Black`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplablack_1000_175_c` | `Go&Print PLA {color_name}` | `Black`      | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printblack_1000_175_c` | `PLA GO&PRINT {color_name}` | `Black`      | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplablack_1000_175_c": "000000",
-    "sakata3d_pla_plago&printblack_1000_175_c": "211F20"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplablack_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printblack_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplablack_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printblack_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplablack_1000_175_c": "000000",
+        "sakata3d_pla_plago&printblack_1000_175_c": "211F20"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplablack_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printblack_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplablack_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printblack_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -632,40 +452,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printblue_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplablue_1000_175_c`|`Go&Print PLA {color_name}`|`Blue`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printblue_1000_175_c`|`PLA GO&PRINT {color_name}`|`Blue`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplablue_1000_175_c` | `Go&Print PLA {color_name}` | `Blue`       | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printblue_1000_175_c` | `PLA GO&PRINT {color_name}` | `Blue`       | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplablue_1000_175_c": "2E56F1",
-    "sakata3d_pla_plago&printblue_1000_175_c": "1E2460"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplablue_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printblue_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplablue_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printblue_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplablue_1000_175_c": "2E56F1",
+        "sakata3d_pla_plago&printblue_1000_175_c": "1E2460"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplablue_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printblue_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplablue_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printblue_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -673,40 +482,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printchocolate_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplachocolate_1000_175_c`|`Go&Print PLA {color_name}`|`Chocolate`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printchocolate_1000_175_c`|`PLA GO&PRINT {color_name}`|`Chocolate`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                             | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplachocolate_1000_175_c` | `Go&Print PLA {color_name}` | `Chocolate`  | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printchocolate_1000_175_c` | `PLA GO&PRINT {color_name}` | `Chocolate`  | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplachocolate_1000_175_c": "6E4325",
-    "sakata3d_pla_plago&printchocolate_1000_175_c": "755847"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplachocolate_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printchocolate_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplachocolate_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printchocolate_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplachocolate_1000_175_c": "6E4325",
+        "sakata3d_pla_plago&printchocolate_1000_175_c": "755847"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplachocolate_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printchocolate_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplachocolate_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printchocolate_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -714,40 +512,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printfuchsia_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplafuchsia_1000_175_c`|`Go&Print PLA {color_name}`|`Fuchsia`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printfuchsia_1000_175_c`|`PLA GO&PRINT {color_name}`|`Fuchsia`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplafuchsia_1000_175_c` | `Go&Print PLA {color_name}` | `Fuchsia`    | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printfuchsia_1000_175_c` | `PLA GO&PRINT {color_name}` | `Fuchsia`    | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplafuchsia_1000_175_c": "FF72B6",
-    "sakata3d_pla_plago&printfuchsia_1000_175_c": "6A5D7B"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplafuchsia_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printfuchsia_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplafuchsia_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printfuchsia_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplafuchsia_1000_175_c": "FF72B6",
+        "sakata3d_pla_plago&printfuchsia_1000_175_c": "6A5D7B"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplafuchsia_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printfuchsia_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplafuchsia_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printfuchsia_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -755,40 +542,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printgreen_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplagreen_1000_175_c`|`Go&Print PLA {color_name}`|`Green`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printgreen_1000_175_c`|`PLA GO&PRINT {color_name}`|`Green`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplagreen_1000_175_c` | `Go&Print PLA {color_name}` | `Green`      | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printgreen_1000_175_c` | `PLA GO&PRINT {color_name}` | `Green`      | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplagreen_1000_175_c": "7FE200",
-    "sakata3d_pla_plago&printgreen_1000_175_c": "57A639"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplagreen_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printgreen_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplagreen_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printgreen_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplagreen_1000_175_c": "7FE200",
+        "sakata3d_pla_plago&printgreen_1000_175_c": "57A639"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplagreen_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printgreen_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplagreen_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printgreen_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -796,40 +572,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printgrey_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplagrey_1000_175_c`|`Go&Print PLA {color_name}`|`Grey`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printgrey_1000_175_c`|`PLA GO&PRINT {color_name}`|`Grey`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplagrey_1000_175_c` | `Go&Print PLA {color_name}` | `Grey`       | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printgrey_1000_175_c` | `PLA GO&PRINT {color_name}` | `Grey`       | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplagrey_1000_175_c": "B6B9BD",
-    "sakata3d_pla_plago&printgrey_1000_175_c": "9DA3A6"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplagrey_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printgrey_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplagrey_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printgrey_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplagrey_1000_175_c": "B6B9BD",
+        "sakata3d_pla_plago&printgrey_1000_175_c": "9DA3A6"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplagrey_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printgrey_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplagrey_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printgrey_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -837,40 +602,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printorange_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplaorange_1000_175_c`|`Go&Print PLA {color_name}`|`Orange`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printorange_1000_175_c`|`PLA GO&PRINT {color_name}`|`Orange`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplaorange_1000_175_c` | `Go&Print PLA {color_name}` | `Orange`     | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printorange_1000_175_c` | `PLA GO&PRINT {color_name}` | `Orange`     | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplaorange_1000_175_c": "FFB031",
-    "sakata3d_pla_plago&printorange_1000_175_c": "D05D28"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplaorange_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printorange_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplaorange_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printorange_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplaorange_1000_175_c": "FFB031",
+        "sakata3d_pla_plago&printorange_1000_175_c": "D05D28"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplaorange_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printorange_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplaorange_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printorange_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -878,40 +632,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printpastelpink_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplapastelpink_1000_175_c`|`Go&Print PLA {color_name}`|`Pastel Pink`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printpastelpink_1000_175_c`|`PLA GO&PRINT {color_name}`|`Pastel Pink`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                              | Source template             | Source color  | Axes / upstream                                                                                                                      |
+| ----------------------------------------------- | --------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplapastelpink_1000_175_c` | `Go&Print PLA {color_name}` | `Pastel Pink` | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printpastelpink_1000_175_c` | `PLA GO&PRINT {color_name}` | `Pastel Pink` | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplapastelpink_1000_175_c": "FFC8C9",
-    "sakata3d_pla_plago&printpastelpink_1000_175_c": "CB8D73"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplapastelpink_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printpastelpink_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplapastelpink_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printpastelpink_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplapastelpink_1000_175_c": "FFC8C9",
+        "sakata3d_pla_plago&printpastelpink_1000_175_c": "CB8D73"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplapastelpink_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printpastelpink_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplapastelpink_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printpastelpink_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -919,40 +662,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printpastelyellow_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplapastelyellow_1000_175_c`|`Go&Print PLA {color_name}`|`Pastel Yellow`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printpastelyellow_1000_175_c`|`PLA GO&PRINT {color_name}`|`Pastel Yellow`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                                | Source template             | Source color    | Axes / upstream                                                                                                                      |
+| ------------------------------------------------- | --------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplapastelyellow_1000_175_c` | `Go&Print PLA {color_name}` | `Pastel Yellow` | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printpastelyellow_1000_175_c` | `PLA GO&PRINT {color_name}` | `Pastel Yellow` | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplapastelyellow_1000_175_c": "FCE575",
-    "sakata3d_pla_plago&printpastelyellow_1000_175_c": "FAD201"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplapastelyellow_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printpastelyellow_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplapastelyellow_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printpastelyellow_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplapastelyellow_1000_175_c": "FCE575",
+        "sakata3d_pla_plago&printpastelyellow_1000_175_c": "FAD201"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplapastelyellow_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printpastelyellow_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplapastelyellow_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printpastelyellow_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -960,40 +692,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printpink_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplapink_1000_175_c`|`Go&Print PLA {color_name}`|`Pink`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printpink_1000_175_c`|`PLA GO&PRINT {color_name}`|`Pink`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplapink_1000_175_c` | `Go&Print PLA {color_name}` | `Pink`       | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printpink_1000_175_c` | `PLA GO&PRINT {color_name}` | `Pink`       | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplapink_1000_175_c": "FB637E",
-    "sakata3d_pla_plago&printpink_1000_175_c": "CB8D73"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplapink_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printpink_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplapink_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printpink_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplapink_1000_175_c": "FB637E",
+        "sakata3d_pla_plago&printpink_1000_175_c": "CB8D73"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplapink_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printpink_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplapink_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printpink_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -1001,40 +722,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printpurple_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplapurple_1000_175_c`|`Go&Print PLA {color_name}`|`Purple`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printpurple_1000_175_c`|`PLA GO&PRINT {color_name}`|`Purple`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplapurple_1000_175_c` | `Go&Print PLA {color_name}` | `Purple`     | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printpurple_1000_175_c` | `PLA GO&PRINT {color_name}` | `Purple`     | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplapurple_1000_175_c": "AE00FF",
-    "sakata3d_pla_plago&printpurple_1000_175_c": "6D6680"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplapurple_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printpurple_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplapurple_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printpurple_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplapurple_1000_175_c": "AE00FF",
+        "sakata3d_pla_plago&printpurple_1000_175_c": "6D6680"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplapurple_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printpurple_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplapurple_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printpurple_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -1042,40 +752,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printred_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplared_1000_175_c`|`Go&Print PLA {color_name}`|`Red`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printred_1000_175_c`|`PLA GO&PRINT {color_name}`|`Red`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                       | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplared_1000_175_c` | `Go&Print PLA {color_name}` | `Red`        | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printred_1000_175_c` | `PLA GO&PRINT {color_name}` | `Red`        | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplared_1000_175_c": "E20010",
-    "sakata3d_pla_plago&printred_1000_175_c": "CB2821"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplared_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printred_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplared_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printred_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplared_1000_175_c": "E20010",
+        "sakata3d_pla_plago&printred_1000_175_c": "CB2821"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplared_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printred_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplared_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printred_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -1083,40 +782,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printsilver_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplasilver_1000_175_c`|`Go&Print PLA {color_name}`|`Silver`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printsilver_1000_175_c`|`PLA GO&PRINT {color_name}`|`Silver`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplasilver_1000_175_c` | `Go&Print PLA {color_name}` | `Silver`     | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printsilver_1000_175_c` | `PLA GO&PRINT {color_name}` | `Silver`     | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplasilver_1000_175_c": "ABACB0",
-    "sakata3d_pla_plago&printsilver_1000_175_c": "8C9196"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplasilver_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printsilver_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplasilver_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printsilver_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplasilver_1000_175_c": "ABACB0",
+        "sakata3d_pla_plago&printsilver_1000_175_c": "8C9196"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplasilver_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printsilver_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplasilver_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printsilver_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -1124,40 +812,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printwhite_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplawhite_1000_175_c`|`Go&Print PLA {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printwhite_1000_175_c`|`PLA GO&PRINT {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplawhite_1000_175_c` | `Go&Print PLA {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printwhite_1000_175_c` | `PLA GO&PRINT {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplawhite_1000_175_c": "FFFFFF",
-    "sakata3d_pla_plago&printwhite_1000_175_c": "F6F6F6"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplawhite_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printwhite_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplawhite_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printwhite_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplawhite_1000_175_c": "FFFFFF",
+        "sakata3d_pla_plago&printwhite_1000_175_c": "F6F6F6"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplawhite_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printwhite_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplawhite_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printwhite_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -1165,40 +842,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plago&printyellow_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_go&printplayellow_1000_175_c`|`Go&Print PLA {color_name}`|`Yellow`|{"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False|
-|`sakata3d_pla_plago&printyellow_1000_175_c`|`PLA GO&PRINT {color_name}`|`Yellow`|{"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_go&printplayellow_1000_175_c` | `Go&Print PLA {color_name}` | `Yellow`     | {"source_file": "sakata3d.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 23, "compiled_records": 23} / False |
+| `sakata3d_pla_plago&printyellow_1000_175_c` | `PLA GO&PRINT {color_name}` | `Yellow`     | {"source_file": "sakata3d.json", "definition_index": 12, "weights": 1, "diameters": 2, "colors": 16, "compiled_records": 32} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_go&printplayellow_1000_175_c": "F3C102",
-    "sakata3d_pla_plago&printyellow_1000_175_c": "FAD201"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_go&printplayellow_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plago&printyellow_1000_175_c": [
-      185,
-      205
-    ]
-  },
-  "bed_temp_range": {
-    "sakata3d_pla_go&printplayellow_1000_175_c": [
-      50,
-      70
-    ],
-    "sakata3d_pla_plago&printyellow_1000_175_c": [
-      40,
-      60
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_go&printplayellow_1000_175_c": "F3C102",
+        "sakata3d_pla_plago&printyellow_1000_175_c": "FAD201"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_go&printplayellow_1000_175_c": [190, 230],
+        "sakata3d_pla_plago&printyellow_1000_175_c": [185, 205]
+    },
+    "bed_temp_range": {
+        "sakata3d_pla_go&printplayellow_1000_175_c": [50, 70],
+        "sakata3d_pla_plago&printyellow_1000_175_c": [40, 60]
+    }
 }
 ```
 
@@ -1206,30 +872,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870black_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plablack_1000_175_c`|`HR-870 PLA {color_name}`|`Black`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870black_1000_175_c`|`PLA HR-870 {color_name}`|`Black`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                       | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plablack_1000_175_c` | `HR-870 PLA {color_name}` | `Black`      | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870black_1000_175_c` | `PLA HR-870 {color_name}` | `Black`      | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plablack_1000_175_c": "000000",
-    "sakata3d_pla_plahr-870black_1000_175_c": "211F20"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plablack_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870black_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plablack_1000_175_c": "000000",
+        "sakata3d_pla_plahr-870black_1000_175_c": "211F20"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plablack_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870black_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1237,30 +898,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870blue_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plablue_1000_175_c`|`HR-870 PLA {color_name}`|`Blue`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870blue_1000_175_c`|`PLA HR-870 {color_name}`|`Blue`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                      | Source template           | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plablue_1000_175_c` | `HR-870 PLA {color_name}` | `Blue`       | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870blue_1000_175_c` | `PLA HR-870 {color_name}` | `Blue`       | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plablue_1000_175_c": "2E56F1",
-    "sakata3d_pla_plahr-870blue_1000_175_c": "1E2460"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plablue_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870blue_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plablue_1000_175_c": "2E56F1",
+        "sakata3d_pla_plahr-870blue_1000_175_c": "1E2460"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plablue_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870blue_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1268,30 +924,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870green_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plagreen_1000_175_c`|`HR-870 PLA {color_name}`|`Green`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870green_1000_175_c`|`PLA HR-870 {color_name}`|`Green`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                       | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plagreen_1000_175_c` | `HR-870 PLA {color_name}` | `Green`      | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870green_1000_175_c` | `PLA HR-870 {color_name}` | `Green`      | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plagreen_1000_175_c": "58C91B",
-    "sakata3d_pla_plahr-870green_1000_175_c": "57A639"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plagreen_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870green_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plagreen_1000_175_c": "58C91B",
+        "sakata3d_pla_plahr-870green_1000_175_c": "57A639"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plagreen_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870green_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1299,30 +950,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870grey_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plagrey_1000_175_c`|`HR-870 PLA {color_name}`|`Grey`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870grey_1000_175_c`|`PLA HR-870 {color_name}`|`Grey`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                      | Source template           | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plagrey_1000_175_c` | `HR-870 PLA {color_name}` | `Grey`       | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870grey_1000_175_c` | `PLA HR-870 {color_name}` | `Grey`       | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plagrey_1000_175_c": "B8BAB8",
-    "sakata3d_pla_plahr-870grey_1000_175_c": "9DA3A6"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plagrey_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870grey_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plagrey_1000_175_c": "B8BAB8",
+        "sakata3d_pla_plahr-870grey_1000_175_c": "9DA3A6"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plagrey_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870grey_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1330,34 +976,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870natural_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870planatural_1000_175_c`|`HR-870 PLA {color_name}`|`Natural`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870natural_1000_175_c`|`PLA HR-870 {color_name}`|`Natural`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                         | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870planatural_1000_175_c` | `HR-870 PLA {color_name}` | `Natural`    | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870natural_1000_175_c` | `PLA HR-870 {color_name}` | `Natural`    | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870planatural_1000_175_c": "F2EFE9",
-    "sakata3d_pla_plahr-870natural_1000_175_c": "F1F0EA"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870planatural_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870natural_1000_175_c": [
-      210,
-      230
-    ]
-  },
-  "translucent": {
-    "sakata3d_pla_hr-870planatural_1000_175_c": false,
-    "sakata3d_pla_plahr-870natural_1000_175_c": true
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870planatural_1000_175_c": "F2EFE9",
+        "sakata3d_pla_plahr-870natural_1000_175_c": "F1F0EA"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870planatural_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870natural_1000_175_c": [210, 230]
+    },
+    "translucent": {
+        "sakata3d_pla_hr-870planatural_1000_175_c": false,
+        "sakata3d_pla_plahr-870natural_1000_175_c": true
+    }
 }
 ```
 
@@ -1365,30 +1006,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870orange_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plaorange_1000_175_c`|`HR-870 PLA {color_name}`|`Orange`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870orange_1000_175_c`|`PLA HR-870 {color_name}`|`Orange`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                        | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plaorange_1000_175_c` | `HR-870 PLA {color_name}` | `Orange`     | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870orange_1000_175_c` | `PLA HR-870 {color_name}` | `Orange`     | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plaorange_1000_175_c": "FF9A14",
-    "sakata3d_pla_plahr-870orange_1000_175_c": "D05D28"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plaorange_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870orange_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plaorange_1000_175_c": "FF9A14",
+        "sakata3d_pla_plahr-870orange_1000_175_c": "D05D28"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plaorange_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870orange_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1396,30 +1032,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870red_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plared_1000_175_c`|`HR-870 PLA {color_name}`|`Red`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870red_1000_175_c`|`PLA HR-870 {color_name}`|`Red`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                     | Source template           | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plared_1000_175_c` | `HR-870 PLA {color_name}` | `Red`        | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870red_1000_175_c` | `PLA HR-870 {color_name}` | `Red`        | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plared_1000_175_c": "E20010",
-    "sakata3d_pla_plahr-870red_1000_175_c": "CB2821"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plared_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870red_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plared_1000_175_c": "E20010",
+        "sakata3d_pla_plahr-870red_1000_175_c": "CB2821"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plared_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870red_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1427,30 +1058,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870silver_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plasilver_1000_175_c`|`HR-870 PLA {color_name}`|`Silver`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870silver_1000_175_c`|`PLA HR-870 {color_name}`|`Silver`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                        | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plasilver_1000_175_c` | `HR-870 PLA {color_name}` | `Silver`     | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870silver_1000_175_c` | `PLA HR-870 {color_name}` | `Silver`     | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plasilver_1000_175_c": "ABACB0",
-    "sakata3d_pla_plahr-870silver_1000_175_c": "8C9196"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plasilver_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870silver_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plasilver_1000_175_c": "ABACB0",
+        "sakata3d_pla_plahr-870silver_1000_175_c": "8C9196"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plasilver_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870silver_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1458,30 +1084,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870white_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870plawhite_1000_175_c`|`HR-870 PLA {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870white_1000_175_c`|`PLA HR-870 {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                       | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870plawhite_1000_175_c` | `HR-870 PLA {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870white_1000_175_c` | `PLA HR-870 {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870plawhite_1000_175_c": "FFFFFF",
-    "sakata3d_pla_plahr-870white_1000_175_c": "F6F6F6"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870plawhite_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870white_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870plawhite_1000_175_c": "FFFFFF",
+        "sakata3d_pla_plahr-870white_1000_175_c": "F6F6F6"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870plawhite_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870white_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1489,30 +1110,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plahr-870yellow_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_hr-870playellow_1000_175_c`|`HR-870 PLA {color_name}`|`Yellow`|{"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`sakata3d_pla_plahr-870yellow_1000_175_c`|`PLA HR-870 {color_name}`|`Yellow`|{"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False|
+| ID                                        | Source template           | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `sakata3d_pla_hr-870playellow_1000_175_c` | `HR-870 PLA {color_name}` | `Yellow`     | {"source_file": "sakata3d.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `sakata3d_pla_plahr-870yellow_1000_175_c` | `PLA HR-870 {color_name}` | `Yellow`     | {"source_file": "sakata3d.json", "definition_index": 13, "weights": 1, "diameters": 2, "colors": 10, "compiled_records": 20} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_hr-870playellow_1000_175_c": "FBE200",
-    "sakata3d_pla_plahr-870yellow_1000_175_c": "FAD201"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_hr-870playellow_1000_175_c": [
-      190,
-      230
-    ],
-    "sakata3d_pla_plahr-870yellow_1000_175_c": [
-      210,
-      230
-    ]
-  }
+    "color_hex": {
+        "sakata3d_pla_hr-870playellow_1000_175_c": "FBE200",
+        "sakata3d_pla_plahr-870yellow_1000_175_c": "FAD201"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_hr-870playellow_1000_175_c": [190, 230],
+        "sakata3d_pla_plahr-870yellow_1000_175_c": [210, 230]
+    }
 }
 ```
 
@@ -1520,38 +1136,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plawoodarce_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_plawoodarce_1000_175_c`|`PLA WOOD {color_name}`|`Arce`|{"source_file": "sakata3d.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`sakata3d_pla_woodplaarce_1000_175_c`|`Wood PLA {color_name}`|`Arce`|{"source_file": "sakata3d.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sakata3d_pla_plawoodarce_1000_175_c` | `PLA WOOD {color_name}` | `Arce`       | {"source_file": "sakata3d.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `sakata3d_pla_woodplaarce_1000_175_c` | `Wood PLA {color_name}` | `Arce`       | {"source_file": "sakata3d.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_plawoodarce_1000_175_c": "755847",
-    "sakata3d_pla_woodplaarce_1000_175_c": "EAD7B8"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_plawoodarce_1000_175_c": [
-      200,
-      255
-    ],
-    "sakata3d_pla_woodplaarce_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "fill": {
-    "sakata3d_pla_plawoodarce_1000_175_c": "wood",
-    "sakata3d_pla_woodplaarce_1000_175_c": null
-  },
-  "pattern": {
-    "sakata3d_pla_plawoodarce_1000_175_c": "marble",
-    "sakata3d_pla_woodplaarce_1000_175_c": null
-  }
+    "color_hex": {
+        "sakata3d_pla_plawoodarce_1000_175_c": "755847",
+        "sakata3d_pla_woodplaarce_1000_175_c": "EAD7B8"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_plawoodarce_1000_175_c": [200, 255],
+        "sakata3d_pla_woodplaarce_1000_175_c": [190, 230]
+    },
+    "fill": {
+        "sakata3d_pla_plawoodarce_1000_175_c": "wood",
+        "sakata3d_pla_woodplaarce_1000_175_c": null
+    },
+    "pattern": {
+        "sakata3d_pla_plawoodarce_1000_175_c": "marble",
+        "sakata3d_pla_woodplaarce_1000_175_c": null
+    }
 }
 ```
 
@@ -1559,38 +1170,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plawoodoak_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_plawoodoak_1000_175_c`|`PLA WOOD {color_name}`|`Oak`|{"source_file": "sakata3d.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`sakata3d_pla_woodplaoak_1000_175_c`|`Wood PLA {color_name}`|`Oak`|{"source_file": "sakata3d.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sakata3d_pla_plawoodoak_1000_175_c` | `PLA WOOD {color_name}` | `Oak`        | {"source_file": "sakata3d.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `sakata3d_pla_woodplaoak_1000_175_c` | `Wood PLA {color_name}` | `Oak`        | {"source_file": "sakata3d.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_plawoodoak_1000_175_c": "755847",
-    "sakata3d_pla_woodplaoak_1000_175_c": "C69581"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_plawoodoak_1000_175_c": [
-      200,
-      255
-    ],
-    "sakata3d_pla_woodplaoak_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "fill": {
-    "sakata3d_pla_plawoodoak_1000_175_c": "wood",
-    "sakata3d_pla_woodplaoak_1000_175_c": null
-  },
-  "pattern": {
-    "sakata3d_pla_plawoodoak_1000_175_c": "marble",
-    "sakata3d_pla_woodplaoak_1000_175_c": null
-  }
+    "color_hex": {
+        "sakata3d_pla_plawoodoak_1000_175_c": "755847",
+        "sakata3d_pla_woodplaoak_1000_175_c": "C69581"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_plawoodoak_1000_175_c": [200, 255],
+        "sakata3d_pla_woodplaoak_1000_175_c": [190, 230]
+    },
+    "fill": {
+        "sakata3d_pla_plawoodoak_1000_175_c": "wood",
+        "sakata3d_pla_woodplaoak_1000_175_c": null
+    },
+    "pattern": {
+        "sakata3d_pla_plawoodoak_1000_175_c": "marble",
+        "sakata3d_pla_woodplaoak_1000_175_c": null
+    }
 }
 ```
 
@@ -1598,38 +1204,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sakata3d_pla_plawoodwhite_1000_175_c`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sakata3d_pla_plawoodwhite_1000_175_c`|`PLA WOOD {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`sakata3d_pla_woodplawhite_1000_175_c`|`Wood PLA {color_name}`|`White`|{"source_file": "sakata3d.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sakata3d_pla_plawoodwhite_1000_175_c` | `PLA WOOD {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `sakata3d_pla_woodplawhite_1000_175_c` | `Wood PLA {color_name}` | `White`      | {"source_file": "sakata3d.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sakata3d_pla_plawoodwhite_1000_175_c": "F6F6F6",
-    "sakata3d_pla_woodplawhite_1000_175_c": "E6DDDB"
-  },
-  "extruder_temp_range": {
-    "sakata3d_pla_plawoodwhite_1000_175_c": [
-      200,
-      255
-    ],
-    "sakata3d_pla_woodplawhite_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "fill": {
-    "sakata3d_pla_plawoodwhite_1000_175_c": "wood",
-    "sakata3d_pla_woodplawhite_1000_175_c": null
-  },
-  "pattern": {
-    "sakata3d_pla_plawoodwhite_1000_175_c": "marble",
-    "sakata3d_pla_woodplawhite_1000_175_c": null
-  }
+    "color_hex": {
+        "sakata3d_pla_plawoodwhite_1000_175_c": "F6F6F6",
+        "sakata3d_pla_woodplawhite_1000_175_c": "E6DDDB"
+    },
+    "extruder_temp_range": {
+        "sakata3d_pla_plawoodwhite_1000_175_c": [200, 255],
+        "sakata3d_pla_woodplawhite_1000_175_c": [190, 230]
+    },
+    "fill": {
+        "sakata3d_pla_plawoodwhite_1000_175_c": "wood",
+        "sakata3d_pla_woodplawhite_1000_175_c": null
+    },
+    "pattern": {
+        "sakata3d_pla_plawoodwhite_1000_175_c": "marble",
+        "sakata3d_pla_woodplawhite_1000_175_c": null
+    }
 }
 ```
 
@@ -1637,139 +1238,109 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "sakata3d_pla_plahr-870green_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870yellow_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870black_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870silver_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870orange_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870red_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870grey_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870natural_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870white_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sakata3d_pla_plahr-870blue_1000_175_c",
-      "values": {
-        "bed_temp_range": [
-          40,
-          60
-        ]
-      },
-      "source": "https://sakata3d.com/en/content/36-pla-hr-870",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "sakata3d_pla_plahr-870green_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870yellow_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870black_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870silver_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870orange_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870red_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870grey_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870natural_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870white_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sakata3d_pla_plahr-870blue_1000_175_c",
+            "values": {
+                "bed_temp_range": [40, 60]
+            },
+            "source": "https://sakata3d.com/en/content/36-pla-hr-870",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

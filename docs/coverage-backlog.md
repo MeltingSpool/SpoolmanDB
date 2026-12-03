@@ -80,18 +80,18 @@ Snapmaker Matte PLA and SnapSpeed PLA were also inspected; no independently safe
 - **Current official page:** [Kingroon PETG Basic](https://kingroon.com/products/kingroon-petg-basic), checked in Chrome on this date, lists a 1 kg product, 1.75 mm technical guidance, density 1.26 g/cm³, nozzle 230–250°C and bed 70–90°C. The [10 kg pack page](https://kingroon.com/products/10kg-petg-filament-1-75mm-3d-print-materials) is the contributor's original source; 10 kg is the pack total, not the mass of one spool. This import is limited to the approved ten-color set, not every current selector option.
 - **Implementation:** Two source definitions generate exactly ten 1 kg / 1.75 mm records. White is separated to retain its photographed 230–260°C nozzle range; the other nine use the current page's 230–250°C range. All ten use density 1.26. HEX swatches are representative contributor values, not official manufacturer HEX specifications. Spool material and tare remain unknown; no refill or legacy plastic-ID marker is introduced.
 
-| Accepted color | SKU | New public ID |
-| --- | --- | --- |
-| Black | NPETG087 | `kingroon_petg_petgbasicblack_1000_175_n` |
-| Dark Blue | NPETG019 | `kingroon_petg_petgbasicdarkblue_1000_175_n` |
-| Green | NPETG018 | `kingroon_petg_petgbasicgreen_1000_175_n` |
-| Grey | NPETG006 | `kingroon_petg_petgbasicgrey_1000_175_n` |
-| Yellow | NPETG003 | `kingroon_petg_petgbasicyellow_1000_175_n` |
-| Orange | NPETG017 | `kingroon_petg_petgbasicorange_1000_175_n` |
-| Red | NPETG001 | `kingroon_petg_petgbasicred_1000_175_n` |
-| Silver | NPETG016 | `kingroon_petg_petgbasicsilver_1000_175_n` |
-| White | NPETG088 | `kingroon_petg_petgbasicwhite_1000_175_n` |
-| Transparent | NPETG007 | `kingroon_petg_petgbasictransparent_1000_175_n` |
+| Accepted color | SKU      | New public ID                                   |
+| -------------- | -------- | ----------------------------------------------- |
+| Black          | NPETG087 | `kingroon_petg_petgbasicblack_1000_175_n`       |
+| Dark Blue      | NPETG019 | `kingroon_petg_petgbasicdarkblue_1000_175_n`    |
+| Green          | NPETG018 | `kingroon_petg_petgbasicgreen_1000_175_n`       |
+| Grey           | NPETG006 | `kingroon_petg_petgbasicgrey_1000_175_n`        |
+| Yellow         | NPETG003 | `kingroon_petg_petgbasicyellow_1000_175_n`      |
+| Orange         | NPETG017 | `kingroon_petg_petgbasicorange_1000_175_n`      |
+| Red            | NPETG001 | `kingroon_petg_petgbasicred_1000_175_n`         |
+| Silver         | NPETG016 | `kingroon_petg_petgbasicsilver_1000_175_n`      |
+| White          | NPETG088 | `kingroon_petg_petgbasicwhite_1000_175_n`       |
+| Transparent    | NPETG007 | `kingroon_petg_petgbasictransparent_1000_175_n` |
 
 ### Older generic PETG overlaps — HISTORICAL_ID_REVIEW
 
@@ -101,12 +101,12 @@ Snapmaker Matte PLA and SnapSpeed PLA were also inspected; no independently safe
 
 The owner approved and authorized local application of 38 other Protopasta duplicate groups (41 retirements), including the three Simply line/color bindings, but deferred the following four groups. Exact identities, approved mappings, printing-metadata evidence and document-link decisions are retained in the [review audit](audits/2026-10-03-protopasta-duplicate-review.json). The migration does not authorize changes to these deferred groups.
 
-| Group | Preserved source pair | Blocker |
-| --- | --- | --- |
-| P004 | `protopasta_tpe_blackflexible_1000_175_c` / `protopasta_tpe_tpeblackflexible_1000_175_c` | Flexible qualifier is in the survivor family template versus the other source color; current Rule 5 decomposition rejects the mapping. |
-| P012 | `protopasta_tpe_blackflexible_500_175_c` / `protopasta_tpe_tpeblackflexible_500_175_c` | Same Flexible line/color decomposition blocker. |
-| P009 | `protopasta_pla_texasteablackwithgoldglitter_1000_175_c` / `protopasta_pla_platexasteablackwithgoldglitter_1000_175_c` | Glitter qualifier is in the survivor family template versus the other source color; current Rule 5 decomposition rejects the mapping. |
-| P016 | `protopasta_pla_texasteablackwithgoldglitter_500_175_c` / `protopasta_pla_platexasteablackwithgoldglitter_500_175_c` | Same Glitter line/color decomposition blocker. |
+| Group | Preserved source pair                                                                                                  | Blocker                                                                                                                                |
+| ----- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| P004  | `protopasta_tpe_blackflexible_1000_175_c` / `protopasta_tpe_tpeblackflexible_1000_175_c`                               | Flexible qualifier is in the survivor family template versus the other source color; current Rule 5 decomposition rejects the mapping. |
+| P012  | `protopasta_tpe_blackflexible_500_175_c` / `protopasta_tpe_tpeblackflexible_500_175_c`                                 | Same Flexible line/color decomposition blocker.                                                                                        |
+| P009  | `protopasta_pla_texasteablackwithgoldglitter_1000_175_c` / `protopasta_pla_platexasteablackwithgoldglitter_1000_175_c` | Glitter qualifier is in the survivor family template versus the other source color; current Rule 5 decomposition rejects the mapping.  |
+| P016  | `protopasta_pla_texasteablackwithgoldglitter_500_175_c` / `protopasta_pla_platexasteablackwithgoldglitter_500_175_c`   | Same Glitter line/color decomposition blocker.                                                                                         |
 
 No tooling change or retirement of these four groups is authorized now. All eight IDs remain intact. Recycled PETG and Recycled Carbon Fiber PETG density also remain unresolved: current base-line SDS documents report 1.2 g/cc but do not explicitly identify the RPET variants; the owner approved retaining survivor density 1.24 unresolved. P034/P041 printing values use owner-approved family-level PETG/PETG-CF7 material-table evidence, not an inferred temperature range. Current official product-line printing guidance is valid evidence without lot binding; exact lot binding is required only for packaging/spool/tare, which remain untouched. Wrong PLA/HTPLA document links were removed from these two recycled survivors; exact RPET documents remain an evidence gap.
 

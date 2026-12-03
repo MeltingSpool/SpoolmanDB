@@ -17,11 +17,11 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`3de_petg_premiumsolidblue_1000_175_p`|`3de_petg_premiumpetgsolidblue_1000_175_p`|`3de.json::3DE::Premium {color_name}::Premium Solid Blue::PETG::1000::1.75::plastic::False`|
-|`3de_petg_premiumsolidwhite_1000_175_p`|`3de_petg_premiumpetgsolidwhite_1000_175_p`|`3de.json::3DE::Premium {color_name}::Premium Solid White::PETG::1000::1.75::plastic::False`|
-|`3de_pla_premiumflameorange_1000_175_p`|`3de_pla_premiumplaflameorange_1000_175_p`|`3de.json::3DE::Premium {color_name}::Premium Flame Orange::PLA::1000::1.75::plastic::False`|
+| Retired ID                              | Survivor                                    | Original baseline key                                                                        |
+| --------------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `3de_petg_premiumsolidblue_1000_175_p`  | `3de_petg_premiumpetgsolidblue_1000_175_p`  | `3de.json::3DE::Premium {color_name}::Premium Solid Blue::PETG::1000::1.75::plastic::False`  |
+| `3de_petg_premiumsolidwhite_1000_175_p` | `3de_petg_premiumpetgsolidwhite_1000_175_p` | `3de.json::3DE::Premium {color_name}::Premium Solid White::PETG::1000::1.75::plastic::False` |
+| `3de_pla_premiumflameorange_1000_175_p` | `3de_pla_premiumplaflameorange_1000_175_p`  | `3de.json::3DE::Premium {color_name}::Premium Flame Orange::PLA::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -29,54 +29,41 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `3de_petg_premiumpetgsolidblue_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3de_petg_premiumpetgsolidblue_1000_175_p`|`Premium PETG {color_name}`|`Solid Blue`|{"source_file": "3de.json", "definition_index": 12, "weights": 3, "diameters": 2, "colors": 36, "compiled_records": 216} / False|
-|`3de_petg_premiumsolidblue_1000_175_p`|`Premium {color_name}`|`Solid Blue`|{"source_file": "3de.json", "definition_index": 39, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                  |
+| ------------------------------------------ | --------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `3de_petg_premiumpetgsolidblue_1000_175_p` | `Premium PETG {color_name}` | `Solid Blue` | {"source_file": "3de.json", "definition_index": 12, "weights": 3, "diameters": 2, "colors": 36, "compiled_records": 216} / False |
+| `3de_petg_premiumsolidblue_1000_175_p`     | `Premium {color_name}`      | `Solid Blue` | {"source_file": "3de.json", "definition_index": 39, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3de_petg_premiumpetgsolidblue_1000_175_p": 1.17,
-    "3de_petg_premiumsolidblue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "3de_petg_premiumpetgsolidblue_1000_175_p": 200,
-    "3de_petg_premiumsolidblue_1000_175_p": null
-  },
-  "color_hex": {
-    "3de_petg_premiumpetgsolidblue_1000_175_p": "005eb8",
-    "3de_petg_premiumsolidblue_1000_175_p": "1B5FAA"
-  },
-  "extruder_temp_range": {
-    "3de_petg_premiumpetgsolidblue_1000_175_p": [
-      230,
-      255
-    ],
-    "3de_petg_premiumsolidblue_1000_175_p": [
-      220,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "3de_petg_premiumpetgsolidblue_1000_175_p": [
-      60,
-      80
-    ],
-    "3de_petg_premiumsolidblue_1000_175_p": [
-      40,
-      70
-    ]
-  },
-  "codes": {
-    "3de_petg_premiumpetgsolidblue_1000_175_p": [
-      "200713"
-    ],
-    "3de_petg_premiumsolidblue_1000_175_p": null
-  }
+    "density": {
+        "3de_petg_premiumpetgsolidblue_1000_175_p": 1.17,
+        "3de_petg_premiumsolidblue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "3de_petg_premiumpetgsolidblue_1000_175_p": 200,
+        "3de_petg_premiumsolidblue_1000_175_p": null
+    },
+    "color_hex": {
+        "3de_petg_premiumpetgsolidblue_1000_175_p": "005eb8",
+        "3de_petg_premiumsolidblue_1000_175_p": "1B5FAA"
+    },
+    "extruder_temp_range": {
+        "3de_petg_premiumpetgsolidblue_1000_175_p": [230, 255],
+        "3de_petg_premiumsolidblue_1000_175_p": [220, 240]
+    },
+    "bed_temp_range": {
+        "3de_petg_premiumpetgsolidblue_1000_175_p": [60, 80],
+        "3de_petg_premiumsolidblue_1000_175_p": [40, 70]
+    },
+    "codes": {
+        "3de_petg_premiumpetgsolidblue_1000_175_p": ["200713"],
+        "3de_petg_premiumsolidblue_1000_175_p": null
+    }
 }
 ```
 
@@ -84,57 +71,46 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3de_petg_premiumpetgsolidwhite_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3de_petg_premiumpetgsolidwhite_1000_175_p`|`Premium PETG {color_name}`|`Solid White`|{"source_file": "3de.json", "definition_index": 12, "weights": 3, "diameters": 2, "colors": 36, "compiled_records": 216} / False|
-|`3de_petg_premiumsolidwhite_1000_175_p`|`Premium {color_name}`|`Solid White`|{"source_file": "3de.json", "definition_index": 39, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
+| ID                                          | Source template             | Source color  | Axes / upstream                                                                                                                  |
+| ------------------------------------------- | --------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `3de_petg_premiumpetgsolidwhite_1000_175_p` | `Premium PETG {color_name}` | `Solid White` | {"source_file": "3de.json", "definition_index": 12, "weights": 3, "diameters": 2, "colors": 36, "compiled_records": 216} / False |
+| `3de_petg_premiumsolidwhite_1000_175_p`     | `Premium {color_name}`      | `Solid White` | {"source_file": "3de.json", "definition_index": 39, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "3de_petg_premiumpetgsolidwhite_1000_175_p": 1.17,
-    "3de_petg_premiumsolidwhite_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "3de_petg_premiumpetgsolidwhite_1000_175_p": 200,
-    "3de_petg_premiumsolidwhite_1000_175_p": null
-  },
-  "color_hex": {
-    "3de_petg_premiumpetgsolidwhite_1000_175_p": "ffffff",
-    "3de_petg_premiumsolidwhite_1000_175_p": "F2F0EB"
-  },
-  "extruder_temp_range": {
-    "3de_petg_premiumpetgsolidwhite_1000_175_p": [
-      230,
-      255
-    ],
-    "3de_petg_premiumsolidwhite_1000_175_p": [
-      220,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "3de_petg_premiumpetgsolidwhite_1000_175_p": [
-      60,
-      80
-    ],
-    "3de_petg_premiumsolidwhite_1000_175_p": [
-      40,
-      70
-    ]
-  },
-  "codes": {
-    "3de_petg_premiumpetgsolidwhite_1000_175_p": [
-      "250702",
-      "200796",
-      "200702",
-      "200791"
-    ],
-    "3de_petg_premiumsolidwhite_1000_175_p": null
-  }
+    "density": {
+        "3de_petg_premiumpetgsolidwhite_1000_175_p": 1.17,
+        "3de_petg_premiumsolidwhite_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "3de_petg_premiumpetgsolidwhite_1000_175_p": 200,
+        "3de_petg_premiumsolidwhite_1000_175_p": null
+    },
+    "color_hex": {
+        "3de_petg_premiumpetgsolidwhite_1000_175_p": "ffffff",
+        "3de_petg_premiumsolidwhite_1000_175_p": "F2F0EB"
+    },
+    "extruder_temp_range": {
+        "3de_petg_premiumpetgsolidwhite_1000_175_p": [230, 255],
+        "3de_petg_premiumsolidwhite_1000_175_p": [220, 240]
+    },
+    "bed_temp_range": {
+        "3de_petg_premiumpetgsolidwhite_1000_175_p": [60, 80],
+        "3de_petg_premiumsolidwhite_1000_175_p": [40, 70]
+    },
+    "codes": {
+        "3de_petg_premiumpetgsolidwhite_1000_175_p": [
+            "250702",
+            "200796",
+            "200702",
+            "200791"
+        ],
+        "3de_petg_premiumsolidwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -142,46 +118,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `3de_pla_premiumplaflameorange_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`3de_pla_premiumflameorange_1000_175_p`|`Premium {color_name}`|`Flame Orange`|{"source_file": "3de.json", "definition_index": 30, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`3de_pla_premiumplaflameorange_1000_175_p`|`Premium PLA {color_name}`|`Flame Orange`|{"source_file": "3de.json", "definition_index": 23, "weights": 3, "diameters": 2, "colors": 41, "compiled_records": 246} / False|
+| ID                                         | Source template            | Source color   | Axes / upstream                                                                                                                  |
+| ------------------------------------------ | -------------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `3de_pla_premiumflameorange_1000_175_p`    | `Premium {color_name}`     | `Flame Orange` | {"source_file": "3de.json", "definition_index": 30, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False    |
+| `3de_pla_premiumplaflameorange_1000_175_p` | `Premium PLA {color_name}` | `Flame Orange` | {"source_file": "3de.json", "definition_index": 23, "weights": 3, "diameters": 2, "colors": 41, "compiled_records": 246} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "3de_pla_premiumflameorange_1000_175_p": "FC8A17",
-    "3de_pla_premiumplaflameorange_1000_175_p": "ff6900"
-  },
-  "extruder_temp_range": {
-    "3de_pla_premiumflameorange_1000_175_p": [
-      190,
-      220
-    ],
-    "3de_pla_premiumplaflameorange_1000_175_p": [
-      190,
-      210
-    ]
-  },
-  "bed_temp_range": {
-    "3de_pla_premiumflameorange_1000_175_p": [
-      35,
-      60
-    ],
-    "3de_pla_premiumplaflameorange_1000_175_p": [
-      45,
-      60
-    ]
-  },
-  "codes": {
-    "3de_pla_premiumflameorange_1000_175_p": null,
-    "3de_pla_premiumplaflameorange_1000_175_p": [
-      "200030"
-    ]
-  }
+    "color_hex": {
+        "3de_pla_premiumflameorange_1000_175_p": "FC8A17",
+        "3de_pla_premiumplaflameorange_1000_175_p": "ff6900"
+    },
+    "extruder_temp_range": {
+        "3de_pla_premiumflameorange_1000_175_p": [190, 220],
+        "3de_pla_premiumplaflameorange_1000_175_p": [190, 210]
+    },
+    "bed_temp_range": {
+        "3de_pla_premiumflameorange_1000_175_p": [35, 60],
+        "3de_pla_premiumplaflameorange_1000_175_p": [45, 60]
+    },
+    "codes": {
+        "3de_pla_premiumflameorange_1000_175_p": null,
+        "3de_pla_premiumplaflameorange_1000_175_p": ["200030"]
+    }
 }
 ```
 
@@ -189,8 +152,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

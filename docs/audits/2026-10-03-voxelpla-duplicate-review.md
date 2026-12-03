@@ -18,11 +18,11 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`voxelpla_petg_petgblack_1000_175_p`|`voxelpla_petg_black_1000_175_p`|`voxelpla.json::VOXELPLA::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`|
-|`voxelpla_pla_plabrown_1000_175_p`|`voxelpla_pla_brown_1000_175_p`|`voxelpla.json::VOXELPLA::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False`|
-|`voxelpla_pla_plafireenginered_1000_175_p`|`voxelpla_pla_fireenginered_1000_175_p`|`voxelpla.json::VOXELPLA::PLA {color_name}::PLA Fire Engine Red::PLA::1000::1.75::plastic::False`|
+| Retired ID                                 | Survivor                                | Original baseline key                                                                             |
+| ------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `voxelpla_petg_petgblack_1000_175_p`       | `voxelpla_petg_black_1000_175_p`        | `voxelpla.json::VOXELPLA::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`        |
+| `voxelpla_pla_plabrown_1000_175_p`         | `voxelpla_pla_brown_1000_175_p`         | `voxelpla.json::VOXELPLA::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False`           |
+| `voxelpla_pla_plafireenginered_1000_175_p` | `voxelpla_pla_fireenginered_1000_175_p` | `voxelpla.json::VOXELPLA::PLA {color_name}::PLA Fire Engine Red::PLA::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -30,46 +30,41 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `voxelpla_petg_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`voxelpla_petg_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "voxelpla.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / True|
-|`voxelpla_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "voxelpla.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `voxelpla_petg_black_1000_175_p`     | `{color_name}`      | `Black`      | {"source_file": "voxelpla.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / True    |
+| `voxelpla_petg_petgblack_1000_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "voxelpla.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "voxelpla_petg_black_1000_175_p": 217,
-    "voxelpla_petg_petgblack_1000_175_p": 260
-  },
-  "color_hex": {
-    "voxelpla_petg_black_1000_175_p": "383435",
-    "voxelpla_petg_petgblack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "voxelpla_petg_black_1000_175_p": 250,
-    "voxelpla_petg_petgblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "voxelpla_petg_black_1000_175_p": null,
-    "voxelpla_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "voxelpla_petg_black_1000_175_p": 80,
-    "voxelpla_petg_petgblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "voxelpla_petg_black_1000_175_p": null,
-    "voxelpla_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "voxelpla_petg_black_1000_175_p": 217,
+        "voxelpla_petg_petgblack_1000_175_p": 260
+    },
+    "color_hex": {
+        "voxelpla_petg_black_1000_175_p": "383435",
+        "voxelpla_petg_petgblack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "voxelpla_petg_black_1000_175_p": 250,
+        "voxelpla_petg_petgblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "voxelpla_petg_black_1000_175_p": null,
+        "voxelpla_petg_petgblack_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "voxelpla_petg_black_1000_175_p": 80,
+        "voxelpla_petg_petgblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "voxelpla_petg_black_1000_175_p": null,
+        "voxelpla_petg_petgblack_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -77,46 +72,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `voxelpla_pla_brown_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`voxelpla_pla_brown_1000_175_p`|`{color_name}`|`Brown`|{"source_file": "voxelpla.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
-|`voxelpla_pla_plabrown_1000_175_p`|`PLA {color_name}`|`Brown`|{"source_file": "voxelpla.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `voxelpla_pla_brown_1000_175_p`    | `{color_name}`     | `Brown`      | {"source_file": "voxelpla.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True    |
+| `voxelpla_pla_plabrown_1000_175_p` | `PLA {color_name}` | `Brown`      | {"source_file": "voxelpla.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "voxelpla_pla_brown_1000_175_p": 217,
-    "voxelpla_pla_plabrown_1000_175_p": 260
-  },
-  "color_hex": {
-    "voxelpla_pla_brown_1000_175_p": "6A4A34",
-    "voxelpla_pla_plabrown_1000_175_p": "935C34"
-  },
-  "extruder_temp": {
-    "voxelpla_pla_brown_1000_175_p": 215,
-    "voxelpla_pla_plabrown_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "voxelpla_pla_brown_1000_175_p": null,
-    "voxelpla_pla_plabrown_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "voxelpla_pla_brown_1000_175_p": 60,
-    "voxelpla_pla_plabrown_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "voxelpla_pla_brown_1000_175_p": null,
-    "voxelpla_pla_plabrown_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "voxelpla_pla_brown_1000_175_p": 217,
+        "voxelpla_pla_plabrown_1000_175_p": 260
+    },
+    "color_hex": {
+        "voxelpla_pla_brown_1000_175_p": "6A4A34",
+        "voxelpla_pla_plabrown_1000_175_p": "935C34"
+    },
+    "extruder_temp": {
+        "voxelpla_pla_brown_1000_175_p": 215,
+        "voxelpla_pla_plabrown_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "voxelpla_pla_brown_1000_175_p": null,
+        "voxelpla_pla_plabrown_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "voxelpla_pla_brown_1000_175_p": 60,
+        "voxelpla_pla_plabrown_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "voxelpla_pla_brown_1000_175_p": null,
+        "voxelpla_pla_plabrown_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -124,46 +114,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `voxelpla_pla_fireenginered_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`voxelpla_pla_fireenginered_1000_175_p`|`{color_name}`|`Fire Engine Red`|{"source_file": "voxelpla.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
-|`voxelpla_pla_plafireenginered_1000_175_p`|`PLA {color_name}`|`Fire Engine Red`|{"source_file": "voxelpla.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                         | Source template    | Source color      | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ------------------ | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `voxelpla_pla_fireenginered_1000_175_p`    | `{color_name}`     | `Fire Engine Red` | {"source_file": "voxelpla.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True    |
+| `voxelpla_pla_plafireenginered_1000_175_p` | `PLA {color_name}` | `Fire Engine Red` | {"source_file": "voxelpla.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "voxelpla_pla_fireenginered_1000_175_p": 217,
-    "voxelpla_pla_plafireenginered_1000_175_p": 260
-  },
-  "color_hex": {
-    "voxelpla_pla_fireenginered_1000_175_p": "8D0823",
-    "voxelpla_pla_plafireenginered_1000_175_p": "E20010"
-  },
-  "extruder_temp": {
-    "voxelpla_pla_fireenginered_1000_175_p": 215,
-    "voxelpla_pla_plafireenginered_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "voxelpla_pla_fireenginered_1000_175_p": null,
-    "voxelpla_pla_plafireenginered_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "voxelpla_pla_fireenginered_1000_175_p": 60,
-    "voxelpla_pla_plafireenginered_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "voxelpla_pla_fireenginered_1000_175_p": null,
-    "voxelpla_pla_plafireenginered_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "voxelpla_pla_fireenginered_1000_175_p": 217,
+        "voxelpla_pla_plafireenginered_1000_175_p": 260
+    },
+    "color_hex": {
+        "voxelpla_pla_fireenginered_1000_175_p": "8D0823",
+        "voxelpla_pla_plafireenginered_1000_175_p": "E20010"
+    },
+    "extruder_temp": {
+        "voxelpla_pla_fireenginered_1000_175_p": 215,
+        "voxelpla_pla_plafireenginered_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "voxelpla_pla_fireenginered_1000_175_p": null,
+        "voxelpla_pla_plafireenginered_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "voxelpla_pla_fireenginered_1000_175_p": 60,
+        "voxelpla_pla_plafireenginered_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "voxelpla_pla_fireenginered_1000_175_p": null,
+        "voxelpla_pla_plafireenginered_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -171,8 +156,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

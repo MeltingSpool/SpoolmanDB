@@ -4,15 +4,15 @@ Starting commit: `3e2bc1bdc6accba996b8d32657f376a4313d2141`. Upstream source: [D
 
 This is an **intentional breaking catalog migration**. It applies the upstream QIDI Tech name cleanup: names no longer repeat the material. `PETG-Tough {color_name}` → `Tough {color_name}` (PETG).
 
-| Check | Result |
-|---|---|
-| Groups renamed | 1 (1 distinct template rename) |
-| Public IDs retired as renames | 7 |
-| New public IDs | 7, each the registered target of exactly one retirement |
-| Existing retirements re-pointed to the final ID | 0 |
-| Catalog size | 51,434 (unchanged) |
-| Unregistered removals, changed or rekeyed identities | 0 |
-| Material, weight, diameter, spool, colour and metadata changes | None |
+| Check                                                          | Result                                                  |
+| -------------------------------------------------------------- | ------------------------------------------------------- |
+| Groups renamed                                                 | 1 (1 distinct template rename)                          |
+| Public IDs retired as renames                                  | 7                                                       |
+| New public IDs                                                 | 7, each the registered target of exactly one retirement |
+| Existing retirements re-pointed to the final ID                | 0                                                       |
+| Catalog size                                                   | 51,434 (unchanged)                                      |
+| Unregistered removals, changed or rekeyed identities           | 0                                                       |
+| Material, weight, diameter, spool, colour and metadata changes | None                                                    |
 
 Upstream #527 changes no colour names or other fields in this file.
 
@@ -33,14 +33,14 @@ Retired IDs disappear from the published catalog. Existing Spoolman spools keep 
 
 ## Mapping
 
-| Old public ID | New public ID |
-|---|---|
-| `qiditech_petg_petg-toughblack_1000_175_p` | `qiditech_petg_toughblack_1000_175_p` |
-| `qiditech_petg_petg-toughblue_1000_175_p` | `qiditech_petg_toughblue_1000_175_p` |
-| `qiditech_petg_petg-toughgreen_1000_175_p` | `qiditech_petg_toughgreen_1000_175_p` |
+| Old public ID                               | New public ID                          |
+| ------------------------------------------- | -------------------------------------- |
+| `qiditech_petg_petg-toughblack_1000_175_p`  | `qiditech_petg_toughblack_1000_175_p`  |
+| `qiditech_petg_petg-toughblue_1000_175_p`   | `qiditech_petg_toughblue_1000_175_p`   |
+| `qiditech_petg_petg-toughgreen_1000_175_p`  | `qiditech_petg_toughgreen_1000_175_p`  |
 | `qiditech_petg_petg-toughorange_1000_175_p` | `qiditech_petg_toughorange_1000_175_p` |
-| `qiditech_petg_petg-toughred_1000_175_p` | `qiditech_petg_toughred_1000_175_p` |
-| `qiditech_petg_petg-toughwhite_1000_175_p` | `qiditech_petg_toughwhite_1000_175_p` |
+| `qiditech_petg_petg-toughred_1000_175_p`    | `qiditech_petg_toughred_1000_175_p`    |
+| `qiditech_petg_petg-toughwhite_1000_175_p`  | `qiditech_petg_toughwhite_1000_175_p`  |
 | `qiditech_petg_petg-toughyellow_1000_175_p` | `qiditech_petg_toughyellow_1000_175_p` |
 
 Rename-only scope check:

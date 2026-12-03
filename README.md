@@ -19,8 +19,8 @@ To use the database with Spoolman, simply add a couple of lines to your configur
 Add the following lines to the `environment` variable of the `docker-compose.yml`:
 
 ```yaml
-    - EXTERNAL_DB_URL=https://meltingspool.github.io/SpoolmanDB/
-    - EXTERNAL_DB_NAME=EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
+- EXTERNAL_DB_URL=https://meltingspool.github.io/SpoolmanDB/
+- EXTERNAL_DB_NAME=EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
 ```
 
 Then, run `docker compose up -d` to apply the changes.
@@ -118,14 +118,14 @@ Please read [CONTRIBUTING.md] to learn more about the policies and procedures.
 
 ## Documentation
 
-| Need | Read |
-| --- | --- |
-| Data format and repository layout | [Data reference](docs/data-reference.md) |
-| Evidence, IDs, and maintenance rules | [Maintenance](docs/maintenance.md) |
-| Spoolman fields and compatibility | [Upstream compatibility](docs/UPSTREAM_COMPATIBILITY.md) |
-| Roadmap and future integrations | [Roadmap](docs/roadmap.md) |
-| Evidence gaps and deferred work | [Coverage backlog](docs/coverage-backlog.md) |
-| Approved migration records | [Migration history](docs/migration-history.md) |
+| Need                                 | Read                                                     |
+| ------------------------------------ | -------------------------------------------------------- |
+| Data format and repository layout    | [Data reference](docs/data-reference.md)                 |
+| Evidence, IDs, and maintenance rules | [Maintenance](docs/maintenance.md)                       |
+| Spoolman fields and compatibility    | [Upstream compatibility](docs/UPSTREAM_COMPATIBILITY.md) |
+| Roadmap and future integrations      | [Roadmap](docs/roadmap.md)                               |
+| Evidence gaps and deferred work      | [Coverage backlog](docs/coverage-backlog.md)             |
+| Approved migration records           | [Migration history](docs/migration-history.md)           |
 
 Published resources: [filaments.json](https://meltingspool.github.io/SpoolmanDB/filaments.json) · [materials.json](https://meltingspool.github.io/SpoolmanDB/materials.json) · [compiled schema](https://meltingspool.github.io/SpoolmanDB/filaments.compiled.schema.json).
 

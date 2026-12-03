@@ -19,48 +19,48 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`polarfilament_petg_petgcandyred_1000_175_c`|`polarfilament_petg_candyred_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Candy Red::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgclassicblack_1000_175_c`|`polarfilament_petg_classicblack_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Classic Black::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgnatural(clear)_1000_175_c`|`polarfilament_petg_natural(clear)_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Natural (Clear)::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgpolarwhite_1000_175_c`|`polarfilament_petg_polarwhite_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Polar White::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgpurplex_1000_175_c`|`polarfilament_petg_purplex_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Purplex::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgregulationgray_1000_175_c`|`polarfilament_petg_regulationgray_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Regulation Gray::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgroyalblue_1000_175_c`|`polarfilament_petg_royalblue_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Royal Blue::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgsunshineyellow_1000_175_c`|`polarfilament_petg_sunshineyellow_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Sunshine Yellow::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_petg_petgvividorange_1000_175_c`|`polarfilament_petg_vividorange_1000_175_c`|`polarfilament.json::Polar Filament::PETG {color_name}::PETG Vivid Orange::PETG::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plaaliengreen_1000_175_c`|`polarfilament_pla_aliengreen_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Alien Green::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plabananasplit_1000_175_c`|`polarfilament_pla_bananasplit_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Banana Split::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plablazeorange_1000_175_c`|`polarfilament_pla_blazeorange_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Blaze Orange::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plabloopiter_1000_175_c`|`polarfilament_pla_bloopiter_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Bloopiter::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plabubblegum_1000_175_c`|`polarfilament_pla_bubblegum_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Bubblegum::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_placandyred_1000_175_c`|`polarfilament_pla_candyred_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Candy Red::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plachestnut_1000_175_c`|`polarfilament_pla_chestnut_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Chestnut::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_placlassicblack_1000_175_c`|`polarfilament_pla_classicblack_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Classic Black::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_placoral_1000_175_c`|`polarfilament_pla_coral_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Coral::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_placornflowerblue_1000_175_c`|`polarfilament_pla_cornflowerblue_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Cornflower Blue::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_placreamsicle_1000_175_c`|`polarfilament_pla_creamsicle_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Creamsicle::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_pladeepspace_1000_175_c`|`polarfilament_pla_deepspace_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Deep Space::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plalemondrop_1000_175_c`|`polarfilament_pla_lemondrop_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Lemon Drop::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plalightblue_1000_175_c`|`polarfilament_pla_lightblue_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Light Blue::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plamagenta_1000_175_c`|`polarfilament_pla_magenta_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Magenta::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plamarineblue_1000_175_c`|`polarfilament_pla_marineblue_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Marine Blue::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plamerlot_1000_175_c`|`polarfilament_pla_merlot_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Merlot::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plamocha_1000_175_c`|`polarfilament_pla_mocha_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Mocha::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_planatural_1000_175_c`|`polarfilament_pla_natural_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Natural::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plapink_1000_175_c`|`polarfilament_pla_pink_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Pink::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plapolarwhite_1000_175_c`|`polarfilament_pla_polarwhite_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Polar White::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plapurplex_1000_175_c`|`polarfilament_pla_purplex_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Purplex::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plaregulationgray_1000_175_c`|`polarfilament_pla_regulationgray_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Regulation Gray::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plarocketred_1000_175_c`|`polarfilament_pla_rocketred_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Rocket Red::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plaroyalblue_1000_175_c`|`polarfilament_pla_royalblue_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Royal Blue::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plasapphire_1000_175_c`|`polarfilament_pla_sapphire_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Sapphire::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plaseafoam_1000_175_c`|`polarfilament_pla_seafoam_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Seafoam::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plashamrock_1000_175_c`|`polarfilament_pla_shamrock_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Shamrock::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plasquid_1000_175_c`|`polarfilament_pla_squid_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Squid::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plasunshineyellow_1000_175_c`|`polarfilament_pla_sunshineyellow_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Sunshine Yellow::PLA::1000::1.75::cardboard::False`|
-|`polarfilament_pla_plavividorange_1000_175_c`|`polarfilament_pla_vividorange_1000_175_c`|`polarfilament.json::Polar Filament::PLA {color_name}::PLA Vivid Orange::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                         | Survivor                                       | Original baseline key                                                                                             |
+| -------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgcandyred_1000_175_c`       | `polarfilament_petg_candyred_1000_175_c`       | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Candy Red::PETG::1000::1.75::cardboard::False`       |
+| `polarfilament_petg_petgclassicblack_1000_175_c`   | `polarfilament_petg_classicblack_1000_175_c`   | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Classic Black::PETG::1000::1.75::cardboard::False`   |
+| `polarfilament_petg_petgnatural(clear)_1000_175_c` | `polarfilament_petg_natural(clear)_1000_175_c` | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Natural (Clear)::PETG::1000::1.75::cardboard::False` |
+| `polarfilament_petg_petgpolarwhite_1000_175_c`     | `polarfilament_petg_polarwhite_1000_175_c`     | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Polar White::PETG::1000::1.75::cardboard::False`     |
+| `polarfilament_petg_petgpurplex_1000_175_c`        | `polarfilament_petg_purplex_1000_175_c`        | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Purplex::PETG::1000::1.75::cardboard::False`         |
+| `polarfilament_petg_petgregulationgray_1000_175_c` | `polarfilament_petg_regulationgray_1000_175_c` | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Regulation Gray::PETG::1000::1.75::cardboard::False` |
+| `polarfilament_petg_petgroyalblue_1000_175_c`      | `polarfilament_petg_royalblue_1000_175_c`      | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Royal Blue::PETG::1000::1.75::cardboard::False`      |
+| `polarfilament_petg_petgsunshineyellow_1000_175_c` | `polarfilament_petg_sunshineyellow_1000_175_c` | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Sunshine Yellow::PETG::1000::1.75::cardboard::False` |
+| `polarfilament_petg_petgvividorange_1000_175_c`    | `polarfilament_petg_vividorange_1000_175_c`    | `polarfilament.json::Polar Filament::PETG {color_name}::PETG Vivid Orange::PETG::1000::1.75::cardboard::False`    |
+| `polarfilament_pla_plaaliengreen_1000_175_c`       | `polarfilament_pla_aliengreen_1000_175_c`      | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Alien Green::PLA::1000::1.75::cardboard::False`        |
+| `polarfilament_pla_plabananasplit_1000_175_c`      | `polarfilament_pla_bananasplit_1000_175_c`     | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Banana Split::PLA::1000::1.75::cardboard::False`       |
+| `polarfilament_pla_plablazeorange_1000_175_c`      | `polarfilament_pla_blazeorange_1000_175_c`     | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Blaze Orange::PLA::1000::1.75::cardboard::False`       |
+| `polarfilament_pla_plabloopiter_1000_175_c`        | `polarfilament_pla_bloopiter_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Bloopiter::PLA::1000::1.75::cardboard::False`          |
+| `polarfilament_pla_plabubblegum_1000_175_c`        | `polarfilament_pla_bubblegum_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Bubblegum::PLA::1000::1.75::cardboard::False`          |
+| `polarfilament_pla_placandyred_1000_175_c`         | `polarfilament_pla_candyred_1000_175_c`        | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Candy Red::PLA::1000::1.75::cardboard::False`          |
+| `polarfilament_pla_plachestnut_1000_175_c`         | `polarfilament_pla_chestnut_1000_175_c`        | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Chestnut::PLA::1000::1.75::cardboard::False`           |
+| `polarfilament_pla_placlassicblack_1000_175_c`     | `polarfilament_pla_classicblack_1000_175_c`    | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Classic Black::PLA::1000::1.75::cardboard::False`      |
+| `polarfilament_pla_placoral_1000_175_c`            | `polarfilament_pla_coral_1000_175_c`           | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Coral::PLA::1000::1.75::cardboard::False`              |
+| `polarfilament_pla_placornflowerblue_1000_175_c`   | `polarfilament_pla_cornflowerblue_1000_175_c`  | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Cornflower Blue::PLA::1000::1.75::cardboard::False`    |
+| `polarfilament_pla_placreamsicle_1000_175_c`       | `polarfilament_pla_creamsicle_1000_175_c`      | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Creamsicle::PLA::1000::1.75::cardboard::False`         |
+| `polarfilament_pla_pladeepspace_1000_175_c`        | `polarfilament_pla_deepspace_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Deep Space::PLA::1000::1.75::cardboard::False`         |
+| `polarfilament_pla_plalemondrop_1000_175_c`        | `polarfilament_pla_lemondrop_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Lemon Drop::PLA::1000::1.75::cardboard::False`         |
+| `polarfilament_pla_plalightblue_1000_175_c`        | `polarfilament_pla_lightblue_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Light Blue::PLA::1000::1.75::cardboard::False`         |
+| `polarfilament_pla_plamagenta_1000_175_c`          | `polarfilament_pla_magenta_1000_175_c`         | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Magenta::PLA::1000::1.75::cardboard::False`            |
+| `polarfilament_pla_plamarineblue_1000_175_c`       | `polarfilament_pla_marineblue_1000_175_c`      | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Marine Blue::PLA::1000::1.75::cardboard::False`        |
+| `polarfilament_pla_plamerlot_1000_175_c`           | `polarfilament_pla_merlot_1000_175_c`          | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Merlot::PLA::1000::1.75::cardboard::False`             |
+| `polarfilament_pla_plamocha_1000_175_c`            | `polarfilament_pla_mocha_1000_175_c`           | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Mocha::PLA::1000::1.75::cardboard::False`              |
+| `polarfilament_pla_planatural_1000_175_c`          | `polarfilament_pla_natural_1000_175_c`         | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Natural::PLA::1000::1.75::cardboard::False`            |
+| `polarfilament_pla_plapink_1000_175_c`             | `polarfilament_pla_pink_1000_175_c`            | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Pink::PLA::1000::1.75::cardboard::False`               |
+| `polarfilament_pla_plapolarwhite_1000_175_c`       | `polarfilament_pla_polarwhite_1000_175_c`      | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Polar White::PLA::1000::1.75::cardboard::False`        |
+| `polarfilament_pla_plapurplex_1000_175_c`          | `polarfilament_pla_purplex_1000_175_c`         | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Purplex::PLA::1000::1.75::cardboard::False`            |
+| `polarfilament_pla_plaregulationgray_1000_175_c`   | `polarfilament_pla_regulationgray_1000_175_c`  | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Regulation Gray::PLA::1000::1.75::cardboard::False`    |
+| `polarfilament_pla_plarocketred_1000_175_c`        | `polarfilament_pla_rocketred_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Rocket Red::PLA::1000::1.75::cardboard::False`         |
+| `polarfilament_pla_plaroyalblue_1000_175_c`        | `polarfilament_pla_royalblue_1000_175_c`       | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Royal Blue::PLA::1000::1.75::cardboard::False`         |
+| `polarfilament_pla_plasapphire_1000_175_c`         | `polarfilament_pla_sapphire_1000_175_c`        | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Sapphire::PLA::1000::1.75::cardboard::False`           |
+| `polarfilament_pla_plaseafoam_1000_175_c`          | `polarfilament_pla_seafoam_1000_175_c`         | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Seafoam::PLA::1000::1.75::cardboard::False`            |
+| `polarfilament_pla_plashamrock_1000_175_c`         | `polarfilament_pla_shamrock_1000_175_c`        | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Shamrock::PLA::1000::1.75::cardboard::False`           |
+| `polarfilament_pla_plasquid_1000_175_c`            | `polarfilament_pla_squid_1000_175_c`           | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Squid::PLA::1000::1.75::cardboard::False`              |
+| `polarfilament_pla_plasunshineyellow_1000_175_c`   | `polarfilament_pla_sunshineyellow_1000_175_c`  | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Sunshine Yellow::PLA::1000::1.75::cardboard::False`    |
+| `polarfilament_pla_plavividorange_1000_175_c`      | `polarfilament_pla_vividorange_1000_175_c`     | `polarfilament.json::Polar Filament::PLA {color_name}::PLA Vivid Orange::PLA::1000::1.75::cardboard::False`       |
 
 ## Per-group decisions and unresolved metadata
 
@@ -68,44 +68,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `polarfilament_petg_candyred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_candyred_1000_175_c`|`{color_name}`|`Candy Red`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`polarfilament_petg_petgcandyred_1000_175_c`|`PETG {color_name}`|`Candy Red`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                           | Source template     | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_candyred_1000_175_c`     | `{color_name}`      | `Candy Red`  | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
+| `polarfilament_petg_petgcandyred_1000_175_c` | `PETG {color_name}` | `Candy Red`  | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_candyred_1000_175_c": 190.0,
-    "polarfilament_petg_petgcandyred_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_petg_candyred_1000_175_c": "C10006",
-    "polarfilament_petg_petgcandyred_1000_175_c": "DE1619"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_candyred_1000_175_c": [
-      230,
-      250
-    ],
-    "polarfilament_petg_petgcandyred_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_candyred_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_petg_petgcandyred_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_candyred_1000_175_c": 190.0,
+        "polarfilament_petg_petgcandyred_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_petg_candyred_1000_175_c": "C10006",
+        "polarfilament_petg_petgcandyred_1000_175_c": "DE1619"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_candyred_1000_175_c": [230, 250],
+        "polarfilament_petg_petgcandyred_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_candyred_1000_175_c": [55, 65],
+        "polarfilament_petg_petgcandyred_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -113,40 +102,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_classicblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_classicblack_1000_175_c`|`{color_name}`|`Classic Black`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`polarfilament_petg_petgclassicblack_1000_175_c`|`PETG {color_name}`|`Classic Black`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                               | Source template     | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_classicblack_1000_175_c`     | `{color_name}`      | `Classic Black` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
+| `polarfilament_petg_petgclassicblack_1000_175_c` | `PETG {color_name}` | `Classic Black` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_classicblack_1000_175_c": 190.0,
-    "polarfilament_petg_petgclassicblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_classicblack_1000_175_c": [
-      230,
-      250
-    ],
-    "polarfilament_petg_petgclassicblack_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_classicblack_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_petg_petgclassicblack_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_classicblack_1000_175_c": 190.0,
+        "polarfilament_petg_petgclassicblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_classicblack_1000_175_c": [230, 250],
+        "polarfilament_petg_petgclassicblack_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_classicblack_1000_175_c": [55, 65],
+        "polarfilament_petg_petgclassicblack_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -154,44 +132,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_natural(clear)_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_natural(clear)_1000_175_c`|`{color_name}`|`Natural (Clear)`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`polarfilament_petg_petgnatural(clear)_1000_175_c`|`PETG {color_name}`|`Natural (Clear)`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                                 | Source template     | Source color      | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_natural(clear)_1000_175_c`     | `{color_name}`      | `Natural (Clear)` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
+| `polarfilament_petg_petgnatural(clear)_1000_175_c` | `PETG {color_name}` | `Natural (Clear)` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_natural(clear)_1000_175_c": 190.0,
-    "polarfilament_petg_petgnatural(clear)_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_petg_natural(clear)_1000_175_c": "C6C695",
-    "polarfilament_petg_petgnatural(clear)_1000_175_c": "E4E7E5"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_natural(clear)_1000_175_c": [
-      230,
-      250
-    ],
-    "polarfilament_petg_petgnatural(clear)_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_natural(clear)_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_petg_petgnatural(clear)_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_natural(clear)_1000_175_c": 190.0,
+        "polarfilament_petg_petgnatural(clear)_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_petg_natural(clear)_1000_175_c": "C6C695",
+        "polarfilament_petg_petgnatural(clear)_1000_175_c": "E4E7E5"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_natural(clear)_1000_175_c": [230, 250],
+        "polarfilament_petg_petgnatural(clear)_1000_175_c": [220, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_natural(clear)_1000_175_c": [55, 65],
+        "polarfilament_petg_petgnatural(clear)_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -199,44 +166,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_polarwhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_petgpolarwhite_1000_175_c`|`PETG {color_name}`|`Polar White`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`polarfilament_petg_polarwhite_1000_175_c`|`{color_name}`|`Polar White`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                             | Source template     | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgpolarwhite_1000_175_c` | `PETG {color_name}` | `Polar White` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `polarfilament_petg_polarwhite_1000_175_c`     | `{color_name}`      | `Polar White` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_petgpolarwhite_1000_175_c": null,
-    "polarfilament_petg_polarwhite_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_petg_petgpolarwhite_1000_175_c": "F0EBE5",
-    "polarfilament_petg_polarwhite_1000_175_c": "BABAB0"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_petgpolarwhite_1000_175_c": [
-      220,
-      250
-    ],
-    "polarfilament_petg_polarwhite_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_petgpolarwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "polarfilament_petg_polarwhite_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_petgpolarwhite_1000_175_c": null,
+        "polarfilament_petg_polarwhite_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_petg_petgpolarwhite_1000_175_c": "F0EBE5",
+        "polarfilament_petg_polarwhite_1000_175_c": "BABAB0"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_petgpolarwhite_1000_175_c": [220, 250],
+        "polarfilament_petg_polarwhite_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_petgpolarwhite_1000_175_c": [70, 90],
+        "polarfilament_petg_polarwhite_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -244,44 +200,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_purplex_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_petgpurplex_1000_175_c`|`PETG {color_name}`|`Purplex`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`polarfilament_petg_purplex_1000_175_c`|`{color_name}`|`Purplex`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                          | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgpurplex_1000_175_c` | `PETG {color_name}` | `Purplex`    | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `polarfilament_petg_purplex_1000_175_c`     | `{color_name}`      | `Purplex`    | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_petgpurplex_1000_175_c": null,
-    "polarfilament_petg_purplex_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_petg_petgpurplex_1000_175_c": "6C47B2",
-    "polarfilament_petg_purplex_1000_175_c": "5a2d91"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_petgpurplex_1000_175_c": [
-      220,
-      250
-    ],
-    "polarfilament_petg_purplex_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_petgpurplex_1000_175_c": [
-      70,
-      90
-    ],
-    "polarfilament_petg_purplex_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_petgpurplex_1000_175_c": null,
+        "polarfilament_petg_purplex_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_petg_petgpurplex_1000_175_c": "6C47B2",
+        "polarfilament_petg_purplex_1000_175_c": "5a2d91"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_petgpurplex_1000_175_c": [220, 250],
+        "polarfilament_petg_purplex_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_petgpurplex_1000_175_c": [70, 90],
+        "polarfilament_petg_purplex_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -289,44 +234,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_regulationgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_petgregulationgray_1000_175_c`|`PETG {color_name}`|`Regulation Gray`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`polarfilament_petg_regulationgray_1000_175_c`|`{color_name}`|`Regulation Gray`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                                 | Source template     | Source color      | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgregulationgray_1000_175_c` | `PETG {color_name}` | `Regulation Gray` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `polarfilament_petg_regulationgray_1000_175_c`     | `{color_name}`      | `Regulation Gray` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_petgregulationgray_1000_175_c": null,
-    "polarfilament_petg_regulationgray_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_petg_petgregulationgray_1000_175_c": "91A0B6",
-    "polarfilament_petg_regulationgray_1000_175_c": "6d6d6d"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_petgregulationgray_1000_175_c": [
-      220,
-      250
-    ],
-    "polarfilament_petg_regulationgray_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_petgregulationgray_1000_175_c": [
-      70,
-      90
-    ],
-    "polarfilament_petg_regulationgray_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_petgregulationgray_1000_175_c": null,
+        "polarfilament_petg_regulationgray_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_petg_petgregulationgray_1000_175_c": "91A0B6",
+        "polarfilament_petg_regulationgray_1000_175_c": "6d6d6d"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_petgregulationgray_1000_175_c": [220, 250],
+        "polarfilament_petg_regulationgray_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_petgregulationgray_1000_175_c": [70, 90],
+        "polarfilament_petg_regulationgray_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -334,44 +268,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_royalblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_petgroyalblue_1000_175_c`|`PETG {color_name}`|`Royal Blue`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`polarfilament_petg_royalblue_1000_175_c`|`{color_name}`|`Royal Blue`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                            | Source template     | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgroyalblue_1000_175_c` | `PETG {color_name}` | `Royal Blue` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `polarfilament_petg_royalblue_1000_175_c`     | `{color_name}`      | `Royal Blue` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_petgroyalblue_1000_175_c": null,
-    "polarfilament_petg_royalblue_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_petg_petgroyalblue_1000_175_c": "436176",
-    "polarfilament_petg_royalblue_1000_175_c": "0130AF"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_petgroyalblue_1000_175_c": [
-      220,
-      250
-    ],
-    "polarfilament_petg_royalblue_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_petgroyalblue_1000_175_c": [
-      70,
-      90
-    ],
-    "polarfilament_petg_royalblue_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_petgroyalblue_1000_175_c": null,
+        "polarfilament_petg_royalblue_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_petg_petgroyalblue_1000_175_c": "436176",
+        "polarfilament_petg_royalblue_1000_175_c": "0130AF"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_petgroyalblue_1000_175_c": [220, 250],
+        "polarfilament_petg_royalblue_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_petgroyalblue_1000_175_c": [70, 90],
+        "polarfilament_petg_royalblue_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -379,44 +302,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_sunshineyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_petgsunshineyellow_1000_175_c`|`PETG {color_name}`|`Sunshine Yellow`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`polarfilament_petg_sunshineyellow_1000_175_c`|`{color_name}`|`Sunshine Yellow`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                                 | Source template     | Source color      | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgsunshineyellow_1000_175_c` | `PETG {color_name}` | `Sunshine Yellow` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `polarfilament_petg_sunshineyellow_1000_175_c`     | `{color_name}`      | `Sunshine Yellow` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_petgsunshineyellow_1000_175_c": null,
-    "polarfilament_petg_sunshineyellow_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_petg_petgsunshineyellow_1000_175_c": "EFDC4C",
-    "polarfilament_petg_sunshineyellow_1000_175_c": "F9E20C"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_petgsunshineyellow_1000_175_c": [
-      220,
-      250
-    ],
-    "polarfilament_petg_sunshineyellow_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_petgsunshineyellow_1000_175_c": [
-      70,
-      90
-    ],
-    "polarfilament_petg_sunshineyellow_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_petgsunshineyellow_1000_175_c": null,
+        "polarfilament_petg_sunshineyellow_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_petg_petgsunshineyellow_1000_175_c": "EFDC4C",
+        "polarfilament_petg_sunshineyellow_1000_175_c": "F9E20C"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_petgsunshineyellow_1000_175_c": [220, 250],
+        "polarfilament_petg_sunshineyellow_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_petgsunshineyellow_1000_175_c": [70, 90],
+        "polarfilament_petg_sunshineyellow_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -424,44 +336,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_petg_vividorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_petg_petgvividorange_1000_175_c`|`PETG {color_name}`|`Vivid Orange`|{"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
-|`polarfilament_petg_vividorange_1000_175_c`|`{color_name}`|`Vivid Orange`|{"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                              | Source template     | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_petg_petgvividorange_1000_175_c` | `PETG {color_name}` | `Vivid Orange` | {"source_file": "polarfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
+| `polarfilament_petg_vividorange_1000_175_c`     | `{color_name}`      | `Vivid Orange` | {"source_file": "polarfilament.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_petg_petgvividorange_1000_175_c": null,
-    "polarfilament_petg_vividorange_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_petg_petgvividorange_1000_175_c": "FF5F2E",
-    "polarfilament_petg_vividorange_1000_175_c": "C62A03"
-  },
-  "extruder_temp_range": {
-    "polarfilament_petg_petgvividorange_1000_175_c": [
-      220,
-      250
-    ],
-    "polarfilament_petg_vividorange_1000_175_c": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_petg_petgvividorange_1000_175_c": [
-      70,
-      90
-    ],
-    "polarfilament_petg_vividorange_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_petg_petgvividorange_1000_175_c": null,
+        "polarfilament_petg_vividorange_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_petg_petgvividorange_1000_175_c": "FF5F2E",
+        "polarfilament_petg_vividorange_1000_175_c": "C62A03"
+    },
+    "extruder_temp_range": {
+        "polarfilament_petg_petgvividorange_1000_175_c": [220, 250],
+        "polarfilament_petg_vividorange_1000_175_c": [230, 250]
+    },
+    "bed_temp_range": {
+        "polarfilament_petg_petgvividorange_1000_175_c": [70, 90],
+        "polarfilament_petg_vividorange_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -469,44 +370,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_aliengreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_aliengreen_1000_175_c`|`{color_name}`|`Alien Green`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plaaliengreen_1000_175_c`|`PLA {color_name}`|`Alien Green`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                           | Source template    | Source color  | Axes / upstream                                                                                                                          |
+| -------------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_aliengreen_1000_175_c`    | `{color_name}`     | `Alien Green` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plaaliengreen_1000_175_c` | `PLA {color_name}` | `Alien Green` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_aliengreen_1000_175_c": 190.0,
-    "polarfilament_pla_plaaliengreen_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_aliengreen_1000_175_c": "0a5e0a",
-    "polarfilament_pla_plaaliengreen_1000_175_c": "26A648"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_aliengreen_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plaaliengreen_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_aliengreen_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plaaliengreen_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_aliengreen_1000_175_c": 190.0,
+        "polarfilament_pla_plaaliengreen_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_aliengreen_1000_175_c": "0a5e0a",
+        "polarfilament_pla_plaaliengreen_1000_175_c": "26A648"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_aliengreen_1000_175_c": [205, 225],
+        "polarfilament_pla_plaaliengreen_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_aliengreen_1000_175_c": [55, 65],
+        "polarfilament_pla_plaaliengreen_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -514,44 +404,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_bananasplit_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_bananasplit_1000_175_c`|`{color_name}`|`Banana Split`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plabananasplit_1000_175_c`|`PLA {color_name}`|`Banana Split`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                            | Source template    | Source color   | Axes / upstream                                                                                                                          |
+| --------------------------------------------- | ------------------ | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_bananasplit_1000_175_c`    | `{color_name}`     | `Banana Split` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plabananasplit_1000_175_c` | `PLA {color_name}` | `Banana Split` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_bananasplit_1000_175_c": 190.0,
-    "polarfilament_pla_plabananasplit_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_bananasplit_1000_175_c": "abba3b",
-    "polarfilament_pla_plabananasplit_1000_175_c": "EEEA44"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_bananasplit_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plabananasplit_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_bananasplit_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plabananasplit_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_bananasplit_1000_175_c": 190.0,
+        "polarfilament_pla_plabananasplit_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_bananasplit_1000_175_c": "abba3b",
+        "polarfilament_pla_plabananasplit_1000_175_c": "EEEA44"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_bananasplit_1000_175_c": [205, 225],
+        "polarfilament_pla_plabananasplit_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_bananasplit_1000_175_c": [55, 65],
+        "polarfilament_pla_plabananasplit_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -559,44 +438,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_blazeorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_blazeorange_1000_175_c`|`{color_name}`|`Blaze Orange`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plablazeorange_1000_175_c`|`PLA {color_name}`|`Blaze Orange`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                            | Source template    | Source color   | Axes / upstream                                                                                                                          |
+| --------------------------------------------- | ------------------ | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_blazeorange_1000_175_c`    | `{color_name}`     | `Blaze Orange` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plablazeorange_1000_175_c` | `PLA {color_name}` | `Blaze Orange` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_blazeorange_1000_175_c": 190.0,
-    "polarfilament_pla_plablazeorange_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_blazeorange_1000_175_c": "F91D09",
-    "polarfilament_pla_plablazeorange_1000_175_c": "E03F26"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_blazeorange_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plablazeorange_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_blazeorange_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plablazeorange_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_blazeorange_1000_175_c": 190.0,
+        "polarfilament_pla_plablazeorange_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_blazeorange_1000_175_c": "F91D09",
+        "polarfilament_pla_plablazeorange_1000_175_c": "E03F26"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_blazeorange_1000_175_c": [205, 225],
+        "polarfilament_pla_plablazeorange_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_blazeorange_1000_175_c": [55, 65],
+        "polarfilament_pla_plablazeorange_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -604,48 +472,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_bloopiter_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_bloopiter_1000_175_c`|`{color_name}`|`Bloopiter`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plabloopiter_1000_175_c`|`PLA {color_name}`|`Bloopiter`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_bloopiter_1000_175_c`    | `{color_name}`     | `Bloopiter`  | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plabloopiter_1000_175_c` | `PLA {color_name}` | `Bloopiter`  | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_bloopiter_1000_175_c": 190.0,
-    "polarfilament_pla_plabloopiter_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_bloopiter_1000_175_c": "3b3149",
-    "polarfilament_pla_plabloopiter_1000_175_c": "584E6A"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_bloopiter_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plabloopiter_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_bloopiter_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plabloopiter_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "pattern": {
-    "polarfilament_pla_bloopiter_1000_175_c": "sparkle",
-    "polarfilament_pla_plabloopiter_1000_175_c": null
-  }
+    "spool_weight": {
+        "polarfilament_pla_bloopiter_1000_175_c": 190.0,
+        "polarfilament_pla_plabloopiter_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_bloopiter_1000_175_c": "3b3149",
+        "polarfilament_pla_plabloopiter_1000_175_c": "584E6A"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_bloopiter_1000_175_c": [205, 225],
+        "polarfilament_pla_plabloopiter_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_bloopiter_1000_175_c": [55, 65],
+        "polarfilament_pla_plabloopiter_1000_175_c": [50, 70]
+    },
+    "pattern": {
+        "polarfilament_pla_bloopiter_1000_175_c": "sparkle",
+        "polarfilament_pla_plabloopiter_1000_175_c": null
+    }
 }
 ```
 
@@ -653,44 +510,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_bubblegum_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_bubblegum_1000_175_c`|`{color_name}`|`Bubblegum`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plabubblegum_1000_175_c`|`PLA {color_name}`|`Bubblegum`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_bubblegum_1000_175_c`    | `{color_name}`     | `Bubblegum`  | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plabubblegum_1000_175_c` | `PLA {color_name}` | `Bubblegum`  | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_bubblegum_1000_175_c": 190.0,
-    "polarfilament_pla_plabubblegum_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_bubblegum_1000_175_c": "D62285",
-    "polarfilament_pla_plabubblegum_1000_175_c": "F300EA"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_bubblegum_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plabubblegum_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_bubblegum_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plabubblegum_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_bubblegum_1000_175_c": 190.0,
+        "polarfilament_pla_plabubblegum_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_bubblegum_1000_175_c": "D62285",
+        "polarfilament_pla_plabubblegum_1000_175_c": "F300EA"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_bubblegum_1000_175_c": [205, 225],
+        "polarfilament_pla_plabubblegum_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_bubblegum_1000_175_c": [55, 65],
+        "polarfilament_pla_plabubblegum_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -698,44 +544,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_candyred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_candyred_1000_175_c`|`{color_name}`|`Candy Red`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_placandyred_1000_175_c`|`PLA {color_name}`|`Candy Red`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_candyred_1000_175_c`    | `{color_name}`     | `Candy Red`  | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_placandyred_1000_175_c` | `PLA {color_name}` | `Candy Red`  | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_candyred_1000_175_c": 190.0,
-    "polarfilament_pla_placandyred_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_candyred_1000_175_c": "C10006",
-    "polarfilament_pla_placandyred_1000_175_c": "AA0101"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_candyred_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_placandyred_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_candyred_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_placandyred_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_candyred_1000_175_c": 190.0,
+        "polarfilament_pla_placandyred_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_candyred_1000_175_c": "C10006",
+        "polarfilament_pla_placandyred_1000_175_c": "AA0101"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_candyred_1000_175_c": [205, 225],
+        "polarfilament_pla_placandyred_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_candyred_1000_175_c": [55, 65],
+        "polarfilament_pla_placandyred_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -743,44 +578,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_chestnut_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_chestnut_1000_175_c`|`{color_name}`|`Chestnut`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plachestnut_1000_175_c`|`PLA {color_name}`|`Chestnut`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_chestnut_1000_175_c`    | `{color_name}`     | `Chestnut`   | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plachestnut_1000_175_c` | `PLA {color_name}` | `Chestnut`   | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_chestnut_1000_175_c": 190.0,
-    "polarfilament_pla_plachestnut_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_chestnut_1000_175_c": "873232",
-    "polarfilament_pla_plachestnut_1000_175_c": "98282F"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_chestnut_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plachestnut_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_chestnut_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plachestnut_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_chestnut_1000_175_c": 190.0,
+        "polarfilament_pla_plachestnut_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_chestnut_1000_175_c": "873232",
+        "polarfilament_pla_plachestnut_1000_175_c": "98282F"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_chestnut_1000_175_c": [205, 225],
+        "polarfilament_pla_plachestnut_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_chestnut_1000_175_c": [55, 65],
+        "polarfilament_pla_plachestnut_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -788,40 +612,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_classicblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_classicblack_1000_175_c`|`{color_name}`|`Classic Black`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_placlassicblack_1000_175_c`|`PLA {color_name}`|`Classic Black`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                             | Source template    | Source color    | Axes / upstream                                                                                                                          |
+| ---------------------------------------------- | ------------------ | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_classicblack_1000_175_c`    | `{color_name}`     | `Classic Black` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_placlassicblack_1000_175_c` | `PLA {color_name}` | `Classic Black` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_classicblack_1000_175_c": 190.0,
-    "polarfilament_pla_placlassicblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_classicblack_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_placlassicblack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_classicblack_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_placlassicblack_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_classicblack_1000_175_c": 190.0,
+        "polarfilament_pla_placlassicblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_classicblack_1000_175_c": [205, 225],
+        "polarfilament_pla_placlassicblack_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_classicblack_1000_175_c": [55, 65],
+        "polarfilament_pla_placlassicblack_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -829,44 +642,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_coral_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_coral_1000_175_c`|`{color_name}`|`Coral`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_placoral_1000_175_c`|`PLA {color_name}`|`Coral`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                          |
+| --------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_coral_1000_175_c`    | `{color_name}`     | `Coral`      | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_placoral_1000_175_c` | `PLA {color_name}` | `Coral`      | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_coral_1000_175_c": 190.0,
-    "polarfilament_pla_placoral_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_coral_1000_175_c": "d12b4a",
-    "polarfilament_pla_placoral_1000_175_c": "FB637E"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_coral_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_placoral_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_coral_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_placoral_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_coral_1000_175_c": 190.0,
+        "polarfilament_pla_placoral_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_coral_1000_175_c": "d12b4a",
+        "polarfilament_pla_placoral_1000_175_c": "FB637E"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_coral_1000_175_c": [205, 225],
+        "polarfilament_pla_placoral_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_coral_1000_175_c": [55, 65],
+        "polarfilament_pla_placoral_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -874,44 +676,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_cornflowerblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_cornflowerblue_1000_175_c`|`{color_name}`|`Cornflower Blue`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_placornflowerblue_1000_175_c`|`PLA {color_name}`|`Cornflower Blue`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                               | Source template    | Source color      | Axes / upstream                                                                                                                          |
+| ------------------------------------------------ | ------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_cornflowerblue_1000_175_c`    | `{color_name}`     | `Cornflower Blue` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_placornflowerblue_1000_175_c` | `PLA {color_name}` | `Cornflower Blue` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_cornflowerblue_1000_175_c": 190.0,
-    "polarfilament_pla_placornflowerblue_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_cornflowerblue_1000_175_c": "5065af",
-    "polarfilament_pla_placornflowerblue_1000_175_c": "4F7BBB"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_cornflowerblue_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_placornflowerblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_cornflowerblue_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_placornflowerblue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_cornflowerblue_1000_175_c": 190.0,
+        "polarfilament_pla_placornflowerblue_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_cornflowerblue_1000_175_c": "5065af",
+        "polarfilament_pla_placornflowerblue_1000_175_c": "4F7BBB"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_cornflowerblue_1000_175_c": [205, 225],
+        "polarfilament_pla_placornflowerblue_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_cornflowerblue_1000_175_c": [55, 65],
+        "polarfilament_pla_placornflowerblue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -919,44 +710,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_creamsicle_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_creamsicle_1000_175_c`|`{color_name}`|`Creamsicle`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_placreamsicle_1000_175_c`|`PLA {color_name}`|`Creamsicle`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                           | Source template    | Source color | Axes / upstream                                                                                                                          |
+| -------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_creamsicle_1000_175_c`    | `{color_name}`     | `Creamsicle` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_placreamsicle_1000_175_c` | `PLA {color_name}` | `Creamsicle` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_creamsicle_1000_175_c": 190.0,
-    "polarfilament_pla_placreamsicle_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_creamsicle_1000_175_c": "D65A3B",
-    "polarfilament_pla_placreamsicle_1000_175_c": "FF8B47"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_creamsicle_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_placreamsicle_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_creamsicle_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_placreamsicle_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_creamsicle_1000_175_c": 190.0,
+        "polarfilament_pla_placreamsicle_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_creamsicle_1000_175_c": "D65A3B",
+        "polarfilament_pla_placreamsicle_1000_175_c": "FF8B47"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_creamsicle_1000_175_c": [205, 225],
+        "polarfilament_pla_placreamsicle_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_creamsicle_1000_175_c": [55, 65],
+        "polarfilament_pla_placreamsicle_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -964,44 +744,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_deepspace_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_deepspace_1000_175_c`|`{color_name}`|`Deep Space`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_pladeepspace_1000_175_c`|`PLA {color_name}`|`Deep Space`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_deepspace_1000_175_c`    | `{color_name}`     | `Deep Space` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_pladeepspace_1000_175_c` | `PLA {color_name}` | `Deep Space` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_deepspace_1000_175_c": 190.0,
-    "polarfilament_pla_pladeepspace_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_deepspace_1000_175_c": "1d3154",
-    "polarfilament_pla_pladeepspace_1000_175_c": "253F56"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_deepspace_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_pladeepspace_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_deepspace_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_pladeepspace_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_deepspace_1000_175_c": 190.0,
+        "polarfilament_pla_pladeepspace_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_deepspace_1000_175_c": "1d3154",
+        "polarfilament_pla_pladeepspace_1000_175_c": "253F56"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_deepspace_1000_175_c": [205, 225],
+        "polarfilament_pla_pladeepspace_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_deepspace_1000_175_c": [55, 65],
+        "polarfilament_pla_pladeepspace_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1009,48 +778,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_lemondrop_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_lemondrop_1000_175_c`|`{color_name}`|`Lemon Drop`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plalemondrop_1000_175_c`|`PLA {color_name}`|`Lemon Drop`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_lemondrop_1000_175_c`    | `{color_name}`     | `Lemon Drop` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plalemondrop_1000_175_c` | `PLA {color_name}` | `Lemon Drop` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_lemondrop_1000_175_c": 190.0,
-    "polarfilament_pla_plalemondrop_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_lemondrop_1000_175_c": "B8C109",
-    "polarfilament_pla_plalemondrop_1000_175_c": "EEEA44"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_lemondrop_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plalemondrop_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_lemondrop_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plalemondrop_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "translucent": {
-    "polarfilament_pla_lemondrop_1000_175_c": false,
-    "polarfilament_pla_plalemondrop_1000_175_c": true
-  }
+    "spool_weight": {
+        "polarfilament_pla_lemondrop_1000_175_c": 190.0,
+        "polarfilament_pla_plalemondrop_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_lemondrop_1000_175_c": "B8C109",
+        "polarfilament_pla_plalemondrop_1000_175_c": "EEEA44"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_lemondrop_1000_175_c": [205, 225],
+        "polarfilament_pla_plalemondrop_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_lemondrop_1000_175_c": [55, 65],
+        "polarfilament_pla_plalemondrop_1000_175_c": [50, 70]
+    },
+    "translucent": {
+        "polarfilament_pla_lemondrop_1000_175_c": false,
+        "polarfilament_pla_plalemondrop_1000_175_c": true
+    }
 }
 ```
 
@@ -1058,44 +816,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_lightblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_lightblue_1000_175_c`|`{color_name}`|`Light Blue`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plalightblue_1000_175_c`|`PLA {color_name}`|`Light Blue`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_lightblue_1000_175_c`    | `{color_name}`     | `Light Blue` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plalightblue_1000_175_c` | `PLA {color_name}` | `Light Blue` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_lightblue_1000_175_c": 190.0,
-    "polarfilament_pla_plalightblue_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_lightblue_1000_175_c": "0a15af",
-    "polarfilament_pla_plalightblue_1000_175_c": "0099E6"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_lightblue_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plalightblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_lightblue_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plalightblue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_lightblue_1000_175_c": 190.0,
+        "polarfilament_pla_plalightblue_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_lightblue_1000_175_c": "0a15af",
+        "polarfilament_pla_plalightblue_1000_175_c": "0099E6"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_lightblue_1000_175_c": [205, 225],
+        "polarfilament_pla_plalightblue_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_lightblue_1000_175_c": [55, 65],
+        "polarfilament_pla_plalightblue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1103,44 +850,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_magenta_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_magenta_1000_175_c`|`{color_name}`|`Magenta`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plamagenta_1000_175_c`|`PLA {color_name}`|`Magenta`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ----------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_magenta_1000_175_c`    | `{color_name}`     | `Magenta`    | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plamagenta_1000_175_c` | `PLA {color_name}` | `Magenta`    | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_magenta_1000_175_c": 190.0,
-    "polarfilament_pla_plamagenta_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_magenta_1000_175_c": "C1004A",
-    "polarfilament_pla_plamagenta_1000_175_c": "F2306E"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_magenta_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plamagenta_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_magenta_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plamagenta_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_magenta_1000_175_c": 190.0,
+        "polarfilament_pla_plamagenta_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_magenta_1000_175_c": "C1004A",
+        "polarfilament_pla_plamagenta_1000_175_c": "F2306E"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_magenta_1000_175_c": [205, 225],
+        "polarfilament_pla_plamagenta_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_magenta_1000_175_c": [55, 65],
+        "polarfilament_pla_plamagenta_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1148,48 +884,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_marineblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_marineblue_1000_175_c`|`{color_name}`|`Marine Blue`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plamarineblue_1000_175_c`|`PLA {color_name}`|`Marine Blue`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                           | Source template    | Source color  | Axes / upstream                                                                                                                          |
+| -------------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_marineblue_1000_175_c`    | `{color_name}`     | `Marine Blue` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plamarineblue_1000_175_c` | `PLA {color_name}` | `Marine Blue` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_marineblue_1000_175_c": 190.0,
-    "polarfilament_pla_plamarineblue_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_marineblue_1000_175_c": "043591",
-    "polarfilament_pla_plamarineblue_1000_175_c": "0353BA"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_marineblue_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plamarineblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_marineblue_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plamarineblue_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "pattern": {
-    "polarfilament_pla_marineblue_1000_175_c": "sparkle",
-    "polarfilament_pla_plamarineblue_1000_175_c": null
-  }
+    "spool_weight": {
+        "polarfilament_pla_marineblue_1000_175_c": 190.0,
+        "polarfilament_pla_plamarineblue_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_marineblue_1000_175_c": "043591",
+        "polarfilament_pla_plamarineblue_1000_175_c": "0353BA"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_marineblue_1000_175_c": [205, 225],
+        "polarfilament_pla_plamarineblue_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_marineblue_1000_175_c": [55, 65],
+        "polarfilament_pla_plamarineblue_1000_175_c": [50, 70]
+    },
+    "pattern": {
+        "polarfilament_pla_marineblue_1000_175_c": "sparkle",
+        "polarfilament_pla_plamarineblue_1000_175_c": null
+    }
 }
 ```
 
@@ -1197,44 +922,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_merlot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_merlot_1000_175_c`|`{color_name}`|`Merlot`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plamerlot_1000_175_c`|`PLA {color_name}`|`Merlot`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                       | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ---------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_merlot_1000_175_c`    | `{color_name}`     | `Merlot`     | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plamerlot_1000_175_c` | `PLA {color_name}` | `Merlot`     | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_merlot_1000_175_c": 190.0,
-    "polarfilament_pla_plamerlot_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_merlot_1000_175_c": "68364a",
-    "polarfilament_pla_plamerlot_1000_175_c": "915672"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_merlot_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plamerlot_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_merlot_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plamerlot_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_merlot_1000_175_c": 190.0,
+        "polarfilament_pla_plamerlot_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_merlot_1000_175_c": "68364a",
+        "polarfilament_pla_plamerlot_1000_175_c": "915672"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_merlot_1000_175_c": [205, 225],
+        "polarfilament_pla_plamerlot_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_merlot_1000_175_c": [55, 65],
+        "polarfilament_pla_plamerlot_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1242,44 +956,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_mocha_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_mocha_1000_175_c`|`{color_name}`|`Mocha`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plamocha_1000_175_c`|`PLA {color_name}`|`Mocha`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                          |
+| --------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_mocha_1000_175_c`    | `{color_name}`     | `Mocha`      | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plamocha_1000_175_c` | `PLA {color_name}` | `Mocha`      | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_mocha_1000_175_c": 190.0,
-    "polarfilament_pla_plamocha_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_mocha_1000_175_c": "5e4a3b",
-    "polarfilament_pla_plamocha_1000_175_c": "724E3D"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_mocha_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plamocha_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_mocha_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plamocha_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_mocha_1000_175_c": 190.0,
+        "polarfilament_pla_plamocha_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_mocha_1000_175_c": "5e4a3b",
+        "polarfilament_pla_plamocha_1000_175_c": "724E3D"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_mocha_1000_175_c": [205, 225],
+        "polarfilament_pla_plamocha_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_mocha_1000_175_c": [55, 65],
+        "polarfilament_pla_plamocha_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1287,48 +990,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_natural_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_natural_1000_175_c`|`{color_name}`|`Natural`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_planatural_1000_175_c`|`PLA {color_name}`|`Natural`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ----------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_natural_1000_175_c`    | `{color_name}`     | `Natural`    | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_planatural_1000_175_c` | `PLA {color_name}` | `Natural`    | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_natural_1000_175_c": 190.0,
-    "polarfilament_pla_planatural_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_natural_1000_175_c": "C6C695",
-    "polarfilament_pla_planatural_1000_175_c": "DFDFD3"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_natural_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_planatural_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_natural_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_planatural_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "translucent": {
-    "polarfilament_pla_natural_1000_175_c": true,
-    "polarfilament_pla_planatural_1000_175_c": false
-  }
+    "spool_weight": {
+        "polarfilament_pla_natural_1000_175_c": 190.0,
+        "polarfilament_pla_planatural_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_natural_1000_175_c": "C6C695",
+        "polarfilament_pla_planatural_1000_175_c": "DFDFD3"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_natural_1000_175_c": [205, 225],
+        "polarfilament_pla_planatural_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_natural_1000_175_c": [55, 65],
+        "polarfilament_pla_planatural_1000_175_c": [50, 70]
+    },
+    "translucent": {
+        "polarfilament_pla_natural_1000_175_c": true,
+        "polarfilament_pla_planatural_1000_175_c": false
+    }
 }
 ```
 
@@ -1336,44 +1028,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_pink_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_pink_1000_175_c`|`{color_name}`|`Pink`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
-|`polarfilament_pla_plapink_1000_175_c`|`PLA {color_name}`|`Pink`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                          |
+| -------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_pink_1000_175_c`    | `{color_name}`     | `Pink`       | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
+| `polarfilament_pla_plapink_1000_175_c` | `PLA {color_name}` | `Pink`       | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_pink_1000_175_c": 190.0,
-    "polarfilament_pla_plapink_1000_175_c": null
-  },
-  "color_hex": {
-    "polarfilament_pla_pink_1000_175_c": "af5f5f",
-    "polarfilament_pla_plapink_1000_175_c": "F4A0B1"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_pink_1000_175_c": [
-      205,
-      225
-    ],
-    "polarfilament_pla_plapink_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_pink_1000_175_c": [
-      55,
-      65
-    ],
-    "polarfilament_pla_plapink_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_pink_1000_175_c": 190.0,
+        "polarfilament_pla_plapink_1000_175_c": null
+    },
+    "color_hex": {
+        "polarfilament_pla_pink_1000_175_c": "af5f5f",
+        "polarfilament_pla_plapink_1000_175_c": "F4A0B1"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_pink_1000_175_c": [205, 225],
+        "polarfilament_pla_plapink_1000_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_pink_1000_175_c": [55, 65],
+        "polarfilament_pla_plapink_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1381,44 +1062,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_polarwhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plapolarwhite_1000_175_c`|`PLA {color_name}`|`Polar White`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_polarwhite_1000_175_c`|`{color_name}`|`Polar White`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                           | Source template    | Source color  | Axes / upstream                                                                                                                          |
+| -------------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plapolarwhite_1000_175_c` | `PLA {color_name}` | `Polar White` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_polarwhite_1000_175_c`    | `{color_name}`     | `Polar White` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plapolarwhite_1000_175_c": null,
-    "polarfilament_pla_polarwhite_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plapolarwhite_1000_175_c": "E3E0D3",
-    "polarfilament_pla_polarwhite_1000_175_c": "BABAB0"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plapolarwhite_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_polarwhite_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plapolarwhite_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_polarwhite_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plapolarwhite_1000_175_c": null,
+        "polarfilament_pla_polarwhite_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plapolarwhite_1000_175_c": "E3E0D3",
+        "polarfilament_pla_polarwhite_1000_175_c": "BABAB0"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plapolarwhite_1000_175_c": [190, 230],
+        "polarfilament_pla_polarwhite_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plapolarwhite_1000_175_c": [50, 70],
+        "polarfilament_pla_polarwhite_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1426,44 +1096,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_purplex_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plapurplex_1000_175_c`|`PLA {color_name}`|`Purplex`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_purplex_1000_175_c`|`{color_name}`|`Purplex`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ----------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plapurplex_1000_175_c` | `PLA {color_name}` | `Purplex`    | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_purplex_1000_175_c`    | `{color_name}`     | `Purplex`    | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plapurplex_1000_175_c": null,
-    "polarfilament_pla_purplex_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plapurplex_1000_175_c": "6C47B2",
-    "polarfilament_pla_purplex_1000_175_c": "5a2d91"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plapurplex_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_purplex_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plapurplex_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_purplex_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plapurplex_1000_175_c": null,
+        "polarfilament_pla_purplex_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plapurplex_1000_175_c": "6C47B2",
+        "polarfilament_pla_purplex_1000_175_c": "5a2d91"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plapurplex_1000_175_c": [190, 230],
+        "polarfilament_pla_purplex_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plapurplex_1000_175_c": [50, 70],
+        "polarfilament_pla_purplex_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1471,44 +1130,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_regulationgray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plaregulationgray_1000_175_c`|`PLA {color_name}`|`Regulation Gray`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_regulationgray_1000_175_c`|`{color_name}`|`Regulation Gray`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                               | Source template    | Source color      | Axes / upstream                                                                                                                          |
+| ------------------------------------------------ | ------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plaregulationgray_1000_175_c` | `PLA {color_name}` | `Regulation Gray` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_regulationgray_1000_175_c`    | `{color_name}`     | `Regulation Gray` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plaregulationgray_1000_175_c": null,
-    "polarfilament_pla_regulationgray_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plaregulationgray_1000_175_c": "949A9E",
-    "polarfilament_pla_regulationgray_1000_175_c": "6d6d6d"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plaregulationgray_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_regulationgray_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plaregulationgray_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_regulationgray_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plaregulationgray_1000_175_c": null,
+        "polarfilament_pla_regulationgray_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plaregulationgray_1000_175_c": "949A9E",
+        "polarfilament_pla_regulationgray_1000_175_c": "6d6d6d"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plaregulationgray_1000_175_c": [190, 230],
+        "polarfilament_pla_regulationgray_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plaregulationgray_1000_175_c": [50, 70],
+        "polarfilament_pla_regulationgray_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1516,44 +1164,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_rocketred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plarocketred_1000_175_c`|`PLA {color_name}`|`Rocket Red`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_rocketred_1000_175_c`|`{color_name}`|`Rocket Red`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plarocketred_1000_175_c` | `PLA {color_name}` | `Rocket Red` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_rocketred_1000_175_c`    | `{color_name}`     | `Rocket Red` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plarocketred_1000_175_c": null,
-    "polarfilament_pla_rocketred_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plarocketred_1000_175_c": "E60000",
-    "polarfilament_pla_rocketred_1000_175_c": "C60003"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plarocketred_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_rocketred_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plarocketred_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_rocketred_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plarocketred_1000_175_c": null,
+        "polarfilament_pla_rocketred_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plarocketred_1000_175_c": "E60000",
+        "polarfilament_pla_rocketred_1000_175_c": "C60003"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plarocketred_1000_175_c": [190, 230],
+        "polarfilament_pla_rocketred_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plarocketred_1000_175_c": [50, 70],
+        "polarfilament_pla_rocketred_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1561,44 +1198,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_royalblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plaroyalblue_1000_175_c`|`PLA {color_name}`|`Royal Blue`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_royalblue_1000_175_c`|`{color_name}`|`Royal Blue`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                          | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plaroyalblue_1000_175_c` | `PLA {color_name}` | `Royal Blue` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_royalblue_1000_175_c`    | `{color_name}`     | `Royal Blue` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plaroyalblue_1000_175_c": null,
-    "polarfilament_pla_royalblue_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plaroyalblue_1000_175_c": "0353BA",
-    "polarfilament_pla_royalblue_1000_175_c": "0130AF"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plaroyalblue_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_royalblue_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plaroyalblue_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_royalblue_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plaroyalblue_1000_175_c": null,
+        "polarfilament_pla_royalblue_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plaroyalblue_1000_175_c": "0353BA",
+        "polarfilament_pla_royalblue_1000_175_c": "0130AF"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plaroyalblue_1000_175_c": [190, 230],
+        "polarfilament_pla_royalblue_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plaroyalblue_1000_175_c": [50, 70],
+        "polarfilament_pla_royalblue_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1606,44 +1232,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_sapphire_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plasapphire_1000_175_c`|`PLA {color_name}`|`Sapphire`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_sapphire_1000_175_c`|`{color_name}`|`Sapphire`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plasapphire_1000_175_c` | `PLA {color_name}` | `Sapphire`   | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_sapphire_1000_175_c`    | `{color_name}`     | `Sapphire`   | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plasapphire_1000_175_c": null,
-    "polarfilament_pla_sapphire_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plasapphire_1000_175_c": "0353BA",
-    "polarfilament_pla_sapphire_1000_175_c": "043591"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plasapphire_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_sapphire_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plasapphire_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_sapphire_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plasapphire_1000_175_c": null,
+        "polarfilament_pla_sapphire_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plasapphire_1000_175_c": "0353BA",
+        "polarfilament_pla_sapphire_1000_175_c": "043591"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plasapphire_1000_175_c": [190, 230],
+        "polarfilament_pla_sapphire_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plasapphire_1000_175_c": [50, 70],
+        "polarfilament_pla_sapphire_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1651,48 +1266,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_seafoam_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plaseafoam_1000_175_c`|`PLA {color_name}`|`Seafoam`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_seafoam_1000_175_c`|`{color_name}`|`Seafoam`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ----------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plaseafoam_1000_175_c` | `PLA {color_name}` | `Seafoam`    | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_seafoam_1000_175_c`    | `{color_name}`     | `Seafoam`    | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plaseafoam_1000_175_c": null,
-    "polarfilament_pla_seafoam_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plaseafoam_1000_175_c": "00B4BC",
-    "polarfilament_pla_seafoam_1000_175_c": "0a5e5e"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plaseafoam_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_seafoam_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plaseafoam_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_seafoam_1000_175_c": [
-      55,
-      65
-    ]
-  },
-  "pattern": {
-    "polarfilament_pla_plaseafoam_1000_175_c": null,
-    "polarfilament_pla_seafoam_1000_175_c": "sparkle"
-  }
+    "spool_weight": {
+        "polarfilament_pla_plaseafoam_1000_175_c": null,
+        "polarfilament_pla_seafoam_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plaseafoam_1000_175_c": "00B4BC",
+        "polarfilament_pla_seafoam_1000_175_c": "0a5e5e"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plaseafoam_1000_175_c": [190, 230],
+        "polarfilament_pla_seafoam_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plaseafoam_1000_175_c": [50, 70],
+        "polarfilament_pla_seafoam_1000_175_c": [55, 65]
+    },
+    "pattern": {
+        "polarfilament_pla_plaseafoam_1000_175_c": null,
+        "polarfilament_pla_seafoam_1000_175_c": "sparkle"
+    }
 }
 ```
 
@@ -1700,44 +1304,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_shamrock_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plashamrock_1000_175_c`|`PLA {color_name}`|`Shamrock`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_shamrock_1000_175_c`|`{color_name}`|`Shamrock`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                          |
+| ------------------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plashamrock_1000_175_c` | `PLA {color_name}` | `Shamrock`   | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_shamrock_1000_175_c`    | `{color_name}`     | `Shamrock`   | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plashamrock_1000_175_c": null,
-    "polarfilament_pla_shamrock_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plashamrock_1000_175_c": "018E63",
-    "polarfilament_pla_shamrock_1000_175_c": "148714"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plashamrock_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_shamrock_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plashamrock_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_shamrock_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plashamrock_1000_175_c": null,
+        "polarfilament_pla_shamrock_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plashamrock_1000_175_c": "018E63",
+        "polarfilament_pla_shamrock_1000_175_c": "148714"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plashamrock_1000_175_c": [190, 230],
+        "polarfilament_pla_shamrock_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plashamrock_1000_175_c": [50, 70],
+        "polarfilament_pla_shamrock_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1745,44 +1338,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_squid_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plasquid_1000_175_c`|`PLA {color_name}`|`Squid`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_squid_1000_175_c`|`{color_name}`|`Squid`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                          |
+| --------------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plasquid_1000_175_c` | `PLA {color_name}` | `Squid`      | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_squid_1000_175_c`    | `{color_name}`     | `Squid`      | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plasquid_1000_175_c": null,
-    "polarfilament_pla_squid_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plasquid_1000_175_c": "00B4BC",
-    "polarfilament_pla_squid_1000_175_c": "139677"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plasquid_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_squid_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plasquid_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_squid_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plasquid_1000_175_c": null,
+        "polarfilament_pla_squid_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plasquid_1000_175_c": "00B4BC",
+        "polarfilament_pla_squid_1000_175_c": "139677"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plasquid_1000_175_c": [190, 230],
+        "polarfilament_pla_squid_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plasquid_1000_175_c": [50, 70],
+        "polarfilament_pla_squid_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1790,44 +1372,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_sunshineyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plasunshineyellow_1000_175_c`|`PLA {color_name}`|`Sunshine Yellow`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_sunshineyellow_1000_175_c`|`{color_name}`|`Sunshine Yellow`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                               | Source template    | Source color      | Axes / upstream                                                                                                                          |
+| ------------------------------------------------ | ------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plasunshineyellow_1000_175_c` | `PLA {color_name}` | `Sunshine Yellow` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_sunshineyellow_1000_175_c`    | `{color_name}`     | `Sunshine Yellow` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plasunshineyellow_1000_175_c": null,
-    "polarfilament_pla_sunshineyellow_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plasunshineyellow_1000_175_c": "EFDC4C",
-    "polarfilament_pla_sunshineyellow_1000_175_c": "F9E20C"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plasunshineyellow_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_sunshineyellow_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plasunshineyellow_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_sunshineyellow_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plasunshineyellow_1000_175_c": null,
+        "polarfilament_pla_sunshineyellow_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plasunshineyellow_1000_175_c": "EFDC4C",
+        "polarfilament_pla_sunshineyellow_1000_175_c": "F9E20C"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plasunshineyellow_1000_175_c": [190, 230],
+        "polarfilament_pla_sunshineyellow_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plasunshineyellow_1000_175_c": [50, 70],
+        "polarfilament_pla_sunshineyellow_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1835,44 +1406,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `polarfilament_pla_vividorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`polarfilament_pla_plavividorange_1000_175_c`|`PLA {color_name}`|`Vivid Orange`|{"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False|
-|`polarfilament_pla_vividorange_1000_175_c`|`{color_name}`|`Vivid Orange`|{"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True|
+| ID                                            | Source template    | Source color   | Axes / upstream                                                                                                                          |
+| --------------------------------------------- | ------------------ | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `polarfilament_pla_plavividorange_1000_175_c` | `PLA {color_name}` | `Vivid Orange` | {"source_file": "polarfilament.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 36, "compiled_records": 36} / False |
+| `polarfilament_pla_vividorange_1000_175_c`    | `{color_name}`     | `Vivid Orange` | {"source_file": "polarfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 33, "compiled_records": 33} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "polarfilament_pla_plavividorange_1000_175_c": null,
-    "polarfilament_pla_vividorange_1000_175_c": 190.0
-  },
-  "color_hex": {
-    "polarfilament_pla_plavividorange_1000_175_c": "FF5F2E",
-    "polarfilament_pla_vividorange_1000_175_c": "C62A03"
-  },
-  "extruder_temp_range": {
-    "polarfilament_pla_plavividorange_1000_175_c": [
-      190,
-      230
-    ],
-    "polarfilament_pla_vividorange_1000_175_c": [
-      205,
-      225
-    ]
-  },
-  "bed_temp_range": {
-    "polarfilament_pla_plavividorange_1000_175_c": [
-      50,
-      70
-    ],
-    "polarfilament_pla_vividorange_1000_175_c": [
-      55,
-      65
-    ]
-  }
+    "spool_weight": {
+        "polarfilament_pla_plavividorange_1000_175_c": null,
+        "polarfilament_pla_vividorange_1000_175_c": 190.0
+    },
+    "color_hex": {
+        "polarfilament_pla_plavividorange_1000_175_c": "FF5F2E",
+        "polarfilament_pla_vividorange_1000_175_c": "C62A03"
+    },
+    "extruder_temp_range": {
+        "polarfilament_pla_plavividorange_1000_175_c": [190, 230],
+        "polarfilament_pla_vividorange_1000_175_c": [205, 225]
+    },
+    "bed_temp_range": {
+        "polarfilament_pla_plavividorange_1000_175_c": [50, 70],
+        "polarfilament_pla_vividorange_1000_175_c": [55, 65]
+    }
 }
 ```
 
@@ -1880,8 +1440,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

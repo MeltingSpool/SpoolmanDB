@@ -33,12 +33,12 @@ Display and search logic composes a user-facing label from `material` and
 
 ## Implementation
 
-| Layer | Responsibility |
-| --- | --- |
-| `scripts/compile_filaments.py` | Expand templates only |
-| `public/display-name.js` | `getDisplayName()`, `buildFilamentSearchText()` |
-| `public/app.js` | Render display names and search against them |
-| `scripts/validate.py` | No material-prefix warning |
+| Layer                          | Responsibility                                  |
+| ------------------------------ | ----------------------------------------------- |
+| `scripts/compile_filaments.py` | Expand templates only                           |
+| `public/display-name.js`       | `getDisplayName()`, `buildFilamentSearchText()` |
+| `public/app.js`                | Render display names and search against them    |
+| `scripts/validate.py`          | No material-prefix warning                      |
 
 ## Examples
 
@@ -46,9 +46,9 @@ Display and search logic composes a user-facing label from `material` and
 
 ```json
 {
-  "manufacturer": "AzureFilm",
-  "name": "Plus BLACK",
-  "material": "ABS"
+    "manufacturer": "AzureFilm",
+    "name": "Plus BLACK",
+    "material": "ABS"
 }
 ```
 
@@ -75,8 +75,8 @@ Searching `ABS Plus` finds the variant through the material field.
 
 ```json
 {
-  "name": "ABS Prime White",
-  "material": "ABS"
+    "name": "ABS Prime White",
+    "material": "ABS"
 }
 ```
 
@@ -86,8 +86,8 @@ Explorer display remains `ABS Prime White`.
 
 ```json
 {
-  "name": "ePLA Matte BLACK",
-  "material": "PLA"
+    "name": "ePLA Matte BLACK",
+    "material": "PLA"
 }
 ```
 

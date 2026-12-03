@@ -32,12 +32,12 @@ These are intentional breaking catalog removals, not zero historical impact. Exi
 
 ```json
 {
-  "sources": 490,
-  "records": 51592,
-  "candidates": 180,
-  "not_duplicates": 0,
-  "owner_pending": 180,
-  "unresolved": 0
+    "sources": 490,
+    "records": 51592,
+    "candidates": 180,
+    "not_duplicates": 0,
+    "owner_pending": 180,
+    "unresolved": 0
 }
 ```
 
@@ -57,57 +57,57 @@ Fresh-review finding fixed in one tested pass: a three-column sheet previously r
 
 ## Registered retirements by manufacturer
 
-|Manufacturer|Retired IDs|
-|---|---:|
-|22 Network|15|
-|3DE|3|
-|3DJAKE|27|
-|ANYCUBIC|36|
-|AURAPOL|16|
-|Aceaddity|4|
-|Alzament|1|
-|AmazonBasics|3|
-|American Filament|17|
-|AzureFilm|77|
-|Bambu Lab|124|
-|Buddy3D|37|
-|CHCKX|1|
-|Conjure|1|
-|Das Filament|52|
-|Devil Design|115|
-|ELEGOO|86|
-|Eryone|7|
-|Extrudr|29|
-|Filatech|16|
-|Fillamentum|120|
-|GEEETECH|23|
-|GST3D|4|
-|Gizmo Dorks|65|
-|IC3D|14|
-|IEMAI|3|
-|JAYO|6|
-|Kingroon|5|
-|LDO|11|
-|Nebula|345|
-|NinjaTek|20|
-|Nobufil|5|
-|Overture|82|
-|Paramount 3D|115|
-|Polar Filament|40|
-|PolyTerra|1|
-|Polymaker|8|
-|Protopasta|45|
-|Prusament|75|
-|Push Plastic|29|
-|QIDI Tech|8|
-|Sakata 3D|28|
-|Sunlu|47|
-|TEQStone|6|
-|Tecbears|12|
-|VOXELPLA|3|
-|Verbatim|22|
-|Winkle|27|
-|Zyltech|6|
+| Manufacturer      | Retired IDs |
+| ----------------- | ----------: |
+| 22 Network        |          15 |
+| 3DE               |           3 |
+| 3DJAKE            |          27 |
+| ANYCUBIC          |          36 |
+| AURAPOL           |          16 |
+| Aceaddity         |           4 |
+| Alzament          |           1 |
+| AmazonBasics      |           3 |
+| American Filament |          17 |
+| AzureFilm         |          77 |
+| Bambu Lab         |         124 |
+| Buddy3D           |          37 |
+| CHCKX             |           1 |
+| Conjure           |           1 |
+| Das Filament      |          52 |
+| Devil Design      |         115 |
+| ELEGOO            |          86 |
+| Eryone            |           7 |
+| Extrudr           |          29 |
+| Filatech          |          16 |
+| Fillamentum       |         120 |
+| GEEETECH          |          23 |
+| GST3D             |           4 |
+| Gizmo Dorks       |          65 |
+| IC3D              |          14 |
+| IEMAI             |           3 |
+| JAYO              |           6 |
+| Kingroon          |           5 |
+| LDO               |          11 |
+| Nebula            |         345 |
+| NinjaTek          |          20 |
+| Nobufil           |           5 |
+| Overture          |          82 |
+| Paramount 3D      |         115 |
+| Polar Filament    |          40 |
+| PolyTerra         |           1 |
+| Polymaker         |           8 |
+| Protopasta        |          45 |
+| Prusament         |          75 |
+| Push Plastic      |          29 |
+| QIDI Tech         |           8 |
+| Sakata 3D         |          28 |
+| Sunlu             |          47 |
+| TEQStone          |           6 |
+| Tecbears          |          12 |
+| VOXELPLA          |           3 |
+| Verbatim          |          22 |
+| Winkle            |          27 |
+| Zyltech           |           6 |
 
 ## Owner follow-up
 

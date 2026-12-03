@@ -20,57 +20,57 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`elegoo_asa_asablack_1000_175_c`|`elegoo_asa_black_1000_175_c`|`elegoo.json::ELEGOO::ASA {color_name}::ASA Black::ASA::1000::1.75::cardboard::False`|
-|`elegoo_asa_asawhite_1000_175_c`|`elegoo_asa_white_1000_175_c`|`elegoo.json::ELEGOO::ASA {color_name}::ASA White::ASA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plabeige_1000_175_c`|`elegoo_pla_beige_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Beige::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plablack_1000_175_c`|`elegoo_pla_black_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plabronzefilled_1000_175_c`|`elegoo_pla_bronzefilled_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Bronze filled::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plabrown_1000_175_c`|`elegoo_pla_brown_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Brown::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_pladarkblue_1000_175_c`|`elegoo_pla_darkblue_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Dark Blue::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plagrey_1000_175_c`|`elegoo_pla_grey_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Grey::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamarble_1000_175_c`|`elegoo_pla_marble_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Marble::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattebeige_1000_175_c`|`elegoo_pla_mattebeige_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Beige::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamatteblack_1000_175_c`|`elegoo_pla_matteblack_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Black::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamatteiceblue_1000_175_c`|`elegoo_pla_matteiceblue_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Ice Blue::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattelavenderpurple_1000_175_c`|`elegoo_pla_mattelavenderpurple_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Lavender Purple::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattemintgreen_1000_175_c`|`elegoo_pla_mattemintgreen_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Mint Green::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattenavyblue_1000_175_c`|`elegoo_pla_mattenavyblue_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Navy Blue::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamatterubyred_1000_175_c`|`elegoo_pla_matterubyred_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Ruby Red::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattesakurapink_1000_175_c`|`elegoo_pla_mattesakurapink_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Sakura Pink::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamatteslategrey_1000_175_c`|`elegoo_pla_matteslategrey_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Slate Grey::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattesunshineyellow_1000_175_c`|`elegoo_pla_mattesunshineyellow_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Sunshine Yellow::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattetealgreen_1000_175_c`|`elegoo_pla_mattetealgreen_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Teal Green::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plamattewhite_1000_175_c`|`elegoo_pla_mattewhite_1000_175_c`|`elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE White::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_planeongreen_1000_175_c`|`elegoo_pla_neongreen_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Neon Green::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plaorange_1000_175_c`|`elegoo_pla_orange_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Orange::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plapink_1000_175_c`|`elegoo_pla_pink_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Pink::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plapurple_1000_175_c`|`elegoo_pla_purple_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Purple::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plared_1000_175_c`|`elegoo_pla_red_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Red::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plaseagreen_1000_175_c`|`elegoo_pla_seagreen_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Sea Green::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plaskyblue_1000_175_c`|`elegoo_pla_skyblue_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Sky Blue::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plaspacegrey_1000_175_c`|`elegoo_pla_spacegrey_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Space Grey::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_platranslucent_1000_175_c`|`elegoo_pla_translucent_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Translucent::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plawhite_1000_175_c`|`elegoo_pla_white_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plawoodcolor_1000_175_c`|`elegoo_pla_woodcolor_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Wood Color::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_plawoodfilled_1000_175_c`|`elegoo_pla_woodfilled_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Wood filled::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_playellow_1000_175_c`|`elegoo_pla_yellow_1000_175_c`|`elegoo.json::ELEGOO::PLA {color_name}::PLA Yellow::PLA::1000::1.75::cardboard::False`|
-|`elegoo_pla_silkplablackpurple_1000_175_p`|`elegoo_pla_silkblackpurple_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Black Purple::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplablackred_1000_175_p`|`elegoo_pla_silkblackred_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Black Red::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplabluegreen_1000_175_p`|`elegoo_pla_silkbluegreen_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Green::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplabluegreenorange_1000_175_p`|`elegoo_pla_silkbluegreenorange_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Green Orange::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplabluemagenta_1000_175_p`|`elegoo_pla_silkbluemagenta_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Magenta::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplabluepurpleblack_1000_175_p`|`elegoo_pla_silkbluepurpleblack_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Purple Black::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplabronze_1000_175_p`|`elegoo_pla_silkbronze_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplacoralpink_1000_175_p`|`elegoo_pla_silkcoralpink_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Coral Pink::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplagold_1000_175_p`|`elegoo_pla_silkgold_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplagreenred_1000_175_p`|`elegoo_pla_silkgreenred_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Green Red::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplahollygreen_1000_175_p`|`elegoo_pla_silkhollygreen_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Holly Green::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplamintgreen_1000_175_p`|`elegoo_pla_silkmintgreen_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Mint Green::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplared_1000_175_p`|`elegoo_pla_silkred_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Red::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplasilver_1000_175_p`|`elegoo_pla_silksilver_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False`|
-|`elegoo_pla_silkplawhite_1000_175_p`|`elegoo_pla_silkwhite_1000_175_p`|`elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA White::PLA::1000::1.75::plastic::False`|
+| Retired ID                                     | Survivor                                    | Original baseline key                                                                                       |
+| ---------------------------------------------- | ------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `elegoo_asa_asablack_1000_175_c`               | `elegoo_asa_black_1000_175_c`               | `elegoo.json::ELEGOO::ASA {color_name}::ASA Black::ASA::1000::1.75::cardboard::False`                       |
+| `elegoo_asa_asawhite_1000_175_c`               | `elegoo_asa_white_1000_175_c`               | `elegoo.json::ELEGOO::ASA {color_name}::ASA White::ASA::1000::1.75::cardboard::False`                       |
+| `elegoo_pla_plabeige_1000_175_c`               | `elegoo_pla_beige_1000_175_c`               | `elegoo.json::ELEGOO::PLA {color_name}::PLA Beige::PLA::1000::1.75::cardboard::False`                       |
+| `elegoo_pla_plablack_1000_175_c`               | `elegoo_pla_black_1000_175_c`               | `elegoo.json::ELEGOO::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False`                       |
+| `elegoo_pla_plabronzefilled_1000_175_c`        | `elegoo_pla_bronzefilled_1000_175_c`        | `elegoo.json::ELEGOO::PLA {color_name}::PLA Bronze filled::PLA::1000::1.75::cardboard::False`               |
+| `elegoo_pla_plabrown_1000_175_c`               | `elegoo_pla_brown_1000_175_c`               | `elegoo.json::ELEGOO::PLA {color_name}::PLA Brown::PLA::1000::1.75::cardboard::False`                       |
+| `elegoo_pla_pladarkblue_1000_175_c`            | `elegoo_pla_darkblue_1000_175_c`            | `elegoo.json::ELEGOO::PLA {color_name}::PLA Dark Blue::PLA::1000::1.75::cardboard::False`                   |
+| `elegoo_pla_plagrey_1000_175_c`                | `elegoo_pla_grey_1000_175_c`                | `elegoo.json::ELEGOO::PLA {color_name}::PLA Grey::PLA::1000::1.75::cardboard::False`                        |
+| `elegoo_pla_plamarble_1000_175_c`              | `elegoo_pla_marble_1000_175_c`              | `elegoo.json::ELEGOO::PLA {color_name}::PLA Marble::PLA::1000::1.75::cardboard::False`                      |
+| `elegoo_pla_plamattebeige_1000_175_c`          | `elegoo_pla_mattebeige_1000_175_c`          | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Beige::PLA::1000::1.75::cardboard::False`           |
+| `elegoo_pla_plamatteblack_1000_175_c`          | `elegoo_pla_matteblack_1000_175_c`          | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Black::PLA::1000::1.75::cardboard::False`           |
+| `elegoo_pla_plamatteiceblue_1000_175_c`        | `elegoo_pla_matteiceblue_1000_175_c`        | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Ice Blue::PLA::1000::1.75::cardboard::False`        |
+| `elegoo_pla_plamattelavenderpurple_1000_175_c` | `elegoo_pla_mattelavenderpurple_1000_175_c` | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Lavender Purple::PLA::1000::1.75::cardboard::False` |
+| `elegoo_pla_plamattemintgreen_1000_175_c`      | `elegoo_pla_mattemintgreen_1000_175_c`      | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Mint Green::PLA::1000::1.75::cardboard::False`      |
+| `elegoo_pla_plamattenavyblue_1000_175_c`       | `elegoo_pla_mattenavyblue_1000_175_c`       | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Navy Blue::PLA::1000::1.75::cardboard::False`       |
+| `elegoo_pla_plamatterubyred_1000_175_c`        | `elegoo_pla_matterubyred_1000_175_c`        | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Ruby Red::PLA::1000::1.75::cardboard::False`        |
+| `elegoo_pla_plamattesakurapink_1000_175_c`     | `elegoo_pla_mattesakurapink_1000_175_c`     | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Sakura Pink::PLA::1000::1.75::cardboard::False`     |
+| `elegoo_pla_plamatteslategrey_1000_175_c`      | `elegoo_pla_matteslategrey_1000_175_c`      | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Slate Grey::PLA::1000::1.75::cardboard::False`      |
+| `elegoo_pla_plamattesunshineyellow_1000_175_c` | `elegoo_pla_mattesunshineyellow_1000_175_c` | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Sunshine Yellow::PLA::1000::1.75::cardboard::False` |
+| `elegoo_pla_plamattetealgreen_1000_175_c`      | `elegoo_pla_mattetealgreen_1000_175_c`      | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE Teal Green::PLA::1000::1.75::cardboard::False`      |
+| `elegoo_pla_plamattewhite_1000_175_c`          | `elegoo_pla_mattewhite_1000_175_c`          | `elegoo.json::ELEGOO::PLA MATTE {color_name}::PLA MATTE White::PLA::1000::1.75::cardboard::False`           |
+| `elegoo_pla_planeongreen_1000_175_c`           | `elegoo_pla_neongreen_1000_175_c`           | `elegoo.json::ELEGOO::PLA {color_name}::PLA Neon Green::PLA::1000::1.75::cardboard::False`                  |
+| `elegoo_pla_plaorange_1000_175_c`              | `elegoo_pla_orange_1000_175_c`              | `elegoo.json::ELEGOO::PLA {color_name}::PLA Orange::PLA::1000::1.75::cardboard::False`                      |
+| `elegoo_pla_plapink_1000_175_c`                | `elegoo_pla_pink_1000_175_c`                | `elegoo.json::ELEGOO::PLA {color_name}::PLA Pink::PLA::1000::1.75::cardboard::False`                        |
+| `elegoo_pla_plapurple_1000_175_c`              | `elegoo_pla_purple_1000_175_c`              | `elegoo.json::ELEGOO::PLA {color_name}::PLA Purple::PLA::1000::1.75::cardboard::False`                      |
+| `elegoo_pla_plared_1000_175_c`                 | `elegoo_pla_red_1000_175_c`                 | `elegoo.json::ELEGOO::PLA {color_name}::PLA Red::PLA::1000::1.75::cardboard::False`                         |
+| `elegoo_pla_plaseagreen_1000_175_c`            | `elegoo_pla_seagreen_1000_175_c`            | `elegoo.json::ELEGOO::PLA {color_name}::PLA Sea Green::PLA::1000::1.75::cardboard::False`                   |
+| `elegoo_pla_plaskyblue_1000_175_c`             | `elegoo_pla_skyblue_1000_175_c`             | `elegoo.json::ELEGOO::PLA {color_name}::PLA Sky Blue::PLA::1000::1.75::cardboard::False`                    |
+| `elegoo_pla_plaspacegrey_1000_175_c`           | `elegoo_pla_spacegrey_1000_175_c`           | `elegoo.json::ELEGOO::PLA {color_name}::PLA Space Grey::PLA::1000::1.75::cardboard::False`                  |
+| `elegoo_pla_platranslucent_1000_175_c`         | `elegoo_pla_translucent_1000_175_c`         | `elegoo.json::ELEGOO::PLA {color_name}::PLA Translucent::PLA::1000::1.75::cardboard::False`                 |
+| `elegoo_pla_plawhite_1000_175_c`               | `elegoo_pla_white_1000_175_c`               | `elegoo.json::ELEGOO::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False`                       |
+| `elegoo_pla_plawoodcolor_1000_175_c`           | `elegoo_pla_woodcolor_1000_175_c`           | `elegoo.json::ELEGOO::PLA {color_name}::PLA Wood Color::PLA::1000::1.75::cardboard::False`                  |
+| `elegoo_pla_plawoodfilled_1000_175_c`          | `elegoo_pla_woodfilled_1000_175_c`          | `elegoo.json::ELEGOO::PLA {color_name}::PLA Wood filled::PLA::1000::1.75::cardboard::False`                 |
+| `elegoo_pla_playellow_1000_175_c`              | `elegoo_pla_yellow_1000_175_c`              | `elegoo.json::ELEGOO::PLA {color_name}::PLA Yellow::PLA::1000::1.75::cardboard::False`                      |
+| `elegoo_pla_silkplablackpurple_1000_175_p`     | `elegoo_pla_silkblackpurple_1000_175_p`     | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Black Purple::PLA::1000::1.75::plastic::False`        |
+| `elegoo_pla_silkplablackred_1000_175_p`        | `elegoo_pla_silkblackred_1000_175_p`        | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Black Red::PLA::1000::1.75::plastic::False`           |
+| `elegoo_pla_silkplabluegreen_1000_175_p`       | `elegoo_pla_silkbluegreen_1000_175_p`       | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Green::PLA::1000::1.75::plastic::False`          |
+| `elegoo_pla_silkplabluegreenorange_1000_175_p` | `elegoo_pla_silkbluegreenorange_1000_175_p` | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Green Orange::PLA::1000::1.75::plastic::False`   |
+| `elegoo_pla_silkplabluemagenta_1000_175_p`     | `elegoo_pla_silkbluemagenta_1000_175_p`     | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Magenta::PLA::1000::1.75::plastic::False`        |
+| `elegoo_pla_silkplabluepurpleblack_1000_175_p` | `elegoo_pla_silkbluepurpleblack_1000_175_p` | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Blue Purple Black::PLA::1000::1.75::plastic::False`   |
+| `elegoo_pla_silkplabronze_1000_175_p`          | `elegoo_pla_silkbronze_1000_175_p`          | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::plastic::False`              |
+| `elegoo_pla_silkplacoralpink_1000_175_p`       | `elegoo_pla_silkcoralpink_1000_175_p`       | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Coral Pink::PLA::1000::1.75::plastic::False`          |
+| `elegoo_pla_silkplagold_1000_175_p`            | `elegoo_pla_silkgold_1000_175_p`            | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`                |
+| `elegoo_pla_silkplagreenred_1000_175_p`        | `elegoo_pla_silkgreenred_1000_175_p`        | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Green Red::PLA::1000::1.75::plastic::False`           |
+| `elegoo_pla_silkplahollygreen_1000_175_p`      | `elegoo_pla_silkhollygreen_1000_175_p`      | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Holly Green::PLA::1000::1.75::plastic::False`         |
+| `elegoo_pla_silkplamintgreen_1000_175_p`       | `elegoo_pla_silkmintgreen_1000_175_p`       | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Mint Green::PLA::1000::1.75::plastic::False`          |
+| `elegoo_pla_silkplared_1000_175_p`             | `elegoo_pla_silkred_1000_175_p`             | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Red::PLA::1000::1.75::plastic::False`                 |
+| `elegoo_pla_silkplasilver_1000_175_p`          | `elegoo_pla_silksilver_1000_175_p`          | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False`              |
+| `elegoo_pla_silkplawhite_1000_175_p`           | `elegoo_pla_silkwhite_1000_175_p`           | `elegoo.json::ELEGOO::Silk PLA {color_name}::Silk PLA White::PLA::1000::1.75::plastic::False`               |
 
 ## Per-group decisions and unresolved metadata
 
@@ -78,38 +78,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `elegoo_asa_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_asa_asablack_1000_175_c`|`ASA {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`elegoo_asa_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                  |
+| -------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_asa_asablack_1000_175_c` | `ASA {color_name}` | `Black`      | {"source_file": "elegoo.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
+| `elegoo_asa_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "elegoo.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "elegoo_asa_asablack_1000_175_c": null,
-    "elegoo_asa_black_1000_175_c": 265
-  },
-  "extruder_temp_range": {
-    "elegoo_asa_asablack_1000_175_c": [
-      235,
-      260
-    ],
-    "elegoo_asa_black_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_asa_asablack_1000_175_c": null,
-    "elegoo_asa_black_1000_175_c": 95
-  },
-  "bed_temp_range": {
-    "elegoo_asa_asablack_1000_175_c": [
-      90,
-      110
-    ],
-    "elegoo_asa_black_1000_175_c": null
-  }
+    "extruder_temp": {
+        "elegoo_asa_asablack_1000_175_c": null,
+        "elegoo_asa_black_1000_175_c": 265
+    },
+    "extruder_temp_range": {
+        "elegoo_asa_asablack_1000_175_c": [235, 260],
+        "elegoo_asa_black_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_asa_asablack_1000_175_c": null,
+        "elegoo_asa_black_1000_175_c": 95
+    },
+    "bed_temp_range": {
+        "elegoo_asa_asablack_1000_175_c": [90, 110],
+        "elegoo_asa_black_1000_175_c": null
+    }
 }
 ```
 
@@ -117,42 +112,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_asa_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_asa_asawhite_1000_175_c`|`ASA {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`elegoo_asa_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                  |
+| -------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_asa_asawhite_1000_175_c` | `ASA {color_name}` | `White`      | {"source_file": "elegoo.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
+| `elegoo_asa_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "elegoo.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_asa_asawhite_1000_175_c": "FFFFFF",
-    "elegoo_asa_white_1000_175_c": "ffffff"
-  },
-  "extruder_temp": {
-    "elegoo_asa_asawhite_1000_175_c": null,
-    "elegoo_asa_white_1000_175_c": 265
-  },
-  "extruder_temp_range": {
-    "elegoo_asa_asawhite_1000_175_c": [
-      235,
-      260
-    ],
-    "elegoo_asa_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_asa_asawhite_1000_175_c": null,
-    "elegoo_asa_white_1000_175_c": 95
-  },
-  "bed_temp_range": {
-    "elegoo_asa_asawhite_1000_175_c": [
-      90,
-      110
-    ],
-    "elegoo_asa_white_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_asa_asawhite_1000_175_c": "FFFFFF",
+        "elegoo_asa_white_1000_175_c": "ffffff"
+    },
+    "extruder_temp": {
+        "elegoo_asa_asawhite_1000_175_c": null,
+        "elegoo_asa_white_1000_175_c": 265
+    },
+    "extruder_temp_range": {
+        "elegoo_asa_asawhite_1000_175_c": [235, 260],
+        "elegoo_asa_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_asa_asawhite_1000_175_c": null,
+        "elegoo_asa_white_1000_175_c": 95
+    },
+    "bed_temp_range": {
+        "elegoo_asa_asawhite_1000_175_c": [90, 110],
+        "elegoo_asa_white_1000_175_c": null
+    }
 }
 ```
 
@@ -160,52 +150,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgbeige_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidbeige_1000_175_c`|`PETG {color_name}`|`RAPID Beige`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgbeige_1000_175_c`|`RAPID PETG {color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                      | Source template           | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidbeige_1000_175_c` | `PETG {color_name}`       | `RAPID Beige` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgbeige_1000_175_c` | `RAPID PETG {color_name}` | `Beige`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgbeige_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": "EADAC2",
-    "elegoo_petg_rapidpetgbeige_1000_175_c": "EDE8D0"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": null,
-    "elegoo_petg_rapidpetgbeige_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgbeige_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": null,
-    "elegoo_petg_rapidpetgbeige_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgbeige_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidbeige_1000_175_c": null,
-    "elegoo_petg_rapidpetgbeige_1000_175_c": [
-      "SPUK-EL-PTG-112"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgbeige_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": "EADAC2",
+        "elegoo_petg_rapidpetgbeige_1000_175_c": "EDE8D0"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": null,
+        "elegoo_petg_rapidpetgbeige_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgbeige_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": null,
+        "elegoo_petg_rapidpetgbeige_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgbeige_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidbeige_1000_175_c": null,
+        "elegoo_petg_rapidpetgbeige_1000_175_c": ["SPUK-EL-PTG-112"]
+    }
 }
 ```
 
@@ -213,48 +194,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgblack_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidblack_1000_175_c`|`PETG {color_name}`|`RAPID Black`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgblack_1000_175_c`|`RAPID PETG {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                      | Source template           | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidblack_1000_175_c` | `PETG {color_name}`       | `RAPID Black` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgblack_1000_175_c` | `RAPID PETG {color_name}` | `Black`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidblack_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgblack_1000_175_c": 1.26
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidblack_1000_175_c": null,
-    "elegoo_petg_rapidpetgblack_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidblack_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgblack_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidblack_1000_175_c": null,
-    "elegoo_petg_rapidpetgblack_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidblack_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgblack_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidblack_1000_175_c": null,
-    "elegoo_petg_rapidpetgblack_1000_175_c": [
-      "SPUK-EL-PTG-101"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidblack_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgblack_1000_175_c": 1.26
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidblack_1000_175_c": null,
+        "elegoo_petg_rapidpetgblack_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidblack_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgblack_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidblack_1000_175_c": null,
+        "elegoo_petg_rapidpetgblack_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidblack_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgblack_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidblack_1000_175_c": null,
+        "elegoo_petg_rapidpetgblack_1000_175_c": ["SPUK-EL-PTG-101"]
+    }
 }
 ```
 
@@ -262,52 +234,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgblue_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidblue_1000_175_c`|`PETG {color_name}`|`RAPID Blue`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgblue_1000_175_c`|`RAPID PETG {color_name}`|`Blue`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                     | Source template           | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidblue_1000_175_c` | `PETG {color_name}`       | `RAPID Blue` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgblue_1000_175_c` | `RAPID PETG {color_name}` | `Blue`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidblue_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgblue_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidblue_1000_175_c": "2E56F1",
-    "elegoo_petg_rapidpetgblue_1000_175_c": "0000FF"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidblue_1000_175_c": null,
-    "elegoo_petg_rapidpetgblue_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidblue_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidblue_1000_175_c": null,
-    "elegoo_petg_rapidpetgblue_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidblue_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgblue_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidblue_1000_175_c": null,
-    "elegoo_petg_rapidpetgblue_1000_175_c": [
-      "SPUK-EL-PTG-104"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidblue_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgblue_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidblue_1000_175_c": "2E56F1",
+        "elegoo_petg_rapidpetgblue_1000_175_c": "0000FF"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidblue_1000_175_c": null,
+        "elegoo_petg_rapidpetgblue_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidblue_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidblue_1000_175_c": null,
+        "elegoo_petg_rapidpetgblue_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidblue_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgblue_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidblue_1000_175_c": null,
+        "elegoo_petg_rapidpetgblue_1000_175_c": ["SPUK-EL-PTG-104"]
+    }
 }
 ```
 
@@ -315,52 +278,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgbrown_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidbrown_1000_175_c`|`PETG {color_name}`|`RAPID Brown`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgbrown_1000_175_c`|`RAPID PETG {color_name}`|`Brown`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                      | Source template           | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidbrown_1000_175_c` | `PETG {color_name}`       | `RAPID Brown` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgbrown_1000_175_c` | `RAPID PETG {color_name}` | `Brown`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgbrown_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": "9F563E",
-    "elegoo_petg_rapidpetgbrown_1000_175_c": "743824"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": null,
-    "elegoo_petg_rapidpetgbrown_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgbrown_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": null,
-    "elegoo_petg_rapidpetgbrown_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgbrown_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidbrown_1000_175_c": null,
-    "elegoo_petg_rapidpetgbrown_1000_175_c": [
-      "SPUK-EL-PTG-110"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgbrown_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": "9F563E",
+        "elegoo_petg_rapidpetgbrown_1000_175_c": "743824"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": null,
+        "elegoo_petg_rapidpetgbrown_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgbrown_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": null,
+        "elegoo_petg_rapidpetgbrown_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgbrown_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidbrown_1000_175_c": null,
+        "elegoo_petg_rapidpetgbrown_1000_175_c": ["SPUK-EL-PTG-110"]
+    }
 }
 ```
 
@@ -368,52 +322,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetggreen_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidgreen_1000_175_c`|`PETG {color_name}`|`RAPID Green`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetggreen_1000_175_c`|`RAPID PETG {color_name}`|`Green`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                      | Source template           | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidgreen_1000_175_c` | `PETG {color_name}`       | `RAPID Green` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetggreen_1000_175_c` | `RAPID PETG {color_name}` | `Green`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetggreen_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": "26A648",
-    "elegoo_petg_rapidpetggreen_1000_175_c": "2B9A84"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": null,
-    "elegoo_petg_rapidpetggreen_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetggreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": null,
-    "elegoo_petg_rapidpetggreen_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetggreen_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidgreen_1000_175_c": null,
-    "elegoo_petg_rapidpetggreen_1000_175_c": [
-      "SPUK-EL-PTG-105"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetggreen_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": "26A648",
+        "elegoo_petg_rapidpetggreen_1000_175_c": "2B9A84"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": null,
+        "elegoo_petg_rapidpetggreen_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetggreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": null,
+        "elegoo_petg_rapidpetggreen_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetggreen_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidgreen_1000_175_c": null,
+        "elegoo_petg_rapidpetggreen_1000_175_c": ["SPUK-EL-PTG-105"]
+    }
 }
 ```
 
@@ -421,52 +366,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetggrey_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidgrey_1000_175_c`|`PETG {color_name}`|`RAPID Grey`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetggrey_1000_175_c`|`RAPID PETG {color_name}`|`Grey`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                     | Source template           | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidgrey_1000_175_c` | `PETG {color_name}`       | `RAPID Grey` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetggrey_1000_175_c` | `RAPID PETG {color_name}` | `Grey`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetggrey_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": "C5C5BF",
-    "elegoo_petg_rapidpetggrey_1000_175_c": "828282"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": null,
-    "elegoo_petg_rapidpetggrey_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetggrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": null,
-    "elegoo_petg_rapidpetggrey_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetggrey_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidgrey_1000_175_c": null,
-    "elegoo_petg_rapidpetggrey_1000_175_c": [
-      "SPUK-EL-PTG-107"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetggrey_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": "C5C5BF",
+        "elegoo_petg_rapidpetggrey_1000_175_c": "828282"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": null,
+        "elegoo_petg_rapidpetggrey_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetggrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": null,
+        "elegoo_petg_rapidpetggrey_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetggrey_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidgrey_1000_175_c": null,
+        "elegoo_petg_rapidpetggrey_1000_175_c": ["SPUK-EL-PTG-107"]
+    }
 }
 ```
 
@@ -474,52 +410,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgorange_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidorange_1000_175_c`|`PETG {color_name}`|`RAPID Orange`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgorange_1000_175_c`|`RAPID PETG {color_name}`|`Orange`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                       | Source template           | Source color   | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidorange_1000_175_c` | `PETG {color_name}`       | `RAPID Orange` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgorange_1000_175_c` | `RAPID PETG {color_name}` | `Orange`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidorange_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgorange_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidorange_1000_175_c": "FF8E24",
-    "elegoo_petg_rapidpetgorange_1000_175_c": "D0864C"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidorange_1000_175_c": null,
-    "elegoo_petg_rapidpetgorange_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidorange_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgorange_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidorange_1000_175_c": null,
-    "elegoo_petg_rapidpetgorange_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidorange_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgorange_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidorange_1000_175_c": null,
-    "elegoo_petg_rapidpetgorange_1000_175_c": [
-      "SPUK-EL-PTG-108"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidorange_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgorange_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidorange_1000_175_c": "FF8E24",
+        "elegoo_petg_rapidpetgorange_1000_175_c": "D0864C"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidorange_1000_175_c": null,
+        "elegoo_petg_rapidpetgorange_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidorange_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgorange_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidorange_1000_175_c": null,
+        "elegoo_petg_rapidpetgorange_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidorange_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgorange_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidorange_1000_175_c": null,
+        "elegoo_petg_rapidpetgorange_1000_175_c": ["SPUK-EL-PTG-108"]
+    }
 }
 ```
 
@@ -527,52 +454,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgred_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidred_1000_175_c`|`PETG {color_name}`|`RAPID Red`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgred_1000_175_c`|`RAPID PETG {color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                    | Source template           | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidred_1000_175_c` | `PETG {color_name}`       | `RAPID Red`  | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgred_1000_175_c` | `RAPID PETG {color_name}` | `Red`        | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidred_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgred_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidred_1000_175_c": "E72F1D",
-    "elegoo_petg_rapidpetgred_1000_175_c": "FF0000"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidred_1000_175_c": null,
-    "elegoo_petg_rapidpetgred_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidred_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgred_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidred_1000_175_c": null,
-    "elegoo_petg_rapidpetgred_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidred_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgred_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidred_1000_175_c": null,
-    "elegoo_petg_rapidpetgred_1000_175_c": [
-      "SPUK-EL-PTG-103"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidred_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgred_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidred_1000_175_c": "E72F1D",
+        "elegoo_petg_rapidpetgred_1000_175_c": "FF0000"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidred_1000_175_c": null,
+        "elegoo_petg_rapidpetgred_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidred_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgred_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidred_1000_175_c": null,
+        "elegoo_petg_rapidpetgred_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidred_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgred_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidred_1000_175_c": null,
+        "elegoo_petg_rapidpetgred_1000_175_c": ["SPUK-EL-PTG-103"]
+    }
 }
 ```
 
@@ -580,52 +498,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgspacegrey_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidspacegrey_1000_175_c`|`PETG {color_name}`|`RAPID Space Grey`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgspacegrey_1000_175_c`|`RAPID PETG {color_name}`|`Space Grey`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                          | Source template           | Source color       | Axes / upstream                                                                                                                    |
+| ------------------------------------------- | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidspacegrey_1000_175_c` | `PETG {color_name}`       | `RAPID Space Grey` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgspacegrey_1000_175_c` | `RAPID PETG {color_name}` | `Space Grey`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": "6A6C6E",
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": "7E7E7E"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": null,
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": null,
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidspacegrey_1000_175_c": null,
-    "elegoo_petg_rapidpetgspacegrey_1000_175_c": [
-      "SPUK-EL-PTG-113"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": "6A6C6E",
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": "7E7E7E"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": null,
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": null,
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidspacegrey_1000_175_c": null,
+        "elegoo_petg_rapidpetgspacegrey_1000_175_c": ["SPUK-EL-PTG-113"]
+    }
 }
 ```
 
@@ -633,52 +542,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgtransparent_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidtransparent_1000_175_c`|`PETG {color_name}`|`RAPID Transparent`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgtransparent_1000_175_c`|`RAPID PETG {color_name}`|`Transparent`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                            | Source template           | Source color        | Axes / upstream                                                                                                                    |
+| --------------------------------------------- | ------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidtransparent_1000_175_c` | `PETG {color_name}`       | `RAPID Transparent` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgtransparent_1000_175_c` | `RAPID PETG {color_name}` | `Transparent`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": "E4E7E5",
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": "00FFFFFF"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": null,
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": null,
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidtransparent_1000_175_c": null,
-    "elegoo_petg_rapidpetgtransparent_1000_175_c": [
-      "SPUK-EL-PTG-111"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": "E4E7E5",
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": "00FFFFFF"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": null,
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": null,
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidtransparent_1000_175_c": null,
+        "elegoo_petg_rapidpetgtransparent_1000_175_c": ["SPUK-EL-PTG-111"]
+    }
 }
 ```
 
@@ -686,48 +586,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgwhite_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidwhite_1000_175_c`|`PETG {color_name}`|`RAPID White`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgwhite_1000_175_c`|`RAPID PETG {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                      | Source template           | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidwhite_1000_175_c` | `PETG {color_name}`       | `RAPID White` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgwhite_1000_175_c` | `RAPID PETG {color_name}` | `White`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidwhite_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgwhite_1000_175_c": 1.26
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidwhite_1000_175_c": null,
-    "elegoo_petg_rapidpetgwhite_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidwhite_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgwhite_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidwhite_1000_175_c": null,
-    "elegoo_petg_rapidpetgwhite_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidwhite_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgwhite_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidwhite_1000_175_c": null,
-    "elegoo_petg_rapidpetgwhite_1000_175_c": [
-      "SPUK-EL-PTG-102"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidwhite_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgwhite_1000_175_c": 1.26
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidwhite_1000_175_c": null,
+        "elegoo_petg_rapidpetgwhite_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidwhite_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgwhite_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidwhite_1000_175_c": null,
+        "elegoo_petg_rapidpetgwhite_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidwhite_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgwhite_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidwhite_1000_175_c": null,
+        "elegoo_petg_rapidpetgwhite_1000_175_c": ["SPUK-EL-PTG-102"]
+    }
 }
 ```
 
@@ -735,52 +626,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_petg_rapidpetgyellow_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_petg_petgrapidyellow_1000_175_c`|`PETG {color_name}`|`RAPID Yellow`|{"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False|
-|`elegoo_petg_rapidpetgyellow_1000_175_c`|`RAPID PETG {color_name}`|`Yellow`|{"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True|
-
-
+| ID                                       | Source template           | Source color   | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_petg_petgrapidyellow_1000_175_c` | `PETG {color_name}`       | `RAPID Yellow` | {"source_file": "elegoo.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / False |
+| `elegoo_petg_rapidpetgyellow_1000_175_c` | `RAPID PETG {color_name}` | `Yellow`       | {"source_file": "elegoo.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": 1.29,
-    "elegoo_petg_rapidpetgyellow_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": "FBE200",
-    "elegoo_petg_rapidpetgyellow_1000_175_c": "DBFF80"
-  },
-  "extruder_temp": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": null,
-    "elegoo_petg_rapidpetgyellow_1000_175_c": 245
-  },
-  "extruder_temp_range": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": [
-      220,
-      250
-    ],
-    "elegoo_petg_rapidpetgyellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": null,
-    "elegoo_petg_rapidpetgyellow_1000_175_c": 80
-  },
-  "bed_temp_range": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": [
-      70,
-      90
-    ],
-    "elegoo_petg_rapidpetgyellow_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_petg_petgrapidyellow_1000_175_c": null,
-    "elegoo_petg_rapidpetgyellow_1000_175_c": [
-      "SPUK-EL-PTG-106"
-    ]
-  }
+    "density": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": 1.29,
+        "elegoo_petg_rapidpetgyellow_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": "FBE200",
+        "elegoo_petg_rapidpetgyellow_1000_175_c": "DBFF80"
+    },
+    "extruder_temp": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": null,
+        "elegoo_petg_rapidpetgyellow_1000_175_c": 245
+    },
+    "extruder_temp_range": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": [220, 250],
+        "elegoo_petg_rapidpetgyellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": null,
+        "elegoo_petg_rapidpetgyellow_1000_175_c": 80
+    },
+    "bed_temp_range": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": [70, 90],
+        "elegoo_petg_rapidpetgyellow_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_petg_petgrapidyellow_1000_175_c": null,
+        "elegoo_petg_rapidpetgyellow_1000_175_c": ["SPUK-EL-PTG-106"]
+    }
 }
 ```
 
@@ -788,42 +670,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_beige_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_beige_1000_175_c`|`{color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plabeige_1000_175_c`|`PLA {color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_beige_1000_175_c`    | `{color_name}`     | `Beige`      | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plabeige_1000_175_c` | `PLA {color_name}` | `Beige`      | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_beige_1000_175_c": "fee7bf",
-    "elegoo_pla_plabeige_1000_175_c": "F4E0B8"
-  },
-  "extruder_temp": {
-    "elegoo_pla_beige_1000_175_c": 210,
-    "elegoo_pla_plabeige_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_beige_1000_175_c": null,
-    "elegoo_pla_plabeige_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_beige_1000_175_c": 60,
-    "elegoo_pla_plabeige_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_beige_1000_175_c": null,
-    "elegoo_pla_plabeige_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_beige_1000_175_c": "fee7bf",
+        "elegoo_pla_plabeige_1000_175_c": "F4E0B8"
+    },
+    "extruder_temp": {
+        "elegoo_pla_beige_1000_175_c": 210,
+        "elegoo_pla_plabeige_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_beige_1000_175_c": null,
+        "elegoo_pla_plabeige_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_beige_1000_175_c": 60,
+        "elegoo_pla_plabeige_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_beige_1000_175_c": null,
+        "elegoo_pla_plabeige_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -831,38 +708,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_black_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plablack_1000_175_c`|`PLA {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plablack_1000_175_c` | `PLA {color_name}` | `Black`      | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "elegoo_pla_black_1000_175_c": 210,
-    "elegoo_pla_plablack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_black_1000_175_c": null,
-    "elegoo_pla_plablack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_black_1000_175_c": 60,
-    "elegoo_pla_plablack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_black_1000_175_c": null,
-    "elegoo_pla_plablack_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "extruder_temp": {
+        "elegoo_pla_black_1000_175_c": 210,
+        "elegoo_pla_plablack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_black_1000_175_c": null,
+        "elegoo_pla_plablack_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_black_1000_175_c": 60,
+        "elegoo_pla_plablack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_black_1000_175_c": null,
+        "elegoo_pla_plablack_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -870,38 +742,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_bronzefilled_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_bronzefilled_1000_175_c`|`{color_name}`|`Bronze Filled`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plabronzefilled_1000_175_c`|`PLA {color_name}`|`Bronze filled`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                                      | Source template    | Source color    | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ------------------ | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_bronzefilled_1000_175_c`    | `{color_name}`     | `Bronze Filled` | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plabronzefilled_1000_175_c` | `PLA {color_name}` | `Bronze filled` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "elegoo_pla_bronzefilled_1000_175_c": 210,
-    "elegoo_pla_plabronzefilled_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_bronzefilled_1000_175_c": null,
-    "elegoo_pla_plabronzefilled_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_bronzefilled_1000_175_c": 60,
-    "elegoo_pla_plabronzefilled_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_bronzefilled_1000_175_c": null,
-    "elegoo_pla_plabronzefilled_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "extruder_temp": {
+        "elegoo_pla_bronzefilled_1000_175_c": 210,
+        "elegoo_pla_plabronzefilled_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_bronzefilled_1000_175_c": null,
+        "elegoo_pla_plabronzefilled_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_bronzefilled_1000_175_c": 60,
+        "elegoo_pla_plabronzefilled_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_bronzefilled_1000_175_c": null,
+        "elegoo_pla_plabronzefilled_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -909,42 +776,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_brown_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_brown_1000_175_c`|`{color_name}`|`Brown`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plabrown_1000_175_c`|`PLA {color_name}`|`Brown`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_brown_1000_175_c`    | `{color_name}`     | `Brown`      | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plabrown_1000_175_c` | `PLA {color_name}` | `Brown`      | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_brown_1000_175_c": "9e6a4b",
-    "elegoo_pla_plabrown_1000_175_c": "9E6A4B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_brown_1000_175_c": 210,
-    "elegoo_pla_plabrown_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_brown_1000_175_c": null,
-    "elegoo_pla_plabrown_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_brown_1000_175_c": 60,
-    "elegoo_pla_plabrown_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_brown_1000_175_c": null,
-    "elegoo_pla_plabrown_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_brown_1000_175_c": "9e6a4b",
+        "elegoo_pla_plabrown_1000_175_c": "9E6A4B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_brown_1000_175_c": 210,
+        "elegoo_pla_plabrown_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_brown_1000_175_c": null,
+        "elegoo_pla_plabrown_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_brown_1000_175_c": 60,
+        "elegoo_pla_plabrown_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_brown_1000_175_c": null,
+        "elegoo_pla_plabrown_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -952,42 +814,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_darkblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_darkblue_1000_175_c`|`{color_name}`|`Dark Blue`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_pladarkblue_1000_175_c`|`PLA {color_name}`|`Dark Blue`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_darkblue_1000_175_c`    | `{color_name}`     | `Dark Blue`  | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_pladarkblue_1000_175_c` | `PLA {color_name}` | `Dark Blue`  | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_darkblue_1000_175_c": "2240af",
-    "elegoo_pla_pladarkblue_1000_175_c": "2240AF"
-  },
-  "extruder_temp": {
-    "elegoo_pla_darkblue_1000_175_c": 210,
-    "elegoo_pla_pladarkblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_darkblue_1000_175_c": null,
-    "elegoo_pla_pladarkblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_darkblue_1000_175_c": 60,
-    "elegoo_pla_pladarkblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_darkblue_1000_175_c": null,
-    "elegoo_pla_pladarkblue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_darkblue_1000_175_c": "2240af",
+        "elegoo_pla_pladarkblue_1000_175_c": "2240AF"
+    },
+    "extruder_temp": {
+        "elegoo_pla_darkblue_1000_175_c": 210,
+        "elegoo_pla_pladarkblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_darkblue_1000_175_c": null,
+        "elegoo_pla_pladarkblue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_darkblue_1000_175_c": 60,
+        "elegoo_pla_pladarkblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_darkblue_1000_175_c": null,
+        "elegoo_pla_pladarkblue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -995,52 +852,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plagalaxyblack_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_galaxyplablack_1000_175_c`|`Galaxy PLA {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`elegoo_pla_plagalaxyblack_1000_175_c`|`PLA {color_name}`|`Galaxy Black`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-
-
+| ID                                     | Source template           | Source color   | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ------------------------- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_galaxyplablack_1000_175_c` | `Galaxy PLA {color_name}` | `Black`        | {"source_file": "elegoo.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False    |
+| `elegoo_pla_plagalaxyblack_1000_175_c` | `PLA {color_name}`        | `Galaxy Black` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_galaxyplablack_1000_175_c": 1.21,
-    "elegoo_pla_plagalaxyblack_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_pla_galaxyplablack_1000_175_c": "0D162C",
-    "elegoo_pla_plagalaxyblack_1000_175_c": "000000"
-  },
-  "extruder_temp": {
-    "elegoo_pla_galaxyplablack_1000_175_c": 205,
-    "elegoo_pla_plagalaxyblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_galaxyplablack_1000_175_c": null,
-    "elegoo_pla_plagalaxyblack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_galaxyplablack_1000_175_c": 60,
-    "elegoo_pla_plagalaxyblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_galaxyplablack_1000_175_c": null,
-    "elegoo_pla_plagalaxyblack_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_galaxyplablack_1000_175_c": [
-      "EL-PLA-108"
-    ],
-    "elegoo_pla_plagalaxyblack_1000_175_c": null
-  }
+    "density": {
+        "elegoo_pla_galaxyplablack_1000_175_c": 1.21,
+        "elegoo_pla_plagalaxyblack_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_pla_galaxyplablack_1000_175_c": "0D162C",
+        "elegoo_pla_plagalaxyblack_1000_175_c": "000000"
+    },
+    "extruder_temp": {
+        "elegoo_pla_galaxyplablack_1000_175_c": 205,
+        "elegoo_pla_plagalaxyblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_galaxyplablack_1000_175_c": null,
+        "elegoo_pla_plagalaxyblack_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_galaxyplablack_1000_175_c": 60,
+        "elegoo_pla_plagalaxyblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_galaxyplablack_1000_175_c": null,
+        "elegoo_pla_plagalaxyblack_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_galaxyplablack_1000_175_c": ["EL-PLA-108"],
+        "elegoo_pla_plagalaxyblack_1000_175_c": null
+    }
 }
 ```
 
@@ -1048,46 +896,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plagalaxypeacockblue_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_galaxyplapeacockblue_1000_175_c`|`Galaxy PLA {color_name}`|`Peacock Blue`|{"source_file": "elegoo.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`elegoo_pla_plagalaxypeacockblue_1000_175_c`|`PLA {color_name}`|`Galaxy Peacock Blue`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-
-
+| ID                                           | Source template           | Source color          | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | ------------------------- | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_galaxyplapeacockblue_1000_175_c` | `Galaxy PLA {color_name}` | `Peacock Blue`        | {"source_file": "elegoo.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False    |
+| `elegoo_pla_plagalaxypeacockblue_1000_175_c` | `PLA {color_name}`        | `Galaxy Peacock Blue` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_galaxyplapeacockblue_1000_175_c": 1.21,
-    "elegoo_pla_plagalaxypeacockblue_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_pla_galaxyplapeacockblue_1000_175_c": "1C506D",
-    "elegoo_pla_plagalaxypeacockblue_1000_175_c": "375680"
-  },
-  "extruder_temp": {
-    "elegoo_pla_galaxyplapeacockblue_1000_175_c": 205,
-    "elegoo_pla_plagalaxypeacockblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_galaxyplapeacockblue_1000_175_c": null,
-    "elegoo_pla_plagalaxypeacockblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_galaxyplapeacockblue_1000_175_c": 60,
-    "elegoo_pla_plagalaxypeacockblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_galaxyplapeacockblue_1000_175_c": null,
-    "elegoo_pla_plagalaxypeacockblue_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "elegoo_pla_galaxyplapeacockblue_1000_175_c": 1.21,
+        "elegoo_pla_plagalaxypeacockblue_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_pla_galaxyplapeacockblue_1000_175_c": "1C506D",
+        "elegoo_pla_plagalaxypeacockblue_1000_175_c": "375680"
+    },
+    "extruder_temp": {
+        "elegoo_pla_galaxyplapeacockblue_1000_175_c": 205,
+        "elegoo_pla_plagalaxypeacockblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_galaxyplapeacockblue_1000_175_c": null,
+        "elegoo_pla_plagalaxypeacockblue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_galaxyplapeacockblue_1000_175_c": 60,
+        "elegoo_pla_plagalaxypeacockblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_galaxyplapeacockblue_1000_175_c": null,
+        "elegoo_pla_plagalaxypeacockblue_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1095,46 +936,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plagalaxypurple_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_galaxyplapurple_1000_175_c`|`Galaxy PLA {color_name}`|`Purple`|{"source_file": "elegoo.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`elegoo_pla_plagalaxypurple_1000_175_c`|`PLA {color_name}`|`Galaxy Purple`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-
-
+| ID                                      | Source template           | Source color    | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_galaxyplapurple_1000_175_c` | `Galaxy PLA {color_name}` | `Purple`        | {"source_file": "elegoo.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False    |
+| `elegoo_pla_plagalaxypurple_1000_175_c` | `PLA {color_name}`        | `Galaxy Purple` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_galaxyplapurple_1000_175_c": 1.21,
-    "elegoo_pla_plagalaxypurple_1000_175_c": 1.26
-  },
-  "color_hex": {
-    "elegoo_pla_galaxyplapurple_1000_175_c": "34276E",
-    "elegoo_pla_plagalaxypurple_1000_175_c": "3A0A8C"
-  },
-  "extruder_temp": {
-    "elegoo_pla_galaxyplapurple_1000_175_c": 205,
-    "elegoo_pla_plagalaxypurple_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_galaxyplapurple_1000_175_c": null,
-    "elegoo_pla_plagalaxypurple_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_galaxyplapurple_1000_175_c": 60,
-    "elegoo_pla_plagalaxypurple_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_galaxyplapurple_1000_175_c": null,
-    "elegoo_pla_plagalaxypurple_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "elegoo_pla_galaxyplapurple_1000_175_c": 1.21,
+        "elegoo_pla_plagalaxypurple_1000_175_c": 1.26
+    },
+    "color_hex": {
+        "elegoo_pla_galaxyplapurple_1000_175_c": "34276E",
+        "elegoo_pla_plagalaxypurple_1000_175_c": "3A0A8C"
+    },
+    "extruder_temp": {
+        "elegoo_pla_galaxyplapurple_1000_175_c": 205,
+        "elegoo_pla_plagalaxypurple_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_galaxyplapurple_1000_175_c": null,
+        "elegoo_pla_plagalaxypurple_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_galaxyplapurple_1000_175_c": 60,
+        "elegoo_pla_plagalaxypurple_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_galaxyplapurple_1000_175_c": null,
+        "elegoo_pla_plagalaxypurple_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1142,42 +976,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_grey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_grey_1000_175_c`|`{color_name}`|`Grey`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plagrey_1000_175_c`|`PLA {color_name}`|`Grey`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_grey_1000_175_c`    | `{color_name}`     | `Grey`       | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plagrey_1000_175_c` | `PLA {color_name}` | `Grey`       | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_grey_1000_175_c": "8f949b",
-    "elegoo_pla_plagrey_1000_175_c": "8F949B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_grey_1000_175_c": 210,
-    "elegoo_pla_plagrey_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_grey_1000_175_c": null,
-    "elegoo_pla_plagrey_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_grey_1000_175_c": 60,
-    "elegoo_pla_plagrey_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_grey_1000_175_c": null,
-    "elegoo_pla_plagrey_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_grey_1000_175_c": "8f949b",
+        "elegoo_pla_plagrey_1000_175_c": "8F949B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_grey_1000_175_c": 210,
+        "elegoo_pla_plagrey_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_grey_1000_175_c": null,
+        "elegoo_pla_plagrey_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_grey_1000_175_c": 60,
+        "elegoo_pla_plagrey_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_grey_1000_175_c": null,
+        "elegoo_pla_plagrey_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1185,42 +1014,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_marble_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_marble_1000_175_c`|`{color_name}`|`Marble`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plamarble_1000_175_c`|`PLA {color_name}`|`Marble`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_marble_1000_175_c`    | `{color_name}`     | `Marble`     | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plamarble_1000_175_c` | `PLA {color_name}` | `Marble`     | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_marble_1000_175_c": "B1B6B6",
-    "elegoo_pla_plamarble_1000_175_c": "ACB1B1"
-  },
-  "extruder_temp": {
-    "elegoo_pla_marble_1000_175_c": 210,
-    "elegoo_pla_plamarble_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_marble_1000_175_c": null,
-    "elegoo_pla_plamarble_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_marble_1000_175_c": 60,
-    "elegoo_pla_plamarble_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_marble_1000_175_c": null,
-    "elegoo_pla_plamarble_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_marble_1000_175_c": "B1B6B6",
+        "elegoo_pla_plamarble_1000_175_c": "ACB1B1"
+    },
+    "extruder_temp": {
+        "elegoo_pla_marble_1000_175_c": 210,
+        "elegoo_pla_plamarble_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_marble_1000_175_c": null,
+        "elegoo_pla_plamarble_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_marble_1000_175_c": 60,
+        "elegoo_pla_plamarble_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_marble_1000_175_c": null,
+        "elegoo_pla_plamarble_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1228,52 +1052,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattebeige_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattebeige_1000_175_c`|`Matte {color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattebeige_1000_175_c`|`PLA MATTE {color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                    | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattebeige_1000_175_c`    | `Matte {color_name}`     | `Beige`      | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattebeige_1000_175_c` | `PLA MATTE {color_name}` | `Beige`      | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattebeige_1000_175_c": 1.26,
-    "elegoo_pla_plamattebeige_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattebeige_1000_175_c": "f4e0b8",
-    "elegoo_pla_plamattebeige_1000_175_c": "F4E0B8"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattebeige_1000_175_c": 210,
-    "elegoo_pla_plamattebeige_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattebeige_1000_175_c": null,
-    "elegoo_pla_plamattebeige_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattebeige_1000_175_c": 60,
-    "elegoo_pla_plamattebeige_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattebeige_1000_175_c": null,
-    "elegoo_pla_plamattebeige_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattebeige_1000_175_c": null,
-    "elegoo_pla_plamattebeige_1000_175_c": [
-      "SPUK-EL-MAT-111"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattebeige_1000_175_c": 1.26,
+        "elegoo_pla_plamattebeige_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattebeige_1000_175_c": "f4e0b8",
+        "elegoo_pla_plamattebeige_1000_175_c": "F4E0B8"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattebeige_1000_175_c": 210,
+        "elegoo_pla_plamattebeige_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattebeige_1000_175_c": null,
+        "elegoo_pla_plamattebeige_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattebeige_1000_175_c": 60,
+        "elegoo_pla_plamattebeige_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattebeige_1000_175_c": null,
+        "elegoo_pla_plamattebeige_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattebeige_1000_175_c": null,
+        "elegoo_pla_plamattebeige_1000_175_c": ["SPUK-EL-MAT-111"]
+    }
 }
 ```
 
@@ -1281,46 +1098,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_matteblack_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_matteblack_1000_175_c`|`Matte {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamatteblack_1000_175_c`|`PLA MATTE {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                    | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_matteblack_1000_175_c`    | `Matte {color_name}`     | `Black`      | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamatteblack_1000_175_c` | `PLA MATTE {color_name}` | `Black`      | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_matteblack_1000_175_c": 1.26,
-    "elegoo_pla_plamatteblack_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_matteblack_1000_175_c": "090909",
-    "elegoo_pla_plamatteblack_1000_175_c": "000000"
-  },
-  "extruder_temp": {
-    "elegoo_pla_matteblack_1000_175_c": 210,
-    "elegoo_pla_plamatteblack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_matteblack_1000_175_c": null,
-    "elegoo_pla_plamatteblack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_matteblack_1000_175_c": 60,
-    "elegoo_pla_plamatteblack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_matteblack_1000_175_c": null,
-    "elegoo_pla_plamatteblack_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "elegoo_pla_matteblack_1000_175_c": 1.26,
+        "elegoo_pla_plamatteblack_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_matteblack_1000_175_c": "090909",
+        "elegoo_pla_plamatteblack_1000_175_c": "000000"
+    },
+    "extruder_temp": {
+        "elegoo_pla_matteblack_1000_175_c": 210,
+        "elegoo_pla_plamatteblack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_matteblack_1000_175_c": null,
+        "elegoo_pla_plamatteblack_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_matteblack_1000_175_c": 60,
+        "elegoo_pla_plamatteblack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_matteblack_1000_175_c": null,
+        "elegoo_pla_plamatteblack_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1328,52 +1140,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_matteiceblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_matteiceblue_1000_175_c`|`Matte {color_name}`|`Ice Blue`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamatteiceblue_1000_175_c`|`PLA MATTE {color_name}`|`Ice Blue`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_matteiceblue_1000_175_c`    | `Matte {color_name}`     | `Ice Blue`   | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamatteiceblue_1000_175_c` | `PLA MATTE {color_name}` | `Ice Blue`   | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_matteiceblue_1000_175_c": 1.26,
-    "elegoo_pla_plamatteiceblue_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_matteiceblue_1000_175_c": "b3f3fd",
-    "elegoo_pla_plamatteiceblue_1000_175_c": "B3F3FD"
-  },
-  "extruder_temp": {
-    "elegoo_pla_matteiceblue_1000_175_c": 210,
-    "elegoo_pla_plamatteiceblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_matteiceblue_1000_175_c": null,
-    "elegoo_pla_plamatteiceblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_matteiceblue_1000_175_c": 60,
-    "elegoo_pla_plamatteiceblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_matteiceblue_1000_175_c": null,
-    "elegoo_pla_plamatteiceblue_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_matteiceblue_1000_175_c": null,
-    "elegoo_pla_plamatteiceblue_1000_175_c": [
-      "SPUK-EL-MAT-110"
-    ]
-  }
+    "density": {
+        "elegoo_pla_matteiceblue_1000_175_c": 1.26,
+        "elegoo_pla_plamatteiceblue_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_matteiceblue_1000_175_c": "b3f3fd",
+        "elegoo_pla_plamatteiceblue_1000_175_c": "B3F3FD"
+    },
+    "extruder_temp": {
+        "elegoo_pla_matteiceblue_1000_175_c": 210,
+        "elegoo_pla_plamatteiceblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_matteiceblue_1000_175_c": null,
+        "elegoo_pla_plamatteiceblue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_matteiceblue_1000_175_c": 60,
+        "elegoo_pla_plamatteiceblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_matteiceblue_1000_175_c": null,
+        "elegoo_pla_plamatteiceblue_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_matteiceblue_1000_175_c": null,
+        "elegoo_pla_plamatteiceblue_1000_175_c": ["SPUK-EL-MAT-110"]
+    }
 }
 ```
 
@@ -1381,52 +1186,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattelavenderpurple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattelavenderpurple_1000_175_c`|`Matte {color_name}`|`Lavender Purple`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattelavenderpurple_1000_175_c`|`PLA MATTE {color_name}`|`Lavender Purple`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                             | Source template          | Source color      | Axes / upstream                                                                                                                    |
+| ---------------------------------------------- | ------------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattelavenderpurple_1000_175_c`    | `Matte {color_name}`     | `Lavender Purple` | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattelavenderpurple_1000_175_c` | `PLA MATTE {color_name}` | `Lavender Purple` | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": 1.26,
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": "9d85d1",
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": "9D85D1"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": 210,
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": null,
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": 60,
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": null,
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattelavenderpurple_1000_175_c": null,
-    "elegoo_pla_plamattelavenderpurple_1000_175_c": [
-      "SPUK-EL-MAT-108"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": 1.26,
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": "9d85d1",
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": "9D85D1"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": 210,
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": null,
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": 60,
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": null,
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattelavenderpurple_1000_175_c": null,
+        "elegoo_pla_plamattelavenderpurple_1000_175_c": ["SPUK-EL-MAT-108"]
+    }
 }
 ```
 
@@ -1434,52 +1232,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattemintgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattemintgreen_1000_175_c`|`Matte {color_name}`|`Mint Green`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattemintgreen_1000_175_c`|`PLA MATTE {color_name}`|`Mint Green`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                        | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattemintgreen_1000_175_c`    | `Matte {color_name}`     | `Mint Green` | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattemintgreen_1000_175_c` | `PLA MATTE {color_name}` | `Mint Green` | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattemintgreen_1000_175_c": 1.26,
-    "elegoo_pla_plamattemintgreen_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattemintgreen_1000_175_c": "dbebba",
-    "elegoo_pla_plamattemintgreen_1000_175_c": "DBEBBA"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattemintgreen_1000_175_c": 210,
-    "elegoo_pla_plamattemintgreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattemintgreen_1000_175_c": null,
-    "elegoo_pla_plamattemintgreen_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattemintgreen_1000_175_c": 60,
-    "elegoo_pla_plamattemintgreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattemintgreen_1000_175_c": null,
-    "elegoo_pla_plamattemintgreen_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattemintgreen_1000_175_c": null,
-    "elegoo_pla_plamattemintgreen_1000_175_c": [
-      "SPUK-EL-MAT-112"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattemintgreen_1000_175_c": 1.26,
+        "elegoo_pla_plamattemintgreen_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattemintgreen_1000_175_c": "dbebba",
+        "elegoo_pla_plamattemintgreen_1000_175_c": "DBEBBA"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattemintgreen_1000_175_c": 210,
+        "elegoo_pla_plamattemintgreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattemintgreen_1000_175_c": null,
+        "elegoo_pla_plamattemintgreen_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattemintgreen_1000_175_c": 60,
+        "elegoo_pla_plamattemintgreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattemintgreen_1000_175_c": null,
+        "elegoo_pla_plamattemintgreen_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattemintgreen_1000_175_c": null,
+        "elegoo_pla_plamattemintgreen_1000_175_c": ["SPUK-EL-MAT-112"]
+    }
 }
 ```
 
@@ -1487,52 +1278,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattenavyblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattenavyblue_1000_175_c`|`Matte {color_name}`|`Navy Blue`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattenavyblue_1000_175_c`|`PLA MATTE {color_name}`|`Navy Blue`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattenavyblue_1000_175_c`    | `Matte {color_name}`     | `Navy Blue`  | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattenavyblue_1000_175_c` | `PLA MATTE {color_name}` | `Navy Blue`  | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattenavyblue_1000_175_c": 1.26,
-    "elegoo_pla_plamattenavyblue_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattenavyblue_1000_175_c": "2d3f6f",
-    "elegoo_pla_plamattenavyblue_1000_175_c": "2D3F6F"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattenavyblue_1000_175_c": 210,
-    "elegoo_pla_plamattenavyblue_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattenavyblue_1000_175_c": null,
-    "elegoo_pla_plamattenavyblue_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattenavyblue_1000_175_c": 60,
-    "elegoo_pla_plamattenavyblue_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattenavyblue_1000_175_c": null,
-    "elegoo_pla_plamattenavyblue_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattenavyblue_1000_175_c": null,
-    "elegoo_pla_plamattenavyblue_1000_175_c": [
-      "SPUK-EL-MAT-104"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattenavyblue_1000_175_c": 1.26,
+        "elegoo_pla_plamattenavyblue_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattenavyblue_1000_175_c": "2d3f6f",
+        "elegoo_pla_plamattenavyblue_1000_175_c": "2D3F6F"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattenavyblue_1000_175_c": 210,
+        "elegoo_pla_plamattenavyblue_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattenavyblue_1000_175_c": null,
+        "elegoo_pla_plamattenavyblue_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattenavyblue_1000_175_c": 60,
+        "elegoo_pla_plamattenavyblue_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattenavyblue_1000_175_c": null,
+        "elegoo_pla_plamattenavyblue_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattenavyblue_1000_175_c": null,
+        "elegoo_pla_plamattenavyblue_1000_175_c": ["SPUK-EL-MAT-104"]
+    }
 }
 ```
 
@@ -1540,52 +1324,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_matterubyred_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_matterubyred_1000_175_c`|`Matte {color_name}`|`Ruby Red`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamatterubyred_1000_175_c`|`PLA MATTE {color_name}`|`Ruby Red`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_matterubyred_1000_175_c`    | `Matte {color_name}`     | `Ruby Red`   | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamatterubyred_1000_175_c` | `PLA MATTE {color_name}` | `Ruby Red`   | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_matterubyred_1000_175_c": 1.26,
-    "elegoo_pla_plamatterubyred_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_matterubyred_1000_175_c": "bb2c2e",
-    "elegoo_pla_plamatterubyred_1000_175_c": "BB2C2E"
-  },
-  "extruder_temp": {
-    "elegoo_pla_matterubyred_1000_175_c": 210,
-    "elegoo_pla_plamatterubyred_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_matterubyred_1000_175_c": null,
-    "elegoo_pla_plamatterubyred_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_matterubyred_1000_175_c": 60,
-    "elegoo_pla_plamatterubyred_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_matterubyred_1000_175_c": null,
-    "elegoo_pla_plamatterubyred_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_matterubyred_1000_175_c": null,
-    "elegoo_pla_plamatterubyred_1000_175_c": [
-      "SPUK-EL-MAT-103"
-    ]
-  }
+    "density": {
+        "elegoo_pla_matterubyred_1000_175_c": 1.26,
+        "elegoo_pla_plamatterubyred_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_matterubyred_1000_175_c": "bb2c2e",
+        "elegoo_pla_plamatterubyred_1000_175_c": "BB2C2E"
+    },
+    "extruder_temp": {
+        "elegoo_pla_matterubyred_1000_175_c": 210,
+        "elegoo_pla_plamatterubyred_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_matterubyred_1000_175_c": null,
+        "elegoo_pla_plamatterubyred_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_matterubyred_1000_175_c": 60,
+        "elegoo_pla_plamatterubyred_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_matterubyred_1000_175_c": null,
+        "elegoo_pla_plamatterubyred_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_matterubyred_1000_175_c": null,
+        "elegoo_pla_plamatterubyred_1000_175_c": ["SPUK-EL-MAT-103"]
+    }
 }
 ```
 
@@ -1593,52 +1370,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattesakurapink_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattesakurapink_1000_175_c`|`Matte {color_name}`|`Sakura Pink`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattesakurapink_1000_175_c`|`PLA MATTE {color_name}`|`Sakura Pink`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                         | Source template          | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ------------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattesakurapink_1000_175_c`    | `Matte {color_name}`     | `Sakura Pink` | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattesakurapink_1000_175_c` | `PLA MATTE {color_name}` | `Sakura Pink` | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattesakurapink_1000_175_c": 1.26,
-    "elegoo_pla_plamattesakurapink_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattesakurapink_1000_175_c": "f9c2d5",
-    "elegoo_pla_plamattesakurapink_1000_175_c": "F9C2D5"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattesakurapink_1000_175_c": 210,
-    "elegoo_pla_plamattesakurapink_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattesakurapink_1000_175_c": null,
-    "elegoo_pla_plamattesakurapink_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattesakurapink_1000_175_c": 60,
-    "elegoo_pla_plamattesakurapink_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattesakurapink_1000_175_c": null,
-    "elegoo_pla_plamattesakurapink_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattesakurapink_1000_175_c": null,
-    "elegoo_pla_plamattesakurapink_1000_175_c": [
-      "SPUK-EL-MAT-109"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattesakurapink_1000_175_c": 1.26,
+        "elegoo_pla_plamattesakurapink_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattesakurapink_1000_175_c": "f9c2d5",
+        "elegoo_pla_plamattesakurapink_1000_175_c": "F9C2D5"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattesakurapink_1000_175_c": 210,
+        "elegoo_pla_plamattesakurapink_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattesakurapink_1000_175_c": null,
+        "elegoo_pla_plamattesakurapink_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattesakurapink_1000_175_c": 60,
+        "elegoo_pla_plamattesakurapink_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattesakurapink_1000_175_c": null,
+        "elegoo_pla_plamattesakurapink_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattesakurapink_1000_175_c": null,
+        "elegoo_pla_plamattesakurapink_1000_175_c": ["SPUK-EL-MAT-109"]
+    }
 }
 ```
 
@@ -1646,48 +1416,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_matteslategrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_matteslategrey_1000_175_c`|`Matte {color_name}`|`Slate Grey`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamatteslategrey_1000_175_c`|`PLA MATTE {color_name}`|`Slate Grey`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                        | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_matteslategrey_1000_175_c`    | `Matte {color_name}`     | `Slate Grey` | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamatteslategrey_1000_175_c` | `PLA MATTE {color_name}` | `Slate Grey` | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_matteslategrey_1000_175_c": 1.26,
-    "elegoo_pla_plamatteslategrey_1000_175_c": 1.31
-  },
-  "extruder_temp": {
-    "elegoo_pla_matteslategrey_1000_175_c": 210,
-    "elegoo_pla_plamatteslategrey_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_matteslategrey_1000_175_c": null,
-    "elegoo_pla_plamatteslategrey_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_matteslategrey_1000_175_c": 60,
-    "elegoo_pla_plamatteslategrey_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_matteslategrey_1000_175_c": null,
-    "elegoo_pla_plamatteslategrey_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_matteslategrey_1000_175_c": null,
-    "elegoo_pla_plamatteslategrey_1000_175_c": [
-      "SPUK-EL-MAT-107"
-    ]
-  }
+    "density": {
+        "elegoo_pla_matteslategrey_1000_175_c": 1.26,
+        "elegoo_pla_plamatteslategrey_1000_175_c": 1.31
+    },
+    "extruder_temp": {
+        "elegoo_pla_matteslategrey_1000_175_c": 210,
+        "elegoo_pla_plamatteslategrey_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_matteslategrey_1000_175_c": null,
+        "elegoo_pla_plamatteslategrey_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_matteslategrey_1000_175_c": 60,
+        "elegoo_pla_plamatteslategrey_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_matteslategrey_1000_175_c": null,
+        "elegoo_pla_plamatteslategrey_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_matteslategrey_1000_175_c": null,
+        "elegoo_pla_plamatteslategrey_1000_175_c": ["SPUK-EL-MAT-107"]
+    }
 }
 ```
 
@@ -1695,52 +1458,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattesunshineyellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattesunshineyellow_1000_175_c`|`Matte {color_name}`|`Sunshine Yellow`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattesunshineyellow_1000_175_c`|`PLA MATTE {color_name}`|`Sunshine Yellow`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                             | Source template          | Source color      | Axes / upstream                                                                                                                    |
+| ---------------------------------------------- | ------------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattesunshineyellow_1000_175_c`    | `Matte {color_name}`     | `Sunshine Yellow` | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattesunshineyellow_1000_175_c` | `PLA MATTE {color_name}` | `Sunshine Yellow` | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": 1.26,
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": "f7d863",
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": "F7D863"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": 210,
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": null,
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": 60,
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": null,
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattesunshineyellow_1000_175_c": null,
-    "elegoo_pla_plamattesunshineyellow_1000_175_c": [
-      "SPUK-EL-MAT-106"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": 1.26,
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": "f7d863",
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": "F7D863"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": 210,
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": null,
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": 60,
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": null,
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattesunshineyellow_1000_175_c": null,
+        "elegoo_pla_plamattesunshineyellow_1000_175_c": ["SPUK-EL-MAT-106"]
+    }
 }
 ```
 
@@ -1748,52 +1504,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattetealgreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattetealgreen_1000_175_c`|`Matte {color_name}`|`Teal Green`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattetealgreen_1000_175_c`|`PLA MATTE {color_name}`|`Teal Green`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                        | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattetealgreen_1000_175_c`    | `Matte {color_name}`     | `Teal Green` | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattetealgreen_1000_175_c` | `PLA MATTE {color_name}` | `Teal Green` | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattetealgreen_1000_175_c": 1.26,
-    "elegoo_pla_plamattetealgreen_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattetealgreen_1000_175_c": "74cdc7",
-    "elegoo_pla_plamattetealgreen_1000_175_c": "74CDC7"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattetealgreen_1000_175_c": 210,
-    "elegoo_pla_plamattetealgreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattetealgreen_1000_175_c": null,
-    "elegoo_pla_plamattetealgreen_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattetealgreen_1000_175_c": 60,
-    "elegoo_pla_plamattetealgreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattetealgreen_1000_175_c": null,
-    "elegoo_pla_plamattetealgreen_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "elegoo_pla_mattetealgreen_1000_175_c": null,
-    "elegoo_pla_plamattetealgreen_1000_175_c": [
-      "SPUK-EL-MAT-105"
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattetealgreen_1000_175_c": 1.26,
+        "elegoo_pla_plamattetealgreen_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattetealgreen_1000_175_c": "74cdc7",
+        "elegoo_pla_plamattetealgreen_1000_175_c": "74CDC7"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattetealgreen_1000_175_c": 210,
+        "elegoo_pla_plamattetealgreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattetealgreen_1000_175_c": null,
+        "elegoo_pla_plamattetealgreen_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattetealgreen_1000_175_c": 60,
+        "elegoo_pla_plamattetealgreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattetealgreen_1000_175_c": null,
+        "elegoo_pla_plamattetealgreen_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "elegoo_pla_mattetealgreen_1000_175_c": null,
+        "elegoo_pla_plamattetealgreen_1000_175_c": ["SPUK-EL-MAT-105"]
+    }
 }
 ```
 
@@ -1801,46 +1550,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_mattewhite_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_mattewhite_1000_175_c`|`Matte {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`elegoo_pla_plamattewhite_1000_175_c`|`PLA MATTE {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
+| ID                                    | Source template          | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_mattewhite_1000_175_c`    | `Matte {color_name}`     | `White`      | {"source_file": "elegoo.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `elegoo_pla_plamattewhite_1000_175_c` | `PLA MATTE {color_name}` | `White`      | {"source_file": "elegoo.json", "definition_index": 20, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_mattewhite_1000_175_c": 1.26,
-    "elegoo_pla_plamattewhite_1000_175_c": 1.31
-  },
-  "color_hex": {
-    "elegoo_pla_mattewhite_1000_175_c": "f6f6f6",
-    "elegoo_pla_plamattewhite_1000_175_c": "FFFFFF"
-  },
-  "extruder_temp": {
-    "elegoo_pla_mattewhite_1000_175_c": 210,
-    "elegoo_pla_plamattewhite_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_mattewhite_1000_175_c": null,
-    "elegoo_pla_plamattewhite_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_mattewhite_1000_175_c": 60,
-    "elegoo_pla_plamattewhite_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_mattewhite_1000_175_c": null,
-    "elegoo_pla_plamattewhite_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "elegoo_pla_mattewhite_1000_175_c": 1.26,
+        "elegoo_pla_plamattewhite_1000_175_c": 1.31
+    },
+    "color_hex": {
+        "elegoo_pla_mattewhite_1000_175_c": "f6f6f6",
+        "elegoo_pla_plamattewhite_1000_175_c": "FFFFFF"
+    },
+    "extruder_temp": {
+        "elegoo_pla_mattewhite_1000_175_c": 210,
+        "elegoo_pla_plamattewhite_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_mattewhite_1000_175_c": null,
+        "elegoo_pla_plamattewhite_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_mattewhite_1000_175_c": 60,
+        "elegoo_pla_plamattewhite_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_mattewhite_1000_175_c": null,
+        "elegoo_pla_plamattewhite_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1848,42 +1592,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_neongreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_neongreen_1000_175_c`|`{color_name}`|`Neon Green`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_planeongreen_1000_175_c`|`PLA {color_name}`|`Neon Green`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_neongreen_1000_175_c`    | `{color_name}`     | `Neon Green` | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_planeongreen_1000_175_c` | `PLA {color_name}` | `Neon Green` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_neongreen_1000_175_c": "02e601",
-    "elegoo_pla_planeongreen_1000_175_c": "08E327"
-  },
-  "extruder_temp": {
-    "elegoo_pla_neongreen_1000_175_c": 210,
-    "elegoo_pla_planeongreen_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_neongreen_1000_175_c": null,
-    "elegoo_pla_planeongreen_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_neongreen_1000_175_c": 60,
-    "elegoo_pla_planeongreen_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_neongreen_1000_175_c": null,
-    "elegoo_pla_planeongreen_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_neongreen_1000_175_c": "02e601",
+        "elegoo_pla_planeongreen_1000_175_c": "08E327"
+    },
+    "extruder_temp": {
+        "elegoo_pla_neongreen_1000_175_c": 210,
+        "elegoo_pla_planeongreen_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_neongreen_1000_175_c": null,
+        "elegoo_pla_planeongreen_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_neongreen_1000_175_c": 60,
+        "elegoo_pla_planeongreen_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_neongreen_1000_175_c": null,
+        "elegoo_pla_planeongreen_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1891,42 +1630,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_orange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_orange_1000_175_c`|`{color_name}`|`Orange`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plaorange_1000_175_c`|`PLA {color_name}`|`Orange`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_orange_1000_175_c`    | `{color_name}`     | `Orange`     | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plaorange_1000_175_c` | `PLA {color_name}` | `Orange`     | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_orange_1000_175_c": "fd7c18",
-    "elegoo_pla_plaorange_1000_175_c": "FD7C18"
-  },
-  "extruder_temp": {
-    "elegoo_pla_orange_1000_175_c": 210,
-    "elegoo_pla_plaorange_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_orange_1000_175_c": null,
-    "elegoo_pla_plaorange_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_orange_1000_175_c": 60,
-    "elegoo_pla_plaorange_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_orange_1000_175_c": null,
-    "elegoo_pla_plaorange_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_orange_1000_175_c": "fd7c18",
+        "elegoo_pla_plaorange_1000_175_c": "FD7C18"
+    },
+    "extruder_temp": {
+        "elegoo_pla_orange_1000_175_c": 210,
+        "elegoo_pla_plaorange_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_orange_1000_175_c": null,
+        "elegoo_pla_plaorange_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_orange_1000_175_c": 60,
+        "elegoo_pla_plaorange_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_orange_1000_175_c": null,
+        "elegoo_pla_plaorange_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1934,42 +1668,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_pink_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_pink_1000_175_c`|`{color_name}`|`Pink`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`elegoo_pla_plapink_1000_175_c`|`PLA {color_name}`|`Pink`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_pink_1000_175_c`    | `{color_name}`     | `Pink`       | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
+| `elegoo_pla_plapink_1000_175_c` | `PLA {color_name}` | `Pink`       | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_pink_1000_175_c": "f9b0bd",
-    "elegoo_pla_plapink_1000_175_c": "F9B0BD"
-  },
-  "extruder_temp": {
-    "elegoo_pla_pink_1000_175_c": 210,
-    "elegoo_pla_plapink_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_pink_1000_175_c": null,
-    "elegoo_pla_plapink_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_pink_1000_175_c": 60,
-    "elegoo_pla_plapink_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_pink_1000_175_c": null,
-    "elegoo_pla_plapink_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "color_hex": {
+        "elegoo_pla_pink_1000_175_c": "f9b0bd",
+        "elegoo_pla_plapink_1000_175_c": "F9B0BD"
+    },
+    "extruder_temp": {
+        "elegoo_pla_pink_1000_175_c": 210,
+        "elegoo_pla_plapink_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_pink_1000_175_c": null,
+        "elegoo_pla_plapink_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_pink_1000_175_c": 60,
+        "elegoo_pla_plapink_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_pink_1000_175_c": null,
+        "elegoo_pla_plapink_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1977,42 +1706,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_purple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plapurple_1000_175_c`|`PLA {color_name}`|`Purple`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_purple_1000_175_c`|`{color_name}`|`Purple`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plapurple_1000_175_c` | `PLA {color_name}` | `Purple`     | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_purple_1000_175_c`    | `{color_name}`     | `Purple`     | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plapurple_1000_175_c": "603BA0",
-    "elegoo_pla_purple_1000_175_c": "603ba0"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plapurple_1000_175_c": null,
-    "elegoo_pla_purple_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plapurple_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_purple_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plapurple_1000_175_c": null,
-    "elegoo_pla_purple_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plapurple_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_purple_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plapurple_1000_175_c": "603BA0",
+        "elegoo_pla_purple_1000_175_c": "603ba0"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plapurple_1000_175_c": null,
+        "elegoo_pla_purple_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plapurple_1000_175_c": [190, 230],
+        "elegoo_pla_purple_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plapurple_1000_175_c": null,
+        "elegoo_pla_purple_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plapurple_1000_175_c": [50, 70],
+        "elegoo_pla_purple_1000_175_c": null
+    }
 }
 ```
 
@@ -2020,52 +1744,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusbeige_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusbeige_250_175_c`|`PLA {color_name}`|`RAPID Plus Beige`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusbeige_250_175_c`|`RAPID PLA Plus {color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusbeige_250_175_c` | `PLA {color_name}`            | `RAPID Plus Beige` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusbeige_250_175_c` | `RAPID PLA Plus {color_name}` | `Beige`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusbeige_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": "DAC7A0",
-    "elegoo_pla_rapidplaplusbeige_250_175_c": "F4E0B8"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": null,
-    "elegoo_pla_rapidplaplusbeige_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusbeige_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": null,
-    "elegoo_pla_rapidplaplusbeige_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusbeige_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusbeige_250_175_c": null,
-    "elegoo_pla_rapidplaplusbeige_250_175_c": [
-      "SPUK-EL-RPP-12"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusbeige_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": "DAC7A0",
+        "elegoo_pla_rapidplaplusbeige_250_175_c": "F4E0B8"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": null,
+        "elegoo_pla_rapidplaplusbeige_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusbeige_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": null,
+        "elegoo_pla_rapidplaplusbeige_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusbeige_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusbeige_250_175_c": null,
+        "elegoo_pla_rapidplaplusbeige_250_175_c": ["SPUK-EL-RPP-12"]
+    }
 }
 ```
 
@@ -2073,52 +1788,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusbeige_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusbeige_1000_175_c`|`PLA {color_name}`|`RAPID Plus Beige`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusbeige_1000_175_c`|`RAPID PLA Plus {color_name}`|`Beige`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusbeige_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Beige` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusbeige_1000_175_c` | `RAPID PLA Plus {color_name}` | `Beige`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": "DAC7A0",
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": "F4E0B8"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": null,
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": null,
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusbeige_1000_175_c": null,
-    "elegoo_pla_rapidplaplusbeige_1000_175_c": [
-      "SPUK-EL-RPP-12"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": "DAC7A0",
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": "F4E0B8"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": null,
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": null,
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusbeige_1000_175_c": null,
+        "elegoo_pla_rapidplaplusbeige_1000_175_c": ["SPUK-EL-RPP-12"]
+    }
 }
 ```
 
@@ -2126,48 +1832,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusblack_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusblack_1000_175_c`|`PLA {color_name}`|`RAPID Plus Black`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusblack_1000_175_c`|`RAPID PLA Plus {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusblack_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Black` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusblack_1000_175_c` | `RAPID PLA Plus {color_name}` | `Black`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusblack_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusblack_1000_175_c": 1.2
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusblack_1000_175_c": null,
-    "elegoo_pla_rapidplaplusblack_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusblack_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusblack_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusblack_1000_175_c": null,
-    "elegoo_pla_rapidplaplusblack_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusblack_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusblack_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusblack_1000_175_c": null,
-    "elegoo_pla_rapidplaplusblack_1000_175_c": [
-      "SPUK-EL-RPP-01"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusblack_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusblack_1000_175_c": 1.2
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusblack_1000_175_c": null,
+        "elegoo_pla_rapidplaplusblack_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusblack_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusblack_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusblack_1000_175_c": null,
+        "elegoo_pla_rapidplaplusblack_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusblack_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusblack_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusblack_1000_175_c": null,
+        "elegoo_pla_rapidplaplusblack_1000_175_c": ["SPUK-EL-RPP-01"]
+    }
 }
 ```
 
@@ -2175,48 +1872,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusblack_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusblack_250_175_c`|`PLA {color_name}`|`RAPID Plus Black`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusblack_250_175_c`|`RAPID PLA Plus {color_name}`|`Black`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusblack_250_175_c` | `PLA {color_name}`            | `RAPID Plus Black` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusblack_250_175_c` | `RAPID PLA Plus {color_name}` | `Black`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusblack_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusblack_250_175_c": 1.2
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusblack_250_175_c": null,
-    "elegoo_pla_rapidplaplusblack_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusblack_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusblack_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusblack_250_175_c": null,
-    "elegoo_pla_rapidplaplusblack_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusblack_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusblack_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusblack_250_175_c": null,
-    "elegoo_pla_rapidplaplusblack_250_175_c": [
-      "SPUK-EL-RPP-01"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusblack_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusblack_250_175_c": 1.2
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusblack_250_175_c": null,
+        "elegoo_pla_rapidplaplusblack_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusblack_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusblack_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusblack_250_175_c": null,
+        "elegoo_pla_rapidplaplusblack_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusblack_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusblack_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusblack_250_175_c": null,
+        "elegoo_pla_rapidplaplusblack_250_175_c": ["SPUK-EL-RPP-01"]
+    }
 }
 ```
 
@@ -2224,52 +1912,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusblue_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusblue_1000_175_c`|`PLA {color_name}`|`RAPID Plus Blue`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusblue_1000_175_c`|`RAPID PLA Plus {color_name}`|`Blue`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color      | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusblue_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Blue` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusblue_1000_175_c` | `RAPID PLA Plus {color_name}` | `Blue`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusblue_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": "0E21AE",
-    "elegoo_pla_rapidplaplusblue_1000_175_c": "2240AF"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": null,
-    "elegoo_pla_rapidplaplusblue_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": null,
-    "elegoo_pla_rapidplaplusblue_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusblue_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusblue_1000_175_c": null,
-    "elegoo_pla_rapidplaplusblue_1000_175_c": [
-      "SPUK-EL-RPP-04"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusblue_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": "0E21AE",
+        "elegoo_pla_rapidplaplusblue_1000_175_c": "2240AF"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": null,
+        "elegoo_pla_rapidplaplusblue_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": null,
+        "elegoo_pla_rapidplaplusblue_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusblue_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusblue_1000_175_c": null,
+        "elegoo_pla_rapidplaplusblue_1000_175_c": ["SPUK-EL-RPP-04"]
+    }
 }
 ```
 
@@ -2277,52 +1956,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusblue_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusblue_250_175_c`|`PLA {color_name}`|`RAPID Plus Blue`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusblue_250_175_c`|`RAPID PLA Plus {color_name}`|`Blue`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                      | Source template               | Source color      | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ----------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusblue_250_175_c` | `PLA {color_name}`            | `RAPID Plus Blue` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusblue_250_175_c` | `RAPID PLA Plus {color_name}` | `Blue`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusblue_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusblue_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusblue_250_175_c": "0E21AE",
-    "elegoo_pla_rapidplaplusblue_250_175_c": "2240AF"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusblue_250_175_c": null,
-    "elegoo_pla_rapidplaplusblue_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusblue_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusblue_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusblue_250_175_c": null,
-    "elegoo_pla_rapidplaplusblue_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusblue_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusblue_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusblue_250_175_c": null,
-    "elegoo_pla_rapidplaplusblue_250_175_c": [
-      "SPUK-EL-RPP-04"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusblue_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusblue_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusblue_250_175_c": "0E21AE",
+        "elegoo_pla_rapidplaplusblue_250_175_c": "2240AF"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusblue_250_175_c": null,
+        "elegoo_pla_rapidplaplusblue_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusblue_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusblue_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusblue_250_175_c": null,
+        "elegoo_pla_rapidplaplusblue_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusblue_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusblue_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusblue_250_175_c": null,
+        "elegoo_pla_rapidplaplusblue_250_175_c": ["SPUK-EL-RPP-04"]
+    }
 }
 ```
 
@@ -2330,52 +2000,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusbrown_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusbrown_1000_175_c`|`PLA {color_name}`|`RAPID Plus Brown`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusbrown_1000_175_c`|`RAPID PLA Plus {color_name}`|`Brown`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusbrown_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Brown` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusbrown_1000_175_c` | `RAPID PLA Plus {color_name}` | `Brown`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": "A45B27",
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": "9E6A4B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": null,
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": null,
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusbrown_1000_175_c": null,
-    "elegoo_pla_rapidplaplusbrown_1000_175_c": [
-      "SPUK-EL-RPP-11"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": "A45B27",
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": "9E6A4B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": null,
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": null,
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusbrown_1000_175_c": null,
+        "elegoo_pla_rapidplaplusbrown_1000_175_c": ["SPUK-EL-RPP-11"]
+    }
 }
 ```
 
@@ -2383,52 +2044,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusbrown_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusbrown_250_175_c`|`PLA {color_name}`|`RAPID Plus Brown`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusbrown_250_175_c`|`RAPID PLA Plus {color_name}`|`Brown`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusbrown_250_175_c` | `PLA {color_name}`            | `RAPID Plus Brown` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusbrown_250_175_c` | `RAPID PLA Plus {color_name}` | `Brown`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusbrown_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": "A45B27",
-    "elegoo_pla_rapidplaplusbrown_250_175_c": "9E6A4B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": null,
-    "elegoo_pla_rapidplaplusbrown_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusbrown_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": null,
-    "elegoo_pla_rapidplaplusbrown_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusbrown_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusbrown_250_175_c": null,
-    "elegoo_pla_rapidplaplusbrown_250_175_c": [
-      "SPUK-EL-RPP-11"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusbrown_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": "A45B27",
+        "elegoo_pla_rapidplaplusbrown_250_175_c": "9E6A4B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": null,
+        "elegoo_pla_rapidplaplusbrown_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusbrown_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": null,
+        "elegoo_pla_rapidplaplusbrown_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusbrown_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusbrown_250_175_c": null,
+        "elegoo_pla_rapidplaplusbrown_250_175_c": ["SPUK-EL-RPP-11"]
+    }
 }
 ```
 
@@ -2436,52 +2088,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusgreen_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusgreen_1000_175_c`|`PLA {color_name}`|`RAPID Plus Green`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusgreen_1000_175_c`|`RAPID PLA Plus {color_name}`|`Green`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusgreen_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Green` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusgreen_1000_175_c` | `RAPID PLA Plus {color_name}` | `Green`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": "4DFF64",
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": "08E327"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": null,
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": null,
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusgreen_1000_175_c": null,
-    "elegoo_pla_rapidplaplusgreen_1000_175_c": [
-      "SPUK-EL-RPP-05"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": "4DFF64",
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": "08E327"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": null,
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": null,
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusgreen_1000_175_c": null,
+        "elegoo_pla_rapidplaplusgreen_1000_175_c": ["SPUK-EL-RPP-05"]
+    }
 }
 ```
 
@@ -2489,52 +2132,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusgreen_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusgreen_250_175_c`|`PLA {color_name}`|`RAPID Plus Green`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusgreen_250_175_c`|`RAPID PLA Plus {color_name}`|`Green`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusgreen_250_175_c` | `PLA {color_name}`            | `RAPID Plus Green` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusgreen_250_175_c` | `RAPID PLA Plus {color_name}` | `Green`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusgreen_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": "4DFF64",
-    "elegoo_pla_rapidplaplusgreen_250_175_c": "08E327"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": null,
-    "elegoo_pla_rapidplaplusgreen_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusgreen_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": null,
-    "elegoo_pla_rapidplaplusgreen_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusgreen_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusgreen_250_175_c": null,
-    "elegoo_pla_rapidplaplusgreen_250_175_c": [
-      "SPUK-EL-RPP-05"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusgreen_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": "4DFF64",
+        "elegoo_pla_rapidplaplusgreen_250_175_c": "08E327"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": null,
+        "elegoo_pla_rapidplaplusgreen_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusgreen_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": null,
+        "elegoo_pla_rapidplaplusgreen_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusgreen_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusgreen_250_175_c": null,
+        "elegoo_pla_rapidplaplusgreen_250_175_c": ["SPUK-EL-RPP-05"]
+    }
 }
 ```
 
@@ -2542,52 +2176,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusgrey_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusgrey_250_175_c`|`PLA {color_name}`|`RAPID Plus Grey`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusgrey_250_175_c`|`RAPID PLA Plus {color_name}`|`Grey`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                      | Source template               | Source color      | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ----------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusgrey_250_175_c` | `PLA {color_name}`            | `RAPID Plus Grey` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusgrey_250_175_c` | `RAPID PLA Plus {color_name}` | `Grey`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusgrey_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": "9F9F9F",
-    "elegoo_pla_rapidplaplusgrey_250_175_c": "8F949B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": null,
-    "elegoo_pla_rapidplaplusgrey_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusgrey_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": null,
-    "elegoo_pla_rapidplaplusgrey_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusgrey_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusgrey_250_175_c": null,
-    "elegoo_pla_rapidplaplusgrey_250_175_c": [
-      "SPUK-EL-RPP-03"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusgrey_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": "9F9F9F",
+        "elegoo_pla_rapidplaplusgrey_250_175_c": "8F949B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": null,
+        "elegoo_pla_rapidplaplusgrey_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusgrey_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": null,
+        "elegoo_pla_rapidplaplusgrey_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusgrey_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusgrey_250_175_c": null,
+        "elegoo_pla_rapidplaplusgrey_250_175_c": ["SPUK-EL-RPP-03"]
+    }
 }
 ```
 
@@ -2595,52 +2220,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusgrey_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusgrey_1000_175_c`|`PLA {color_name}`|`RAPID Plus Grey`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusgrey_1000_175_c`|`RAPID PLA Plus {color_name}`|`Grey`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color      | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusgrey_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Grey` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusgrey_1000_175_c` | `RAPID PLA Plus {color_name}` | `Grey`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": "9F9F9F",
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": "8F949B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": null,
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": null,
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusgrey_1000_175_c": null,
-    "elegoo_pla_rapidplaplusgrey_1000_175_c": [
-      "SPUK-EL-RPP-03"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": "9F9F9F",
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": "8F949B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": null,
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": null,
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusgrey_1000_175_c": null,
+        "elegoo_pla_rapidplaplusgrey_1000_175_c": ["SPUK-EL-RPP-03"]
+    }
 }
 ```
 
@@ -2648,52 +2264,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusorange_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusorange_1000_175_c`|`PLA {color_name}`|`RAPID Plus Orange`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusorange_1000_175_c`|`RAPID PLA Plus {color_name}`|`Orange`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                         | Source template               | Source color        | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ----------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusorange_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Orange` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusorange_1000_175_c` | `RAPID PLA Plus {color_name}` | `Orange`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusorange_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": "FF8E24",
-    "elegoo_pla_rapidplaplusorange_1000_175_c": "FD7C18"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": null,
-    "elegoo_pla_rapidplaplusorange_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusorange_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": null,
-    "elegoo_pla_rapidplaplusorange_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusorange_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusorange_1000_175_c": null,
-    "elegoo_pla_rapidplaplusorange_1000_175_c": [
-      "SPUK-EL-RPP-07"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusorange_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": "FF8E24",
+        "elegoo_pla_rapidplaplusorange_1000_175_c": "FD7C18"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": null,
+        "elegoo_pla_rapidplaplusorange_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusorange_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": null,
+        "elegoo_pla_rapidplaplusorange_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusorange_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusorange_1000_175_c": null,
+        "elegoo_pla_rapidplaplusorange_1000_175_c": ["SPUK-EL-RPP-07"]
+    }
 }
 ```
 
@@ -2701,52 +2308,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusorange_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusorange_250_175_c`|`PLA {color_name}`|`RAPID Plus Orange`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusorange_250_175_c`|`RAPID PLA Plus {color_name}`|`Orange`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color        | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusorange_250_175_c` | `PLA {color_name}`            | `RAPID Plus Orange` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusorange_250_175_c` | `RAPID PLA Plus {color_name}` | `Orange`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusorange_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusorange_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusorange_250_175_c": "FF8E24",
-    "elegoo_pla_rapidplaplusorange_250_175_c": "FD7C18"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusorange_250_175_c": null,
-    "elegoo_pla_rapidplaplusorange_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusorange_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusorange_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusorange_250_175_c": null,
-    "elegoo_pla_rapidplaplusorange_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusorange_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusorange_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusorange_250_175_c": null,
-    "elegoo_pla_rapidplaplusorange_250_175_c": [
-      "SPUK-EL-RPP-07"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusorange_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusorange_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusorange_250_175_c": "FF8E24",
+        "elegoo_pla_rapidplaplusorange_250_175_c": "FD7C18"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusorange_250_175_c": null,
+        "elegoo_pla_rapidplaplusorange_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusorange_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusorange_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusorange_250_175_c": null,
+        "elegoo_pla_rapidplaplusorange_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusorange_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusorange_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusorange_250_175_c": null,
+        "elegoo_pla_rapidplaplusorange_250_175_c": ["SPUK-EL-RPP-07"]
+    }
 }
 ```
 
@@ -2754,52 +2352,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusred_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusred_250_175_c`|`PLA {color_name}`|`RAPID Plus Red`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusred_250_175_c`|`RAPID PLA Plus {color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                     | Source template               | Source color     | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ----------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusred_250_175_c` | `PLA {color_name}`            | `RAPID Plus Red` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusred_250_175_c` | `RAPID PLA Plus {color_name}` | `Red`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusred_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusred_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusred_250_175_c": "DE1619",
-    "elegoo_pla_rapidplaplusred_250_175_c": "EA140E"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusred_250_175_c": null,
-    "elegoo_pla_rapidplaplusred_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusred_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusred_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusred_250_175_c": null,
-    "elegoo_pla_rapidplaplusred_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusred_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusred_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusred_250_175_c": null,
-    "elegoo_pla_rapidplaplusred_250_175_c": [
-      "SPUK-EL-RPP-06"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusred_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusred_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusred_250_175_c": "DE1619",
+        "elegoo_pla_rapidplaplusred_250_175_c": "EA140E"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusred_250_175_c": null,
+        "elegoo_pla_rapidplaplusred_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusred_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusred_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusred_250_175_c": null,
+        "elegoo_pla_rapidplaplusred_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusred_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusred_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusred_250_175_c": null,
+        "elegoo_pla_rapidplaplusred_250_175_c": ["SPUK-EL-RPP-06"]
+    }
 }
 ```
 
@@ -2807,52 +2396,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusred_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusred_1000_175_c`|`PLA {color_name}`|`RAPID Plus Red`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusred_1000_175_c`|`RAPID PLA Plus {color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                      | Source template               | Source color     | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ----------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusred_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Red` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusred_1000_175_c` | `RAPID PLA Plus {color_name}` | `Red`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusred_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusred_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusred_1000_175_c": "DE1619",
-    "elegoo_pla_rapidplaplusred_1000_175_c": "EA140E"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusred_1000_175_c": null,
-    "elegoo_pla_rapidplaplusred_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusred_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusred_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusred_1000_175_c": null,
-    "elegoo_pla_rapidplaplusred_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusred_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusred_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusred_1000_175_c": null,
-    "elegoo_pla_rapidplaplusred_1000_175_c": [
-      "SPUK-EL-RPP-06"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusred_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusred_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusred_1000_175_c": "DE1619",
+        "elegoo_pla_rapidplaplusred_1000_175_c": "EA140E"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusred_1000_175_c": null,
+        "elegoo_pla_rapidplaplusred_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusred_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusred_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusred_1000_175_c": null,
+        "elegoo_pla_rapidplaplusred_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusred_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusred_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusred_1000_175_c": null,
+        "elegoo_pla_rapidplaplusred_1000_175_c": ["SPUK-EL-RPP-06"]
+    }
 }
 ```
 
@@ -2860,52 +2440,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplussilver_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplussilver_250_175_c`|`PLA {color_name}`|`RAPID Plus Silver`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplussilver_250_175_c`|`RAPID PLA Plus {color_name}`|`Silver`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color        | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplussilver_250_175_c` | `PLA {color_name}`            | `RAPID Plus Silver` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplussilver_250_175_c` | `RAPID PLA Plus {color_name}` | `Silver`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplussilver_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplussilver_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplussilver_250_175_c": "6F727E",
-    "elegoo_pla_rapidplaplussilver_250_175_c": "9F9F9F"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplussilver_250_175_c": null,
-    "elegoo_pla_rapidplaplussilver_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplussilver_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplussilver_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplussilver_250_175_c": null,
-    "elegoo_pla_rapidplaplussilver_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplussilver_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplussilver_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplussilver_250_175_c": null,
-    "elegoo_pla_rapidplaplussilver_250_175_c": [
-      "SPUK-EL-RPP-09"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplussilver_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplussilver_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplussilver_250_175_c": "6F727E",
+        "elegoo_pla_rapidplaplussilver_250_175_c": "9F9F9F"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplussilver_250_175_c": null,
+        "elegoo_pla_rapidplaplussilver_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplussilver_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplussilver_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplussilver_250_175_c": null,
+        "elegoo_pla_rapidplaplussilver_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplussilver_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplussilver_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplussilver_250_175_c": null,
+        "elegoo_pla_rapidplaplussilver_250_175_c": ["SPUK-EL-RPP-09"]
+    }
 }
 ```
 
@@ -2913,52 +2484,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplussilver_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplussilver_1000_175_c`|`PLA {color_name}`|`RAPID Plus Silver`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplussilver_1000_175_c`|`RAPID PLA Plus {color_name}`|`Silver`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                         | Source template               | Source color        | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ----------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplussilver_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Silver` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplussilver_1000_175_c` | `RAPID PLA Plus {color_name}` | `Silver`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplussilver_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": "6F727E",
-    "elegoo_pla_rapidplaplussilver_1000_175_c": "9F9F9F"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": null,
-    "elegoo_pla_rapidplaplussilver_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplussilver_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": null,
-    "elegoo_pla_rapidplaplussilver_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplussilver_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplussilver_1000_175_c": null,
-    "elegoo_pla_rapidplaplussilver_1000_175_c": [
-      "SPUK-EL-RPP-09"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplussilver_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": "6F727E",
+        "elegoo_pla_rapidplaplussilver_1000_175_c": "9F9F9F"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": null,
+        "elegoo_pla_rapidplaplussilver_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplussilver_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": null,
+        "elegoo_pla_rapidplaplussilver_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplussilver_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplussilver_1000_175_c": null,
+        "elegoo_pla_rapidplaplussilver_1000_175_c": ["SPUK-EL-RPP-09"]
+    }
 }
 ```
 
@@ -2966,48 +2528,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidpluswhite_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidpluswhite_1000_175_c`|`PLA {color_name}`|`RAPID Plus White`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplapluswhite_1000_175_c`|`RAPID PLA Plus {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidpluswhite_1000_175_c` | `PLA {color_name}`            | `RAPID Plus White` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplapluswhite_1000_175_c` | `RAPID PLA Plus {color_name}` | `White`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidpluswhite_1000_175_c": 1.26,
-    "elegoo_pla_rapidplapluswhite_1000_175_c": 1.2
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidpluswhite_1000_175_c": null,
-    "elegoo_pla_rapidplapluswhite_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidpluswhite_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplapluswhite_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidpluswhite_1000_175_c": null,
-    "elegoo_pla_rapidplapluswhite_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidpluswhite_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplapluswhite_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidpluswhite_1000_175_c": null,
-    "elegoo_pla_rapidplapluswhite_1000_175_c": [
-      "SPUK-EL-RPP-02"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidpluswhite_1000_175_c": 1.26,
+        "elegoo_pla_rapidplapluswhite_1000_175_c": 1.2
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidpluswhite_1000_175_c": null,
+        "elegoo_pla_rapidplapluswhite_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidpluswhite_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplapluswhite_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidpluswhite_1000_175_c": null,
+        "elegoo_pla_rapidplapluswhite_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidpluswhite_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplapluswhite_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidpluswhite_1000_175_c": null,
+        "elegoo_pla_rapidplapluswhite_1000_175_c": ["SPUK-EL-RPP-02"]
+    }
 }
 ```
 
@@ -3015,48 +2568,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidpluswhite_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidpluswhite_250_175_c`|`PLA {color_name}`|`RAPID Plus White`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplapluswhite_250_175_c`|`RAPID PLA Plus {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                       | Source template               | Source color       | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ----------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidpluswhite_250_175_c` | `PLA {color_name}`            | `RAPID Plus White` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplapluswhite_250_175_c` | `RAPID PLA Plus {color_name}` | `White`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidpluswhite_250_175_c": 1.26,
-    "elegoo_pla_rapidplapluswhite_250_175_c": 1.2
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidpluswhite_250_175_c": null,
-    "elegoo_pla_rapidplapluswhite_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidpluswhite_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplapluswhite_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidpluswhite_250_175_c": null,
-    "elegoo_pla_rapidplapluswhite_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidpluswhite_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplapluswhite_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidpluswhite_250_175_c": null,
-    "elegoo_pla_rapidplapluswhite_250_175_c": [
-      "SPUK-EL-RPP-02"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidpluswhite_250_175_c": 1.26,
+        "elegoo_pla_rapidplapluswhite_250_175_c": 1.2
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidpluswhite_250_175_c": null,
+        "elegoo_pla_rapidplapluswhite_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidpluswhite_250_175_c": [190, 230],
+        "elegoo_pla_rapidplapluswhite_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidpluswhite_250_175_c": null,
+        "elegoo_pla_rapidplapluswhite_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidpluswhite_250_175_c": [50, 70],
+        "elegoo_pla_rapidplapluswhite_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidpluswhite_250_175_c": null,
+        "elegoo_pla_rapidplapluswhite_250_175_c": ["SPUK-EL-RPP-02"]
+    }
 }
 ```
 
@@ -3064,52 +2608,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusyellow_250_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusyellow_250_175_c`|`PLA {color_name}`|`RAPID Plus Yellow`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusyellow_250_175_c`|`RAPID PLA Plus {color_name}`|`Yellow`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                        | Source template               | Source color        | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ----------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusyellow_250_175_c` | `PLA {color_name}`            | `RAPID Plus Yellow` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusyellow_250_175_c` | `RAPID PLA Plus {color_name}` | `Yellow`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": 1.26,
-    "elegoo_pla_rapidplaplusyellow_250_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": "FBE200",
-    "elegoo_pla_rapidplaplusyellow_250_175_c": "FBEC07"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": null,
-    "elegoo_pla_rapidplaplusyellow_250_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusyellow_250_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": null,
-    "elegoo_pla_rapidplaplusyellow_250_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusyellow_250_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusyellow_250_175_c": null,
-    "elegoo_pla_rapidplaplusyellow_250_175_c": [
-      "SPUK-EL-RPP-08"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": 1.26,
+        "elegoo_pla_rapidplaplusyellow_250_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": "FBE200",
+        "elegoo_pla_rapidplaplusyellow_250_175_c": "FBEC07"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": null,
+        "elegoo_pla_rapidplaplusyellow_250_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusyellow_250_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": null,
+        "elegoo_pla_rapidplaplusyellow_250_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusyellow_250_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusyellow_250_175_c": null,
+        "elegoo_pla_rapidplaplusyellow_250_175_c": ["SPUK-EL-RPP-08"]
+    }
 }
 ```
 
@@ -3117,52 +2652,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `elegoo_pla_plarapidplusyellow_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plarapidplusyellow_1000_175_c`|`PLA {color_name}`|`RAPID Plus Yellow`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_rapidplaplusyellow_1000_175_c`|`RAPID PLA Plus {color_name}`|`Yellow`|{"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False|
-
-
+| ID                                         | Source template               | Source color        | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ----------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plarapidplusyellow_1000_175_c` | `PLA {color_name}`            | `RAPID Plus Yellow` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_rapidplaplusyellow_1000_175_c` | `RAPID PLA Plus {color_name}` | `Yellow`            | {"source_file": "elegoo.json", "definition_index": 25, "weights": 3, "diameters": 1, "colors": 11, "compiled_records": 33} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": 1.26,
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": 1.2
-  },
-  "color_hex": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": "FBE200",
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": "FBEC07"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": null,
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": 205
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": null,
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": null
-  },
-  "codes": {
-    "elegoo_pla_plarapidplusyellow_1000_175_c": null,
-    "elegoo_pla_rapidplaplusyellow_1000_175_c": [
-      "SPUK-EL-RPP-08"
-    ]
-  }
+    "density": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": 1.26,
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": 1.2
+    },
+    "color_hex": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": "FBE200",
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": "FBEC07"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": null,
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": 205
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": [190, 230],
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": null,
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": [50, 70],
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": null
+    },
+    "codes": {
+        "elegoo_pla_plarapidplusyellow_1000_175_c": null,
+        "elegoo_pla_rapidplaplusyellow_1000_175_c": ["SPUK-EL-RPP-08"]
+    }
 }
 ```
 
@@ -3170,42 +2696,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_red_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plared_1000_175_c`|`PLA {color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_red_1000_175_c`|`{color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------ | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plared_1000_175_c` | `PLA {color_name}` | `Red`        | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_red_1000_175_c`    | `{color_name}`     | `Red`        | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plared_1000_175_c": "EA140E",
-    "elegoo_pla_red_1000_175_c": "ea140e"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plared_1000_175_c": null,
-    "elegoo_pla_red_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plared_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_red_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plared_1000_175_c": null,
-    "elegoo_pla_red_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plared_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_red_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plared_1000_175_c": "EA140E",
+        "elegoo_pla_red_1000_175_c": "ea140e"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plared_1000_175_c": null,
+        "elegoo_pla_red_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plared_1000_175_c": [190, 230],
+        "elegoo_pla_red_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plared_1000_175_c": null,
+        "elegoo_pla_red_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plared_1000_175_c": [50, 70],
+        "elegoo_pla_red_1000_175_c": null
+    }
 }
 ```
 
@@ -3213,42 +2734,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_seagreen_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plaseagreen_1000_175_c`|`PLA {color_name}`|`Sea Green`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_seagreen_1000_175_c`|`{color_name}`|`Sea Green`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plaseagreen_1000_175_c` | `PLA {color_name}` | `Sea Green`  | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_seagreen_1000_175_c`    | `{color_name}`     | `Sea Green`  | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plaseagreen_1000_175_c": "08B690",
-    "elegoo_pla_seagreen_1000_175_c": "1abc83"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plaseagreen_1000_175_c": null,
-    "elegoo_pla_seagreen_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plaseagreen_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_seagreen_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plaseagreen_1000_175_c": null,
-    "elegoo_pla_seagreen_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plaseagreen_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_seagreen_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plaseagreen_1000_175_c": "08B690",
+        "elegoo_pla_seagreen_1000_175_c": "1abc83"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plaseagreen_1000_175_c": null,
+        "elegoo_pla_seagreen_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plaseagreen_1000_175_c": [190, 230],
+        "elegoo_pla_seagreen_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plaseagreen_1000_175_c": null,
+        "elegoo_pla_seagreen_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plaseagreen_1000_175_c": [50, 70],
+        "elegoo_pla_seagreen_1000_175_c": null
+    }
 }
 ```
 
@@ -3256,42 +2772,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_skyblue_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plaskyblue_1000_175_c`|`PLA {color_name}`|`Sky Blue`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_skyblue_1000_175_c`|`{color_name}`|`Sky Blue`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plaskyblue_1000_175_c` | `PLA {color_name}` | `Sky Blue`   | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_skyblue_1000_175_c`    | `{color_name}`     | `Sky Blue`   | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plaskyblue_1000_175_c": "32D0EC",
-    "elegoo_pla_skyblue_1000_175_c": "27b2d0"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plaskyblue_1000_175_c": null,
-    "elegoo_pla_skyblue_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plaskyblue_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_skyblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plaskyblue_1000_175_c": null,
-    "elegoo_pla_skyblue_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plaskyblue_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_skyblue_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plaskyblue_1000_175_c": "32D0EC",
+        "elegoo_pla_skyblue_1000_175_c": "27b2d0"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plaskyblue_1000_175_c": null,
+        "elegoo_pla_skyblue_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plaskyblue_1000_175_c": [190, 230],
+        "elegoo_pla_skyblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plaskyblue_1000_175_c": null,
+        "elegoo_pla_skyblue_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plaskyblue_1000_175_c": [50, 70],
+        "elegoo_pla_skyblue_1000_175_c": null
+    }
 }
 ```
 
@@ -3299,42 +2810,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_spacegrey_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plaspacegrey_1000_175_c`|`PLA {color_name}`|`Space Grey`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_spacegrey_1000_175_c`|`{color_name}`|`Space Grey`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plaspacegrey_1000_175_c` | `PLA {color_name}` | `Space Grey` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_spacegrey_1000_175_c`    | `{color_name}`     | `Space Grey` | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plaspacegrey_1000_175_c": "7E7E7E",
-    "elegoo_pla_spacegrey_1000_175_c": "5d5d5d"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plaspacegrey_1000_175_c": null,
-    "elegoo_pla_spacegrey_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plaspacegrey_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_spacegrey_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plaspacegrey_1000_175_c": null,
-    "elegoo_pla_spacegrey_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plaspacegrey_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_spacegrey_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plaspacegrey_1000_175_c": "7E7E7E",
+        "elegoo_pla_spacegrey_1000_175_c": "5d5d5d"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plaspacegrey_1000_175_c": null,
+        "elegoo_pla_spacegrey_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plaspacegrey_1000_175_c": [190, 230],
+        "elegoo_pla_spacegrey_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plaspacegrey_1000_175_c": null,
+        "elegoo_pla_spacegrey_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plaspacegrey_1000_175_c": [50, 70],
+        "elegoo_pla_spacegrey_1000_175_c": null
+    }
 }
 ```
 
@@ -3342,42 +2848,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_translucent_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_platranslucent_1000_175_c`|`PLA {color_name}`|`Translucent`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_translucent_1000_175_c`|`{color_name}`|`Translucent`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                     | Source template    | Source color  | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_platranslucent_1000_175_c` | `PLA {color_name}` | `Translucent` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_translucent_1000_175_c`    | `{color_name}`     | `Translucent` | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_platranslucent_1000_175_c": "F5F5F5",
-    "elegoo_pla_translucent_1000_175_c": "e9e9e7"
-  },
-  "extruder_temp": {
-    "elegoo_pla_platranslucent_1000_175_c": null,
-    "elegoo_pla_translucent_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_platranslucent_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_translucent_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_platranslucent_1000_175_c": null,
-    "elegoo_pla_translucent_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_platranslucent_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_translucent_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_platranslucent_1000_175_c": "F5F5F5",
+        "elegoo_pla_translucent_1000_175_c": "e9e9e7"
+    },
+    "extruder_temp": {
+        "elegoo_pla_platranslucent_1000_175_c": null,
+        "elegoo_pla_translucent_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_platranslucent_1000_175_c": [190, 230],
+        "elegoo_pla_translucent_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_platranslucent_1000_175_c": null,
+        "elegoo_pla_translucent_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_platranslucent_1000_175_c": [50, 70],
+        "elegoo_pla_translucent_1000_175_c": null
+    }
 }
 ```
 
@@ -3385,42 +2886,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_white_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plawhite_1000_175_c`|`PLA {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plawhite_1000_175_c` | `PLA {color_name}` | `White`      | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plawhite_1000_175_c": "FFFFFF",
-    "elegoo_pla_white_1000_175_c": "ffffff"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plawhite_1000_175_c": null,
-    "elegoo_pla_white_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plawhite_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plawhite_1000_175_c": null,
-    "elegoo_pla_white_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plawhite_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_white_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plawhite_1000_175_c": "FFFFFF",
+        "elegoo_pla_white_1000_175_c": "ffffff"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plawhite_1000_175_c": null,
+        "elegoo_pla_white_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plawhite_1000_175_c": [190, 230],
+        "elegoo_pla_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plawhite_1000_175_c": null,
+        "elegoo_pla_white_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plawhite_1000_175_c": [50, 70],
+        "elegoo_pla_white_1000_175_c": null
+    }
 }
 ```
 
@@ -3428,42 +2924,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_woodcolor_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plawoodcolor_1000_175_c`|`PLA {color_name}`|`Wood Color`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_woodcolor_1000_175_c`|`{color_name}`|`Wood Color`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plawoodcolor_1000_175_c` | `PLA {color_name}` | `Wood Color` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_woodcolor_1000_175_c`    | `{color_name}`     | `Wood Color` | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plawoodcolor_1000_175_c": "B19870",
-    "elegoo_pla_woodcolor_1000_175_c": "b19870"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plawoodcolor_1000_175_c": null,
-    "elegoo_pla_woodcolor_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plawoodcolor_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_woodcolor_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plawoodcolor_1000_175_c": null,
-    "elegoo_pla_woodcolor_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plawoodcolor_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_woodcolor_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plawoodcolor_1000_175_c": "B19870",
+        "elegoo_pla_woodcolor_1000_175_c": "b19870"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plawoodcolor_1000_175_c": null,
+        "elegoo_pla_woodcolor_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plawoodcolor_1000_175_c": [190, 230],
+        "elegoo_pla_woodcolor_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plawoodcolor_1000_175_c": null,
+        "elegoo_pla_woodcolor_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plawoodcolor_1000_175_c": [50, 70],
+        "elegoo_pla_woodcolor_1000_175_c": null
+    }
 }
 ```
 
@@ -3471,42 +2962,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_woodfilled_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_plawoodfilled_1000_175_c`|`PLA {color_name}`|`Wood filled`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_woodfilled_1000_175_c`|`{color_name}`|`Wood Filled`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_plawoodfilled_1000_175_c` | `PLA {color_name}` | `Wood filled` | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_woodfilled_1000_175_c`    | `{color_name}`     | `Wood Filled` | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_plawoodfilled_1000_175_c": "9D8058",
-    "elegoo_pla_woodfilled_1000_175_c": "9d8058"
-  },
-  "extruder_temp": {
-    "elegoo_pla_plawoodfilled_1000_175_c": null,
-    "elegoo_pla_woodfilled_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_plawoodfilled_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_woodfilled_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_plawoodfilled_1000_175_c": null,
-    "elegoo_pla_woodfilled_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_plawoodfilled_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_woodfilled_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_plawoodfilled_1000_175_c": "9D8058",
+        "elegoo_pla_woodfilled_1000_175_c": "9d8058"
+    },
+    "extruder_temp": {
+        "elegoo_pla_plawoodfilled_1000_175_c": null,
+        "elegoo_pla_woodfilled_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_plawoodfilled_1000_175_c": [190, 230],
+        "elegoo_pla_woodfilled_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_plawoodfilled_1000_175_c": null,
+        "elegoo_pla_woodfilled_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_plawoodfilled_1000_175_c": [50, 70],
+        "elegoo_pla_woodfilled_1000_175_c": null
+    }
 }
 ```
 
@@ -3514,42 +3000,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_yellow_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_playellow_1000_175_c`|`PLA {color_name}`|`Yellow`|{"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False|
-|`elegoo_pla_yellow_1000_175_c`|`{color_name}`|`Yellow`|{"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_playellow_1000_175_c` | `PLA {color_name}` | `Yellow`     | {"source_file": "elegoo.json", "definition_index": 17, "weights": 3, "diameters": 1, "colors": 49, "compiled_records": 147} / False |
+| `elegoo_pla_yellow_1000_175_c`    | `{color_name}`     | `Yellow`     | {"source_file": "elegoo.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "elegoo_pla_playellow_1000_175_c": "FBEC07",
-    "elegoo_pla_yellow_1000_175_c": "f6d701"
-  },
-  "extruder_temp": {
-    "elegoo_pla_playellow_1000_175_c": null,
-    "elegoo_pla_yellow_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_playellow_1000_175_c": [
-      190,
-      230
-    ],
-    "elegoo_pla_yellow_1000_175_c": null
-  },
-  "bed_temp": {
-    "elegoo_pla_playellow_1000_175_c": null,
-    "elegoo_pla_yellow_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_playellow_1000_175_c": [
-      50,
-      70
-    ],
-    "elegoo_pla_yellow_1000_175_c": null
-  }
+    "color_hex": {
+        "elegoo_pla_playellow_1000_175_c": "FBEC07",
+        "elegoo_pla_yellow_1000_175_c": "f6d701"
+    },
+    "extruder_temp": {
+        "elegoo_pla_playellow_1000_175_c": null,
+        "elegoo_pla_yellow_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_playellow_1000_175_c": [190, 230],
+        "elegoo_pla_yellow_1000_175_c": null
+    },
+    "bed_temp": {
+        "elegoo_pla_playellow_1000_175_c": null,
+        "elegoo_pla_yellow_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_playellow_1000_175_c": [50, 70],
+        "elegoo_pla_yellow_1000_175_c": null
+    }
 }
 ```
 
@@ -3557,61 +3038,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkblackpurple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkblackpurple_1000_175_p`|`Silk {color_name}`|`Black Purple`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplablackpurple_1000_175_p`|`Silk PLA {color_name}`|`Black Purple`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                         | Source template         | Source color   | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ----------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkblackpurple_1000_175_p`    | `Silk {color_name}`     | `Black Purple` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplablackpurple_1000_175_p` | `Silk PLA {color_name}` | `Black Purple` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkblackpurple_1000_175_p": 1.25,
-    "elegoo_pla_silkplablackpurple_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkblackpurple_1000_175_p": null,
-    "elegoo_pla_silkplablackpurple_1000_175_p": "000000"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkblackpurple_1000_175_p": [
-      "000000",
-      "7433BA"
-    ],
-    "elegoo_pla_silkplablackpurple_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkblackpurple_1000_175_p": 220,
-    "elegoo_pla_silkplablackpurple_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkblackpurple_1000_175_p": null,
-    "elegoo_pla_silkplablackpurple_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkblackpurple_1000_175_p": 60,
-    "elegoo_pla_silkplablackpurple_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkblackpurple_1000_175_p": null,
-    "elegoo_pla_silkplablackpurple_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkblackpurple_1000_175_p": "glossy",
-    "elegoo_pla_silkplablackpurple_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkblackpurple_1000_175_p": "coaxial",
-    "elegoo_pla_silkplablackpurple_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkblackpurple_1000_175_p": 1.25,
+        "elegoo_pla_silkplablackpurple_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkblackpurple_1000_175_p": null,
+        "elegoo_pla_silkplablackpurple_1000_175_p": "000000"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkblackpurple_1000_175_p": ["000000", "7433BA"],
+        "elegoo_pla_silkplablackpurple_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkblackpurple_1000_175_p": 220,
+        "elegoo_pla_silkplablackpurple_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkblackpurple_1000_175_p": null,
+        "elegoo_pla_silkplablackpurple_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkblackpurple_1000_175_p": 60,
+        "elegoo_pla_silkplablackpurple_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkblackpurple_1000_175_p": null,
+        "elegoo_pla_silkplablackpurple_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkblackpurple_1000_175_p": "glossy",
+        "elegoo_pla_silkplablackpurple_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkblackpurple_1000_175_p": "coaxial",
+        "elegoo_pla_silkplablackpurple_1000_175_p": null
+    }
 }
 ```
 
@@ -3619,61 +3092,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkblackred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkblackred_1000_175_p`|`Silk {color_name}`|`Black Red`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplablackred_1000_175_p`|`Silk PLA {color_name}`|`Black Red`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkblackred_1000_175_p`    | `Silk {color_name}`     | `Black Red`  | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplablackred_1000_175_p` | `Silk PLA {color_name}` | `Black Red`  | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkblackred_1000_175_p": 1.25,
-    "elegoo_pla_silkplablackred_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkblackred_1000_175_p": null,
-    "elegoo_pla_silkplablackred_1000_175_p": "000000"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkblackred_1000_175_p": [
-      "000000",
-      "ED646B"
-    ],
-    "elegoo_pla_silkplablackred_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkblackred_1000_175_p": 220,
-    "elegoo_pla_silkplablackred_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkblackred_1000_175_p": null,
-    "elegoo_pla_silkplablackred_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkblackred_1000_175_p": 60,
-    "elegoo_pla_silkplablackred_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkblackred_1000_175_p": null,
-    "elegoo_pla_silkplablackred_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkblackred_1000_175_p": "glossy",
-    "elegoo_pla_silkplablackred_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkblackred_1000_175_p": "coaxial",
-    "elegoo_pla_silkplablackred_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkblackred_1000_175_p": 1.25,
+        "elegoo_pla_silkplablackred_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkblackred_1000_175_p": null,
+        "elegoo_pla_silkplablackred_1000_175_p": "000000"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkblackred_1000_175_p": ["000000", "ED646B"],
+        "elegoo_pla_silkplablackred_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkblackred_1000_175_p": 220,
+        "elegoo_pla_silkplablackred_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkblackred_1000_175_p": null,
+        "elegoo_pla_silkplablackred_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkblackred_1000_175_p": 60,
+        "elegoo_pla_silkplablackred_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkblackred_1000_175_p": null,
+        "elegoo_pla_silkplablackred_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkblackred_1000_175_p": "glossy",
+        "elegoo_pla_silkplablackred_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkblackred_1000_175_p": "coaxial",
+        "elegoo_pla_silkplablackred_1000_175_p": null
+    }
 }
 ```
 
@@ -3681,61 +3146,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkbluegreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkbluegreen_1000_175_p`|`Silk {color_name}`|`Blue Green`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplabluegreen_1000_175_p`|`Silk PLA {color_name}`|`Blue Green`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkbluegreen_1000_175_p`    | `Silk {color_name}`     | `Blue Green` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplabluegreen_1000_175_p` | `Silk PLA {color_name}` | `Blue Green` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkbluegreen_1000_175_p": 1.25,
-    "elegoo_pla_silkplabluegreen_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkbluegreen_1000_175_p": null,
-    "elegoo_pla_silkplabluegreen_1000_175_p": "0099E6"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkbluegreen_1000_175_p": [
-      "0565D1",
-      "22C36C"
-    ],
-    "elegoo_pla_silkplabluegreen_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkbluegreen_1000_175_p": 220,
-    "elegoo_pla_silkplabluegreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkbluegreen_1000_175_p": null,
-    "elegoo_pla_silkplabluegreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkbluegreen_1000_175_p": 60,
-    "elegoo_pla_silkplabluegreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkbluegreen_1000_175_p": null,
-    "elegoo_pla_silkplabluegreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkbluegreen_1000_175_p": "glossy",
-    "elegoo_pla_silkplabluegreen_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkbluegreen_1000_175_p": "coaxial",
-    "elegoo_pla_silkplabluegreen_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkbluegreen_1000_175_p": 1.25,
+        "elegoo_pla_silkplabluegreen_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkbluegreen_1000_175_p": null,
+        "elegoo_pla_silkplabluegreen_1000_175_p": "0099E6"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkbluegreen_1000_175_p": ["0565D1", "22C36C"],
+        "elegoo_pla_silkplabluegreen_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkbluegreen_1000_175_p": 220,
+        "elegoo_pla_silkplabluegreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkbluegreen_1000_175_p": null,
+        "elegoo_pla_silkplabluegreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkbluegreen_1000_175_p": 60,
+        "elegoo_pla_silkplabluegreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkbluegreen_1000_175_p": null,
+        "elegoo_pla_silkplabluegreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkbluegreen_1000_175_p": "glossy",
+        "elegoo_pla_silkplabluegreen_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkbluegreen_1000_175_p": "coaxial",
+        "elegoo_pla_silkplabluegreen_1000_175_p": null
+    }
 }
 ```
 
@@ -3743,62 +3200,57 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkbluegreenorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkbluegreenorange_1000_175_p`|`Silk {color_name}`|`Blue Green Orange`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplabluegreenorange_1000_175_p`|`Silk PLA {color_name}`|`Blue Green Orange`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                             | Source template         | Source color        | Axes / upstream                                                                                                                    |
+| ---------------------------------------------- | ----------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkbluegreenorange_1000_175_p`    | `Silk {color_name}`     | `Blue Green Orange` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplabluegreenorange_1000_175_p` | `Silk PLA {color_name}` | `Blue Green Orange` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": 1.25,
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": null,
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": "0353BA"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": [
-      "125CA3",
-      "DE6A21",
-      "3F9510"
-    ],
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": 220,
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": null,
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": 60,
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": null,
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": "glossy",
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkbluegreenorange_1000_175_p": "coaxial",
-    "elegoo_pla_silkplabluegreenorange_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": 1.25,
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": null,
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": "0353BA"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": [
+            "125CA3",
+            "DE6A21",
+            "3F9510"
+        ],
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": 220,
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": null,
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": 60,
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": null,
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": "glossy",
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkbluegreenorange_1000_175_p": "coaxial",
+        "elegoo_pla_silkplabluegreenorange_1000_175_p": null
+    }
 }
 ```
 
@@ -3806,61 +3258,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkbluemagenta_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkbluemagenta_1000_175_p`|`Silk {color_name}`|`Blue Magenta`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplabluemagenta_1000_175_p`|`Silk PLA {color_name}`|`Blue Magenta`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                         | Source template         | Source color   | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ----------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkbluemagenta_1000_175_p`    | `Silk {color_name}`     | `Blue Magenta` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplabluemagenta_1000_175_p` | `Silk PLA {color_name}` | `Blue Magenta` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": 1.25,
-    "elegoo_pla_silkplabluemagenta_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": null,
-    "elegoo_pla_silkplabluemagenta_1000_175_p": "77398B"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": [
-      "294FBA",
-      "A92D6F"
-    ],
-    "elegoo_pla_silkplabluemagenta_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": 220,
-    "elegoo_pla_silkplabluemagenta_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": null,
-    "elegoo_pla_silkplabluemagenta_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": 60,
-    "elegoo_pla_silkplabluemagenta_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": null,
-    "elegoo_pla_silkplabluemagenta_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": "glossy",
-    "elegoo_pla_silkplabluemagenta_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkbluemagenta_1000_175_p": "coaxial",
-    "elegoo_pla_silkplabluemagenta_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": 1.25,
+        "elegoo_pla_silkplabluemagenta_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": null,
+        "elegoo_pla_silkplabluemagenta_1000_175_p": "77398B"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": ["294FBA", "A92D6F"],
+        "elegoo_pla_silkplabluemagenta_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": 220,
+        "elegoo_pla_silkplabluemagenta_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": null,
+        "elegoo_pla_silkplabluemagenta_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": 60,
+        "elegoo_pla_silkplabluemagenta_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": null,
+        "elegoo_pla_silkplabluemagenta_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": "glossy",
+        "elegoo_pla_silkplabluemagenta_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkbluemagenta_1000_175_p": "coaxial",
+        "elegoo_pla_silkplabluemagenta_1000_175_p": null
+    }
 }
 ```
 
@@ -3868,62 +3312,57 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkbluepurpleblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkbluepurpleblack_1000_175_p`|`Silk {color_name}`|`Blue Purple Black`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplabluepurpleblack_1000_175_p`|`Silk PLA {color_name}`|`Blue Purple Black`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                             | Source template         | Source color        | Axes / upstream                                                                                                                    |
+| ---------------------------------------------- | ----------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkbluepurpleblack_1000_175_p`    | `Silk {color_name}`     | `Blue Purple Black` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplabluepurpleblack_1000_175_p` | `Silk PLA {color_name}` | `Blue Purple Black` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": 1.25,
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": null,
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": "0353BA"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": [
-      "0565D1",
-      "7433BA",
-      "000000"
-    ],
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": 220,
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": null,
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": 60,
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": null,
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": "glossy",
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkbluepurpleblack_1000_175_p": "coaxial",
-    "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": 1.25,
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": null,
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": "0353BA"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": [
+            "0565D1",
+            "7433BA",
+            "000000"
+        ],
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": 220,
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": null,
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": 60,
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": null,
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": "glossy",
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkbluepurpleblack_1000_175_p": "coaxial",
+        "elegoo_pla_silkplabluepurpleblack_1000_175_p": null
+    }
 }
 ```
 
@@ -3931,50 +3370,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkbronze_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkbronze_1000_175_p`|`Silk {color_name}`|`Bronze`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplabronze_1000_175_p`|`Silk PLA {color_name}`|`Bronze`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkbronze_1000_175_p`    | `Silk {color_name}`     | `Bronze`     | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplabronze_1000_175_p` | `Silk PLA {color_name}` | `Bronze`     | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkbronze_1000_175_p": 1.25,
-    "elegoo_pla_silkplabronze_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkbronze_1000_175_p": "965c39",
-    "elegoo_pla_silkplabronze_1000_175_p": "A45B27"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkbronze_1000_175_p": 220,
-    "elegoo_pla_silkplabronze_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkbronze_1000_175_p": null,
-    "elegoo_pla_silkplabronze_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkbronze_1000_175_p": 60,
-    "elegoo_pla_silkplabronze_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkbronze_1000_175_p": null,
-    "elegoo_pla_silkplabronze_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkbronze_1000_175_p": "glossy",
-    "elegoo_pla_silkplabronze_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkbronze_1000_175_p": 1.25,
+        "elegoo_pla_silkplabronze_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkbronze_1000_175_p": "965c39",
+        "elegoo_pla_silkplabronze_1000_175_p": "A45B27"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkbronze_1000_175_p": 220,
+        "elegoo_pla_silkplabronze_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkbronze_1000_175_p": null,
+        "elegoo_pla_silkplabronze_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkbronze_1000_175_p": 60,
+        "elegoo_pla_silkplabronze_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkbronze_1000_175_p": null,
+        "elegoo_pla_silkplabronze_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkbronze_1000_175_p": "glossy",
+        "elegoo_pla_silkplabronze_1000_175_p": null
+    }
 }
 ```
 
@@ -3982,50 +3416,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkcoralpink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkcoralpink_1000_175_p`|`Silk {color_name}`|`Coral Pink`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplacoralpink_1000_175_p`|`Silk PLA {color_name}`|`Coral Pink`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkcoralpink_1000_175_p`    | `Silk {color_name}`     | `Coral Pink` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplacoralpink_1000_175_p` | `Silk PLA {color_name}` | `Coral Pink` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkcoralpink_1000_175_p": 1.25,
-    "elegoo_pla_silkplacoralpink_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkcoralpink_1000_175_p": "f4717d",
-    "elegoo_pla_silkplacoralpink_1000_175_p": "FC8397"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkcoralpink_1000_175_p": 220,
-    "elegoo_pla_silkplacoralpink_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkcoralpink_1000_175_p": null,
-    "elegoo_pla_silkplacoralpink_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkcoralpink_1000_175_p": 60,
-    "elegoo_pla_silkplacoralpink_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkcoralpink_1000_175_p": null,
-    "elegoo_pla_silkplacoralpink_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkcoralpink_1000_175_p": "glossy",
-    "elegoo_pla_silkplacoralpink_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkcoralpink_1000_175_p": 1.25,
+        "elegoo_pla_silkplacoralpink_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkcoralpink_1000_175_p": "f4717d",
+        "elegoo_pla_silkplacoralpink_1000_175_p": "FC8397"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkcoralpink_1000_175_p": 220,
+        "elegoo_pla_silkplacoralpink_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkcoralpink_1000_175_p": null,
+        "elegoo_pla_silkplacoralpink_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkcoralpink_1000_175_p": 60,
+        "elegoo_pla_silkplacoralpink_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkcoralpink_1000_175_p": null,
+        "elegoo_pla_silkplacoralpink_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkcoralpink_1000_175_p": "glossy",
+        "elegoo_pla_silkplacoralpink_1000_175_p": null
+    }
 }
 ```
 
@@ -4033,50 +3462,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkgold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkgold_1000_175_p`|`Silk {color_name}`|`Gold`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplagold_1000_175_p`|`Silk PLA {color_name}`|`Gold`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                  | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkgold_1000_175_p`    | `Silk {color_name}`     | `Gold`       | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplagold_1000_175_p` | `Silk PLA {color_name}` | `Gold`       | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkgold_1000_175_p": 1.25,
-    "elegoo_pla_silkplagold_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkgold_1000_175_p": "ffd10e",
-    "elegoo_pla_silkplagold_1000_175_p": "F6C500"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkgold_1000_175_p": 220,
-    "elegoo_pla_silkplagold_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkgold_1000_175_p": null,
-    "elegoo_pla_silkplagold_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkgold_1000_175_p": 60,
-    "elegoo_pla_silkplagold_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkgold_1000_175_p": null,
-    "elegoo_pla_silkplagold_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkgold_1000_175_p": "glossy",
-    "elegoo_pla_silkplagold_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkgold_1000_175_p": 1.25,
+        "elegoo_pla_silkplagold_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkgold_1000_175_p": "ffd10e",
+        "elegoo_pla_silkplagold_1000_175_p": "F6C500"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkgold_1000_175_p": 220,
+        "elegoo_pla_silkplagold_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkgold_1000_175_p": null,
+        "elegoo_pla_silkplagold_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkgold_1000_175_p": 60,
+        "elegoo_pla_silkplagold_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkgold_1000_175_p": null,
+        "elegoo_pla_silkplagold_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkgold_1000_175_p": "glossy",
+        "elegoo_pla_silkplagold_1000_175_p": null
+    }
 }
 ```
 
@@ -4084,61 +3508,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkgreenred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkgreenred_1000_175_p`|`Silk {color_name}`|`Green Red`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplagreenred_1000_175_p`|`Silk PLA {color_name}`|`Green Red`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkgreenred_1000_175_p`    | `Silk {color_name}`     | `Green Red`  | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplagreenred_1000_175_p` | `Silk PLA {color_name}` | `Green Red`  | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkgreenred_1000_175_p": 1.25,
-    "elegoo_pla_silkplagreenred_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkgreenred_1000_175_p": null,
-    "elegoo_pla_silkplagreenred_1000_175_p": "3D9441"
-  },
-  "color_hexes": {
-    "elegoo_pla_silkgreenred_1000_175_p": [
-      "E76099",
-      "5CBC82"
-    ],
-    "elegoo_pla_silkplagreenred_1000_175_p": null
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkgreenred_1000_175_p": 220,
-    "elegoo_pla_silkplagreenred_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkgreenred_1000_175_p": null,
-    "elegoo_pla_silkplagreenred_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkgreenred_1000_175_p": 60,
-    "elegoo_pla_silkplagreenred_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkgreenred_1000_175_p": null,
-    "elegoo_pla_silkplagreenred_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkgreenred_1000_175_p": "glossy",
-    "elegoo_pla_silkplagreenred_1000_175_p": null
-  },
-  "multi_color_direction": {
-    "elegoo_pla_silkgreenred_1000_175_p": "coaxial",
-    "elegoo_pla_silkplagreenred_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkgreenred_1000_175_p": 1.25,
+        "elegoo_pla_silkplagreenred_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkgreenred_1000_175_p": null,
+        "elegoo_pla_silkplagreenred_1000_175_p": "3D9441"
+    },
+    "color_hexes": {
+        "elegoo_pla_silkgreenred_1000_175_p": ["E76099", "5CBC82"],
+        "elegoo_pla_silkplagreenred_1000_175_p": null
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkgreenred_1000_175_p": 220,
+        "elegoo_pla_silkplagreenred_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkgreenred_1000_175_p": null,
+        "elegoo_pla_silkplagreenred_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkgreenred_1000_175_p": 60,
+        "elegoo_pla_silkplagreenred_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkgreenred_1000_175_p": null,
+        "elegoo_pla_silkplagreenred_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkgreenred_1000_175_p": "glossy",
+        "elegoo_pla_silkplagreenred_1000_175_p": null
+    },
+    "multi_color_direction": {
+        "elegoo_pla_silkgreenred_1000_175_p": "coaxial",
+        "elegoo_pla_silkplagreenred_1000_175_p": null
+    }
 }
 ```
 
@@ -4146,50 +3562,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkhollygreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkhollygreen_1000_175_p`|`Silk {color_name}`|`Holly Green`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplahollygreen_1000_175_p`|`Silk PLA {color_name}`|`Holly Green`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkhollygreen_1000_175_p`    | `Silk {color_name}`     | `Holly Green` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplahollygreen_1000_175_p` | `Silk PLA {color_name}` | `Holly Green` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkhollygreen_1000_175_p": 1.25,
-    "elegoo_pla_silkplahollygreen_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkhollygreen_1000_175_p": "408E67",
-    "elegoo_pla_silkplahollygreen_1000_175_p": "1D7C6A"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkhollygreen_1000_175_p": 220,
-    "elegoo_pla_silkplahollygreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkhollygreen_1000_175_p": null,
-    "elegoo_pla_silkplahollygreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkhollygreen_1000_175_p": 60,
-    "elegoo_pla_silkplahollygreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkhollygreen_1000_175_p": null,
-    "elegoo_pla_silkplahollygreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkhollygreen_1000_175_p": "glossy",
-    "elegoo_pla_silkplahollygreen_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkhollygreen_1000_175_p": 1.25,
+        "elegoo_pla_silkplahollygreen_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkhollygreen_1000_175_p": "408E67",
+        "elegoo_pla_silkplahollygreen_1000_175_p": "1D7C6A"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkhollygreen_1000_175_p": 220,
+        "elegoo_pla_silkplahollygreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkhollygreen_1000_175_p": null,
+        "elegoo_pla_silkplahollygreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkhollygreen_1000_175_p": 60,
+        "elegoo_pla_silkplahollygreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkhollygreen_1000_175_p": null,
+        "elegoo_pla_silkplahollygreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkhollygreen_1000_175_p": "glossy",
+        "elegoo_pla_silkplahollygreen_1000_175_p": null
+    }
 }
 ```
 
@@ -4197,50 +3608,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkmintgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkmintgreen_1000_175_p`|`Silk {color_name}`|`Mint Green`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`elegoo_pla_silkplamintgreen_1000_175_p`|`Silk PLA {color_name}`|`Mint Green`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkmintgreen_1000_175_p`    | `Silk {color_name}`     | `Mint Green` | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `elegoo_pla_silkplamintgreen_1000_175_p` | `Silk PLA {color_name}` | `Mint Green` | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkmintgreen_1000_175_p": 1.25,
-    "elegoo_pla_silkplamintgreen_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "elegoo_pla_silkmintgreen_1000_175_p": "53d8d4",
-    "elegoo_pla_silkplamintgreen_1000_175_p": "9AE0DD"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkmintgreen_1000_175_p": 220,
-    "elegoo_pla_silkplamintgreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkmintgreen_1000_175_p": null,
-    "elegoo_pla_silkplamintgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "elegoo_pla_silkmintgreen_1000_175_p": 60,
-    "elegoo_pla_silkplamintgreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkmintgreen_1000_175_p": null,
-    "elegoo_pla_silkplamintgreen_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "elegoo_pla_silkmintgreen_1000_175_p": "glossy",
-    "elegoo_pla_silkplamintgreen_1000_175_p": null
-  }
+    "density": {
+        "elegoo_pla_silkmintgreen_1000_175_p": 1.25,
+        "elegoo_pla_silkplamintgreen_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "elegoo_pla_silkmintgreen_1000_175_p": "53d8d4",
+        "elegoo_pla_silkplamintgreen_1000_175_p": "9AE0DD"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkmintgreen_1000_175_p": 220,
+        "elegoo_pla_silkplamintgreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkmintgreen_1000_175_p": null,
+        "elegoo_pla_silkplamintgreen_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "elegoo_pla_silkmintgreen_1000_175_p": 60,
+        "elegoo_pla_silkplamintgreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkmintgreen_1000_175_p": null,
+        "elegoo_pla_silkplamintgreen_1000_175_p": [50, 70]
+    },
+    "finish": {
+        "elegoo_pla_silkmintgreen_1000_175_p": "glossy",
+        "elegoo_pla_silkplamintgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -4248,50 +3654,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkplared_1000_175_p`|`Silk PLA {color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`elegoo_pla_silkred_1000_175_p`|`Silk {color_name}`|`Red`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
+| ID                                 | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkplared_1000_175_p` | `Silk PLA {color_name}` | `Red`        | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `elegoo_pla_silkred_1000_175_p`    | `Silk {color_name}`     | `Red`        | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkplared_1000_175_p": 1.24,
-    "elegoo_pla_silkred_1000_175_p": 1.25
-  },
-  "color_hex": {
-    "elegoo_pla_silkplared_1000_175_p": "F2BBBE",
-    "elegoo_pla_silkred_1000_175_p": "ED646B"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkplared_1000_175_p": null,
-    "elegoo_pla_silkred_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkplared_1000_175_p": [
-      190,
-      230
-    ],
-    "elegoo_pla_silkred_1000_175_p": null
-  },
-  "bed_temp": {
-    "elegoo_pla_silkplared_1000_175_p": null,
-    "elegoo_pla_silkred_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkplared_1000_175_p": [
-      50,
-      70
-    ],
-    "elegoo_pla_silkred_1000_175_p": null
-  },
-  "finish": {
-    "elegoo_pla_silkplared_1000_175_p": null,
-    "elegoo_pla_silkred_1000_175_p": "glossy"
-  }
+    "density": {
+        "elegoo_pla_silkplared_1000_175_p": 1.24,
+        "elegoo_pla_silkred_1000_175_p": 1.25
+    },
+    "color_hex": {
+        "elegoo_pla_silkplared_1000_175_p": "F2BBBE",
+        "elegoo_pla_silkred_1000_175_p": "ED646B"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkplared_1000_175_p": null,
+        "elegoo_pla_silkred_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkplared_1000_175_p": [190, 230],
+        "elegoo_pla_silkred_1000_175_p": null
+    },
+    "bed_temp": {
+        "elegoo_pla_silkplared_1000_175_p": null,
+        "elegoo_pla_silkred_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkplared_1000_175_p": [50, 70],
+        "elegoo_pla_silkred_1000_175_p": null
+    },
+    "finish": {
+        "elegoo_pla_silkplared_1000_175_p": null,
+        "elegoo_pla_silkred_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -4299,50 +3700,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silksilver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkplasilver_1000_175_p`|`Silk PLA {color_name}`|`Silver`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`elegoo_pla_silksilver_1000_175_p`|`Silk {color_name}`|`Silver`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkplasilver_1000_175_p` | `Silk PLA {color_name}` | `Silver`     | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `elegoo_pla_silksilver_1000_175_p`    | `Silk {color_name}`     | `Silver`     | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkplasilver_1000_175_p": 1.24,
-    "elegoo_pla_silksilver_1000_175_p": 1.25
-  },
-  "color_hex": {
-    "elegoo_pla_silkplasilver_1000_175_p": "C9D0D4",
-    "elegoo_pla_silksilver_1000_175_p": "dbdde2"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkplasilver_1000_175_p": null,
-    "elegoo_pla_silksilver_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkplasilver_1000_175_p": [
-      190,
-      230
-    ],
-    "elegoo_pla_silksilver_1000_175_p": null
-  },
-  "bed_temp": {
-    "elegoo_pla_silkplasilver_1000_175_p": null,
-    "elegoo_pla_silksilver_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkplasilver_1000_175_p": [
-      50,
-      70
-    ],
-    "elegoo_pla_silksilver_1000_175_p": null
-  },
-  "finish": {
-    "elegoo_pla_silkplasilver_1000_175_p": null,
-    "elegoo_pla_silksilver_1000_175_p": "glossy"
-  }
+    "density": {
+        "elegoo_pla_silkplasilver_1000_175_p": 1.24,
+        "elegoo_pla_silksilver_1000_175_p": 1.25
+    },
+    "color_hex": {
+        "elegoo_pla_silkplasilver_1000_175_p": "C9D0D4",
+        "elegoo_pla_silksilver_1000_175_p": "dbdde2"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkplasilver_1000_175_p": null,
+        "elegoo_pla_silksilver_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkplasilver_1000_175_p": [190, 230],
+        "elegoo_pla_silksilver_1000_175_p": null
+    },
+    "bed_temp": {
+        "elegoo_pla_silkplasilver_1000_175_p": null,
+        "elegoo_pla_silksilver_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkplasilver_1000_175_p": [50, 70],
+        "elegoo_pla_silksilver_1000_175_p": null
+    },
+    "finish": {
+        "elegoo_pla_silkplasilver_1000_175_p": null,
+        "elegoo_pla_silksilver_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -4350,50 +3746,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `elegoo_pla_silkwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`elegoo_pla_silkplawhite_1000_175_p`|`Silk PLA {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`elegoo_pla_silkwhite_1000_175_p`|`Silk {color_name}`|`White`|{"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `elegoo_pla_silkplawhite_1000_175_p` | `Silk PLA {color_name}` | `White`      | {"source_file": "elegoo.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `elegoo_pla_silkwhite_1000_175_p`    | `Silk {color_name}`     | `White`      | {"source_file": "elegoo.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "elegoo_pla_silkplawhite_1000_175_p": 1.24,
-    "elegoo_pla_silkwhite_1000_175_p": 1.25
-  },
-  "color_hex": {
-    "elegoo_pla_silkplawhite_1000_175_p": "FFFFFF",
-    "elegoo_pla_silkwhite_1000_175_p": "ffffff"
-  },
-  "extruder_temp": {
-    "elegoo_pla_silkplawhite_1000_175_p": null,
-    "elegoo_pla_silkwhite_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "elegoo_pla_silkplawhite_1000_175_p": [
-      190,
-      230
-    ],
-    "elegoo_pla_silkwhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "elegoo_pla_silkplawhite_1000_175_p": null,
-    "elegoo_pla_silkwhite_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "elegoo_pla_silkplawhite_1000_175_p": [
-      50,
-      70
-    ],
-    "elegoo_pla_silkwhite_1000_175_p": null
-  },
-  "finish": {
-    "elegoo_pla_silkplawhite_1000_175_p": null,
-    "elegoo_pla_silkwhite_1000_175_p": "glossy"
-  }
+    "density": {
+        "elegoo_pla_silkplawhite_1000_175_p": 1.24,
+        "elegoo_pla_silkwhite_1000_175_p": 1.25
+    },
+    "color_hex": {
+        "elegoo_pla_silkplawhite_1000_175_p": "FFFFFF",
+        "elegoo_pla_silkwhite_1000_175_p": "ffffff"
+    },
+    "extruder_temp": {
+        "elegoo_pla_silkplawhite_1000_175_p": null,
+        "elegoo_pla_silkwhite_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "elegoo_pla_silkplawhite_1000_175_p": [190, 230],
+        "elegoo_pla_silkwhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "elegoo_pla_silkplawhite_1000_175_p": null,
+        "elegoo_pla_silkwhite_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "elegoo_pla_silkplawhite_1000_175_p": [50, 70],
+        "elegoo_pla_silkwhite_1000_175_p": null
+    },
+    "finish": {
+        "elegoo_pla_silkplawhite_1000_175_p": null,
+        "elegoo_pla_silkwhite_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -4401,1026 +3792,794 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "elegoo_pla_skyblue_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_mattesunshineyellow_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-106"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_translucent_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_yellow_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_matteslategrey_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-107"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_red_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_darkblue_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_mattenavyblue_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-104"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_mattelavenderpurple_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-108"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_grey_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_pink_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_woodfilled_1000_175_c",
-      "values": {
-        "density": 1.21,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          35,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/en-gb/collections/materials/products/pla-wood",
-      "lot": "Current official PLA Wood exact product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "physical_product_line": "PLA Wood",
-      "source_color_binding": "Wood Filled = current official Wood filled option"
-    },
-    {
-      "id": "elegoo_asa_white_1000_175_c",
-      "values": {
-        "density": 1.1,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          100
-        ]
-      },
-      "source": "https://www.elegoo.com/products/asa-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.09,
-        "extruder_temp": 265,
-        "extruder_temp_range": null,
-        "bed_temp": 95,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_mattetealgreen_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-105"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_white_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_beige_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_matterubyred_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-103"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_orange_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_purple_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_mattesakurapink_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-109"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_matteiceblue_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-110"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_mattebeige_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-111"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_woodcolor_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_seagreen_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_spacegrey_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_black_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_asa_black_1000_175_c",
-      "values": {
-        "density": 1.1,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          100
-        ]
-      },
-      "source": "https://www.elegoo.com/products/asa-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.09,
-        "extruder_temp": 265,
-        "extruder_temp_range": null,
-        "bed_temp": 95,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_brown_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_neongreen_1000_175_c",
-      "values": {
-        "density": 1.2,
-        "extruder_temp": 205,
-        "extruder_temp_range": [
-          190,
-          220
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_mattemintgreen_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ],
-        "codes": [
-          "SPUK-EL-MAT-112"
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      },
-      "field_sources": {
-        "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-      }
-    },
-    {
-      "id": "elegoo_pla_matteblack_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "elegoo_pla_mattewhite_1000_175_c",
-      "values": {
-        "density": 1.31,
-        "extruder_temp": 220,
-        "extruder_temp_range": [
-          190,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          65
-        ]
-      },
-      "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
-      "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.26,
-        "extruder_temp": 210,
-        "extruder_temp_range": null,
-        "bed_temp": 60,
-        "bed_temp_range": null
-      }
-    }
-  ],
-  "transfers": [
-    {
-      "old_id": "elegoo_pla_plamattebeige_1000_175_c",
-      "target_id": "elegoo_pla_mattebeige_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-111"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamatteiceblue_1000_175_c",
-      "target_id": "elegoo_pla_matteiceblue_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-110"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamattelavenderpurple_1000_175_c",
-      "target_id": "elegoo_pla_mattelavenderpurple_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-108"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamattemintgreen_1000_175_c",
-      "target_id": "elegoo_pla_mattemintgreen_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-112"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamattenavyblue_1000_175_c",
-      "target_id": "elegoo_pla_mattenavyblue_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-104"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamatterubyred_1000_175_c",
-      "target_id": "elegoo_pla_matterubyred_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-103"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamattesakurapink_1000_175_c",
-      "target_id": "elegoo_pla_mattesakurapink_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-109"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamatteslategrey_1000_175_c",
-      "target_id": "elegoo_pla_matteslategrey_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-107"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamattesunshineyellow_1000_175_c",
-      "target_id": "elegoo_pla_mattesunshineyellow_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-106"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    },
-    {
-      "old_id": "elegoo_pla_plamattetealgreen_1000_175_c",
-      "target_id": "elegoo_pla_mattetealgreen_1000_175_c",
-      "field": "codes",
-      "values": [
-        "SPUK-EL-MAT-105"
-      ],
-      "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
-    }
-  ]
+    "metadata": [
+        {
+            "id": "elegoo_pla_skyblue_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_mattesunshineyellow_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-106"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_translucent_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_yellow_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_matteslategrey_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-107"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_red_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_darkblue_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_mattenavyblue_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-104"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_mattelavenderpurple_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-108"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_grey_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_pink_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_woodfilled_1000_175_c",
+            "values": {
+                "density": 1.21,
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 240],
+                "bed_temp": null,
+                "bed_temp_range": [35, 65]
+            },
+            "source": "https://www.elegoo.com/en-gb/collections/materials/products/pla-wood",
+            "lot": "Current official PLA Wood exact product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "physical_product_line": "PLA Wood",
+            "source_color_binding": "Wood Filled = current official Wood filled option"
+        },
+        {
+            "id": "elegoo_asa_white_1000_175_c",
+            "values": {
+                "density": 1.1,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 270],
+                "bed_temp": null,
+                "bed_temp_range": [90, 100]
+            },
+            "source": "https://www.elegoo.com/products/asa-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.09,
+                "extruder_temp": 265,
+                "extruder_temp_range": null,
+                "bed_temp": 95,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_mattetealgreen_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-105"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_white_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_beige_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_matterubyred_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-103"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_orange_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_purple_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_mattesakurapink_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-109"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_matteiceblue_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-110"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_mattebeige_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-111"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_woodcolor_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_seagreen_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_spacegrey_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_black_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_asa_black_1000_175_c",
+            "values": {
+                "density": 1.1,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 270],
+                "bed_temp": null,
+                "bed_temp_range": [90, 100]
+            },
+            "source": "https://www.elegoo.com/products/asa-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.09,
+                "extruder_temp": 265,
+                "extruder_temp_range": null,
+                "bed_temp": 95,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_brown_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_neongreen_1000_175_c",
+            "values": {
+                "density": 1.2,
+                "extruder_temp": 205,
+                "extruder_temp_range": [190, 220],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_mattemintgreen_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65],
+                "codes": ["SPUK-EL-MAT-112"]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            },
+            "field_sources": {
+                "codes": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+            }
+        },
+        {
+            "id": "elegoo_pla_matteblack_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "elegoo_pla_mattewhite_1000_175_c",
+            "values": {
+                "density": 1.31,
+                "extruder_temp": 220,
+                "extruder_temp_range": [190, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 65]
+            },
+            "source": "https://www.elegoo.com/products/pla-matte-filament-1-75mm-colored-1kg",
+            "lot": "Current official product-line page retrieved2026-10-03; no lot/packaging claim",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.26,
+                "extruder_temp": 210,
+                "extruder_temp_range": null,
+                "bed_temp": 60,
+                "bed_temp_range": null
+            }
+        }
+    ],
+    "transfers": [
+        {
+            "old_id": "elegoo_pla_plamattebeige_1000_175_c",
+            "target_id": "elegoo_pla_mattebeige_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-111"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamatteiceblue_1000_175_c",
+            "target_id": "elegoo_pla_matteiceblue_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-110"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamattelavenderpurple_1000_175_c",
+            "target_id": "elegoo_pla_mattelavenderpurple_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-108"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamattemintgreen_1000_175_c",
+            "target_id": "elegoo_pla_mattemintgreen_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-112"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamattenavyblue_1000_175_c",
+            "target_id": "elegoo_pla_mattenavyblue_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-104"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamatterubyred_1000_175_c",
+            "target_id": "elegoo_pla_matterubyred_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-103"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamattesakurapink_1000_175_c",
+            "target_id": "elegoo_pla_mattesakurapink_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-109"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamatteslategrey_1000_175_c",
+            "target_id": "elegoo_pla_matteslategrey_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-107"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamattesunshineyellow_1000_175_c",
+            "target_id": "elegoo_pla_mattesunshineyellow_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-106"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        },
+        {
+            "old_id": "elegoo_pla_plamattetealgreen_1000_175_c",
+            "target_id": "elegoo_pla_mattetealgreen_1000_175_c",
+            "field": "codes",
+            "values": ["SPUK-EL-MAT-105"],
+            "source": "8317ee58093af0347cf299ec7f02f092c1cc422e"
+        }
+    ]
 }
 ```
 

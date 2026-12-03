@@ -19,7 +19,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -27,32 +27,27 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_abs_absgray_850_175_p`|`ABS {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False|
-|`fiberlogy_abs_absgrey_850_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_abs_absgray_850_175_p` | `ABS {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False |
+| `fiberlogy_abs_absgrey_850_175_p` | `ABS {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_abs_absgray_850_175_p": "BBBCBC",
-    "fiberlogy_abs_absgrey_850_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_abs_absgray_850_175_p": [
-      "ABS-GRAY-175-085"
-    ],
-    "fiberlogy_abs_absgrey_850_175_p": null
-  },
-  "eans": {
-    "fiberlogy_abs_absgray_850_175_p": [
-      "5902560993813"
-    ],
-    "fiberlogy_abs_absgrey_850_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_abs_absgray_850_175_p": "BBBCBC",
+        "fiberlogy_abs_absgrey_850_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_abs_absgray_850_175_p": ["ABS-GRAY-175-085"],
+        "fiberlogy_abs_absgrey_850_175_p": null
+    },
+    "eans": {
+        "fiberlogy_abs_absgray_850_175_p": ["5902560993813"],
+        "fiberlogy_abs_absgrey_850_175_p": null
+    }
 }
 ```
 
@@ -60,32 +55,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_abs_absgray_1000_175_p`|`ABS {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False|
-|`fiberlogy_abs_absgrey_1000_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False|
-
-
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_abs_absgray_1000_175_p` | `ABS {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False |
+| `fiberlogy_abs_absgrey_1000_175_p` | `ABS {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_abs_absgray_1000_175_p": "BBBCBC",
-    "fiberlogy_abs_absgrey_1000_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_abs_absgray_1000_175_p": [
-      "ABS-GRAY-175-085"
-    ],
-    "fiberlogy_abs_absgrey_1000_175_p": null
-  },
-  "eans": {
-    "fiberlogy_abs_absgray_1000_175_p": [
-      "5902560993813"
-    ],
-    "fiberlogy_abs_absgrey_1000_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_abs_absgray_1000_175_p": "BBBCBC",
+        "fiberlogy_abs_absgrey_1000_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_abs_absgray_1000_175_p": ["ABS-GRAY-175-085"],
+        "fiberlogy_abs_absgrey_1000_175_p": null
+    },
+    "eans": {
+        "fiberlogy_abs_absgray_1000_175_p": ["5902560993813"],
+        "fiberlogy_abs_absgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -93,66 +83,55 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_abs_absplusgrey_850_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_abs_absplusgray_850_175_p`|`ABS PLUS {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`fiberlogy_abs_absplusgrey_850_175_p`|`ABS {color_name}`|`PLUS Grey`|{"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False|
-
-
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_abs_absplusgray_850_175_p` | `ABS PLUS {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False   |
+| `fiberlogy_abs_absplusgrey_850_175_p` | `ABS {color_name}`      | `PLUS Grey`  | {"source_file": "fiberlogy.json", "definition_index": 1, "weights": 2, "diameters": 1, "colors": 27, "compiled_records": 54} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "fiberlogy_abs_absplusgray_850_175_p": 1.03,
-    "fiberlogy_abs_absplusgrey_850_175_p": 1.04
-  },
-  "color_hex": {
-    "fiberlogy_abs_absplusgray_850_175_p": "BBBCBC",
-    "fiberlogy_abs_absplusgrey_850_175_p": "C5C5BF"
-  },
-  "extruder_temp": {
-    "fiberlogy_abs_absplusgray_850_175_p": 257,
-    "fiberlogy_abs_absplusgrey_850_175_p": null
-  },
-  "extruder_temp_range": {
-    "fiberlogy_abs_absplusgray_850_175_p": null,
-    "fiberlogy_abs_absplusgrey_850_175_p": [
-      230,
-      260
-    ]
-  },
-  "bed_temp": {
-    "fiberlogy_abs_absplusgray_850_175_p": 100,
-    "fiberlogy_abs_absplusgrey_850_175_p": null
-  },
-  "bed_temp_range": {
-    "fiberlogy_abs_absplusgray_850_175_p": null,
-    "fiberlogy_abs_absplusgrey_850_175_p": [
-      90,
-      110
-    ]
-  },
-  "codes": {
-    "fiberlogy_abs_absplusgray_850_175_p": [
-      "ABS-PLUS-GRAY-175-085"
-    ],
-    "fiberlogy_abs_absplusgrey_850_175_p": null
-  },
-  "eans": {
-    "fiberlogy_abs_absplusgray_850_175_p": [
-      "5902560994179"
-    ],
-    "fiberlogy_abs_absplusgrey_850_175_p": null
-  },
-  "sds_url": {
-    "fiberlogy_abs_absplusgray_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABSPLUS_SDS_EN.pdf",
-    "fiberlogy_abs_absplusgrey_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
-  },
-  "tds_url": {
-    "fiberlogy_abs_absplusgray_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABSPLUS_TDS.pdf",
-    "fiberlogy_abs_absplusgrey_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf"
-  }
+    "density": {
+        "fiberlogy_abs_absplusgray_850_175_p": 1.03,
+        "fiberlogy_abs_absplusgrey_850_175_p": 1.04
+    },
+    "color_hex": {
+        "fiberlogy_abs_absplusgray_850_175_p": "BBBCBC",
+        "fiberlogy_abs_absplusgrey_850_175_p": "C5C5BF"
+    },
+    "extruder_temp": {
+        "fiberlogy_abs_absplusgray_850_175_p": 257,
+        "fiberlogy_abs_absplusgrey_850_175_p": null
+    },
+    "extruder_temp_range": {
+        "fiberlogy_abs_absplusgray_850_175_p": null,
+        "fiberlogy_abs_absplusgrey_850_175_p": [230, 260]
+    },
+    "bed_temp": {
+        "fiberlogy_abs_absplusgray_850_175_p": 100,
+        "fiberlogy_abs_absplusgrey_850_175_p": null
+    },
+    "bed_temp_range": {
+        "fiberlogy_abs_absplusgray_850_175_p": null,
+        "fiberlogy_abs_absplusgrey_850_175_p": [90, 110]
+    },
+    "codes": {
+        "fiberlogy_abs_absplusgray_850_175_p": ["ABS-PLUS-GRAY-175-085"],
+        "fiberlogy_abs_absplusgrey_850_175_p": null
+    },
+    "eans": {
+        "fiberlogy_abs_absplusgray_850_175_p": ["5902560994179"],
+        "fiberlogy_abs_absplusgrey_850_175_p": null
+    },
+    "sds_url": {
+        "fiberlogy_abs_absplusgray_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABSPLUS_SDS_EN.pdf",
+        "fiberlogy_abs_absplusgrey_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
+    },
+    "tds_url": {
+        "fiberlogy_abs_absplusgray_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABSPLUS_TDS.pdf",
+        "fiberlogy_abs_absplusgrey_850_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf"
+    }
 }
 ```
 
@@ -160,54 +139,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_black_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asablack_750_175_p`|`ASA {color_name}`|`Black`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_black_750_175_p`|`{color_name}`|`Black`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asablack_750_175_p` | `ASA {color_name}` | `Black`      | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_black_750_175_p`    | `{color_name}`     | `Black`      | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asablack_750_175_p": null,
-    "fiberlogy_asa_black_750_175_p": 260
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asablack_750_175_p": null,
-    "fiberlogy_asa_black_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asablack_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_black_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asablack_750_175_p": null,
-    "fiberlogy_asa_black_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asablack_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_black_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asablack_750_175_p": [
-      "ASA-BLACK-175-075"
-    ],
-    "fiberlogy_asa_black_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asablack_750_175_p": [
-      "5902560991796"
-    ],
-    "fiberlogy_asa_black_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asablack_750_175_p": null,
+        "fiberlogy_asa_black_750_175_p": 260
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asablack_750_175_p": null,
+        "fiberlogy_asa_black_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asablack_750_175_p": [235, 260],
+        "fiberlogy_asa_black_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asablack_750_175_p": null,
+        "fiberlogy_asa_black_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asablack_750_175_p": [90, 110],
+        "fiberlogy_asa_black_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asablack_750_175_p": ["ASA-BLACK-175-075"],
+        "fiberlogy_asa_black_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asablack_750_175_p": ["5902560991796"],
+        "fiberlogy_asa_black_750_175_p": null
+    }
 }
 ```
 
@@ -215,58 +183,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_blue_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asablue_750_175_p`|`ASA {color_name}`|`Blue`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_blue_750_175_p`|`{color_name}`|`Blue`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asablue_750_175_p` | `ASA {color_name}` | `Blue`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_blue_750_175_p`    | `{color_name}`     | `Blue`       | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asablue_750_175_p": null,
-    "fiberlogy_asa_blue_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asablue_750_175_p": "0092BC",
-    "fiberlogy_asa_blue_750_175_p": "0072BB"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asablue_750_175_p": null,
-    "fiberlogy_asa_blue_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asablue_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_blue_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asablue_750_175_p": null,
-    "fiberlogy_asa_blue_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asablue_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_blue_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asablue_750_175_p": [
-      "ASA-BLUE-175-075"
-    ],
-    "fiberlogy_asa_blue_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asablue_750_175_p": [
-      "5902560991833"
-    ],
-    "fiberlogy_asa_blue_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asablue_750_175_p": null,
+        "fiberlogy_asa_blue_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asablue_750_175_p": "0092BC",
+        "fiberlogy_asa_blue_750_175_p": "0072BB"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asablue_750_175_p": null,
+        "fiberlogy_asa_blue_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asablue_750_175_p": [235, 260],
+        "fiberlogy_asa_blue_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asablue_750_175_p": null,
+        "fiberlogy_asa_blue_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asablue_750_175_p": [90, 110],
+        "fiberlogy_asa_blue_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asablue_750_175_p": ["ASA-BLUE-175-075"],
+        "fiberlogy_asa_blue_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asablue_750_175_p": ["5902560991833"],
+        "fiberlogy_asa_blue_750_175_p": null
+    }
 }
 ```
 
@@ -274,58 +231,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_graphite_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asagraphite_750_175_p`|`ASA {color_name}`|`Graphite`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_graphite_750_175_p`|`{color_name}`|`Graphite`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asagraphite_750_175_p` | `ASA {color_name}` | `Graphite`   | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_graphite_750_175_p`    | `{color_name}`     | `Graphite`   | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asagraphite_750_175_p": null,
-    "fiberlogy_asa_graphite_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asagraphite_750_175_p": "53565A",
-    "fiberlogy_asa_graphite_750_175_p": "474A51"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asagraphite_750_175_p": null,
-    "fiberlogy_asa_graphite_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asagraphite_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_graphite_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asagraphite_750_175_p": null,
-    "fiberlogy_asa_graphite_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asagraphite_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_graphite_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asagraphite_750_175_p": [
-      "ASA-GRAPHITE-175-075"
-    ],
-    "fiberlogy_asa_graphite_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asagraphite_750_175_p": [
-      "5902560991826"
-    ],
-    "fiberlogy_asa_graphite_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asagraphite_750_175_p": null,
+        "fiberlogy_asa_graphite_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asagraphite_750_175_p": "53565A",
+        "fiberlogy_asa_graphite_750_175_p": "474A51"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asagraphite_750_175_p": null,
+        "fiberlogy_asa_graphite_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asagraphite_750_175_p": [235, 260],
+        "fiberlogy_asa_graphite_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asagraphite_750_175_p": null,
+        "fiberlogy_asa_graphite_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asagraphite_750_175_p": [90, 110],
+        "fiberlogy_asa_graphite_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asagraphite_750_175_p": ["ASA-GRAPHITE-175-075"],
+        "fiberlogy_asa_graphite_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asagraphite_750_175_p": ["5902560991826"],
+        "fiberlogy_asa_graphite_750_175_p": null
+    }
 }
 ```
 
@@ -333,32 +279,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asagray_1000_175_p`|`ASA {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_asagrey_1000_175_p`|`ASA {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-
-
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asagray_1000_175_p` | `ASA {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_asagrey_1000_175_p` | `ASA {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_asa_asagray_1000_175_p": "BBBCBC",
-    "fiberlogy_asa_asagrey_1000_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_asa_asagray_1000_175_p": [
-      "ASA-GRAY-175-075"
-    ],
-    "fiberlogy_asa_asagrey_1000_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asagray_1000_175_p": [
-      "5902560991871"
-    ],
-    "fiberlogy_asa_asagrey_1000_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_asa_asagray_1000_175_p": "BBBCBC",
+        "fiberlogy_asa_asagrey_1000_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_asa_asagray_1000_175_p": ["ASA-GRAY-175-075"],
+        "fiberlogy_asa_asagrey_1000_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asagray_1000_175_p": ["5902560991871"],
+        "fiberlogy_asa_asagrey_1000_175_p": null
+    }
 }
 ```
 
@@ -366,73 +307,56 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_gray_750_175_p`; Three-member ASA750 group contains Gray/Grey intra-template ambiguity, differentHEX and unboundGrey; no same-SKU proof, defer whole group.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asagray_750_175_p`|`ASA {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_asagrey_750_175_p`|`ASA {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_gray_750_175_p`|`{color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asagray_750_175_p` | `ASA {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_asagrey_750_175_p` | `ASA {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_gray_750_175_p`    | `{color_name}`     | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asagray_750_175_p": null,
-    "fiberlogy_asa_asagrey_750_175_p": null,
-    "fiberlogy_asa_gray_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asagray_750_175_p": "BBBCBC",
-    "fiberlogy_asa_asagrey_750_175_p": "C5C5BF",
-    "fiberlogy_asa_gray_750_175_p": "808080"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asagray_750_175_p": null,
-    "fiberlogy_asa_asagrey_750_175_p": null,
-    "fiberlogy_asa_gray_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asagray_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_asagrey_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_gray_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asagray_750_175_p": null,
-    "fiberlogy_asa_asagrey_750_175_p": null,
-    "fiberlogy_asa_gray_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asagray_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_asagrey_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_gray_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asagray_750_175_p": [
-      "ASA-GRAY-175-075"
-    ],
-    "fiberlogy_asa_asagrey_750_175_p": null,
-    "fiberlogy_asa_gray_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asagray_750_175_p": [
-      "5902560991871"
-    ],
-    "fiberlogy_asa_asagrey_750_175_p": null,
-    "fiberlogy_asa_gray_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asagray_750_175_p": null,
+        "fiberlogy_asa_asagrey_750_175_p": null,
+        "fiberlogy_asa_gray_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asagray_750_175_p": "BBBCBC",
+        "fiberlogy_asa_asagrey_750_175_p": "C5C5BF",
+        "fiberlogy_asa_gray_750_175_p": "808080"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asagray_750_175_p": null,
+        "fiberlogy_asa_asagrey_750_175_p": null,
+        "fiberlogy_asa_gray_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asagray_750_175_p": [235, 260],
+        "fiberlogy_asa_asagrey_750_175_p": [235, 260],
+        "fiberlogy_asa_gray_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asagray_750_175_p": null,
+        "fiberlogy_asa_asagrey_750_175_p": null,
+        "fiberlogy_asa_gray_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asagray_750_175_p": [90, 110],
+        "fiberlogy_asa_asagrey_750_175_p": [90, 110],
+        "fiberlogy_asa_gray_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asagray_750_175_p": ["ASA-GRAY-175-075"],
+        "fiberlogy_asa_asagrey_750_175_p": null,
+        "fiberlogy_asa_gray_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asagray_750_175_p": ["5902560991871"],
+        "fiberlogy_asa_asagrey_750_175_p": null,
+        "fiberlogy_asa_gray_750_175_p": null
+    }
 }
 ```
 
@@ -440,58 +364,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_inox_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asainox_750_175_p`|`ASA {color_name}`|`Inox`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_inox_750_175_p`|`{color_name}`|`Inox`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asainox_750_175_p` | `ASA {color_name}` | `Inox`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_inox_750_175_p`    | `{color_name}`     | `Inox`       | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asainox_750_175_p": null,
-    "fiberlogy_asa_inox_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asainox_750_175_p": "969AA3",
-    "fiberlogy_asa_inox_750_175_p": "C0C0C0"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asainox_750_175_p": null,
-    "fiberlogy_asa_inox_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asainox_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_inox_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asainox_750_175_p": null,
-    "fiberlogy_asa_inox_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asainox_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_inox_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asainox_750_175_p": [
-      "ASA-INOX-175-075"
-    ],
-    "fiberlogy_asa_inox_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asainox_750_175_p": [
-      "5902560991765"
-    ],
-    "fiberlogy_asa_inox_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asainox_750_175_p": null,
+        "fiberlogy_asa_inox_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asainox_750_175_p": "969AA3",
+        "fiberlogy_asa_inox_750_175_p": "C0C0C0"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asainox_750_175_p": null,
+        "fiberlogy_asa_inox_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asainox_750_175_p": [235, 260],
+        "fiberlogy_asa_inox_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asainox_750_175_p": null,
+        "fiberlogy_asa_inox_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asainox_750_175_p": [90, 110],
+        "fiberlogy_asa_inox_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asainox_750_175_p": ["ASA-INOX-175-075"],
+        "fiberlogy_asa_inox_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asainox_750_175_p": ["5902560991765"],
+        "fiberlogy_asa_inox_750_175_p": null
+    }
 }
 ```
 
@@ -499,58 +412,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_lightgreen_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asalightgreen_750_175_p`|`ASA {color_name}`|`Light Green`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_lightgreen_750_175_p`|`{color_name}`|`Light Green`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asalightgreen_750_175_p` | `ASA {color_name}` | `Light Green` | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_lightgreen_750_175_p`    | `{color_name}`     | `Light Green` | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asalightgreen_750_175_p": null,
-    "fiberlogy_asa_lightgreen_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asalightgreen_750_175_p": "A7D500",
-    "fiberlogy_asa_lightgreen_750_175_p": "90EE90"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asalightgreen_750_175_p": null,
-    "fiberlogy_asa_lightgreen_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asalightgreen_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_lightgreen_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asalightgreen_750_175_p": null,
-    "fiberlogy_asa_lightgreen_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asalightgreen_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_lightgreen_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asalightgreen_750_175_p": [
-      "ASA-LGREEN-175-075"
-    ],
-    "fiberlogy_asa_lightgreen_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asalightgreen_750_175_p": [
-      "5902560991888"
-    ],
-    "fiberlogy_asa_lightgreen_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asalightgreen_750_175_p": null,
+        "fiberlogy_asa_lightgreen_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asalightgreen_750_175_p": "A7D500",
+        "fiberlogy_asa_lightgreen_750_175_p": "90EE90"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asalightgreen_750_175_p": null,
+        "fiberlogy_asa_lightgreen_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asalightgreen_750_175_p": [235, 260],
+        "fiberlogy_asa_lightgreen_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asalightgreen_750_175_p": null,
+        "fiberlogy_asa_lightgreen_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asalightgreen_750_175_p": [90, 110],
+        "fiberlogy_asa_lightgreen_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asalightgreen_750_175_p": ["ASA-LGREEN-175-075"],
+        "fiberlogy_asa_lightgreen_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asalightgreen_750_175_p": ["5902560991888"],
+        "fiberlogy_asa_lightgreen_750_175_p": null
+    }
 }
 ```
 
@@ -558,58 +460,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_natural_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asanatural_750_175_p`|`ASA {color_name}`|`Natural`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_natural_750_175_p`|`{color_name}`|`Natural`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asanatural_750_175_p` | `ASA {color_name}` | `Natural`    | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_natural_750_175_p`    | `{color_name}`     | `Natural`    | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asanatural_750_175_p": null,
-    "fiberlogy_asa_natural_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asanatural_750_175_p": "FAF8DF",
-    "fiberlogy_asa_natural_750_175_p": "F5F5DC"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asanatural_750_175_p": null,
-    "fiberlogy_asa_natural_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asanatural_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_natural_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asanatural_750_175_p": null,
-    "fiberlogy_asa_natural_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asanatural_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_natural_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asanatural_750_175_p": [
-      "ASA-NATURAL-175-075"
-    ],
-    "fiberlogy_asa_natural_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asanatural_750_175_p": [
-      "5902560991857"
-    ],
-    "fiberlogy_asa_natural_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asanatural_750_175_p": null,
+        "fiberlogy_asa_natural_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asanatural_750_175_p": "FAF8DF",
+        "fiberlogy_asa_natural_750_175_p": "F5F5DC"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asanatural_750_175_p": null,
+        "fiberlogy_asa_natural_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asanatural_750_175_p": [235, 260],
+        "fiberlogy_asa_natural_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asanatural_750_175_p": null,
+        "fiberlogy_asa_natural_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asanatural_750_175_p": [90, 110],
+        "fiberlogy_asa_natural_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asanatural_750_175_p": ["ASA-NATURAL-175-075"],
+        "fiberlogy_asa_natural_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asanatural_750_175_p": ["5902560991857"],
+        "fiberlogy_asa_natural_750_175_p": null
+    }
 }
 ```
 
@@ -617,58 +508,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_olivegreen_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asaolivegreen_750_175_p`|`ASA {color_name}`|`Olive Green`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_olivegreen_750_175_p`|`{color_name}`|`Olive Green`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asaolivegreen_750_175_p` | `ASA {color_name}` | `Olive Green` | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_olivegreen_750_175_p`    | `{color_name}`     | `Olive Green` | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": null,
-    "fiberlogy_asa_olivegreen_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": "33401C",
-    "fiberlogy_asa_olivegreen_750_175_p": "808000"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": null,
-    "fiberlogy_asa_olivegreen_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_olivegreen_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": null,
-    "fiberlogy_asa_olivegreen_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_olivegreen_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": [
-      "ASA-OLIVEGREEN-175-075"
-    ],
-    "fiberlogy_asa_olivegreen_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asaolivegreen_750_175_p": [
-      "5902560991741"
-    ],
-    "fiberlogy_asa_olivegreen_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": null,
+        "fiberlogy_asa_olivegreen_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": "33401C",
+        "fiberlogy_asa_olivegreen_750_175_p": "808000"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": null,
+        "fiberlogy_asa_olivegreen_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": [235, 260],
+        "fiberlogy_asa_olivegreen_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": null,
+        "fiberlogy_asa_olivegreen_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": [90, 110],
+        "fiberlogy_asa_olivegreen_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": ["ASA-OLIVEGREEN-175-075"],
+        "fiberlogy_asa_olivegreen_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asaolivegreen_750_175_p": ["5902560991741"],
+        "fiberlogy_asa_olivegreen_750_175_p": null
+    }
 }
 ```
 
@@ -676,58 +556,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_onyx_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asaonyx_750_175_p`|`ASA {color_name}`|`Onyx`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_onyx_750_175_p`|`{color_name}`|`Onyx`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asaonyx_750_175_p` | `ASA {color_name}` | `Onyx`       | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_onyx_750_175_p`    | `{color_name}`     | `Onyx`       | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asaonyx_750_175_p": null,
-    "fiberlogy_asa_onyx_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asaonyx_750_175_p": "262626",
-    "fiberlogy_asa_onyx_750_175_p": "353839"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asaonyx_750_175_p": null,
-    "fiberlogy_asa_onyx_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asaonyx_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_onyx_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asaonyx_750_175_p": null,
-    "fiberlogy_asa_onyx_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asaonyx_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_onyx_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asaonyx_750_175_p": [
-      "ASA-ONYX-175-075"
-    ],
-    "fiberlogy_asa_onyx_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asaonyx_750_175_p": [
-      "5902560991789"
-    ],
-    "fiberlogy_asa_onyx_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asaonyx_750_175_p": null,
+        "fiberlogy_asa_onyx_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asaonyx_750_175_p": "262626",
+        "fiberlogy_asa_onyx_750_175_p": "353839"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asaonyx_750_175_p": null,
+        "fiberlogy_asa_onyx_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asaonyx_750_175_p": [235, 260],
+        "fiberlogy_asa_onyx_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asaonyx_750_175_p": null,
+        "fiberlogy_asa_onyx_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asaonyx_750_175_p": [90, 110],
+        "fiberlogy_asa_onyx_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asaonyx_750_175_p": ["ASA-ONYX-175-075"],
+        "fiberlogy_asa_onyx_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asaonyx_750_175_p": ["5902560991789"],
+        "fiberlogy_asa_onyx_750_175_p": null
+    }
 }
 ```
 
@@ -735,58 +604,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_orange_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asaorange_750_175_p`|`ASA {color_name}`|`Orange`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_orange_750_175_p`|`{color_name}`|`Orange`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asaorange_750_175_p` | `ASA {color_name}` | `Orange`     | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_orange_750_175_p`    | `{color_name}`     | `Orange`     | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asaorange_750_175_p": null,
-    "fiberlogy_asa_orange_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asaorange_750_175_p": "FF6900",
-    "fiberlogy_asa_orange_750_175_p": "FFB200"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asaorange_750_175_p": null,
-    "fiberlogy_asa_orange_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asaorange_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_orange_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asaorange_750_175_p": null,
-    "fiberlogy_asa_orange_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asaorange_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_orange_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asaorange_750_175_p": [
-      "ASA-ORANGE-175-075"
-    ],
-    "fiberlogy_asa_orange_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asaorange_750_175_p": [
-      "5902560991840"
-    ],
-    "fiberlogy_asa_orange_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asaorange_750_175_p": null,
+        "fiberlogy_asa_orange_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asaorange_750_175_p": "FF6900",
+        "fiberlogy_asa_orange_750_175_p": "FFB200"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asaorange_750_175_p": null,
+        "fiberlogy_asa_orange_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asaorange_750_175_p": [235, 260],
+        "fiberlogy_asa_orange_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asaorange_750_175_p": null,
+        "fiberlogy_asa_orange_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asaorange_750_175_p": [90, 110],
+        "fiberlogy_asa_orange_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asaorange_750_175_p": ["ASA-ORANGE-175-075"],
+        "fiberlogy_asa_orange_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asaorange_750_175_p": ["5902560991840"],
+        "fiberlogy_asa_orange_750_175_p": null
+    }
 }
 ```
 
@@ -794,58 +652,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_red_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asared_750_175_p`|`ASA {color_name}`|`Red`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_red_750_175_p`|`{color_name}`|`Red`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asared_750_175_p` | `ASA {color_name}` | `Red`        | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_red_750_175_p`    | `{color_name}`     | `Red`        | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asared_750_175_p": null,
-    "fiberlogy_asa_red_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asared_750_175_p": "FF0000",
-    "fiberlogy_asa_red_750_175_p": "C41E3A"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asared_750_175_p": null,
-    "fiberlogy_asa_red_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asared_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_red_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asared_750_175_p": null,
-    "fiberlogy_asa_red_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asared_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_red_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asared_750_175_p": [
-      "ASA-RED-175-075"
-    ],
-    "fiberlogy_asa_red_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asared_750_175_p": [
-      "5902560991758"
-    ],
-    "fiberlogy_asa_red_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asared_750_175_p": null,
+        "fiberlogy_asa_red_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asared_750_175_p": "FF0000",
+        "fiberlogy_asa_red_750_175_p": "C41E3A"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asared_750_175_p": null,
+        "fiberlogy_asa_red_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asared_750_175_p": [235, 260],
+        "fiberlogy_asa_red_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asared_750_175_p": null,
+        "fiberlogy_asa_red_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asared_750_175_p": [90, 110],
+        "fiberlogy_asa_red_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asared_750_175_p": ["ASA-RED-175-075"],
+        "fiberlogy_asa_red_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asared_750_175_p": ["5902560991758"],
+        "fiberlogy_asa_red_750_175_p": null
+    }
 }
 ```
 
@@ -853,58 +700,47 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_vertigo_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asavertigo_750_175_p`|`ASA {color_name}`|`Vertigo`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_vertigo_750_175_p`|`{color_name}`|`Vertigo`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asavertigo_750_175_p` | `ASA {color_name}` | `Vertigo`    | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_vertigo_750_175_p`    | `{color_name}`     | `Vertigo`    | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asavertigo_750_175_p": null,
-    "fiberlogy_asa_vertigo_750_175_p": 260
-  },
-  "color_hex": {
-    "fiberlogy_asa_asavertigo_750_175_p": "282828",
-    "fiberlogy_asa_vertigo_750_175_p": "708090"
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asavertigo_750_175_p": null,
-    "fiberlogy_asa_vertigo_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asavertigo_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_vertigo_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asavertigo_750_175_p": null,
-    "fiberlogy_asa_vertigo_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asavertigo_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_vertigo_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asavertigo_750_175_p": [
-      "ASA-VERTIGO-175-075"
-    ],
-    "fiberlogy_asa_vertigo_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asavertigo_750_175_p": [
-      "5902560991772"
-    ],
-    "fiberlogy_asa_vertigo_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asavertigo_750_175_p": null,
+        "fiberlogy_asa_vertigo_750_175_p": 260
+    },
+    "color_hex": {
+        "fiberlogy_asa_asavertigo_750_175_p": "282828",
+        "fiberlogy_asa_vertigo_750_175_p": "708090"
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asavertigo_750_175_p": null,
+        "fiberlogy_asa_vertigo_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asavertigo_750_175_p": [235, 260],
+        "fiberlogy_asa_vertigo_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asavertigo_750_175_p": null,
+        "fiberlogy_asa_vertigo_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asavertigo_750_175_p": [90, 110],
+        "fiberlogy_asa_vertigo_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asavertigo_750_175_p": ["ASA-VERTIGO-175-075"],
+        "fiberlogy_asa_vertigo_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asavertigo_750_175_p": ["5902560991772"],
+        "fiberlogy_asa_vertigo_750_175_p": null
+    }
 }
 ```
 
@@ -912,54 +748,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_white_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asawhite_750_175_p`|`ASA {color_name}`|`White`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_white_750_175_p`|`{color_name}`|`White`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asawhite_750_175_p` | `ASA {color_name}` | `White`      | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_white_750_175_p`    | `{color_name}`     | `White`      | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asawhite_750_175_p": null,
-    "fiberlogy_asa_white_750_175_p": 260
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asawhite_750_175_p": null,
-    "fiberlogy_asa_white_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asawhite_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_white_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asawhite_750_175_p": null,
-    "fiberlogy_asa_white_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asawhite_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_white_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asawhite_750_175_p": [
-      "ASA-WHITE-175-075"
-    ],
-    "fiberlogy_asa_white_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asawhite_750_175_p": [
-      "5902560991864"
-    ],
-    "fiberlogy_asa_white_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asawhite_750_175_p": null,
+        "fiberlogy_asa_white_750_175_p": 260
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asawhite_750_175_p": null,
+        "fiberlogy_asa_white_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asawhite_750_175_p": [235, 260],
+        "fiberlogy_asa_white_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asawhite_750_175_p": null,
+        "fiberlogy_asa_white_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asawhite_750_175_p": [90, 110],
+        "fiberlogy_asa_white_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asawhite_750_175_p": ["ASA-WHITE-175-075"],
+        "fiberlogy_asa_white_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asawhite_750_175_p": ["5902560991864"],
+        "fiberlogy_asa_white_750_175_p": null
+    }
 }
 ```
 
@@ -967,54 +792,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_asa_yellow_750_175_p`; Tooling block: exact750g EAN transfer creates source-level duplicate GTIN with untouched1000g definition; changing unrelated bindings or checker is not authorized. Preserve all original records/identifiers pending scoped reconciliation..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_asa_asayellow_750_175_p`|`ASA {color_name}`|`Yellow`|{"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_asa_yellow_750_175_p`|`{color_name}`|`Yellow`|{"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True|
-
-
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `fiberlogy_asa_asayellow_750_175_p` | `ASA {color_name}` | `Yellow`     | {"source_file": "fiberlogy.json", "definition_index": 8, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_asa_yellow_750_175_p`    | `{color_name}`     | `Yellow`     | {"source_file": "fiberlogy.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / True  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "fiberlogy_asa_asayellow_750_175_p": null,
-    "fiberlogy_asa_yellow_750_175_p": 260
-  },
-  "extruder_temp": {
-    "fiberlogy_asa_asayellow_750_175_p": null,
-    "fiberlogy_asa_yellow_750_175_p": 260
-  },
-  "extruder_temp_range": {
-    "fiberlogy_asa_asayellow_750_175_p": [
-      235,
-      260
-    ],
-    "fiberlogy_asa_yellow_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_asa_asayellow_750_175_p": null,
-    "fiberlogy_asa_yellow_750_175_p": 110
-  },
-  "bed_temp_range": {
-    "fiberlogy_asa_asayellow_750_175_p": [
-      90,
-      110
-    ],
-    "fiberlogy_asa_yellow_750_175_p": null
-  },
-  "codes": {
-    "fiberlogy_asa_asayellow_750_175_p": [
-      "ASA-YELLOW-175-075"
-    ],
-    "fiberlogy_asa_yellow_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_asa_asayellow_750_175_p": [
-      "5902560991895"
-    ],
-    "fiberlogy_asa_yellow_750_175_p": null
-  }
+    "spool_weight": {
+        "fiberlogy_asa_asayellow_750_175_p": null,
+        "fiberlogy_asa_yellow_750_175_p": 260
+    },
+    "extruder_temp": {
+        "fiberlogy_asa_asayellow_750_175_p": null,
+        "fiberlogy_asa_yellow_750_175_p": 260
+    },
+    "extruder_temp_range": {
+        "fiberlogy_asa_asayellow_750_175_p": [235, 260],
+        "fiberlogy_asa_yellow_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_asa_asayellow_750_175_p": null,
+        "fiberlogy_asa_yellow_750_175_p": 110
+    },
+    "bed_temp_range": {
+        "fiberlogy_asa_asayellow_750_175_p": [90, 110],
+        "fiberlogy_asa_yellow_750_175_p": null
+    },
+    "codes": {
+        "fiberlogy_asa_asayellow_750_175_p": ["ASA-YELLOW-175-075"],
+        "fiberlogy_asa_yellow_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_asa_asayellow_750_175_p": ["5902560991895"],
+        "fiberlogy_asa_yellow_750_175_p": null
+    }
 }
 ```
 
@@ -1022,32 +836,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pctg_pctggray_1000_175_p`|`PCTG {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-|`fiberlogy_pctg_pctggrey_1000_175_p`|`PCTG {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-
-
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pctg_pctggray_1000_175_p` | `PCTG {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
+| `fiberlogy_pctg_pctggrey_1000_175_p` | `PCTG {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pctg_pctggray_1000_175_p": "BBBCBC",
-    "fiberlogy_pctg_pctggrey_1000_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pctg_pctggray_1000_175_p": [
-      "PCTG-GRAY-175-075"
-    ],
-    "fiberlogy_pctg_pctggrey_1000_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pctg_pctggray_1000_175_p": [
-      "5902560996678"
-    ],
-    "fiberlogy_pctg_pctggrey_1000_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pctg_pctggray_1000_175_p": "BBBCBC",
+        "fiberlogy_pctg_pctggrey_1000_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pctg_pctggray_1000_175_p": ["PCTG-GRAY-175-075"],
+        "fiberlogy_pctg_pctggrey_1000_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pctg_pctggray_1000_175_p": ["5902560996678"],
+        "fiberlogy_pctg_pctggrey_1000_175_p": null
+    }
 }
 ```
 
@@ -1055,32 +864,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pctg_pctggray_750_175_p`|`PCTG {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-|`fiberlogy_pctg_pctggrey_750_175_p`|`PCTG {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False|
-
-
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pctg_pctggray_750_175_p` | `PCTG {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
+| `fiberlogy_pctg_pctggrey_750_175_p` | `PCTG {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 25, "weights": 2, "diameters": 1, "colors": 16, "compiled_records": 32} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pctg_pctggray_750_175_p": "BBBCBC",
-    "fiberlogy_pctg_pctggrey_750_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pctg_pctggray_750_175_p": [
-      "PCTG-GRAY-175-075"
-    ],
-    "fiberlogy_pctg_pctggrey_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pctg_pctggray_750_175_p": [
-      "5902560996678"
-    ],
-    "fiberlogy_pctg_pctggrey_750_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pctg_pctggray_750_175_p": "BBBCBC",
+        "fiberlogy_pctg_pctggrey_750_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pctg_pctggray_750_175_p": ["PCTG-GRAY-175-075"],
+        "fiberlogy_pctg_pctggrey_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pctg_pctggray_750_175_p": ["5902560996678"],
+        "fiberlogy_pctg_pctggrey_750_175_p": null
+    }
 }
 ```
 
@@ -1088,32 +892,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pla_easyplagray_1000_175_p`|`Easy PLA {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False|
-|`fiberlogy_pla_easyplagrey_1000_175_p`|`Easy PLA {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False|
-
-
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pla_easyplagray_1000_175_p` | `Easy PLA {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False |
+| `fiberlogy_pla_easyplagrey_1000_175_p` | `Easy PLA {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pla_easyplagray_1000_175_p": "BBBCBC",
-    "fiberlogy_pla_easyplagrey_1000_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pla_easyplagray_1000_175_p": [
-      "EASY-GRAY-175-085"
-    ],
-    "fiberlogy_pla_easyplagrey_1000_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pla_easyplagray_1000_175_p": [
-      "5902560994599"
-    ],
-    "fiberlogy_pla_easyplagrey_1000_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pla_easyplagray_1000_175_p": "BBBCBC",
+        "fiberlogy_pla_easyplagrey_1000_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pla_easyplagray_1000_175_p": ["EASY-GRAY-175-085"],
+        "fiberlogy_pla_easyplagrey_1000_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pla_easyplagray_1000_175_p": ["5902560994599"],
+        "fiberlogy_pla_easyplagrey_1000_175_p": null
+    }
 }
 ```
 
@@ -1121,32 +920,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pla_easyplagray_850_175_p`|`Easy PLA {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False|
-|`fiberlogy_pla_easyplagrey_850_175_p`|`Easy PLA {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False|
-
-
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pla_easyplagray_850_175_p` | `Easy PLA {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False |
+| `fiberlogy_pla_easyplagrey_850_175_p` | `Easy PLA {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 38, "weights": 2, "diameters": 1, "colors": 46, "compiled_records": 92} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pla_easyplagray_850_175_p": "BBBCBC",
-    "fiberlogy_pla_easyplagrey_850_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pla_easyplagray_850_175_p": [
-      "EASY-GRAY-175-085"
-    ],
-    "fiberlogy_pla_easyplagrey_850_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pla_easyplagray_850_175_p": [
-      "5902560994599"
-    ],
-    "fiberlogy_pla_easyplagrey_850_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pla_easyplagray_850_175_p": "BBBCBC",
+        "fiberlogy_pla_easyplagrey_850_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pla_easyplagray_850_175_p": ["EASY-GRAY-175-085"],
+        "fiberlogy_pla_easyplagrey_850_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pla_easyplagray_850_175_p": ["5902560994599"],
+        "fiberlogy_pla_easyplagrey_850_175_p": null
+    }
 }
 ```
 
@@ -1154,32 +948,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pla_impactplagray_1000_175_p`|`Impact PLA {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_pla_impactplagrey_1000_175_p`|`Impact PLA {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-
-
+| ID                                       | Source template           | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pla_impactplagray_1000_175_p` | `Impact PLA {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_pla_impactplagrey_1000_175_p` | `Impact PLA {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pla_impactplagray_1000_175_p": "BBBCBC",
-    "fiberlogy_pla_impactplagrey_1000_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pla_impactplagray_1000_175_p": [
-      "PLA-IM-GRAY-175-085"
-    ],
-    "fiberlogy_pla_impactplagrey_1000_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pla_impactplagray_1000_175_p": [
-      "5902560995114"
-    ],
-    "fiberlogy_pla_impactplagrey_1000_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pla_impactplagray_1000_175_p": "BBBCBC",
+        "fiberlogy_pla_impactplagrey_1000_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pla_impactplagray_1000_175_p": ["PLA-IM-GRAY-175-085"],
+        "fiberlogy_pla_impactplagrey_1000_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pla_impactplagray_1000_175_p": ["5902560995114"],
+        "fiberlogy_pla_impactplagrey_1000_175_p": null
+    }
 }
 ```
 
@@ -1187,32 +976,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pla_impactplagray_850_175_p`|`Impact PLA {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-|`fiberlogy_pla_impactplagrey_850_175_p`|`Impact PLA {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False|
-
-
+| ID                                      | Source template           | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------- | ------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pla_impactplagray_850_175_p` | `Impact PLA {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
+| `fiberlogy_pla_impactplagrey_850_175_p` | `Impact PLA {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 45, "weights": 2, "diameters": 1, "colors": 15, "compiled_records": 30} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pla_impactplagray_850_175_p": "BBBCBC",
-    "fiberlogy_pla_impactplagrey_850_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pla_impactplagray_850_175_p": [
-      "PLA-IM-GRAY-175-085"
-    ],
-    "fiberlogy_pla_impactplagrey_850_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pla_impactplagray_850_175_p": [
-      "5902560995114"
-    ],
-    "fiberlogy_pla_impactplagrey_850_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pla_impactplagray_850_175_p": "BBBCBC",
+        "fiberlogy_pla_impactplagrey_850_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pla_impactplagray_850_175_p": ["PLA-IM-GRAY-175-085"],
+        "fiberlogy_pla_impactplagrey_850_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pla_impactplagray_850_175_p": ["5902560995114"],
+        "fiberlogy_pla_impactplagrey_850_175_p": null
+    }
 }
 ```
 
@@ -1220,32 +1004,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pp_ppgray_750_175_p`|`PP {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False|
-|`fiberlogy_pp_ppgrey_750_175_p`|`PP {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False|
-
-
+| ID                              | Source template   | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------- | ----------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pp_ppgray_750_175_p` | `PP {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False |
+| `fiberlogy_pp_ppgrey_750_175_p` | `PP {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pp_ppgray_750_175_p": "BBBCBC",
-    "fiberlogy_pp_ppgrey_750_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pp_ppgray_750_175_p": [
-      "PP-GRAY-175-075"
-    ],
-    "fiberlogy_pp_ppgrey_750_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pp_ppgray_750_175_p": [
-      "5902560993424"
-    ],
-    "fiberlogy_pp_ppgrey_750_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pp_ppgray_750_175_p": "BBBCBC",
+        "fiberlogy_pp_ppgrey_750_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pp_ppgray_750_175_p": ["PP-GRAY-175-075"],
+        "fiberlogy_pp_ppgrey_750_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pp_ppgray_750_175_p": ["5902560993424"],
+        "fiberlogy_pp_ppgrey_750_175_p": null
+    }
 }
 ```
 
@@ -1253,32 +1032,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pp_ppgray_1000_175_p`|`PP {color_name}`|`Gray`|{"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False|
-|`fiberlogy_pp_ppgrey_1000_175_p`|`PP {color_name}`|`Grey`|{"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False|
-
-
+| ID                               | Source template   | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------- | ----------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pp_ppgray_1000_175_p` | `PP {color_name}` | `Gray`       | {"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False |
+| `fiberlogy_pp_ppgrey_1000_175_p` | `PP {color_name}` | `Grey`       | {"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pp_ppgray_1000_175_p": "BBBCBC",
-    "fiberlogy_pp_ppgrey_1000_175_p": "C5C5BF"
-  },
-  "codes": {
-    "fiberlogy_pp_ppgray_1000_175_p": [
-      "PP-GRAY-175-075"
-    ],
-    "fiberlogy_pp_ppgrey_1000_175_p": null
-  },
-  "eans": {
-    "fiberlogy_pp_ppgray_1000_175_p": [
-      "5902560993424"
-    ],
-    "fiberlogy_pp_ppgrey_1000_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pp_ppgray_1000_175_p": "BBBCBC",
+        "fiberlogy_pp_ppgrey_1000_175_p": "C5C5BF"
+    },
+    "codes": {
+        "fiberlogy_pp_ppgray_1000_175_p": ["PP-GRAY-175-075"],
+        "fiberlogy_pp_ppgrey_1000_175_p": null
+    },
+    "eans": {
+        "fiberlogy_pp_ppgray_1000_175_p": ["5902560993424"],
+        "fiberlogy_pp_ppgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -1286,50 +1060,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `fiberlogy_pp_ppranthracite_750_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`fiberlogy_pp_ppranthracite_750_175_p`|`PP {color_name}`|`R Anthracite`|{"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False|
-|`fiberlogy_pp_rppanthracite_750_175_p`|`R PP {color_name}`|`Anthracite`|{"source_file": "fiberlogy.json", "definition_index": 52, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-
-
+| ID                                     | Source template     | Source color   | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `fiberlogy_pp_ppranthracite_750_175_p` | `PP {color_name}`   | `R Anthracite` | {"source_file": "fiberlogy.json", "definition_index": 51, "weights": 2, "diameters": 1, "colors": 12, "compiled_records": 24} / False |
+| `fiberlogy_pp_rppanthracite_750_175_p` | `R PP {color_name}` | `Anthracite`   | {"source_file": "fiberlogy.json", "definition_index": 52, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "fiberlogy_pp_ppranthracite_750_175_p": "26272B",
-    "fiberlogy_pp_rppanthracite_750_175_p": "0E100D"
-  },
-  "extruder_temp": {
-    "fiberlogy_pp_ppranthracite_750_175_p": null,
-    "fiberlogy_pp_rppanthracite_750_175_p": 240
-  },
-  "extruder_temp_range": {
-    "fiberlogy_pp_ppranthracite_750_175_p": [
-      210,
-      240
-    ],
-    "fiberlogy_pp_rppanthracite_750_175_p": null
-  },
-  "bed_temp": {
-    "fiberlogy_pp_ppranthracite_750_175_p": null,
-    "fiberlogy_pp_rppanthracite_750_175_p": 100
-  },
-  "bed_temp_range": {
-    "fiberlogy_pp_ppranthracite_750_175_p": [
-      80,
-      100
-    ],
-    "fiberlogy_pp_rppanthracite_750_175_p": null
-  },
-  "sds_url": {
-    "fiberlogy_pp_ppranthracite_750_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf",
-    "fiberlogy_pp_rppanthracite_750_175_p": null
-  },
-  "tds_url": {
-    "fiberlogy_pp_ppranthracite_750_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
-    "fiberlogy_pp_rppanthracite_750_175_p": null
-  }
+    "color_hex": {
+        "fiberlogy_pp_ppranthracite_750_175_p": "26272B",
+        "fiberlogy_pp_rppanthracite_750_175_p": "0E100D"
+    },
+    "extruder_temp": {
+        "fiberlogy_pp_ppranthracite_750_175_p": null,
+        "fiberlogy_pp_rppanthracite_750_175_p": 240
+    },
+    "extruder_temp_range": {
+        "fiberlogy_pp_ppranthracite_750_175_p": [210, 240],
+        "fiberlogy_pp_rppanthracite_750_175_p": null
+    },
+    "bed_temp": {
+        "fiberlogy_pp_ppranthracite_750_175_p": null,
+        "fiberlogy_pp_rppanthracite_750_175_p": 100
+    },
+    "bed_temp_range": {
+        "fiberlogy_pp_ppranthracite_750_175_p": [80, 100],
+        "fiberlogy_pp_rppanthracite_750_175_p": null
+    },
+    "sds_url": {
+        "fiberlogy_pp_ppranthracite_750_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf",
+        "fiberlogy_pp_rppanthracite_750_175_p": null
+    },
+    "tds_url": {
+        "fiberlogy_pp_ppranthracite_750_175_p": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
+        "fiberlogy_pp_rppanthracite_750_175_p": null
+    }
 }
 ```
 
@@ -1337,8 +1104,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

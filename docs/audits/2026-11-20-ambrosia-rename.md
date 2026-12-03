@@ -4,15 +4,15 @@ Starting commit: `3f4df3a0a6db8761b87ee69b68a8a641ec9e5b69`. Upstream source: [D
 
 This is an **intentional breaking catalog migration**. It applies the upstream Ambrosia name cleanup: names no longer repeat the material. `Über ABS {color_name}` → `Über {color_name}` (ABS).
 
-| Check | Result |
-|---|---|
-| Groups renamed | 1 (1 distinct template rename) |
-| Public IDs retired as renames | 6 |
-| New public IDs | 6, each the registered target of exactly one retirement |
-| Existing retirements re-pointed to the final ID | 0 |
-| Catalog size | 51,434 (unchanged) |
-| Unregistered removals, changed or rekeyed identities | 0 |
-| Material, weight, diameter, spool, colour and metadata changes | None |
+| Check                                                          | Result                                                  |
+| -------------------------------------------------------------- | ------------------------------------------------------- |
+| Groups renamed                                                 | 1 (1 distinct template rename)                          |
+| Public IDs retired as renames                                  | 6                                                       |
+| New public IDs                                                 | 6, each the registered target of exactly one retirement |
+| Existing retirements re-pointed to the final ID                | 0                                                       |
+| Catalog size                                                   | 51,434 (unchanged)                                      |
+| Unregistered removals, changed or rekeyed identities           | 0                                                       |
+| Material, weight, diameter, spool, colour and metadata changes | None                                                    |
 
 Upstream #527 changes no colour names or other fields in this file.
 
@@ -29,14 +29,14 @@ Retired IDs disappear from the published catalog. Existing Spoolman spools keep 
 
 ## Mapping
 
-| Old public ID | New public ID |
-|---|---|
-| `ambrosia_abs_berabsblack_1000_175_c` | `ambrosia_abs_berblack_1000_175_c` |
-| `ambrosia_abs_berabsnatural_1000_175_c` | `ambrosia_abs_bernatural_1000_175_c` |
+| Old public ID                              | New public ID                           |
+| ------------------------------------------ | --------------------------------------- |
+| `ambrosia_abs_berabsblack_1000_175_c`      | `ambrosia_abs_berblack_1000_175_c`      |
+| `ambrosia_abs_berabsnatural_1000_175_c`    | `ambrosia_abs_bernatural_1000_175_c`    |
 | `ambrosia_abs_berabspastelpink_1000_175_c` | `ambrosia_abs_berpastelpink_1000_175_c` |
-| `ambrosia_abs_berabspurple_1000_175_c` | `ambrosia_abs_berpurple_1000_175_c` |
-| `ambrosia_abs_berabsred_1000_175_c` | `ambrosia_abs_berred_1000_175_c` |
-| `ambrosia_abs_berabswhite_1000_175_c` | `ambrosia_abs_berwhite_1000_175_c` |
+| `ambrosia_abs_berabspurple_1000_175_c`     | `ambrosia_abs_berpurple_1000_175_c`     |
+| `ambrosia_abs_berabsred_1000_175_c`        | `ambrosia_abs_berred_1000_175_c`        |
+| `ambrosia_abs_berabswhite_1000_175_c`      | `ambrosia_abs_berwhite_1000_175_c`      |
 
 Rename-only scope check:
 

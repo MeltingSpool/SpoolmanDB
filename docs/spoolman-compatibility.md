@@ -6,13 +6,13 @@ This repository validates compiled filament data against Spoolman's `ExternalFil
 
 Stable version and commit values live only in the Spoolman entry in [`contracts/upstream_status.json`](../contracts/upstream_status.json). Do not duplicate them in workflows, tests, scripts, or documentation.
 
-| Key | Purpose |
-| --- | --- |
-| `upstreams.spoolman.stable.version` | Human-readable Spoolman release tag |
-| `upstreams.spoolman.stable.commit` | Full git SHA of the required compatibility contract |
-| `upstreams.spoolman.canary.ref` | Branch/ref for advisory drift detection (default `master`) |
-| `upstreams.spoolman.local_snapshot` | Offline reviewed AST snapshot used by stable CI |
-| `upstreams.spoolman.repository` / `contract_path` | Source of `externaldb.py` on GitHub |
+| Key                                               | Purpose                                                    |
+| ------------------------------------------------- | ---------------------------------------------------------- |
+| `upstreams.spoolman.stable.version`               | Human-readable Spoolman release tag                        |
+| `upstreams.spoolman.stable.commit`                | Full git SHA of the required compatibility contract        |
+| `upstreams.spoolman.canary.ref`                   | Branch/ref for advisory drift detection (default `master`) |
+| `upstreams.spoolman.local_snapshot`               | Offline reviewed AST snapshot used by stable CI            |
+| `upstreams.spoolman.repository` / `contract_path` | Source of `externaldb.py` on GitHub                        |
 
 ## Modes
 
@@ -43,11 +43,11 @@ python scripts/check_spoolman_compat.py --mode canary
 - Compares fields, types, requiredness, and enums with the stable pin.
 - Reports exact drift, for example:
 
-  ```text
-  ~ density: type float -> int
-  + is_refill: bool | None (optional) (present on canary only)
-  - weight: float (required) (present on stable only)
-  ```
+    ```text
+    ~ density: type float -> int
+    + is_refill: bool | None (optional) (present on canary only)
+    - weight: float (required) (present on stable only)
+    ```
 
 - Exits `2` for drift and `1` for execution failures.
 - CI never gates data pull requests on canary failures.

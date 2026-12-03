@@ -6,11 +6,11 @@ The audit searched manufacturer values, serialized source contents and the brand
 
 ## Coverage and decisions
 
-| Identity | Upstream | Community | Families in Community | Missing evidence / next action |
-| --- | --- | --- | --- | --- |
-| Silver3D; official site identifies Guangdong Silver AM Technology | Absent | Absent | None imported | Obtain exact filament catalog/TDS files, package/color identifiers and measured empty-spool tare before adding a focused manufacturer file |
-| CC3D | 3 source groups / 10 variants | 14 groups / 87 variants | ABS, HIPS, PC, PETG, PLA, TPE, TPU | All 10 upstream IDs already represented; retain 77 additional variants, gather primary sources and package-specific tare |
-| Alchemakes | Absent | 16 groups / 122 variants | ABS, ABS-CF, ABS-GF, ASA, ASA-CF, ASA-GF, PA6-CF, PETG, PETG-CF, PLA, PLA-CF, PP-GF | Retain existing data; obtain official product/identity evidence and measured tare for all groups |
+| Identity                                                          | Upstream                      | Community                | Families in Community                                                               | Missing evidence / next action                                                                                                             |
+| ----------------------------------------------------------------- | ----------------------------- | ------------------------ | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Silver3D; official site identifies Guangdong Silver AM Technology | Absent                        | Absent                   | None imported                                                                       | Obtain exact filament catalog/TDS files, package/color identifiers and measured empty-spool tare before adding a focused manufacturer file |
+| CC3D                                                              | 3 source groups / 10 variants | 14 groups / 87 variants  | ABS, HIPS, PC, PETG, PLA, TPE, TPU                                                  | All 10 upstream IDs already represented; retain 77 additional variants, gather primary sources and package-specific tare                   |
+| Alchemakes                                                        | Absent                        | 16 groups / 122 variants | ABS, ABS-CF, ABS-GF, ASA, ASA-CF, ASA-GF, PA6-CF, PETG, PETG-CF, PLA, PLA-CF, PP-GF | Retain existing data; obtain official product/identity evidence and measured tare for all groups                                           |
 
 ## Silver3D
 

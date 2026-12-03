@@ -12,15 +12,14 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Current first-party evidence
 
-
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`aceaddity_pla_matteplagooseyellow_1000_175_p`|`aceaddity_pla_mattegooseyellow_1000_175_p`|`aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Goose Yellow::PLA::1000::1.75::plastic::False`|
-|`aceaddity_pla_matteplalightpink_1000_175_p`|`aceaddity_pla_mattelightpink_1000_175_p`|`aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Light Pink::PLA::1000::1.75::plastic::False`|
-|`aceaddity_pla_matteplapinkblue_1000_175_p`|`aceaddity_pla_mattepinkblue_1000_175_p`|`aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Pink Blue::PLA::1000::1.75::plastic::False`|
-|`aceaddity_pla_matteplawatergreen_1000_175_p`|`aceaddity_pla_mattewatergreen_1000_175_p`|`aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Water Green::PLA::1000::1.75::plastic::False`|
+| Retired ID                                     | Survivor                                    | Original baseline key                                                                                        |
+| ---------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| `aceaddity_pla_matteplagooseyellow_1000_175_p` | `aceaddity_pla_mattegooseyellow_1000_175_p` | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Goose Yellow::PLA::1000::1.75::plastic::False` |
+| `aceaddity_pla_matteplalightpink_1000_175_p`   | `aceaddity_pla_mattelightpink_1000_175_p`   | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Light Pink::PLA::1000::1.75::plastic::False`   |
+| `aceaddity_pla_matteplapinkblue_1000_175_p`    | `aceaddity_pla_mattepinkblue_1000_175_p`    | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Pink Blue::PLA::1000::1.75::plastic::False`    |
+| `aceaddity_pla_matteplawatergreen_1000_175_p`  | `aceaddity_pla_mattewatergreen_1000_175_p`  | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Water Green::PLA::1000::1.75::plastic::False`  |
 
 ## Per-group decisions and unresolved metadata
 
@@ -28,30 +27,27 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aceaddity_pla_marblemarble_1000_175_p`|`Marble {color_name}`|`Marble`|{"source_file": "aceaddity.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-|`aceaddity_pla_marbleplamarble_1000_175_p`|`Marble PLA {color_name}`|`Marble`|{"source_file": "aceaddity.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-
-
+| ID                                         | Source template           | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aceaddity_pla_marblemarble_1000_175_p`    | `Marble {color_name}`     | `Marble`     | {"source_file": "aceaddity.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False  |
+| `aceaddity_pla_marbleplamarble_1000_175_p` | `Marble PLA {color_name}` | `Marble`     | {"source_file": "aceaddity.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "aceaddity_pla_marblemarble_1000_175_p": "C2C0BA",
-    "aceaddity_pla_marbleplamarble_1000_175_p": "ADB4B9"
-  },
-  "pattern": {
-    "aceaddity_pla_marblemarble_1000_175_p": "marble",
-    "aceaddity_pla_marbleplamarble_1000_175_p": null
-  },
-  "codes": {
-    "aceaddity_pla_marblemarble_1000_175_p": [
-      "B0D97QFJLM"
-    ],
-    "aceaddity_pla_marbleplamarble_1000_175_p": null
-  }
+    "color_hex": {
+        "aceaddity_pla_marblemarble_1000_175_p": "C2C0BA",
+        "aceaddity_pla_marbleplamarble_1000_175_p": "ADB4B9"
+    },
+    "pattern": {
+        "aceaddity_pla_marblemarble_1000_175_p": "marble",
+        "aceaddity_pla_marbleplamarble_1000_175_p": null
+    },
+    "codes": {
+        "aceaddity_pla_marblemarble_1000_175_p": ["B0D97QFJLM"],
+        "aceaddity_pla_marbleplamarble_1000_175_p": null
+    }
 }
 ```
 
@@ -59,26 +55,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aceaddity_pla_mattegooseyellow_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aceaddity_pla_mattegooseyellow_1000_175_p`|`Matte {color_name}`|`Goose Yellow`|{"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`aceaddity_pla_matteplagooseyellow_1000_175_p`|`Matte PLA {color_name}`|`Goose Yellow`|{"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                             | Source template          | Source color   | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | ------------------------ | -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aceaddity_pla_mattegooseyellow_1000_175_p`    | `Matte {color_name}`     | `Goose Yellow` | {"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `aceaddity_pla_matteplagooseyellow_1000_175_p` | `Matte PLA {color_name}` | `Goose Yellow` | {"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "aceaddity_pla_mattegooseyellow_1000_175_p": "F5E868",
-    "aceaddity_pla_matteplagooseyellow_1000_175_p": "F0C75E"
-  },
-  "codes": {
-    "aceaddity_pla_mattegooseyellow_1000_175_p": [
-      "B0D97MSJCT"
-    ],
-    "aceaddity_pla_matteplagooseyellow_1000_175_p": null
-  }
+    "color_hex": {
+        "aceaddity_pla_mattegooseyellow_1000_175_p": "F5E868",
+        "aceaddity_pla_matteplagooseyellow_1000_175_p": "F0C75E"
+    },
+    "codes": {
+        "aceaddity_pla_mattegooseyellow_1000_175_p": ["B0D97MSJCT"],
+        "aceaddity_pla_matteplagooseyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -86,26 +81,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aceaddity_pla_mattelightpink_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aceaddity_pla_mattelightpink_1000_175_p`|`Matte {color_name}`|`Light Pink`|{"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`aceaddity_pla_matteplalightpink_1000_175_p`|`Matte PLA {color_name}`|`Light Pink`|{"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                           | Source template          | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aceaddity_pla_mattelightpink_1000_175_p`    | `Matte {color_name}`     | `Light Pink` | {"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `aceaddity_pla_matteplalightpink_1000_175_p` | `Matte PLA {color_name}` | `Light Pink` | {"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "aceaddity_pla_mattelightpink_1000_175_p": "E5A6B7",
-    "aceaddity_pla_matteplalightpink_1000_175_p": "FFB6C1"
-  },
-  "codes": {
-    "aceaddity_pla_mattelightpink_1000_175_p": [
-      "B0D97MP4Q6"
-    ],
-    "aceaddity_pla_matteplalightpink_1000_175_p": null
-  }
+    "color_hex": {
+        "aceaddity_pla_mattelightpink_1000_175_p": "E5A6B7",
+        "aceaddity_pla_matteplalightpink_1000_175_p": "FFB6C1"
+    },
+    "codes": {
+        "aceaddity_pla_mattelightpink_1000_175_p": ["B0D97MP4Q6"],
+        "aceaddity_pla_matteplalightpink_1000_175_p": null
+    }
 }
 ```
 
@@ -113,26 +107,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aceaddity_pla_mattepinkblue_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aceaddity_pla_mattepinkblue_1000_175_p`|`Matte {color_name}`|`Pink Blue`|{"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`aceaddity_pla_matteplapinkblue_1000_175_p`|`Matte PLA {color_name}`|`Pink Blue`|{"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                          | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aceaddity_pla_mattepinkblue_1000_175_p`    | `Matte {color_name}`     | `Pink Blue`  | {"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `aceaddity_pla_matteplapinkblue_1000_175_p` | `Matte PLA {color_name}` | `Pink Blue`  | {"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "aceaddity_pla_mattepinkblue_1000_175_p": "9B8EC4",
-    "aceaddity_pla_matteplapinkblue_1000_175_p": "DDA0DD"
-  },
-  "codes": {
-    "aceaddity_pla_mattepinkblue_1000_175_p": [
-      "B0D97ML822"
-    ],
-    "aceaddity_pla_matteplapinkblue_1000_175_p": null
-  }
+    "color_hex": {
+        "aceaddity_pla_mattepinkblue_1000_175_p": "9B8EC4",
+        "aceaddity_pla_matteplapinkblue_1000_175_p": "DDA0DD"
+    },
+    "codes": {
+        "aceaddity_pla_mattepinkblue_1000_175_p": ["B0D97ML822"],
+        "aceaddity_pla_matteplapinkblue_1000_175_p": null
+    }
 }
 ```
 
@@ -140,26 +133,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aceaddity_pla_mattewatergreen_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aceaddity_pla_matteplawatergreen_1000_175_p`|`Matte PLA {color_name}`|`Water Green`|{"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`aceaddity_pla_mattewatergreen_1000_175_p`|`Matte {color_name}`|`Water Green`|{"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                            | Source template          | Source color  | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | ------------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aceaddity_pla_matteplawatergreen_1000_175_p` | `Matte PLA {color_name}` | `Water Green` | {"source_file": "aceaddity.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `aceaddity_pla_mattewatergreen_1000_175_p`    | `Matte {color_name}`     | `Water Green` | {"source_file": "aceaddity.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "aceaddity_pla_matteplawatergreen_1000_175_p": "7FFFD4",
-    "aceaddity_pla_mattewatergreen_1000_175_p": "8FD4B4"
-  },
-  "codes": {
-    "aceaddity_pla_matteplawatergreen_1000_175_p": null,
-    "aceaddity_pla_mattewatergreen_1000_175_p": [
-      "B0D97N8J7Q"
-    ]
-  }
+    "color_hex": {
+        "aceaddity_pla_matteplawatergreen_1000_175_p": "7FFFD4",
+        "aceaddity_pla_mattewatergreen_1000_175_p": "8FD4B4"
+    },
+    "codes": {
+        "aceaddity_pla_matteplawatergreen_1000_175_p": null,
+        "aceaddity_pla_mattewatergreen_1000_175_p": ["B0D97N8J7Q"]
+    }
 }
 ```
 
@@ -167,8 +159,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

@@ -20,55 +20,55 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`sunlu_abs_absblack_1000_175_p`|`sunlu_abs_black_1000_175_p`|`sunlu.json::Sunlu::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`|
-|`sunlu_abs_absblue_1000_175_p`|`sunlu_abs_blue_1000_175_p`|`sunlu.json::Sunlu::ABS {color_name}::ABS Blue::ABS::1000::1.75::plastic::False`|
-|`sunlu_abs_absgreen_1000_175_p`|`sunlu_abs_green_1000_175_p`|`sunlu.json::Sunlu::ABS {color_name}::ABS Green::ABS::1000::1.75::plastic::False`|
-|`sunlu_abs_absgrey_1000_175_p`|`sunlu_abs_grey_1000_175_p`|`sunlu.json::Sunlu::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False`|
-|`sunlu_abs_absred_1000_175_p`|`sunlu_abs_red_1000_175_p`|`sunlu.json::Sunlu::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic::False`|
-|`sunlu_abs_abswhite_1000_175_p`|`sunlu_abs_white_1000_175_p`|`sunlu.json::Sunlu::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`|
-|`sunlu_petg_petgblack_1000_175_p`|`sunlu_petg_black_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgblue_1000_175_p`|`sunlu_petg_blue_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petggreen_1000_175_p`|`sunlu_petg_green_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petggrey_1000_175_p`|`sunlu_petg_grey_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgorange_1000_175_p`|`sunlu_petg_orange_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgpurple_1000_175_p`|`sunlu_petg_purple_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgred_1000_175_p`|`sunlu_petg_red_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparent_1000_175_p`|`sunlu_petg_transparent_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparentblue_1000_175_p`|`sunlu_petg_transparentblue_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Blue::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparentgreen_1000_175_p`|`sunlu_petg_transparentgreen_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Green::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparentorange_1000_175_p`|`sunlu_petg_transparentorange_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Orange::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparentpurple_1000_175_p`|`sunlu_petg_transparentpurple_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Purple::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparentred_1000_175_p`|`sunlu_petg_transparentred_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Red::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgtransparentyellow_1000_175_p`|`sunlu_petg_transparentyellow_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Yellow::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgwhite_1000_175_p`|`sunlu_petg_white_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`|
-|`sunlu_petg_petgyellow_1000_175_p`|`sunlu_petg_yellow_1000_175_p`|`sunlu.json::Sunlu::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metaapplegreen_1000_175_p`|`sunlu_pla_metaapplegreen_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Apple Green::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metablack_1000_175_p`|`sunlu_pla_metablack_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Black::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metacherryred_1000_175_p`|`sunlu_pla_metacherryred_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cherry Red::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metachocolate_1000_175_p`|`sunlu_pla_metachocolate_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Chocolate::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metacreamwhite_1000_175_p`|`sunlu_pla_metacreamwhite_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cream White::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metagrey_1000_175_p`|`sunlu_pla_metagrey_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Grey::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metaiceblue_1000_175_p`|`sunlu_pla_metaiceblue_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Ice Blue::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metalemonyellow_1000_175_p`|`sunlu_pla_metalemonyellow_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Lemon Yellow::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metamintgreen_1000_175_p`|`sunlu_pla_metamintgreen_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Mint Green::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metaolivegreen_1000_175_p`|`sunlu_pla_metaolivegreen_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Olive Green::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metasakurapink_1000_175_p`|`sunlu_pla_metasakurapink_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sakura Pink::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metaskyblue_1000_175_p`|`sunlu_pla_metaskyblue_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sky Blue::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metasunnyorange_1000_175_p`|`sunlu_pla_metasunnyorange_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sunny Orange::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metataropurple_1000_175_p`|`sunlu_pla_metataropurple_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Taro Purple::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_pla-metawhite_1000_175_p`|`sunlu_pla_metawhite_1000_175_p`|`sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta White::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_plablack_1000_175_p`|`sunlu_pla_black_1000_175_p`|`sunlu.json::Sunlu::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_plagrey_1000_175_p`|`sunlu_pla_grey_1000_175_p`|`sunlu.json::Sunlu::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_plared_1000_175_p`|`sunlu_pla_red_1000_175_p`|`sunlu.json::Sunlu::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_plasunnyorange_1000_175_p`|`sunlu_pla_sunnyorange_1000_175_p`|`sunlu.json::Sunlu::PLA {color_name}::PLA Sunny Orange::PLA::1000::1.75::plastic::False`|
-|`sunlu_pla_plawhite_1000_175_p`|`sunlu_pla_white_1000_175_p`|`sunlu.json::Sunlu::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`|
-|`sunlu_tpu_tpusilkblack_1000_175_p`|`sunlu_tpu_silkblack_1000_175_p`|`sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Black::TPU::1000::1.75::plastic::False`|
-|`sunlu_tpu_tpusilkburgundy_1000_175_p`|`sunlu_tpu_silkburgundy_1000_175_p`|`sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Burgundy::TPU::1000::1.75::plastic::False`|
-|`sunlu_tpu_tpusilkcreamwhite_1000_175_p`|`sunlu_tpu_silkcreamwhite_1000_175_p`|`sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Cream White::TPU::1000::1.75::plastic::False`|
-|`sunlu_tpu_tpusilkdarkblue_1000_175_p`|`sunlu_tpu_silkdarkblue_1000_175_p`|`sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Dark Blue::TPU::1000::1.75::plastic::False`|
-|`sunlu_tpu_tpusilklightblue_1000_175_p`|`sunlu_tpu_silklightblue_1000_175_p`|`sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Light Blue::TPU::1000::1.75::plastic::False`|
+| Retired ID                                    | Survivor                                  | Original baseline key                                                                              |
+| --------------------------------------------- | ----------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_absblack_1000_175_p`               | `sunlu_abs_black_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`                  |
+| `sunlu_abs_absblue_1000_175_p`                | `sunlu_abs_blue_1000_175_p`               | `sunlu.json::Sunlu::ABS {color_name}::ABS Blue::ABS::1000::1.75::plastic::False`                   |
+| `sunlu_abs_absgreen_1000_175_p`               | `sunlu_abs_green_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS Green::ABS::1000::1.75::plastic::False`                  |
+| `sunlu_abs_absgrey_1000_175_p`                | `sunlu_abs_grey_1000_175_p`               | `sunlu.json::Sunlu::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False`                   |
+| `sunlu_abs_absred_1000_175_p`                 | `sunlu_abs_red_1000_175_p`                | `sunlu.json::Sunlu::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic::False`                    |
+| `sunlu_abs_abswhite_1000_175_p`               | `sunlu_abs_white_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`                  |
+| `sunlu_petg_petgblack_1000_175_p`             | `sunlu_petg_black_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`               |
+| `sunlu_petg_petgblue_1000_175_p`              | `sunlu_petg_blue_1000_175_p`              | `sunlu.json::Sunlu::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`                |
+| `sunlu_petg_petggreen_1000_175_p`             | `sunlu_petg_green_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`               |
+| `sunlu_petg_petggrey_1000_175_p`              | `sunlu_petg_grey_1000_175_p`              | `sunlu.json::Sunlu::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False`                |
+| `sunlu_petg_petgorange_1000_175_p`            | `sunlu_petg_orange_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`              |
+| `sunlu_petg_petgpurple_1000_175_p`            | `sunlu_petg_purple_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`              |
+| `sunlu_petg_petgred_1000_175_p`               | `sunlu_petg_red_1000_175_p`               | `sunlu.json::Sunlu::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False`                 |
+| `sunlu_petg_petgtransparent_1000_175_p`       | `sunlu_petg_transparent_1000_175_p`       | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`         |
+| `sunlu_petg_petgtransparentblue_1000_175_p`   | `sunlu_petg_transparentblue_1000_175_p`   | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Blue::PETG::1000::1.75::plastic::False`    |
+| `sunlu_petg_petgtransparentgreen_1000_175_p`  | `sunlu_petg_transparentgreen_1000_175_p`  | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Green::PETG::1000::1.75::plastic::False`   |
+| `sunlu_petg_petgtransparentorange_1000_175_p` | `sunlu_petg_transparentorange_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Orange::PETG::1000::1.75::plastic::False`  |
+| `sunlu_petg_petgtransparentpurple_1000_175_p` | `sunlu_petg_transparentpurple_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Purple::PETG::1000::1.75::plastic::False`  |
+| `sunlu_petg_petgtransparentred_1000_175_p`    | `sunlu_petg_transparentred_1000_175_p`    | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Red::PETG::1000::1.75::plastic::False`     |
+| `sunlu_petg_petgtransparentyellow_1000_175_p` | `sunlu_petg_transparentyellow_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Yellow::PETG::1000::1.75::plastic::False`  |
+| `sunlu_petg_petgwhite_1000_175_p`             | `sunlu_petg_white_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`               |
+| `sunlu_petg_petgyellow_1000_175_p`            | `sunlu_petg_yellow_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`              |
+| `sunlu_pla_pla-metaapplegreen_1000_175_p`     | `sunlu_pla_metaapplegreen_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Apple Green::PLA::1000::1.75::plastic::False`  |
+| `sunlu_pla_pla-metablack_1000_175_p`          | `sunlu_pla_metablack_1000_175_p`          | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Black::PLA::1000::1.75::plastic::False`        |
+| `sunlu_pla_pla-metacherryred_1000_175_p`      | `sunlu_pla_metacherryred_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cherry Red::PLA::1000::1.75::plastic::False`   |
+| `sunlu_pla_pla-metachocolate_1000_175_p`      | `sunlu_pla_metachocolate_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Chocolate::PLA::1000::1.75::plastic::False`    |
+| `sunlu_pla_pla-metacreamwhite_1000_175_p`     | `sunlu_pla_metacreamwhite_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cream White::PLA::1000::1.75::plastic::False`  |
+| `sunlu_pla_pla-metagrey_1000_175_p`           | `sunlu_pla_metagrey_1000_175_p`           | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Grey::PLA::1000::1.75::plastic::False`         |
+| `sunlu_pla_pla-metaiceblue_1000_175_p`        | `sunlu_pla_metaiceblue_1000_175_p`        | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Ice Blue::PLA::1000::1.75::plastic::False`     |
+| `sunlu_pla_pla-metalemonyellow_1000_175_p`    | `sunlu_pla_metalemonyellow_1000_175_p`    | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Lemon Yellow::PLA::1000::1.75::plastic::False` |
+| `sunlu_pla_pla-metamintgreen_1000_175_p`      | `sunlu_pla_metamintgreen_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Mint Green::PLA::1000::1.75::plastic::False`   |
+| `sunlu_pla_pla-metaolivegreen_1000_175_p`     | `sunlu_pla_metaolivegreen_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Olive Green::PLA::1000::1.75::plastic::False`  |
+| `sunlu_pla_pla-metasakurapink_1000_175_p`     | `sunlu_pla_metasakurapink_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sakura Pink::PLA::1000::1.75::plastic::False`  |
+| `sunlu_pla_pla-metaskyblue_1000_175_p`        | `sunlu_pla_metaskyblue_1000_175_p`        | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sky Blue::PLA::1000::1.75::plastic::False`     |
+| `sunlu_pla_pla-metasunnyorange_1000_175_p`    | `sunlu_pla_metasunnyorange_1000_175_p`    | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sunny Orange::PLA::1000::1.75::plastic::False` |
+| `sunlu_pla_pla-metataropurple_1000_175_p`     | `sunlu_pla_metataropurple_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Taro Purple::PLA::1000::1.75::plastic::False`  |
+| `sunlu_pla_pla-metawhite_1000_175_p`          | `sunlu_pla_metawhite_1000_175_p`          | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta White::PLA::1000::1.75::plastic::False`        |
+| `sunlu_pla_plablack_1000_175_p`               | `sunlu_pla_black_1000_175_p`              | `sunlu.json::Sunlu::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`                  |
+| `sunlu_pla_plagrey_1000_175_p`                | `sunlu_pla_grey_1000_175_p`               | `sunlu.json::Sunlu::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`                   |
+| `sunlu_pla_plared_1000_175_p`                 | `sunlu_pla_red_1000_175_p`                | `sunlu.json::Sunlu::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`                    |
+| `sunlu_pla_plasunnyorange_1000_175_p`         | `sunlu_pla_sunnyorange_1000_175_p`        | `sunlu.json::Sunlu::PLA {color_name}::PLA Sunny Orange::PLA::1000::1.75::plastic::False`           |
+| `sunlu_pla_plawhite_1000_175_p`               | `sunlu_pla_white_1000_175_p`              | `sunlu.json::Sunlu::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`                  |
+| `sunlu_tpu_tpusilkblack_1000_175_p`           | `sunlu_tpu_silkblack_1000_175_p`          | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Black::TPU::1000::1.75::plastic::False`        |
+| `sunlu_tpu_tpusilkburgundy_1000_175_p`        | `sunlu_tpu_silkburgundy_1000_175_p`       | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Burgundy::TPU::1000::1.75::plastic::False`     |
+| `sunlu_tpu_tpusilkcreamwhite_1000_175_p`      | `sunlu_tpu_silkcreamwhite_1000_175_p`     | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Cream White::TPU::1000::1.75::plastic::False`  |
+| `sunlu_tpu_tpusilkdarkblue_1000_175_p`        | `sunlu_tpu_silkdarkblue_1000_175_p`       | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Dark Blue::TPU::1000::1.75::plastic::False`    |
+| `sunlu_tpu_tpusilklightblue_1000_175_p`       | `sunlu_tpu_silklightblue_1000_175_p`      | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Light Blue::TPU::1000::1.75::plastic::False`   |
 
 ## Per-group decisions and unresolved metadata
 
@@ -76,59 +76,54 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `sunlu_abs_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False|
-|`sunlu_abs_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_absblack_1000_175_p` | `ABS {color_name}` | `Black`      | {"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False |
+| `sunlu_abs_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "sunlu_abs_absblack_1000_175_p": 215,
-    "sunlu_abs_black_1000_175_p": 130
-  },
-  "color_hex": {
-    "sunlu_abs_absblack_1000_175_p": "000000",
-    "sunlu_abs_black_1000_175_p": "3A3C3B"
-  },
-  "extruder_temp": {
-    "sunlu_abs_absblack_1000_175_p": null,
-    "sunlu_abs_black_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "sunlu_abs_absblack_1000_175_p": [
-      230,
-      260
-    ],
-    "sunlu_abs_black_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_abs_absblack_1000_175_p": null,
-    "sunlu_abs_black_1000_175_p": 105
-  },
-  "bed_temp_range": {
-    "sunlu_abs_absblack_1000_175_p": [
-      90,
-      110
-    ],
-    "sunlu_abs_black_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_abs_absblack_1000_175_p": [
-      "DLZ-US-SL-ABS-BK-1KG",
-      "DLZ-EU-SL-ABS-BK-1KG",
-      "DLZ-AU-SL-ABS-BK-1KG",
-      "DLZ-CA-SL-ABS-BK-1KG"
-    ],
-    "sunlu_abs_black_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_abs_absblack_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
-    "sunlu_abs_black_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "spool_weight": {
+        "sunlu_abs_absblack_1000_175_p": 215,
+        "sunlu_abs_black_1000_175_p": 130
+    },
+    "color_hex": {
+        "sunlu_abs_absblack_1000_175_p": "000000",
+        "sunlu_abs_black_1000_175_p": "3A3C3B"
+    },
+    "extruder_temp": {
+        "sunlu_abs_absblack_1000_175_p": null,
+        "sunlu_abs_black_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "sunlu_abs_absblack_1000_175_p": [230, 260],
+        "sunlu_abs_black_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_abs_absblack_1000_175_p": null,
+        "sunlu_abs_black_1000_175_p": 105
+    },
+    "bed_temp_range": {
+        "sunlu_abs_absblack_1000_175_p": [90, 110],
+        "sunlu_abs_black_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_abs_absblack_1000_175_p": [
+            "DLZ-US-SL-ABS-BK-1KG",
+            "DLZ-EU-SL-ABS-BK-1KG",
+            "DLZ-AU-SL-ABS-BK-1KG",
+            "DLZ-CA-SL-ABS-BK-1KG"
+        ],
+        "sunlu_abs_black_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_abs_absblack_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
+        "sunlu_abs_black_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -136,58 +131,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_abs_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_abs_absblue_1000_175_p`|`ABS {color_name}`|`Blue`|{"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False|
-|`sunlu_abs_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_absblue_1000_175_p` | `ABS {color_name}` | `Blue`       | {"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False |
+| `sunlu_abs_blue_1000_175_p`    | `{color_name}`     | `Blue`       | {"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "sunlu_abs_absblue_1000_175_p": 215,
-    "sunlu_abs_blue_1000_175_p": 130
-  },
-  "color_hex": {
-    "sunlu_abs_absblue_1000_175_p": "1825C8",
-    "sunlu_abs_blue_1000_175_p": "0000FF"
-  },
-  "extruder_temp": {
-    "sunlu_abs_absblue_1000_175_p": null,
-    "sunlu_abs_blue_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "sunlu_abs_absblue_1000_175_p": [
-      230,
-      260
-    ],
-    "sunlu_abs_blue_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_abs_absblue_1000_175_p": null,
-    "sunlu_abs_blue_1000_175_p": 105
-  },
-  "bed_temp_range": {
-    "sunlu_abs_absblue_1000_175_p": [
-      90,
-      110
-    ],
-    "sunlu_abs_blue_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_abs_absblue_1000_175_p": [
-      "DLZ-US-SL-ABS-BL-1KG",
-      "DLZ-EU-SL-ABS-BL-1KG",
-      "DLZ-AU-SL-ABS-BL-1KG"
-    ],
-    "sunlu_abs_blue_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_abs_absblue_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
-    "sunlu_abs_blue_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "spool_weight": {
+        "sunlu_abs_absblue_1000_175_p": 215,
+        "sunlu_abs_blue_1000_175_p": 130
+    },
+    "color_hex": {
+        "sunlu_abs_absblue_1000_175_p": "1825C8",
+        "sunlu_abs_blue_1000_175_p": "0000FF"
+    },
+    "extruder_temp": {
+        "sunlu_abs_absblue_1000_175_p": null,
+        "sunlu_abs_blue_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "sunlu_abs_absblue_1000_175_p": [230, 260],
+        "sunlu_abs_blue_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_abs_absblue_1000_175_p": null,
+        "sunlu_abs_blue_1000_175_p": 105
+    },
+    "bed_temp_range": {
+        "sunlu_abs_absblue_1000_175_p": [90, 110],
+        "sunlu_abs_blue_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_abs_absblue_1000_175_p": [
+            "DLZ-US-SL-ABS-BL-1KG",
+            "DLZ-EU-SL-ABS-BL-1KG",
+            "DLZ-AU-SL-ABS-BL-1KG"
+        ],
+        "sunlu_abs_blue_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_abs_absblue_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
+        "sunlu_abs_blue_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -195,50 +185,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_abs_green_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_abs_absgreen_1000_175_p`|`ABS {color_name}`|`Green`|{"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False|
-|`sunlu_abs_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_absgreen_1000_175_p` | `ABS {color_name}` | `Green`      | {"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False |
+| `sunlu_abs_green_1000_175_p`    | `{color_name}`     | `Green`      | {"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "sunlu_abs_absgreen_1000_175_p": 215,
-    "sunlu_abs_green_1000_175_p": 130
-  },
-  "color_hex": {
-    "sunlu_abs_absgreen_1000_175_p": "05AA3D",
-    "sunlu_abs_green_1000_175_p": "5FC50D"
-  },
-  "extruder_temp": {
-    "sunlu_abs_absgreen_1000_175_p": null,
-    "sunlu_abs_green_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "sunlu_abs_absgreen_1000_175_p": [
-      230,
-      260
-    ],
-    "sunlu_abs_green_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_abs_absgreen_1000_175_p": null,
-    "sunlu_abs_green_1000_175_p": 105
-  },
-  "bed_temp_range": {
-    "sunlu_abs_absgreen_1000_175_p": [
-      90,
-      110
-    ],
-    "sunlu_abs_green_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_abs_absgreen_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
-    "sunlu_abs_green_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "spool_weight": {
+        "sunlu_abs_absgreen_1000_175_p": 215,
+        "sunlu_abs_green_1000_175_p": 130
+    },
+    "color_hex": {
+        "sunlu_abs_absgreen_1000_175_p": "05AA3D",
+        "sunlu_abs_green_1000_175_p": "5FC50D"
+    },
+    "extruder_temp": {
+        "sunlu_abs_absgreen_1000_175_p": null,
+        "sunlu_abs_green_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "sunlu_abs_absgreen_1000_175_p": [230, 260],
+        "sunlu_abs_green_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_abs_absgreen_1000_175_p": null,
+        "sunlu_abs_green_1000_175_p": 105
+    },
+    "bed_temp_range": {
+        "sunlu_abs_absgreen_1000_175_p": [90, 110],
+        "sunlu_abs_green_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_abs_absgreen_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
+        "sunlu_abs_green_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -246,54 +231,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_abs_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_abs_absgrey_1000_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False|
-|`sunlu_abs_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_absgrey_1000_175_p` | `ABS {color_name}` | `Grey`       | {"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False |
+| `sunlu_abs_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "sunlu_abs_absgrey_1000_175_p": 215,
-    "sunlu_abs_grey_1000_175_p": 130
-  },
-  "extruder_temp": {
-    "sunlu_abs_absgrey_1000_175_p": null,
-    "sunlu_abs_grey_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "sunlu_abs_absgrey_1000_175_p": [
-      230,
-      260
-    ],
-    "sunlu_abs_grey_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_abs_absgrey_1000_175_p": null,
-    "sunlu_abs_grey_1000_175_p": 105
-  },
-  "bed_temp_range": {
-    "sunlu_abs_absgrey_1000_175_p": [
-      90,
-      110
-    ],
-    "sunlu_abs_grey_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_abs_absgrey_1000_175_p": [
-      "DLZ-US-SL-ABS-GY-1KG",
-      "DLZ-EU-SL-ABS-GY-1KG",
-      "DLZ-AU-SL-ABS-GY-1KG"
-    ],
-    "sunlu_abs_grey_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_abs_absgrey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
-    "sunlu_abs_grey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "spool_weight": {
+        "sunlu_abs_absgrey_1000_175_p": 215,
+        "sunlu_abs_grey_1000_175_p": 130
+    },
+    "extruder_temp": {
+        "sunlu_abs_absgrey_1000_175_p": null,
+        "sunlu_abs_grey_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "sunlu_abs_absgrey_1000_175_p": [230, 260],
+        "sunlu_abs_grey_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_abs_absgrey_1000_175_p": null,
+        "sunlu_abs_grey_1000_175_p": 105
+    },
+    "bed_temp_range": {
+        "sunlu_abs_absgrey_1000_175_p": [90, 110],
+        "sunlu_abs_grey_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_abs_absgrey_1000_175_p": [
+            "DLZ-US-SL-ABS-GY-1KG",
+            "DLZ-EU-SL-ABS-GY-1KG",
+            "DLZ-AU-SL-ABS-GY-1KG"
+        ],
+        "sunlu_abs_grey_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_abs_absgrey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
+        "sunlu_abs_grey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -301,58 +281,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_abs_red_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_abs_absred_1000_175_p`|`ABS {color_name}`|`Red`|{"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False|
-|`sunlu_abs_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                            | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_absred_1000_175_p` | `ABS {color_name}` | `Red`        | {"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False |
+| `sunlu_abs_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "sunlu_abs_absred_1000_175_p": 215,
-    "sunlu_abs_red_1000_175_p": 130
-  },
-  "color_hex": {
-    "sunlu_abs_absred_1000_175_p": "F61F1F",
-    "sunlu_abs_red_1000_175_p": "FF0000"
-  },
-  "extruder_temp": {
-    "sunlu_abs_absred_1000_175_p": null,
-    "sunlu_abs_red_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "sunlu_abs_absred_1000_175_p": [
-      230,
-      260
-    ],
-    "sunlu_abs_red_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_abs_absred_1000_175_p": null,
-    "sunlu_abs_red_1000_175_p": 105
-  },
-  "bed_temp_range": {
-    "sunlu_abs_absred_1000_175_p": [
-      90,
-      110
-    ],
-    "sunlu_abs_red_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_abs_absred_1000_175_p": [
-      "DLZ-US-SL-ABS-RD-1KG",
-      "DLZ-EU-SL-ABS-RD-1KG",
-      "DLZ-AU-SL-ABS-RD-1KG"
-    ],
-    "sunlu_abs_red_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_abs_absred_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
-    "sunlu_abs_red_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "spool_weight": {
+        "sunlu_abs_absred_1000_175_p": 215,
+        "sunlu_abs_red_1000_175_p": 130
+    },
+    "color_hex": {
+        "sunlu_abs_absred_1000_175_p": "F61F1F",
+        "sunlu_abs_red_1000_175_p": "FF0000"
+    },
+    "extruder_temp": {
+        "sunlu_abs_absred_1000_175_p": null,
+        "sunlu_abs_red_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "sunlu_abs_absred_1000_175_p": [230, 260],
+        "sunlu_abs_red_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_abs_absred_1000_175_p": null,
+        "sunlu_abs_red_1000_175_p": 105
+    },
+    "bed_temp_range": {
+        "sunlu_abs_absred_1000_175_p": [90, 110],
+        "sunlu_abs_red_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_abs_absred_1000_175_p": [
+            "DLZ-US-SL-ABS-RD-1KG",
+            "DLZ-EU-SL-ABS-RD-1KG",
+            "DLZ-AU-SL-ABS-RD-1KG"
+        ],
+        "sunlu_abs_red_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_abs_absred_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
+        "sunlu_abs_red_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -360,55 +335,50 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_abs_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False|
-|`sunlu_abs_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_abs_abswhite_1000_175_p` | `ABS {color_name}` | `White`      | {"source_file": "sunlu.json", "definition_index": 14, "weights": 6, "diameters": 2, "colors": 26, "compiled_records": 312} / False |
+| `sunlu_abs_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "sunlu.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "sunlu_abs_abswhite_1000_175_p": 215,
-    "sunlu_abs_white_1000_175_p": 130
-  },
-  "extruder_temp": {
-    "sunlu_abs_abswhite_1000_175_p": null,
-    "sunlu_abs_white_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "sunlu_abs_abswhite_1000_175_p": [
-      230,
-      260
-    ],
-    "sunlu_abs_white_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_abs_abswhite_1000_175_p": null,
-    "sunlu_abs_white_1000_175_p": 105
-  },
-  "bed_temp_range": {
-    "sunlu_abs_abswhite_1000_175_p": [
-      90,
-      110
-    ],
-    "sunlu_abs_white_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_abs_abswhite_1000_175_p": [
-      "DLZ-US-SL-ABS-WT-1KG",
-      "DLZ-EU-SL-ABS-WT-1KG",
-      "DLZ-AU-SL-ABS-WT-1KG",
-      "DLZ-CA-SL-ABS-WT-1KG"
-    ],
-    "sunlu_abs_white_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_abs_abswhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
-    "sunlu_abs_white_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "spool_weight": {
+        "sunlu_abs_abswhite_1000_175_p": 215,
+        "sunlu_abs_white_1000_175_p": 130
+    },
+    "extruder_temp": {
+        "sunlu_abs_abswhite_1000_175_p": null,
+        "sunlu_abs_white_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "sunlu_abs_abswhite_1000_175_p": [230, 260],
+        "sunlu_abs_white_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_abs_abswhite_1000_175_p": null,
+        "sunlu_abs_white_1000_175_p": 105
+    },
+    "bed_temp_range": {
+        "sunlu_abs_abswhite_1000_175_p": [90, 110],
+        "sunlu_abs_white_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_abs_abswhite_1000_175_p": [
+            "DLZ-US-SL-ABS-WT-1KG",
+            "DLZ-EU-SL-ABS-WT-1KG",
+            "DLZ-AU-SL-ABS-WT-1KG",
+            "DLZ-CA-SL-ABS-WT-1KG"
+        ],
+        "sunlu_abs_white_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_abs_abswhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/ABS-TDS.pdf",
+        "sunlu_abs_white_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -416,55 +386,50 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`sunlu_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_black_1000_175_p`     | `{color_name}`      | `Black`      | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
+| `sunlu_petg_petgblack_1000_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_black_1000_175_p": 1.23,
-    "sunlu_petg_petgblack_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_petg_black_1000_175_p": 130.0,
-    "sunlu_petg_petgblack_1000_175_p": 215
-  },
-  "extruder_temp": {
-    "sunlu_petg_black_1000_175_p": 255,
-    "sunlu_petg_petgblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_black_1000_175_p": null,
-    "sunlu_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "sunlu_petg_black_1000_175_p": 80,
-    "sunlu_petg_petgblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_petg_black_1000_175_p": null,
-    "sunlu_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "sunlu_petg_black_1000_175_p": null,
-    "sunlu_petg_petgblack_1000_175_p": [
-      "DLZ-US-SL-PETG-BK-1KG",
-      "DLZ-EU-SL-PETG-BK-1KG",
-      "DLZ-AU-SL-PETG-BK-1KG",
-      "DLZ-CA-SL-PETG-BK-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_petg_black_1000_175_p": 1.23,
+        "sunlu_petg_petgblack_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_petg_black_1000_175_p": 130.0,
+        "sunlu_petg_petgblack_1000_175_p": 215
+    },
+    "extruder_temp": {
+        "sunlu_petg_black_1000_175_p": 255,
+        "sunlu_petg_petgblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_black_1000_175_p": null,
+        "sunlu_petg_petgblack_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "sunlu_petg_black_1000_175_p": 80,
+        "sunlu_petg_petgblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_petg_black_1000_175_p": null,
+        "sunlu_petg_petgblack_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "sunlu_petg_black_1000_175_p": null,
+        "sunlu_petg_petgblack_1000_175_p": [
+            "DLZ-US-SL-PETG-BK-1KG",
+            "DLZ-EU-SL-PETG-BK-1KG",
+            "DLZ-AU-SL-PETG-BK-1KG",
+            "DLZ-CA-SL-PETG-BK-1KG"
+        ]
+    }
 }
 ```
 
@@ -472,50 +437,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`sunlu_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
+| ID                               | Source template     | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_blue_1000_175_p`     | `{color_name}`      | `Blue`       | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
+| `sunlu_petg_petgblue_1000_175_p` | `PETG {color_name}` | `Blue`       | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_blue_1000_175_p": 1.23,
-    "sunlu_petg_petgblue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_petg_blue_1000_175_p": 130.0,
-    "sunlu_petg_petgblue_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_petg_blue_1000_175_p": "0000FF",
-    "sunlu_petg_petgblue_1000_175_p": "363EE1"
-  },
-  "extruder_temp": {
-    "sunlu_petg_blue_1000_175_p": 255,
-    "sunlu_petg_petgblue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_blue_1000_175_p": null,
-    "sunlu_petg_petgblue_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "sunlu_petg_blue_1000_175_p": 80,
-    "sunlu_petg_petgblue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_petg_blue_1000_175_p": null,
-    "sunlu_petg_petgblue_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "sunlu_petg_blue_1000_175_p": 1.23,
+        "sunlu_petg_petgblue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_petg_blue_1000_175_p": 130.0,
+        "sunlu_petg_petgblue_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_petg_blue_1000_175_p": "0000FF",
+        "sunlu_petg_petgblue_1000_175_p": "363EE1"
+    },
+    "extruder_temp": {
+        "sunlu_petg_blue_1000_175_p": 255,
+        "sunlu_petg_petgblue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_blue_1000_175_p": null,
+        "sunlu_petg_petgblue_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "sunlu_petg_blue_1000_175_p": 80,
+        "sunlu_petg_petgblue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_petg_blue_1000_175_p": null,
+        "sunlu_petg_petgblue_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -523,59 +483,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_green_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`sunlu_petg_petggreen_1000_175_p`|`PETG {color_name}`|`Green`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_green_1000_175_p`     | `{color_name}`      | `Green`      | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
+| `sunlu_petg_petggreen_1000_175_p` | `PETG {color_name}` | `Green`      | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_green_1000_175_p": 1.23,
-    "sunlu_petg_petggreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_petg_green_1000_175_p": 130.0,
-    "sunlu_petg_petggreen_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_petg_green_1000_175_p": "5FC50D",
-    "sunlu_petg_petggreen_1000_175_p": "05AA3D"
-  },
-  "extruder_temp": {
-    "sunlu_petg_green_1000_175_p": 255,
-    "sunlu_petg_petggreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_green_1000_175_p": null,
-    "sunlu_petg_petggreen_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "sunlu_petg_green_1000_175_p": 80,
-    "sunlu_petg_petggreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_petg_green_1000_175_p": null,
-    "sunlu_petg_petggreen_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "sunlu_petg_green_1000_175_p": null,
-    "sunlu_petg_petggreen_1000_175_p": [
-      "DLZ-US-SL-PETG-GN-1KG",
-      "DLZ-EU-SL-PETG-GN-1KG",
-      "DLZ-AU-SL-PETG-GN-1KG",
-      "DLZ-CA-SL-PETG-GN-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_petg_green_1000_175_p": 1.23,
+        "sunlu_petg_petggreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_petg_green_1000_175_p": 130.0,
+        "sunlu_petg_petggreen_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_petg_green_1000_175_p": "5FC50D",
+        "sunlu_petg_petggreen_1000_175_p": "05AA3D"
+    },
+    "extruder_temp": {
+        "sunlu_petg_green_1000_175_p": 255,
+        "sunlu_petg_petggreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_green_1000_175_p": null,
+        "sunlu_petg_petggreen_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "sunlu_petg_green_1000_175_p": 80,
+        "sunlu_petg_petggreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_petg_green_1000_175_p": null,
+        "sunlu_petg_petggreen_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "sunlu_petg_green_1000_175_p": null,
+        "sunlu_petg_petggreen_1000_175_p": [
+            "DLZ-US-SL-PETG-GN-1KG",
+            "DLZ-EU-SL-PETG-GN-1KG",
+            "DLZ-AU-SL-PETG-GN-1KG",
+            "DLZ-CA-SL-PETG-GN-1KG"
+        ]
+    }
 }
 ```
 
@@ -583,55 +538,50 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`sunlu_petg_petggrey_1000_175_p`|`PETG {color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
+| ID                               | Source template     | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_grey_1000_175_p`     | `{color_name}`      | `Grey`       | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
+| `sunlu_petg_petggrey_1000_175_p` | `PETG {color_name}` | `Grey`       | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_grey_1000_175_p": 1.23,
-    "sunlu_petg_petggrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_petg_grey_1000_175_p": 130.0,
-    "sunlu_petg_petggrey_1000_175_p": 215
-  },
-  "extruder_temp": {
-    "sunlu_petg_grey_1000_175_p": 255,
-    "sunlu_petg_petggrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_grey_1000_175_p": null,
-    "sunlu_petg_petggrey_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "sunlu_petg_grey_1000_175_p": 80,
-    "sunlu_petg_petggrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_petg_grey_1000_175_p": null,
-    "sunlu_petg_petggrey_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "sunlu_petg_grey_1000_175_p": null,
-    "sunlu_petg_petggrey_1000_175_p": [
-      "DLZ-US-SL-PETG-GY-1KG",
-      "DLZ-EU-SL-PETG-GY-1KG",
-      "DLZ-AU-SL-PETG-GY-1KG",
-      "DLZ-CA-SL-PETG-GY-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_petg_grey_1000_175_p": 1.23,
+        "sunlu_petg_petggrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_petg_grey_1000_175_p": 130.0,
+        "sunlu_petg_petggrey_1000_175_p": 215
+    },
+    "extruder_temp": {
+        "sunlu_petg_grey_1000_175_p": 255,
+        "sunlu_petg_petggrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_grey_1000_175_p": null,
+        "sunlu_petg_petggrey_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "sunlu_petg_grey_1000_175_p": 80,
+        "sunlu_petg_petggrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_petg_grey_1000_175_p": null,
+        "sunlu_petg_petggrey_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "sunlu_petg_grey_1000_175_p": null,
+        "sunlu_petg_petggrey_1000_175_p": [
+            "DLZ-US-SL-PETG-GY-1KG",
+            "DLZ-EU-SL-PETG-GY-1KG",
+            "DLZ-AU-SL-PETG-GY-1KG",
+            "DLZ-CA-SL-PETG-GY-1KG"
+        ]
+    }
 }
 ```
 
@@ -639,58 +589,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`sunlu_petg_petgorange_1000_175_p`|`PETG {color_name}`|`Orange`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_orange_1000_175_p`     | `{color_name}`      | `Orange`     | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
+| `sunlu_petg_petgorange_1000_175_p` | `PETG {color_name}` | `Orange`     | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_orange_1000_175_p": 1.23,
-    "sunlu_petg_petgorange_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_petg_orange_1000_175_p": 130.0,
-    "sunlu_petg_petgorange_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_petg_orange_1000_175_p": "F25602",
-    "sunlu_petg_petgorange_1000_175_p": "E47147"
-  },
-  "extruder_temp": {
-    "sunlu_petg_orange_1000_175_p": 255,
-    "sunlu_petg_petgorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_orange_1000_175_p": null,
-    "sunlu_petg_petgorange_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "sunlu_petg_orange_1000_175_p": 80,
-    "sunlu_petg_petgorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_petg_orange_1000_175_p": null,
-    "sunlu_petg_petgorange_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "codes": {
-    "sunlu_petg_orange_1000_175_p": null,
-    "sunlu_petg_petgorange_1000_175_p": [
-      "DLZ-US-SL-PETG-OR-1KG",
-      "DLZ-EU-SL-PETG-OR-1KG",
-      "DLZ-AU-SL-PETG-OR-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_petg_orange_1000_175_p": 1.23,
+        "sunlu_petg_petgorange_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_petg_orange_1000_175_p": 130.0,
+        "sunlu_petg_petgorange_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_petg_orange_1000_175_p": "F25602",
+        "sunlu_petg_petgorange_1000_175_p": "E47147"
+    },
+    "extruder_temp": {
+        "sunlu_petg_orange_1000_175_p": 255,
+        "sunlu_petg_petgorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_orange_1000_175_p": null,
+        "sunlu_petg_petgorange_1000_175_p": [220, 250]
+    },
+    "bed_temp": {
+        "sunlu_petg_orange_1000_175_p": 80,
+        "sunlu_petg_petgorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_petg_orange_1000_175_p": null,
+        "sunlu_petg_petgorange_1000_175_p": [70, 90]
+    },
+    "codes": {
+        "sunlu_petg_orange_1000_175_p": null,
+        "sunlu_petg_petgorange_1000_175_p": [
+            "DLZ-US-SL-PETG-OR-1KG",
+            "DLZ-EU-SL-PETG-OR-1KG",
+            "DLZ-AU-SL-PETG-OR-1KG"
+        ]
+    }
 }
 ```
 
@@ -698,50 +643,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_purple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgpurple_1000_175_p`|`PETG {color_name}`|`Purple`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_purple_1000_175_p`|`{color_name}`|`Purple`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgpurple_1000_175_p` | `PETG {color_name}` | `Purple`     | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_purple_1000_175_p`     | `{color_name}`      | `Purple`     | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgpurple_1000_175_p": 1.24,
-    "sunlu_petg_purple_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgpurple_1000_175_p": 215,
-    "sunlu_petg_purple_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgpurple_1000_175_p": "8D65C7",
-    "sunlu_petg_purple_1000_175_p": "942192"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgpurple_1000_175_p": null,
-    "sunlu_petg_purple_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgpurple_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_purple_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgpurple_1000_175_p": null,
-    "sunlu_petg_purple_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgpurple_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_purple_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgpurple_1000_175_p": 1.24,
+        "sunlu_petg_purple_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgpurple_1000_175_p": 215,
+        "sunlu_petg_purple_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgpurple_1000_175_p": "8D65C7",
+        "sunlu_petg_purple_1000_175_p": "942192"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgpurple_1000_175_p": null,
+        "sunlu_petg_purple_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgpurple_1000_175_p": [220, 250],
+        "sunlu_petg_purple_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgpurple_1000_175_p": null,
+        "sunlu_petg_purple_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgpurple_1000_175_p": [70, 90],
+        "sunlu_petg_purple_1000_175_p": null
+    }
 }
 ```
 
@@ -749,59 +689,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_red_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgred_1000_175_p`|`PETG {color_name}`|`Red`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                              | Source template     | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgred_1000_175_p` | `PETG {color_name}` | `Red`        | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_red_1000_175_p`     | `{color_name}`      | `Red`        | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgred_1000_175_p": 1.24,
-    "sunlu_petg_red_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgred_1000_175_p": 215,
-    "sunlu_petg_red_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgred_1000_175_p": "F61F1F",
-    "sunlu_petg_red_1000_175_p": "FF0000"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgred_1000_175_p": null,
-    "sunlu_petg_red_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgred_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_red_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgred_1000_175_p": null,
-    "sunlu_petg_red_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgred_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_red_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgred_1000_175_p": [
-      "DLZ-AU-SL-PETG-RD-1KG",
-      "DLZ-CA-SL-PETG-RD-1KG",
-      "DLZ-EU-SL-PETG-RD-1KG",
-      "DLZ-US-SL-PETG-RD-1KG"
-    ],
-    "sunlu_petg_red_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgred_1000_175_p": 1.24,
+        "sunlu_petg_red_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgred_1000_175_p": 215,
+        "sunlu_petg_red_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgred_1000_175_p": "F61F1F",
+        "sunlu_petg_red_1000_175_p": "FF0000"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgred_1000_175_p": null,
+        "sunlu_petg_red_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgred_1000_175_p": [220, 250],
+        "sunlu_petg_red_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgred_1000_175_p": null,
+        "sunlu_petg_red_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgred_1000_175_p": [70, 90],
+        "sunlu_petg_red_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgred_1000_175_p": [
+            "DLZ-AU-SL-PETG-RD-1KG",
+            "DLZ-CA-SL-PETG-RD-1KG",
+            "DLZ-EU-SL-PETG-RD-1KG",
+            "DLZ-US-SL-PETG-RD-1KG"
+        ],
+        "sunlu_petg_red_1000_175_p": null
+    }
 }
 ```
 
@@ -809,50 +744,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparent_1000_175_p`|`PETG {color_name}`|`Transparent`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparent_1000_175_p`|`{color_name}`|`Transparent`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                      | Source template     | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparent_1000_175_p` | `PETG {color_name}` | `Transparent` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparent_1000_175_p`     | `{color_name}`      | `Transparent` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparent_1000_175_p": 1.24,
-    "sunlu_petg_transparent_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparent_1000_175_p": 215,
-    "sunlu_petg_transparent_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparent_1000_175_p": "E4E7E5",
-    "sunlu_petg_transparent_1000_175_p": "C4C2C8"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparent_1000_175_p": null,
-    "sunlu_petg_transparent_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparent_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparent_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparent_1000_175_p": null,
-    "sunlu_petg_transparent_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparent_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparent_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparent_1000_175_p": 1.24,
+        "sunlu_petg_transparent_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparent_1000_175_p": 215,
+        "sunlu_petg_transparent_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparent_1000_175_p": "E4E7E5",
+        "sunlu_petg_transparent_1000_175_p": "C4C2C8"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparent_1000_175_p": null,
+        "sunlu_petg_transparent_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparent_1000_175_p": [220, 250],
+        "sunlu_petg_transparent_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparent_1000_175_p": null,
+        "sunlu_petg_transparent_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparent_1000_175_p": [70, 90],
+        "sunlu_petg_transparent_1000_175_p": null
+    }
 }
 ```
 
@@ -860,58 +790,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparentblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparentblue_1000_175_p`|`PETG {color_name}`|`Transparent Blue`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparentblue_1000_175_p`|`{color_name}`|`Transparent Blue`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                          | Source template     | Source color       | Axes / upstream                                                                                                                    |
+| ------------------------------------------- | ------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparentblue_1000_175_p` | `PETG {color_name}` | `Transparent Blue` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparentblue_1000_175_p`     | `{color_name}`      | `Transparent Blue` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": 1.24,
-    "sunlu_petg_transparentblue_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": 215,
-    "sunlu_petg_transparentblue_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": "0378D0",
-    "sunlu_petg_transparentblue_1000_175_p": "3A87FE"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": null,
-    "sunlu_petg_transparentblue_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparentblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": null,
-    "sunlu_petg_transparentblue_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparentblue_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgtransparentblue_1000_175_p": [
-      "DLZ-US-SL-PETG-TPBL-1KG",
-      "DLZ-EU-SL-PETG-TPBL-1KG",
-      "DLZ-CA-SL-PETG-TPBL-1KG"
-    ],
-    "sunlu_petg_transparentblue_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": 1.24,
+        "sunlu_petg_transparentblue_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": 215,
+        "sunlu_petg_transparentblue_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": "0378D0",
+        "sunlu_petg_transparentblue_1000_175_p": "3A87FE"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": null,
+        "sunlu_petg_transparentblue_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": [220, 250],
+        "sunlu_petg_transparentblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": null,
+        "sunlu_petg_transparentblue_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": [70, 90],
+        "sunlu_petg_transparentblue_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgtransparentblue_1000_175_p": [
+            "DLZ-US-SL-PETG-TPBL-1KG",
+            "DLZ-EU-SL-PETG-TPBL-1KG",
+            "DLZ-CA-SL-PETG-TPBL-1KG"
+        ],
+        "sunlu_petg_transparentblue_1000_175_p": null
+    }
 }
 ```
 
@@ -919,58 +844,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparentgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparentgreen_1000_175_p`|`PETG {color_name}`|`Transparent Green`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparentgreen_1000_175_p`|`{color_name}`|`Transparent Green`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                           | Source template     | Source color        | Axes / upstream                                                                                                                    |
+| -------------------------------------------- | ------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparentgreen_1000_175_p` | `PETG {color_name}` | `Transparent Green` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparentgreen_1000_175_p`     | `{color_name}`      | `Transparent Green` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": 1.24,
-    "sunlu_petg_transparentgreen_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": 215,
-    "sunlu_petg_transparentgreen_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": "00CC00",
-    "sunlu_petg_transparentgreen_1000_175_p": "44F867"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": null,
-    "sunlu_petg_transparentgreen_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparentgreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": null,
-    "sunlu_petg_transparentgreen_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparentgreen_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgtransparentgreen_1000_175_p": [
-      "DLZ-US-SL-PETG-TPGN-1KG",
-      "DLZ-EU-SL-PETG-TPGN-1KG",
-      "DLZ-CA-SL-PETG-TPGN-1KG"
-    ],
-    "sunlu_petg_transparentgreen_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": 1.24,
+        "sunlu_petg_transparentgreen_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": 215,
+        "sunlu_petg_transparentgreen_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": "00CC00",
+        "sunlu_petg_transparentgreen_1000_175_p": "44F867"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": null,
+        "sunlu_petg_transparentgreen_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": [220, 250],
+        "sunlu_petg_transparentgreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": null,
+        "sunlu_petg_transparentgreen_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": [70, 90],
+        "sunlu_petg_transparentgreen_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgtransparentgreen_1000_175_p": [
+            "DLZ-US-SL-PETG-TPGN-1KG",
+            "DLZ-EU-SL-PETG-TPGN-1KG",
+            "DLZ-CA-SL-PETG-TPGN-1KG"
+        ],
+        "sunlu_petg_transparentgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -978,58 +898,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparentorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparentorange_1000_175_p`|`PETG {color_name}`|`Transparent Orange`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparentorange_1000_175_p`|`{color_name}`|`Transparent Orange`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                            | Source template     | Source color         | Axes / upstream                                                                                                                    |
+| --------------------------------------------- | ------------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparentorange_1000_175_p` | `PETG {color_name}` | `Transparent Orange` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparentorange_1000_175_p`     | `{color_name}`      | `Transparent Orange` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": 1.24,
-    "sunlu_petg_transparentorange_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": 215,
-    "sunlu_petg_transparentorange_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": "FFB43F",
-    "sunlu_petg_transparentorange_1000_175_p": "FDB958"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": null,
-    "sunlu_petg_transparentorange_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparentorange_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": null,
-    "sunlu_petg_transparentorange_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparentorange_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgtransparentorange_1000_175_p": [
-      "DLZ-US-SL-PETG-TPOR-1KG",
-      "DLZ-EU-SL-PETG-TPOR-1KG",
-      "DLZ-CA-SL-PETG-TPOR-1KG"
-    ],
-    "sunlu_petg_transparentorange_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": 1.24,
+        "sunlu_petg_transparentorange_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": 215,
+        "sunlu_petg_transparentorange_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": "FFB43F",
+        "sunlu_petg_transparentorange_1000_175_p": "FDB958"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": null,
+        "sunlu_petg_transparentorange_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": [220, 250],
+        "sunlu_petg_transparentorange_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": null,
+        "sunlu_petg_transparentorange_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": [70, 90],
+        "sunlu_petg_transparentorange_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgtransparentorange_1000_175_p": [
+            "DLZ-US-SL-PETG-TPOR-1KG",
+            "DLZ-EU-SL-PETG-TPOR-1KG",
+            "DLZ-CA-SL-PETG-TPOR-1KG"
+        ],
+        "sunlu_petg_transparentorange_1000_175_p": null
+    }
 }
 ```
 
@@ -1037,58 +952,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparentpurple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparentpurple_1000_175_p`|`PETG {color_name}`|`Transparent Purple`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparentpurple_1000_175_p`|`{color_name}`|`Transparent Purple`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                            | Source template     | Source color         | Axes / upstream                                                                                                                    |
+| --------------------------------------------- | ------------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparentpurple_1000_175_p` | `PETG {color_name}` | `Transparent Purple` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparentpurple_1000_175_p`     | `{color_name}`      | `Transparent Purple` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": 1.24,
-    "sunlu_petg_transparentpurple_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": 215,
-    "sunlu_petg_transparentpurple_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": "5C50E0",
-    "sunlu_petg_transparentpurple_1000_175_p": "8E8AF8"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": null,
-    "sunlu_petg_transparentpurple_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparentpurple_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": null,
-    "sunlu_petg_transparentpurple_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparentpurple_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgtransparentpurple_1000_175_p": [
-      "DLZ-US-SL-PETG-TPPP-1KG",
-      "DLZ-EU-SL-PETG-TPPP-1KG",
-      "DLZ-CA-SL-PETG-TPPP-1KG"
-    ],
-    "sunlu_petg_transparentpurple_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": 1.24,
+        "sunlu_petg_transparentpurple_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": 215,
+        "sunlu_petg_transparentpurple_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": "5C50E0",
+        "sunlu_petg_transparentpurple_1000_175_p": "8E8AF8"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": null,
+        "sunlu_petg_transparentpurple_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": [220, 250],
+        "sunlu_petg_transparentpurple_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": null,
+        "sunlu_petg_transparentpurple_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": [70, 90],
+        "sunlu_petg_transparentpurple_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgtransparentpurple_1000_175_p": [
+            "DLZ-US-SL-PETG-TPPP-1KG",
+            "DLZ-EU-SL-PETG-TPPP-1KG",
+            "DLZ-CA-SL-PETG-TPPP-1KG"
+        ],
+        "sunlu_petg_transparentpurple_1000_175_p": null
+    }
 }
 ```
 
@@ -1096,58 +1006,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparentred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparentred_1000_175_p`|`PETG {color_name}`|`Transparent Red`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparentred_1000_175_p`|`{color_name}`|`Transparent Red`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                         | Source template     | Source color      | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ------------------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparentred_1000_175_p` | `PETG {color_name}` | `Transparent Red` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparentred_1000_175_p`     | `{color_name}`      | `Transparent Red` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparentred_1000_175_p": 1.24,
-    "sunlu_petg_transparentred_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparentred_1000_175_p": 215,
-    "sunlu_petg_transparentred_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparentred_1000_175_p": "D33D3D",
-    "sunlu_petg_transparentred_1000_175_p": "FF4747"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparentred_1000_175_p": null,
-    "sunlu_petg_transparentred_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparentred_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparentred_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparentred_1000_175_p": null,
-    "sunlu_petg_transparentred_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparentred_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparentred_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgtransparentred_1000_175_p": [
-      "DLZ-US-SL-PETG-TPRD-1KG",
-      "DLZ-EU-SL-PETG-TPRD-1KG",
-      "DLZ-CA-SL-PETG-TPRD-1KG"
-    ],
-    "sunlu_petg_transparentred_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparentred_1000_175_p": 1.24,
+        "sunlu_petg_transparentred_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparentred_1000_175_p": 215,
+        "sunlu_petg_transparentred_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparentred_1000_175_p": "D33D3D",
+        "sunlu_petg_transparentred_1000_175_p": "FF4747"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparentred_1000_175_p": null,
+        "sunlu_petg_transparentred_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparentred_1000_175_p": [220, 250],
+        "sunlu_petg_transparentred_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparentred_1000_175_p": null,
+        "sunlu_petg_transparentred_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparentred_1000_175_p": [70, 90],
+        "sunlu_petg_transparentred_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgtransparentred_1000_175_p": [
+            "DLZ-US-SL-PETG-TPRD-1KG",
+            "DLZ-EU-SL-PETG-TPRD-1KG",
+            "DLZ-CA-SL-PETG-TPRD-1KG"
+        ],
+        "sunlu_petg_transparentred_1000_175_p": null
+    }
 }
 ```
 
@@ -1155,58 +1060,53 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_transparentyellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgtransparentyellow_1000_175_p`|`PETG {color_name}`|`Transparent Yellow`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_transparentyellow_1000_175_p`|`{color_name}`|`Transparent Yellow`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                            | Source template     | Source color         | Axes / upstream                                                                                                                    |
+| --------------------------------------------- | ------------------- | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgtransparentyellow_1000_175_p` | `PETG {color_name}` | `Transparent Yellow` | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_transparentyellow_1000_175_p`     | `{color_name}`      | `Transparent Yellow` | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": 1.24,
-    "sunlu_petg_transparentyellow_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": 215,
-    "sunlu_petg_transparentyellow_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": "E6C934",
-    "sunlu_petg_transparentyellow_1000_175_p": "E2CC5B"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": null,
-    "sunlu_petg_transparentyellow_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_transparentyellow_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": null,
-    "sunlu_petg_transparentyellow_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_transparentyellow_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgtransparentyellow_1000_175_p": [
-      "DLZ-US-SL-PETG-TPYL-1KG",
-      "DLZ-EU-SL-PETG-TPYL-1KG",
-      "DLZ-CA-SL-PETG-TPYL-1KG"
-    ],
-    "sunlu_petg_transparentyellow_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": 1.24,
+        "sunlu_petg_transparentyellow_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": 215,
+        "sunlu_petg_transparentyellow_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": "E6C934",
+        "sunlu_petg_transparentyellow_1000_175_p": "E2CC5B"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": null,
+        "sunlu_petg_transparentyellow_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": [220, 250],
+        "sunlu_petg_transparentyellow_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": null,
+        "sunlu_petg_transparentyellow_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": [70, 90],
+        "sunlu_petg_transparentyellow_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgtransparentyellow_1000_175_p": [
+            "DLZ-US-SL-PETG-TPYL-1KG",
+            "DLZ-EU-SL-PETG-TPYL-1KG",
+            "DLZ-CA-SL-PETG-TPYL-1KG"
+        ],
+        "sunlu_petg_transparentyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -1214,55 +1114,50 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgwhite_1000_175_p` | `PETG {color_name}` | `White`      | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_white_1000_175_p`     | `{color_name}`      | `White`      | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgwhite_1000_175_p": 1.24,
-    "sunlu_petg_white_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgwhite_1000_175_p": 215,
-    "sunlu_petg_white_1000_175_p": 130.0
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgwhite_1000_175_p": null,
-    "sunlu_petg_white_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_white_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgwhite_1000_175_p": null,
-    "sunlu_petg_white_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_white_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgwhite_1000_175_p": [
-      "DLZ-US-SL-PETG-WT-1KG",
-      "DLZ-EU-SL-PETG-WT-1KG",
-      "DLZ-AU-SL-PETG-WT-1KG",
-      "DLZ-CA-SL-PETG-WT-1KG"
-    ],
-    "sunlu_petg_white_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgwhite_1000_175_p": 1.24,
+        "sunlu_petg_white_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgwhite_1000_175_p": 215,
+        "sunlu_petg_white_1000_175_p": 130.0
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgwhite_1000_175_p": null,
+        "sunlu_petg_white_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgwhite_1000_175_p": [220, 250],
+        "sunlu_petg_white_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgwhite_1000_175_p": null,
+        "sunlu_petg_white_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgwhite_1000_175_p": [70, 90],
+        "sunlu_petg_white_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgwhite_1000_175_p": [
+            "DLZ-US-SL-PETG-WT-1KG",
+            "DLZ-EU-SL-PETG-WT-1KG",
+            "DLZ-AU-SL-PETG-WT-1KG",
+            "DLZ-CA-SL-PETG-WT-1KG"
+        ],
+        "sunlu_petg_white_1000_175_p": null
+    }
 }
 ```
 
@@ -1270,59 +1165,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_petg_yellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_petg_petgyellow_1000_175_p`|`PETG {color_name}`|`Yellow`|{"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False|
-|`sunlu_petg_yellow_1000_175_p`|`{color_name}`|`Yellow`|{"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                 | Source template     | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_petg_petgyellow_1000_175_p` | `PETG {color_name}` | `Yellow`     | {"source_file": "sunlu.json", "definition_index": 28, "weights": 6, "diameters": 2, "colors": 38, "compiled_records": 456} / False |
+| `sunlu_petg_yellow_1000_175_p`     | `{color_name}`      | `Yellow`     | {"source_file": "sunlu.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_petg_petgyellow_1000_175_p": 1.24,
-    "sunlu_petg_yellow_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_petg_petgyellow_1000_175_p": 215,
-    "sunlu_petg_yellow_1000_175_p": 130.0
-  },
-  "color_hex": {
-    "sunlu_petg_petgyellow_1000_175_p": "FFC347",
-    "sunlu_petg_yellow_1000_175_p": "F6FA00"
-  },
-  "extruder_temp": {
-    "sunlu_petg_petgyellow_1000_175_p": null,
-    "sunlu_petg_yellow_1000_175_p": 255
-  },
-  "extruder_temp_range": {
-    "sunlu_petg_petgyellow_1000_175_p": [
-      220,
-      250
-    ],
-    "sunlu_petg_yellow_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_petg_petgyellow_1000_175_p": null,
-    "sunlu_petg_yellow_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "sunlu_petg_petgyellow_1000_175_p": [
-      70,
-      90
-    ],
-    "sunlu_petg_yellow_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_petg_petgyellow_1000_175_p": [
-      "DLZ-US-SL-PETG-YL-1KG",
-      "DLZ-EU-SL-PETG-YL-1KG",
-      "DLZ-AU-SL-PETG-YL-1KG",
-      "DLZ-CA-SL-PETG-YL-1KG"
-    ],
-    "sunlu_petg_yellow_1000_175_p": null
-  }
+    "density": {
+        "sunlu_petg_petgyellow_1000_175_p": 1.24,
+        "sunlu_petg_yellow_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_petg_petgyellow_1000_175_p": 215,
+        "sunlu_petg_yellow_1000_175_p": 130.0
+    },
+    "color_hex": {
+        "sunlu_petg_petgyellow_1000_175_p": "FFC347",
+        "sunlu_petg_yellow_1000_175_p": "F6FA00"
+    },
+    "extruder_temp": {
+        "sunlu_petg_petgyellow_1000_175_p": null,
+        "sunlu_petg_yellow_1000_175_p": 255
+    },
+    "extruder_temp_range": {
+        "sunlu_petg_petgyellow_1000_175_p": [220, 250],
+        "sunlu_petg_yellow_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_petg_petgyellow_1000_175_p": null,
+        "sunlu_petg_yellow_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "sunlu_petg_petgyellow_1000_175_p": [70, 90],
+        "sunlu_petg_yellow_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_petg_petgyellow_1000_175_p": [
+            "DLZ-US-SL-PETG-YL-1KG",
+            "DLZ-EU-SL-PETG-YL-1KG",
+            "DLZ-AU-SL-PETG-YL-1KG",
+            "DLZ-CA-SL-PETG-YL-1KG"
+        ],
+        "sunlu_petg_yellow_1000_175_p": null
+    }
 }
 ```
 
@@ -1330,63 +1220,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`sunlu_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
+| `sunlu_pla_plablack_1000_175_p` | `PLA {color_name}` | `Black`      | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_black_1000_175_p": 1.23,
-    "sunlu_pla_plablack_1000_175_p": 1.26
-  },
-  "spool_weight": {
-    "sunlu_pla_black_1000_175_p": 162.0,
-    "sunlu_pla_plablack_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_black_1000_175_p": "2B2B2D",
-    "sunlu_pla_plablack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "sunlu_pla_black_1000_175_p": 210,
-    "sunlu_pla_plablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_black_1000_175_p": null,
-    "sunlu_pla_plablack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "sunlu_pla_black_1000_175_p": 60,
-    "sunlu_pla_plablack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_pla_black_1000_175_p": null,
-    "sunlu_pla_plablack_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "sunlu_pla_black_1000_175_p": null,
-    "sunlu_pla_plablack_1000_175_p": [
-      "DLZ-US-SL-PLA-BK-1KG",
-      "DLZ-EU-SL-PLA-BK-1KG",
-      "DLZ-AU-SL-PLA-BK-1KG",
-      "DLZ-CA-SL-PLA-BK-1KG"
-    ]
-  },
-  "tds_url": {
-    "sunlu_pla_black_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf",
-    "sunlu_pla_plablack_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf"
-  }
+    "density": {
+        "sunlu_pla_black_1000_175_p": 1.23,
+        "sunlu_pla_plablack_1000_175_p": 1.26
+    },
+    "spool_weight": {
+        "sunlu_pla_black_1000_175_p": 162.0,
+        "sunlu_pla_plablack_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_black_1000_175_p": "2B2B2D",
+        "sunlu_pla_plablack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "sunlu_pla_black_1000_175_p": 210,
+        "sunlu_pla_plablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_black_1000_175_p": null,
+        "sunlu_pla_plablack_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "sunlu_pla_black_1000_175_p": 60,
+        "sunlu_pla_plablack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_pla_black_1000_175_p": null,
+        "sunlu_pla_plablack_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "sunlu_pla_black_1000_175_p": null,
+        "sunlu_pla_plablack_1000_175_p": [
+            "DLZ-US-SL-PLA-BK-1KG",
+            "DLZ-EU-SL-PLA-BK-1KG",
+            "DLZ-AU-SL-PLA-BK-1KG",
+            "DLZ-CA-SL-PLA-BK-1KG"
+        ]
+    },
+    "tds_url": {
+        "sunlu_pla_black_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf",
+        "sunlu_pla_plablack_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf"
+    }
 }
 ```
 
@@ -1394,63 +1279,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`sunlu_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
+| ID                             | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
+| `sunlu_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_grey_1000_175_p": 1.23,
-    "sunlu_pla_plagrey_1000_175_p": 1.26
-  },
-  "spool_weight": {
-    "sunlu_pla_grey_1000_175_p": 162.0,
-    "sunlu_pla_plagrey_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_grey_1000_175_p": "636767",
-    "sunlu_pla_plagrey_1000_175_p": "808080"
-  },
-  "extruder_temp": {
-    "sunlu_pla_grey_1000_175_p": 210,
-    "sunlu_pla_plagrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_grey_1000_175_p": null,
-    "sunlu_pla_plagrey_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "sunlu_pla_grey_1000_175_p": 60,
-    "sunlu_pla_plagrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "sunlu_pla_grey_1000_175_p": null,
-    "sunlu_pla_plagrey_1000_175_p": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "sunlu_pla_grey_1000_175_p": null,
-    "sunlu_pla_plagrey_1000_175_p": [
-      "DLZ-US-SL-PLA-GY-1KG",
-      "DLZ-EU-SL-PLA-GY-1KG",
-      "DLZ-AU-SL-PLA-GY-1KG",
-      "DLZ-CA-SL-PLA-GY-1KG"
-    ]
-  },
-  "tds_url": {
-    "sunlu_pla_grey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf",
-    "sunlu_pla_plagrey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf"
-  }
+    "density": {
+        "sunlu_pla_grey_1000_175_p": 1.23,
+        "sunlu_pla_plagrey_1000_175_p": 1.26
+    },
+    "spool_weight": {
+        "sunlu_pla_grey_1000_175_p": 162.0,
+        "sunlu_pla_plagrey_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_grey_1000_175_p": "636767",
+        "sunlu_pla_plagrey_1000_175_p": "808080"
+    },
+    "extruder_temp": {
+        "sunlu_pla_grey_1000_175_p": 210,
+        "sunlu_pla_plagrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_grey_1000_175_p": null,
+        "sunlu_pla_plagrey_1000_175_p": [190, 230]
+    },
+    "bed_temp": {
+        "sunlu_pla_grey_1000_175_p": 60,
+        "sunlu_pla_plagrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "sunlu_pla_grey_1000_175_p": null,
+        "sunlu_pla_plagrey_1000_175_p": [50, 70]
+    },
+    "codes": {
+        "sunlu_pla_grey_1000_175_p": null,
+        "sunlu_pla_plagrey_1000_175_p": [
+            "DLZ-US-SL-PLA-GY-1KG",
+            "DLZ-EU-SL-PLA-GY-1KG",
+            "DLZ-AU-SL-PLA-GY-1KG",
+            "DLZ-CA-SL-PLA-GY-1KG"
+        ]
+    },
+    "tds_url": {
+        "sunlu_pla_grey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf",
+        "sunlu_pla_plagrey_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf"
+    }
 }
 ```
 
@@ -1458,63 +1338,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metaapplegreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metaapplegreen_1000_175_p`|`Meta {color_name}`|`Apple Green`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metaapplegreen_1000_175_p`|`PLA-Meta {color_name}`|`Apple Green`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metaapplegreen_1000_175_p`     | `Meta {color_name}`     | `Apple Green` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metaapplegreen_1000_175_p` | `PLA-Meta {color_name}` | `Apple Green` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metaapplegreen_1000_175_p": 1.22,
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metaapplegreen_1000_175_p": 130.0,
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metaapplegreen_1000_175_p": "A9EAA7",
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": "79D97C"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metaapplegreen_1000_175_p": null,
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metaapplegreen_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metaapplegreen_1000_175_p": null,
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metaapplegreen_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metaapplegreen_1000_175_p": "glossy",
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metaapplegreen_1000_175_p": null,
-    "sunlu_pla_pla-metaapplegreen_1000_175_p": [
-      "DLZ-US-SL-PLAMT-AG-1KG",
-      "DLZ-EU-SL-PLAMT-AG-1KG",
-      "DLZ-AU-SL-PLAMT-AG-1KG",
-      "DLZ-CA-SL-PLAMT-AG-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metaapplegreen_1000_175_p": 1.22,
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metaapplegreen_1000_175_p": 130.0,
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metaapplegreen_1000_175_p": "A9EAA7",
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": "79D97C"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metaapplegreen_1000_175_p": null,
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metaapplegreen_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metaapplegreen_1000_175_p": null,
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metaapplegreen_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metaapplegreen_1000_175_p": "glossy",
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metaapplegreen_1000_175_p": null,
+        "sunlu_pla_pla-metaapplegreen_1000_175_p": [
+            "DLZ-US-SL-PLAMT-AG-1KG",
+            "DLZ-EU-SL-PLAMT-AG-1KG",
+            "DLZ-AU-SL-PLAMT-AG-1KG",
+            "DLZ-CA-SL-PLAMT-AG-1KG"
+        ]
+    }
 }
 ```
 
@@ -1522,59 +1397,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metablack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metablack_1000_175_p`|`Meta {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metablack_1000_175_p`|`PLA-Meta {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metablack_1000_175_p`     | `Meta {color_name}`     | `Black`      | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metablack_1000_175_p` | `PLA-Meta {color_name}` | `Black`      | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metablack_1000_175_p": 1.22,
-    "sunlu_pla_pla-metablack_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metablack_1000_175_p": 130.0,
-    "sunlu_pla_pla-metablack_1000_175_p": 215
-  },
-  "extruder_temp": {
-    "sunlu_pla_metablack_1000_175_p": null,
-    "sunlu_pla_pla-metablack_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metablack_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metablack_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metablack_1000_175_p": null,
-    "sunlu_pla_pla-metablack_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metablack_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metablack_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metablack_1000_175_p": "glossy",
-    "sunlu_pla_pla-metablack_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metablack_1000_175_p": null,
-    "sunlu_pla_pla-metablack_1000_175_p": [
-      "DLZ-US-SL-PLAMT-BK-1KG",
-      "DLZ-EU-SL-PLAMT-BK-1KG",
-      "DLZ-AU-SL-PLAMT-BK-1KG",
-      "DLZ-CA-SL-PLAMT-BK-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metablack_1000_175_p": 1.22,
+        "sunlu_pla_pla-metablack_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metablack_1000_175_p": 130.0,
+        "sunlu_pla_pla-metablack_1000_175_p": 215
+    },
+    "extruder_temp": {
+        "sunlu_pla_metablack_1000_175_p": null,
+        "sunlu_pla_pla-metablack_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metablack_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metablack_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metablack_1000_175_p": null,
+        "sunlu_pla_pla-metablack_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metablack_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metablack_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metablack_1000_175_p": "glossy",
+        "sunlu_pla_pla-metablack_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metablack_1000_175_p": null,
+        "sunlu_pla_pla-metablack_1000_175_p": [
+            "DLZ-US-SL-PLAMT-BK-1KG",
+            "DLZ-EU-SL-PLAMT-BK-1KG",
+            "DLZ-AU-SL-PLAMT-BK-1KG",
+            "DLZ-CA-SL-PLAMT-BK-1KG"
+        ]
+    }
 }
 ```
 
@@ -1582,54 +1452,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metacherryred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metacherryred_1000_175_p`|`Meta {color_name}`|`Cherry Red`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metacherryred_1000_175_p`|`PLA-Meta {color_name}`|`Cherry Red`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metacherryred_1000_175_p`     | `Meta {color_name}`     | `Cherry Red` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metacherryred_1000_175_p` | `PLA-Meta {color_name}` | `Cherry Red` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metacherryred_1000_175_p": 1.22,
-    "sunlu_pla_pla-metacherryred_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metacherryred_1000_175_p": 130.0,
-    "sunlu_pla_pla-metacherryred_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metacherryred_1000_175_p": "ED374D",
-    "sunlu_pla_pla-metacherryred_1000_175_p": "F4364C"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metacherryred_1000_175_p": null,
-    "sunlu_pla_pla-metacherryred_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metacherryred_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metacherryred_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metacherryred_1000_175_p": null,
-    "sunlu_pla_pla-metacherryred_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metacherryred_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metacherryred_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metacherryred_1000_175_p": "glossy",
-    "sunlu_pla_pla-metacherryred_1000_175_p": null
-  }
+    "density": {
+        "sunlu_pla_metacherryred_1000_175_p": 1.22,
+        "sunlu_pla_pla-metacherryred_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metacherryred_1000_175_p": 130.0,
+        "sunlu_pla_pla-metacherryred_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metacherryred_1000_175_p": "ED374D",
+        "sunlu_pla_pla-metacherryred_1000_175_p": "F4364C"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metacherryred_1000_175_p": null,
+        "sunlu_pla_pla-metacherryred_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metacherryred_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metacherryred_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metacherryred_1000_175_p": null,
+        "sunlu_pla_pla-metacherryred_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metacherryred_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metacherryred_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metacherryred_1000_175_p": "glossy",
+        "sunlu_pla_pla-metacherryred_1000_175_p": null
+    }
 }
 ```
 
@@ -1637,63 +1502,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metachocolate_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metachocolate_1000_175_p`|`Meta {color_name}`|`Chocolate`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metachocolate_1000_175_p`|`PLA-Meta {color_name}`|`Chocolate`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metachocolate_1000_175_p`     | `Meta {color_name}`     | `Chocolate`  | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metachocolate_1000_175_p` | `PLA-Meta {color_name}` | `Chocolate`  | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metachocolate_1000_175_p": 1.22,
-    "sunlu_pla_pla-metachocolate_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metachocolate_1000_175_p": 130.0,
-    "sunlu_pla_pla-metachocolate_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metachocolate_1000_175_p": "895A4E",
-    "sunlu_pla_pla-metachocolate_1000_175_p": "7D4016"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metachocolate_1000_175_p": null,
-    "sunlu_pla_pla-metachocolate_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metachocolate_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metachocolate_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metachocolate_1000_175_p": null,
-    "sunlu_pla_pla-metachocolate_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metachocolate_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metachocolate_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metachocolate_1000_175_p": "glossy",
-    "sunlu_pla_pla-metachocolate_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metachocolate_1000_175_p": null,
-    "sunlu_pla_pla-metachocolate_1000_175_p": [
-      "DLZ-US-SL-PLAMT-CC-1KG",
-      "DLZ-EU-SL-PLAMT-CC-1KG",
-      "DLZ-AU-SL-PLAMT-CC-1KG",
-      "DLZ-CA-SL-PLAMT-CC-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metachocolate_1000_175_p": 1.22,
+        "sunlu_pla_pla-metachocolate_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metachocolate_1000_175_p": 130.0,
+        "sunlu_pla_pla-metachocolate_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metachocolate_1000_175_p": "895A4E",
+        "sunlu_pla_pla-metachocolate_1000_175_p": "7D4016"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metachocolate_1000_175_p": null,
+        "sunlu_pla_pla-metachocolate_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metachocolate_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metachocolate_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metachocolate_1000_175_p": null,
+        "sunlu_pla_pla-metachocolate_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metachocolate_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metachocolate_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metachocolate_1000_175_p": "glossy",
+        "sunlu_pla_pla-metachocolate_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metachocolate_1000_175_p": null,
+        "sunlu_pla_pla-metachocolate_1000_175_p": [
+            "DLZ-US-SL-PLAMT-CC-1KG",
+            "DLZ-EU-SL-PLAMT-CC-1KG",
+            "DLZ-AU-SL-PLAMT-CC-1KG",
+            "DLZ-CA-SL-PLAMT-CC-1KG"
+        ]
+    }
 }
 ```
 
@@ -1701,63 +1561,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metacreamwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metacreamwhite_1000_175_p`|`Meta {color_name}`|`Cream White`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metacreamwhite_1000_175_p`|`PLA-Meta {color_name}`|`Cream White`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metacreamwhite_1000_175_p`     | `Meta {color_name}`     | `Cream White` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metacreamwhite_1000_175_p` | `PLA-Meta {color_name}` | `Cream White` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metacreamwhite_1000_175_p": 1.22,
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metacreamwhite_1000_175_p": 130.0,
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metacreamwhite_1000_175_p": "EEE7D4",
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": "E6E2C7"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metacreamwhite_1000_175_p": null,
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metacreamwhite_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metacreamwhite_1000_175_p": null,
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metacreamwhite_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metacreamwhite_1000_175_p": "glossy",
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metacreamwhite_1000_175_p": null,
-    "sunlu_pla_pla-metacreamwhite_1000_175_p": [
-      "DLZ-US-SL-PLAMT-CW-1KG",
-      "DLZ-EU-SL-PLAMT-CW-1KG",
-      "DLZ-AU-SL-PLAMT-CW-1KG",
-      "DLZ-CA-SL-PLAMT-CW-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metacreamwhite_1000_175_p": 1.22,
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metacreamwhite_1000_175_p": 130.0,
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metacreamwhite_1000_175_p": "EEE7D4",
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": "E6E2C7"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metacreamwhite_1000_175_p": null,
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metacreamwhite_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metacreamwhite_1000_175_p": null,
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metacreamwhite_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metacreamwhite_1000_175_p": "glossy",
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metacreamwhite_1000_175_p": null,
+        "sunlu_pla_pla-metacreamwhite_1000_175_p": [
+            "DLZ-US-SL-PLAMT-CW-1KG",
+            "DLZ-EU-SL-PLAMT-CW-1KG",
+            "DLZ-AU-SL-PLAMT-CW-1KG",
+            "DLZ-CA-SL-PLAMT-CW-1KG"
+        ]
+    }
 }
 ```
 
@@ -1765,63 +1620,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metagrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metagrey_1000_175_p`|`Meta {color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metagrey_1000_175_p`|`PLA-Meta {color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                  | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metagrey_1000_175_p`     | `Meta {color_name}`     | `Grey`       | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metagrey_1000_175_p` | `PLA-Meta {color_name}` | `Grey`       | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metagrey_1000_175_p": 1.22,
-    "sunlu_pla_pla-metagrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metagrey_1000_175_p": 130.0,
-    "sunlu_pla_pla-metagrey_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metagrey_1000_175_p": "75787B",
-    "sunlu_pla_pla-metagrey_1000_175_p": "808080"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metagrey_1000_175_p": null,
-    "sunlu_pla_pla-metagrey_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metagrey_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metagrey_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metagrey_1000_175_p": null,
-    "sunlu_pla_pla-metagrey_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metagrey_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metagrey_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metagrey_1000_175_p": "glossy",
-    "sunlu_pla_pla-metagrey_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metagrey_1000_175_p": null,
-    "sunlu_pla_pla-metagrey_1000_175_p": [
-      "DLZ-US-SL-PLAMT-GY-1KG",
-      "DLZ-EU-SL-PLAMT-GY-1KG",
-      "DLZ-AU-SL-PLAMT-GY-1KG",
-      "DLZ-CA-SL-PLAMT-GY-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metagrey_1000_175_p": 1.22,
+        "sunlu_pla_pla-metagrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metagrey_1000_175_p": 130.0,
+        "sunlu_pla_pla-metagrey_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metagrey_1000_175_p": "75787B",
+        "sunlu_pla_pla-metagrey_1000_175_p": "808080"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metagrey_1000_175_p": null,
+        "sunlu_pla_pla-metagrey_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metagrey_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metagrey_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metagrey_1000_175_p": null,
+        "sunlu_pla_pla-metagrey_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metagrey_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metagrey_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metagrey_1000_175_p": "glossy",
+        "sunlu_pla_pla-metagrey_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metagrey_1000_175_p": null,
+        "sunlu_pla_pla-metagrey_1000_175_p": [
+            "DLZ-US-SL-PLAMT-GY-1KG",
+            "DLZ-EU-SL-PLAMT-GY-1KG",
+            "DLZ-AU-SL-PLAMT-GY-1KG",
+            "DLZ-CA-SL-PLAMT-GY-1KG"
+        ]
+    }
 }
 ```
 
@@ -1829,63 +1679,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metaiceblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metaiceblue_1000_175_p`|`Meta {color_name}`|`Ice Blue`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metaiceblue_1000_175_p`|`PLA-Meta {color_name}`|`Ice Blue`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metaiceblue_1000_175_p`     | `Meta {color_name}`     | `Ice Blue`   | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metaiceblue_1000_175_p` | `PLA-Meta {color_name}` | `Ice Blue`   | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metaiceblue_1000_175_p": 1.22,
-    "sunlu_pla_pla-metaiceblue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metaiceblue_1000_175_p": 130.0,
-    "sunlu_pla_pla-metaiceblue_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metaiceblue_1000_175_p": "9FECF7",
-    "sunlu_pla_pla-metaiceblue_1000_175_p": "67D2DF"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metaiceblue_1000_175_p": null,
-    "sunlu_pla_pla-metaiceblue_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metaiceblue_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metaiceblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metaiceblue_1000_175_p": null,
-    "sunlu_pla_pla-metaiceblue_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metaiceblue_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metaiceblue_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metaiceblue_1000_175_p": "glossy",
-    "sunlu_pla_pla-metaiceblue_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metaiceblue_1000_175_p": null,
-    "sunlu_pla_pla-metaiceblue_1000_175_p": [
-      "DLZ-US-SL-PLAMT-IB-1KG",
-      "DLZ-EU-SL-PLAMT-IB-1KG",
-      "DLZ-AU-SL-PLAMT-IB-1KG",
-      "DLZ-CA-SL-PLAMT-IB-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metaiceblue_1000_175_p": 1.22,
+        "sunlu_pla_pla-metaiceblue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metaiceblue_1000_175_p": 130.0,
+        "sunlu_pla_pla-metaiceblue_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metaiceblue_1000_175_p": "9FECF7",
+        "sunlu_pla_pla-metaiceblue_1000_175_p": "67D2DF"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metaiceblue_1000_175_p": null,
+        "sunlu_pla_pla-metaiceblue_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metaiceblue_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metaiceblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metaiceblue_1000_175_p": null,
+        "sunlu_pla_pla-metaiceblue_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metaiceblue_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metaiceblue_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metaiceblue_1000_175_p": "glossy",
+        "sunlu_pla_pla-metaiceblue_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metaiceblue_1000_175_p": null,
+        "sunlu_pla_pla-metaiceblue_1000_175_p": [
+            "DLZ-US-SL-PLAMT-IB-1KG",
+            "DLZ-EU-SL-PLAMT-IB-1KG",
+            "DLZ-AU-SL-PLAMT-IB-1KG",
+            "DLZ-CA-SL-PLAMT-IB-1KG"
+        ]
+    }
 }
 ```
 
@@ -1893,54 +1738,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metalemonyellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metalemonyellow_1000_175_p`|`Meta {color_name}`|`Lemon Yellow`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metalemonyellow_1000_175_p`|`PLA-Meta {color_name}`|`Lemon Yellow`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                         | Source template         | Source color   | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ----------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metalemonyellow_1000_175_p`     | `Meta {color_name}`     | `Lemon Yellow` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metalemonyellow_1000_175_p` | `PLA-Meta {color_name}` | `Lemon Yellow` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metalemonyellow_1000_175_p": 1.22,
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metalemonyellow_1000_175_p": 130.0,
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metalemonyellow_1000_175_p": "FBF9AF",
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": "F0EC74"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metalemonyellow_1000_175_p": null,
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metalemonyellow_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metalemonyellow_1000_175_p": null,
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metalemonyellow_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metalemonyellow_1000_175_p": "glossy",
-    "sunlu_pla_pla-metalemonyellow_1000_175_p": null
-  }
+    "density": {
+        "sunlu_pla_metalemonyellow_1000_175_p": 1.22,
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metalemonyellow_1000_175_p": 130.0,
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metalemonyellow_1000_175_p": "FBF9AF",
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": "F0EC74"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metalemonyellow_1000_175_p": null,
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metalemonyellow_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metalemonyellow_1000_175_p": null,
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metalemonyellow_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metalemonyellow_1000_175_p": "glossy",
+        "sunlu_pla_pla-metalemonyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -1948,54 +1788,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metamintgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metamintgreen_1000_175_p`|`Meta {color_name}`|`Mint Green`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metamintgreen_1000_175_p`|`PLA-Meta {color_name}`|`Mint Green`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metamintgreen_1000_175_p`     | `Meta {color_name}`     | `Mint Green` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metamintgreen_1000_175_p` | `PLA-Meta {color_name}` | `Mint Green` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metamintgreen_1000_175_p": 1.22,
-    "sunlu_pla_pla-metamintgreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metamintgreen_1000_175_p": 130.0,
-    "sunlu_pla_pla-metamintgreen_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metamintgreen_1000_175_p": "03CCB5",
-    "sunlu_pla_pla-metamintgreen_1000_175_p": "A8D5BA"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metamintgreen_1000_175_p": null,
-    "sunlu_pla_pla-metamintgreen_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metamintgreen_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metamintgreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metamintgreen_1000_175_p": null,
-    "sunlu_pla_pla-metamintgreen_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metamintgreen_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metamintgreen_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metamintgreen_1000_175_p": "glossy",
-    "sunlu_pla_pla-metamintgreen_1000_175_p": null
-  }
+    "density": {
+        "sunlu_pla_metamintgreen_1000_175_p": 1.22,
+        "sunlu_pla_pla-metamintgreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metamintgreen_1000_175_p": 130.0,
+        "sunlu_pla_pla-metamintgreen_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metamintgreen_1000_175_p": "03CCB5",
+        "sunlu_pla_pla-metamintgreen_1000_175_p": "A8D5BA"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metamintgreen_1000_175_p": null,
+        "sunlu_pla_pla-metamintgreen_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metamintgreen_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metamintgreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metamintgreen_1000_175_p": null,
+        "sunlu_pla_pla-metamintgreen_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metamintgreen_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metamintgreen_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metamintgreen_1000_175_p": "glossy",
+        "sunlu_pla_pla-metamintgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -2003,62 +1838,57 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metaolivegreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metaolivegreen_1000_175_p`|`Meta {color_name}`|`Olive Green`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metaolivegreen_1000_175_p`|`PLA-Meta {color_name}`|`Olive Green`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metaolivegreen_1000_175_p`     | `Meta {color_name}`     | `Olive Green` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metaolivegreen_1000_175_p` | `PLA-Meta {color_name}` | `Olive Green` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metaolivegreen_1000_175_p": 1.22,
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metaolivegreen_1000_175_p": 130.0,
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metaolivegreen_1000_175_p": "5A6D3D",
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": "BAB86C"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metaolivegreen_1000_175_p": null,
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metaolivegreen_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metaolivegreen_1000_175_p": null,
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metaolivegreen_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metaolivegreen_1000_175_p": "glossy",
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metaolivegreen_1000_175_p": null,
-    "sunlu_pla_pla-metaolivegreen_1000_175_p": [
-      "DLZ-AU-SL-PLAMT-OG-1KG",
-      "DLZ-CA-SL-PLAMT-OG-1KG",
-      "DLZ-EU-SL-PLAMT-OG-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metaolivegreen_1000_175_p": 1.22,
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metaolivegreen_1000_175_p": 130.0,
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metaolivegreen_1000_175_p": "5A6D3D",
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": "BAB86C"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metaolivegreen_1000_175_p": null,
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metaolivegreen_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metaolivegreen_1000_175_p": null,
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metaolivegreen_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metaolivegreen_1000_175_p": "glossy",
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metaolivegreen_1000_175_p": null,
+        "sunlu_pla_pla-metaolivegreen_1000_175_p": [
+            "DLZ-AU-SL-PLAMT-OG-1KG",
+            "DLZ-CA-SL-PLAMT-OG-1KG",
+            "DLZ-EU-SL-PLAMT-OG-1KG"
+        ]
+    }
 }
 ```
 
@@ -2066,64 +1896,59 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metasakurapink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metasakurapink_1000_175_p`|`Meta {color_name}`|`Sakura Pink`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metasakurapink_1000_175_p`|`PLA-Meta {color_name}`|`Sakura Pink`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metasakurapink_1000_175_p`     | `Meta {color_name}`     | `Sakura Pink` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metasakurapink_1000_175_p` | `PLA-Meta {color_name}` | `Sakura Pink` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metasakurapink_1000_175_p": 1.22,
-    "sunlu_pla_pla-metasakurapink_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metasakurapink_1000_175_p": 130.0,
-    "sunlu_pla_pla-metasakurapink_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metasakurapink_1000_175_p": "FDD4DE",
-    "sunlu_pla_pla-metasakurapink_1000_175_p": "F2D4D7"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metasakurapink_1000_175_p": null,
-    "sunlu_pla_pla-metasakurapink_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metasakurapink_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metasakurapink_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metasakurapink_1000_175_p": null,
-    "sunlu_pla_pla-metasakurapink_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metasakurapink_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metasakurapink_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metasakurapink_1000_175_p": "glossy",
-    "sunlu_pla_pla-metasakurapink_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metasakurapink_1000_175_p": null,
-    "sunlu_pla_pla-metasakurapink_1000_175_p": [
-      "DLZ-AU-SL-PLAMT-SP-1KG",
-      "DLZ-CA-SL-PLAMT-PK-1KG",
-      "DLZ-CA-SL-PLAMT-SP-1KG",
-      "DLZ-EU-SL-PLAMT-SP-1KG",
-      "DLZ-US-SL-PLAMT-PK-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metasakurapink_1000_175_p": 1.22,
+        "sunlu_pla_pla-metasakurapink_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metasakurapink_1000_175_p": 130.0,
+        "sunlu_pla_pla-metasakurapink_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metasakurapink_1000_175_p": "FDD4DE",
+        "sunlu_pla_pla-metasakurapink_1000_175_p": "F2D4D7"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metasakurapink_1000_175_p": null,
+        "sunlu_pla_pla-metasakurapink_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metasakurapink_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metasakurapink_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metasakurapink_1000_175_p": null,
+        "sunlu_pla_pla-metasakurapink_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metasakurapink_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metasakurapink_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metasakurapink_1000_175_p": "glossy",
+        "sunlu_pla_pla-metasakurapink_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metasakurapink_1000_175_p": null,
+        "sunlu_pla_pla-metasakurapink_1000_175_p": [
+            "DLZ-AU-SL-PLAMT-SP-1KG",
+            "DLZ-CA-SL-PLAMT-PK-1KG",
+            "DLZ-CA-SL-PLAMT-SP-1KG",
+            "DLZ-EU-SL-PLAMT-SP-1KG",
+            "DLZ-US-SL-PLAMT-PK-1KG"
+        ]
+    }
 }
 ```
 
@@ -2131,54 +1956,49 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metaskyblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metaskyblue_1000_175_p`|`Meta {color_name}`|`Sky Blue`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metaskyblue_1000_175_p`|`PLA-Meta {color_name}`|`Sky Blue`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------------- | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metaskyblue_1000_175_p`     | `Meta {color_name}`     | `Sky Blue`   | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metaskyblue_1000_175_p` | `PLA-Meta {color_name}` | `Sky Blue`   | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metaskyblue_1000_175_p": 1.22,
-    "sunlu_pla_pla-metaskyblue_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metaskyblue_1000_175_p": 130.0,
-    "sunlu_pla_pla-metaskyblue_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metaskyblue_1000_175_p": "0AB4E5",
-    "sunlu_pla_pla-metaskyblue_1000_175_p": "00B5E2"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metaskyblue_1000_175_p": null,
-    "sunlu_pla_pla-metaskyblue_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metaskyblue_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metaskyblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metaskyblue_1000_175_p": null,
-    "sunlu_pla_pla-metaskyblue_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metaskyblue_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metaskyblue_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metaskyblue_1000_175_p": "glossy",
-    "sunlu_pla_pla-metaskyblue_1000_175_p": null
-  }
+    "density": {
+        "sunlu_pla_metaskyblue_1000_175_p": 1.22,
+        "sunlu_pla_pla-metaskyblue_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metaskyblue_1000_175_p": 130.0,
+        "sunlu_pla_pla-metaskyblue_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metaskyblue_1000_175_p": "0AB4E5",
+        "sunlu_pla_pla-metaskyblue_1000_175_p": "00B5E2"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metaskyblue_1000_175_p": null,
+        "sunlu_pla_pla-metaskyblue_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metaskyblue_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metaskyblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metaskyblue_1000_175_p": null,
+        "sunlu_pla_pla-metaskyblue_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metaskyblue_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metaskyblue_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metaskyblue_1000_175_p": "glossy",
+        "sunlu_pla_pla-metaskyblue_1000_175_p": null
+    }
 }
 ```
 
@@ -2186,62 +2006,57 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metasunnyorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metasunnyorange_1000_175_p`|`Meta {color_name}`|`Sunny Orange`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metasunnyorange_1000_175_p`|`PLA-Meta {color_name}`|`Sunny Orange`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                         | Source template         | Source color   | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ----------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metasunnyorange_1000_175_p`     | `Meta {color_name}`     | `Sunny Orange` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metasunnyorange_1000_175_p` | `PLA-Meta {color_name}` | `Sunny Orange` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metasunnyorange_1000_175_p": 1.22,
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metasunnyorange_1000_175_p": 130.0,
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metasunnyorange_1000_175_p": "FC8B4C",
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": "FF8A00"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metasunnyorange_1000_175_p": null,
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metasunnyorange_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metasunnyorange_1000_175_p": null,
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metasunnyorange_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metasunnyorange_1000_175_p": "glossy",
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metasunnyorange_1000_175_p": null,
-    "sunlu_pla_pla-metasunnyorange_1000_175_p": [
-      "DLZ-AU-SL-PLAMT-SO-1KG",
-      "DLZ-CA-SL-PLAMT-SO-1KG",
-      "DLZ-EU-SL-PLAMT-SO-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metasunnyorange_1000_175_p": 1.22,
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metasunnyorange_1000_175_p": 130.0,
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metasunnyorange_1000_175_p": "FC8B4C",
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": "FF8A00"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metasunnyorange_1000_175_p": null,
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metasunnyorange_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metasunnyorange_1000_175_p": null,
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metasunnyorange_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metasunnyorange_1000_175_p": "glossy",
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metasunnyorange_1000_175_p": null,
+        "sunlu_pla_pla-metasunnyorange_1000_175_p": [
+            "DLZ-AU-SL-PLAMT-SO-1KG",
+            "DLZ-CA-SL-PLAMT-SO-1KG",
+            "DLZ-EU-SL-PLAMT-SO-1KG"
+        ]
+    }
 }
 ```
 
@@ -2249,63 +2064,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metataropurple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metataropurple_1000_175_p`|`Meta {color_name}`|`Taro Purple`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metataropurple_1000_175_p`|`PLA-Meta {color_name}`|`Taro Purple`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                        | Source template         | Source color  | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | ----------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metataropurple_1000_175_p`     | `Meta {color_name}`     | `Taro Purple` | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metataropurple_1000_175_p` | `PLA-Meta {color_name}` | `Taro Purple` | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metataropurple_1000_175_p": 1.22,
-    "sunlu_pla_pla-metataropurple_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metataropurple_1000_175_p": 130.0,
-    "sunlu_pla_pla-metataropurple_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_pla_metataropurple_1000_175_p": "AF98DF",
-    "sunlu_pla_pla-metataropurple_1000_175_p": "A54DCF"
-  },
-  "extruder_temp": {
-    "sunlu_pla_metataropurple_1000_175_p": null,
-    "sunlu_pla_pla-metataropurple_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metataropurple_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metataropurple_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metataropurple_1000_175_p": null,
-    "sunlu_pla_pla-metataropurple_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metataropurple_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metataropurple_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metataropurple_1000_175_p": "glossy",
-    "sunlu_pla_pla-metataropurple_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metataropurple_1000_175_p": null,
-    "sunlu_pla_pla-metataropurple_1000_175_p": [
-      "DLZ-US-SL-PLAMT-TOP-1KG",
-      "DLZ-EU-SL-PLAMT-TOP-1KG",
-      "DLZ-AU-SL-PLAMT-TOP-1KG",
-      "DLZ-CA-SL-PLAMT-TOP-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metataropurple_1000_175_p": 1.22,
+        "sunlu_pla_pla-metataropurple_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metataropurple_1000_175_p": 130.0,
+        "sunlu_pla_pla-metataropurple_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_pla_metataropurple_1000_175_p": "AF98DF",
+        "sunlu_pla_pla-metataropurple_1000_175_p": "A54DCF"
+    },
+    "extruder_temp": {
+        "sunlu_pla_metataropurple_1000_175_p": null,
+        "sunlu_pla_pla-metataropurple_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metataropurple_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metataropurple_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metataropurple_1000_175_p": null,
+        "sunlu_pla_pla-metataropurple_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metataropurple_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metataropurple_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metataropurple_1000_175_p": "glossy",
+        "sunlu_pla_pla-metataropurple_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metataropurple_1000_175_p": null,
+        "sunlu_pla_pla-metataropurple_1000_175_p": [
+            "DLZ-US-SL-PLAMT-TOP-1KG",
+            "DLZ-EU-SL-PLAMT-TOP-1KG",
+            "DLZ-AU-SL-PLAMT-TOP-1KG",
+            "DLZ-CA-SL-PLAMT-TOP-1KG"
+        ]
+    }
 }
 ```
 
@@ -2313,59 +2123,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_metawhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_metawhite_1000_175_p`|`Meta {color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True|
-|`sunlu_pla_pla-metawhite_1000_175_p`|`PLA-Meta {color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False|
+| ID                                   | Source template         | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ----------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_metawhite_1000_175_p`     | `Meta {color_name}`     | `White`      | {"source_file": "sunlu.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / True   |
+| `sunlu_pla_pla-metawhite_1000_175_p` | `PLA-Meta {color_name}` | `White`      | {"source_file": "sunlu.json", "definition_index": 48, "weights": 6, "diameters": 2, "colors": 27, "compiled_records": 324} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_metawhite_1000_175_p": 1.22,
-    "sunlu_pla_pla-metawhite_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "sunlu_pla_metawhite_1000_175_p": 130.0,
-    "sunlu_pla_pla-metawhite_1000_175_p": 215
-  },
-  "extruder_temp": {
-    "sunlu_pla_metawhite_1000_175_p": null,
-    "sunlu_pla_pla-metawhite_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_metawhite_1000_175_p": [
-      185,
-      225
-    ],
-    "sunlu_pla_pla-metawhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_metawhite_1000_175_p": null,
-    "sunlu_pla_pla-metawhite_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "sunlu_pla_metawhite_1000_175_p": [
-      50,
-      60
-    ],
-    "sunlu_pla_pla-metawhite_1000_175_p": null
-  },
-  "finish": {
-    "sunlu_pla_metawhite_1000_175_p": "glossy",
-    "sunlu_pla_pla-metawhite_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_metawhite_1000_175_p": null,
-    "sunlu_pla_pla-metawhite_1000_175_p": [
-      "DLZ-US-SL-PLAMT-WT-1KG",
-      "DLZ-EU-SL-PLAMT-WT-1KG",
-      "DLZ-AU-SL-PLAMT-WT-1KG",
-      "DLZ-CA-SL-PLAMT-WT-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_pla_metawhite_1000_175_p": 1.22,
+        "sunlu_pla_pla-metawhite_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "sunlu_pla_metawhite_1000_175_p": 130.0,
+        "sunlu_pla_pla-metawhite_1000_175_p": 215
+    },
+    "extruder_temp": {
+        "sunlu_pla_metawhite_1000_175_p": null,
+        "sunlu_pla_pla-metawhite_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_metawhite_1000_175_p": [185, 225],
+        "sunlu_pla_pla-metawhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_metawhite_1000_175_p": null,
+        "sunlu_pla_pla-metawhite_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "sunlu_pla_metawhite_1000_175_p": [50, 60],
+        "sunlu_pla_pla-metawhite_1000_175_p": null
+    },
+    "finish": {
+        "sunlu_pla_metawhite_1000_175_p": "glossy",
+        "sunlu_pla_pla-metawhite_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_metawhite_1000_175_p": null,
+        "sunlu_pla_pla-metawhite_1000_175_p": [
+            "DLZ-US-SL-PLAMT-WT-1KG",
+            "DLZ-EU-SL-PLAMT-WT-1KG",
+            "DLZ-AU-SL-PLAMT-WT-1KG",
+            "DLZ-CA-SL-PLAMT-WT-1KG"
+        ]
+    }
 }
 ```
 
@@ -2373,29 +2178,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plamattegray_1000_175_p`|`PLA Matte {color_name}`|`Gray`|{"source_file": "sunlu.json", "definition_index": 46, "weights": 1, "diameters": 1, "colors": 17, "compiled_records": 17} / False|
-|`sunlu_pla_plamattegrey_1000_175_p`|`PLA Matte {color_name}`|`Grey`|{"source_file": "sunlu.json", "definition_index": 46, "weights": 1, "diameters": 1, "colors": 17, "compiled_records": 17} / False|
-
-
+| ID                                  | Source template          | Source color | Axes / upstream                                                                                                                   |
+| ----------------------------------- | ------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plamattegray_1000_175_p` | `PLA Matte {color_name}` | `Gray`       | {"source_file": "sunlu.json", "definition_index": 46, "weights": 1, "diameters": 1, "colors": 17, "compiled_records": 17} / False |
+| `sunlu_pla_plamattegrey_1000_175_p` | `PLA Matte {color_name}` | `Grey`       | {"source_file": "sunlu.json", "definition_index": 46, "weights": 1, "diameters": 1, "colors": 17, "compiled_records": 17} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plamattegray_1000_175_p": "6A6C6E",
-    "sunlu_pla_plamattegrey_1000_175_p": "808080"
-  },
-  "codes": {
-    "sunlu_pla_plamattegray_1000_175_p": null,
-    "sunlu_pla_plamattegrey_1000_175_p": [
-      "DLZ-US-SL-PLAYG-GY-1KG",
-      "DLZ-EU-SL-PLAYG-GY-1KG",
-      "DLZ-AU-SL-PLAYG-GY-1KG",
-      "DLZ-CA-SL-PLAYG-GY-1KG"
-    ]
-  }
+    "color_hex": {
+        "sunlu_pla_plamattegray_1000_175_p": "6A6C6E",
+        "sunlu_pla_plamattegrey_1000_175_p": "808080"
+    },
+    "codes": {
+        "sunlu_pla_plamattegray_1000_175_p": null,
+        "sunlu_pla_plamattegrey_1000_175_p": [
+            "DLZ-US-SL-PLAYG-GY-1KG",
+            "DLZ-EU-SL-PLAYG-GY-1KG",
+            "DLZ-AU-SL-PLAYG-GY-1KG",
+            "DLZ-CA-SL-PLAYG-GY-1KG"
+        ]
+    }
 }
 ```
 
@@ -2403,63 +2207,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_red_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                            | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plared_1000_175_p` | `PLA {color_name}` | `Red`        | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_plared_1000_175_p": 1.26,
-    "sunlu_pla_red_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_pla_plared_1000_175_p": 215,
-    "sunlu_pla_red_1000_175_p": 162.0
-  },
-  "color_hex": {
-    "sunlu_pla_plared_1000_175_p": "F61F1F",
-    "sunlu_pla_red_1000_175_p": "AC3638"
-  },
-  "extruder_temp": {
-    "sunlu_pla_plared_1000_175_p": null,
-    "sunlu_pla_red_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_plared_1000_175_p": [
-      190,
-      230
-    ],
-    "sunlu_pla_red_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_plared_1000_175_p": null,
-    "sunlu_pla_red_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "sunlu_pla_plared_1000_175_p": [
-      50,
-      70
-    ],
-    "sunlu_pla_red_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_plared_1000_175_p": [
-      "DLZ-US-SL-PLA-RD-1KG",
-      "DLZ-EU-SL-PLA-RD-1KG",
-      "DLZ-AU-SL-PLA-RD-1KG",
-      "DLZ-CA-SL-PLA-RD-1KG"
-    ],
-    "sunlu_pla_red_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_pla_plared_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-    "sunlu_pla_red_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "density": {
+        "sunlu_pla_plared_1000_175_p": 1.26,
+        "sunlu_pla_red_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_pla_plared_1000_175_p": 215,
+        "sunlu_pla_red_1000_175_p": 162.0
+    },
+    "color_hex": {
+        "sunlu_pla_plared_1000_175_p": "F61F1F",
+        "sunlu_pla_red_1000_175_p": "AC3638"
+    },
+    "extruder_temp": {
+        "sunlu_pla_plared_1000_175_p": null,
+        "sunlu_pla_red_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_plared_1000_175_p": [190, 230],
+        "sunlu_pla_red_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_plared_1000_175_p": null,
+        "sunlu_pla_red_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "sunlu_pla_plared_1000_175_p": [50, 70],
+        "sunlu_pla_red_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_plared_1000_175_p": [
+            "DLZ-US-SL-PLA-RD-1KG",
+            "DLZ-EU-SL-PLA-RD-1KG",
+            "DLZ-AU-SL-PLA-RD-1KG",
+            "DLZ-CA-SL-PLA-RD-1KG"
+        ],
+        "sunlu_pla_red_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_pla_plared_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
+        "sunlu_pla_red_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -2467,29 +2266,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_5000_175_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_5000_175_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_5000_175_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_5000_175_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_5000_175_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_5000_175_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_5000_175_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_5000_175_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_5000_175_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_5000_175_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_5000_175_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_5000_175_p": null
+    }
 }
 ```
 
@@ -2497,29 +2295,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_1000_285_r`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_1000_285_r`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_1000_285_r` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_1000_285_r`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_1000_285_r": "EAD8AB",
-    "sunlu_pla_plaskinbeige_1000_285_r": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_1000_285_r": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_1000_285_r": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_1000_285_r": "EAD8AB",
+        "sunlu_pla_plaskinbeige_1000_285_r": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_1000_285_r": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_1000_285_r": null
+    }
 }
 ```
 
@@ -2527,29 +2324,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_3000_285_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_3000_285_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_3000_285_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_3000_285_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_3000_285_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_3000_285_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_3000_285_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_3000_285_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_3000_285_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_3000_285_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_3000_285_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_3000_285_p": null
+    }
 }
 ```
 
@@ -2557,29 +2353,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_500_175_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_500_175_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                   | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_500_175_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_500_175_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_500_175_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_500_175_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_500_175_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_500_175_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_500_175_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_500_175_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_500_175_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_500_175_p": null
+    }
 }
 ```
 
@@ -2587,29 +2382,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_2000_175_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_2000_175_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_2000_175_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_2000_175_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_2000_175_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_2000_175_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_2000_175_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_2000_175_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_2000_175_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_2000_175_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_2000_175_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_2000_175_p": null
+    }
 }
 ```
 
@@ -2617,29 +2411,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_2000_285_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_2000_285_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_2000_285_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_2000_285_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_2000_285_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_2000_285_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_2000_285_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_2000_285_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_2000_285_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_2000_285_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_2000_285_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_2000_285_p": null
+    }
 }
 ```
 
@@ -2647,29 +2440,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_1000_175_r`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_1000_175_r`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_1000_175_r` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_1000_175_r`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_1000_175_r": "EAD8AB",
-    "sunlu_pla_plaskinbeige_1000_175_r": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_1000_175_r": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_1000_175_r": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_1000_175_r": "EAD8AB",
+        "sunlu_pla_plaskinbeige_1000_175_r": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_1000_175_r": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_1000_175_r": null
+    }
 }
 ```
 
@@ -2677,29 +2469,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_250_285_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_250_285_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                   | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_250_285_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_250_285_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_250_285_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_250_285_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_250_285_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_250_285_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_250_285_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_250_285_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_250_285_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_250_285_p": null
+    }
 }
 ```
 
@@ -2707,29 +2498,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_250_175_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_250_175_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                   | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_250_175_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_250_175_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_250_175_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_250_175_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_250_175_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_250_175_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_250_175_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_250_175_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_250_175_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_250_175_p": null
+    }
 }
 ```
 
@@ -2737,29 +2527,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_1000_175_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_1000_175_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_1000_175_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_1000_175_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_1000_175_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_1000_175_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_1000_175_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_1000_175_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_1000_175_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_1000_175_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_1000_175_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_1000_175_p": null
+    }
 }
 ```
 
@@ -2767,29 +2556,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_5000_285_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_5000_285_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_5000_285_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_5000_285_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_5000_285_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_5000_285_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_5000_285_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_5000_285_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_5000_285_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_5000_285_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_5000_285_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_5000_285_p": null
+    }
 }
 ```
 
@@ -2797,29 +2585,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_1000_285_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_1000_285_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_1000_285_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_1000_285_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_1000_285_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_1000_285_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_1000_285_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_1000_285_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_1000_285_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_1000_285_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_1000_285_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_1000_285_p": null
+    }
 }
 ```
 
@@ -2827,29 +2614,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_3000_175_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_3000_175_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                    | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_3000_175_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_3000_175_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_3000_175_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_3000_175_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_3000_175_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_3000_175_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_3000_175_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_3000_175_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_3000_175_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_3000_175_p": null
+    }
 }
 ```
 
@@ -2857,29 +2643,28 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plaskin(beige)_500_285_p`|`PLA {color_name}`|`Skin(Beige)`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_plaskinbeige_500_285_p`|`PLA {color_name}`|`Skin Beige`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-
-
+| ID                                   | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| ------------------------------------ | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plaskin(beige)_500_285_p` | `PLA {color_name}` | `Skin(Beige)` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_plaskinbeige_500_285_p`   | `PLA {color_name}` | `Skin Beige`  | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "sunlu_pla_plaskin(beige)_500_285_p": "EAD8AB",
-    "sunlu_pla_plaskinbeige_500_285_p": "FEC8A4"
-  },
-  "codes": {
-    "sunlu_pla_plaskin(beige)_500_285_p": [
-      "DLZ-AU-SL-PLA-SK-1KG",
-      "DLZ-CA-SL-PLA-SK-1KG",
-      "DLZ-EU-SL-PLA-SK-1KG",
-      "DLZ-US-SL-PLA-SK-1KG"
-    ],
-    "sunlu_pla_plaskinbeige_500_285_p": null
-  }
+    "color_hex": {
+        "sunlu_pla_plaskin(beige)_500_285_p": "EAD8AB",
+        "sunlu_pla_plaskinbeige_500_285_p": "FEC8A4"
+    },
+    "codes": {
+        "sunlu_pla_plaskin(beige)_500_285_p": [
+            "DLZ-AU-SL-PLA-SK-1KG",
+            "DLZ-CA-SL-PLA-SK-1KG",
+            "DLZ-EU-SL-PLA-SK-1KG",
+            "DLZ-US-SL-PLA-SK-1KG"
+        ],
+        "sunlu_pla_plaskinbeige_500_285_p": null
+    }
 }
 ```
 
@@ -2887,61 +2672,56 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_sunnyorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plasunnyorange_1000_175_p`|`PLA {color_name}`|`Sunny Orange`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_sunnyorange_1000_175_p`|`{color_name}`|`Sunny Orange`|{"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                    | Source template    | Source color   | Axes / upstream                                                                                                                    |
+| ------------------------------------- | ------------------ | -------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plasunnyorange_1000_175_p` | `PLA {color_name}` | `Sunny Orange` | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_sunnyorange_1000_175_p`    | `{color_name}`     | `Sunny Orange` | {"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_plasunnyorange_1000_175_p": 1.26,
-    "sunlu_pla_sunnyorange_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_pla_plasunnyorange_1000_175_p": 215,
-    "sunlu_pla_sunnyorange_1000_175_p": 162.0
-  },
-  "color_hex": {
-    "sunlu_pla_plasunnyorange_1000_175_p": "FF8A00",
-    "sunlu_pla_sunnyorange_1000_175_p": "D8631E"
-  },
-  "extruder_temp": {
-    "sunlu_pla_plasunnyorange_1000_175_p": null,
-    "sunlu_pla_sunnyorange_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_plasunnyorange_1000_175_p": [
-      190,
-      230
-    ],
-    "sunlu_pla_sunnyorange_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_plasunnyorange_1000_175_p": null,
-    "sunlu_pla_sunnyorange_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "sunlu_pla_plasunnyorange_1000_175_p": [
-      50,
-      70
-    ],
-    "sunlu_pla_sunnyorange_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_plasunnyorange_1000_175_p": [
-      "DLZ-US-SL-PLA-SO-1KG",
-      "DLZ-EU-SL-PLA-SO-1KG"
-    ],
-    "sunlu_pla_sunnyorange_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_pla_plasunnyorange_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-    "sunlu_pla_sunnyorange_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "density": {
+        "sunlu_pla_plasunnyorange_1000_175_p": 1.26,
+        "sunlu_pla_sunnyorange_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_pla_plasunnyorange_1000_175_p": 215,
+        "sunlu_pla_sunnyorange_1000_175_p": 162.0
+    },
+    "color_hex": {
+        "sunlu_pla_plasunnyorange_1000_175_p": "FF8A00",
+        "sunlu_pla_sunnyorange_1000_175_p": "D8631E"
+    },
+    "extruder_temp": {
+        "sunlu_pla_plasunnyorange_1000_175_p": null,
+        "sunlu_pla_sunnyorange_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_plasunnyorange_1000_175_p": [190, 230],
+        "sunlu_pla_sunnyorange_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_plasunnyorange_1000_175_p": null,
+        "sunlu_pla_sunnyorange_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "sunlu_pla_plasunnyorange_1000_175_p": [50, 70],
+        "sunlu_pla_sunnyorange_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_plasunnyorange_1000_175_p": [
+            "DLZ-US-SL-PLA-SO-1KG",
+            "DLZ-EU-SL-PLA-SO-1KG"
+        ],
+        "sunlu_pla_sunnyorange_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_pla_plasunnyorange_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
+        "sunlu_pla_sunnyorange_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -2949,63 +2729,58 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_pla_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False|
-|`sunlu_pla_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_pla_plawhite_1000_175_p` | `PLA {color_name}` | `White`      | {"source_file": "sunlu.json", "definition_index": 39, "weights": 7, "diameters": 2, "colors": 56, "compiled_records": 784} / False |
+| `sunlu_pla_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "sunlu.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_pla_plawhite_1000_175_p": 1.26,
-    "sunlu_pla_white_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "sunlu_pla_plawhite_1000_175_p": 215,
-    "sunlu_pla_white_1000_175_p": 162.0
-  },
-  "color_hex": {
-    "sunlu_pla_plawhite_1000_175_p": "FFFFFF",
-    "sunlu_pla_white_1000_175_p": "C7CDD7"
-  },
-  "extruder_temp": {
-    "sunlu_pla_plawhite_1000_175_p": null,
-    "sunlu_pla_white_1000_175_p": 210
-  },
-  "extruder_temp_range": {
-    "sunlu_pla_plawhite_1000_175_p": [
-      190,
-      230
-    ],
-    "sunlu_pla_white_1000_175_p": null
-  },
-  "bed_temp": {
-    "sunlu_pla_plawhite_1000_175_p": null,
-    "sunlu_pla_white_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "sunlu_pla_plawhite_1000_175_p": [
-      50,
-      70
-    ],
-    "sunlu_pla_white_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_pla_plawhite_1000_175_p": [
-      "DLZ-US-SL-PLA-WT-1KG",
-      "DLZ-EU-SL-PLA-WT-1KG",
-      "DLZ-AU-SL-PLA-WT-1KG",
-      "DLZ-CA-SL-PLA-WT-1KG"
-    ],
-    "sunlu_pla_white_1000_175_p": null
-  },
-  "tds_url": {
-    "sunlu_pla_plawhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-    "sunlu_pla_white_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
-  }
+    "density": {
+        "sunlu_pla_plawhite_1000_175_p": 1.26,
+        "sunlu_pla_white_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "sunlu_pla_plawhite_1000_175_p": 215,
+        "sunlu_pla_white_1000_175_p": 162.0
+    },
+    "color_hex": {
+        "sunlu_pla_plawhite_1000_175_p": "FFFFFF",
+        "sunlu_pla_white_1000_175_p": "C7CDD7"
+    },
+    "extruder_temp": {
+        "sunlu_pla_plawhite_1000_175_p": null,
+        "sunlu_pla_white_1000_175_p": 210
+    },
+    "extruder_temp_range": {
+        "sunlu_pla_plawhite_1000_175_p": [190, 230],
+        "sunlu_pla_white_1000_175_p": null
+    },
+    "bed_temp": {
+        "sunlu_pla_plawhite_1000_175_p": null,
+        "sunlu_pla_white_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "sunlu_pla_plawhite_1000_175_p": [50, 70],
+        "sunlu_pla_white_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_pla_plawhite_1000_175_p": [
+            "DLZ-US-SL-PLA-WT-1KG",
+            "DLZ-EU-SL-PLA-WT-1KG",
+            "DLZ-AU-SL-PLA-WT-1KG",
+            "DLZ-CA-SL-PLA-WT-1KG"
+        ],
+        "sunlu_pla_white_1000_175_p": null
+    },
+    "tds_url": {
+        "sunlu_pla_plawhite_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
+        "sunlu_pla_white_1000_175_p": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PETG-TDS.pdf"
+    }
 }
 ```
 
@@ -3013,58 +2788,50 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_tpu_silkblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_tpu_silkblack_1000_175_p`|`Silk {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`sunlu_tpu_tpusilkblack_1000_175_p`|`TPU Silk {color_name}`|`Black`|{"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False|
+| ID                                  | Source template         | Source color | Axes / upstream                                                                                                                  |
+| ----------------------------------- | ----------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_tpu_silkblack_1000_175_p`    | `Silk {color_name}`     | `Black`      | {"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True    |
+| `sunlu_tpu_tpusilkblack_1000_175_p` | `TPU Silk {color_name}` | `Black`      | {"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_tpu_silkblack_1000_175_p": 1.24,
-    "sunlu_tpu_tpusilkblack_1000_175_p": 1.07
-  },
-  "spool_weight": {
-    "sunlu_tpu_silkblack_1000_175_p": 130,
-    "sunlu_tpu_tpusilkblack_1000_175_p": 215
-  },
-  "extruder_temp": {
-    "sunlu_tpu_silkblack_1000_175_p": 220,
-    "sunlu_tpu_tpusilkblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_tpu_silkblack_1000_175_p": null,
-    "sunlu_tpu_tpusilkblack_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "sunlu_tpu_silkblack_1000_175_p": [
-      0,
-      0
-    ],
-    "sunlu_tpu_tpusilkblack_1000_175_p": [
-      30,
-      60
-    ]
-  },
-  "finish": {
-    "sunlu_tpu_silkblack_1000_175_p": "glossy",
-    "sunlu_tpu_tpusilkblack_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_tpu_silkblack_1000_175_p": null,
-    "sunlu_tpu_tpusilkblack_1000_175_p": [
-      "DLZ-US-SL-TPUSK-BK-1KG",
-      "DLZ-EU-SL-TPUSK-BK-1KG",
-      "DLZ-AU-SL-TPUSK-BK-1KG",
-      "DLZ-CA-SL-TPUSK-BK-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_tpu_silkblack_1000_175_p": 1.24,
+        "sunlu_tpu_tpusilkblack_1000_175_p": 1.07
+    },
+    "spool_weight": {
+        "sunlu_tpu_silkblack_1000_175_p": 130,
+        "sunlu_tpu_tpusilkblack_1000_175_p": 215
+    },
+    "extruder_temp": {
+        "sunlu_tpu_silkblack_1000_175_p": 220,
+        "sunlu_tpu_tpusilkblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_tpu_silkblack_1000_175_p": null,
+        "sunlu_tpu_tpusilkblack_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "sunlu_tpu_silkblack_1000_175_p": [0, 0],
+        "sunlu_tpu_tpusilkblack_1000_175_p": [30, 60]
+    },
+    "finish": {
+        "sunlu_tpu_silkblack_1000_175_p": "glossy",
+        "sunlu_tpu_tpusilkblack_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_tpu_silkblack_1000_175_p": null,
+        "sunlu_tpu_tpusilkblack_1000_175_p": [
+            "DLZ-US-SL-TPUSK-BK-1KG",
+            "DLZ-EU-SL-TPUSK-BK-1KG",
+            "DLZ-AU-SL-TPUSK-BK-1KG",
+            "DLZ-CA-SL-TPUSK-BK-1KG"
+        ]
+    }
 }
 ```
 
@@ -3072,62 +2839,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_tpu_silkburgundy_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_tpu_silkburgundy_1000_175_p`|`Silk {color_name}`|`Burgundy`|{"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`sunlu_tpu_tpusilkburgundy_1000_175_p`|`TPU Silk {color_name}`|`Burgundy`|{"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                  |
+| -------------------------------------- | ----------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_tpu_silkburgundy_1000_175_p`    | `Silk {color_name}`     | `Burgundy`   | {"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True    |
+| `sunlu_tpu_tpusilkburgundy_1000_175_p` | `TPU Silk {color_name}` | `Burgundy`   | {"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_tpu_silkburgundy_1000_175_p": 1.24,
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": 1.07
-  },
-  "spool_weight": {
-    "sunlu_tpu_silkburgundy_1000_175_p": 130,
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_tpu_silkburgundy_1000_175_p": "3F2028",
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": "512A44"
-  },
-  "extruder_temp": {
-    "sunlu_tpu_silkburgundy_1000_175_p": 220,
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_tpu_silkburgundy_1000_175_p": null,
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "sunlu_tpu_silkburgundy_1000_175_p": [
-      0,
-      0
-    ],
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": [
-      30,
-      60
-    ]
-  },
-  "finish": {
-    "sunlu_tpu_silkburgundy_1000_175_p": "glossy",
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_tpu_silkburgundy_1000_175_p": null,
-    "sunlu_tpu_tpusilkburgundy_1000_175_p": [
-      "DLZ-US-SL-TPUSK-BD-1KG",
-      "DLZ-EU-SL-TPUSK-BD-1KG",
-      "DLZ-AU-SL-TPUSK-BD-1KG",
-      "DLZ-CA-SL-TPUSK-BD-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_tpu_silkburgundy_1000_175_p": 1.24,
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": 1.07
+    },
+    "spool_weight": {
+        "sunlu_tpu_silkburgundy_1000_175_p": 130,
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_tpu_silkburgundy_1000_175_p": "3F2028",
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": "512A44"
+    },
+    "extruder_temp": {
+        "sunlu_tpu_silkburgundy_1000_175_p": 220,
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_tpu_silkburgundy_1000_175_p": null,
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "sunlu_tpu_silkburgundy_1000_175_p": [0, 0],
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": [30, 60]
+    },
+    "finish": {
+        "sunlu_tpu_silkburgundy_1000_175_p": "glossy",
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_tpu_silkburgundy_1000_175_p": null,
+        "sunlu_tpu_tpusilkburgundy_1000_175_p": [
+            "DLZ-US-SL-TPUSK-BD-1KG",
+            "DLZ-EU-SL-TPUSK-BD-1KG",
+            "DLZ-AU-SL-TPUSK-BD-1KG",
+            "DLZ-CA-SL-TPUSK-BD-1KG"
+        ]
+    }
 }
 ```
 
@@ -3135,62 +2894,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_tpu_silkcreamwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_tpu_silkcreamwhite_1000_175_p`|`Silk {color_name}`|`Cream White`|{"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`sunlu_tpu_tpusilkcreamwhite_1000_175_p`|`TPU Silk {color_name}`|`Cream White`|{"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False|
+| ID                                       | Source template         | Source color  | Axes / upstream                                                                                                                  |
+| ---------------------------------------- | ----------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_tpu_silkcreamwhite_1000_175_p`    | `Silk {color_name}`     | `Cream White` | {"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True    |
+| `sunlu_tpu_tpusilkcreamwhite_1000_175_p` | `TPU Silk {color_name}` | `Cream White` | {"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": 1.24,
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": 1.07
-  },
-  "spool_weight": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": 130,
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": "F7F1D1",
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": "E6E2C7"
-  },
-  "extruder_temp": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": 220,
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": null,
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": [
-      0,
-      0
-    ],
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": [
-      30,
-      60
-    ]
-  },
-  "finish": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": "glossy",
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_tpu_silkcreamwhite_1000_175_p": null,
-    "sunlu_tpu_tpusilkcreamwhite_1000_175_p": [
-      "DLZ-US-SL-TPUSK-CW-1KG",
-      "DLZ-EU-SL-TPUSK-CW-1KG",
-      "DLZ-AU-SL-TPUSK-CW-1KG",
-      "DLZ-CA-SL-TPUSK-CW-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": 1.24,
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": 1.07
+    },
+    "spool_weight": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": 130,
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": "F7F1D1",
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": "E6E2C7"
+    },
+    "extruder_temp": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": 220,
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": null,
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": [0, 0],
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": [30, 60]
+    },
+    "finish": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": "glossy",
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_tpu_silkcreamwhite_1000_175_p": null,
+        "sunlu_tpu_tpusilkcreamwhite_1000_175_p": [
+            "DLZ-US-SL-TPUSK-CW-1KG",
+            "DLZ-EU-SL-TPUSK-CW-1KG",
+            "DLZ-AU-SL-TPUSK-CW-1KG",
+            "DLZ-CA-SL-TPUSK-CW-1KG"
+        ]
+    }
 }
 ```
 
@@ -3198,62 +2949,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_tpu_silkdarkblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_tpu_silkdarkblue_1000_175_p`|`Silk {color_name}`|`Dark Blue`|{"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`sunlu_tpu_tpusilkdarkblue_1000_175_p`|`TPU Silk {color_name}`|`Dark Blue`|{"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                  |
+| -------------------------------------- | ----------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_tpu_silkdarkblue_1000_175_p`    | `Silk {color_name}`     | `Dark Blue`  | {"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True    |
+| `sunlu_tpu_tpusilkdarkblue_1000_175_p` | `TPU Silk {color_name}` | `Dark Blue`  | {"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": 1.24,
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": 1.07
-  },
-  "spool_weight": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": 130,
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": "1D2353",
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": "273873"
-  },
-  "extruder_temp": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": 220,
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": null,
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": [
-      0,
-      0
-    ],
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": [
-      30,
-      60
-    ]
-  },
-  "finish": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": "glossy",
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_tpu_silkdarkblue_1000_175_p": null,
-    "sunlu_tpu_tpusilkdarkblue_1000_175_p": [
-      "DLZ-US-SL-TPUSK-DB-1KG",
-      "DLZ-EU-SL-TPUSK-DB-1KG",
-      "DLZ-AU-SL-TPUSK-DB-1KG",
-      "DLZ-CA-SL-TPUSK-DB-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": 1.24,
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": 1.07
+    },
+    "spool_weight": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": 130,
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": "1D2353",
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": "273873"
+    },
+    "extruder_temp": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": 220,
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": null,
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": [0, 0],
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": [30, 60]
+    },
+    "finish": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": "glossy",
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_tpu_silkdarkblue_1000_175_p": null,
+        "sunlu_tpu_tpusilkdarkblue_1000_175_p": [
+            "DLZ-US-SL-TPUSK-DB-1KG",
+            "DLZ-EU-SL-TPUSK-DB-1KG",
+            "DLZ-AU-SL-TPUSK-DB-1KG",
+            "DLZ-CA-SL-TPUSK-DB-1KG"
+        ]
+    }
 }
 ```
 
@@ -3261,62 +3004,54 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `sunlu_tpu_silklightblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`sunlu_tpu_silklightblue_1000_175_p`|`Silk {color_name}`|`Light Blue`|{"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`sunlu_tpu_tpusilklightblue_1000_175_p`|`TPU Silk {color_name}`|`Light Blue`|{"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                  |
+| --------------------------------------- | ----------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| `sunlu_tpu_silklightblue_1000_175_p`    | `Silk {color_name}`     | `Light Blue` | {"source_file": "sunlu.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True    |
+| `sunlu_tpu_tpusilklightblue_1000_175_p` | `TPU Silk {color_name}` | `Light Blue` | {"source_file": "sunlu.json", "definition_index": 70, "weights": 6, "diameters": 2, "colors": 8, "compiled_records": 96} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "sunlu_tpu_silklightblue_1000_175_p": 1.24,
-    "sunlu_tpu_tpusilklightblue_1000_175_p": 1.07
-  },
-  "spool_weight": {
-    "sunlu_tpu_silklightblue_1000_175_p": 130,
-    "sunlu_tpu_tpusilklightblue_1000_175_p": 215
-  },
-  "color_hex": {
-    "sunlu_tpu_silklightblue_1000_175_p": "92CECC",
-    "sunlu_tpu_tpusilklightblue_1000_175_p": "A1E1EA"
-  },
-  "extruder_temp": {
-    "sunlu_tpu_silklightblue_1000_175_p": 220,
-    "sunlu_tpu_tpusilklightblue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "sunlu_tpu_silklightblue_1000_175_p": null,
-    "sunlu_tpu_tpusilklightblue_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "sunlu_tpu_silklightblue_1000_175_p": [
-      0,
-      0
-    ],
-    "sunlu_tpu_tpusilklightblue_1000_175_p": [
-      30,
-      60
-    ]
-  },
-  "finish": {
-    "sunlu_tpu_silklightblue_1000_175_p": "glossy",
-    "sunlu_tpu_tpusilklightblue_1000_175_p": null
-  },
-  "codes": {
-    "sunlu_tpu_silklightblue_1000_175_p": null,
-    "sunlu_tpu_tpusilklightblue_1000_175_p": [
-      "DLZ-US-SL-TPUSK-LB-1KG",
-      "DLZ-EU-SL-TPUSK-LB-1KG",
-      "DLZ-AU-SL-TPUSK-LB-1KG",
-      "DLZ-CA-SL-TPUSK-LB-1KG"
-    ]
-  }
+    "density": {
+        "sunlu_tpu_silklightblue_1000_175_p": 1.24,
+        "sunlu_tpu_tpusilklightblue_1000_175_p": 1.07
+    },
+    "spool_weight": {
+        "sunlu_tpu_silklightblue_1000_175_p": 130,
+        "sunlu_tpu_tpusilklightblue_1000_175_p": 215
+    },
+    "color_hex": {
+        "sunlu_tpu_silklightblue_1000_175_p": "92CECC",
+        "sunlu_tpu_tpusilklightblue_1000_175_p": "A1E1EA"
+    },
+    "extruder_temp": {
+        "sunlu_tpu_silklightblue_1000_175_p": 220,
+        "sunlu_tpu_tpusilklightblue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "sunlu_tpu_silklightblue_1000_175_p": null,
+        "sunlu_tpu_tpusilklightblue_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "sunlu_tpu_silklightblue_1000_175_p": [0, 0],
+        "sunlu_tpu_tpusilklightblue_1000_175_p": [30, 60]
+    },
+    "finish": {
+        "sunlu_tpu_silklightblue_1000_175_p": "glossy",
+        "sunlu_tpu_tpusilklightblue_1000_175_p": null
+    },
+    "codes": {
+        "sunlu_tpu_silklightblue_1000_175_p": null,
+        "sunlu_tpu_tpusilklightblue_1000_175_p": [
+            "DLZ-US-SL-TPUSK-LB-1KG",
+            "DLZ-EU-SL-TPUSK-LB-1KG",
+            "DLZ-AU-SL-TPUSK-LB-1KG",
+            "DLZ-CA-SL-TPUSK-LB-1KG"
+        ]
+    }
 }
 ```
 
@@ -3324,1605 +3059,1422 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "sunlu_tpu_silklightblue_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp_range": [
-          50,
-          60
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-TPUSK-LB-1KG",
-          "DLZ-EU-SL-TPUSK-LB-1KG",
-          "DLZ-AU-SL-TPUSK-LB-1KG",
-          "DLZ-CA-SL-TPUSK-LB-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/silk-tpu-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_abs_green_1000_175_p",
-      "values": {
-        "density": 1.02,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          250,
-          290
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          100
-        ],
-        "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219"
-      },
-      "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_metachocolate_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-CC-1KG",
-          "DLZ-EU-SL-PLAMT-CC-1KG",
-          "DLZ-AU-SL-PLAMT-CC-1KG",
-          "DLZ-CA-SL-PLAMT-CC-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_abs_white_1000_175_p",
-      "values": {
-        "density": 1.02,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          250,
-          290
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          100
-        ],
-        "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
-        "codes": [
-          "DLZ-US-SL-ABS-WT-1KG",
-          "DLZ-EU-SL-ABS-WT-1KG",
-          "DLZ-AU-SL-ABS-WT-1KG",
-          "DLZ-CA-SL-ABS-WT-1KG"
-        ]
-      },
-      "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_green_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-GN-1KG",
-          "DLZ-EU-SL-PETG-GN-1KG",
-          "DLZ-AU-SL-PETG-GN-1KG",
-          "DLZ-CA-SL-PETG-GN-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_purple_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_metacreamwhite_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-CW-1KG",
-          "DLZ-EU-SL-PLAMT-CW-1KG",
-          "DLZ-AU-SL-PLAMT-CW-1KG",
-          "DLZ-CA-SL-PLAMT-CW-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_tpu_silkcreamwhite_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp_range": [
-          50,
-          60
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-TPUSK-CW-1KG",
-          "DLZ-EU-SL-TPUSK-CW-1KG",
-          "DLZ-AU-SL-TPUSK-CW-1KG",
-          "DLZ-CA-SL-TPUSK-CW-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/silk-tpu-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_abs_black_1000_175_p",
-      "values": {
-        "density": 1.02,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          250,
-          290
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          100
-        ],
-        "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
-        "codes": [
-          "DLZ-US-SL-ABS-BK-1KG",
-          "DLZ-EU-SL-ABS-BK-1KG",
-          "DLZ-AU-SL-ABS-BK-1KG",
-          "DLZ-CA-SL-ABS-BK-1KG"
-        ]
-      },
-      "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_sunnyorange_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLA-SO-1KG",
-          "DLZ-EU-SL-PLA-SO-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_grey_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLA-GY-1KG",
-          "DLZ-EU-SL-PLA-GY-1KG",
-          "DLZ-AU-SL-PLA-GY-1KG",
-          "DLZ-CA-SL-PLA-GY-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metataropurple_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-TOP-1KG",
-          "DLZ-EU-SL-PLAMT-TOP-1KG",
-          "DLZ-AU-SL-PLAMT-TOP-1KG",
-          "DLZ-CA-SL-PLAMT-TOP-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparentred_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-TPRD-1KG",
-          "DLZ-EU-SL-PETG-TPRD-1KG",
-          "DLZ-CA-SL-PETG-TPRD-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_abs_red_1000_175_p",
-      "values": {
-        "density": 1.02,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          250,
-          290
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          100
-        ],
-        "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
-        "codes": [
-          "DLZ-US-SL-ABS-RD-1KG",
-          "DLZ-EU-SL-ABS-RD-1KG",
-          "DLZ-AU-SL-ABS-RD-1KG"
-        ]
-      },
-      "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metaapplegreen_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-AG-1KG",
-          "DLZ-EU-SL-PLAMT-AG-1KG",
-          "DLZ-AU-SL-PLAMT-AG-1KG",
-          "DLZ-CA-SL-PLAMT-AG-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparentblue_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-TPBL-1KG",
-          "DLZ-EU-SL-PETG-TPBL-1KG",
-          "DLZ-CA-SL-PETG-TPBL-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metalemonyellow_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_metablack_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-BK-1KG",
-          "DLZ-EU-SL-PLAMT-BK-1KG",
-          "DLZ-AU-SL-PLAMT-BK-1KG",
-          "DLZ-CA-SL-PLAMT-BK-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_black_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-BK-1KG",
-          "DLZ-EU-SL-PETG-BK-1KG",
-          "DLZ-AU-SL-PETG-BK-1KG",
-          "DLZ-CA-SL-PETG-BK-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_grey_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-GY-1KG",
-          "DLZ-EU-SL-PETG-GY-1KG",
-          "DLZ-AU-SL-PETG-GY-1KG",
-          "DLZ-CA-SL-PETG-GY-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_yellow_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-YL-1KG",
-          "DLZ-EU-SL-PETG-YL-1KG",
-          "DLZ-AU-SL-PETG-YL-1KG",
-          "DLZ-CA-SL-PETG-YL-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_tpu_silkblack_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp_range": [
-          50,
-          60
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-TPUSK-BK-1KG",
-          "DLZ-EU-SL-TPUSK-BK-1KG",
-          "DLZ-AU-SL-TPUSK-BK-1KG",
-          "DLZ-CA-SL-TPUSK-BK-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/silk-tpu-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparentgreen_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-TPGN-1KG",
-          "DLZ-EU-SL-PETG-TPGN-1KG",
-          "DLZ-CA-SL-PETG-TPGN-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparentyellow_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-TPYL-1KG",
-          "DLZ-EU-SL-PETG-TPYL-1KG",
-          "DLZ-CA-SL-PETG-TPYL-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metaolivegreen_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-AU-SL-PLAMT-OG-1KG",
-          "DLZ-CA-SL-PLAMT-OG-1KG",
-          "DLZ-EU-SL-PLAMT-OG-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_abs_grey_1000_175_p",
-      "values": {
-        "density": 1.02,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          250,
-          290
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          100
-        ],
-        "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
-        "codes": [
-          "DLZ-US-SL-ABS-GY-1KG",
-          "DLZ-EU-SL-ABS-GY-1KG",
-          "DLZ-AU-SL-ABS-GY-1KG"
-        ]
-      },
-      "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_orange_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-OR-1KG",
-          "DLZ-EU-SL-PETG-OR-1KG",
-          "DLZ-AU-SL-PETG-OR-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metamintgreen_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_metaskyblue_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_red_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLA-RD-1KG",
-          "DLZ-EU-SL-PLA-RD-1KG",
-          "DLZ-AU-SL-PLA-RD-1KG",
-          "DLZ-CA-SL-PLA-RD-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metagrey_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-GY-1KG",
-          "DLZ-EU-SL-PLAMT-GY-1KG",
-          "DLZ-AU-SL-PLAMT-GY-1KG",
-          "DLZ-CA-SL-PLAMT-GY-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metasakurapink_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-AU-SL-PLAMT-SP-1KG",
-          "DLZ-CA-SL-PLAMT-PK-1KG",
-          "DLZ-CA-SL-PLAMT-SP-1KG",
-          "DLZ-EU-SL-PLAMT-SP-1KG",
-          "DLZ-US-SL-PLAMT-PK-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparent_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_white_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLA-WT-1KG",
-          "DLZ-EU-SL-PLA-WT-1KG",
-          "DLZ-AU-SL-PLA-WT-1KG",
-          "DLZ-CA-SL-PLA-WT-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_abs_blue_1000_175_p",
-      "values": {
-        "density": 1.02,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          250,
-          290
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          100
-        ],
-        "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
-        "codes": [
-          "DLZ-US-SL-ABS-BL-1KG",
-          "DLZ-EU-SL-ABS-BL-1KG",
-          "DLZ-AU-SL-ABS-BL-1KG"
-        ]
-      },
-      "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metacherryred_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_pla_metaiceblue_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-IB-1KG",
-          "DLZ-EU-SL-PLAMT-IB-1KG",
-          "DLZ-AU-SL-PLAMT-IB-1KG",
-          "DLZ-CA-SL-PLAMT-IB-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metasunnyorange_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-AU-SL-PLAMT-SO-1KG",
-          "DLZ-CA-SL-PLAMT-SO-1KG",
-          "DLZ-EU-SL-PLAMT-SO-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparentpurple_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-TPPP-1KG",
-          "DLZ-EU-SL-PETG-TPPP-1KG",
-          "DLZ-CA-SL-PETG-TPPP-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_transparentorange_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-TPOR-1KG",
-          "DLZ-EU-SL-PETG-TPOR-1KG",
-          "DLZ-CA-SL-PETG-TPOR-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_tpu_silkburgundy_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp_range": [
-          50,
-          60
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-TPUSK-BD-1KG",
-          "DLZ-EU-SL-TPUSK-BD-1KG",
-          "DLZ-AU-SL-TPUSK-BD-1KG",
-          "DLZ-CA-SL-TPUSK-BD-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/silk-tpu-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_black_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLA-BK-1KG",
-          "DLZ-EU-SL-PLA-BK-1KG",
-          "DLZ-AU-SL-PLA-BK-1KG",
-          "DLZ-CA-SL-PLA-BK-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_blue_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS"
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "sunlu_petg_red_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-AU-SL-PETG-RD-1KG",
-          "DLZ-CA-SL-PETG-RD-1KG",
-          "DLZ-EU-SL-PETG-RD-1KG",
-          "DLZ-US-SL-PETG-RD-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_petg_white_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          70
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PETG-WT-1KG",
-          "DLZ-EU-SL-PETG-WT-1KG",
-          "DLZ-AU-SL-PETG-WT-1KG",
-          "DLZ-CA-SL-PETG-WT-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_tpu_silkdarkblue_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp_range": [
-          50,
-          60
-        ],
-        "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-TPUSK-DB-1KG",
-          "DLZ-EU-SL-TPUSK-DB-1KG",
-          "DLZ-AU-SL-TPUSK-DB-1KG",
-          "DLZ-CA-SL-TPUSK-DB-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/silk-tpu-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    },
-    {
-      "id": "sunlu_pla_metawhite_1000_175_p",
-      "values": {
-        "density": 1.21,
-        "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
-        "codes": [
-          "DLZ-US-SL-PLAMT-WT-1KG",
-          "DLZ-EU-SL-PLAMT-WT-1KG",
-          "DLZ-AU-SL-PLAMT-WT-1KG",
-          "DLZ-CA-SL-PLAMT-WT-1KG"
-        ]
-      },
-      "source": "https://www.sunlu.com/products/pla-meta-filament",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-      }
-    }
-  ],
-  "transfers": [
-    {
-      "old_id": "sunlu_abs_absblack_1000_175_p",
-      "target_id": "sunlu_abs_black_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-ABS-BK-1KG",
-        "DLZ-EU-SL-ABS-BK-1KG",
-        "DLZ-AU-SL-ABS-BK-1KG",
-        "DLZ-CA-SL-ABS-BK-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_abs_absblue_1000_175_p",
-      "target_id": "sunlu_abs_blue_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-ABS-BL-1KG",
-        "DLZ-EU-SL-ABS-BL-1KG",
-        "DLZ-AU-SL-ABS-BL-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_abs_absgrey_1000_175_p",
-      "target_id": "sunlu_abs_grey_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-ABS-GY-1KG",
-        "DLZ-EU-SL-ABS-GY-1KG",
-        "DLZ-AU-SL-ABS-GY-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_abs_absred_1000_175_p",
-      "target_id": "sunlu_abs_red_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-ABS-RD-1KG",
-        "DLZ-EU-SL-ABS-RD-1KG",
-        "DLZ-AU-SL-ABS-RD-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_abs_abswhite_1000_175_p",
-      "target_id": "sunlu_abs_white_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-ABS-WT-1KG",
-        "DLZ-EU-SL-ABS-WT-1KG",
-        "DLZ-AU-SL-ABS-WT-1KG",
-        "DLZ-CA-SL-ABS-WT-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgblack_1000_175_p",
-      "target_id": "sunlu_petg_black_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-BK-1KG",
-        "DLZ-EU-SL-PETG-BK-1KG",
-        "DLZ-AU-SL-PETG-BK-1KG",
-        "DLZ-CA-SL-PETG-BK-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petggreen_1000_175_p",
-      "target_id": "sunlu_petg_green_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-GN-1KG",
-        "DLZ-EU-SL-PETG-GN-1KG",
-        "DLZ-AU-SL-PETG-GN-1KG",
-        "DLZ-CA-SL-PETG-GN-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petggrey_1000_175_p",
-      "target_id": "sunlu_petg_grey_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-GY-1KG",
-        "DLZ-EU-SL-PETG-GY-1KG",
-        "DLZ-AU-SL-PETG-GY-1KG",
-        "DLZ-CA-SL-PETG-GY-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgorange_1000_175_p",
-      "target_id": "sunlu_petg_orange_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-OR-1KG",
-        "DLZ-EU-SL-PETG-OR-1KG",
-        "DLZ-AU-SL-PETG-OR-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgred_1000_175_p",
-      "target_id": "sunlu_petg_red_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-AU-SL-PETG-RD-1KG",
-        "DLZ-CA-SL-PETG-RD-1KG",
-        "DLZ-EU-SL-PETG-RD-1KG",
-        "DLZ-US-SL-PETG-RD-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgtransparentblue_1000_175_p",
-      "target_id": "sunlu_petg_transparentblue_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-TPBL-1KG",
-        "DLZ-EU-SL-PETG-TPBL-1KG",
-        "DLZ-CA-SL-PETG-TPBL-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgtransparentgreen_1000_175_p",
-      "target_id": "sunlu_petg_transparentgreen_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-TPGN-1KG",
-        "DLZ-EU-SL-PETG-TPGN-1KG",
-        "DLZ-CA-SL-PETG-TPGN-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgtransparentorange_1000_175_p",
-      "target_id": "sunlu_petg_transparentorange_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-TPOR-1KG",
-        "DLZ-EU-SL-PETG-TPOR-1KG",
-        "DLZ-CA-SL-PETG-TPOR-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgtransparentpurple_1000_175_p",
-      "target_id": "sunlu_petg_transparentpurple_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-TPPP-1KG",
-        "DLZ-EU-SL-PETG-TPPP-1KG",
-        "DLZ-CA-SL-PETG-TPPP-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgtransparentred_1000_175_p",
-      "target_id": "sunlu_petg_transparentred_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-TPRD-1KG",
-        "DLZ-EU-SL-PETG-TPRD-1KG",
-        "DLZ-CA-SL-PETG-TPRD-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgtransparentyellow_1000_175_p",
-      "target_id": "sunlu_petg_transparentyellow_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-TPYL-1KG",
-        "DLZ-EU-SL-PETG-TPYL-1KG",
-        "DLZ-CA-SL-PETG-TPYL-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgwhite_1000_175_p",
-      "target_id": "sunlu_petg_white_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-WT-1KG",
-        "DLZ-EU-SL-PETG-WT-1KG",
-        "DLZ-AU-SL-PETG-WT-1KG",
-        "DLZ-CA-SL-PETG-WT-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_petg_petgyellow_1000_175_p",
-      "target_id": "sunlu_petg_yellow_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PETG-YL-1KG",
-        "DLZ-EU-SL-PETG-YL-1KG",
-        "DLZ-AU-SL-PETG-YL-1KG",
-        "DLZ-CA-SL-PETG-YL-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_plablack_1000_175_p",
-      "target_id": "sunlu_pla_black_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLA-BK-1KG",
-        "DLZ-EU-SL-PLA-BK-1KG",
-        "DLZ-AU-SL-PLA-BK-1KG",
-        "DLZ-CA-SL-PLA-BK-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_plagrey_1000_175_p",
-      "target_id": "sunlu_pla_grey_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLA-GY-1KG",
-        "DLZ-EU-SL-PLA-GY-1KG",
-        "DLZ-AU-SL-PLA-GY-1KG",
-        "DLZ-CA-SL-PLA-GY-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metaapplegreen_1000_175_p",
-      "target_id": "sunlu_pla_metaapplegreen_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-AG-1KG",
-        "DLZ-EU-SL-PLAMT-AG-1KG",
-        "DLZ-AU-SL-PLAMT-AG-1KG",
-        "DLZ-CA-SL-PLAMT-AG-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metablack_1000_175_p",
-      "target_id": "sunlu_pla_metablack_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-BK-1KG",
-        "DLZ-EU-SL-PLAMT-BK-1KG",
-        "DLZ-AU-SL-PLAMT-BK-1KG",
-        "DLZ-CA-SL-PLAMT-BK-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metachocolate_1000_175_p",
-      "target_id": "sunlu_pla_metachocolate_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-CC-1KG",
-        "DLZ-EU-SL-PLAMT-CC-1KG",
-        "DLZ-AU-SL-PLAMT-CC-1KG",
-        "DLZ-CA-SL-PLAMT-CC-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metacreamwhite_1000_175_p",
-      "target_id": "sunlu_pla_metacreamwhite_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-CW-1KG",
-        "DLZ-EU-SL-PLAMT-CW-1KG",
-        "DLZ-AU-SL-PLAMT-CW-1KG",
-        "DLZ-CA-SL-PLAMT-CW-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metagrey_1000_175_p",
-      "target_id": "sunlu_pla_metagrey_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-GY-1KG",
-        "DLZ-EU-SL-PLAMT-GY-1KG",
-        "DLZ-AU-SL-PLAMT-GY-1KG",
-        "DLZ-CA-SL-PLAMT-GY-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metaiceblue_1000_175_p",
-      "target_id": "sunlu_pla_metaiceblue_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-IB-1KG",
-        "DLZ-EU-SL-PLAMT-IB-1KG",
-        "DLZ-AU-SL-PLAMT-IB-1KG",
-        "DLZ-CA-SL-PLAMT-IB-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metaolivegreen_1000_175_p",
-      "target_id": "sunlu_pla_metaolivegreen_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-AU-SL-PLAMT-OG-1KG",
-        "DLZ-CA-SL-PLAMT-OG-1KG",
-        "DLZ-EU-SL-PLAMT-OG-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metasakurapink_1000_175_p",
-      "target_id": "sunlu_pla_metasakurapink_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-AU-SL-PLAMT-SP-1KG",
-        "DLZ-CA-SL-PLAMT-PK-1KG",
-        "DLZ-CA-SL-PLAMT-SP-1KG",
-        "DLZ-EU-SL-PLAMT-SP-1KG",
-        "DLZ-US-SL-PLAMT-PK-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metasunnyorange_1000_175_p",
-      "target_id": "sunlu_pla_metasunnyorange_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-AU-SL-PLAMT-SO-1KG",
-        "DLZ-CA-SL-PLAMT-SO-1KG",
-        "DLZ-EU-SL-PLAMT-SO-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metataropurple_1000_175_p",
-      "target_id": "sunlu_pla_metataropurple_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-TOP-1KG",
-        "DLZ-EU-SL-PLAMT-TOP-1KG",
-        "DLZ-AU-SL-PLAMT-TOP-1KG",
-        "DLZ-CA-SL-PLAMT-TOP-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_pla-metawhite_1000_175_p",
-      "target_id": "sunlu_pla_metawhite_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLAMT-WT-1KG",
-        "DLZ-EU-SL-PLAMT-WT-1KG",
-        "DLZ-AU-SL-PLAMT-WT-1KG",
-        "DLZ-CA-SL-PLAMT-WT-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_plared_1000_175_p",
-      "target_id": "sunlu_pla_red_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLA-RD-1KG",
-        "DLZ-EU-SL-PLA-RD-1KG",
-        "DLZ-AU-SL-PLA-RD-1KG",
-        "DLZ-CA-SL-PLA-RD-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_plasunnyorange_1000_175_p",
-      "target_id": "sunlu_pla_sunnyorange_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLA-SO-1KG",
-        "DLZ-EU-SL-PLA-SO-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_pla_plawhite_1000_175_p",
-      "target_id": "sunlu_pla_white_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-PLA-WT-1KG",
-        "DLZ-EU-SL-PLA-WT-1KG",
-        "DLZ-AU-SL-PLA-WT-1KG",
-        "DLZ-CA-SL-PLA-WT-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_tpu_tpusilkblack_1000_175_p",
-      "target_id": "sunlu_tpu_silkblack_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-TPUSK-BK-1KG",
-        "DLZ-EU-SL-TPUSK-BK-1KG",
-        "DLZ-AU-SL-TPUSK-BK-1KG",
-        "DLZ-CA-SL-TPUSK-BK-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_tpu_tpusilkburgundy_1000_175_p",
-      "target_id": "sunlu_tpu_silkburgundy_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-TPUSK-BD-1KG",
-        "DLZ-EU-SL-TPUSK-BD-1KG",
-        "DLZ-AU-SL-TPUSK-BD-1KG",
-        "DLZ-CA-SL-TPUSK-BD-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_tpu_tpusilkcreamwhite_1000_175_p",
-      "target_id": "sunlu_tpu_silkcreamwhite_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-TPUSK-CW-1KG",
-        "DLZ-EU-SL-TPUSK-CW-1KG",
-        "DLZ-AU-SL-TPUSK-CW-1KG",
-        "DLZ-CA-SL-TPUSK-CW-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_tpu_tpusilkdarkblue_1000_175_p",
-      "target_id": "sunlu_tpu_silkdarkblue_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-TPUSK-DB-1KG",
-        "DLZ-EU-SL-TPUSK-DB-1KG",
-        "DLZ-AU-SL-TPUSK-DB-1KG",
-        "DLZ-CA-SL-TPUSK-DB-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    },
-    {
-      "old_id": "sunlu_tpu_tpusilklightblue_1000_175_p",
-      "target_id": "sunlu_tpu_silklightblue_1000_175_p",
-      "field": "codes",
-      "values": [
-        "DLZ-US-SL-TPUSK-LB-1KG",
-        "DLZ-EU-SL-TPUSK-LB-1KG",
-        "DLZ-AU-SL-TPUSK-LB-1KG",
-        "DLZ-CA-SL-TPUSK-LB-1KG"
-      ],
-      "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
-    }
-  ]
+    "metadata": [
+        {
+            "id": "sunlu_tpu_silklightblue_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp_range": [50, 60],
+                "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-TPUSK-LB-1KG",
+                    "DLZ-EU-SL-TPUSK-LB-1KG",
+                    "DLZ-AU-SL-TPUSK-LB-1KG",
+                    "DLZ-CA-SL-TPUSK-LB-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/silk-tpu-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_abs_green_1000_175_p",
+            "values": {
+                "density": 1.02,
+                "extruder_temp": null,
+                "extruder_temp_range": [250, 290],
+                "bed_temp": null,
+                "bed_temp_range": [80, 100],
+                "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219"
+            },
+            "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_metachocolate_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-CC-1KG",
+                    "DLZ-EU-SL-PLAMT-CC-1KG",
+                    "DLZ-AU-SL-PLAMT-CC-1KG",
+                    "DLZ-CA-SL-PLAMT-CC-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_abs_white_1000_175_p",
+            "values": {
+                "density": 1.02,
+                "extruder_temp": null,
+                "extruder_temp_range": [250, 290],
+                "bed_temp": null,
+                "bed_temp_range": [80, 100],
+                "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
+                "codes": [
+                    "DLZ-US-SL-ABS-WT-1KG",
+                    "DLZ-EU-SL-ABS-WT-1KG",
+                    "DLZ-AU-SL-ABS-WT-1KG",
+                    "DLZ-CA-SL-ABS-WT-1KG"
+                ]
+            },
+            "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_green_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-GN-1KG",
+                    "DLZ-EU-SL-PETG-GN-1KG",
+                    "DLZ-AU-SL-PETG-GN-1KG",
+                    "DLZ-CA-SL-PETG-GN-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_purple_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_metacreamwhite_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-CW-1KG",
+                    "DLZ-EU-SL-PLAMT-CW-1KG",
+                    "DLZ-AU-SL-PLAMT-CW-1KG",
+                    "DLZ-CA-SL-PLAMT-CW-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_tpu_silkcreamwhite_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp_range": [50, 60],
+                "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-TPUSK-CW-1KG",
+                    "DLZ-EU-SL-TPUSK-CW-1KG",
+                    "DLZ-AU-SL-TPUSK-CW-1KG",
+                    "DLZ-CA-SL-TPUSK-CW-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/silk-tpu-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_abs_black_1000_175_p",
+            "values": {
+                "density": 1.02,
+                "extruder_temp": null,
+                "extruder_temp_range": [250, 290],
+                "bed_temp": null,
+                "bed_temp_range": [80, 100],
+                "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
+                "codes": [
+                    "DLZ-US-SL-ABS-BK-1KG",
+                    "DLZ-EU-SL-ABS-BK-1KG",
+                    "DLZ-AU-SL-ABS-BK-1KG",
+                    "DLZ-CA-SL-ABS-BK-1KG"
+                ]
+            },
+            "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_sunnyorange_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 240],
+                "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
+                "codes": ["DLZ-US-SL-PLA-SO-1KG", "DLZ-EU-SL-PLA-SO-1KG"]
+            },
+            "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_grey_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 240],
+                "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLA-GY-1KG",
+                    "DLZ-EU-SL-PLA-GY-1KG",
+                    "DLZ-AU-SL-PLA-GY-1KG",
+                    "DLZ-CA-SL-PLA-GY-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metataropurple_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-TOP-1KG",
+                    "DLZ-EU-SL-PLAMT-TOP-1KG",
+                    "DLZ-AU-SL-PLAMT-TOP-1KG",
+                    "DLZ-CA-SL-PLAMT-TOP-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparentred_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-TPRD-1KG",
+                    "DLZ-EU-SL-PETG-TPRD-1KG",
+                    "DLZ-CA-SL-PETG-TPRD-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_abs_red_1000_175_p",
+            "values": {
+                "density": 1.02,
+                "extruder_temp": null,
+                "extruder_temp_range": [250, 290],
+                "bed_temp": null,
+                "bed_temp_range": [80, 100],
+                "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
+                "codes": [
+                    "DLZ-US-SL-ABS-RD-1KG",
+                    "DLZ-EU-SL-ABS-RD-1KG",
+                    "DLZ-AU-SL-ABS-RD-1KG"
+                ]
+            },
+            "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metaapplegreen_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-AG-1KG",
+                    "DLZ-EU-SL-PLAMT-AG-1KG",
+                    "DLZ-AU-SL-PLAMT-AG-1KG",
+                    "DLZ-CA-SL-PLAMT-AG-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparentblue_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-TPBL-1KG",
+                    "DLZ-EU-SL-PETG-TPBL-1KG",
+                    "DLZ-CA-SL-PETG-TPBL-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metalemonyellow_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_metablack_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-BK-1KG",
+                    "DLZ-EU-SL-PLAMT-BK-1KG",
+                    "DLZ-AU-SL-PLAMT-BK-1KG",
+                    "DLZ-CA-SL-PLAMT-BK-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_black_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-BK-1KG",
+                    "DLZ-EU-SL-PETG-BK-1KG",
+                    "DLZ-AU-SL-PETG-BK-1KG",
+                    "DLZ-CA-SL-PETG-BK-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_grey_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-GY-1KG",
+                    "DLZ-EU-SL-PETG-GY-1KG",
+                    "DLZ-AU-SL-PETG-GY-1KG",
+                    "DLZ-CA-SL-PETG-GY-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_yellow_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-YL-1KG",
+                    "DLZ-EU-SL-PETG-YL-1KG",
+                    "DLZ-AU-SL-PETG-YL-1KG",
+                    "DLZ-CA-SL-PETG-YL-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_tpu_silkblack_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp_range": [50, 60],
+                "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-TPUSK-BK-1KG",
+                    "DLZ-EU-SL-TPUSK-BK-1KG",
+                    "DLZ-AU-SL-TPUSK-BK-1KG",
+                    "DLZ-CA-SL-TPUSK-BK-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/silk-tpu-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparentgreen_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-TPGN-1KG",
+                    "DLZ-EU-SL-PETG-TPGN-1KG",
+                    "DLZ-CA-SL-PETG-TPGN-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparentyellow_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-TPYL-1KG",
+                    "DLZ-EU-SL-PETG-TPYL-1KG",
+                    "DLZ-CA-SL-PETG-TPYL-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metaolivegreen_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-AU-SL-PLAMT-OG-1KG",
+                    "DLZ-CA-SL-PLAMT-OG-1KG",
+                    "DLZ-EU-SL-PLAMT-OG-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_abs_grey_1000_175_p",
+            "values": {
+                "density": 1.02,
+                "extruder_temp": null,
+                "extruder_temp_range": [250, 290],
+                "bed_temp": null,
+                "bed_temp_range": [80, 100],
+                "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
+                "codes": [
+                    "DLZ-US-SL-ABS-GY-1KG",
+                    "DLZ-EU-SL-ABS-GY-1KG",
+                    "DLZ-AU-SL-ABS-GY-1KG"
+                ]
+            },
+            "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_orange_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-OR-1KG",
+                    "DLZ-EU-SL-PETG-OR-1KG",
+                    "DLZ-AU-SL-PETG-OR-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metamintgreen_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_metaskyblue_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_red_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 240],
+                "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLA-RD-1KG",
+                    "DLZ-EU-SL-PLA-RD-1KG",
+                    "DLZ-AU-SL-PLA-RD-1KG",
+                    "DLZ-CA-SL-PLA-RD-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metagrey_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-GY-1KG",
+                    "DLZ-EU-SL-PLAMT-GY-1KG",
+                    "DLZ-AU-SL-PLAMT-GY-1KG",
+                    "DLZ-CA-SL-PLAMT-GY-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metasakurapink_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-AU-SL-PLAMT-SP-1KG",
+                    "DLZ-CA-SL-PLAMT-PK-1KG",
+                    "DLZ-CA-SL-PLAMT-SP-1KG",
+                    "DLZ-EU-SL-PLAMT-SP-1KG",
+                    "DLZ-US-SL-PLAMT-PK-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparent_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_white_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 240],
+                "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLA-WT-1KG",
+                    "DLZ-EU-SL-PLA-WT-1KG",
+                    "DLZ-AU-SL-PLA-WT-1KG",
+                    "DLZ-CA-SL-PLA-WT-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_abs_blue_1000_175_p",
+            "values": {
+                "density": 1.02,
+                "extruder_temp": null,
+                "extruder_temp_range": [250, 290],
+                "bed_temp": null,
+                "bed_temp_range": [80, 100],
+                "tds_url": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/ABS_TDS.pdf?v=1779780219",
+                "codes": [
+                    "DLZ-US-SL-ABS-BL-1KG",
+                    "DLZ-EU-SL-ABS-BL-1KG",
+                    "DLZ-AU-SL-ABS-BL-1KG"
+                ]
+            },
+            "source": "https://uk.store.sunlu.com/products/abs-1-75mm-3d-printer-filament-1kg-2-2lbs",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metacherryred_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_pla_metaiceblue_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-IB-1KG",
+                    "DLZ-EU-SL-PLAMT-IB-1KG",
+                    "DLZ-AU-SL-PLAMT-IB-1KG",
+                    "DLZ-CA-SL-PLAMT-IB-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metasunnyorange_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-AU-SL-PLAMT-SO-1KG",
+                    "DLZ-CA-SL-PLAMT-SO-1KG",
+                    "DLZ-EU-SL-PLAMT-SO-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparentpurple_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-TPPP-1KG",
+                    "DLZ-EU-SL-PETG-TPPP-1KG",
+                    "DLZ-CA-SL-PETG-TPPP-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_transparentorange_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-TPOR-1KG",
+                    "DLZ-EU-SL-PETG-TPOR-1KG",
+                    "DLZ-CA-SL-PETG-TPOR-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_tpu_silkburgundy_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp_range": [50, 60],
+                "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-TPUSK-BD-1KG",
+                    "DLZ-EU-SL-TPUSK-BD-1KG",
+                    "DLZ-AU-SL-TPUSK-BD-1KG",
+                    "DLZ-CA-SL-TPUSK-BD-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/silk-tpu-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_black_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 240],
+                "tds_url": "https://media.sunlu.com/prod/20260618/73632671781747576290.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLA-BK-1KG",
+                    "DLZ-EU-SL-PLA-BK-1KG",
+                    "DLZ-AU-SL-PLA-BK-1KG",
+                    "DLZ-CA-SL-PLA-BK-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_blue_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS"
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "sunlu_petg_red_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-AU-SL-PETG-RD-1KG",
+                    "DLZ-CA-SL-PETG-RD-1KG",
+                    "DLZ-EU-SL-PETG-RD-1KG",
+                    "DLZ-US-SL-PETG-RD-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_petg_white_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [60, 70],
+                "tds_url": "https://media.sunlu.com/prod/20260330/f27808f0-3a19-49e3-bd79-6e846d6f4c15.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PETG-WT-1KG",
+                    "DLZ-EU-SL-PETG-WT-1KG",
+                    "DLZ-AU-SL-PETG-WT-1KG",
+                    "DLZ-CA-SL-PETG-WT-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/petg-3d-printing-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_tpu_silkdarkblue_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp_range": [50, 60],
+                "tds_url": "https://media.sunlu.com/prod/20260330/04545ebf-ef5c-4fd9-b425-42a06d39c7c0.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-TPUSK-DB-1KG",
+                    "DLZ-EU-SL-TPUSK-DB-1KG",
+                    "DLZ-AU-SL-TPUSK-DB-1KG",
+                    "DLZ-CA-SL-TPUSK-DB-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/silk-tpu-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        },
+        {
+            "id": "sunlu_pla_metawhite_1000_175_p",
+            "values": {
+                "density": 1.21,
+                "tds_url": "https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf?filename=TDS",
+                "codes": [
+                    "DLZ-US-SL-PLAMT-WT-1KG",
+                    "DLZ-EU-SL-PLAMT-WT-1KG",
+                    "DLZ-AU-SL-PLAMT-WT-1KG",
+                    "DLZ-CA-SL-PLAMT-WT-1KG"
+                ]
+            },
+            "source": "https://www.sunlu.com/products/pla-meta-filament",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+            }
+        }
+    ],
+    "transfers": [
+        {
+            "old_id": "sunlu_abs_absblack_1000_175_p",
+            "target_id": "sunlu_abs_black_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-ABS-BK-1KG",
+                "DLZ-EU-SL-ABS-BK-1KG",
+                "DLZ-AU-SL-ABS-BK-1KG",
+                "DLZ-CA-SL-ABS-BK-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_abs_absblue_1000_175_p",
+            "target_id": "sunlu_abs_blue_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-ABS-BL-1KG",
+                "DLZ-EU-SL-ABS-BL-1KG",
+                "DLZ-AU-SL-ABS-BL-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_abs_absgrey_1000_175_p",
+            "target_id": "sunlu_abs_grey_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-ABS-GY-1KG",
+                "DLZ-EU-SL-ABS-GY-1KG",
+                "DLZ-AU-SL-ABS-GY-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_abs_absred_1000_175_p",
+            "target_id": "sunlu_abs_red_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-ABS-RD-1KG",
+                "DLZ-EU-SL-ABS-RD-1KG",
+                "DLZ-AU-SL-ABS-RD-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_abs_abswhite_1000_175_p",
+            "target_id": "sunlu_abs_white_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-ABS-WT-1KG",
+                "DLZ-EU-SL-ABS-WT-1KG",
+                "DLZ-AU-SL-ABS-WT-1KG",
+                "DLZ-CA-SL-ABS-WT-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgblack_1000_175_p",
+            "target_id": "sunlu_petg_black_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-BK-1KG",
+                "DLZ-EU-SL-PETG-BK-1KG",
+                "DLZ-AU-SL-PETG-BK-1KG",
+                "DLZ-CA-SL-PETG-BK-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petggreen_1000_175_p",
+            "target_id": "sunlu_petg_green_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-GN-1KG",
+                "DLZ-EU-SL-PETG-GN-1KG",
+                "DLZ-AU-SL-PETG-GN-1KG",
+                "DLZ-CA-SL-PETG-GN-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petggrey_1000_175_p",
+            "target_id": "sunlu_petg_grey_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-GY-1KG",
+                "DLZ-EU-SL-PETG-GY-1KG",
+                "DLZ-AU-SL-PETG-GY-1KG",
+                "DLZ-CA-SL-PETG-GY-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgorange_1000_175_p",
+            "target_id": "sunlu_petg_orange_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-OR-1KG",
+                "DLZ-EU-SL-PETG-OR-1KG",
+                "DLZ-AU-SL-PETG-OR-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgred_1000_175_p",
+            "target_id": "sunlu_petg_red_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-AU-SL-PETG-RD-1KG",
+                "DLZ-CA-SL-PETG-RD-1KG",
+                "DLZ-EU-SL-PETG-RD-1KG",
+                "DLZ-US-SL-PETG-RD-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgtransparentblue_1000_175_p",
+            "target_id": "sunlu_petg_transparentblue_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-TPBL-1KG",
+                "DLZ-EU-SL-PETG-TPBL-1KG",
+                "DLZ-CA-SL-PETG-TPBL-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgtransparentgreen_1000_175_p",
+            "target_id": "sunlu_petg_transparentgreen_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-TPGN-1KG",
+                "DLZ-EU-SL-PETG-TPGN-1KG",
+                "DLZ-CA-SL-PETG-TPGN-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgtransparentorange_1000_175_p",
+            "target_id": "sunlu_petg_transparentorange_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-TPOR-1KG",
+                "DLZ-EU-SL-PETG-TPOR-1KG",
+                "DLZ-CA-SL-PETG-TPOR-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgtransparentpurple_1000_175_p",
+            "target_id": "sunlu_petg_transparentpurple_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-TPPP-1KG",
+                "DLZ-EU-SL-PETG-TPPP-1KG",
+                "DLZ-CA-SL-PETG-TPPP-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgtransparentred_1000_175_p",
+            "target_id": "sunlu_petg_transparentred_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-TPRD-1KG",
+                "DLZ-EU-SL-PETG-TPRD-1KG",
+                "DLZ-CA-SL-PETG-TPRD-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgtransparentyellow_1000_175_p",
+            "target_id": "sunlu_petg_transparentyellow_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-TPYL-1KG",
+                "DLZ-EU-SL-PETG-TPYL-1KG",
+                "DLZ-CA-SL-PETG-TPYL-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgwhite_1000_175_p",
+            "target_id": "sunlu_petg_white_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-WT-1KG",
+                "DLZ-EU-SL-PETG-WT-1KG",
+                "DLZ-AU-SL-PETG-WT-1KG",
+                "DLZ-CA-SL-PETG-WT-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_petg_petgyellow_1000_175_p",
+            "target_id": "sunlu_petg_yellow_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PETG-YL-1KG",
+                "DLZ-EU-SL-PETG-YL-1KG",
+                "DLZ-AU-SL-PETG-YL-1KG",
+                "DLZ-CA-SL-PETG-YL-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_plablack_1000_175_p",
+            "target_id": "sunlu_pla_black_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLA-BK-1KG",
+                "DLZ-EU-SL-PLA-BK-1KG",
+                "DLZ-AU-SL-PLA-BK-1KG",
+                "DLZ-CA-SL-PLA-BK-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_plagrey_1000_175_p",
+            "target_id": "sunlu_pla_grey_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLA-GY-1KG",
+                "DLZ-EU-SL-PLA-GY-1KG",
+                "DLZ-AU-SL-PLA-GY-1KG",
+                "DLZ-CA-SL-PLA-GY-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metaapplegreen_1000_175_p",
+            "target_id": "sunlu_pla_metaapplegreen_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-AG-1KG",
+                "DLZ-EU-SL-PLAMT-AG-1KG",
+                "DLZ-AU-SL-PLAMT-AG-1KG",
+                "DLZ-CA-SL-PLAMT-AG-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metablack_1000_175_p",
+            "target_id": "sunlu_pla_metablack_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-BK-1KG",
+                "DLZ-EU-SL-PLAMT-BK-1KG",
+                "DLZ-AU-SL-PLAMT-BK-1KG",
+                "DLZ-CA-SL-PLAMT-BK-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metachocolate_1000_175_p",
+            "target_id": "sunlu_pla_metachocolate_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-CC-1KG",
+                "DLZ-EU-SL-PLAMT-CC-1KG",
+                "DLZ-AU-SL-PLAMT-CC-1KG",
+                "DLZ-CA-SL-PLAMT-CC-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metacreamwhite_1000_175_p",
+            "target_id": "sunlu_pla_metacreamwhite_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-CW-1KG",
+                "DLZ-EU-SL-PLAMT-CW-1KG",
+                "DLZ-AU-SL-PLAMT-CW-1KG",
+                "DLZ-CA-SL-PLAMT-CW-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metagrey_1000_175_p",
+            "target_id": "sunlu_pla_metagrey_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-GY-1KG",
+                "DLZ-EU-SL-PLAMT-GY-1KG",
+                "DLZ-AU-SL-PLAMT-GY-1KG",
+                "DLZ-CA-SL-PLAMT-GY-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metaiceblue_1000_175_p",
+            "target_id": "sunlu_pla_metaiceblue_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-IB-1KG",
+                "DLZ-EU-SL-PLAMT-IB-1KG",
+                "DLZ-AU-SL-PLAMT-IB-1KG",
+                "DLZ-CA-SL-PLAMT-IB-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metaolivegreen_1000_175_p",
+            "target_id": "sunlu_pla_metaolivegreen_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-AU-SL-PLAMT-OG-1KG",
+                "DLZ-CA-SL-PLAMT-OG-1KG",
+                "DLZ-EU-SL-PLAMT-OG-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metasakurapink_1000_175_p",
+            "target_id": "sunlu_pla_metasakurapink_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-AU-SL-PLAMT-SP-1KG",
+                "DLZ-CA-SL-PLAMT-PK-1KG",
+                "DLZ-CA-SL-PLAMT-SP-1KG",
+                "DLZ-EU-SL-PLAMT-SP-1KG",
+                "DLZ-US-SL-PLAMT-PK-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metasunnyorange_1000_175_p",
+            "target_id": "sunlu_pla_metasunnyorange_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-AU-SL-PLAMT-SO-1KG",
+                "DLZ-CA-SL-PLAMT-SO-1KG",
+                "DLZ-EU-SL-PLAMT-SO-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metataropurple_1000_175_p",
+            "target_id": "sunlu_pla_metataropurple_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-TOP-1KG",
+                "DLZ-EU-SL-PLAMT-TOP-1KG",
+                "DLZ-AU-SL-PLAMT-TOP-1KG",
+                "DLZ-CA-SL-PLAMT-TOP-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_pla-metawhite_1000_175_p",
+            "target_id": "sunlu_pla_metawhite_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLAMT-WT-1KG",
+                "DLZ-EU-SL-PLAMT-WT-1KG",
+                "DLZ-AU-SL-PLAMT-WT-1KG",
+                "DLZ-CA-SL-PLAMT-WT-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_plared_1000_175_p",
+            "target_id": "sunlu_pla_red_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLA-RD-1KG",
+                "DLZ-EU-SL-PLA-RD-1KG",
+                "DLZ-AU-SL-PLA-RD-1KG",
+                "DLZ-CA-SL-PLA-RD-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_plasunnyorange_1000_175_p",
+            "target_id": "sunlu_pla_sunnyorange_1000_175_p",
+            "field": "codes",
+            "values": ["DLZ-US-SL-PLA-SO-1KG", "DLZ-EU-SL-PLA-SO-1KG"],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_pla_plawhite_1000_175_p",
+            "target_id": "sunlu_pla_white_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-PLA-WT-1KG",
+                "DLZ-EU-SL-PLA-WT-1KG",
+                "DLZ-AU-SL-PLA-WT-1KG",
+                "DLZ-CA-SL-PLA-WT-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_tpu_tpusilkblack_1000_175_p",
+            "target_id": "sunlu_tpu_silkblack_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-TPUSK-BK-1KG",
+                "DLZ-EU-SL-TPUSK-BK-1KG",
+                "DLZ-AU-SL-TPUSK-BK-1KG",
+                "DLZ-CA-SL-TPUSK-BK-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_tpu_tpusilkburgundy_1000_175_p",
+            "target_id": "sunlu_tpu_silkburgundy_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-TPUSK-BD-1KG",
+                "DLZ-EU-SL-TPUSK-BD-1KG",
+                "DLZ-AU-SL-TPUSK-BD-1KG",
+                "DLZ-CA-SL-TPUSK-BD-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_tpu_tpusilkcreamwhite_1000_175_p",
+            "target_id": "sunlu_tpu_silkcreamwhite_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-TPUSK-CW-1KG",
+                "DLZ-EU-SL-TPUSK-CW-1KG",
+                "DLZ-AU-SL-TPUSK-CW-1KG",
+                "DLZ-CA-SL-TPUSK-CW-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_tpu_tpusilkdarkblue_1000_175_p",
+            "target_id": "sunlu_tpu_silkdarkblue_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-TPUSK-DB-1KG",
+                "DLZ-EU-SL-TPUSK-DB-1KG",
+                "DLZ-AU-SL-TPUSK-DB-1KG",
+                "DLZ-CA-SL-TPUSK-DB-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        },
+        {
+            "old_id": "sunlu_tpu_tpusilklightblue_1000_175_p",
+            "target_id": "sunlu_tpu_silklightblue_1000_175_p",
+            "field": "codes",
+            "values": [
+                "DLZ-US-SL-TPUSK-LB-1KG",
+                "DLZ-EU-SL-TPUSK-LB-1KG",
+                "DLZ-AU-SL-TPUSK-LB-1KG",
+                "DLZ-CA-SL-TPUSK-LB-1KG"
+            ],
+            "source": "652df584af05cedd20ed717f1962ba3f2ccaae55"
+        }
+    ]
 }
 ```
 

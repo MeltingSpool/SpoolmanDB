@@ -17,14 +17,14 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`zyltech_petg_zyltechpetgblack_1000_175_p`|`zyltech_petg_petgblack_1000_175_p`|`zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG Black::PETG::1000::1.75::plastic::False`|
-|`zyltech_petg_zyltechpetgwhite_1000_175_p`|`zyltech_petg_petgwhite_1000_175_p`|`zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG White::PETG::1000::1.75::plastic::False`|
-|`zyltech_pla_zyltechplagreen_1000_175_p`|`zyltech_pla_plagreen_1000_175_p`|`zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Green::PLA::1000::1.75::plastic::False`|
-|`zyltech_pla_zyltechplagrey_1000_175_p`|`zyltech_pla_plagray_1000_175_p`|`zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Grey::PLA::1000::1.75::plastic::False`|
-|`zyltech_pla_zyltechplaorange_1000_175_p`|`zyltech_pla_plaorange_1000_175_p`|`zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Orange::PLA::1000::1.75::plastic::False`|
-|`zyltech_pla_zyltechplayellow_1000_175_p`|`zyltech_pla_playellow_1000_175_p`|`zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Yellow::PLA::1000::1.75::plastic::False`|
+| Retired ID                                 | Survivor                            | Original baseline key                                                                                    |
+| ------------------------------------------ | ----------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `zyltech_petg_zyltechpetgblack_1000_175_p` | `zyltech_petg_petgblack_1000_175_p` | `zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG Black::PETG::1000::1.75::plastic::False` |
+| `zyltech_petg_zyltechpetgwhite_1000_175_p` | `zyltech_petg_petgwhite_1000_175_p` | `zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG White::PETG::1000::1.75::plastic::False` |
+| `zyltech_pla_zyltechplagreen_1000_175_p`   | `zyltech_pla_plagreen_1000_175_p`   | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Green::PLA::1000::1.75::plastic::False`    |
+| `zyltech_pla_zyltechplagrey_1000_175_p`    | `zyltech_pla_plagray_1000_175_p`    | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Grey::PLA::1000::1.75::plastic::False`     |
+| `zyltech_pla_zyltechplaorange_1000_175_p`  | `zyltech_pla_plaorange_1000_175_p`  | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Orange::PLA::1000::1.75::plastic::False`   |
+| `zyltech_pla_zyltechplayellow_1000_175_p`  | `zyltech_pla_playellow_1000_175_p`  | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Yellow::PLA::1000::1.75::plastic::False`   |
 
 ## Per-group decisions and unresolved metadata
 
@@ -32,40 +32,29 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `zyltech_petg_petgblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`zyltech_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "zyltech.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / False|
-|`zyltech_petg_zyltechpetgblack_1000_175_p`|`Zyltech PETG {color_name}`|`Black`|{"source_file": "zyltech.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `zyltech_petg_petgblack_1000_175_p`        | `PETG {color_name}`         | `Black`      | {"source_file": "zyltech.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / False |
+| `zyltech_petg_zyltechpetgblack_1000_175_p` | `Zyltech PETG {color_name}` | `Black`      | {"source_file": "zyltech.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "zyltech_petg_petgblack_1000_175_p": "000000",
-    "zyltech_petg_zyltechpetgblack_1000_175_p": "1a1a1a"
-  },
-  "extruder_temp_range": {
-    "zyltech_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ],
-    "zyltech_petg_zyltechpetgblack_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "zyltech_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ],
-    "zyltech_petg_zyltechpetgblack_1000_175_p": [
-      70,
-      85
-    ]
-  }
+    "color_hex": {
+        "zyltech_petg_petgblack_1000_175_p": "000000",
+        "zyltech_petg_zyltechpetgblack_1000_175_p": "1a1a1a"
+    },
+    "extruder_temp_range": {
+        "zyltech_petg_petgblack_1000_175_p": [220, 250],
+        "zyltech_petg_zyltechpetgblack_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "zyltech_petg_petgblack_1000_175_p": [70, 90],
+        "zyltech_petg_zyltechpetgblack_1000_175_p": [70, 85]
+    }
 }
 ```
 
@@ -73,40 +62,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `zyltech_petg_petgwhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`zyltech_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "zyltech.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / False|
-|`zyltech_petg_zyltechpetgwhite_1000_175_p`|`Zyltech PETG {color_name}`|`White`|{"source_file": "zyltech.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | --------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `zyltech_petg_petgwhite_1000_175_p`        | `PETG {color_name}`         | `White`      | {"source_file": "zyltech.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / False |
+| `zyltech_petg_zyltechpetgwhite_1000_175_p` | `Zyltech PETG {color_name}` | `White`      | {"source_file": "zyltech.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "zyltech_petg_petgwhite_1000_175_p": "FFFFFF",
-    "zyltech_petg_zyltechpetgwhite_1000_175_p": "f5f5f5"
-  },
-  "extruder_temp_range": {
-    "zyltech_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ],
-    "zyltech_petg_zyltechpetgwhite_1000_175_p": [
-      230,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "zyltech_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ],
-    "zyltech_petg_zyltechpetgwhite_1000_175_p": [
-      70,
-      85
-    ]
-  }
+    "color_hex": {
+        "zyltech_petg_petgwhite_1000_175_p": "FFFFFF",
+        "zyltech_petg_zyltechpetgwhite_1000_175_p": "f5f5f5"
+    },
+    "extruder_temp_range": {
+        "zyltech_petg_petgwhite_1000_175_p": [220, 250],
+        "zyltech_petg_zyltechpetgwhite_1000_175_p": [230, 250]
+    },
+    "bed_temp_range": {
+        "zyltech_petg_petgwhite_1000_175_p": [70, 90],
+        "zyltech_petg_zyltechpetgwhite_1000_175_p": [70, 85]
+    }
 }
 ```
 
@@ -114,40 +92,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `zyltech_pla_plagray_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`zyltech_pla_plagray_1000_175_p`|`PLA {color_name}`|`Gray`|{"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`zyltech_pla_zyltechplagrey_1000_175_p`|`Zyltech PLA {color_name}`|`Grey`|{"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                      | Source template            | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | -------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `zyltech_pla_plagray_1000_175_p`        | `PLA {color_name}`         | `Gray`       | {"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `zyltech_pla_zyltechplagrey_1000_175_p` | `Zyltech PLA {color_name}` | `Grey`       | {"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "zyltech_pla_plagray_1000_175_p": "949A9E",
-    "zyltech_pla_zyltechplagrey_1000_175_p": "808080"
-  },
-  "extruder_temp_range": {
-    "zyltech_pla_plagray_1000_175_p": [
-      190,
-      230
-    ],
-    "zyltech_pla_zyltechplagrey_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "zyltech_pla_plagray_1000_175_p": [
-      50,
-      70
-    ],
-    "zyltech_pla_zyltechplagrey_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "color_hex": {
+        "zyltech_pla_plagray_1000_175_p": "949A9E",
+        "zyltech_pla_zyltechplagrey_1000_175_p": "808080"
+    },
+    "extruder_temp_range": {
+        "zyltech_pla_plagray_1000_175_p": [190, 230],
+        "zyltech_pla_zyltechplagrey_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "zyltech_pla_plagray_1000_175_p": [50, 70],
+        "zyltech_pla_zyltechplagrey_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -155,40 +122,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `zyltech_pla_plagreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`zyltech_pla_plagreen_1000_175_p`|`PLA {color_name}`|`Green`|{"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`zyltech_pla_zyltechplagreen_1000_175_p`|`Zyltech PLA {color_name}`|`Green`|{"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                       | Source template            | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | -------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `zyltech_pla_plagreen_1000_175_p`        | `PLA {color_name}`         | `Green`      | {"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `zyltech_pla_zyltechplagreen_1000_175_p` | `Zyltech PLA {color_name}` | `Green`      | {"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "zyltech_pla_plagreen_1000_175_p": "70FA00",
-    "zyltech_pla_zyltechplagreen_1000_175_p": "2e7d32"
-  },
-  "extruder_temp_range": {
-    "zyltech_pla_plagreen_1000_175_p": [
-      190,
-      230
-    ],
-    "zyltech_pla_zyltechplagreen_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "zyltech_pla_plagreen_1000_175_p": [
-      50,
-      70
-    ],
-    "zyltech_pla_zyltechplagreen_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "color_hex": {
+        "zyltech_pla_plagreen_1000_175_p": "70FA00",
+        "zyltech_pla_zyltechplagreen_1000_175_p": "2e7d32"
+    },
+    "extruder_temp_range": {
+        "zyltech_pla_plagreen_1000_175_p": [190, 230],
+        "zyltech_pla_zyltechplagreen_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "zyltech_pla_plagreen_1000_175_p": [50, 70],
+        "zyltech_pla_zyltechplagreen_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -196,40 +152,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `zyltech_pla_plaorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`zyltech_pla_plaorange_1000_175_p`|`PLA {color_name}`|`Orange`|{"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`zyltech_pla_zyltechplaorange_1000_175_p`|`Zyltech PLA {color_name}`|`Orange`|{"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                        | Source template            | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | -------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `zyltech_pla_plaorange_1000_175_p`        | `PLA {color_name}`         | `Orange`     | {"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `zyltech_pla_zyltechplaorange_1000_175_p` | `Zyltech PLA {color_name}` | `Orange`     | {"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "zyltech_pla_plaorange_1000_175_p": "FF8E24",
-    "zyltech_pla_zyltechplaorange_1000_175_p": "f57c00"
-  },
-  "extruder_temp_range": {
-    "zyltech_pla_plaorange_1000_175_p": [
-      190,
-      230
-    ],
-    "zyltech_pla_zyltechplaorange_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "zyltech_pla_plaorange_1000_175_p": [
-      50,
-      70
-    ],
-    "zyltech_pla_zyltechplaorange_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "color_hex": {
+        "zyltech_pla_plaorange_1000_175_p": "FF8E24",
+        "zyltech_pla_zyltechplaorange_1000_175_p": "f57c00"
+    },
+    "extruder_temp_range": {
+        "zyltech_pla_plaorange_1000_175_p": [190, 230],
+        "zyltech_pla_zyltechplaorange_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "zyltech_pla_plaorange_1000_175_p": [50, 70],
+        "zyltech_pla_zyltechplaorange_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -237,40 +182,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `zyltech_pla_playellow_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`zyltech_pla_playellow_1000_175_p`|`PLA {color_name}`|`Yellow`|{"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`zyltech_pla_zyltechplayellow_1000_175_p`|`Zyltech PLA {color_name}`|`Yellow`|{"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                        | Source template            | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------------- | -------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `zyltech_pla_playellow_1000_175_p`        | `PLA {color_name}`         | `Yellow`     | {"source_file": "zyltech.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `zyltech_pla_zyltechplayellow_1000_175_p` | `Zyltech PLA {color_name}` | `Yellow`     | {"source_file": "zyltech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "zyltech_pla_playellow_1000_175_p": "FFFB00",
-    "zyltech_pla_zyltechplayellow_1000_175_p": "fdd835"
-  },
-  "extruder_temp_range": {
-    "zyltech_pla_playellow_1000_175_p": [
-      190,
-      230
-    ],
-    "zyltech_pla_zyltechplayellow_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp_range": {
-    "zyltech_pla_playellow_1000_175_p": [
-      50,
-      70
-    ],
-    "zyltech_pla_zyltechplayellow_1000_175_p": [
-      50,
-      60
-    ]
-  }
+    "color_hex": {
+        "zyltech_pla_playellow_1000_175_p": "FFFB00",
+        "zyltech_pla_zyltechplayellow_1000_175_p": "fdd835"
+    },
+    "extruder_temp_range": {
+        "zyltech_pla_playellow_1000_175_p": [190, 230],
+        "zyltech_pla_zyltechplayellow_1000_175_p": [190, 220]
+    },
+    "bed_temp_range": {
+        "zyltech_pla_playellow_1000_175_p": [50, 70],
+        "zyltech_pla_zyltechplayellow_1000_175_p": [50, 60]
+    }
 }
 ```
 
@@ -278,91 +212,73 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "zyltech_pla_plagray_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "zyltech_pla_plaorange_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "zyltech_pla_playellow_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "zyltech_petg_petgwhite_1000_175_p",
-      "values": {
-        "bed_temp_range": [
-          65,
-          85
-        ]
-      },
-      "source": "https://www.zyltech.com/petg-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "zyltech_petg_petgblack_1000_175_p",
-      "values": {
-        "bed_temp_range": [
-          65,
-          85
-        ]
-      },
-      "source": "https://www.zyltech.com/petg-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "zyltech_pla_plagreen_1000_175_p",
-      "values": {
-        "density": 1.27,
-        "extruder_temp_range": [
-          200,
-          220
-        ]
-      },
-      "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "zyltech_pla_plagray_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "zyltech_pla_plaorange_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "zyltech_pla_playellow_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "zyltech_petg_petgwhite_1000_175_p",
+            "values": {
+                "bed_temp_range": [65, 85]
+            },
+            "source": "https://www.zyltech.com/petg-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "zyltech_petg_petgblack_1000_175_p",
+            "values": {
+                "bed_temp_range": [65, 85]
+            },
+            "source": "https://www.zyltech.com/petg-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "zyltech_pla_plagreen_1000_175_p",
+            "values": {
+                "density": 1.27,
+                "extruder_temp_range": [200, 220]
+            },
+            "source": "https://www.zyltech.com/pla-3d-printer-filament-1-75mm-1-kg-2-2-lbs/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

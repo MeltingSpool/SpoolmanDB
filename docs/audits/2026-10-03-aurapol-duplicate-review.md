@@ -19,23 +19,23 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`aurapol_petg_petggraphiteblack_1000_175_p`|`aurapol_petg_graphiteblack_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Graphite black::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petggreenmint_1000_175_p`|`aurapol_petg_greenmint_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Green Mint::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petgnaturaltransparent_1000_175_p`|`aurapol_petg_naturaltransparent_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Natural transparent::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petgsignalblue_1000_175_p`|`aurapol_petg_signalblue_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Signal Blue::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petgsignalgrey_1000_175_p`|`aurapol_petg_signalgrey_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Signal Grey::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petgsulfuryellow_1000_175_p`|`aurapol_petg_sulfuryellow_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Sulfur Yellow::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petgtrafficred_1000_175_p`|`aurapol_petg_trafficred_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG Traffic Red::PETG::1000::1.75::plastic::False`|
-|`aurapol_petg_petgwhite_1000_175_p`|`aurapol_petg_white_1000_175_p`|`aurapol.json::AURAPOL::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`|
-|`aurapol_pla_plablack_1000_175_p`|`aurapol_pla_black_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`|
-|`aurapol_pla_plagrey_1000_175_p`|`aurapol_pla_grey_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`|
-|`aurapol_pla_plaleafgreen_1000_175_p`|`aurapol_pla_leafgreen_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA leaf green::PLA::1000::1.75::plastic::False`|
-|`aurapol_pla_planatural_1000_175_p`|`aurapol_pla_natural_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA Natural::PLA::1000::1.75::plastic::False`|
-|`aurapol_pla_plaraspberrypartiallytransparent_1000_175_p`|`aurapol_pla_raspberrypartiallytransparent_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA Raspberry partially transparent::PLA::1000::1.75::plastic::False`|
-|`aurapol_pla_plawhite_1000_175_p`|`aurapol_pla_white_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`|
-|`aurapol_pla_playellowgreen_1000_175_p`|`aurapol_pla_yellowgreen_1000_175_p`|`aurapol.json::AURAPOL::PLA {color_name}::PLA Yellow Green::PLA::1000::1.75::plastic::False`|
+| Retired ID                                                | Survivor                                               | Original baseline key                                                                                           |
+| --------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_petggraphiteblack_1000_175_p`               | `aurapol_petg_graphiteblack_1000_175_p`                | `aurapol.json::AURAPOL::PETG {color_name}::PETG Graphite black::PETG::1000::1.75::plastic::False`               |
+| `aurapol_petg_petggreenmint_1000_175_p`                   | `aurapol_petg_greenmint_1000_175_p`                    | `aurapol.json::AURAPOL::PETG {color_name}::PETG Green Mint::PETG::1000::1.75::plastic::False`                   |
+| `aurapol_petg_petgnaturaltransparent_1000_175_p`          | `aurapol_petg_naturaltransparent_1000_175_p`           | `aurapol.json::AURAPOL::PETG {color_name}::PETG Natural transparent::PETG::1000::1.75::plastic::False`          |
+| `aurapol_petg_petgsignalblue_1000_175_p`                  | `aurapol_petg_signalblue_1000_175_p`                   | `aurapol.json::AURAPOL::PETG {color_name}::PETG Signal Blue::PETG::1000::1.75::plastic::False`                  |
+| `aurapol_petg_petgsignalgrey_1000_175_p`                  | `aurapol_petg_signalgrey_1000_175_p`                   | `aurapol.json::AURAPOL::PETG {color_name}::PETG Signal Grey::PETG::1000::1.75::plastic::False`                  |
+| `aurapol_petg_petgsulfuryellow_1000_175_p`                | `aurapol_petg_sulfuryellow_1000_175_p`                 | `aurapol.json::AURAPOL::PETG {color_name}::PETG Sulfur Yellow::PETG::1000::1.75::plastic::False`                |
+| `aurapol_petg_petgtrafficred_1000_175_p`                  | `aurapol_petg_trafficred_1000_175_p`                   | `aurapol.json::AURAPOL::PETG {color_name}::PETG Traffic Red::PETG::1000::1.75::plastic::False`                  |
+| `aurapol_petg_petgwhite_1000_175_p`                       | `aurapol_petg_white_1000_175_p`                        | `aurapol.json::AURAPOL::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`                        |
+| `aurapol_pla_plablack_1000_175_p`                         | `aurapol_pla_black_1000_175_p`                         | `aurapol.json::AURAPOL::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`                           |
+| `aurapol_pla_plagrey_1000_175_p`                          | `aurapol_pla_grey_1000_175_p`                          | `aurapol.json::AURAPOL::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`                            |
+| `aurapol_pla_plaleafgreen_1000_175_p`                     | `aurapol_pla_leafgreen_1000_175_p`                     | `aurapol.json::AURAPOL::PLA {color_name}::PLA leaf green::PLA::1000::1.75::plastic::False`                      |
+| `aurapol_pla_planatural_1000_175_p`                       | `aurapol_pla_natural_1000_175_p`                       | `aurapol.json::AURAPOL::PLA {color_name}::PLA Natural::PLA::1000::1.75::plastic::False`                         |
+| `aurapol_pla_plaraspberrypartiallytransparent_1000_175_p` | `aurapol_pla_raspberrypartiallytransparent_1000_175_p` | `aurapol.json::AURAPOL::PLA {color_name}::PLA Raspberry partially transparent::PLA::1000::1.75::plastic::False` |
+| `aurapol_pla_plawhite_1000_175_p`                         | `aurapol_pla_white_1000_175_p`                         | `aurapol.json::AURAPOL::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`                           |
+| `aurapol_pla_playellowgreen_1000_175_p`                   | `aurapol_pla_yellowgreen_1000_175_p`                   | `aurapol.json::AURAPOL::PLA {color_name}::PLA Yellow Green::PLA::1000::1.75::plastic::False`                    |
 
 ## Per-group decisions and unresolved metadata
 
@@ -43,48 +43,37 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `aurapol_petg_graphiteblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_graphiteblack_1000_175_p`|`{color_name}`|`Graphite black`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`aurapol_petg_petggraphiteblack_1000_175_p`|`PETG {color_name}`|`Graphite black`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                          | Source template     | Source color     | Axes / upstream                                                                                                                    |
+| ------------------------------------------- | ------------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_graphiteblack_1000_175_p`     | `{color_name}`      | `Graphite black` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
+| `aurapol_petg_petggraphiteblack_1000_175_p` | `PETG {color_name}` | `Graphite black` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_graphiteblack_1000_175_p": 1.259,
-    "aurapol_petg_petggraphiteblack_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "aurapol_petg_graphiteblack_1000_175_p": 250.0,
-    "aurapol_petg_petggraphiteblack_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_petg_graphiteblack_1000_175_p": "101010",
-    "aurapol_petg_petggraphiteblack_1000_175_p": "1D1D1D"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_graphiteblack_1000_175_p": [
-      245,
-      255
-    ],
-    "aurapol_petg_petggraphiteblack_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_graphiteblack_1000_175_p": [
-      85,
-      95
-    ],
-    "aurapol_petg_petggraphiteblack_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "aurapol_petg_graphiteblack_1000_175_p": 1.259,
+        "aurapol_petg_petggraphiteblack_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "aurapol_petg_graphiteblack_1000_175_p": 250.0,
+        "aurapol_petg_petggraphiteblack_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_petg_graphiteblack_1000_175_p": "101010",
+        "aurapol_petg_petggraphiteblack_1000_175_p": "1D1D1D"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_graphiteblack_1000_175_p": [245, 255],
+        "aurapol_petg_petggraphiteblack_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_graphiteblack_1000_175_p": [85, 95],
+        "aurapol_petg_petggraphiteblack_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -92,48 +81,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_greenmint_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_greenmint_1000_175_p`|`{color_name}`|`Green Mint`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`aurapol_petg_petggreenmint_1000_175_p`|`PETG {color_name}`|`Green Mint`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                      | Source template     | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_greenmint_1000_175_p`     | `{color_name}`      | `Green Mint` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
+| `aurapol_petg_petggreenmint_1000_175_p` | `PETG {color_name}` | `Green Mint` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_greenmint_1000_175_p": 1.259,
-    "aurapol_petg_petggreenmint_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "aurapol_petg_greenmint_1000_175_p": 250.0,
-    "aurapol_petg_petggreenmint_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_petg_greenmint_1000_175_p": "00ff00",
-    "aurapol_petg_petggreenmint_1000_175_p": "26A648"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_greenmint_1000_175_p": [
-      245,
-      255
-    ],
-    "aurapol_petg_petggreenmint_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_greenmint_1000_175_p": [
-      85,
-      95
-    ],
-    "aurapol_petg_petggreenmint_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "aurapol_petg_greenmint_1000_175_p": 1.259,
+        "aurapol_petg_petggreenmint_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "aurapol_petg_greenmint_1000_175_p": 250.0,
+        "aurapol_petg_petggreenmint_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_petg_greenmint_1000_175_p": "00ff00",
+        "aurapol_petg_petggreenmint_1000_175_p": "26A648"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_greenmint_1000_175_p": [245, 255],
+        "aurapol_petg_petggreenmint_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_greenmint_1000_175_p": [85, 95],
+        "aurapol_petg_petggreenmint_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -141,48 +119,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_naturaltransparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_naturaltransparent_1000_175_p`|`{color_name}`|`Natural transparent`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
-|`aurapol_petg_petgnaturaltransparent_1000_175_p`|`PETG {color_name}`|`Natural transparent`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
+| ID                                               | Source template     | Source color          | Axes / upstream                                                                                                                    |
+| ------------------------------------------------ | ------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_naturaltransparent_1000_175_p`     | `{color_name}`      | `Natural transparent` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
+| `aurapol_petg_petgnaturaltransparent_1000_175_p` | `PETG {color_name}` | `Natural transparent` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_naturaltransparent_1000_175_p": 1.259,
-    "aurapol_petg_petgnaturaltransparent_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "aurapol_petg_naturaltransparent_1000_175_p": 250.0,
-    "aurapol_petg_petgnaturaltransparent_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_petg_naturaltransparent_1000_175_p": "ffffff",
-    "aurapol_petg_petgnaturaltransparent_1000_175_p": "DEE2DA"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_naturaltransparent_1000_175_p": [
-      245,
-      255
-    ],
-    "aurapol_petg_petgnaturaltransparent_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_naturaltransparent_1000_175_p": [
-      85,
-      95
-    ],
-    "aurapol_petg_petgnaturaltransparent_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "density": {
+        "aurapol_petg_naturaltransparent_1000_175_p": 1.259,
+        "aurapol_petg_petgnaturaltransparent_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "aurapol_petg_naturaltransparent_1000_175_p": 250.0,
+        "aurapol_petg_petgnaturaltransparent_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_petg_naturaltransparent_1000_175_p": "ffffff",
+        "aurapol_petg_petgnaturaltransparent_1000_175_p": "DEE2DA"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_naturaltransparent_1000_175_p": [245, 255],
+        "aurapol_petg_petgnaturaltransparent_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_naturaltransparent_1000_175_p": [85, 95],
+        "aurapol_petg_petgnaturaltransparent_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -190,48 +157,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_signalblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_petgsignalblue_1000_175_p`|`PETG {color_name}`|`Signal Blue`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`aurapol_petg_signalblue_1000_175_p`|`{color_name}`|`Signal blue`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                       | Source template     | Source color  | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_petgsignalblue_1000_175_p` | `PETG {color_name}` | `Signal Blue` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `aurapol_petg_signalblue_1000_175_p`     | `{color_name}`      | `Signal blue` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_petgsignalblue_1000_175_p": 1.27,
-    "aurapol_petg_signalblue_1000_175_p": 1.259
-  },
-  "spool_weight": {
-    "aurapol_petg_petgsignalblue_1000_175_p": null,
-    "aurapol_petg_signalblue_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_petg_petgsignalblue_1000_175_p": "346CE3",
-    "aurapol_petg_signalblue_1000_175_p": "0000ff"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_petgsignalblue_1000_175_p": [
-      220,
-      250
-    ],
-    "aurapol_petg_signalblue_1000_175_p": [
-      245,
-      255
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_petgsignalblue_1000_175_p": [
-      70,
-      90
-    ],
-    "aurapol_petg_signalblue_1000_175_p": [
-      85,
-      95
-    ]
-  }
+    "density": {
+        "aurapol_petg_petgsignalblue_1000_175_p": 1.27,
+        "aurapol_petg_signalblue_1000_175_p": 1.259
+    },
+    "spool_weight": {
+        "aurapol_petg_petgsignalblue_1000_175_p": null,
+        "aurapol_petg_signalblue_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_petg_petgsignalblue_1000_175_p": "346CE3",
+        "aurapol_petg_signalblue_1000_175_p": "0000ff"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_petgsignalblue_1000_175_p": [220, 250],
+        "aurapol_petg_signalblue_1000_175_p": [245, 255]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_petgsignalblue_1000_175_p": [70, 90],
+        "aurapol_petg_signalblue_1000_175_p": [85, 95]
+    }
 }
 ```
 
@@ -239,48 +195,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_signalgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_petgsignalgrey_1000_175_p`|`PETG {color_name}`|`Signal Grey`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`aurapol_petg_signalgrey_1000_175_p`|`{color_name}`|`Signal Grey`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                       | Source template     | Source color  | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_petgsignalgrey_1000_175_p` | `PETG {color_name}` | `Signal Grey` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `aurapol_petg_signalgrey_1000_175_p`     | `{color_name}`      | `Signal Grey` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_petgsignalgrey_1000_175_p": 1.27,
-    "aurapol_petg_signalgrey_1000_175_p": 1.259
-  },
-  "spool_weight": {
-    "aurapol_petg_petgsignalgrey_1000_175_p": null,
-    "aurapol_petg_signalgrey_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_petg_petgsignalgrey_1000_175_p": "DED9D4",
-    "aurapol_petg_signalgrey_1000_175_p": "7f7f7f"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_petgsignalgrey_1000_175_p": [
-      220,
-      250
-    ],
-    "aurapol_petg_signalgrey_1000_175_p": [
-      245,
-      255
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_petgsignalgrey_1000_175_p": [
-      70,
-      90
-    ],
-    "aurapol_petg_signalgrey_1000_175_p": [
-      85,
-      95
-    ]
-  }
+    "density": {
+        "aurapol_petg_petgsignalgrey_1000_175_p": 1.27,
+        "aurapol_petg_signalgrey_1000_175_p": 1.259
+    },
+    "spool_weight": {
+        "aurapol_petg_petgsignalgrey_1000_175_p": null,
+        "aurapol_petg_signalgrey_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_petg_petgsignalgrey_1000_175_p": "DED9D4",
+        "aurapol_petg_signalgrey_1000_175_p": "7f7f7f"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_petgsignalgrey_1000_175_p": [220, 250],
+        "aurapol_petg_signalgrey_1000_175_p": [245, 255]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_petgsignalgrey_1000_175_p": [70, 90],
+        "aurapol_petg_signalgrey_1000_175_p": [85, 95]
+    }
 }
 ```
 
@@ -288,48 +233,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_sulfuryellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_petgsulfuryellow_1000_175_p`|`PETG {color_name}`|`Sulfur Yellow`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`aurapol_petg_sulfuryellow_1000_175_p`|`{color_name}`|`Sulfur Yellow`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                         | Source template     | Source color    | Axes / upstream                                                                                                                    |
+| ------------------------------------------ | ------------------- | --------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_petgsulfuryellow_1000_175_p` | `PETG {color_name}` | `Sulfur Yellow` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `aurapol_petg_sulfuryellow_1000_175_p`     | `{color_name}`      | `Sulfur Yellow` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_petgsulfuryellow_1000_175_p": 1.27,
-    "aurapol_petg_sulfuryellow_1000_175_p": 1.259
-  },
-  "spool_weight": {
-    "aurapol_petg_petgsulfuryellow_1000_175_p": null,
-    "aurapol_petg_sulfuryellow_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_petg_petgsulfuryellow_1000_175_p": "E4FF33",
-    "aurapol_petg_sulfuryellow_1000_175_p": "ffff00"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_petgsulfuryellow_1000_175_p": [
-      220,
-      250
-    ],
-    "aurapol_petg_sulfuryellow_1000_175_p": [
-      245,
-      255
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_petgsulfuryellow_1000_175_p": [
-      70,
-      90
-    ],
-    "aurapol_petg_sulfuryellow_1000_175_p": [
-      85,
-      95
-    ]
-  }
+    "density": {
+        "aurapol_petg_petgsulfuryellow_1000_175_p": 1.27,
+        "aurapol_petg_sulfuryellow_1000_175_p": 1.259
+    },
+    "spool_weight": {
+        "aurapol_petg_petgsulfuryellow_1000_175_p": null,
+        "aurapol_petg_sulfuryellow_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_petg_petgsulfuryellow_1000_175_p": "E4FF33",
+        "aurapol_petg_sulfuryellow_1000_175_p": "ffff00"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_petgsulfuryellow_1000_175_p": [220, 250],
+        "aurapol_petg_sulfuryellow_1000_175_p": [245, 255]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_petgsulfuryellow_1000_175_p": [70, 90],
+        "aurapol_petg_sulfuryellow_1000_175_p": [85, 95]
+    }
 }
 ```
 
@@ -337,48 +271,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_trafficred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_petgtrafficred_1000_175_p`|`PETG {color_name}`|`Traffic Red`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`aurapol_petg_trafficred_1000_175_p`|`{color_name}`|`Traffic Red`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                       | Source template     | Source color  | Axes / upstream                                                                                                                    |
+| ---------------------------------------- | ------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_petgtrafficred_1000_175_p` | `PETG {color_name}` | `Traffic Red` | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `aurapol_petg_trafficred_1000_175_p`     | `{color_name}`      | `Traffic Red` | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_petgtrafficred_1000_175_p": 1.27,
-    "aurapol_petg_trafficred_1000_175_p": 1.259
-  },
-  "spool_weight": {
-    "aurapol_petg_petgtrafficred_1000_175_p": null,
-    "aurapol_petg_trafficred_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_petg_petgtrafficred_1000_175_p": "E03F26",
-    "aurapol_petg_trafficred_1000_175_p": "ff0000"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_petgtrafficred_1000_175_p": [
-      220,
-      250
-    ],
-    "aurapol_petg_trafficred_1000_175_p": [
-      245,
-      255
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_petgtrafficred_1000_175_p": [
-      70,
-      90
-    ],
-    "aurapol_petg_trafficred_1000_175_p": [
-      85,
-      95
-    ]
-  }
+    "density": {
+        "aurapol_petg_petgtrafficred_1000_175_p": 1.27,
+        "aurapol_petg_trafficred_1000_175_p": 1.259
+    },
+    "spool_weight": {
+        "aurapol_petg_petgtrafficred_1000_175_p": null,
+        "aurapol_petg_trafficred_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_petg_petgtrafficred_1000_175_p": "E03F26",
+        "aurapol_petg_trafficred_1000_175_p": "ff0000"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_petgtrafficred_1000_175_p": [220, 250],
+        "aurapol_petg_trafficred_1000_175_p": [245, 255]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_petgtrafficred_1000_175_p": [70, 90],
+        "aurapol_petg_trafficred_1000_175_p": [85, 95]
+    }
 }
 ```
 
@@ -386,48 +309,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_petg_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False|
-|`aurapol_petg_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_petg_petgwhite_1000_175_p` | `PETG {color_name}` | `White`      | {"source_file": "aurapol.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 15, "compiled_records": 15} / False |
+| `aurapol_petg_white_1000_175_p`     | `{color_name}`      | `White`      | {"source_file": "aurapol.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_petg_petgwhite_1000_175_p": 1.27,
-    "aurapol_petg_white_1000_175_p": 1.259
-  },
-  "spool_weight": {
-    "aurapol_petg_petgwhite_1000_175_p": null,
-    "aurapol_petg_white_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_petg_petgwhite_1000_175_p": "EFEFEF",
-    "aurapol_petg_white_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "aurapol_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ],
-    "aurapol_petg_white_1000_175_p": [
-      245,
-      255
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ],
-    "aurapol_petg_white_1000_175_p": [
-      85,
-      95
-    ]
-  }
+    "density": {
+        "aurapol_petg_petgwhite_1000_175_p": 1.27,
+        "aurapol_petg_white_1000_175_p": 1.259
+    },
+    "spool_weight": {
+        "aurapol_petg_petgwhite_1000_175_p": null,
+        "aurapol_petg_white_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_petg_petgwhite_1000_175_p": "EFEFEF",
+        "aurapol_petg_white_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "aurapol_petg_petgwhite_1000_175_p": [220, 250],
+        "aurapol_petg_white_1000_175_p": [245, 255]
+    },
+    "bed_temp_range": {
+        "aurapol_petg_petgwhite_1000_175_p": [70, 90],
+        "aurapol_petg_white_1000_175_p": [85, 95]
+    }
 }
 ```
 
@@ -435,44 +347,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`aurapol_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `aurapol_pla_plablack_1000_175_p` | `PLA {color_name}` | `Black`      | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_black_1000_175_p": 1.223,
-    "aurapol_pla_plablack_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "aurapol_pla_black_1000_175_p": 250.0,
-    "aurapol_pla_plablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_black_1000_175_p": [
-      210,
-      240
-    ],
-    "aurapol_pla_plablack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_black_1000_175_p": [
-      40,
-      60
-    ],
-    "aurapol_pla_plablack_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "aurapol_pla_black_1000_175_p": 1.223,
+        "aurapol_pla_plablack_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "aurapol_pla_black_1000_175_p": 250.0,
+        "aurapol_pla_plablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_black_1000_175_p": [210, 240],
+        "aurapol_pla_plablack_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_black_1000_175_p": [40, 60],
+        "aurapol_pla_plablack_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -480,48 +381,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`aurapol_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `aurapol_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_grey_1000_175_p": 1.223,
-    "aurapol_pla_plagrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "aurapol_pla_grey_1000_175_p": 250.0,
-    "aurapol_pla_plagrey_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_pla_grey_1000_175_p": "7f7f7f",
-    "aurapol_pla_plagrey_1000_175_p": "C5C7C4"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_grey_1000_175_p": [
-      210,
-      240
-    ],
-    "aurapol_pla_plagrey_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_grey_1000_175_p": [
-      40,
-      60
-    ],
-    "aurapol_pla_plagrey_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "aurapol_pla_grey_1000_175_p": 1.223,
+        "aurapol_pla_plagrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "aurapol_pla_grey_1000_175_p": 250.0,
+        "aurapol_pla_plagrey_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_pla_grey_1000_175_p": "7f7f7f",
+        "aurapol_pla_plagrey_1000_175_p": "C5C7C4"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_grey_1000_175_p": [210, 240],
+        "aurapol_pla_plagrey_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_grey_1000_175_p": [40, 60],
+        "aurapol_pla_plagrey_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -529,48 +419,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `aurapol_pla_l-egored_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_l-egoplared_1000_175_p`|`L-EGO PLA {color_name}`|`Red`|{"source_file": "aurapol.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`aurapol_pla_l-egored_1000_175_p`|`{color_name}`|`L-EGO red`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-
-
+| ID                                   | Source template          | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------------ | ------------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_l-egoplared_1000_175_p` | `L-EGO PLA {color_name}` | `Red`        | {"source_file": "aurapol.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `aurapol_pla_l-egored_1000_175_p`    | `{color_name}`           | `L-EGO red`  | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_l-egoplared_1000_175_p": 1.24,
-    "aurapol_pla_l-egored_1000_175_p": 1.223
-  },
-  "spool_weight": {
-    "aurapol_pla_l-egoplared_1000_175_p": null,
-    "aurapol_pla_l-egored_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_pla_l-egoplared_1000_175_p": "E72F1D",
-    "aurapol_pla_l-egored_1000_175_p": "ff0000"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_l-egoplared_1000_175_p": [
-      190,
-      230
-    ],
-    "aurapol_pla_l-egored_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_l-egoplared_1000_175_p": [
-      50,
-      70
-    ],
-    "aurapol_pla_l-egored_1000_175_p": [
-      40,
-      60
-    ]
-  }
+    "density": {
+        "aurapol_pla_l-egoplared_1000_175_p": 1.24,
+        "aurapol_pla_l-egored_1000_175_p": 1.223
+    },
+    "spool_weight": {
+        "aurapol_pla_l-egoplared_1000_175_p": null,
+        "aurapol_pla_l-egored_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_pla_l-egoplared_1000_175_p": "E72F1D",
+        "aurapol_pla_l-egored_1000_175_p": "ff0000"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_l-egoplared_1000_175_p": [190, 230],
+        "aurapol_pla_l-egored_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_l-egoplared_1000_175_p": [50, 70],
+        "aurapol_pla_l-egored_1000_175_p": [40, 60]
+    }
 }
 ```
 
@@ -578,48 +455,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `aurapol_pla_l-egoyellow_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_l-egoplayellow_1000_175_p`|`L-EGO PLA {color_name}`|`Yellow`|{"source_file": "aurapol.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`aurapol_pla_l-egoyellow_1000_175_p`|`{color_name}`|`L-EGO yellow`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-
-
+| ID                                      | Source template          | Source color   | Axes / upstream                                                                                                                   |
+| --------------------------------------- | ------------------------ | -------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_l-egoplayellow_1000_175_p` | `L-EGO PLA {color_name}` | `Yellow`       | {"source_file": "aurapol.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False  |
+| `aurapol_pla_l-egoyellow_1000_175_p`    | `{color_name}`           | `L-EGO yellow` | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_l-egoplayellow_1000_175_p": 1.24,
-    "aurapol_pla_l-egoyellow_1000_175_p": 1.223
-  },
-  "spool_weight": {
-    "aurapol_pla_l-egoplayellow_1000_175_p": null,
-    "aurapol_pla_l-egoyellow_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_pla_l-egoplayellow_1000_175_p": "FFFC25",
-    "aurapol_pla_l-egoyellow_1000_175_p": "ffff00"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_l-egoplayellow_1000_175_p": [
-      190,
-      230
-    ],
-    "aurapol_pla_l-egoyellow_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_l-egoplayellow_1000_175_p": [
-      50,
-      70
-    ],
-    "aurapol_pla_l-egoyellow_1000_175_p": [
-      40,
-      60
-    ]
-  }
+    "density": {
+        "aurapol_pla_l-egoplayellow_1000_175_p": 1.24,
+        "aurapol_pla_l-egoyellow_1000_175_p": 1.223
+    },
+    "spool_weight": {
+        "aurapol_pla_l-egoplayellow_1000_175_p": null,
+        "aurapol_pla_l-egoyellow_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_pla_l-egoplayellow_1000_175_p": "FFFC25",
+        "aurapol_pla_l-egoyellow_1000_175_p": "ffff00"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_l-egoplayellow_1000_175_p": [190, 230],
+        "aurapol_pla_l-egoyellow_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_l-egoplayellow_1000_175_p": [50, 70],
+        "aurapol_pla_l-egoyellow_1000_175_p": [40, 60]
+    }
 }
 ```
 
@@ -627,48 +491,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_leafgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_leafgreen_1000_175_p`|`{color_name}`|`leaf green`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`aurapol_pla_plaleafgreen_1000_175_p`|`PLA {color_name}`|`leaf green`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_leafgreen_1000_175_p`    | `{color_name}`     | `leaf green` | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `aurapol_pla_plaleafgreen_1000_175_p` | `PLA {color_name}` | `leaf green` | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_leafgreen_1000_175_p": 1.223,
-    "aurapol_pla_plaleafgreen_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "aurapol_pla_leafgreen_1000_175_p": 250.0,
-    "aurapol_pla_plaleafgreen_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_pla_leafgreen_1000_175_p": "00a000",
-    "aurapol_pla_plaleafgreen_1000_175_p": "446B20"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_leafgreen_1000_175_p": [
-      210,
-      240
-    ],
-    "aurapol_pla_plaleafgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_leafgreen_1000_175_p": [
-      40,
-      60
-    ],
-    "aurapol_pla_plaleafgreen_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "aurapol_pla_leafgreen_1000_175_p": 1.223,
+        "aurapol_pla_plaleafgreen_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "aurapol_pla_leafgreen_1000_175_p": 250.0,
+        "aurapol_pla_plaleafgreen_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_pla_leafgreen_1000_175_p": "00a000",
+        "aurapol_pla_plaleafgreen_1000_175_p": "446B20"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_leafgreen_1000_175_p": [210, 240],
+        "aurapol_pla_plaleafgreen_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_leafgreen_1000_175_p": [40, 60],
+        "aurapol_pla_plaleafgreen_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -676,48 +529,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `aurapol_pla_metallicbrick_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_metallicbrick_1000_175_p`|`{color_name}`|`Metallic Brick`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`aurapol_pla_metallicplabrick_1000_175_p`|`Metallic PLA {color_name}`|`Brick`|{"source_file": "aurapol.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-
-
+| ID                                        | Source template             | Source color     | Axes / upstream                                                                                                                   |
+| ----------------------------------------- | --------------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_metallicbrick_1000_175_p`    | `{color_name}`              | `Metallic Brick` | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True |
+| `aurapol_pla_metallicplabrick_1000_175_p` | `Metallic PLA {color_name}` | `Brick`          | {"source_file": "aurapol.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_metallicbrick_1000_175_p": 1.223,
-    "aurapol_pla_metallicplabrick_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "aurapol_pla_metallicbrick_1000_175_p": 250.0,
-    "aurapol_pla_metallicplabrick_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_pla_metallicbrick_1000_175_p": "ff4010",
-    "aurapol_pla_metallicplabrick_1000_175_p": "C65E0A"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_metallicbrick_1000_175_p": [
-      210,
-      240
-    ],
-    "aurapol_pla_metallicplabrick_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_metallicbrick_1000_175_p": [
-      40,
-      60
-    ],
-    "aurapol_pla_metallicplabrick_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "aurapol_pla_metallicbrick_1000_175_p": 1.223,
+        "aurapol_pla_metallicplabrick_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "aurapol_pla_metallicbrick_1000_175_p": 250.0,
+        "aurapol_pla_metallicplabrick_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_pla_metallicbrick_1000_175_p": "ff4010",
+        "aurapol_pla_metallicplabrick_1000_175_p": "C65E0A"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_metallicbrick_1000_175_p": [210, 240],
+        "aurapol_pla_metallicplabrick_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_metallicbrick_1000_175_p": [40, 60],
+        "aurapol_pla_metallicplabrick_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -725,48 +565,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_natural_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_natural_1000_175_p`|`{color_name}`|`Natural`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
-|`aurapol_pla_planatural_1000_175_p`|`PLA {color_name}`|`Natural`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_natural_1000_175_p`    | `{color_name}`     | `Natural`    | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
+| `aurapol_pla_planatural_1000_175_p` | `PLA {color_name}` | `Natural`    | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_natural_1000_175_p": 1.223,
-    "aurapol_pla_planatural_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "aurapol_pla_natural_1000_175_p": 250.0,
-    "aurapol_pla_planatural_1000_175_p": null
-  },
-  "color_hex": {
-    "aurapol_pla_natural_1000_175_p": "ffffff",
-    "aurapol_pla_planatural_1000_175_p": "DFDFD3"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_natural_1000_175_p": [
-      210,
-      240
-    ],
-    "aurapol_pla_planatural_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_natural_1000_175_p": [
-      40,
-      60
-    ],
-    "aurapol_pla_planatural_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "aurapol_pla_natural_1000_175_p": 1.223,
+        "aurapol_pla_planatural_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "aurapol_pla_natural_1000_175_p": 250.0,
+        "aurapol_pla_planatural_1000_175_p": null
+    },
+    "color_hex": {
+        "aurapol_pla_natural_1000_175_p": "ffffff",
+        "aurapol_pla_planatural_1000_175_p": "DFDFD3"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_natural_1000_175_p": [210, 240],
+        "aurapol_pla_planatural_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_natural_1000_175_p": [40, 60],
+        "aurapol_pla_planatural_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -774,52 +603,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_raspberrypartiallytransparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_plaraspberrypartiallytransparent_1000_175_p`|`PLA {color_name}`|`Raspberry partially transparent`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
-|`aurapol_pla_raspberrypartiallytransparent_1000_175_p`|`{color_name}`|`Raspberry partially transparent`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
+| ID                                                        | Source template    | Source color                      | Axes / upstream                                                                                                                     |
+| --------------------------------------------------------- | ------------------ | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_plaraspberrypartiallytransparent_1000_175_p` | `PLA {color_name}` | `Raspberry partially transparent` | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
+| `aurapol_pla_raspberrypartiallytransparent_1000_175_p`    | `{color_name}`     | `Raspberry partially transparent` | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": 1.24,
-    "aurapol_pla_raspberrypartiallytransparent_1000_175_p": 1.223
-  },
-  "spool_weight": {
-    "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": null,
-    "aurapol_pla_raspberrypartiallytransparent_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": "B13566",
-    "aurapol_pla_raspberrypartiallytransparent_1000_175_p": "ff2060"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": [
-      190,
-      230
-    ],
-    "aurapol_pla_raspberrypartiallytransparent_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": [
-      50,
-      70
-    ],
-    "aurapol_pla_raspberrypartiallytransparent_1000_175_p": [
-      40,
-      60
-    ]
-  },
-  "translucent": {
-    "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": true,
-    "aurapol_pla_raspberrypartiallytransparent_1000_175_p": false
-  }
+    "density": {
+        "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": 1.24,
+        "aurapol_pla_raspberrypartiallytransparent_1000_175_p": 1.223
+    },
+    "spool_weight": {
+        "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": null,
+        "aurapol_pla_raspberrypartiallytransparent_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": "B13566",
+        "aurapol_pla_raspberrypartiallytransparent_1000_175_p": "ff2060"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": [190, 230],
+        "aurapol_pla_raspberrypartiallytransparent_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": [50, 70],
+        "aurapol_pla_raspberrypartiallytransparent_1000_175_p": [40, 60]
+    },
+    "translucent": {
+        "aurapol_pla_plaraspberrypartiallytransparent_1000_175_p": true,
+        "aurapol_pla_raspberrypartiallytransparent_1000_175_p": false
+    }
 }
 ```
 
@@ -827,48 +645,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
-|`aurapol_pla_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------- | ------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_plawhite_1000_175_p` | `PLA {color_name}` | `White`      | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
+| `aurapol_pla_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_plawhite_1000_175_p": 1.24,
-    "aurapol_pla_white_1000_175_p": 1.223
-  },
-  "spool_weight": {
-    "aurapol_pla_plawhite_1000_175_p": null,
-    "aurapol_pla_white_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_pla_plawhite_1000_175_p": "F5F5F5",
-    "aurapol_pla_white_1000_175_p": "ffffff"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_plawhite_1000_175_p": [
-      190,
-      230
-    ],
-    "aurapol_pla_white_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_plawhite_1000_175_p": [
-      50,
-      70
-    ],
-    "aurapol_pla_white_1000_175_p": [
-      40,
-      60
-    ]
-  }
+    "density": {
+        "aurapol_pla_plawhite_1000_175_p": 1.24,
+        "aurapol_pla_white_1000_175_p": 1.223
+    },
+    "spool_weight": {
+        "aurapol_pla_plawhite_1000_175_p": null,
+        "aurapol_pla_white_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_pla_plawhite_1000_175_p": "F5F5F5",
+        "aurapol_pla_white_1000_175_p": "ffffff"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_plawhite_1000_175_p": [190, 230],
+        "aurapol_pla_white_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_plawhite_1000_175_p": [50, 70],
+        "aurapol_pla_white_1000_175_p": [40, 60]
+    }
 }
 ```
 
@@ -876,48 +683,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `aurapol_pla_yellowgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`aurapol_pla_playellowgreen_1000_175_p`|`PLA {color_name}`|`Yellow Green`|{"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False|
-|`aurapol_pla_yellowgreen_1000_175_p`|`{color_name}`|`Yellow Green`|{"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True|
+| ID                                      | Source template    | Source color   | Axes / upstream                                                                                                                     |
+| --------------------------------------- | ------------------ | -------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `aurapol_pla_playellowgreen_1000_175_p` | `PLA {color_name}` | `Yellow Green` | {"source_file": "aurapol.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 52, "compiled_records": 52} / False |
+| `aurapol_pla_yellowgreen_1000_175_p`    | `{color_name}`     | `Yellow Green` | {"source_file": "aurapol.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "aurapol_pla_playellowgreen_1000_175_p": 1.24,
-    "aurapol_pla_yellowgreen_1000_175_p": 1.223
-  },
-  "spool_weight": {
-    "aurapol_pla_playellowgreen_1000_175_p": null,
-    "aurapol_pla_yellowgreen_1000_175_p": 250.0
-  },
-  "color_hex": {
-    "aurapol_pla_playellowgreen_1000_175_p": "00CC00",
-    "aurapol_pla_yellowgreen_1000_175_p": "80ff00"
-  },
-  "extruder_temp_range": {
-    "aurapol_pla_playellowgreen_1000_175_p": [
-      190,
-      230
-    ],
-    "aurapol_pla_yellowgreen_1000_175_p": [
-      210,
-      240
-    ]
-  },
-  "bed_temp_range": {
-    "aurapol_pla_playellowgreen_1000_175_p": [
-      50,
-      70
-    ],
-    "aurapol_pla_yellowgreen_1000_175_p": [
-      40,
-      60
-    ]
-  }
+    "density": {
+        "aurapol_pla_playellowgreen_1000_175_p": 1.24,
+        "aurapol_pla_yellowgreen_1000_175_p": 1.223
+    },
+    "spool_weight": {
+        "aurapol_pla_playellowgreen_1000_175_p": null,
+        "aurapol_pla_yellowgreen_1000_175_p": 250.0
+    },
+    "color_hex": {
+        "aurapol_pla_playellowgreen_1000_175_p": "00CC00",
+        "aurapol_pla_yellowgreen_1000_175_p": "80ff00"
+    },
+    "extruder_temp_range": {
+        "aurapol_pla_playellowgreen_1000_175_p": [190, 230],
+        "aurapol_pla_yellowgreen_1000_175_p": [210, 240]
+    },
+    "bed_temp_range": {
+        "aurapol_pla_playellowgreen_1000_175_p": [50, 70],
+        "aurapol_pla_yellowgreen_1000_175_p": [40, 60]
+    }
 }
 ```
 
@@ -925,8 +721,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

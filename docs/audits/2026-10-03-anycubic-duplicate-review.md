@@ -19,44 +19,44 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`anycubic_abs_absblack_1000_175_p`|`anycubic_abs_black_1000_175_p`|`anycubic.json::ANYCUBIC::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`|
-|`anycubic_abs_absgrey_1000_175_p`|`anycubic_abs_grey_1000_175_p`|`anycubic.json::ANYCUBIC::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False`|
-|`anycubic_abs_abswhite_1000_175_p`|`anycubic_abs_white_1000_175_p`|`anycubic.json::ANYCUBIC::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`|
-|`anycubic_petg_petgblack_1000_175_p`|`anycubic_petg_black_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petgblue_1000_175_p`|`anycubic_petg_blue_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petgclear_1000_175_p`|`anycubic_petg_clear_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petggreen_1000_175_p`|`anycubic_petg_green_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petggrey_1000_175_p`|`anycubic_petg_grey_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petgorange_1000_175_p`|`anycubic_petg_orange_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petgpurple_1000_175_p`|`anycubic_petg_purple_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petgwhite_1000_175_p`|`anycubic_petg_white_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`|
-|`anycubic_petg_petgyellow_1000_175_p`|`anycubic_petg_yellow_1000_175_p`|`anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicbeige_1000_175_p`|`anycubic_pla_basicbeige_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicblack_1000_175_p`|`anycubic_pla_basicblack_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicbronze_1000_175_p`|`anycubic_pla_basicbronze_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bronze::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicbrown_1000_175_p`|`anycubic_pla_basicbrown_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicclear_1000_175_p`|`anycubic_pla_basicclear_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasiccyan_1000_175_p`|`anycubic_pla_basiccyan_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicdarkbrown_1000_175_p`|`anycubic_pla_basicdarkbrown_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Dark Brown::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicgreenflash_1000_175_p`|`anycubic_pla_basicgreenflash_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green Flash::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicmagenta_1000_175_p`|`anycubic_pla_basicmagenta_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicorange_1000_175_p`|`anycubic_pla_basicorange_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicpink_1000_175_p`|`anycubic_pla_basicpink_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicpurple_1000_175_p`|`anycubic_pla_basicpurple_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasictexturegrey_1000_175_p`|`anycubic_pla_basictexturegrey_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicwhite_1000_175_p`|`anycubic_pla_basicwhite_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::plastic::False`|
-|`anycubic_pla_plabasicyellow_1000_175_p`|`anycubic_pla_basicyellow_1000_175_p`|`anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpublack_1000_175_p`|`anycubic_tpu_black_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpublue_1000_175_p`|`anycubic_tpu_blue_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpuclear_1000_175_p`|`anycubic_tpu_clear_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Clear::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpugreen_1000_175_p`|`anycubic_tpu_green_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpugrey_1000_175_p`|`anycubic_tpu_grey_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Grey::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpumilkywhite_1000_175_p`|`anycubic_tpu_milkywhite_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Milky White::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpuorange_1000_175_p`|`anycubic_tpu_orange_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpupurple_1000_175_p`|`anycubic_tpu_purple_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Purple::TPU::1000::1.75::plastic::False`|
-|`anycubic_tpu_tpured_1000_175_p`|`anycubic_tpu_red_1000_175_p`|`anycubic.json::ANYCUBIC::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic::False`|
+| Retired ID                                    | Survivor                                   | Original baseline key                                                                                      |
+| --------------------------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| `anycubic_abs_absblack_1000_175_p`            | `anycubic_abs_black_1000_175_p`            | `anycubic.json::ANYCUBIC::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`                    |
+| `anycubic_abs_absgrey_1000_175_p`             | `anycubic_abs_grey_1000_175_p`             | `anycubic.json::ANYCUBIC::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False`                     |
+| `anycubic_abs_abswhite_1000_175_p`            | `anycubic_abs_white_1000_175_p`            | `anycubic.json::ANYCUBIC::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`                    |
+| `anycubic_petg_petgblack_1000_175_p`          | `anycubic_petg_black_1000_175_p`           | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`                 |
+| `anycubic_petg_petgblue_1000_175_p`           | `anycubic_petg_blue_1000_175_p`            | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`                  |
+| `anycubic_petg_petgclear_1000_175_p`          | `anycubic_petg_clear_1000_175_p`           | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False`                 |
+| `anycubic_petg_petggreen_1000_175_p`          | `anycubic_petg_green_1000_175_p`           | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`                 |
+| `anycubic_petg_petggrey_1000_175_p`           | `anycubic_petg_grey_1000_175_p`            | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False`                  |
+| `anycubic_petg_petgorange_1000_175_p`         | `anycubic_petg_orange_1000_175_p`          | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`                |
+| `anycubic_petg_petgpurple_1000_175_p`         | `anycubic_petg_purple_1000_175_p`          | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`                |
+| `anycubic_petg_petgwhite_1000_175_p`          | `anycubic_petg_white_1000_175_p`           | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`                 |
+| `anycubic_petg_petgyellow_1000_175_p`         | `anycubic_petg_yellow_1000_175_p`          | `anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`                |
+| `anycubic_pla_plabasicbeige_1000_175_p`       | `anycubic_pla_basicbeige_1000_175_p`       | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::plastic::False`        |
+| `anycubic_pla_plabasicblack_1000_175_p`       | `anycubic_pla_basicblack_1000_175_p`       | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::plastic::False`        |
+| `anycubic_pla_plabasicbronze_1000_175_p`      | `anycubic_pla_basicbronze_1000_175_p`      | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bronze::PLA::1000::1.75::plastic::False`       |
+| `anycubic_pla_plabasicbrown_1000_175_p`       | `anycubic_pla_basicbrown_1000_175_p`       | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::plastic::False`        |
+| `anycubic_pla_plabasicclear_1000_175_p`       | `anycubic_pla_basicclear_1000_175_p`       | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::plastic::False`        |
+| `anycubic_pla_plabasiccyan_1000_175_p`        | `anycubic_pla_basiccyan_1000_175_p`        | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::plastic::False`         |
+| `anycubic_pla_plabasicdarkbrown_1000_175_p`   | `anycubic_pla_basicdarkbrown_1000_175_p`   | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Dark Brown::PLA::1000::1.75::plastic::False`   |
+| `anycubic_pla_plabasicgreenflash_1000_175_p`  | `anycubic_pla_basicgreenflash_1000_175_p`  | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green Flash::PLA::1000::1.75::plastic::False`  |
+| `anycubic_pla_plabasicmagenta_1000_175_p`     | `anycubic_pla_basicmagenta_1000_175_p`     | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::plastic::False`      |
+| `anycubic_pla_plabasicorange_1000_175_p`      | `anycubic_pla_basicorange_1000_175_p`      | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::plastic::False`       |
+| `anycubic_pla_plabasicpink_1000_175_p`        | `anycubic_pla_basicpink_1000_175_p`        | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::plastic::False`         |
+| `anycubic_pla_plabasicpurple_1000_175_p`      | `anycubic_pla_basicpurple_1000_175_p`      | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::plastic::False`       |
+| `anycubic_pla_plabasictexturegrey_1000_175_p` | `anycubic_pla_basictexturegrey_1000_175_p` | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::plastic::False` |
+| `anycubic_pla_plabasicwhite_1000_175_p`       | `anycubic_pla_basicwhite_1000_175_p`       | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::plastic::False`        |
+| `anycubic_pla_plabasicyellow_1000_175_p`      | `anycubic_pla_basicyellow_1000_175_p`      | `anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::plastic::False`       |
+| `anycubic_tpu_tpublack_1000_175_p`            | `anycubic_tpu_black_1000_175_p`            | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic::False`                    |
+| `anycubic_tpu_tpublue_1000_175_p`             | `anycubic_tpu_blue_1000_175_p`             | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic::False`                     |
+| `anycubic_tpu_tpuclear_1000_175_p`            | `anycubic_tpu_clear_1000_175_p`            | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Clear::TPU::1000::1.75::plastic::False`                    |
+| `anycubic_tpu_tpugreen_1000_175_p`            | `anycubic_tpu_green_1000_175_p`            | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic::False`                    |
+| `anycubic_tpu_tpugrey_1000_175_p`             | `anycubic_tpu_grey_1000_175_p`             | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Grey::TPU::1000::1.75::plastic::False`                     |
+| `anycubic_tpu_tpumilkywhite_1000_175_p`       | `anycubic_tpu_milkywhite_1000_175_p`       | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Milky White::TPU::1000::1.75::plastic::False`              |
+| `anycubic_tpu_tpuorange_1000_175_p`           | `anycubic_tpu_orange_1000_175_p`           | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic::False`                   |
+| `anycubic_tpu_tpupurple_1000_175_p`           | `anycubic_tpu_purple_1000_175_p`           | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Purple::TPU::1000::1.75::plastic::False`                   |
+| `anycubic_tpu_tpured_1000_175_p`              | `anycubic_tpu_red_1000_175_p`              | `anycubic.json::ANYCUBIC::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic::False`                      |
 
 ## Per-group decisions and unresolved metadata
 
@@ -64,32 +64,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `anycubic_abs_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`anycubic_abs_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_abs_absblack_1000_175_p` | `ABS {color_name}` | `Black`      | {"source_file": "anycubic.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
+| `anycubic_abs_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "anycubic.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_abs_absblack_1000_175_p": null,
-    "anycubic_abs_black_1000_175_p": 127
-  },
-  "color_hex": {
-    "anycubic_abs_absblack_1000_175_p": "212721",
-    "anycubic_abs_black_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "anycubic_abs_absblack_1000_175_p": 240,
-    "anycubic_abs_black_1000_175_p": 260
-  },
-  "bed_temp": {
-    "anycubic_abs_absblack_1000_175_p": 95,
-    "anycubic_abs_black_1000_175_p": 90
-  }
+    "spool_weight": {
+        "anycubic_abs_absblack_1000_175_p": null,
+        "anycubic_abs_black_1000_175_p": 127
+    },
+    "color_hex": {
+        "anycubic_abs_absblack_1000_175_p": "212721",
+        "anycubic_abs_black_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "anycubic_abs_absblack_1000_175_p": 240,
+        "anycubic_abs_black_1000_175_p": 260
+    },
+    "bed_temp": {
+        "anycubic_abs_absblack_1000_175_p": 95,
+        "anycubic_abs_black_1000_175_p": 90
+    }
 }
 ```
 
@@ -97,32 +98,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_abs_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_abs_absgrey_1000_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "anycubic.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`anycubic_abs_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "anycubic.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_abs_absgrey_1000_175_p` | `ABS {color_name}` | `Grey`       | {"source_file": "anycubic.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
+| `anycubic_abs_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "anycubic.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_abs_absgrey_1000_175_p": null,
-    "anycubic_abs_grey_1000_175_p": 127
-  },
-  "color_hex": {
-    "anycubic_abs_absgrey_1000_175_p": "A7A8AA",
-    "anycubic_abs_grey_1000_175_p": "63666A"
-  },
-  "extruder_temp": {
-    "anycubic_abs_absgrey_1000_175_p": 240,
-    "anycubic_abs_grey_1000_175_p": 260
-  },
-  "bed_temp": {
-    "anycubic_abs_absgrey_1000_175_p": 95,
-    "anycubic_abs_grey_1000_175_p": 90
-  }
+    "spool_weight": {
+        "anycubic_abs_absgrey_1000_175_p": null,
+        "anycubic_abs_grey_1000_175_p": 127
+    },
+    "color_hex": {
+        "anycubic_abs_absgrey_1000_175_p": "A7A8AA",
+        "anycubic_abs_grey_1000_175_p": "63666A"
+    },
+    "extruder_temp": {
+        "anycubic_abs_absgrey_1000_175_p": 240,
+        "anycubic_abs_grey_1000_175_p": 260
+    },
+    "bed_temp": {
+        "anycubic_abs_absgrey_1000_175_p": 95,
+        "anycubic_abs_grey_1000_175_p": 90
+    }
 }
 ```
 
@@ -130,32 +132,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_abs_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "anycubic.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`anycubic_abs_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "anycubic.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_abs_abswhite_1000_175_p` | `ABS {color_name}` | `White`      | {"source_file": "anycubic.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False |
+| `anycubic_abs_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "anycubic.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_abs_abswhite_1000_175_p": null,
-    "anycubic_abs_white_1000_175_p": 127
-  },
-  "color_hex": {
-    "anycubic_abs_abswhite_1000_175_p": "F1F0ED",
-    "anycubic_abs_white_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "anycubic_abs_abswhite_1000_175_p": 240,
-    "anycubic_abs_white_1000_175_p": 260
-  },
-  "bed_temp": {
-    "anycubic_abs_abswhite_1000_175_p": 95,
-    "anycubic_abs_white_1000_175_p": 90
-  }
+    "spool_weight": {
+        "anycubic_abs_abswhite_1000_175_p": null,
+        "anycubic_abs_white_1000_175_p": 127
+    },
+    "color_hex": {
+        "anycubic_abs_abswhite_1000_175_p": "F1F0ED",
+        "anycubic_abs_white_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "anycubic_abs_abswhite_1000_175_p": 240,
+        "anycubic_abs_white_1000_175_p": 260
+    },
+    "bed_temp": {
+        "anycubic_abs_abswhite_1000_175_p": 95,
+        "anycubic_abs_white_1000_175_p": 90
+    }
 }
 ```
 
@@ -163,36 +166,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`anycubic_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_black_1000_175_p`     | `{color_name}`      | `Black`      | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
+| `anycubic_petg_petgblack_1000_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_black_1000_175_p": 1.3,
-    "anycubic_petg_petgblack_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "anycubic_petg_black_1000_175_p": 127,
-    "anycubic_petg_petgblack_1000_175_p": null
-  },
-  "color_hex": {
-    "anycubic_petg_black_1000_175_p": "000000",
-    "anycubic_petg_petgblack_1000_175_p": "212721"
-  },
-  "extruder_temp": {
-    "anycubic_petg_black_1000_175_p": 240,
-    "anycubic_petg_petgblack_1000_175_p": 235
-  },
-  "bed_temp": {
-    "anycubic_petg_black_1000_175_p": 70,
-    "anycubic_petg_petgblack_1000_175_p": 80
-  }
+    "density": {
+        "anycubic_petg_black_1000_175_p": 1.3,
+        "anycubic_petg_petgblack_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "anycubic_petg_black_1000_175_p": 127,
+        "anycubic_petg_petgblack_1000_175_p": null
+    },
+    "color_hex": {
+        "anycubic_petg_black_1000_175_p": "000000",
+        "anycubic_petg_petgblack_1000_175_p": "212721"
+    },
+    "extruder_temp": {
+        "anycubic_petg_black_1000_175_p": 240,
+        "anycubic_petg_petgblack_1000_175_p": 235
+    },
+    "bed_temp": {
+        "anycubic_petg_black_1000_175_p": 70,
+        "anycubic_petg_petgblack_1000_175_p": 80
+    }
 }
 ```
 
@@ -200,36 +204,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`anycubic_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_blue_1000_175_p`     | `{color_name}`      | `Blue`       | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
+| `anycubic_petg_petgblue_1000_175_p` | `PETG {color_name}` | `Blue`       | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_blue_1000_175_p": 1.3,
-    "anycubic_petg_petgblue_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "anycubic_petg_blue_1000_175_p": 127,
-    "anycubic_petg_petgblue_1000_175_p": null
-  },
-  "color_hex": {
-    "anycubic_petg_blue_1000_175_p": "0762C8",
-    "anycubic_petg_petgblue_1000_175_p": "003594"
-  },
-  "extruder_temp": {
-    "anycubic_petg_blue_1000_175_p": 240,
-    "anycubic_petg_petgblue_1000_175_p": 235
-  },
-  "bed_temp": {
-    "anycubic_petg_blue_1000_175_p": 70,
-    "anycubic_petg_petgblue_1000_175_p": 80
-  }
+    "density": {
+        "anycubic_petg_blue_1000_175_p": 1.3,
+        "anycubic_petg_petgblue_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "anycubic_petg_blue_1000_175_p": 127,
+        "anycubic_petg_petgblue_1000_175_p": null
+    },
+    "color_hex": {
+        "anycubic_petg_blue_1000_175_p": "0762C8",
+        "anycubic_petg_petgblue_1000_175_p": "003594"
+    },
+    "extruder_temp": {
+        "anycubic_petg_blue_1000_175_p": 240,
+        "anycubic_petg_petgblue_1000_175_p": 235
+    },
+    "bed_temp": {
+        "anycubic_petg_blue_1000_175_p": 70,
+        "anycubic_petg_petgblue_1000_175_p": 80
+    }
 }
 ```
 
@@ -237,40 +242,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_clear_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_clear_1000_175_p`|`{color_name}`|`Clear`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`anycubic_petg_petgclear_1000_175_p`|`PETG {color_name}`|`Clear`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_clear_1000_175_p`     | `{color_name}`      | `Clear`      | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
+| `anycubic_petg_petgclear_1000_175_p` | `PETG {color_name}` | `Clear`      | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_clear_1000_175_p": 1.3,
-    "anycubic_petg_petgclear_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "anycubic_petg_clear_1000_175_p": 127,
-    "anycubic_petg_petgclear_1000_175_p": null
-  },
-  "color_hex": {
-    "anycubic_petg_clear_1000_175_p": "00FFFFFF",
-    "anycubic_petg_petgclear_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "anycubic_petg_clear_1000_175_p": 240,
-    "anycubic_petg_petgclear_1000_175_p": 235
-  },
-  "bed_temp": {
-    "anycubic_petg_clear_1000_175_p": 70,
-    "anycubic_petg_petgclear_1000_175_p": 80
-  },
-  "translucent": {
-    "anycubic_petg_clear_1000_175_p": true,
-    "anycubic_petg_petgclear_1000_175_p": false
-  }
+    "density": {
+        "anycubic_petg_clear_1000_175_p": 1.3,
+        "anycubic_petg_petgclear_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "anycubic_petg_clear_1000_175_p": 127,
+        "anycubic_petg_petgclear_1000_175_p": null
+    },
+    "color_hex": {
+        "anycubic_petg_clear_1000_175_p": "00FFFFFF",
+        "anycubic_petg_petgclear_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "anycubic_petg_clear_1000_175_p": 240,
+        "anycubic_petg_petgclear_1000_175_p": 235
+    },
+    "bed_temp": {
+        "anycubic_petg_clear_1000_175_p": 70,
+        "anycubic_petg_petgclear_1000_175_p": 80
+    },
+    "translucent": {
+        "anycubic_petg_clear_1000_175_p": true,
+        "anycubic_petg_petgclear_1000_175_p": false
+    }
 }
 ```
 
@@ -278,32 +284,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_green_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`anycubic_petg_petggreen_1000_175_p`|`PETG {color_name}`|`Green`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_green_1000_175_p`     | `{color_name}`      | `Green`      | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
+| `anycubic_petg_petggreen_1000_175_p` | `PETG {color_name}` | `Green`      | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_green_1000_175_p": 1.3,
-    "anycubic_petg_petggreen_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "anycubic_petg_green_1000_175_p": 127,
-    "anycubic_petg_petggreen_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_petg_green_1000_175_p": 240,
-    "anycubic_petg_petggreen_1000_175_p": 235
-  },
-  "bed_temp": {
-    "anycubic_petg_green_1000_175_p": 70,
-    "anycubic_petg_petggreen_1000_175_p": 80
-  }
+    "density": {
+        "anycubic_petg_green_1000_175_p": 1.3,
+        "anycubic_petg_petggreen_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "anycubic_petg_green_1000_175_p": 127,
+        "anycubic_petg_petggreen_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_petg_green_1000_175_p": 240,
+        "anycubic_petg_petggreen_1000_175_p": 235
+    },
+    "bed_temp": {
+        "anycubic_petg_green_1000_175_p": 70,
+        "anycubic_petg_petggreen_1000_175_p": 80
+    }
 }
 ```
 
@@ -311,36 +318,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`anycubic_petg_petggrey_1000_175_p`|`PETG {color_name}`|`Grey`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_grey_1000_175_p`     | `{color_name}`      | `Grey`       | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
+| `anycubic_petg_petggrey_1000_175_p` | `PETG {color_name}` | `Grey`       | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_grey_1000_175_p": 1.3,
-    "anycubic_petg_petggrey_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "anycubic_petg_grey_1000_175_p": 127,
-    "anycubic_petg_petggrey_1000_175_p": null
-  },
-  "color_hex": {
-    "anycubic_petg_grey_1000_175_p": "B1B3B3",
-    "anycubic_petg_petggrey_1000_175_p": "97999B"
-  },
-  "extruder_temp": {
-    "anycubic_petg_grey_1000_175_p": 240,
-    "anycubic_petg_petggrey_1000_175_p": 235
-  },
-  "bed_temp": {
-    "anycubic_petg_grey_1000_175_p": 70,
-    "anycubic_petg_petggrey_1000_175_p": 80
-  }
+    "density": {
+        "anycubic_petg_grey_1000_175_p": 1.3,
+        "anycubic_petg_petggrey_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "anycubic_petg_grey_1000_175_p": 127,
+        "anycubic_petg_petggrey_1000_175_p": null
+    },
+    "color_hex": {
+        "anycubic_petg_grey_1000_175_p": "B1B3B3",
+        "anycubic_petg_petggrey_1000_175_p": "97999B"
+    },
+    "extruder_temp": {
+        "anycubic_petg_grey_1000_175_p": 240,
+        "anycubic_petg_petggrey_1000_175_p": 235
+    },
+    "bed_temp": {
+        "anycubic_petg_grey_1000_175_p": 70,
+        "anycubic_petg_petggrey_1000_175_p": 80
+    }
 }
 ```
 
@@ -348,32 +356,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
-|`anycubic_petg_petgorange_1000_175_p`|`PETG {color_name}`|`Orange`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_orange_1000_175_p`     | `{color_name}`      | `Orange`     | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
+| `anycubic_petg_petgorange_1000_175_p` | `PETG {color_name}` | `Orange`     | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_orange_1000_175_p": 1.3,
-    "anycubic_petg_petgorange_1000_175_p": 1.23
-  },
-  "spool_weight": {
-    "anycubic_petg_orange_1000_175_p": 127,
-    "anycubic_petg_petgorange_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_petg_orange_1000_175_p": 240,
-    "anycubic_petg_petgorange_1000_175_p": 235
-  },
-  "bed_temp": {
-    "anycubic_petg_orange_1000_175_p": 70,
-    "anycubic_petg_petgorange_1000_175_p": 80
-  }
+    "density": {
+        "anycubic_petg_orange_1000_175_p": 1.3,
+        "anycubic_petg_petgorange_1000_175_p": 1.23
+    },
+    "spool_weight": {
+        "anycubic_petg_orange_1000_175_p": 127,
+        "anycubic_petg_petgorange_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_petg_orange_1000_175_p": 240,
+        "anycubic_petg_petgorange_1000_175_p": 235
+    },
+    "bed_temp": {
+        "anycubic_petg_orange_1000_175_p": 70,
+        "anycubic_petg_petgorange_1000_175_p": 80
+    }
 }
 ```
 
@@ -381,32 +390,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_purple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_petgpurple_1000_175_p`|`PETG {color_name}`|`Purple`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`anycubic_petg_purple_1000_175_p`|`{color_name}`|`Purple`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_petgpurple_1000_175_p` | `PETG {color_name}` | `Purple`     | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `anycubic_petg_purple_1000_175_p`     | `{color_name}`      | `Purple`     | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_petgpurple_1000_175_p": 1.23,
-    "anycubic_petg_purple_1000_175_p": 1.3
-  },
-  "spool_weight": {
-    "anycubic_petg_petgpurple_1000_175_p": null,
-    "anycubic_petg_purple_1000_175_p": 127
-  },
-  "extruder_temp": {
-    "anycubic_petg_petgpurple_1000_175_p": 235,
-    "anycubic_petg_purple_1000_175_p": 240
-  },
-  "bed_temp": {
-    "anycubic_petg_petgpurple_1000_175_p": 80,
-    "anycubic_petg_purple_1000_175_p": 70
-  }
+    "density": {
+        "anycubic_petg_petgpurple_1000_175_p": 1.23,
+        "anycubic_petg_purple_1000_175_p": 1.3
+    },
+    "spool_weight": {
+        "anycubic_petg_petgpurple_1000_175_p": null,
+        "anycubic_petg_purple_1000_175_p": 127
+    },
+    "extruder_temp": {
+        "anycubic_petg_petgpurple_1000_175_p": 235,
+        "anycubic_petg_purple_1000_175_p": 240
+    },
+    "bed_temp": {
+        "anycubic_petg_petgpurple_1000_175_p": 80,
+        "anycubic_petg_purple_1000_175_p": 70
+    }
 }
 ```
 
@@ -414,36 +424,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`anycubic_petg_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------ | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_petgwhite_1000_175_p` | `PETG {color_name}` | `White`      | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `anycubic_petg_white_1000_175_p`     | `{color_name}`      | `White`      | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_petgwhite_1000_175_p": 1.23,
-    "anycubic_petg_white_1000_175_p": 1.3
-  },
-  "spool_weight": {
-    "anycubic_petg_petgwhite_1000_175_p": null,
-    "anycubic_petg_white_1000_175_p": 127
-  },
-  "color_hex": {
-    "anycubic_petg_petgwhite_1000_175_p": "EFF0F1",
-    "anycubic_petg_white_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "anycubic_petg_petgwhite_1000_175_p": 235,
-    "anycubic_petg_white_1000_175_p": 240
-  },
-  "bed_temp": {
-    "anycubic_petg_petgwhite_1000_175_p": 80,
-    "anycubic_petg_white_1000_175_p": 70
-  }
+    "density": {
+        "anycubic_petg_petgwhite_1000_175_p": 1.23,
+        "anycubic_petg_white_1000_175_p": 1.3
+    },
+    "spool_weight": {
+        "anycubic_petg_petgwhite_1000_175_p": null,
+        "anycubic_petg_white_1000_175_p": 127
+    },
+    "color_hex": {
+        "anycubic_petg_petgwhite_1000_175_p": "EFF0F1",
+        "anycubic_petg_white_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "anycubic_petg_petgwhite_1000_175_p": 235,
+        "anycubic_petg_white_1000_175_p": 240
+    },
+    "bed_temp": {
+        "anycubic_petg_petgwhite_1000_175_p": 80,
+        "anycubic_petg_white_1000_175_p": 70
+    }
 }
 ```
 
@@ -451,32 +462,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_petg_yellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_petg_petgyellow_1000_175_p`|`PETG {color_name}`|`Yellow`|{"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False|
-|`anycubic_petg_yellow_1000_175_p`|`{color_name}`|`Yellow`|{"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_petg_petgyellow_1000_175_p` | `PETG {color_name}` | `Yellow`     | {"source_file": "anycubic.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 21, "compiled_records": 21} / False |
+| `anycubic_petg_yellow_1000_175_p`     | `{color_name}`      | `Yellow`     | {"source_file": "anycubic.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "anycubic_petg_petgyellow_1000_175_p": 1.23,
-    "anycubic_petg_yellow_1000_175_p": 1.3
-  },
-  "spool_weight": {
-    "anycubic_petg_petgyellow_1000_175_p": null,
-    "anycubic_petg_yellow_1000_175_p": 127
-  },
-  "extruder_temp": {
-    "anycubic_petg_petgyellow_1000_175_p": 235,
-    "anycubic_petg_yellow_1000_175_p": 240
-  },
-  "bed_temp": {
-    "anycubic_petg_petgyellow_1000_175_p": 80,
-    "anycubic_petg_yellow_1000_175_p": 70
-  }
+    "density": {
+        "anycubic_petg_petgyellow_1000_175_p": 1.23,
+        "anycubic_petg_yellow_1000_175_p": 1.3
+    },
+    "spool_weight": {
+        "anycubic_petg_petgyellow_1000_175_p": null,
+        "anycubic_petg_yellow_1000_175_p": 127
+    },
+    "extruder_temp": {
+        "anycubic_petg_petgyellow_1000_175_p": 235,
+        "anycubic_petg_yellow_1000_175_p": 240
+    },
+    "bed_temp": {
+        "anycubic_petg_petgyellow_1000_175_p": 80,
+        "anycubic_petg_yellow_1000_175_p": 70
+    }
 }
 ```
 
@@ -484,28 +496,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicbeige_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicbeige_1000_175_p`|`Basic {color_name}`|`Beige`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicbeige_1000_175_p`|`PLA Basic {color_name}`|`Beige`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicbeige_1000_175_p`    | `Basic {color_name}`     | `Beige`      | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicbeige_1000_175_p` | `PLA Basic {color_name}` | `Beige`      | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicbeige_1000_175_p": 127,
-    "anycubic_pla_plabasicbeige_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicbeige_1000_175_p": 210,
-    "anycubic_pla_plabasicbeige_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicbeige_1000_175_p": 60,
-    "anycubic_pla_plabasicbeige_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicbeige_1000_175_p": 127,
+        "anycubic_pla_plabasicbeige_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicbeige_1000_175_p": 210,
+        "anycubic_pla_plabasicbeige_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicbeige_1000_175_p": 60,
+        "anycubic_pla_plabasicbeige_1000_175_p": 30
+    }
 }
 ```
 
@@ -513,28 +526,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicblack_1000_175_p`|`Basic {color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicblack_1000_175_p`|`PLA Basic {color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicblack_1000_175_p`    | `Basic {color_name}`     | `Black`      | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicblack_1000_175_p` | `PLA Basic {color_name}` | `Black`      | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicblack_1000_175_p": 127,
-    "anycubic_pla_plabasicblack_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicblack_1000_175_p": 210,
-    "anycubic_pla_plabasicblack_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicblack_1000_175_p": 60,
-    "anycubic_pla_plabasicblack_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicblack_1000_175_p": 127,
+        "anycubic_pla_plabasicblack_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicblack_1000_175_p": 210,
+        "anycubic_pla_plabasicblack_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicblack_1000_175_p": 60,
+        "anycubic_pla_plabasicblack_1000_175_p": 30
+    }
 }
 ```
 
@@ -542,28 +556,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicbronze_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicbronze_1000_175_p`|`Basic {color_name}`|`Bronze`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicbronze_1000_175_p`|`PLA Basic {color_name}`|`Bronze`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicbronze_1000_175_p`    | `Basic {color_name}`     | `Bronze`     | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicbronze_1000_175_p` | `PLA Basic {color_name}` | `Bronze`     | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicbronze_1000_175_p": 127,
-    "anycubic_pla_plabasicbronze_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicbronze_1000_175_p": 210,
-    "anycubic_pla_plabasicbronze_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicbronze_1000_175_p": 60,
-    "anycubic_pla_plabasicbronze_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicbronze_1000_175_p": 127,
+        "anycubic_pla_plabasicbronze_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicbronze_1000_175_p": 210,
+        "anycubic_pla_plabasicbronze_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicbronze_1000_175_p": 60,
+        "anycubic_pla_plabasicbronze_1000_175_p": 30
+    }
 }
 ```
 
@@ -571,28 +586,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicbrown_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicbrown_1000_175_p`|`Basic {color_name}`|`Brown`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicbrown_1000_175_p`|`PLA Basic {color_name}`|`Brown`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicbrown_1000_175_p`    | `Basic {color_name}`     | `Brown`      | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicbrown_1000_175_p` | `PLA Basic {color_name}` | `Brown`      | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicbrown_1000_175_p": 127,
-    "anycubic_pla_plabasicbrown_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicbrown_1000_175_p": 210,
-    "anycubic_pla_plabasicbrown_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicbrown_1000_175_p": 60,
-    "anycubic_pla_plabasicbrown_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicbrown_1000_175_p": 127,
+        "anycubic_pla_plabasicbrown_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicbrown_1000_175_p": 210,
+        "anycubic_pla_plabasicbrown_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicbrown_1000_175_p": 60,
+        "anycubic_pla_plabasicbrown_1000_175_p": 30
+    }
 }
 ```
 
@@ -600,32 +616,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicclear_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicclear_1000_175_p`|`Basic {color_name}`|`Clear`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicclear_1000_175_p`|`PLA Basic {color_name}`|`Clear`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicclear_1000_175_p`    | `Basic {color_name}`     | `Clear`      | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicclear_1000_175_p` | `PLA Basic {color_name}` | `Clear`      | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicclear_1000_175_p": 127,
-    "anycubic_pla_plabasicclear_1000_175_p": null
-  },
-  "color_hex": {
-    "anycubic_pla_basicclear_1000_175_p": "00FFFFFF",
-    "anycubic_pla_plabasicclear_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicclear_1000_175_p": 210,
-    "anycubic_pla_plabasicclear_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicclear_1000_175_p": 60,
-    "anycubic_pla_plabasicclear_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicclear_1000_175_p": 127,
+        "anycubic_pla_plabasicclear_1000_175_p": null
+    },
+    "color_hex": {
+        "anycubic_pla_basicclear_1000_175_p": "00FFFFFF",
+        "anycubic_pla_plabasicclear_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicclear_1000_175_p": 210,
+        "anycubic_pla_plabasicclear_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicclear_1000_175_p": 60,
+        "anycubic_pla_plabasicclear_1000_175_p": 30
+    }
 }
 ```
 
@@ -633,28 +650,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basiccyan_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basiccyan_1000_175_p`|`Basic {color_name}`|`Cyan`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasiccyan_1000_175_p`|`PLA Basic {color_name}`|`Cyan`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basiccyan_1000_175_p`    | `Basic {color_name}`     | `Cyan`       | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasiccyan_1000_175_p` | `PLA Basic {color_name}` | `Cyan`       | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basiccyan_1000_175_p": 127,
-    "anycubic_pla_plabasiccyan_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basiccyan_1000_175_p": 210,
-    "anycubic_pla_plabasiccyan_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basiccyan_1000_175_p": 60,
-    "anycubic_pla_plabasiccyan_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basiccyan_1000_175_p": 127,
+        "anycubic_pla_plabasiccyan_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basiccyan_1000_175_p": 210,
+        "anycubic_pla_plabasiccyan_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basiccyan_1000_175_p": 60,
+        "anycubic_pla_plabasiccyan_1000_175_p": 30
+    }
 }
 ```
 
@@ -662,28 +680,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicdarkbrown_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicdarkbrown_1000_175_p`|`Basic {color_name}`|`Dark Brown`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicdarkbrown_1000_175_p`|`PLA Basic {color_name}`|`Dark Brown`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                          | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicdarkbrown_1000_175_p`    | `Basic {color_name}`     | `Dark Brown` | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicdarkbrown_1000_175_p` | `PLA Basic {color_name}` | `Dark Brown` | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicdarkbrown_1000_175_p": 127,
-    "anycubic_pla_plabasicdarkbrown_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicdarkbrown_1000_175_p": 210,
-    "anycubic_pla_plabasicdarkbrown_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicdarkbrown_1000_175_p": 60,
-    "anycubic_pla_plabasicdarkbrown_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicdarkbrown_1000_175_p": 127,
+        "anycubic_pla_plabasicdarkbrown_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicdarkbrown_1000_175_p": 210,
+        "anycubic_pla_plabasicdarkbrown_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicdarkbrown_1000_175_p": 60,
+        "anycubic_pla_plabasicdarkbrown_1000_175_p": 30
+    }
 }
 ```
 
@@ -691,28 +710,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicgreenflash_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicgreenflash_1000_175_p`|`Basic {color_name}`|`Green Flash`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicgreenflash_1000_175_p`|`PLA Basic {color_name}`|`Green Flash`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                           | Source template          | Source color  | Axes / upstream                                                                                                                      |
+| -------------------------------------------- | ------------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicgreenflash_1000_175_p`    | `Basic {color_name}`     | `Green Flash` | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicgreenflash_1000_175_p` | `PLA Basic {color_name}` | `Green Flash` | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicgreenflash_1000_175_p": 127,
-    "anycubic_pla_plabasicgreenflash_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicgreenflash_1000_175_p": 210,
-    "anycubic_pla_plabasicgreenflash_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicgreenflash_1000_175_p": 60,
-    "anycubic_pla_plabasicgreenflash_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicgreenflash_1000_175_p": 127,
+        "anycubic_pla_plabasicgreenflash_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicgreenflash_1000_175_p": 210,
+        "anycubic_pla_plabasicgreenflash_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicgreenflash_1000_175_p": 60,
+        "anycubic_pla_plabasicgreenflash_1000_175_p": 30
+    }
 }
 ```
 
@@ -720,28 +740,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicmagenta_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicmagenta_1000_175_p`|`Basic {color_name}`|`Magenta`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicmagenta_1000_175_p`|`PLA Basic {color_name}`|`Magenta`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                        | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicmagenta_1000_175_p`    | `Basic {color_name}`     | `Magenta`    | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicmagenta_1000_175_p` | `PLA Basic {color_name}` | `Magenta`    | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicmagenta_1000_175_p": 127,
-    "anycubic_pla_plabasicmagenta_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicmagenta_1000_175_p": 210,
-    "anycubic_pla_plabasicmagenta_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicmagenta_1000_175_p": 60,
-    "anycubic_pla_plabasicmagenta_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicmagenta_1000_175_p": 127,
+        "anycubic_pla_plabasicmagenta_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicmagenta_1000_175_p": 210,
+        "anycubic_pla_plabasicmagenta_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicmagenta_1000_175_p": 60,
+        "anycubic_pla_plabasicmagenta_1000_175_p": 30
+    }
 }
 ```
 
@@ -749,28 +770,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicorange_1000_175_p`|`Basic {color_name}`|`Orange`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicorange_1000_175_p`|`PLA Basic {color_name}`|`Orange`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicorange_1000_175_p`    | `Basic {color_name}`     | `Orange`     | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicorange_1000_175_p` | `PLA Basic {color_name}` | `Orange`     | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicorange_1000_175_p": 127,
-    "anycubic_pla_plabasicorange_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicorange_1000_175_p": 210,
-    "anycubic_pla_plabasicorange_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicorange_1000_175_p": 60,
-    "anycubic_pla_plabasicorange_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicorange_1000_175_p": 127,
+        "anycubic_pla_plabasicorange_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicorange_1000_175_p": 210,
+        "anycubic_pla_plabasicorange_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicorange_1000_175_p": 60,
+        "anycubic_pla_plabasicorange_1000_175_p": 30
+    }
 }
 ```
 
@@ -778,28 +800,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicpink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicpink_1000_175_p`|`Basic {color_name}`|`Pink`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicpink_1000_175_p`|`PLA Basic {color_name}`|`Pink`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicpink_1000_175_p`    | `Basic {color_name}`     | `Pink`       | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicpink_1000_175_p` | `PLA Basic {color_name}` | `Pink`       | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicpink_1000_175_p": 127,
-    "anycubic_pla_plabasicpink_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicpink_1000_175_p": 210,
-    "anycubic_pla_plabasicpink_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicpink_1000_175_p": 60,
-    "anycubic_pla_plabasicpink_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicpink_1000_175_p": 127,
+        "anycubic_pla_plabasicpink_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicpink_1000_175_p": 210,
+        "anycubic_pla_plabasicpink_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicpink_1000_175_p": 60,
+        "anycubic_pla_plabasicpink_1000_175_p": 30
+    }
 }
 ```
 
@@ -807,28 +830,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicpurple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicpurple_1000_175_p`|`Basic {color_name}`|`Purple`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicpurple_1000_175_p`|`PLA Basic {color_name}`|`Purple`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicpurple_1000_175_p`    | `Basic {color_name}`     | `Purple`     | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicpurple_1000_175_p` | `PLA Basic {color_name}` | `Purple`     | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicpurple_1000_175_p": 127,
-    "anycubic_pla_plabasicpurple_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicpurple_1000_175_p": 210,
-    "anycubic_pla_plabasicpurple_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicpurple_1000_175_p": 60,
-    "anycubic_pla_plabasicpurple_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicpurple_1000_175_p": 127,
+        "anycubic_pla_plabasicpurple_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicpurple_1000_175_p": 210,
+        "anycubic_pla_plabasicpurple_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicpurple_1000_175_p": 60,
+        "anycubic_pla_plabasicpurple_1000_175_p": 30
+    }
 }
 ```
 
@@ -836,28 +860,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basictexturegrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basictexturegrey_1000_175_p`|`Basic {color_name}`|`Texture Grey`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasictexturegrey_1000_175_p`|`PLA Basic {color_name}`|`Texture Grey`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                            | Source template          | Source color   | Axes / upstream                                                                                                                      |
+| --------------------------------------------- | ------------------------ | -------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basictexturegrey_1000_175_p`    | `Basic {color_name}`     | `Texture Grey` | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasictexturegrey_1000_175_p` | `PLA Basic {color_name}` | `Texture Grey` | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basictexturegrey_1000_175_p": 127,
-    "anycubic_pla_plabasictexturegrey_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basictexturegrey_1000_175_p": 210,
-    "anycubic_pla_plabasictexturegrey_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basictexturegrey_1000_175_p": 60,
-    "anycubic_pla_plabasictexturegrey_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basictexturegrey_1000_175_p": 127,
+        "anycubic_pla_plabasictexturegrey_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basictexturegrey_1000_175_p": 210,
+        "anycubic_pla_plabasictexturegrey_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basictexturegrey_1000_175_p": 60,
+        "anycubic_pla_plabasictexturegrey_1000_175_p": 30
+    }
 }
 ```
 
@@ -865,28 +890,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicwhite_1000_175_p`|`Basic {color_name}`|`White`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicwhite_1000_175_p`|`PLA Basic {color_name}`|`White`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                      | Source template          | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicwhite_1000_175_p`    | `Basic {color_name}`     | `White`      | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicwhite_1000_175_p` | `PLA Basic {color_name}` | `White`      | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicwhite_1000_175_p": 127,
-    "anycubic_pla_plabasicwhite_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicwhite_1000_175_p": 210,
-    "anycubic_pla_plabasicwhite_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicwhite_1000_175_p": 60,
-    "anycubic_pla_plabasicwhite_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicwhite_1000_175_p": 127,
+        "anycubic_pla_plabasicwhite_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicwhite_1000_175_p": 210,
+        "anycubic_pla_plabasicwhite_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicwhite_1000_175_p": 60,
+        "anycubic_pla_plabasicwhite_1000_175_p": 30
+    }
 }
 ```
 
@@ -894,28 +920,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_pla_basicyellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_pla_basicyellow_1000_175_p`|`Basic {color_name}`|`Yellow`|{"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True|
-|`anycubic_pla_plabasicyellow_1000_175_p`|`PLA Basic {color_name}`|`Yellow`|{"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `anycubic_pla_basicyellow_1000_175_p`    | `Basic {color_name}`     | `Yellow`     | {"source_file": "anycubic.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 20, "compiled_records": 20} / True   |
+| `anycubic_pla_plabasicyellow_1000_175_p` | `PLA Basic {color_name}` | `Yellow`     | {"source_file": "anycubic.json", "definition_index": 15, "weights": 1, "diameters": 1, "colors": 19, "compiled_records": 19} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_pla_basicyellow_1000_175_p": 127,
-    "anycubic_pla_plabasicyellow_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_pla_basicyellow_1000_175_p": 210,
-    "anycubic_pla_plabasicyellow_1000_175_p": 205
-  },
-  "bed_temp": {
-    "anycubic_pla_basicyellow_1000_175_p": 60,
-    "anycubic_pla_plabasicyellow_1000_175_p": 30
-  }
+    "spool_weight": {
+        "anycubic_pla_basicyellow_1000_175_p": 127,
+        "anycubic_pla_plabasicyellow_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_pla_basicyellow_1000_175_p": 210,
+        "anycubic_pla_plabasicyellow_1000_175_p": 205
+    },
+    "bed_temp": {
+        "anycubic_pla_basicyellow_1000_175_p": 60,
+        "anycubic_pla_plabasicyellow_1000_175_p": 30
+    }
 }
 ```
 
@@ -923,28 +950,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpublack_1000_175_p`|`TPU {color_name}`|`Black`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpublack_1000_175_p` | `TPU {color_name}` | `Black`      | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_black_1000_175_p": 127,
-    "anycubic_tpu_tpublack_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_black_1000_175_p": 220,
-    "anycubic_tpu_tpublack_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_black_1000_175_p": 55,
-    "anycubic_tpu_tpublack_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_black_1000_175_p": 127,
+        "anycubic_tpu_tpublack_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_black_1000_175_p": 220,
+        "anycubic_tpu_tpublack_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_black_1000_175_p": 55,
+        "anycubic_tpu_tpublack_1000_175_p": 60
+    }
 }
 ```
 
@@ -952,28 +980,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpublue_1000_175_p`|`TPU {color_name}`|`Blue`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_blue_1000_175_p`    | `{color_name}`     | `Blue`       | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpublue_1000_175_p` | `TPU {color_name}` | `Blue`       | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_blue_1000_175_p": 127,
-    "anycubic_tpu_tpublue_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_blue_1000_175_p": 220,
-    "anycubic_tpu_tpublue_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_blue_1000_175_p": 55,
-    "anycubic_tpu_tpublue_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_blue_1000_175_p": 127,
+        "anycubic_tpu_tpublue_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_blue_1000_175_p": 220,
+        "anycubic_tpu_tpublue_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_blue_1000_175_p": 55,
+        "anycubic_tpu_tpublue_1000_175_p": 60
+    }
 }
 ```
 
@@ -981,36 +1010,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_clear_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_clear_1000_175_p`|`{color_name}`|`Clear`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpuclear_1000_175_p`|`TPU {color_name}`|`Clear`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_clear_1000_175_p`    | `{color_name}`     | `Clear`      | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpuclear_1000_175_p` | `TPU {color_name}` | `Clear`      | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_clear_1000_175_p": 127,
-    "anycubic_tpu_tpuclear_1000_175_p": null
-  },
-  "color_hex": {
-    "anycubic_tpu_clear_1000_175_p": "00FFFFFF",
-    "anycubic_tpu_tpuclear_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp": {
-    "anycubic_tpu_clear_1000_175_p": 220,
-    "anycubic_tpu_tpuclear_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_clear_1000_175_p": 55,
-    "anycubic_tpu_tpuclear_1000_175_p": 60
-  },
-  "translucent": {
-    "anycubic_tpu_clear_1000_175_p": true,
-    "anycubic_tpu_tpuclear_1000_175_p": false
-  }
+    "spool_weight": {
+        "anycubic_tpu_clear_1000_175_p": 127,
+        "anycubic_tpu_tpuclear_1000_175_p": null
+    },
+    "color_hex": {
+        "anycubic_tpu_clear_1000_175_p": "00FFFFFF",
+        "anycubic_tpu_tpuclear_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp": {
+        "anycubic_tpu_clear_1000_175_p": 220,
+        "anycubic_tpu_tpuclear_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_clear_1000_175_p": 55,
+        "anycubic_tpu_tpuclear_1000_175_p": 60
+    },
+    "translucent": {
+        "anycubic_tpu_clear_1000_175_p": true,
+        "anycubic_tpu_tpuclear_1000_175_p": false
+    }
 }
 ```
 
@@ -1018,28 +1048,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_green_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpugreen_1000_175_p`|`TPU {color_name}`|`Green`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ---------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_green_1000_175_p`    | `{color_name}`     | `Green`      | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpugreen_1000_175_p` | `TPU {color_name}` | `Green`      | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_green_1000_175_p": 127,
-    "anycubic_tpu_tpugreen_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_green_1000_175_p": 220,
-    "anycubic_tpu_tpugreen_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_green_1000_175_p": 55,
-    "anycubic_tpu_tpugreen_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_green_1000_175_p": 127,
+        "anycubic_tpu_tpugreen_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_green_1000_175_p": 220,
+        "anycubic_tpu_tpugreen_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_green_1000_175_p": 55,
+        "anycubic_tpu_tpugreen_1000_175_p": 60
+    }
 }
 ```
 
@@ -1047,28 +1078,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpugrey_1000_175_p`|`TPU {color_name}`|`Grey`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpugrey_1000_175_p` | `TPU {color_name}` | `Grey`       | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_grey_1000_175_p": 127,
-    "anycubic_tpu_tpugrey_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_grey_1000_175_p": 220,
-    "anycubic_tpu_tpugrey_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_grey_1000_175_p": 55,
-    "anycubic_tpu_tpugrey_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_grey_1000_175_p": 127,
+        "anycubic_tpu_tpugrey_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_grey_1000_175_p": 220,
+        "anycubic_tpu_tpugrey_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_grey_1000_175_p": 55,
+        "anycubic_tpu_tpugrey_1000_175_p": 60
+    }
 }
 ```
 
@@ -1076,28 +1108,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_milkywhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_milkywhite_1000_175_p`|`{color_name}`|`Milky White`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpumilkywhite_1000_175_p`|`TPU {color_name}`|`Milky White`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                    |
+| --------------------------------------- | ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_milkywhite_1000_175_p`    | `{color_name}`     | `Milky White` | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpumilkywhite_1000_175_p` | `TPU {color_name}` | `Milky White` | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_milkywhite_1000_175_p": 127,
-    "anycubic_tpu_tpumilkywhite_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_milkywhite_1000_175_p": 220,
-    "anycubic_tpu_tpumilkywhite_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_milkywhite_1000_175_p": 55,
-    "anycubic_tpu_tpumilkywhite_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_milkywhite_1000_175_p": 127,
+        "anycubic_tpu_tpumilkywhite_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_milkywhite_1000_175_p": 220,
+        "anycubic_tpu_tpumilkywhite_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_milkywhite_1000_175_p": 55,
+        "anycubic_tpu_tpumilkywhite_1000_175_p": 60
+    }
 }
 ```
 
@@ -1105,28 +1138,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpuorange_1000_175_p`|`TPU {color_name}`|`Orange`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_orange_1000_175_p`    | `{color_name}`     | `Orange`     | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpuorange_1000_175_p` | `TPU {color_name}` | `Orange`     | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_orange_1000_175_p": 127,
-    "anycubic_tpu_tpuorange_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_orange_1000_175_p": 220,
-    "anycubic_tpu_tpuorange_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_orange_1000_175_p": 55,
-    "anycubic_tpu_tpuorange_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_orange_1000_175_p": 127,
+        "anycubic_tpu_tpuorange_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_orange_1000_175_p": 220,
+        "anycubic_tpu_tpuorange_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_orange_1000_175_p": 55,
+        "anycubic_tpu_tpuorange_1000_175_p": 60
+    }
 }
 ```
 
@@ -1134,28 +1168,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_purple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_purple_1000_175_p`|`{color_name}`|`Purple`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpupurple_1000_175_p`|`TPU {color_name}`|`Purple`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                    |
+| ----------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_purple_1000_175_p`    | `{color_name}`     | `Purple`     | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpupurple_1000_175_p` | `TPU {color_name}` | `Purple`     | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_purple_1000_175_p": 127,
-    "anycubic_tpu_tpupurple_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_purple_1000_175_p": 220,
-    "anycubic_tpu_tpupurple_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_purple_1000_175_p": 55,
-    "anycubic_tpu_tpupurple_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_purple_1000_175_p": 127,
+        "anycubic_tpu_tpupurple_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_purple_1000_175_p": 220,
+        "anycubic_tpu_tpupurple_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_purple_1000_175_p": 55,
+        "anycubic_tpu_tpupurple_1000_175_p": 60
+    }
 }
 ```
 
@@ -1163,28 +1198,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `anycubic_tpu_red_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`anycubic_tpu_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`anycubic_tpu_tpured_1000_175_p`|`TPU {color_name}`|`Red`|{"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `anycubic_tpu_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "anycubic.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True |
+| `anycubic_tpu_tpured_1000_175_p` | `TPU {color_name}` | `Red`        | {"source_file": "anycubic.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 9, "compiled_records": 9} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "anycubic_tpu_red_1000_175_p": 127,
-    "anycubic_tpu_tpured_1000_175_p": null
-  },
-  "extruder_temp": {
-    "anycubic_tpu_red_1000_175_p": 220,
-    "anycubic_tpu_tpured_1000_175_p": 225
-  },
-  "bed_temp": {
-    "anycubic_tpu_red_1000_175_p": 55,
-    "anycubic_tpu_tpured_1000_175_p": 60
-  }
+    "spool_weight": {
+        "anycubic_tpu_red_1000_175_p": 127,
+        "anycubic_tpu_tpured_1000_175_p": null
+    },
+    "extruder_temp": {
+        "anycubic_tpu_red_1000_175_p": 220,
+        "anycubic_tpu_tpured_1000_175_p": 225
+    },
+    "bed_temp": {
+        "anycubic_tpu_red_1000_175_p": 55,
+        "anycubic_tpu_tpured_1000_175_p": 60
+    }
 }
 ```
 
@@ -1192,99 +1228,99 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "anycubic_petg_purple_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_grey_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_white_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_black_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_yellow_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_green_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_blue_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_orange_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "anycubic_petg_clear_1000_175_p",
-      "values": {
-        "density": 1.23
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "anycubic_petg_purple_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_grey_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_white_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_black_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_yellow_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_green_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_blue_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_orange_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "anycubic_petg_clear_1000_175_p",
+            "values": {
+                "density": 1.23
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

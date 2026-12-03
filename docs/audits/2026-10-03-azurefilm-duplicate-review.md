@@ -25,85 +25,85 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`azurefilm_abs_absplusblack_1000_175_p`|`azurefilm_abs_plusblack_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Black::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusblue_1000_175_p`|`azurefilm_abs_plusblue_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Blue::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusglitterblack_1000_175_p`|`azurefilm_abs_plusglitterblack_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Glitter Black::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusgreen_1000_175_p`|`azurefilm_abs_plusgreen_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Green::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusgrey_1000_175_p`|`azurefilm_abs_plusgrey_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Grey::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusnature_1000_175_p`|`azurefilm_abs_plusnature_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Nature::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusorange_1000_175_p`|`azurefilm_abs_plusorange_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Orange::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusred_1000_175_p`|`azurefilm_abs_plusred_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Red::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_abspluswhite_1000_175_p`|`azurefilm_abs_pluswhite_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus White::ABS::1000::1.75::plastic::False`|
-|`azurefilm_abs_absplusyellow_1000_175_p`|`azurefilm_abs_plusyellow_1000_175_p`|`AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Yellow::ABS::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalblack_1000_175_p`|`azurefilm_asa_originalblack_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Black::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalblue_1000_175_p`|`azurefilm_asa_originalblue_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Blue::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalgreen_1000_175_p`|`azurefilm_asa_originalgreen_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Green::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalgrey_1000_175_p`|`azurefilm_asa_originalgrey_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Grey::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalnatural_1000_175_p`|`azurefilm_asa_originalnatural_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Natural::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalorange_1000_175_p`|`azurefilm_asa_originalorange_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Orange::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalred_1000_175_p`|`azurefilm_asa_originalred_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Red::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalsilver_1000_175_p`|`azurefilm_asa_originalsilver_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Silver::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalwhite_1000_175_p`|`azurefilm_asa_originalwhite_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original White::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaoriginalyellow_1000_175_p`|`azurefilm_asa_originalyellow_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Yellow::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaprimeblack_1000_175_p`|`azurefilm_asa_primeblack_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Black::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaprimedarkblue_1000_175_p`|`azurefilm_asa_primedarkblue_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Dark Blue::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaprimered_1000_175_p`|`azurefilm_asa_primered_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Red::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaprimesilver_1000_175_p`|`azurefilm_asa_primesilver_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Silver::ASA::1000::1.75::plastic::False`|
-|`azurefilm_asa_asaprimewhite_1000_175_p`|`azurefilm_asa_primewhite_1000_175_p`|`AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime White::ASA::1000::1.75::plastic::False`|
-|`azurefilm_pctg_pctgblack_1000_175_p`|`azurefilm_pctg_black_1000_175_p`|`AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG Black::PCTG::1000::1.75::plastic::False`|
-|`azurefilm_pctg_pctggrey_1000_175_p`|`azurefilm_pctg_grey_1000_175_p`|`AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG Grey::PCTG::1000::1.75::plastic::False`|
-|`azurefilm_pctg_pctgtransparent_1000_175_p`|`azurefilm_pctg_transparent_1000_175_p`|`AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG Transparent::PCTG::1000::1.75::plastic::False`|
-|`azurefilm_pctg_pctgwhite_1000_175_p`|`azurefilm_pctg_white_1000_175_p`|`AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG White::PCTG::1000::1.75::plastic::False`|
-|`azurefilm_petg_petgtransparent_1000_175_p`|`azurefilm_petg_transparent_1000_175_p`|`AzureFilm.json::AzureFilm::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`|
-|`azurefilm_pla_glitterplablack_1000_175_p`|`azurefilm_pla_glitterblack_1000_175_p`|`AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Black::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_glitterplablue_1000_175_p`|`azurefilm_pla_glitterblue_1000_175_p`|`AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Blue::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_glitterplagreen_1000_175_p`|`azurefilm_pla_glittergreen_1000_175_p`|`AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Green::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_glitterplanature_1000_175_p`|`azurefilm_pla_glitternature_1000_175_p`|`AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Nature::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_glitterplared_1000_175_p`|`azurefilm_pla_glitterred_1000_175_p`|`AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Red::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_glitterplawhite_1000_175_p`|`azurefilm_pla_glitterwhite_1000_175_p`|`AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA White::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaanthracite_1000_175_p`|`azurefilm_pla_anthracite_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Anthracite::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plablack_1000_175_p`|`azurefilm_pla_black_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plablue_1000_175_p`|`azurefilm_pla_blue_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plachampagne_1000_175_p`|`azurefilm_pla_champagne_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Champagne::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plachampagnegold_1000_175_p`|`azurefilm_pla_champagnegold_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Champagne Gold::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_placoralred_1000_175_p`|`azurefilm_pla_coralred_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Coral Red::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plafoggywhite_1000_175_p`|`azurefilm_pla_foggywhite_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Foggy White::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plafuchsiapink_1000_175_p`|`azurefilm_pla_fuchsiapink_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Fuchsia Pink::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plagalaxyblack_1000_175_p`|`azurefilm_pla_galaxyblack_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Galaxy Black::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plagold_1000_175_p`|`azurefilm_pla_gold_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Gold::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plagreen_1000_175_p`|`azurefilm_pla_green_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plalightgreen_1000_175_p`|`azurefilm_pla_lightgreen_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Light Green::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plalightgrey_1000_175_p`|`azurefilm_pla_lightgrey_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Light Grey::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plamarble_1000_175_p`|`azurefilm_pla_marble_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Marble::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_planavyblue_1000_175_p`|`azurefilm_pla_navyblue_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Navy Blue::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaorange_1000_175_p`|`azurefilm_pla_orange_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plapink_1000_175_p`|`azurefilm_pla_pink_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Pink::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimeblack_1000_175_p`|`azurefilm_pla_primeblack_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Black::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimedarkblue_1000_175_p`|`azurefilm_pla_primedarkblue_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Dark Blue::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimedarkgrey_1000_175_p`|`azurefilm_pla_primedarkgrey_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Dark Grey::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimelightgrey_1000_175_p`|`azurefilm_pla_primelightgrey_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Light Grey::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimenature_1000_175_p`|`azurefilm_pla_primenature_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Nature::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimered_1000_175_p`|`azurefilm_pla_primered_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Red::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaprimewhite_1000_175_p`|`azurefilm_pla_primewhite_1000_175_p`|`AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime White::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plaredwine_1000_175_p`|`azurefilm_pla_redwine_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Red Wine::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plasharkgrey_1000_175_p`|`azurefilm_pla_sharkgrey_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Shark Grey::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plasunsetorange_1000_175_p`|`azurefilm_pla_sunsetorange_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Sunset Orange::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_plawhite_1000_175_p`|`azurefilm_pla_white_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_playellow_1000_175_p`|`azurefilm_pla_yellow_1000_175_p`|`AzureFilm.json::AzureFilm::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkpladarkcopper_1000_175_p`|`azurefilm_pla_silkdarkcopper_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Dark copper::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplaflameorange_1000_175_p`|`azurefilm_pla_silkflameorange_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Flame orange::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplajunglegold_1000_175_p`|`azurefilm_pla_silkjunglegold_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Jungle gold::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplalime_1000_175_p`|`azurefilm_pla_silklime_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Lime::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplaolivegold_1000_175_p`|`azurefilm_pla_silkolivegold_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Olive gold::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplapink_1000_175_p`|`azurefilm_pla_silkpink_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Pink::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplarainbowtropicana_1000_175_p`|`azurefilm_pla_silkrainbowtropicana_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Rainbow Tropicana::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplarose_1000_175_p`|`azurefilm_pla_silkrose_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Rose::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplasand_1000_175_p`|`azurefilm_pla_silksand_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Sand::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplasilver_1000_175_p`|`azurefilm_pla_silksilver_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplaskyblue_1000_175_p`|`azurefilm_pla_silkskyblue_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Sky blue::PLA::1000::1.75::plastic::False`|
-|`azurefilm_pla_silkplawhite_1000_175_p`|`azurefilm_pla_silkwhite_1000_175_p`|`AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA White::PLA::1000::1.75::plastic::False`|
+| Retired ID                                         | Survivor                                        | Original baseline key                                                                                           |
+| -------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusblack_1000_175_p`            | `azurefilm_abs_plusblack_1000_175_p`            | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Black::ABS::1000::1.75::plastic::False`             |
+| `azurefilm_abs_absplusblue_1000_175_p`             | `azurefilm_abs_plusblue_1000_175_p`             | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Blue::ABS::1000::1.75::plastic::False`              |
+| `azurefilm_abs_absplusglitterblack_1000_175_p`     | `azurefilm_abs_plusglitterblack_1000_175_p`     | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Glitter Black::ABS::1000::1.75::plastic::False`     |
+| `azurefilm_abs_absplusgreen_1000_175_p`            | `azurefilm_abs_plusgreen_1000_175_p`            | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Green::ABS::1000::1.75::plastic::False`             |
+| `azurefilm_abs_absplusgrey_1000_175_p`             | `azurefilm_abs_plusgrey_1000_175_p`             | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Grey::ABS::1000::1.75::plastic::False`              |
+| `azurefilm_abs_absplusnature_1000_175_p`           | `azurefilm_abs_plusnature_1000_175_p`           | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Nature::ABS::1000::1.75::plastic::False`            |
+| `azurefilm_abs_absplusorange_1000_175_p`           | `azurefilm_abs_plusorange_1000_175_p`           | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Orange::ABS::1000::1.75::plastic::False`            |
+| `azurefilm_abs_absplusred_1000_175_p`              | `azurefilm_abs_plusred_1000_175_p`              | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Red::ABS::1000::1.75::plastic::False`               |
+| `azurefilm_abs_abspluswhite_1000_175_p`            | `azurefilm_abs_pluswhite_1000_175_p`            | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus White::ABS::1000::1.75::plastic::False`             |
+| `azurefilm_abs_absplusyellow_1000_175_p`           | `azurefilm_abs_plusyellow_1000_175_p`           | `AzureFilm.json::AzureFilm::ABS Plus {color_name}::ABS Plus Yellow::ABS::1000::1.75::plastic::False`            |
+| `azurefilm_asa_asaoriginalblack_1000_175_p`        | `azurefilm_asa_originalblack_1000_175_p`        | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Black::ASA::1000::1.75::plastic::False`     |
+| `azurefilm_asa_asaoriginalblue_1000_175_p`         | `azurefilm_asa_originalblue_1000_175_p`         | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Blue::ASA::1000::1.75::plastic::False`      |
+| `azurefilm_asa_asaoriginalgreen_1000_175_p`        | `azurefilm_asa_originalgreen_1000_175_p`        | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Green::ASA::1000::1.75::plastic::False`     |
+| `azurefilm_asa_asaoriginalgrey_1000_175_p`         | `azurefilm_asa_originalgrey_1000_175_p`         | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Grey::ASA::1000::1.75::plastic::False`      |
+| `azurefilm_asa_asaoriginalnatural_1000_175_p`      | `azurefilm_asa_originalnatural_1000_175_p`      | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Natural::ASA::1000::1.75::plastic::False`   |
+| `azurefilm_asa_asaoriginalorange_1000_175_p`       | `azurefilm_asa_originalorange_1000_175_p`       | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Orange::ASA::1000::1.75::plastic::False`    |
+| `azurefilm_asa_asaoriginalred_1000_175_p`          | `azurefilm_asa_originalred_1000_175_p`          | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Red::ASA::1000::1.75::plastic::False`       |
+| `azurefilm_asa_asaoriginalsilver_1000_175_p`       | `azurefilm_asa_originalsilver_1000_175_p`       | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Silver::ASA::1000::1.75::plastic::False`    |
+| `azurefilm_asa_asaoriginalwhite_1000_175_p`        | `azurefilm_asa_originalwhite_1000_175_p`        | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original White::ASA::1000::1.75::plastic::False`     |
+| `azurefilm_asa_asaoriginalyellow_1000_175_p`       | `azurefilm_asa_originalyellow_1000_175_p`       | `AzureFilm.json::AzureFilm::ASA Original {color_name}::ASA Original Yellow::ASA::1000::1.75::plastic::False`    |
+| `azurefilm_asa_asaprimeblack_1000_175_p`           | `azurefilm_asa_primeblack_1000_175_p`           | `AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Black::ASA::1000::1.75::plastic::False`           |
+| `azurefilm_asa_asaprimedarkblue_1000_175_p`        | `azurefilm_asa_primedarkblue_1000_175_p`        | `AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Dark Blue::ASA::1000::1.75::plastic::False`       |
+| `azurefilm_asa_asaprimered_1000_175_p`             | `azurefilm_asa_primered_1000_175_p`             | `AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Red::ASA::1000::1.75::plastic::False`             |
+| `azurefilm_asa_asaprimesilver_1000_175_p`          | `azurefilm_asa_primesilver_1000_175_p`          | `AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime Silver::ASA::1000::1.75::plastic::False`          |
+| `azurefilm_asa_asaprimewhite_1000_175_p`           | `azurefilm_asa_primewhite_1000_175_p`           | `AzureFilm.json::AzureFilm::ASA Prime {color_name}::ASA Prime White::ASA::1000::1.75::plastic::False`           |
+| `azurefilm_pctg_pctgblack_1000_175_p`              | `azurefilm_pctg_black_1000_175_p`               | `AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG Black::PCTG::1000::1.75::plastic::False`                    |
+| `azurefilm_pctg_pctggrey_1000_175_p`               | `azurefilm_pctg_grey_1000_175_p`                | `AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG Grey::PCTG::1000::1.75::plastic::False`                     |
+| `azurefilm_pctg_pctgtransparent_1000_175_p`        | `azurefilm_pctg_transparent_1000_175_p`         | `AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG Transparent::PCTG::1000::1.75::plastic::False`              |
+| `azurefilm_pctg_pctgwhite_1000_175_p`              | `azurefilm_pctg_white_1000_175_p`               | `AzureFilm.json::AzureFilm::PCTG {color_name}::PCTG White::PCTG::1000::1.75::plastic::False`                    |
+| `azurefilm_petg_petgtransparent_1000_175_p`        | `azurefilm_petg_transparent_1000_175_p`         | `AzureFilm.json::AzureFilm::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`              |
+| `azurefilm_pla_glitterplablack_1000_175_p`         | `azurefilm_pla_glitterblack_1000_175_p`         | `AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Black::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_glitterplablue_1000_175_p`          | `azurefilm_pla_glitterblue_1000_175_p`          | `AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Blue::PLA::1000::1.75::plastic::False`        |
+| `azurefilm_pla_glitterplagreen_1000_175_p`         | `azurefilm_pla_glittergreen_1000_175_p`         | `AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Green::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_glitterplanature_1000_175_p`        | `azurefilm_pla_glitternature_1000_175_p`        | `AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Nature::PLA::1000::1.75::plastic::False`      |
+| `azurefilm_pla_glitterplared_1000_175_p`           | `azurefilm_pla_glitterred_1000_175_p`           | `AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA Red::PLA::1000::1.75::plastic::False`         |
+| `azurefilm_pla_glitterplawhite_1000_175_p`         | `azurefilm_pla_glitterwhite_1000_175_p`         | `AzureFilm.json::AzureFilm::Glitter PLA {color_name}::Glitter PLA White::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_plaanthracite_1000_175_p`           | `azurefilm_pla_anthracite_1000_175_p`           | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Anthracite::PLA::1000::1.75::plastic::False`                  |
+| `azurefilm_pla_plablack_1000_175_p`                | `azurefilm_pla_black_1000_175_p`                | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`                       |
+| `azurefilm_pla_plablue_1000_175_p`                 | `azurefilm_pla_blue_1000_175_p`                 | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False`                        |
+| `azurefilm_pla_plachampagne_1000_175_p`            | `azurefilm_pla_champagne_1000_175_p`            | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Champagne::PLA::1000::1.75::plastic::False`                   |
+| `azurefilm_pla_plachampagnegold_1000_175_p`        | `azurefilm_pla_champagnegold_1000_175_p`        | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Champagne Gold::PLA::1000::1.75::plastic::False`              |
+| `azurefilm_pla_placoralred_1000_175_p`             | `azurefilm_pla_coralred_1000_175_p`             | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Coral Red::PLA::1000::1.75::plastic::False`                   |
+| `azurefilm_pla_plafoggywhite_1000_175_p`           | `azurefilm_pla_foggywhite_1000_175_p`           | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Foggy White::PLA::1000::1.75::plastic::False`                 |
+| `azurefilm_pla_plafuchsiapink_1000_175_p`          | `azurefilm_pla_fuchsiapink_1000_175_p`          | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Fuchsia Pink::PLA::1000::1.75::plastic::False`                |
+| `azurefilm_pla_plagalaxyblack_1000_175_p`          | `azurefilm_pla_galaxyblack_1000_175_p`          | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Galaxy Black::PLA::1000::1.75::plastic::False`                |
+| `azurefilm_pla_plagold_1000_175_p`                 | `azurefilm_pla_gold_1000_175_p`                 | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Gold::PLA::1000::1.75::plastic::False`                        |
+| `azurefilm_pla_plagreen_1000_175_p`                | `azurefilm_pla_green_1000_175_p`                | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False`                       |
+| `azurefilm_pla_plalightgreen_1000_175_p`           | `azurefilm_pla_lightgreen_1000_175_p`           | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Light Green::PLA::1000::1.75::plastic::False`                 |
+| `azurefilm_pla_plalightgrey_1000_175_p`            | `azurefilm_pla_lightgrey_1000_175_p`            | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Light Grey::PLA::1000::1.75::plastic::False`                  |
+| `azurefilm_pla_plamarble_1000_175_p`               | `azurefilm_pla_marble_1000_175_p`               | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Marble::PLA::1000::1.75::plastic::False`                      |
+| `azurefilm_pla_planavyblue_1000_175_p`             | `azurefilm_pla_navyblue_1000_175_p`             | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Navy Blue::PLA::1000::1.75::plastic::False`                   |
+| `azurefilm_pla_plaorange_1000_175_p`               | `azurefilm_pla_orange_1000_175_p`               | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`                      |
+| `azurefilm_pla_plapink_1000_175_p`                 | `azurefilm_pla_pink_1000_175_p`                 | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Pink::PLA::1000::1.75::plastic::False`                        |
+| `azurefilm_pla_plaprimeblack_1000_175_p`           | `azurefilm_pla_primeblack_1000_175_p`           | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Black::PLA::1000::1.75::plastic::False`           |
+| `azurefilm_pla_plaprimedarkblue_1000_175_p`        | `azurefilm_pla_primedarkblue_1000_175_p`        | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Dark Blue::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_plaprimedarkgrey_1000_175_p`        | `azurefilm_pla_primedarkgrey_1000_175_p`        | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Dark Grey::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_plaprimelightgrey_1000_175_p`       | `azurefilm_pla_primelightgrey_1000_175_p`       | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Light Grey::PLA::1000::1.75::plastic::False`      |
+| `azurefilm_pla_plaprimenature_1000_175_p`          | `azurefilm_pla_primenature_1000_175_p`          | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Nature::PLA::1000::1.75::plastic::False`          |
+| `azurefilm_pla_plaprimered_1000_175_p`             | `azurefilm_pla_primered_1000_175_p`             | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime Red::PLA::1000::1.75::plastic::False`             |
+| `azurefilm_pla_plaprimewhite_1000_175_p`           | `azurefilm_pla_primewhite_1000_175_p`           | `AzureFilm.json::AzureFilm::PLA Prime {color_name}::PLA Prime White::PLA::1000::1.75::plastic::False`           |
+| `azurefilm_pla_plaredwine_1000_175_p`              | `azurefilm_pla_redwine_1000_175_p`              | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Red Wine::PLA::1000::1.75::plastic::False`                    |
+| `azurefilm_pla_plasharkgrey_1000_175_p`            | `azurefilm_pla_sharkgrey_1000_175_p`            | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Shark Grey::PLA::1000::1.75::plastic::False`                  |
+| `azurefilm_pla_plasunsetorange_1000_175_p`         | `azurefilm_pla_sunsetorange_1000_175_p`         | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Sunset Orange::PLA::1000::1.75::plastic::False`               |
+| `azurefilm_pla_plawhite_1000_175_p`                | `azurefilm_pla_white_1000_175_p`                | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`                       |
+| `azurefilm_pla_playellow_1000_175_p`               | `azurefilm_pla_yellow_1000_175_p`               | `AzureFilm.json::AzureFilm::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False`                      |
+| `azurefilm_pla_silkpladarkcopper_1000_175_p`       | `azurefilm_pla_silkdarkcopper_1000_175_p`       | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Dark copper::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_silkplaflameorange_1000_175_p`      | `azurefilm_pla_silkflameorange_1000_175_p`      | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Flame orange::PLA::1000::1.75::plastic::False`      |
+| `azurefilm_pla_silkplajunglegold_1000_175_p`       | `azurefilm_pla_silkjunglegold_1000_175_p`       | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Jungle gold::PLA::1000::1.75::plastic::False`       |
+| `azurefilm_pla_silkplalime_1000_175_p`             | `azurefilm_pla_silklime_1000_175_p`             | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Lime::PLA::1000::1.75::plastic::False`              |
+| `azurefilm_pla_silkplaolivegold_1000_175_p`        | `azurefilm_pla_silkolivegold_1000_175_p`        | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Olive gold::PLA::1000::1.75::plastic::False`        |
+| `azurefilm_pla_silkplapink_1000_175_p`             | `azurefilm_pla_silkpink_1000_175_p`             | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Pink::PLA::1000::1.75::plastic::False`              |
+| `azurefilm_pla_silkplarainbowtropicana_1000_175_p` | `azurefilm_pla_silkrainbowtropicana_1000_175_p` | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Rainbow Tropicana::PLA::1000::1.75::plastic::False` |
+| `azurefilm_pla_silkplarose_1000_175_p`             | `azurefilm_pla_silkrose_1000_175_p`             | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Rose::PLA::1000::1.75::plastic::False`              |
+| `azurefilm_pla_silkplasand_1000_175_p`             | `azurefilm_pla_silksand_1000_175_p`             | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Sand::PLA::1000::1.75::plastic::False`              |
+| `azurefilm_pla_silkplasilver_1000_175_p`           | `azurefilm_pla_silksilver_1000_175_p`           | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False`            |
+| `azurefilm_pla_silkplaskyblue_1000_175_p`          | `azurefilm_pla_silkskyblue_1000_175_p`          | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA Sky blue::PLA::1000::1.75::plastic::False`          |
+| `azurefilm_pla_silkplawhite_1000_175_p`            | `azurefilm_pla_silkwhite_1000_175_p`            | `AzureFilm.json::AzureFilm::Silk PLA {color_name}::Silk PLA White::PLA::1000::1.75::plastic::False`             |
 
 ## Per-group decisions and unresolved metadata
 
@@ -111,38 +111,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `azurefilm_abs_plusblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusblack_1000_175_p`|`ABS Plus {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusblack_1000_175_p`|`Plus {color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusblack_1000_175_p` | `ABS Plus {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusblack_1000_175_p`    | `Plus {color_name}`     | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusblack_1000_175_p": null,
-    "azurefilm_abs_plusblack_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusblack_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusblack_1000_175_p": null,
-    "azurefilm_abs_plusblack_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusblack_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusblack_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusblack_1000_175_p": null,
+        "azurefilm_abs_plusblack_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusblack_1000_175_p": [250, 250],
+        "azurefilm_abs_plusblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusblack_1000_175_p": null,
+        "azurefilm_abs_plusblack_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusblack_1000_175_p": [110, 110],
+        "azurefilm_abs_plusblack_1000_175_p": null
+    }
 }
 ```
 
@@ -150,38 +145,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusblue_1000_175_p`|`ABS Plus {color_name}`|`Blue`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusblue_1000_175_p`|`Plus {color_name}`|`BLUE`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusblue_1000_175_p` | `ABS Plus {color_name}` | `Blue`       | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusblue_1000_175_p`    | `Plus {color_name}`     | `BLUE`       | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusblue_1000_175_p": null,
-    "azurefilm_abs_plusblue_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusblue_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusblue_1000_175_p": null,
-    "azurefilm_abs_plusblue_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusblue_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusblue_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusblue_1000_175_p": null,
+        "azurefilm_abs_plusblue_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusblue_1000_175_p": [250, 250],
+        "azurefilm_abs_plusblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusblue_1000_175_p": null,
+        "azurefilm_abs_plusblue_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusblue_1000_175_p": [110, 110],
+        "azurefilm_abs_plusblue_1000_175_p": null
+    }
 }
 ```
 
@@ -189,38 +179,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusglitterblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusglitterblack_1000_175_p`|`ABS Plus {color_name}`|`Glitter Black`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusglitterblack_1000_175_p`|`Plus {color_name}`|`GLITTER BLACK`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                             | Source template         | Source color    | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | ----------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusglitterblack_1000_175_p` | `ABS Plus {color_name}` | `Glitter Black` | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusglitterblack_1000_175_p`    | `Plus {color_name}`     | `GLITTER BLACK` | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusglitterblack_1000_175_p": null,
-    "azurefilm_abs_plusglitterblack_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusglitterblack_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusglitterblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusglitterblack_1000_175_p": null,
-    "azurefilm_abs_plusglitterblack_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusglitterblack_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusglitterblack_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusglitterblack_1000_175_p": null,
+        "azurefilm_abs_plusglitterblack_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusglitterblack_1000_175_p": [250, 250],
+        "azurefilm_abs_plusglitterblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusglitterblack_1000_175_p": null,
+        "azurefilm_abs_plusglitterblack_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusglitterblack_1000_175_p": [110, 110],
+        "azurefilm_abs_plusglitterblack_1000_175_p": null
+    }
 }
 ```
 
@@ -228,38 +213,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusgreen_1000_175_p`|`ABS Plus {color_name}`|`Green`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusgreen_1000_175_p`|`Plus {color_name}`|`GREEN`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusgreen_1000_175_p` | `ABS Plus {color_name}` | `Green`      | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusgreen_1000_175_p`    | `Plus {color_name}`     | `GREEN`      | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusgreen_1000_175_p": null,
-    "azurefilm_abs_plusgreen_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusgreen_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusgreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusgreen_1000_175_p": null,
-    "azurefilm_abs_plusgreen_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusgreen_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusgreen_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusgreen_1000_175_p": null,
+        "azurefilm_abs_plusgreen_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusgreen_1000_175_p": [250, 250],
+        "azurefilm_abs_plusgreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusgreen_1000_175_p": null,
+        "azurefilm_abs_plusgreen_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusgreen_1000_175_p": [110, 110],
+        "azurefilm_abs_plusgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -267,38 +247,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusgrey_1000_175_p`|`ABS Plus {color_name}`|`Grey`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusgrey_1000_175_p`|`Plus {color_name}`|`GREY`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusgrey_1000_175_p` | `ABS Plus {color_name}` | `Grey`       | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusgrey_1000_175_p`    | `Plus {color_name}`     | `GREY`       | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusgrey_1000_175_p": null,
-    "azurefilm_abs_plusgrey_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusgrey_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusgrey_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusgrey_1000_175_p": null,
-    "azurefilm_abs_plusgrey_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusgrey_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusgrey_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusgrey_1000_175_p": null,
+        "azurefilm_abs_plusgrey_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusgrey_1000_175_p": [250, 250],
+        "azurefilm_abs_plusgrey_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusgrey_1000_175_p": null,
+        "azurefilm_abs_plusgrey_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusgrey_1000_175_p": [110, 110],
+        "azurefilm_abs_plusgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -306,38 +281,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusnature_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusnature_1000_175_p`|`ABS Plus {color_name}`|`Nature`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusnature_1000_175_p`|`Plus {color_name}`|`NATURE`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusnature_1000_175_p` | `ABS Plus {color_name}` | `Nature`     | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusnature_1000_175_p`    | `Plus {color_name}`     | `NATURE`     | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusnature_1000_175_p": null,
-    "azurefilm_abs_plusnature_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusnature_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusnature_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusnature_1000_175_p": null,
-    "azurefilm_abs_plusnature_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusnature_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusnature_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusnature_1000_175_p": null,
+        "azurefilm_abs_plusnature_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusnature_1000_175_p": [250, 250],
+        "azurefilm_abs_plusnature_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusnature_1000_175_p": null,
+        "azurefilm_abs_plusnature_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusnature_1000_175_p": [110, 110],
+        "azurefilm_abs_plusnature_1000_175_p": null
+    }
 }
 ```
 
@@ -345,38 +315,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusorange_1000_175_p`|`ABS Plus {color_name}`|`Orange`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusorange_1000_175_p`|`Plus {color_name}`|`ORANGE`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusorange_1000_175_p` | `ABS Plus {color_name}` | `Orange`     | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusorange_1000_175_p`    | `Plus {color_name}`     | `ORANGE`     | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusorange_1000_175_p": null,
-    "azurefilm_abs_plusorange_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusorange_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusorange_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusorange_1000_175_p": null,
-    "azurefilm_abs_plusorange_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusorange_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusorange_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusorange_1000_175_p": null,
+        "azurefilm_abs_plusorange_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusorange_1000_175_p": [250, 250],
+        "azurefilm_abs_plusorange_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusorange_1000_175_p": null,
+        "azurefilm_abs_plusorange_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusorange_1000_175_p": [110, 110],
+        "azurefilm_abs_plusorange_1000_175_p": null
+    }
 }
 ```
 
@@ -384,38 +349,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusred_1000_175_p`|`ABS Plus {color_name}`|`Red`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusred_1000_175_p`|`Plus {color_name}`|`RED`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusred_1000_175_p` | `ABS Plus {color_name}` | `Red`        | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusred_1000_175_p`    | `Plus {color_name}`     | `RED`        | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusred_1000_175_p": null,
-    "azurefilm_abs_plusred_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusred_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusred_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusred_1000_175_p": null,
-    "azurefilm_abs_plusred_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusred_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusred_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusred_1000_175_p": null,
+        "azurefilm_abs_plusred_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusred_1000_175_p": [250, 250],
+        "azurefilm_abs_plusred_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusred_1000_175_p": null,
+        "azurefilm_abs_plusred_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusred_1000_175_p": [110, 110],
+        "azurefilm_abs_plusred_1000_175_p": null
+    }
 }
 ```
 
@@ -423,38 +383,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_pluswhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_abspluswhite_1000_175_p`|`ABS Plus {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_pluswhite_1000_175_p`|`Plus {color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_abspluswhite_1000_175_p` | `ABS Plus {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_pluswhite_1000_175_p`    | `Plus {color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_abspluswhite_1000_175_p": null,
-    "azurefilm_abs_pluswhite_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_abspluswhite_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_pluswhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_abspluswhite_1000_175_p": null,
-    "azurefilm_abs_pluswhite_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_abspluswhite_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_pluswhite_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_abspluswhite_1000_175_p": null,
+        "azurefilm_abs_pluswhite_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_abspluswhite_1000_175_p": [250, 250],
+        "azurefilm_abs_pluswhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_abspluswhite_1000_175_p": null,
+        "azurefilm_abs_pluswhite_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_abspluswhite_1000_175_p": [110, 110],
+        "azurefilm_abs_pluswhite_1000_175_p": null
+    }
 }
 ```
 
@@ -462,38 +417,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_abs_plusyellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_abs_absplusyellow_1000_175_p`|`ABS Plus {color_name}`|`Yellow`|{"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_abs_plusyellow_1000_175_p`|`Plus {color_name}`|`YELLOW`|{"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_abs_absplusyellow_1000_175_p` | `ABS Plus {color_name}` | `Yellow`     | {"source_file": "AzureFilm.json", "definition_index": 16, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_abs_plusyellow_1000_175_p`    | `Plus {color_name}`     | `YELLOW`     | {"source_file": "AzureFilm.json", "definition_index": 9, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_abs_absplusyellow_1000_175_p": null,
-    "azurefilm_abs_plusyellow_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_abs_absplusyellow_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_abs_plusyellow_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_abs_absplusyellow_1000_175_p": null,
-    "azurefilm_abs_plusyellow_1000_175_p": 110
-  },
-  "bed_temp_range": {
-    "azurefilm_abs_absplusyellow_1000_175_p": [
-      110,
-      110
-    ],
-    "azurefilm_abs_plusyellow_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_abs_absplusyellow_1000_175_p": null,
+        "azurefilm_abs_plusyellow_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_abs_absplusyellow_1000_175_p": [250, 250],
+        "azurefilm_abs_plusyellow_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_abs_absplusyellow_1000_175_p": null,
+        "azurefilm_abs_plusyellow_1000_175_p": 110
+    },
+    "bed_temp_range": {
+        "azurefilm_abs_absplusyellow_1000_175_p": [110, 110],
+        "azurefilm_abs_plusyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -501,38 +451,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalblack_1000_175_p`|`ASA Original {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalblack_1000_175_p`|`Original {color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalblack_1000_175_p` | `ASA Original {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalblack_1000_175_p`    | `Original {color_name}`     | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalblack_1000_175_p": null,
-    "azurefilm_asa_originalblack_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalblack_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalblack_1000_175_p": null,
-    "azurefilm_asa_originalblack_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalblack_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalblack_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalblack_1000_175_p": null,
+        "azurefilm_asa_originalblack_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalblack_1000_175_p": [250, 250],
+        "azurefilm_asa_originalblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalblack_1000_175_p": null,
+        "azurefilm_asa_originalblack_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalblack_1000_175_p": [100, 100],
+        "azurefilm_asa_originalblack_1000_175_p": null
+    }
 }
 ```
 
@@ -540,38 +485,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalblue_1000_175_p`|`ASA Original {color_name}`|`Blue`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalblue_1000_175_p`|`Original {color_name}`|`BLUE`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalblue_1000_175_p` | `ASA Original {color_name}` | `Blue`       | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalblue_1000_175_p`    | `Original {color_name}`     | `BLUE`       | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalblue_1000_175_p": null,
-    "azurefilm_asa_originalblue_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalblue_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalblue_1000_175_p": null,
-    "azurefilm_asa_originalblue_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalblue_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalblue_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalblue_1000_175_p": null,
+        "azurefilm_asa_originalblue_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalblue_1000_175_p": [250, 250],
+        "azurefilm_asa_originalblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalblue_1000_175_p": null,
+        "azurefilm_asa_originalblue_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalblue_1000_175_p": [100, 100],
+        "azurefilm_asa_originalblue_1000_175_p": null
+    }
 }
 ```
 
@@ -579,38 +519,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalgreen_1000_175_p`|`ASA Original {color_name}`|`Green`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalgreen_1000_175_p`|`Original {color_name}`|`GREEN`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalgreen_1000_175_p` | `ASA Original {color_name}` | `Green`      | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalgreen_1000_175_p`    | `Original {color_name}`     | `GREEN`      | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalgreen_1000_175_p": null,
-    "azurefilm_asa_originalgreen_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalgreen_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalgreen_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalgreen_1000_175_p": null,
-    "azurefilm_asa_originalgreen_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalgreen_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalgreen_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalgreen_1000_175_p": null,
+        "azurefilm_asa_originalgreen_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalgreen_1000_175_p": [250, 250],
+        "azurefilm_asa_originalgreen_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalgreen_1000_175_p": null,
+        "azurefilm_asa_originalgreen_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalgreen_1000_175_p": [100, 100],
+        "azurefilm_asa_originalgreen_1000_175_p": null
+    }
 }
 ```
 
@@ -618,38 +553,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalgrey_1000_175_p`|`ASA Original {color_name}`|`Grey`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalgrey_1000_175_p`|`Original {color_name}`|`GREY`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalgrey_1000_175_p` | `ASA Original {color_name}` | `Grey`       | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalgrey_1000_175_p`    | `Original {color_name}`     | `GREY`       | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalgrey_1000_175_p": null,
-    "azurefilm_asa_originalgrey_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalgrey_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalgrey_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalgrey_1000_175_p": null,
-    "azurefilm_asa_originalgrey_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalgrey_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalgrey_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalgrey_1000_175_p": null,
+        "azurefilm_asa_originalgrey_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalgrey_1000_175_p": [250, 250],
+        "azurefilm_asa_originalgrey_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalgrey_1000_175_p": null,
+        "azurefilm_asa_originalgrey_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalgrey_1000_175_p": [100, 100],
+        "azurefilm_asa_originalgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -657,38 +587,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalnatural_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalnatural_1000_175_p`|`ASA Original {color_name}`|`Natural`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalnatural_1000_175_p`|`Original {color_name}`|`NATURAL`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                            | Source template             | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalnatural_1000_175_p` | `ASA Original {color_name}` | `Natural`    | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalnatural_1000_175_p`    | `Original {color_name}`     | `NATURAL`    | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalnatural_1000_175_p": null,
-    "azurefilm_asa_originalnatural_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalnatural_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalnatural_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalnatural_1000_175_p": null,
-    "azurefilm_asa_originalnatural_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalnatural_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalnatural_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalnatural_1000_175_p": null,
+        "azurefilm_asa_originalnatural_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalnatural_1000_175_p": [250, 250],
+        "azurefilm_asa_originalnatural_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalnatural_1000_175_p": null,
+        "azurefilm_asa_originalnatural_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalnatural_1000_175_p": [100, 100],
+        "azurefilm_asa_originalnatural_1000_175_p": null
+    }
 }
 ```
 
@@ -696,38 +621,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalorange_1000_175_p`|`ASA Original {color_name}`|`Orange`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalorange_1000_175_p`|`Original {color_name}`|`ORANGE`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalorange_1000_175_p` | `ASA Original {color_name}` | `Orange`     | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalorange_1000_175_p`    | `Original {color_name}`     | `ORANGE`     | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalorange_1000_175_p": null,
-    "azurefilm_asa_originalorange_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalorange_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalorange_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalorange_1000_175_p": null,
-    "azurefilm_asa_originalorange_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalorange_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalorange_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalorange_1000_175_p": null,
+        "azurefilm_asa_originalorange_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalorange_1000_175_p": [250, 250],
+        "azurefilm_asa_originalorange_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalorange_1000_175_p": null,
+        "azurefilm_asa_originalorange_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalorange_1000_175_p": [100, 100],
+        "azurefilm_asa_originalorange_1000_175_p": null
+    }
 }
 ```
 
@@ -735,38 +655,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalred_1000_175_p`|`ASA Original {color_name}`|`Red`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalred_1000_175_p`|`Original {color_name}`|`RED`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalred_1000_175_p` | `ASA Original {color_name}` | `Red`        | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalred_1000_175_p`    | `Original {color_name}`     | `RED`        | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalred_1000_175_p": null,
-    "azurefilm_asa_originalred_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalred_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalred_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalred_1000_175_p": null,
-    "azurefilm_asa_originalred_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalred_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalred_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalred_1000_175_p": null,
+        "azurefilm_asa_originalred_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalred_1000_175_p": [250, 250],
+        "azurefilm_asa_originalred_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalred_1000_175_p": null,
+        "azurefilm_asa_originalred_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalred_1000_175_p": [100, 100],
+        "azurefilm_asa_originalred_1000_175_p": null
+    }
 }
 ```
 
@@ -774,38 +689,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalsilver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalsilver_1000_175_p`|`ASA Original {color_name}`|`Silver`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalsilver_1000_175_p`|`Original {color_name}`|`SILVER`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalsilver_1000_175_p` | `ASA Original {color_name}` | `Silver`     | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalsilver_1000_175_p`    | `Original {color_name}`     | `SILVER`     | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalsilver_1000_175_p": null,
-    "azurefilm_asa_originalsilver_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalsilver_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalsilver_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalsilver_1000_175_p": null,
-    "azurefilm_asa_originalsilver_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalsilver_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalsilver_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalsilver_1000_175_p": null,
+        "azurefilm_asa_originalsilver_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalsilver_1000_175_p": [250, 250],
+        "azurefilm_asa_originalsilver_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalsilver_1000_175_p": null,
+        "azurefilm_asa_originalsilver_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalsilver_1000_175_p": [100, 100],
+        "azurefilm_asa_originalsilver_1000_175_p": null
+    }
 }
 ```
 
@@ -813,38 +723,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalwhite_1000_175_p`|`ASA Original {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalwhite_1000_175_p`|`Original {color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                          | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalwhite_1000_175_p` | `ASA Original {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalwhite_1000_175_p`    | `Original {color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalwhite_1000_175_p": null,
-    "azurefilm_asa_originalwhite_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalwhite_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalwhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalwhite_1000_175_p": null,
-    "azurefilm_asa_originalwhite_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalwhite_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalwhite_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalwhite_1000_175_p": null,
+        "azurefilm_asa_originalwhite_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalwhite_1000_175_p": [250, 250],
+        "azurefilm_asa_originalwhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalwhite_1000_175_p": null,
+        "azurefilm_asa_originalwhite_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalwhite_1000_175_p": [100, 100],
+        "azurefilm_asa_originalwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -852,38 +757,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_originalyellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaoriginalyellow_1000_175_p`|`ASA Original {color_name}`|`Yellow`|{"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`azurefilm_asa_originalyellow_1000_175_p`|`Original {color_name}`|`YELLOW`|{"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                           | Source template             | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaoriginalyellow_1000_175_p` | `ASA Original {color_name}` | `Yellow`     | {"source_file": "AzureFilm.json", "definition_index": 18, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `azurefilm_asa_originalyellow_1000_175_p`    | `Original {color_name}`     | `YELLOW`     | {"source_file": "AzureFilm.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaoriginalyellow_1000_175_p": null,
-    "azurefilm_asa_originalyellow_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaoriginalyellow_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_asa_originalyellow_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaoriginalyellow_1000_175_p": null,
-    "azurefilm_asa_originalyellow_1000_175_p": 100
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaoriginalyellow_1000_175_p": [
-      100,
-      100
-    ],
-    "azurefilm_asa_originalyellow_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaoriginalyellow_1000_175_p": null,
+        "azurefilm_asa_originalyellow_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaoriginalyellow_1000_175_p": [250, 250],
+        "azurefilm_asa_originalyellow_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaoriginalyellow_1000_175_p": null,
+        "azurefilm_asa_originalyellow_1000_175_p": 100
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaoriginalyellow_1000_175_p": [100, 100],
+        "azurefilm_asa_originalyellow_1000_175_p": null
+    }
 }
 ```
 
@@ -891,38 +791,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_primeblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaprimeblack_1000_175_p`|`ASA Prime {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`azurefilm_asa_primeblack_1000_175_p`|`Prime {color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaprimeblack_1000_175_p` | `ASA Prime {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `azurefilm_asa_primeblack_1000_175_p`    | `Prime {color_name}`     | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaprimeblack_1000_175_p": null,
-    "azurefilm_asa_primeblack_1000_175_p": 245
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaprimeblack_1000_175_p": [
-      245,
-      245
-    ],
-    "azurefilm_asa_primeblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaprimeblack_1000_175_p": null,
-    "azurefilm_asa_primeblack_1000_175_p": 90
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaprimeblack_1000_175_p": [
-      90,
-      90
-    ],
-    "azurefilm_asa_primeblack_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaprimeblack_1000_175_p": null,
+        "azurefilm_asa_primeblack_1000_175_p": 245
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaprimeblack_1000_175_p": [245, 245],
+        "azurefilm_asa_primeblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaprimeblack_1000_175_p": null,
+        "azurefilm_asa_primeblack_1000_175_p": 90
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaprimeblack_1000_175_p": [90, 90],
+        "azurefilm_asa_primeblack_1000_175_p": null
+    }
 }
 ```
 
@@ -930,38 +825,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_primedarkblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaprimedarkblue_1000_175_p`|`ASA Prime {color_name}`|`Dark Blue`|{"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`azurefilm_asa_primedarkblue_1000_175_p`|`Prime {color_name}`|`DARK BLUE`|{"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                          | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaprimedarkblue_1000_175_p` | `ASA Prime {color_name}` | `Dark Blue`  | {"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `azurefilm_asa_primedarkblue_1000_175_p`    | `Prime {color_name}`     | `DARK BLUE`  | {"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaprimedarkblue_1000_175_p": null,
-    "azurefilm_asa_primedarkblue_1000_175_p": 245
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaprimedarkblue_1000_175_p": [
-      245,
-      245
-    ],
-    "azurefilm_asa_primedarkblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaprimedarkblue_1000_175_p": null,
-    "azurefilm_asa_primedarkblue_1000_175_p": 90
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaprimedarkblue_1000_175_p": [
-      90,
-      90
-    ],
-    "azurefilm_asa_primedarkblue_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaprimedarkblue_1000_175_p": null,
+        "azurefilm_asa_primedarkblue_1000_175_p": 245
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaprimedarkblue_1000_175_p": [245, 245],
+        "azurefilm_asa_primedarkblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaprimedarkblue_1000_175_p": null,
+        "azurefilm_asa_primedarkblue_1000_175_p": 90
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaprimedarkblue_1000_175_p": [90, 90],
+        "azurefilm_asa_primedarkblue_1000_175_p": null
+    }
 }
 ```
 
@@ -969,38 +859,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_primered_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaprimered_1000_175_p`|`ASA Prime {color_name}`|`Red`|{"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`azurefilm_asa_primered_1000_175_p`|`Prime {color_name}`|`RED`|{"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaprimered_1000_175_p` | `ASA Prime {color_name}` | `Red`        | {"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `azurefilm_asa_primered_1000_175_p`    | `Prime {color_name}`     | `RED`        | {"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaprimered_1000_175_p": null,
-    "azurefilm_asa_primered_1000_175_p": 245
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaprimered_1000_175_p": [
-      245,
-      245
-    ],
-    "azurefilm_asa_primered_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaprimered_1000_175_p": null,
-    "azurefilm_asa_primered_1000_175_p": 90
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaprimered_1000_175_p": [
-      90,
-      90
-    ],
-    "azurefilm_asa_primered_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaprimered_1000_175_p": null,
+        "azurefilm_asa_primered_1000_175_p": 245
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaprimered_1000_175_p": [245, 245],
+        "azurefilm_asa_primered_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaprimered_1000_175_p": null,
+        "azurefilm_asa_primered_1000_175_p": 90
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaprimered_1000_175_p": [90, 90],
+        "azurefilm_asa_primered_1000_175_p": null
+    }
 }
 ```
 
@@ -1008,38 +893,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_primesilver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaprimesilver_1000_175_p`|`ASA Prime {color_name}`|`Silver`|{"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`azurefilm_asa_primesilver_1000_175_p`|`Prime {color_name}`|`SILVER`|{"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                        | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaprimesilver_1000_175_p` | `ASA Prime {color_name}` | `Silver`     | {"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `azurefilm_asa_primesilver_1000_175_p`    | `Prime {color_name}`     | `SILVER`     | {"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaprimesilver_1000_175_p": null,
-    "azurefilm_asa_primesilver_1000_175_p": 245
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaprimesilver_1000_175_p": [
-      245,
-      245
-    ],
-    "azurefilm_asa_primesilver_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaprimesilver_1000_175_p": null,
-    "azurefilm_asa_primesilver_1000_175_p": 90
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaprimesilver_1000_175_p": [
-      90,
-      90
-    ],
-    "azurefilm_asa_primesilver_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaprimesilver_1000_175_p": null,
+        "azurefilm_asa_primesilver_1000_175_p": 245
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaprimesilver_1000_175_p": [245, 245],
+        "azurefilm_asa_primesilver_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaprimesilver_1000_175_p": null,
+        "azurefilm_asa_primesilver_1000_175_p": 90
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaprimesilver_1000_175_p": [90, 90],
+        "azurefilm_asa_primesilver_1000_175_p": null
+    }
 }
 ```
 
@@ -1047,38 +927,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_asa_primewhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_asa_asaprimewhite_1000_175_p`|`ASA Prime {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-|`azurefilm_asa_primewhite_1000_175_p`|`Prime {color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_asa_asaprimewhite_1000_175_p` | `ASA Prime {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 19, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False |
+| `azurefilm_asa_primewhite_1000_175_p`    | `Prime {color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_asa_asaprimewhite_1000_175_p": null,
-    "azurefilm_asa_primewhite_1000_175_p": 245
-  },
-  "extruder_temp_range": {
-    "azurefilm_asa_asaprimewhite_1000_175_p": [
-      245,
-      245
-    ],
-    "azurefilm_asa_primewhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_asa_asaprimewhite_1000_175_p": null,
-    "azurefilm_asa_primewhite_1000_175_p": 90
-  },
-  "bed_temp_range": {
-    "azurefilm_asa_asaprimewhite_1000_175_p": [
-      90,
-      90
-    ],
-    "azurefilm_asa_primewhite_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_asa_asaprimewhite_1000_175_p": null,
+        "azurefilm_asa_primewhite_1000_175_p": 245
+    },
+    "extruder_temp_range": {
+        "azurefilm_asa_asaprimewhite_1000_175_p": [245, 245],
+        "azurefilm_asa_primewhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_asa_asaprimewhite_1000_175_p": null,
+        "azurefilm_asa_primewhite_1000_175_p": 90
+    },
+    "bed_temp_range": {
+        "azurefilm_asa_asaprimewhite_1000_175_p": [90, 90],
+        "azurefilm_asa_primewhite_1000_175_p": null
+    }
 }
 ```
 
@@ -1086,38 +961,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pctg_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pctg_black_1000_175_p`|`{color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
-|`azurefilm_pctg_pctgblack_1000_175_p`|`PCTG {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pctg_black_1000_175_p`     | `{color_name}`      | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True   |
+| `azurefilm_pctg_pctgblack_1000_175_p` | `PCTG {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pctg_black_1000_175_p": 250,
-    "azurefilm_pctg_pctgblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "azurefilm_pctg_black_1000_175_p": null,
-    "azurefilm_pctg_pctgblack_1000_175_p": [
-      250,
-      250
-    ]
-  },
-  "bed_temp": {
-    "azurefilm_pctg_black_1000_175_p": 80,
-    "azurefilm_pctg_pctgblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "azurefilm_pctg_black_1000_175_p": null,
-    "azurefilm_pctg_pctgblack_1000_175_p": [
-      80,
-      80
-    ]
-  }
+    "extruder_temp": {
+        "azurefilm_pctg_black_1000_175_p": 250,
+        "azurefilm_pctg_pctgblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "azurefilm_pctg_black_1000_175_p": null,
+        "azurefilm_pctg_pctgblack_1000_175_p": [250, 250]
+    },
+    "bed_temp": {
+        "azurefilm_pctg_black_1000_175_p": 80,
+        "azurefilm_pctg_pctgblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "azurefilm_pctg_black_1000_175_p": null,
+        "azurefilm_pctg_pctgblack_1000_175_p": [80, 80]
+    }
 }
 ```
 
@@ -1125,38 +995,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pctg_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pctg_grey_1000_175_p`|`{color_name}`|`GREY`|{"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
-|`azurefilm_pctg_pctggrey_1000_175_p`|`PCTG {color_name}`|`Grey`|{"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pctg_grey_1000_175_p`     | `{color_name}`      | `GREY`       | {"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True   |
+| `azurefilm_pctg_pctggrey_1000_175_p` | `PCTG {color_name}` | `Grey`       | {"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pctg_grey_1000_175_p": 250,
-    "azurefilm_pctg_pctggrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "azurefilm_pctg_grey_1000_175_p": null,
-    "azurefilm_pctg_pctggrey_1000_175_p": [
-      250,
-      250
-    ]
-  },
-  "bed_temp": {
-    "azurefilm_pctg_grey_1000_175_p": 80,
-    "azurefilm_pctg_pctggrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "azurefilm_pctg_grey_1000_175_p": null,
-    "azurefilm_pctg_pctggrey_1000_175_p": [
-      80,
-      80
-    ]
-  }
+    "extruder_temp": {
+        "azurefilm_pctg_grey_1000_175_p": 250,
+        "azurefilm_pctg_pctggrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "azurefilm_pctg_grey_1000_175_p": null,
+        "azurefilm_pctg_pctggrey_1000_175_p": [250, 250]
+    },
+    "bed_temp": {
+        "azurefilm_pctg_grey_1000_175_p": 80,
+        "azurefilm_pctg_pctggrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "azurefilm_pctg_grey_1000_175_p": null,
+        "azurefilm_pctg_pctggrey_1000_175_p": [80, 80]
+    }
 }
 ```
 
@@ -1164,42 +1029,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pctg_transparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pctg_pctgtransparent_1000_175_p`|`PCTG {color_name}`|`Transparent`|{"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`azurefilm_pctg_transparent_1000_175_p`|`{color_name}`|`TRANSPARENT`|{"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
+| ID                                          | Source template     | Source color  | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pctg_pctgtransparent_1000_175_p` | `PCTG {color_name}` | `Transparent` | {"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `azurefilm_pctg_transparent_1000_175_p`     | `{color_name}`      | `TRANSPARENT` | {"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pctg_pctgtransparent_1000_175_p": null,
-    "azurefilm_pctg_transparent_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_pctg_pctgtransparent_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_pctg_transparent_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pctg_pctgtransparent_1000_175_p": null,
-    "azurefilm_pctg_transparent_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "azurefilm_pctg_pctgtransparent_1000_175_p": [
-      80,
-      80
-    ],
-    "azurefilm_pctg_transparent_1000_175_p": null
-  },
-  "translucent": {
-    "azurefilm_pctg_pctgtransparent_1000_175_p": false,
-    "azurefilm_pctg_transparent_1000_175_p": true
-  }
+    "extruder_temp": {
+        "azurefilm_pctg_pctgtransparent_1000_175_p": null,
+        "azurefilm_pctg_transparent_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_pctg_pctgtransparent_1000_175_p": [250, 250],
+        "azurefilm_pctg_transparent_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pctg_pctgtransparent_1000_175_p": null,
+        "azurefilm_pctg_transparent_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "azurefilm_pctg_pctgtransparent_1000_175_p": [80, 80],
+        "azurefilm_pctg_transparent_1000_175_p": null
+    },
+    "translucent": {
+        "azurefilm_pctg_pctgtransparent_1000_175_p": false,
+        "azurefilm_pctg_transparent_1000_175_p": true
+    }
 }
 ```
 
@@ -1207,38 +1067,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pctg_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pctg_pctgwhite_1000_175_p`|`PCTG {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False|
-|`azurefilm_pctg_white_1000_175_p`|`{color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pctg_pctgwhite_1000_175_p` | `PCTG {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / False |
+| `azurefilm_pctg_white_1000_175_p`     | `{color_name}`      | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 6, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pctg_pctgwhite_1000_175_p": null,
-    "azurefilm_pctg_white_1000_175_p": 250
-  },
-  "extruder_temp_range": {
-    "azurefilm_pctg_pctgwhite_1000_175_p": [
-      250,
-      250
-    ],
-    "azurefilm_pctg_white_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pctg_pctgwhite_1000_175_p": null,
-    "azurefilm_pctg_white_1000_175_p": 80
-  },
-  "bed_temp_range": {
-    "azurefilm_pctg_pctgwhite_1000_175_p": [
-      80,
-      80
-    ],
-    "azurefilm_pctg_white_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pctg_pctgwhite_1000_175_p": null,
+        "azurefilm_pctg_white_1000_175_p": 250
+    },
+    "extruder_temp_range": {
+        "azurefilm_pctg_pctgwhite_1000_175_p": [250, 250],
+        "azurefilm_pctg_white_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pctg_pctgwhite_1000_175_p": null,
+        "azurefilm_pctg_white_1000_175_p": 80
+    },
+    "bed_temp_range": {
+        "azurefilm_pctg_pctgwhite_1000_175_p": [80, 80],
+        "azurefilm_pctg_white_1000_175_p": null
+    }
 }
 ```
 
@@ -1246,36 +1101,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_petg_transparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_petg_petgtransparent_1000_175_p`|`PETG {color_name}`|`Transparent`|{"source_file": "AzureFilm.json", "definition_index": 23, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False|
-|`azurefilm_petg_transparent_1000_175_p`|`{color_name}`|`Transparent`|{"source_file": "AzureFilm.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / True|
+| ID                                          | Source template     | Source color  | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_petg_petgtransparent_1000_175_p` | `PETG {color_name}` | `Transparent` | {"source_file": "AzureFilm.json", "definition_index": 23, "weights": 2, "diameters": 1, "colors": 17, "compiled_records": 34} / False |
+| `azurefilm_petg_transparent_1000_175_p`     | `{color_name}`      | `Transparent` | {"source_file": "AzureFilm.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "azurefilm_petg_petgtransparent_1000_175_p": 1.27,
-    "azurefilm_petg_transparent_1000_175_p": 1.29
-  },
-  "color_hex": {
-    "azurefilm_petg_petgtransparent_1000_175_p": "EDEDED",
-    "azurefilm_petg_transparent_1000_175_p": "D5D4D9"
-  },
-  "extruder_temp": {
-    "azurefilm_petg_petgtransparent_1000_175_p": 240,
-    "azurefilm_petg_transparent_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_petg_petgtransparent_1000_175_p": 75,
-    "azurefilm_petg_transparent_1000_175_p": 80
-  },
-  "translucent": {
-    "azurefilm_petg_petgtransparent_1000_175_p": false,
-    "azurefilm_petg_transparent_1000_175_p": true
-  }
+    "density": {
+        "azurefilm_petg_petgtransparent_1000_175_p": 1.27,
+        "azurefilm_petg_transparent_1000_175_p": 1.29
+    },
+    "color_hex": {
+        "azurefilm_petg_petgtransparent_1000_175_p": "EDEDED",
+        "azurefilm_petg_transparent_1000_175_p": "D5D4D9"
+    },
+    "extruder_temp": {
+        "azurefilm_petg_petgtransparent_1000_175_p": 240,
+        "azurefilm_petg_transparent_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_petg_petgtransparent_1000_175_p": 75,
+        "azurefilm_petg_transparent_1000_175_p": 80
+    },
+    "translucent": {
+        "azurefilm_petg_petgtransparent_1000_175_p": false,
+        "azurefilm_petg_transparent_1000_175_p": true
+    }
 }
 ```
 
@@ -1283,28 +1139,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_anthracite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_anthracite_1000_175_p`|`{color_name}`|`ANTHRACITE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plaanthracite_1000_175_p`|`PLA {color_name}`|`Anthracite`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                       | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_anthracite_1000_175_p`    | `{color_name}`     | `ANTHRACITE` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plaanthracite_1000_175_p` | `PLA {color_name}` | `Anthracite` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_anthracite_1000_175_p": "666465",
-    "azurefilm_pla_plaanthracite_1000_175_p": "50514C"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_anthracite_1000_175_p": 220,
-    "azurefilm_pla_plaanthracite_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_anthracite_1000_175_p": 55,
-    "azurefilm_pla_plaanthracite_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_anthracite_1000_175_p": "666465",
+        "azurefilm_pla_plaanthracite_1000_175_p": "50514C"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_anthracite_1000_175_p": 220,
+        "azurefilm_pla_plaanthracite_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_anthracite_1000_175_p": 55,
+        "azurefilm_pla_plaanthracite_1000_175_p": 60
+    }
 }
 ```
 
@@ -1312,28 +1169,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_black_1000_175_p`|`{color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_black_1000_175_p`    | `{color_name}`     | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plablack_1000_175_p` | `PLA {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_black_1000_175_p": "414141",
-    "azurefilm_pla_plablack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_black_1000_175_p": 220,
-    "azurefilm_pla_plablack_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_black_1000_175_p": 55,
-    "azurefilm_pla_plablack_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_black_1000_175_p": "414141",
+        "azurefilm_pla_plablack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_black_1000_175_p": 220,
+        "azurefilm_pla_plablack_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_black_1000_175_p": 55,
+        "azurefilm_pla_plablack_1000_175_p": 60
+    }
 }
 ```
 
@@ -1341,28 +1199,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_blue_1000_175_p`|`{color_name}`|`BLUE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_blue_1000_175_p`    | `{color_name}`     | `BLUE`       | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plablue_1000_175_p` | `PLA {color_name}` | `Blue`       | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_blue_1000_175_p": "3971A8",
-    "azurefilm_pla_plablue_1000_175_p": "3C7ECE"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_blue_1000_175_p": 220,
-    "azurefilm_pla_plablue_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_blue_1000_175_p": 55,
-    "azurefilm_pla_plablue_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_blue_1000_175_p": "3971A8",
+        "azurefilm_pla_plablue_1000_175_p": "3C7ECE"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_blue_1000_175_p": 220,
+        "azurefilm_pla_plablue_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_blue_1000_175_p": 55,
+        "azurefilm_pla_plablue_1000_175_p": 60
+    }
 }
 ```
 
@@ -1370,28 +1229,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_champagne_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_champagne_1000_175_p`|`{color_name}`|`CHAMPAGNE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plachampagne_1000_175_p`|`PLA {color_name}`|`Champagne`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_champagne_1000_175_p`    | `{color_name}`     | `CHAMPAGNE`  | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plachampagne_1000_175_p` | `PLA {color_name}` | `Champagne`  | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_champagne_1000_175_p": "E5DAC3",
-    "azurefilm_pla_plachampagne_1000_175_p": "E3D4AA"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_champagne_1000_175_p": 220,
-    "azurefilm_pla_plachampagne_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_champagne_1000_175_p": 55,
-    "azurefilm_pla_plachampagne_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_champagne_1000_175_p": "E5DAC3",
+        "azurefilm_pla_plachampagne_1000_175_p": "E3D4AA"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_champagne_1000_175_p": 220,
+        "azurefilm_pla_plachampagne_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_champagne_1000_175_p": 55,
+        "azurefilm_pla_plachampagne_1000_175_p": 60
+    }
 }
 ```
 
@@ -1399,28 +1259,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_champagnegold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_champagnegold_1000_175_p`|`{color_name}`|`CHAMPAGNE GOLD`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plachampagnegold_1000_175_p`|`PLA {color_name}`|`Champagne Gold`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                          | Source template    | Source color     | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------ | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_champagnegold_1000_175_p`    | `{color_name}`     | `CHAMPAGNE GOLD` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plachampagnegold_1000_175_p` | `PLA {color_name}` | `Champagne Gold` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_champagnegold_1000_175_p": "9D7A3F",
-    "azurefilm_pla_plachampagnegold_1000_175_p": "DDB05C"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_champagnegold_1000_175_p": 220,
-    "azurefilm_pla_plachampagnegold_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_champagnegold_1000_175_p": 55,
-    "azurefilm_pla_plachampagnegold_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_champagnegold_1000_175_p": "9D7A3F",
+        "azurefilm_pla_plachampagnegold_1000_175_p": "DDB05C"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_champagnegold_1000_175_p": 220,
+        "azurefilm_pla_plachampagnegold_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_champagnegold_1000_175_p": 55,
+        "azurefilm_pla_plachampagnegold_1000_175_p": 60
+    }
 }
 ```
 
@@ -1428,28 +1289,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_coralred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_coralred_1000_175_p`|`{color_name}`|`CORAL RED`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_placoralred_1000_175_p`|`PLA {color_name}`|`Coral Red`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_coralred_1000_175_p`    | `{color_name}`     | `CORAL RED`  | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_placoralred_1000_175_p` | `PLA {color_name}` | `Coral Red`  | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_coralred_1000_175_p": "B44954",
-    "azurefilm_pla_placoralred_1000_175_p": "E63049"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_coralred_1000_175_p": 220,
-    "azurefilm_pla_placoralred_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_coralred_1000_175_p": 55,
-    "azurefilm_pla_placoralred_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_coralred_1000_175_p": "B44954",
+        "azurefilm_pla_placoralred_1000_175_p": "E63049"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_coralred_1000_175_p": 220,
+        "azurefilm_pla_placoralred_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_coralred_1000_175_p": 55,
+        "azurefilm_pla_placoralred_1000_175_p": 60
+    }
 }
 ```
 
@@ -1457,28 +1319,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_foggywhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_foggywhite_1000_175_p`|`{color_name}`|`FOGGY WHITE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plafoggywhite_1000_175_p`|`PLA {color_name}`|`Foggy White`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                       | Source template    | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_foggywhite_1000_175_p`    | `{color_name}`     | `FOGGY WHITE` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plafoggywhite_1000_175_p` | `PLA {color_name}` | `Foggy White` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_foggywhite_1000_175_p": "E8E7E3",
-    "azurefilm_pla_plafoggywhite_1000_175_p": "DFD9CC"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_foggywhite_1000_175_p": 220,
-    "azurefilm_pla_plafoggywhite_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_foggywhite_1000_175_p": 55,
-    "azurefilm_pla_plafoggywhite_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_foggywhite_1000_175_p": "E8E7E3",
+        "azurefilm_pla_plafoggywhite_1000_175_p": "DFD9CC"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_foggywhite_1000_175_p": 220,
+        "azurefilm_pla_plafoggywhite_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_foggywhite_1000_175_p": 55,
+        "azurefilm_pla_plafoggywhite_1000_175_p": 60
+    }
 }
 ```
 
@@ -1486,28 +1349,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_fuchsiapink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_fuchsiapink_1000_175_p`|`{color_name}`|`FUCHSIA PINK`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plafuchsiapink_1000_175_p`|`PLA {color_name}`|`Fuchsia Pink`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_fuchsiapink_1000_175_p`    | `{color_name}`     | `FUCHSIA PINK` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plafuchsiapink_1000_175_p` | `PLA {color_name}` | `Fuchsia Pink` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_fuchsiapink_1000_175_p": "DD5F93",
-    "azurefilm_pla_plafuchsiapink_1000_175_p": "F51E91"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_fuchsiapink_1000_175_p": 220,
-    "azurefilm_pla_plafuchsiapink_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_fuchsiapink_1000_175_p": 55,
-    "azurefilm_pla_plafuchsiapink_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_fuchsiapink_1000_175_p": "DD5F93",
+        "azurefilm_pla_plafuchsiapink_1000_175_p": "F51E91"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_fuchsiapink_1000_175_p": 220,
+        "azurefilm_pla_plafuchsiapink_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_fuchsiapink_1000_175_p": 55,
+        "azurefilm_pla_plafuchsiapink_1000_175_p": 60
+    }
 }
 ```
 
@@ -1515,28 +1379,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_galaxyblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_galaxyblack_1000_175_p`|`{color_name}`|`GALAXY BLACK`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plagalaxyblack_1000_175_p`|`PLA {color_name}`|`Galaxy Black`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                        | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_galaxyblack_1000_175_p`    | `{color_name}`     | `GALAXY BLACK` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plagalaxyblack_1000_175_p` | `PLA {color_name}` | `Galaxy Black` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_galaxyblack_1000_175_p": "3F3F3F",
-    "azurefilm_pla_plagalaxyblack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_galaxyblack_1000_175_p": 220,
-    "azurefilm_pla_plagalaxyblack_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_galaxyblack_1000_175_p": 55,
-    "azurefilm_pla_plagalaxyblack_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_galaxyblack_1000_175_p": "3F3F3F",
+        "azurefilm_pla_plagalaxyblack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_galaxyblack_1000_175_p": 220,
+        "azurefilm_pla_plagalaxyblack_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_galaxyblack_1000_175_p": 55,
+        "azurefilm_pla_plagalaxyblack_1000_175_p": 60
+    }
 }
 ```
 
@@ -1544,38 +1409,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_glitterblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_glitterblack_1000_175_p`|`Glitter {color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`azurefilm_pla_glitterplablack_1000_175_p`|`Glitter PLA {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                         | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_glitterblack_1000_175_p`    | `Glitter {color_name}`     | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True   |
+| `azurefilm_pla_glitterplablack_1000_175_p` | `Glitter PLA {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_glitterblack_1000_175_p": 225,
-    "azurefilm_pla_glitterplablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_glitterblack_1000_175_p": null,
-    "azurefilm_pla_glitterplablack_1000_175_p": [
-      225,
-      225
-    ]
-  },
-  "bed_temp": {
-    "azurefilm_pla_glitterblack_1000_175_p": 55,
-    "azurefilm_pla_glitterplablack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_glitterblack_1000_175_p": null,
-    "azurefilm_pla_glitterplablack_1000_175_p": [
-      55,
-      55
-    ]
-  }
+    "extruder_temp": {
+        "azurefilm_pla_glitterblack_1000_175_p": 225,
+        "azurefilm_pla_glitterplablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_glitterblack_1000_175_p": null,
+        "azurefilm_pla_glitterplablack_1000_175_p": [225, 225]
+    },
+    "bed_temp": {
+        "azurefilm_pla_glitterblack_1000_175_p": 55,
+        "azurefilm_pla_glitterplablack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_glitterblack_1000_175_p": null,
+        "azurefilm_pla_glitterplablack_1000_175_p": [55, 55]
+    }
 }
 ```
 
@@ -1583,38 +1443,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_glitterblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_glitterblue_1000_175_p`|`Glitter {color_name}`|`BLUE`|{"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`azurefilm_pla_glitterplablue_1000_175_p`|`Glitter PLA {color_name}`|`Blue`|{"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                        | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_glitterblue_1000_175_p`    | `Glitter {color_name}`     | `BLUE`       | {"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True   |
+| `azurefilm_pla_glitterplablue_1000_175_p` | `Glitter PLA {color_name}` | `Blue`       | {"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_glitterblue_1000_175_p": 225,
-    "azurefilm_pla_glitterplablue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_glitterblue_1000_175_p": null,
-    "azurefilm_pla_glitterplablue_1000_175_p": [
-      225,
-      225
-    ]
-  },
-  "bed_temp": {
-    "azurefilm_pla_glitterblue_1000_175_p": 55,
-    "azurefilm_pla_glitterplablue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_glitterblue_1000_175_p": null,
-    "azurefilm_pla_glitterplablue_1000_175_p": [
-      55,
-      55
-    ]
-  }
+    "extruder_temp": {
+        "azurefilm_pla_glitterblue_1000_175_p": 225,
+        "azurefilm_pla_glitterplablue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_glitterblue_1000_175_p": null,
+        "azurefilm_pla_glitterplablue_1000_175_p": [225, 225]
+    },
+    "bed_temp": {
+        "azurefilm_pla_glitterblue_1000_175_p": 55,
+        "azurefilm_pla_glitterplablue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_glitterblue_1000_175_p": null,
+        "azurefilm_pla_glitterplablue_1000_175_p": [55, 55]
+    }
 }
 ```
 
@@ -1622,38 +1477,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_glittergreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_glittergreen_1000_175_p`|`Glitter {color_name}`|`GREEN`|{"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`azurefilm_pla_glitterplagreen_1000_175_p`|`Glitter PLA {color_name}`|`Green`|{"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                         | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_glittergreen_1000_175_p`    | `Glitter {color_name}`     | `GREEN`      | {"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True   |
+| `azurefilm_pla_glitterplagreen_1000_175_p` | `Glitter PLA {color_name}` | `Green`      | {"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_glittergreen_1000_175_p": 225,
-    "azurefilm_pla_glitterplagreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_glittergreen_1000_175_p": null,
-    "azurefilm_pla_glitterplagreen_1000_175_p": [
-      225,
-      225
-    ]
-  },
-  "bed_temp": {
-    "azurefilm_pla_glittergreen_1000_175_p": 55,
-    "azurefilm_pla_glitterplagreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_glittergreen_1000_175_p": null,
-    "azurefilm_pla_glitterplagreen_1000_175_p": [
-      55,
-      55
-    ]
-  }
+    "extruder_temp": {
+        "azurefilm_pla_glittergreen_1000_175_p": 225,
+        "azurefilm_pla_glitterplagreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_glittergreen_1000_175_p": null,
+        "azurefilm_pla_glitterplagreen_1000_175_p": [225, 225]
+    },
+    "bed_temp": {
+        "azurefilm_pla_glittergreen_1000_175_p": 55,
+        "azurefilm_pla_glitterplagreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_glittergreen_1000_175_p": null,
+        "azurefilm_pla_glitterplagreen_1000_175_p": [55, 55]
+    }
 }
 ```
 
@@ -1661,38 +1511,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_glitternature_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_glitternature_1000_175_p`|`Glitter {color_name}`|`NATURE`|{"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
-|`azurefilm_pla_glitterplanature_1000_175_p`|`Glitter PLA {color_name}`|`Nature`|{"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
+| ID                                          | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_glitternature_1000_175_p`    | `Glitter {color_name}`     | `NATURE`     | {"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True   |
+| `azurefilm_pla_glitterplanature_1000_175_p` | `Glitter PLA {color_name}` | `Nature`     | {"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_glitternature_1000_175_p": 225,
-    "azurefilm_pla_glitterplanature_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_glitternature_1000_175_p": null,
-    "azurefilm_pla_glitterplanature_1000_175_p": [
-      225,
-      225
-    ]
-  },
-  "bed_temp": {
-    "azurefilm_pla_glitternature_1000_175_p": 55,
-    "azurefilm_pla_glitterplanature_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_glitternature_1000_175_p": null,
-    "azurefilm_pla_glitterplanature_1000_175_p": [
-      55,
-      55
-    ]
-  }
+    "extruder_temp": {
+        "azurefilm_pla_glitternature_1000_175_p": 225,
+        "azurefilm_pla_glitterplanature_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_glitternature_1000_175_p": null,
+        "azurefilm_pla_glitterplanature_1000_175_p": [225, 225]
+    },
+    "bed_temp": {
+        "azurefilm_pla_glitternature_1000_175_p": 55,
+        "azurefilm_pla_glitterplanature_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_glitternature_1000_175_p": null,
+        "azurefilm_pla_glitterplanature_1000_175_p": [55, 55]
+    }
 }
 ```
 
@@ -1700,38 +1545,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_glitterred_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_glitterplared_1000_175_p`|`Glitter PLA {color_name}`|`Red`|{"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`azurefilm_pla_glitterred_1000_175_p`|`Glitter {color_name}`|`RED`|{"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                       | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_glitterplared_1000_175_p` | `Glitter PLA {color_name}` | `Red`        | {"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
+| `azurefilm_pla_glitterred_1000_175_p`    | `Glitter {color_name}`     | `RED`        | {"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_glitterplared_1000_175_p": null,
-    "azurefilm_pla_glitterred_1000_175_p": 225
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_glitterplared_1000_175_p": [
-      225,
-      225
-    ],
-    "azurefilm_pla_glitterred_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_glitterplared_1000_175_p": null,
-    "azurefilm_pla_glitterred_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_glitterplared_1000_175_p": [
-      55,
-      55
-    ],
-    "azurefilm_pla_glitterred_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_glitterplared_1000_175_p": null,
+        "azurefilm_pla_glitterred_1000_175_p": 225
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_glitterplared_1000_175_p": [225, 225],
+        "azurefilm_pla_glitterred_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_glitterplared_1000_175_p": null,
+        "azurefilm_pla_glitterred_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_glitterplared_1000_175_p": [55, 55],
+        "azurefilm_pla_glitterred_1000_175_p": null
+    }
 }
 ```
 
@@ -1739,38 +1579,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_glitterwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_glitterplawhite_1000_175_p`|`Glitter PLA {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`azurefilm_pla_glitterwhite_1000_175_p`|`Glitter {color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True|
+| ID                                         | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_glitterplawhite_1000_175_p` | `Glitter PLA {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 24, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False |
+| `azurefilm_pla_glitterwhite_1000_175_p`    | `Glitter {color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_glitterplawhite_1000_175_p": null,
-    "azurefilm_pla_glitterwhite_1000_175_p": 225
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_glitterplawhite_1000_175_p": [
-      225,
-      225
-    ],
-    "azurefilm_pla_glitterwhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_glitterplawhite_1000_175_p": null,
-    "azurefilm_pla_glitterwhite_1000_175_p": 55
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_glitterplawhite_1000_175_p": [
-      55,
-      55
-    ],
-    "azurefilm_pla_glitterwhite_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_glitterplawhite_1000_175_p": null,
+        "azurefilm_pla_glitterwhite_1000_175_p": 225
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_glitterplawhite_1000_175_p": [225, 225],
+        "azurefilm_pla_glitterwhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_glitterplawhite_1000_175_p": null,
+        "azurefilm_pla_glitterwhite_1000_175_p": 55
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_glitterplawhite_1000_175_p": [55, 55],
+        "azurefilm_pla_glitterwhite_1000_175_p": null
+    }
 }
 ```
 
@@ -1778,28 +1613,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_gold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_gold_1000_175_p`|`{color_name}`|`GOLD`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plagold_1000_175_p`|`PLA {color_name}`|`Gold`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_gold_1000_175_p`    | `{color_name}`     | `GOLD`       | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plagold_1000_175_p` | `PLA {color_name}` | `Gold`       | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_gold_1000_175_p": "67553F",
-    "azurefilm_pla_plagold_1000_175_p": "DFB960"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_gold_1000_175_p": 220,
-    "azurefilm_pla_plagold_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_gold_1000_175_p": 55,
-    "azurefilm_pla_plagold_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_gold_1000_175_p": "67553F",
+        "azurefilm_pla_plagold_1000_175_p": "DFB960"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_gold_1000_175_p": 220,
+        "azurefilm_pla_plagold_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_gold_1000_175_p": 55,
+        "azurefilm_pla_plagold_1000_175_p": 60
+    }
 }
 ```
 
@@ -1807,28 +1643,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_green_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_green_1000_175_p`|`{color_name}`|`GREEN`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plagreen_1000_175_p`|`PLA {color_name}`|`Green`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_green_1000_175_p`    | `{color_name}`     | `GREEN`      | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plagreen_1000_175_p` | `PLA {color_name}` | `Green`      | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_green_1000_175_p": "4EAC57",
-    "azurefilm_pla_plagreen_1000_175_p": "7CE326"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_green_1000_175_p": 220,
-    "azurefilm_pla_plagreen_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_green_1000_175_p": 55,
-    "azurefilm_pla_plagreen_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_green_1000_175_p": "4EAC57",
+        "azurefilm_pla_plagreen_1000_175_p": "7CE326"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_green_1000_175_p": 220,
+        "azurefilm_pla_plagreen_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_green_1000_175_p": 55,
+        "azurefilm_pla_plagreen_1000_175_p": 60
+    }
 }
 ```
 
@@ -1836,28 +1673,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_lightgreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_lightgreen_1000_175_p`|`{color_name}`|`LIGHT GREEN`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plalightgreen_1000_175_p`|`PLA {color_name}`|`Light Green`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                       | Source template    | Source color  | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_lightgreen_1000_175_p`    | `{color_name}`     | `LIGHT GREEN` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plalightgreen_1000_175_p` | `PLA {color_name}` | `Light Green` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_lightgreen_1000_175_p": "61B458",
-    "azurefilm_pla_plalightgreen_1000_175_p": "29DA2D"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_lightgreen_1000_175_p": 220,
-    "azurefilm_pla_plalightgreen_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_lightgreen_1000_175_p": 55,
-    "azurefilm_pla_plalightgreen_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_lightgreen_1000_175_p": "61B458",
+        "azurefilm_pla_plalightgreen_1000_175_p": "29DA2D"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_lightgreen_1000_175_p": 220,
+        "azurefilm_pla_plalightgreen_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_lightgreen_1000_175_p": 55,
+        "azurefilm_pla_plalightgreen_1000_175_p": 60
+    }
 }
 ```
 
@@ -1865,28 +1703,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_lightgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_lightgrey_1000_175_p`|`{color_name}`|`LIGHT GREY`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plalightgrey_1000_175_p`|`PLA {color_name}`|`Light Grey`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_lightgrey_1000_175_p`    | `{color_name}`     | `LIGHT GREY` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plalightgrey_1000_175_p` | `PLA {color_name}` | `Light Grey` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_lightgrey_1000_175_p": "959CA2",
-    "azurefilm_pla_plalightgrey_1000_175_p": "C1C3C2"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_lightgrey_1000_175_p": 220,
-    "azurefilm_pla_plalightgrey_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_lightgrey_1000_175_p": 55,
-    "azurefilm_pla_plalightgrey_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_lightgrey_1000_175_p": "959CA2",
+        "azurefilm_pla_plalightgrey_1000_175_p": "C1C3C2"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_lightgrey_1000_175_p": 220,
+        "azurefilm_pla_plalightgrey_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_lightgrey_1000_175_p": 55,
+        "azurefilm_pla_plalightgrey_1000_175_p": 60
+    }
 }
 ```
 
@@ -1894,28 +1733,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_marble_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_marble_1000_175_p`|`{color_name}`|`MARBLE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plamarble_1000_175_p`|`PLA {color_name}`|`Marble`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_marble_1000_175_p`    | `{color_name}`     | `MARBLE`     | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plamarble_1000_175_p` | `PLA {color_name}` | `Marble`     | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_marble_1000_175_p": "DADADA",
-    "azurefilm_pla_plamarble_1000_175_p": "D0D0D0"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_marble_1000_175_p": 220,
-    "azurefilm_pla_plamarble_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_marble_1000_175_p": 55,
-    "azurefilm_pla_plamarble_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_marble_1000_175_p": "DADADA",
+        "azurefilm_pla_plamarble_1000_175_p": "D0D0D0"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_marble_1000_175_p": 220,
+        "azurefilm_pla_plamarble_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_marble_1000_175_p": 55,
+        "azurefilm_pla_plamarble_1000_175_p": 60
+    }
 }
 ```
 
@@ -1923,24 +1763,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehsblack_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsblack_1000_175_p`|`Matte {color_name}`|`HS BLACK`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`azurefilm_pla_mattehsplablack_1000_175_p`|`Matte HS PLA {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsblack_1000_175_p`    | `Matte {color_name}`        | `HS BLACK`   | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `azurefilm_pla_mattehsplablack_1000_175_p` | `Matte HS PLA {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsblack_1000_175_p": "292B2D",
-    "azurefilm_pla_mattehsplablack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsblack_1000_175_p": 215,
-    "azurefilm_pla_mattehsplablack_1000_175_p": 210
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsblack_1000_175_p": "292B2D",
+        "azurefilm_pla_mattehsplablack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsblack_1000_175_p": 215,
+        "azurefilm_pla_mattehsplablack_1000_175_p": 210
+    }
 }
 ```
 
@@ -1948,24 +1787,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehsblue_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsblue_1000_175_p`|`Matte {color_name}`|`HS BLUE`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`azurefilm_pla_mattehsplablue_1000_175_p`|`Matte HS PLA {color_name}`|`Blue`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsblue_1000_175_p`    | `Matte {color_name}`        | `HS BLUE`    | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `azurefilm_pla_mattehsplablue_1000_175_p` | `Matte HS PLA {color_name}` | `Blue`       | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsblue_1000_175_p": "5FB0C7",
-    "azurefilm_pla_mattehsplablue_1000_175_p": "2B8DA7"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsblue_1000_175_p": 215,
-    "azurefilm_pla_mattehsplablue_1000_175_p": 210
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsblue_1000_175_p": "5FB0C7",
+        "azurefilm_pla_mattehsplablue_1000_175_p": "2B8DA7"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsblue_1000_175_p": 215,
+        "azurefilm_pla_mattehsplablue_1000_175_p": 210
+    }
 }
 ```
 
@@ -1973,24 +1811,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehsbordeaux_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsbordeaux_1000_175_p`|`Matte {color_name}`|`HS BORDEAUX`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`azurefilm_pla_mattehsplabordeaux_1000_175_p`|`Matte HS PLA {color_name}`|`Bordeaux`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                            | Source template             | Source color  | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | --------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsbordeaux_1000_175_p`    | `Matte {color_name}`        | `HS BORDEAUX` | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `azurefilm_pla_mattehsplabordeaux_1000_175_p` | `Matte HS PLA {color_name}` | `Bordeaux`    | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsbordeaux_1000_175_p": "7F5053",
-    "azurefilm_pla_mattehsplabordeaux_1000_175_p": "844C54"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsbordeaux_1000_175_p": 215,
-    "azurefilm_pla_mattehsplabordeaux_1000_175_p": 210
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsbordeaux_1000_175_p": "7F5053",
+        "azurefilm_pla_mattehsplabordeaux_1000_175_p": "844C54"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsbordeaux_1000_175_p": 215,
+        "azurefilm_pla_mattehsplabordeaux_1000_175_p": 210
+    }
 }
 ```
 
@@ -1998,24 +1835,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehslime_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehslime_1000_175_p`|`Matte {color_name}`|`HS LIME`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`azurefilm_pla_mattehsplalime_1000_175_p`|`Matte HS PLA {color_name}`|`Lime`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehslime_1000_175_p`    | `Matte {color_name}`        | `HS LIME`    | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `azurefilm_pla_mattehsplalime_1000_175_p` | `Matte HS PLA {color_name}` | `Lime`       | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehslime_1000_175_p": "BFE368",
-    "azurefilm_pla_mattehsplalime_1000_175_p": "8CB712"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehslime_1000_175_p": 215,
-    "azurefilm_pla_mattehsplalime_1000_175_p": 210
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehslime_1000_175_p": "BFE368",
+        "azurefilm_pla_mattehsplalime_1000_175_p": "8CB712"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehslime_1000_175_p": 215,
+        "azurefilm_pla_mattehsplalime_1000_175_p": 210
+    }
 }
 ```
 
@@ -2023,24 +1859,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehsmint_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsmint_1000_175_p`|`Matte {color_name}`|`HS MINT`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`azurefilm_pla_mattehsplamint_1000_175_p`|`Matte HS PLA {color_name}`|`Mint`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsmint_1000_175_p`    | `Matte {color_name}`        | `HS MINT`    | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `azurefilm_pla_mattehsplamint_1000_175_p` | `Matte HS PLA {color_name}` | `Mint`       | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsmint_1000_175_p": "BAC4C7",
-    "azurefilm_pla_mattehsplamint_1000_175_p": "B0C0C4"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsmint_1000_175_p": 215,
-    "azurefilm_pla_mattehsplamint_1000_175_p": 210
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsmint_1000_175_p": "BAC4C7",
+        "azurefilm_pla_mattehsplamint_1000_175_p": "B0C0C4"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsmint_1000_175_p": 215,
+        "azurefilm_pla_mattehsplamint_1000_175_p": 210
+    }
 }
 ```
 
@@ -2048,24 +1883,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehsoff-white_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsoff-white_1000_175_p`|`Matte {color_name}`|`HS OFF-WHITE`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`azurefilm_pla_mattehsplaoff-white_1000_175_p`|`Matte HS PLA {color_name}`|`Off-White`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-
-
+| ID                                             | Source template             | Source color   | Axes / upstream                                                                                                                       |
+| ---------------------------------------------- | --------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsoff-white_1000_175_p`    | `Matte {color_name}`        | `HS OFF-WHITE` | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `azurefilm_pla_mattehsplaoff-white_1000_175_p` | `Matte HS PLA {color_name}` | `Off-White`    | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsoff-white_1000_175_p": "C9C2BC",
-    "azurefilm_pla_mattehsplaoff-white_1000_175_p": "CFC6BB"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsoff-white_1000_175_p": 215,
-    "azurefilm_pla_mattehsplaoff-white_1000_175_p": 210
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsoff-white_1000_175_p": "C9C2BC",
+        "azurefilm_pla_mattehsplaoff-white_1000_175_p": "CFC6BB"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsoff-white_1000_175_p": 215,
+        "azurefilm_pla_mattehsplaoff-white_1000_175_p": 210
+    }
 }
 ```
 
@@ -2073,24 +1907,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehsrosy_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsplarosy_1000_175_p`|`Matte HS PLA {color_name}`|`Rosy`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`azurefilm_pla_mattehsrosy_1000_175_p`|`Matte {color_name}`|`HS ROSY`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-
-
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsplarosy_1000_175_p` | `Matte HS PLA {color_name}` | `Rosy`       | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `azurefilm_pla_mattehsrosy_1000_175_p`    | `Matte {color_name}`        | `HS ROSY`    | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsplarosy_1000_175_p": "D9BEC0",
-    "azurefilm_pla_mattehsrosy_1000_175_p": "D3C1C0"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsplarosy_1000_175_p": 210,
-    "azurefilm_pla_mattehsrosy_1000_175_p": 215
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsplarosy_1000_175_p": "D9BEC0",
+        "azurefilm_pla_mattehsrosy_1000_175_p": "D3C1C0"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsplarosy_1000_175_p": 210,
+        "azurefilm_pla_mattehsrosy_1000_175_p": 215
+    }
 }
 ```
 
@@ -2098,24 +1931,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehssage_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsplasage_1000_175_p`|`Matte HS PLA {color_name}`|`Sage`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`azurefilm_pla_mattehssage_1000_175_p`|`Matte {color_name}`|`HS SAGE`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-
-
+| ID                                        | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsplasage_1000_175_p` | `Matte HS PLA {color_name}` | `Sage`       | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `azurefilm_pla_mattehssage_1000_175_p`    | `Matte {color_name}`        | `HS SAGE`    | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsplasage_1000_175_p": "A1A397",
-    "azurefilm_pla_mattehssage_1000_175_p": "ADAFA4"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsplasage_1000_175_p": 210,
-    "azurefilm_pla_mattehssage_1000_175_p": 215
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsplasage_1000_175_p": "A1A397",
+        "azurefilm_pla_mattehssage_1000_175_p": "ADAFA4"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsplasage_1000_175_p": 210,
+        "azurefilm_pla_mattehssage_1000_175_p": 215
+    }
 }
 ```
 
@@ -2123,24 +1955,23 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `azurefilm_pla_mattehswhite_1000_175_p`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_mattehsplawhite_1000_175_p`|`Matte HS PLA {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False|
-|`azurefilm_pla_mattehswhite_1000_175_p`|`Matte {color_name}`|`HS WHITE`|{"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-
-
+| ID                                         | Source template             | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------ | --------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_mattehsplawhite_1000_175_p` | `Matte HS PLA {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 26, "weights": 1, "diameters": 1, "colors": 13, "compiled_records": 13} / False |
+| `azurefilm_pla_mattehswhite_1000_175_p`    | `Matte {color_name}`        | `HS WHITE`   | {"source_file": "AzureFilm.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_mattehsplawhite_1000_175_p": "FFFFFF",
-    "azurefilm_pla_mattehswhite_1000_175_p": "E7E7E7"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_mattehsplawhite_1000_175_p": 210,
-    "azurefilm_pla_mattehswhite_1000_175_p": 215
-  }
+    "color_hex": {
+        "azurefilm_pla_mattehsplawhite_1000_175_p": "FFFFFF",
+        "azurefilm_pla_mattehswhite_1000_175_p": "E7E7E7"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_mattehsplawhite_1000_175_p": 210,
+        "azurefilm_pla_mattehswhite_1000_175_p": 215
+    }
 }
 ```
 
@@ -2148,28 +1979,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_navyblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_navyblue_1000_175_p`|`{color_name}`|`NAVY BLUE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_planavyblue_1000_175_p`|`PLA {color_name}`|`Navy Blue`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_navyblue_1000_175_p`    | `{color_name}`     | `NAVY BLUE`  | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_planavyblue_1000_175_p` | `PLA {color_name}` | `Navy Blue`  | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_navyblue_1000_175_p": "151B30",
-    "azurefilm_pla_planavyblue_1000_175_p": "28314F"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_navyblue_1000_175_p": 220,
-    "azurefilm_pla_planavyblue_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_navyblue_1000_175_p": 55,
-    "azurefilm_pla_planavyblue_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_navyblue_1000_175_p": "151B30",
+        "azurefilm_pla_planavyblue_1000_175_p": "28314F"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_navyblue_1000_175_p": 220,
+        "azurefilm_pla_planavyblue_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_navyblue_1000_175_p": 55,
+        "azurefilm_pla_planavyblue_1000_175_p": 60
+    }
 }
 ```
 
@@ -2177,28 +2009,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_orange_1000_175_p`|`{color_name}`|`ORANGE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plaorange_1000_175_p`|`PLA {color_name}`|`Orange`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_orange_1000_175_p`    | `{color_name}`     | `ORANGE`     | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plaorange_1000_175_p` | `PLA {color_name}` | `Orange`     | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_orange_1000_175_p": "E06640",
-    "azurefilm_pla_plaorange_1000_175_p": "E2650B"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_orange_1000_175_p": 220,
-    "azurefilm_pla_plaorange_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_orange_1000_175_p": 55,
-    "azurefilm_pla_plaorange_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_orange_1000_175_p": "E06640",
+        "azurefilm_pla_plaorange_1000_175_p": "E2650B"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_orange_1000_175_p": 220,
+        "azurefilm_pla_plaorange_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_orange_1000_175_p": 55,
+        "azurefilm_pla_plaorange_1000_175_p": 60
+    }
 }
 ```
 
@@ -2206,28 +2039,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_pink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_pink_1000_175_p`|`{color_name}`|`PINK`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
-|`azurefilm_pla_plapink_1000_175_p`|`PLA {color_name}`|`Pink`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_pink_1000_175_p`    | `{color_name}`     | `PINK`       | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
+| `azurefilm_pla_plapink_1000_175_p` | `PLA {color_name}` | `Pink`       | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_pink_1000_175_p": "CB5086",
-    "azurefilm_pla_plapink_1000_175_p": "E65CAE"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_pink_1000_175_p": 220,
-    "azurefilm_pla_plapink_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_pink_1000_175_p": 55,
-    "azurefilm_pla_plapink_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_pink_1000_175_p": "CB5086",
+        "azurefilm_pla_plapink_1000_175_p": "E65CAE"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_pink_1000_175_p": 220,
+        "azurefilm_pla_plapink_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_pink_1000_175_p": 55,
+        "azurefilm_pla_plapink_1000_175_p": 60
+    }
 }
 ```
 
@@ -2235,38 +2069,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primeblack_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimeblack_1000_175_p`|`PLA Prime {color_name}`|`Black`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primeblack_1000_175_p`|`Prime {color_name}`|`BLACK`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimeblack_1000_175_p` | `PLA Prime {color_name}` | `Black`      | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primeblack_1000_175_p`    | `Prime {color_name}`     | `BLACK`      | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimeblack_1000_175_p": null,
-    "azurefilm_pla_primeblack_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimeblack_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primeblack_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimeblack_1000_175_p": null,
-    "azurefilm_pla_primeblack_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimeblack_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primeblack_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimeblack_1000_175_p": null,
+        "azurefilm_pla_primeblack_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimeblack_1000_175_p": [230, 230],
+        "azurefilm_pla_primeblack_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimeblack_1000_175_p": null,
+        "azurefilm_pla_primeblack_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimeblack_1000_175_p": [60, 60],
+        "azurefilm_pla_primeblack_1000_175_p": null
+    }
 }
 ```
 
@@ -2274,38 +2103,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primedarkblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimedarkblue_1000_175_p`|`PLA Prime {color_name}`|`Dark Blue`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primedarkblue_1000_175_p`|`Prime {color_name}`|`DARK BLUE`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                          | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimedarkblue_1000_175_p` | `PLA Prime {color_name}` | `Dark Blue`  | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primedarkblue_1000_175_p`    | `Prime {color_name}`     | `DARK BLUE`  | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimedarkblue_1000_175_p": null,
-    "azurefilm_pla_primedarkblue_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimedarkblue_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primedarkblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimedarkblue_1000_175_p": null,
-    "azurefilm_pla_primedarkblue_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimedarkblue_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primedarkblue_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimedarkblue_1000_175_p": null,
+        "azurefilm_pla_primedarkblue_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimedarkblue_1000_175_p": [230, 230],
+        "azurefilm_pla_primedarkblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimedarkblue_1000_175_p": null,
+        "azurefilm_pla_primedarkblue_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimedarkblue_1000_175_p": [60, 60],
+        "azurefilm_pla_primedarkblue_1000_175_p": null
+    }
 }
 ```
 
@@ -2313,38 +2137,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primedarkgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimedarkgrey_1000_175_p`|`PLA Prime {color_name}`|`Dark Grey`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primedarkgrey_1000_175_p`|`Prime {color_name}`|`DARK GREY`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                          | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimedarkgrey_1000_175_p` | `PLA Prime {color_name}` | `Dark Grey`  | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primedarkgrey_1000_175_p`    | `Prime {color_name}`     | `DARK GREY`  | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimedarkgrey_1000_175_p": null,
-    "azurefilm_pla_primedarkgrey_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimedarkgrey_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primedarkgrey_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimedarkgrey_1000_175_p": null,
-    "azurefilm_pla_primedarkgrey_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimedarkgrey_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primedarkgrey_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimedarkgrey_1000_175_p": null,
+        "azurefilm_pla_primedarkgrey_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimedarkgrey_1000_175_p": [230, 230],
+        "azurefilm_pla_primedarkgrey_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimedarkgrey_1000_175_p": null,
+        "azurefilm_pla_primedarkgrey_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimedarkgrey_1000_175_p": [60, 60],
+        "azurefilm_pla_primedarkgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -2352,38 +2171,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primelightgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimelightgrey_1000_175_p`|`PLA Prime {color_name}`|`Light Grey`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primelightgrey_1000_175_p`|`Prime {color_name}`|`LIGHT GREY`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                           | Source template          | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimelightgrey_1000_175_p` | `PLA Prime {color_name}` | `Light Grey` | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primelightgrey_1000_175_p`    | `Prime {color_name}`     | `LIGHT GREY` | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimelightgrey_1000_175_p": null,
-    "azurefilm_pla_primelightgrey_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimelightgrey_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primelightgrey_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimelightgrey_1000_175_p": null,
-    "azurefilm_pla_primelightgrey_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimelightgrey_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primelightgrey_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimelightgrey_1000_175_p": null,
+        "azurefilm_pla_primelightgrey_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimelightgrey_1000_175_p": [230, 230],
+        "azurefilm_pla_primelightgrey_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimelightgrey_1000_175_p": null,
+        "azurefilm_pla_primelightgrey_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimelightgrey_1000_175_p": [60, 60],
+        "azurefilm_pla_primelightgrey_1000_175_p": null
+    }
 }
 ```
 
@@ -2391,38 +2205,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primenature_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimenature_1000_175_p`|`PLA Prime {color_name}`|`Nature`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primenature_1000_175_p`|`Prime {color_name}`|`NATURE`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                        | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimenature_1000_175_p` | `PLA Prime {color_name}` | `Nature`     | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primenature_1000_175_p`    | `Prime {color_name}`     | `NATURE`     | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimenature_1000_175_p": null,
-    "azurefilm_pla_primenature_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimenature_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primenature_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimenature_1000_175_p": null,
-    "azurefilm_pla_primenature_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimenature_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primenature_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimenature_1000_175_p": null,
+        "azurefilm_pla_primenature_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimenature_1000_175_p": [230, 230],
+        "azurefilm_pla_primenature_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimenature_1000_175_p": null,
+        "azurefilm_pla_primenature_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimenature_1000_175_p": [60, 60],
+        "azurefilm_pla_primenature_1000_175_p": null
+    }
 }
 ```
 
@@ -2430,38 +2239,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primered_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimered_1000_175_p`|`PLA Prime {color_name}`|`Red`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primered_1000_175_p`|`Prime {color_name}`|`RED`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                     |
+| -------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimered_1000_175_p` | `PLA Prime {color_name}` | `Red`        | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primered_1000_175_p`    | `Prime {color_name}`     | `RED`        | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimered_1000_175_p": null,
-    "azurefilm_pla_primered_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimered_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primered_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimered_1000_175_p": null,
-    "azurefilm_pla_primered_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimered_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primered_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimered_1000_175_p": null,
+        "azurefilm_pla_primered_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimered_1000_175_p": [230, 230],
+        "azurefilm_pla_primered_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimered_1000_175_p": null,
+        "azurefilm_pla_primered_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimered_1000_175_p": [60, 60],
+        "azurefilm_pla_primered_1000_175_p": null
+    }
 }
 ```
 
@@ -2469,38 +2273,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_primewhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaprimewhite_1000_175_p`|`PLA Prime {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
-|`azurefilm_pla_primewhite_1000_175_p`|`Prime {color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                     |
+| ---------------------------------------- | ------------------------ | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaprimewhite_1000_175_p` | `PLA Prime {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 27, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False |
+| `azurefilm_pla_primewhite_1000_175_p`    | `Prime {color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "extruder_temp": {
-    "azurefilm_pla_plaprimewhite_1000_175_p": null,
-    "azurefilm_pla_primewhite_1000_175_p": 230
-  },
-  "extruder_temp_range": {
-    "azurefilm_pla_plaprimewhite_1000_175_p": [
-      230,
-      230
-    ],
-    "azurefilm_pla_primewhite_1000_175_p": null
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaprimewhite_1000_175_p": null,
-    "azurefilm_pla_primewhite_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "azurefilm_pla_plaprimewhite_1000_175_p": [
-      60,
-      60
-    ],
-    "azurefilm_pla_primewhite_1000_175_p": null
-  }
+    "extruder_temp": {
+        "azurefilm_pla_plaprimewhite_1000_175_p": null,
+        "azurefilm_pla_primewhite_1000_175_p": 230
+    },
+    "extruder_temp_range": {
+        "azurefilm_pla_plaprimewhite_1000_175_p": [230, 230],
+        "azurefilm_pla_primewhite_1000_175_p": null
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaprimewhite_1000_175_p": null,
+        "azurefilm_pla_primewhite_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "azurefilm_pla_plaprimewhite_1000_175_p": [60, 60],
+        "azurefilm_pla_primewhite_1000_175_p": null
+    }
 }
 ```
 
@@ -2508,28 +2307,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_redwine_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plaredwine_1000_175_p`|`PLA {color_name}`|`Red Wine`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
-|`azurefilm_pla_redwine_1000_175_p`|`{color_name}`|`RED WINE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plaredwine_1000_175_p` | `PLA {color_name}` | `Red Wine`   | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
+| `azurefilm_pla_redwine_1000_175_p`    | `{color_name}`     | `RED WINE`   | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_plaredwine_1000_175_p": "A83D43",
-    "azurefilm_pla_redwine_1000_175_p": "AD5051"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_plaredwine_1000_175_p": 210,
-    "azurefilm_pla_redwine_1000_175_p": 220
-  },
-  "bed_temp": {
-    "azurefilm_pla_plaredwine_1000_175_p": 60,
-    "azurefilm_pla_redwine_1000_175_p": 55
-  }
+    "color_hex": {
+        "azurefilm_pla_plaredwine_1000_175_p": "A83D43",
+        "azurefilm_pla_redwine_1000_175_p": "AD5051"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_plaredwine_1000_175_p": 210,
+        "azurefilm_pla_redwine_1000_175_p": 220
+    },
+    "bed_temp": {
+        "azurefilm_pla_plaredwine_1000_175_p": 60,
+        "azurefilm_pla_redwine_1000_175_p": 55
+    }
 }
 ```
 
@@ -2537,28 +2337,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_sharkgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plasharkgrey_1000_175_p`|`PLA {color_name}`|`Shark Grey`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
-|`azurefilm_pla_sharkgrey_1000_175_p`|`{color_name}`|`SHARK GREY`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plasharkgrey_1000_175_p` | `PLA {color_name}` | `Shark Grey` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
+| `azurefilm_pla_sharkgrey_1000_175_p`    | `{color_name}`     | `SHARK GREY` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_plasharkgrey_1000_175_p": "5E6D78",
-    "azurefilm_pla_sharkgrey_1000_175_p": "7A8690"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_plasharkgrey_1000_175_p": 210,
-    "azurefilm_pla_sharkgrey_1000_175_p": 220
-  },
-  "bed_temp": {
-    "azurefilm_pla_plasharkgrey_1000_175_p": 60,
-    "azurefilm_pla_sharkgrey_1000_175_p": 55
-  }
+    "color_hex": {
+        "azurefilm_pla_plasharkgrey_1000_175_p": "5E6D78",
+        "azurefilm_pla_sharkgrey_1000_175_p": "7A8690"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_plasharkgrey_1000_175_p": 210,
+        "azurefilm_pla_sharkgrey_1000_175_p": 220
+    },
+    "bed_temp": {
+        "azurefilm_pla_plasharkgrey_1000_175_p": 60,
+        "azurefilm_pla_sharkgrey_1000_175_p": 55
+    }
 }
 ```
 
@@ -2566,28 +2367,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_sunsetorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plasunsetorange_1000_175_p`|`PLA {color_name}`|`Sunset Orange`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
-|`azurefilm_pla_sunsetorange_1000_175_p`|`{color_name}`|`SUNSET ORANGE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
+| ID                                         | Source template    | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plasunsetorange_1000_175_p` | `PLA {color_name}` | `Sunset Orange` | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
+| `azurefilm_pla_sunsetorange_1000_175_p`    | `{color_name}`     | `SUNSET ORANGE` | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_plasunsetorange_1000_175_p": "B24D2F",
-    "azurefilm_pla_sunsetorange_1000_175_p": "B25D37"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_plasunsetorange_1000_175_p": 210,
-    "azurefilm_pla_sunsetorange_1000_175_p": 220
-  },
-  "bed_temp": {
-    "azurefilm_pla_plasunsetorange_1000_175_p": 60,
-    "azurefilm_pla_sunsetorange_1000_175_p": 55
-  }
+    "color_hex": {
+        "azurefilm_pla_plasunsetorange_1000_175_p": "B24D2F",
+        "azurefilm_pla_sunsetorange_1000_175_p": "B25D37"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_plasunsetorange_1000_175_p": 210,
+        "azurefilm_pla_sunsetorange_1000_175_p": 220
+    },
+    "bed_temp": {
+        "azurefilm_pla_plasunsetorange_1000_175_p": 60,
+        "azurefilm_pla_sunsetorange_1000_175_p": 55
+    }
 }
 ```
 
@@ -2595,28 +2397,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
-|`azurefilm_pla_white_1000_175_p`|`{color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_plawhite_1000_175_p` | `PLA {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
+| `azurefilm_pla_white_1000_175_p`    | `{color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_plawhite_1000_175_p": "FFFFFF",
-    "azurefilm_pla_white_1000_175_p": "E5E5E5"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_plawhite_1000_175_p": 210,
-    "azurefilm_pla_white_1000_175_p": 220
-  },
-  "bed_temp": {
-    "azurefilm_pla_plawhite_1000_175_p": 60,
-    "azurefilm_pla_white_1000_175_p": 55
-  }
+    "color_hex": {
+        "azurefilm_pla_plawhite_1000_175_p": "FFFFFF",
+        "azurefilm_pla_white_1000_175_p": "E5E5E5"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_plawhite_1000_175_p": 210,
+        "azurefilm_pla_white_1000_175_p": 220
+    },
+    "bed_temp": {
+        "azurefilm_pla_plawhite_1000_175_p": 60,
+        "azurefilm_pla_white_1000_175_p": 55
+    }
 }
 ```
 
@@ -2624,28 +2427,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_yellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_playellow_1000_175_p`|`PLA {color_name}`|`Yellow`|{"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False|
-|`azurefilm_pla_yellow_1000_175_p`|`{color_name}`|`YELLOW`|{"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_playellow_1000_175_p` | `PLA {color_name}` | `Yellow`     | {"source_file": "AzureFilm.json", "definition_index": 25, "weights": 4, "diameters": 1, "colors": 37, "compiled_records": 148} / False |
+| `azurefilm_pla_yellow_1000_175_p`    | `{color_name}`     | `YELLOW`     | {"source_file": "AzureFilm.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 67, "compiled_records": 67} / True    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_playellow_1000_175_p": "F0D100",
-    "azurefilm_pla_yellow_1000_175_p": "EFD65B"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_playellow_1000_175_p": 210,
-    "azurefilm_pla_yellow_1000_175_p": 220
-  },
-  "bed_temp": {
-    "azurefilm_pla_playellow_1000_175_p": 60,
-    "azurefilm_pla_yellow_1000_175_p": 55
-  }
+    "color_hex": {
+        "azurefilm_pla_playellow_1000_175_p": "F0D100",
+        "azurefilm_pla_yellow_1000_175_p": "EFD65B"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_playellow_1000_175_p": 210,
+        "azurefilm_pla_yellow_1000_175_p": 220
+    },
+    "bed_temp": {
+        "azurefilm_pla_playellow_1000_175_p": 60,
+        "azurefilm_pla_yellow_1000_175_p": 55
+    }
 }
 ```
 
@@ -2653,28 +2457,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkdarkcopper_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkdarkcopper_1000_175_p`|`Silk {color_name}`|`DARK COPPER`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
-|`azurefilm_pla_silkpladarkcopper_1000_175_p`|`Silk PLA {color_name}`|`Dark copper`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                           | Source template         | Source color  | Axes / upstream                                                                                                                       |
+| -------------------------------------------- | ----------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkdarkcopper_1000_175_p`    | `Silk {color_name}`     | `DARK COPPER` | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
+| `azurefilm_pla_silkpladarkcopper_1000_175_p` | `Silk PLA {color_name}` | `Dark copper` | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkdarkcopper_1000_175_p": "956161",
-    "azurefilm_pla_silkpladarkcopper_1000_175_p": "90535A"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkdarkcopper_1000_175_p": 230,
-    "azurefilm_pla_silkpladarkcopper_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkdarkcopper_1000_175_p": 80,
-    "azurefilm_pla_silkpladarkcopper_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_silkdarkcopper_1000_175_p": "956161",
+        "azurefilm_pla_silkpladarkcopper_1000_175_p": "90535A"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkdarkcopper_1000_175_p": 230,
+        "azurefilm_pla_silkpladarkcopper_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkdarkcopper_1000_175_p": 80,
+        "azurefilm_pla_silkpladarkcopper_1000_175_p": 60
+    }
 }
 ```
 
@@ -2682,28 +2487,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkflameorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkflameorange_1000_175_p`|`Silk {color_name}`|`FLAME ORANGE`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
-|`azurefilm_pla_silkplaflameorange_1000_175_p`|`Silk PLA {color_name}`|`Flame orange`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                            | Source template         | Source color   | Axes / upstream                                                                                                                       |
+| --------------------------------------------- | ----------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkflameorange_1000_175_p`    | `Silk {color_name}`     | `FLAME ORANGE` | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
+| `azurefilm_pla_silkplaflameorange_1000_175_p` | `Silk PLA {color_name}` | `Flame orange` | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkflameorange_1000_175_p": "D68534",
-    "azurefilm_pla_silkplaflameorange_1000_175_p": "F3C053"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkflameorange_1000_175_p": 230,
-    "azurefilm_pla_silkplaflameorange_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkflameorange_1000_175_p": 80,
-    "azurefilm_pla_silkplaflameorange_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_silkflameorange_1000_175_p": "D68534",
+        "azurefilm_pla_silkplaflameorange_1000_175_p": "F3C053"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkflameorange_1000_175_p": 230,
+        "azurefilm_pla_silkplaflameorange_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkflameorange_1000_175_p": 80,
+        "azurefilm_pla_silkplaflameorange_1000_175_p": 60
+    }
 }
 ```
 
@@ -2711,28 +2517,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkjunglegold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkjunglegold_1000_175_p`|`Silk {color_name}`|`JUNGLE GOLD`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
-|`azurefilm_pla_silkplajunglegold_1000_175_p`|`Silk PLA {color_name}`|`Jungle gold`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                           | Source template         | Source color  | Axes / upstream                                                                                                                       |
+| -------------------------------------------- | ----------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkjunglegold_1000_175_p`    | `Silk {color_name}`     | `JUNGLE GOLD` | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
+| `azurefilm_pla_silkplajunglegold_1000_175_p` | `Silk PLA {color_name}` | `Jungle gold` | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkjunglegold_1000_175_p": "B1B43C",
-    "azurefilm_pla_silkplajunglegold_1000_175_p": "B4C500"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkjunglegold_1000_175_p": 230,
-    "azurefilm_pla_silkplajunglegold_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkjunglegold_1000_175_p": 80,
-    "azurefilm_pla_silkplajunglegold_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_silkjunglegold_1000_175_p": "B1B43C",
+        "azurefilm_pla_silkplajunglegold_1000_175_p": "B4C500"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkjunglegold_1000_175_p": 230,
+        "azurefilm_pla_silkplajunglegold_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkjunglegold_1000_175_p": 80,
+        "azurefilm_pla_silkplajunglegold_1000_175_p": 60
+    }
 }
 ```
 
@@ -2740,28 +2547,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silklime_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silklime_1000_175_p`|`Silk {color_name}`|`LIME`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
-|`azurefilm_pla_silkplalime_1000_175_p`|`Silk PLA {color_name}`|`Lime`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silklime_1000_175_p`    | `Silk {color_name}`     | `LIME`       | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
+| `azurefilm_pla_silkplalime_1000_175_p` | `Silk PLA {color_name}` | `Lime`       | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silklime_1000_175_p": "A6CC51",
-    "azurefilm_pla_silkplalime_1000_175_p": "CEF157"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silklime_1000_175_p": 230,
-    "azurefilm_pla_silkplalime_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_silklime_1000_175_p": 80,
-    "azurefilm_pla_silkplalime_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_silklime_1000_175_p": "A6CC51",
+        "azurefilm_pla_silkplalime_1000_175_p": "CEF157"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silklime_1000_175_p": 230,
+        "azurefilm_pla_silkplalime_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_silklime_1000_175_p": 80,
+        "azurefilm_pla_silkplalime_1000_175_p": 60
+    }
 }
 ```
 
@@ -2769,28 +2577,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkolivegold_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkolivegold_1000_175_p`|`Silk {color_name}`|`OLIVE GOLD`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
-|`azurefilm_pla_silkplaolivegold_1000_175_p`|`Silk PLA {color_name}`|`Olive gold`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                          | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ------------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkolivegold_1000_175_p`    | `Silk {color_name}`     | `OLIVE GOLD` | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
+| `azurefilm_pla_silkplaolivegold_1000_175_p` | `Silk PLA {color_name}` | `Olive gold` | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkolivegold_1000_175_p": "898463",
-    "azurefilm_pla_silkplaolivegold_1000_175_p": "FFF480"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkolivegold_1000_175_p": 230,
-    "azurefilm_pla_silkplaolivegold_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkolivegold_1000_175_p": 80,
-    "azurefilm_pla_silkplaolivegold_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_silkolivegold_1000_175_p": "898463",
+        "azurefilm_pla_silkplaolivegold_1000_175_p": "FFF480"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkolivegold_1000_175_p": 230,
+        "azurefilm_pla_silkplaolivegold_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkolivegold_1000_175_p": 80,
+        "azurefilm_pla_silkplaolivegold_1000_175_p": 60
+    }
 }
 ```
 
@@ -2798,28 +2607,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkpink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkpink_1000_175_p`|`Silk {color_name}`|`PINK`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
-|`azurefilm_pla_silkplapink_1000_175_p`|`Silk PLA {color_name}`|`Pink`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkpink_1000_175_p`    | `Silk {color_name}`     | `PINK`       | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
+| `azurefilm_pla_silkplapink_1000_175_p` | `Silk PLA {color_name}` | `Pink`       | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkpink_1000_175_p": "BC71C4",
-    "azurefilm_pla_silkplapink_1000_175_p": "F088E5"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkpink_1000_175_p": 230,
-    "azurefilm_pla_silkplapink_1000_175_p": 210
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkpink_1000_175_p": 80,
-    "azurefilm_pla_silkplapink_1000_175_p": 60
-  }
+    "color_hex": {
+        "azurefilm_pla_silkpink_1000_175_p": "BC71C4",
+        "azurefilm_pla_silkplapink_1000_175_p": "F088E5"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkpink_1000_175_p": 230,
+        "azurefilm_pla_silkplapink_1000_175_p": 210
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkpink_1000_175_p": 80,
+        "azurefilm_pla_silkplapink_1000_175_p": 60
+    }
 }
 ```
 
@@ -2827,28 +2637,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkrainbowtropicana_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkplarainbowtropicana_1000_175_p`|`Silk PLA {color_name}`|`Rainbow Tropicana`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`azurefilm_pla_silkrainbowtropicana_1000_175_p`|`Silk {color_name}`|`Rainbow TROPICANA`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
+| ID                                                 | Source template         | Source color        | Axes / upstream                                                                                                                       |
+| -------------------------------------------------- | ----------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkplarainbowtropicana_1000_175_p` | `Silk PLA {color_name}` | `Rainbow Tropicana` | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `azurefilm_pla_silkrainbowtropicana_1000_175_p`    | `Silk {color_name}`     | `Rainbow TROPICANA` | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkplarainbowtropicana_1000_175_p": "D0A6A9",
-    "azurefilm_pla_silkrainbowtropicana_1000_175_p": "B8866F"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkplarainbowtropicana_1000_175_p": 210,
-    "azurefilm_pla_silkrainbowtropicana_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkplarainbowtropicana_1000_175_p": 60,
-    "azurefilm_pla_silkrainbowtropicana_1000_175_p": 80
-  }
+    "color_hex": {
+        "azurefilm_pla_silkplarainbowtropicana_1000_175_p": "D0A6A9",
+        "azurefilm_pla_silkrainbowtropicana_1000_175_p": "B8866F"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkplarainbowtropicana_1000_175_p": 210,
+        "azurefilm_pla_silkrainbowtropicana_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkplarainbowtropicana_1000_175_p": 60,
+        "azurefilm_pla_silkrainbowtropicana_1000_175_p": 80
+    }
 }
 ```
 
@@ -2856,28 +2667,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkrose_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkplarose_1000_175_p`|`Silk PLA {color_name}`|`Rose`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`azurefilm_pla_silkrose_1000_175_p`|`Silk {color_name}`|`ROSE`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkplarose_1000_175_p` | `Silk PLA {color_name}` | `Rose`       | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `azurefilm_pla_silkrose_1000_175_p`    | `Silk {color_name}`     | `ROSE`       | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkplarose_1000_175_p": "D72830",
-    "azurefilm_pla_silkrose_1000_175_p": "CC6671"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkplarose_1000_175_p": 210,
-    "azurefilm_pla_silkrose_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkplarose_1000_175_p": 60,
-    "azurefilm_pla_silkrose_1000_175_p": 80
-  }
+    "color_hex": {
+        "azurefilm_pla_silkplarose_1000_175_p": "D72830",
+        "azurefilm_pla_silkrose_1000_175_p": "CC6671"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkplarose_1000_175_p": 210,
+        "azurefilm_pla_silkrose_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkplarose_1000_175_p": 60,
+        "azurefilm_pla_silkrose_1000_175_p": 80
+    }
 }
 ```
 
@@ -2885,28 +2697,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silksand_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkplasand_1000_175_p`|`Silk PLA {color_name}`|`Sand`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`azurefilm_pla_silksand_1000_175_p`|`Silk {color_name}`|`SAND`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
+| ID                                     | Source template         | Source color | Axes / upstream                                                                                                                       |
+| -------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkplasand_1000_175_p` | `Silk PLA {color_name}` | `Sand`       | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `azurefilm_pla_silksand_1000_175_p`    | `Silk {color_name}`     | `SAND`       | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkplasand_1000_175_p": "D0A85E",
-    "azurefilm_pla_silksand_1000_175_p": "D0BA97"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkplasand_1000_175_p": 210,
-    "azurefilm_pla_silksand_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkplasand_1000_175_p": 60,
-    "azurefilm_pla_silksand_1000_175_p": 80
-  }
+    "color_hex": {
+        "azurefilm_pla_silkplasand_1000_175_p": "D0A85E",
+        "azurefilm_pla_silksand_1000_175_p": "D0BA97"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkplasand_1000_175_p": 210,
+        "azurefilm_pla_silksand_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkplasand_1000_175_p": 60,
+        "azurefilm_pla_silksand_1000_175_p": 80
+    }
 }
 ```
 
@@ -2914,28 +2727,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silksilver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkplasilver_1000_175_p`|`Silk PLA {color_name}`|`Silver`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`azurefilm_pla_silksilver_1000_175_p`|`Silk {color_name}`|`SILVER`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
+| ID                                       | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ---------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkplasilver_1000_175_p` | `Silk PLA {color_name}` | `Silver`     | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `azurefilm_pla_silksilver_1000_175_p`    | `Silk {color_name}`     | `SILVER`     | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkplasilver_1000_175_p": "D6D6D6",
-    "azurefilm_pla_silksilver_1000_175_p": "969CA6"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkplasilver_1000_175_p": 210,
-    "azurefilm_pla_silksilver_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkplasilver_1000_175_p": 60,
-    "azurefilm_pla_silksilver_1000_175_p": 80
-  }
+    "color_hex": {
+        "azurefilm_pla_silkplasilver_1000_175_p": "D6D6D6",
+        "azurefilm_pla_silksilver_1000_175_p": "969CA6"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkplasilver_1000_175_p": 210,
+        "azurefilm_pla_silksilver_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkplasilver_1000_175_p": 60,
+        "azurefilm_pla_silksilver_1000_175_p": 80
+    }
 }
 ```
 
@@ -2943,28 +2757,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkskyblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkplaskyblue_1000_175_p`|`Silk PLA {color_name}`|`Sky blue`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`azurefilm_pla_silkskyblue_1000_175_p`|`Silk {color_name}`|`SKY BLUE`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
+| ID                                        | Source template         | Source color | Axes / upstream                                                                                                                       |
+| ----------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkplaskyblue_1000_175_p` | `Silk PLA {color_name}` | `Sky blue`   | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `azurefilm_pla_silkskyblue_1000_175_p`    | `Silk {color_name}`     | `SKY BLUE`   | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkplaskyblue_1000_175_p": "5ACDEC",
-    "azurefilm_pla_silkskyblue_1000_175_p": "54ABEA"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkplaskyblue_1000_175_p": 210,
-    "azurefilm_pla_silkskyblue_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkplaskyblue_1000_175_p": 60,
-    "azurefilm_pla_silkskyblue_1000_175_p": 80
-  }
+    "color_hex": {
+        "azurefilm_pla_silkplaskyblue_1000_175_p": "5ACDEC",
+        "azurefilm_pla_silkskyblue_1000_175_p": "54ABEA"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkplaskyblue_1000_175_p": 210,
+        "azurefilm_pla_silkskyblue_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkplaskyblue_1000_175_p": 60,
+        "azurefilm_pla_silkskyblue_1000_175_p": 80
+    }
 }
 ```
 
@@ -2972,28 +2787,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `azurefilm_pla_silkwhite_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`azurefilm_pla_silkplawhite_1000_175_p`|`Silk PLA {color_name}`|`White`|{"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False|
-|`azurefilm_pla_silkwhite_1000_175_p`|`Silk {color_name}`|`WHITE`|{"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True|
+| ID                                      | Source template         | Source color | Axes / upstream                                                                                                                       |
+| --------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `azurefilm_pla_silkplawhite_1000_175_p` | `Silk PLA {color_name}` | `White`      | {"source_file": "AzureFilm.json", "definition_index": 28, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / False |
+| `azurefilm_pla_silkwhite_1000_175_p`    | `Silk {color_name}`     | `WHITE`      | {"source_file": "AzureFilm.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 39, "compiled_records": 39} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "azurefilm_pla_silkplawhite_1000_175_p": "E4E8E7",
-    "azurefilm_pla_silkwhite_1000_175_p": "C0C5C8"
-  },
-  "extruder_temp": {
-    "azurefilm_pla_silkplawhite_1000_175_p": 210,
-    "azurefilm_pla_silkwhite_1000_175_p": 230
-  },
-  "bed_temp": {
-    "azurefilm_pla_silkplawhite_1000_175_p": 60,
-    "azurefilm_pla_silkwhite_1000_175_p": 80
-  }
+    "color_hex": {
+        "azurefilm_pla_silkplawhite_1000_175_p": "E4E8E7",
+        "azurefilm_pla_silkwhite_1000_175_p": "C0C5C8"
+    },
+    "extruder_temp": {
+        "azurefilm_pla_silkplawhite_1000_175_p": 210,
+        "azurefilm_pla_silkwhite_1000_175_p": 230
+    },
+    "bed_temp": {
+        "azurefilm_pla_silkplawhite_1000_175_p": 60,
+        "azurefilm_pla_silkwhite_1000_175_p": 80
+    }
 }
 ```
 
@@ -3001,1602 +2817,1233 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "azurefilm_asa_originalsilver_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_white_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pctg_white_1000_175_p",
-      "values": {
-        "density": 1.26,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.29,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_coralred_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalblack_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalwhite_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkjunglegold_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_champagnegold_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_yellow_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_primewhite_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 245,
-        "extruder_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silklime_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pctg_transparent_1000_175_p",
-      "values": {
-        "density": 1.26,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.29,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalgrey_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusnature_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_fuchsiapink_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalgreen_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_primesilver_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 245,
-        "extruder_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_sharkgrey_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silksilver_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusyellow_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_black_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalred_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusgreen_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalorange_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pctg_grey_1000_175_p",
-      "values": {
-        "density": 1.26,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.29,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_lightgreen_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silksand_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusglitterblack_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_primered_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 245,
-        "extruder_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_galaxyblack_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_pluswhite_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_sunsetorange_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_green_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkflameorange_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_blue_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_marble_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalyellow_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkdarkcopper_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_primedarkblue_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 245,
-        "extruder_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkolivegold_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkrainbowtropicana_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pctg_black_1000_175_p",
-      "values": {
-        "density": 1.26,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          60,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.29,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusorange_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusred_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_anthracite_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusgrey_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_orange_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_primeblack_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          250
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 245,
-        "extruder_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_navyblue_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_gold_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusblack_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_foggywhite_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkrose_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_lightgrey_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_abs_plusblue_1000_175_p",
-      "values": {
-        "density": 1.04,
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          230,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "density": 1.13,
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 110,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_pink_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_petg_transparent_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          220,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          80,
-          90
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-PETG.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkskyblue_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkpink_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_silkwhite_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          210,
-          240
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          70,
-          80
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 230,
-        "extruder_temp_range": null,
-        "bed_temp": 80,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_redwine_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalblue_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_asa_originalnatural_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          240,
-          260
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          90,
-          120
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 250,
-        "extruder_temp_range": null,
-        "bed_temp": 100,
-        "bed_temp_range": null
-      }
-    },
-    {
-      "id": "azurefilm_pla_champagne_1000_175_p",
-      "values": {
-        "extruder_temp": null,
-        "extruder_temp_range": [
-          200,
-          230
-        ],
-        "bed_temp": null,
-        "bed_temp_range": [
-          50,
-          60
-        ]
-      },
-      "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
-      "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
-      "same_variant": true,
-      "approved": true,
-      "old_values": {
-        "extruder_temp": 220,
-        "extruder_temp_range": null,
-        "bed_temp": 55,
-        "bed_temp_range": null
-      }
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "azurefilm_asa_originalsilver_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_white_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pctg_white_1000_175_p",
+            "values": {
+                "density": 1.26,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250],
+                "bed_temp": null,
+                "bed_temp_range": [60, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.29,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_coralred_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalblack_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalwhite_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkjunglegold_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_champagnegold_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_yellow_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_primewhite_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 245,
+                "extruder_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silklime_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pctg_transparent_1000_175_p",
+            "values": {
+                "density": 1.26,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250],
+                "bed_temp": null,
+                "bed_temp_range": [60, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.29,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalgrey_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusnature_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_fuchsiapink_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalgreen_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_primesilver_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 245,
+                "extruder_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_sharkgrey_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silksilver_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusyellow_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_black_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalred_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusgreen_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalorange_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pctg_grey_1000_175_p",
+            "values": {
+                "density": 1.26,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250],
+                "bed_temp": null,
+                "bed_temp_range": [60, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.29,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_lightgreen_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silksand_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusglitterblack_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_primered_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 245,
+                "extruder_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_galaxyblack_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_pluswhite_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_sunsetorange_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_green_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkflameorange_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_blue_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_marble_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalyellow_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkdarkcopper_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_primedarkblue_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 245,
+                "extruder_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkolivegold_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkrainbowtropicana_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pctg_black_1000_175_p",
+            "values": {
+                "density": 1.26,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250],
+                "bed_temp": null,
+                "bed_temp_range": [60, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2026/03/PCTG_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.29,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusorange_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusred_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_anthracite_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusgrey_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_orange_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_primeblack_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 250]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2024/04/TDS-ASA-Prime.pptx.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 245,
+                "extruder_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_navyblue_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_gold_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusblack_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_foggywhite_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkrose_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_lightgrey_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_abs_plusblue_1000_175_p",
+            "values": {
+                "density": 1.04,
+                "extruder_temp": null,
+                "extruder_temp_range": [230, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ABS-plus.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "density": 1.13,
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 110,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_pink_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_petg_transparent_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [220, 240],
+                "bed_temp": null,
+                "bed_temp_range": [80, 90]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-PETG.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkskyblue_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkpink_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_silkwhite_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [210, 240],
+                "bed_temp": null,
+                "bed_temp_range": [70, 80]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/SILK_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 230,
+                "extruder_temp_range": null,
+                "bed_temp": 80,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_redwine_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalblue_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_asa_originalnatural_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [240, 260],
+                "bed_temp": null,
+                "bed_temp_range": [90, 120]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/TDS-ASA.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 250,
+                "extruder_temp_range": null,
+                "bed_temp": 100,
+                "bed_temp_range": null
+            }
+        },
+        {
+            "id": "azurefilm_pla_champagne_1000_175_p",
+            "values": {
+                "extruder_temp": null,
+                "extruder_temp_range": [200, 230],
+                "bed_temp": null,
+                "bed_temp_range": [50, 60]
+            },
+            "source": "https://azurefilm.com/wp-content/uploads/2023/10/PLA_TDS.pdf",
+            "lot": "Current official product-line TDS linked on manufacturer documents page, retrieved 2026-10-03; no packaging evidence asserted",
+            "same_variant": true,
+            "approved": true,
+            "old_values": {
+                "extruder_temp": 220,
+                "extruder_temp_range": null,
+                "bed_temp": 55,
+                "bed_temp_range": null
+            }
+        }
+    ],
+    "transfers": []
 }
 ```
 

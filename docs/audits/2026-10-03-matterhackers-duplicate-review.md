@@ -17,7 +17,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -25,20 +25,19 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`matterhackers_tpu_tpugrayseries(thermoplasticpolyurethane)_1000_175_p`|`TPU {color_name}`|`Gray Series (Thermoplastic Polyurethane)`|{"source_file": "matterhackers.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`matterhackers_tpu_tpugreyseries(thermoplasticpolyurethane)_1000_175_p`|`TPU {color_name}`|`Grey Series (Thermoplastic Polyurethane)`|{"source_file": "matterhackers.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-
-
+| ID                                                                      | Source template    | Source color                               | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------------------- | ------------------ | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `matterhackers_tpu_tpugrayseries(thermoplasticpolyurethane)_1000_175_p` | `TPU {color_name}` | `Gray Series (Thermoplastic Polyurethane)` | {"source_file": "matterhackers.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
+| `matterhackers_tpu_tpugreyseries(thermoplasticpolyurethane)_1000_175_p` | `TPU {color_name}` | `Grey Series (Thermoplastic Polyurethane)` | {"source_file": "matterhackers.json", "definition_index": 21, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "matterhackers_tpu_tpugrayseries(thermoplasticpolyurethane)_1000_175_p": "B6B9BD",
-    "matterhackers_tpu_tpugreyseries(thermoplasticpolyurethane)_1000_175_p": "B8BAB8"
-  }
+    "color_hex": {
+        "matterhackers_tpu_tpugrayseries(thermoplasticpolyurethane)_1000_175_p": "B6B9BD",
+        "matterhackers_tpu_tpugreyseries(thermoplasticpolyurethane)_1000_175_p": "B8BAB8"
+    }
 }
 ```
 
@@ -46,8 +45,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

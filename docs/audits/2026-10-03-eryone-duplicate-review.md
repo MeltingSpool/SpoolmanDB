@@ -19,10 +19,10 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`eryone_petg_petggray_1000_175_c`|`eryone_petg_gray_1000_175_c`|`eryone.json::Eryone::PETG {color_name}::PETG Gray::PETG::1000::1.75::cardboard::False`|
-|`eryone_pla_plasilkblack&gold&purple_1000_175_c`|`eryone_pla_silkblack&gold&purple_1000_175_c`|`eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Black&Gold&Purple::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                       | Survivor                                      | Original baseline key                                                                                       |
+| ------------------------------------------------ | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `eryone_petg_petggray_1000_175_c`                | `eryone_petg_gray_1000_175_c`                 | `eryone.json::Eryone::PETG {color_name}::PETG Gray::PETG::1000::1.75::cardboard::False`                     |
+| `eryone_pla_plasilkblack&gold&purple_1000_175_c` | `eryone_pla_silkblack&gold&purple_1000_175_c` | `eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Black&Gold&Purple::PLA::1000::1.75::cardboard::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -30,42 +30,41 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `eryone_petg_gray_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_petg_gray_1000_175_c`|`{color_name}`|`Gray`|{"source_file": "eryone.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / True|
-|`eryone_petg_petggray_1000_175_c`|`PETG {color_name}`|`Gray`|{"source_file": "eryone.json", "definition_index": 20, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                | Source template     | Source color | Axes / upstream                                                                                                                    |
+| --------------------------------- | ------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_petg_gray_1000_175_c`     | `{color_name}`      | `Gray`       | {"source_file": "eryone.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / True     |
+| `eryone_petg_petggray_1000_175_c` | `PETG {color_name}` | `Gray`       | {"source_file": "eryone.json", "definition_index": 20, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "eryone_petg_gray_1000_175_c": 1.27,
-    "eryone_petg_petggray_1000_175_c": 1.25
-  },
-  "spool_weight": {
-    "eryone_petg_gray_1000_175_c": 187.0,
-    "eryone_petg_petggray_1000_175_c": 267
-  },
-  "color_hex": {
-    "eryone_petg_gray_1000_175_c": "80817F",
-    "eryone_petg_petggray_1000_175_c": "5B605E"
-  },
-  "extruder_temp": {
-    "eryone_petg_gray_1000_175_c": 240,
-    "eryone_petg_petggray_1000_175_c": 250
-  },
-  "bed_temp": {
-    "eryone_petg_gray_1000_175_c": 80,
-    "eryone_petg_petggray_1000_175_c": 77
-  },
-  "codes": {
-    "eryone_petg_gray_1000_175_c": null,
-    "eryone_petg_petggray_1000_175_c": [
-      "B0106003"
-    ]
-  }
+    "density": {
+        "eryone_petg_gray_1000_175_c": 1.27,
+        "eryone_petg_petggray_1000_175_c": 1.25
+    },
+    "spool_weight": {
+        "eryone_petg_gray_1000_175_c": 187.0,
+        "eryone_petg_petggray_1000_175_c": 267
+    },
+    "color_hex": {
+        "eryone_petg_gray_1000_175_c": "80817F",
+        "eryone_petg_petggray_1000_175_c": "5B605E"
+    },
+    "extruder_temp": {
+        "eryone_petg_gray_1000_175_c": 240,
+        "eryone_petg_petggray_1000_175_c": 250
+    },
+    "bed_temp": {
+        "eryone_petg_gray_1000_175_c": 80,
+        "eryone_petg_petggray_1000_175_c": 77
+    },
+    "codes": {
+        "eryone_petg_gray_1000_175_c": null,
+        "eryone_petg_petggray_1000_175_c": ["B0106003"]
+    }
 }
 ```
 
@@ -73,52 +72,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `eryone_pla_black_1000_175_c`; PLABlackB0101001 replicated across1000/3000g; exactweight binding unavailable; no blindtransfer..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_pla_black_1000_175_c`|`{color_name}`|`Black`|{"source_file": "eryone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
-|`eryone_pla_plablack_1000_175_c`|`PLA {color_name}`|`Black`|{"source_file": "eryone.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 35, "compiled_records": 70} / False|
-
-
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_pla_black_1000_175_c`    | `{color_name}`     | `Black`      | {"source_file": "eryone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True     |
+| `eryone_pla_plablack_1000_175_c` | `PLA {color_name}` | `Black`      | {"source_file": "eryone.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 35, "compiled_records": 70} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "eryone_pla_black_1000_175_c": 187,
-    "eryone_pla_plablack_1000_175_c": 267
-  },
-  "color_hex": {
-    "eryone_pla_black_1000_175_c": "000000",
-    "eryone_pla_plablack_1000_175_c": "141414"
-  },
-  "extruder_temp": {
-    "eryone_pla_black_1000_175_c": 210,
-    "eryone_pla_plablack_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "eryone_pla_black_1000_175_c": null,
-    "eryone_pla_plablack_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "eryone_pla_black_1000_175_c": 50,
-    "eryone_pla_plablack_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "eryone_pla_black_1000_175_c": null,
-    "eryone_pla_plablack_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "codes": {
-    "eryone_pla_black_1000_175_c": null,
-    "eryone_pla_plablack_1000_175_c": [
-      "B0101001"
-    ]
-  }
+    "spool_weight": {
+        "eryone_pla_black_1000_175_c": 187,
+        "eryone_pla_plablack_1000_175_c": 267
+    },
+    "color_hex": {
+        "eryone_pla_black_1000_175_c": "000000",
+        "eryone_pla_plablack_1000_175_c": "141414"
+    },
+    "extruder_temp": {
+        "eryone_pla_black_1000_175_c": 210,
+        "eryone_pla_plablack_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "eryone_pla_black_1000_175_c": null,
+        "eryone_pla_plablack_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "eryone_pla_black_1000_175_c": 50,
+        "eryone_pla_plablack_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "eryone_pla_black_1000_175_c": null,
+        "eryone_pla_plablack_1000_175_c": [50, 70]
+    },
+    "codes": {
+        "eryone_pla_black_1000_175_c": null,
+        "eryone_pla_plablack_1000_175_c": ["B0101001"]
+    }
 }
 ```
 
@@ -126,44 +116,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `eryone_pla_silkblack&gold&purple_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_pla_plasilkblack&gold&purple_1000_175_c`|`PLA Silk {color_name}`|`Black&Gold&Purple`|{"source_file": "eryone.json", "definition_index": 45, "weights": 3, "diameters": 1, "colors": 46, "compiled_records": 138} / False|
-|`eryone_pla_silkblack&gold&purple_1000_175_c`|`Silk {color_name}`|`Black & Gold & Purple`|{"source_file": "eryone.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
+| ID                                               | Source template         | Source color            | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ----------------------- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_pla_plasilkblack&gold&purple_1000_175_c` | `PLA Silk {color_name}` | `Black&Gold&Purple`     | {"source_file": "eryone.json", "definition_index": 45, "weights": 3, "diameters": 1, "colors": 46, "compiled_records": 138} / False |
+| `eryone_pla_silkblack&gold&purple_1000_175_c`    | `Silk {color_name}`     | `Black & Gold & Purple` | {"source_file": "eryone.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True      |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "eryone_pla_plasilkblack&gold&purple_1000_175_c": 1.32,
-    "eryone_pla_silkblack&gold&purple_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "eryone_pla_plasilkblack&gold&purple_1000_175_c": 267,
-    "eryone_pla_silkblack&gold&purple_1000_175_c": 187.0
-  },
-  "color_hex": {
-    "eryone_pla_plasilkblack&gold&purple_1000_175_c": "80550F",
-    "eryone_pla_silkblack&gold&purple_1000_175_c": null
-  },
-  "color_hexes": {
-    "eryone_pla_plasilkblack&gold&purple_1000_175_c": null,
-    "eryone_pla_silkblack&gold&purple_1000_175_c": [
-      "000000",
-      "D5983E",
-      "5B3378"
-    ]
-  },
-  "extruder_temp": {
-    "eryone_pla_plasilkblack&gold&purple_1000_175_c": 205,
-    "eryone_pla_silkblack&gold&purple_1000_175_c": 220
-  },
-  "multi_color_direction": {
-    "eryone_pla_plasilkblack&gold&purple_1000_175_c": null,
-    "eryone_pla_silkblack&gold&purple_1000_175_c": "coaxial"
-  }
+    "density": {
+        "eryone_pla_plasilkblack&gold&purple_1000_175_c": 1.32,
+        "eryone_pla_silkblack&gold&purple_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "eryone_pla_plasilkblack&gold&purple_1000_175_c": 267,
+        "eryone_pla_silkblack&gold&purple_1000_175_c": 187.0
+    },
+    "color_hex": {
+        "eryone_pla_plasilkblack&gold&purple_1000_175_c": "80550F",
+        "eryone_pla_silkblack&gold&purple_1000_175_c": null
+    },
+    "color_hexes": {
+        "eryone_pla_plasilkblack&gold&purple_1000_175_c": null,
+        "eryone_pla_silkblack&gold&purple_1000_175_c": [
+            "000000",
+            "D5983E",
+            "5B3378"
+        ]
+    },
+    "extruder_temp": {
+        "eryone_pla_plasilkblack&gold&purple_1000_175_c": 205,
+        "eryone_pla_silkblack&gold&purple_1000_175_c": 220
+    },
+    "multi_color_direction": {
+        "eryone_pla_plasilkblack&gold&purple_1000_175_c": null,
+        "eryone_pla_silkblack&gold&purple_1000_175_c": "coaxial"
+    }
 }
 ```
 
@@ -171,38 +162,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `eryone_pla_silkcopper_1000_175_c`; CopperB0102003 replicated across250/1000/3000g; live exactweight binding unproven; defer without blindtransfer..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_pla_plasilkcopper_1000_175_c`|`PLA Silk {color_name}`|`Copper`|{"source_file": "eryone.json", "definition_index": 45, "weights": 3, "diameters": 1, "colors": 46, "compiled_records": 138} / False|
-|`eryone_pla_silkcopper_1000_175_c`|`Silk {color_name}`|`Copper`|{"source_file": "eryone.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
-
-
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_pla_plasilkcopper_1000_175_c` | `PLA Silk {color_name}` | `Copper`     | {"source_file": "eryone.json", "definition_index": 45, "weights": 3, "diameters": 1, "colors": 46, "compiled_records": 138} / False |
+| `eryone_pla_silkcopper_1000_175_c`    | `Silk {color_name}`     | `Copper`     | {"source_file": "eryone.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True      |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "eryone_pla_plasilkcopper_1000_175_c": 1.32,
-    "eryone_pla_silkcopper_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "eryone_pla_plasilkcopper_1000_175_c": 267,
-    "eryone_pla_silkcopper_1000_175_c": 187.0
-  },
-  "color_hex": {
-    "eryone_pla_plasilkcopper_1000_175_c": "DA7A6F",
-    "eryone_pla_silkcopper_1000_175_c": "B36A51"
-  },
-  "extruder_temp": {
-    "eryone_pla_plasilkcopper_1000_175_c": 205,
-    "eryone_pla_silkcopper_1000_175_c": 220
-  },
-  "codes": {
-    "eryone_pla_plasilkcopper_1000_175_c": [
-      "B0102003"
-    ],
-    "eryone_pla_silkcopper_1000_175_c": null
-  }
+    "density": {
+        "eryone_pla_plasilkcopper_1000_175_c": 1.32,
+        "eryone_pla_silkcopper_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "eryone_pla_plasilkcopper_1000_175_c": 267,
+        "eryone_pla_silkcopper_1000_175_c": 187.0
+    },
+    "color_hex": {
+        "eryone_pla_plasilkcopper_1000_175_c": "DA7A6F",
+        "eryone_pla_silkcopper_1000_175_c": "B36A51"
+    },
+    "extruder_temp": {
+        "eryone_pla_plasilkcopper_1000_175_c": 205,
+        "eryone_pla_silkcopper_1000_175_c": 220
+    },
+    "codes": {
+        "eryone_pla_plasilkcopper_1000_175_c": ["B0102003"],
+        "eryone_pla_silkcopper_1000_175_c": null
+    }
 }
 ```
 
@@ -210,38 +198,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `eryone_pla_silkgold_1000_175_c`; GoldB0102001 replicated across250/1000/3000g; live exactweight binding unproven; defer without blindtransfer..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_pla_plasilkgold_1000_175_c`|`PLA Silk {color_name}`|`Gold`|{"source_file": "eryone.json", "definition_index": 45, "weights": 3, "diameters": 1, "colors": 46, "compiled_records": 138} / False|
-|`eryone_pla_silkgold_1000_175_c`|`Silk {color_name}`|`Gold`|{"source_file": "eryone.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
-
-
+| ID                                  | Source template         | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ----------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_pla_plasilkgold_1000_175_c` | `PLA Silk {color_name}` | `Gold`       | {"source_file": "eryone.json", "definition_index": 45, "weights": 3, "diameters": 1, "colors": 46, "compiled_records": 138} / False |
+| `eryone_pla_silkgold_1000_175_c`    | `Silk {color_name}`     | `Gold`       | {"source_file": "eryone.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True      |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "eryone_pla_plasilkgold_1000_175_c": 1.32,
-    "eryone_pla_silkgold_1000_175_c": 1.24
-  },
-  "spool_weight": {
-    "eryone_pla_plasilkgold_1000_175_c": 267,
-    "eryone_pla_silkgold_1000_175_c": 187.0
-  },
-  "color_hex": {
-    "eryone_pla_plasilkgold_1000_175_c": "F29F43",
-    "eryone_pla_silkgold_1000_175_c": "D5983E"
-  },
-  "extruder_temp": {
-    "eryone_pla_plasilkgold_1000_175_c": 205,
-    "eryone_pla_silkgold_1000_175_c": 220
-  },
-  "codes": {
-    "eryone_pla_plasilkgold_1000_175_c": [
-      "B0102001"
-    ],
-    "eryone_pla_silkgold_1000_175_c": null
-  }
+    "density": {
+        "eryone_pla_plasilkgold_1000_175_c": 1.32,
+        "eryone_pla_silkgold_1000_175_c": 1.24
+    },
+    "spool_weight": {
+        "eryone_pla_plasilkgold_1000_175_c": 267,
+        "eryone_pla_silkgold_1000_175_c": 187.0
+    },
+    "color_hex": {
+        "eryone_pla_plasilkgold_1000_175_c": "F29F43",
+        "eryone_pla_silkgold_1000_175_c": "D5983E"
+    },
+    "extruder_temp": {
+        "eryone_pla_plasilkgold_1000_175_c": 205,
+        "eryone_pla_silkgold_1000_175_c": 220
+    },
+    "codes": {
+        "eryone_pla_plasilkgold_1000_175_c": ["B0102001"],
+        "eryone_pla_silkgold_1000_175_c": null
+    }
 }
 ```
 
@@ -249,52 +234,43 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `eryone_pla_white_1000_175_c`; PLAWhiteB0101002 replicated across1000/3000g; exactweight binding unavailable; no blindtransfer..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_pla_plawhite_1000_175_c`|`PLA {color_name}`|`White`|{"source_file": "eryone.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 35, "compiled_records": 70} / False|
-|`eryone_pla_white_1000_175_c`|`{color_name}`|`White`|{"source_file": "eryone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True|
-
-
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                    |
+| -------------------------------- | ------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_pla_plawhite_1000_175_c` | `PLA {color_name}` | `White`      | {"source_file": "eryone.json", "definition_index": 22, "weights": 2, "diameters": 1, "colors": 35, "compiled_records": 70} / False |
+| `eryone_pla_white_1000_175_c`    | `{color_name}`     | `White`      | {"source_file": "eryone.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 4, "compiled_records": 4} / True     |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "eryone_pla_plawhite_1000_175_c": 267,
-    "eryone_pla_white_1000_175_c": 187
-  },
-  "color_hex": {
-    "eryone_pla_plawhite_1000_175_c": "E9E9E9",
-    "eryone_pla_white_1000_175_c": "FFFFFF"
-  },
-  "extruder_temp": {
-    "eryone_pla_plawhite_1000_175_c": null,
-    "eryone_pla_white_1000_175_c": 210
-  },
-  "extruder_temp_range": {
-    "eryone_pla_plawhite_1000_175_c": [
-      190,
-      230
-    ],
-    "eryone_pla_white_1000_175_c": null
-  },
-  "bed_temp": {
-    "eryone_pla_plawhite_1000_175_c": null,
-    "eryone_pla_white_1000_175_c": 50
-  },
-  "bed_temp_range": {
-    "eryone_pla_plawhite_1000_175_c": [
-      50,
-      70
-    ],
-    "eryone_pla_white_1000_175_c": null
-  },
-  "codes": {
-    "eryone_pla_plawhite_1000_175_c": [
-      "B0101002"
-    ],
-    "eryone_pla_white_1000_175_c": null
-  }
+    "spool_weight": {
+        "eryone_pla_plawhite_1000_175_c": 267,
+        "eryone_pla_white_1000_175_c": 187
+    },
+    "color_hex": {
+        "eryone_pla_plawhite_1000_175_c": "E9E9E9",
+        "eryone_pla_white_1000_175_c": "FFFFFF"
+    },
+    "extruder_temp": {
+        "eryone_pla_plawhite_1000_175_c": null,
+        "eryone_pla_white_1000_175_c": 210
+    },
+    "extruder_temp_range": {
+        "eryone_pla_plawhite_1000_175_c": [190, 230],
+        "eryone_pla_white_1000_175_c": null
+    },
+    "bed_temp": {
+        "eryone_pla_plawhite_1000_175_c": null,
+        "eryone_pla_white_1000_175_c": 50
+    },
+    "bed_temp_range": {
+        "eryone_pla_plawhite_1000_175_c": [50, 70],
+        "eryone_pla_white_1000_175_c": null
+    },
+    "codes": {
+        "eryone_pla_plawhite_1000_175_c": ["B0101002"],
+        "eryone_pla_white_1000_175_c": null
+    }
 }
 ```
 
@@ -302,43 +278,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `eryone_tpu_black_500_175_c`; TPUBlack500g candidate carriesB0107001/B0107015 replicated across500/1000g; no sameSKUweight proof; retainPLA-like density unresolved and both records..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`eryone_tpu_black_500_175_c`|`{color_name}`|`Black`|{"source_file": "eryone.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / True|
-|`eryone_tpu_tpublack_500_175_c`|`TPU {color_name}`|`Black`|{"source_file": "eryone.json", "definition_index": 55, "weights": 2, "diameters": 1, "colors": 6, "compiled_records": 12} / False|
-
-
+| ID                              | Source template    | Source color | Axes / upstream                                                                                                                   |
+| ------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `eryone_tpu_black_500_175_c`    | `{color_name}`     | `Black`      | {"source_file": "eryone.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / True    |
+| `eryone_tpu_tpublack_500_175_c` | `TPU {color_name}` | `Black`      | {"source_file": "eryone.json", "definition_index": 55, "weights": 2, "diameters": 1, "colors": 6, "compiled_records": 12} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "eryone_tpu_black_500_175_c": 1.24,
-    "eryone_tpu_tpublack_500_175_c": 1.21
-  },
-  "spool_weight": {
-    "eryone_tpu_black_500_175_c": 130.0,
-    "eryone_tpu_tpublack_500_175_c": 120
-  },
-  "color_hex": {
-    "eryone_tpu_black_500_175_c": "000000",
-    "eryone_tpu_tpublack_500_175_c": "414141"
-  },
-  "extruder_temp": {
-    "eryone_tpu_black_500_175_c": 220,
-    "eryone_tpu_tpublack_500_175_c": 205
-  },
-  "bed_temp": {
-    "eryone_tpu_black_500_175_c": 60,
-    "eryone_tpu_tpublack_500_175_c": 30
-  },
-  "codes": {
-    "eryone_tpu_black_500_175_c": null,
-    "eryone_tpu_tpublack_500_175_c": [
-      "B0107001",
-      "B0107015"
-    ]
-  }
+    "density": {
+        "eryone_tpu_black_500_175_c": 1.24,
+        "eryone_tpu_tpublack_500_175_c": 1.21
+    },
+    "spool_weight": {
+        "eryone_tpu_black_500_175_c": 130.0,
+        "eryone_tpu_tpublack_500_175_c": 120
+    },
+    "color_hex": {
+        "eryone_tpu_black_500_175_c": "000000",
+        "eryone_tpu_tpublack_500_175_c": "414141"
+    },
+    "extruder_temp": {
+        "eryone_tpu_black_500_175_c": 220,
+        "eryone_tpu_tpublack_500_175_c": 205
+    },
+    "bed_temp": {
+        "eryone_tpu_black_500_175_c": 60,
+        "eryone_tpu_tpublack_500_175_c": 30
+    },
+    "codes": {
+        "eryone_tpu_black_500_175_c": null,
+        "eryone_tpu_tpublack_500_175_c": ["B0107001", "B0107015"]
+    }
 }
 ```
 
@@ -346,44 +318,40 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "eryone_pla_silkblack&gold&purple_1000_175_c",
-      "values": {
-        "density": 1.32
-      },
-      "source": "https://eryone3d.com/products/moq1-pla-silk-triple-color-filament",
-      "lot": "current exact triple-color Silk embedded manufacturerTDS; printing evidence only, no packaging inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "eryone_petg_gray_1000_175_c",
-      "values": {
-        "codes": [
-          "B0106003"
-        ]
-      },
-      "source": "c3a2bd82b7c8681a040a42f240865df5fb06bca4",
-      "lot": "reviewed historical identifier preservation",
-      "same_variant": true,
-      "approved": true,
-      "field_sources": {
-        "codes": "c3a2bd82b7c8681a040a42f240865df5fb06bca4"
-      }
-    }
-  ],
-  "transfers": [
-    {
-      "old_id": "eryone_petg_petggray_1000_175_c",
-      "target_id": "eryone_petg_gray_1000_175_c",
-      "field": "codes",
-      "values": [
-        "B0106003"
-      ],
-      "source": "c3a2bd82b7c8681a040a42f240865df5fb06bca4"
-    }
-  ]
+    "metadata": [
+        {
+            "id": "eryone_pla_silkblack&gold&purple_1000_175_c",
+            "values": {
+                "density": 1.32
+            },
+            "source": "https://eryone3d.com/products/moq1-pla-silk-triple-color-filament",
+            "lot": "current exact triple-color Silk embedded manufacturerTDS; printing evidence only, no packaging inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "eryone_petg_gray_1000_175_c",
+            "values": {
+                "codes": ["B0106003"]
+            },
+            "source": "c3a2bd82b7c8681a040a42f240865df5fb06bca4",
+            "lot": "reviewed historical identifier preservation",
+            "same_variant": true,
+            "approved": true,
+            "field_sources": {
+                "codes": "c3a2bd82b7c8681a040a42f240865df5fb06bca4"
+            }
+        }
+    ],
+    "transfers": [
+        {
+            "old_id": "eryone_petg_petggray_1000_175_c",
+            "target_id": "eryone_petg_gray_1000_175_c",
+            "field": "codes",
+            "values": ["B0106003"],
+            "source": "c3a2bd82b7c8681a040a42f240865df5fb06bca4"
+        }
+    ]
 }
 ```
 

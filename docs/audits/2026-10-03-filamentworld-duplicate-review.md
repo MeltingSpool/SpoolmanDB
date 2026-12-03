@@ -18,7 +18,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -26,36 +26,27 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `filamentworld_pla_plabasic-darkgreen_1000_175_p`; Strict line/color mismatch and Cartesian/malformed alternative; existingPLAXBASX175XDGR officially binds750g1.75, not source1000g. Defer all retirement/transfer pending exact weight identity review..
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`filamentworld_pla_plabasic-darkgreen_1000_175_p`|`PLA {color_name}`|`Basic- Dark Green`|{"source_file": "filamentworld.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False|
-|`filamentworld_pla_plabasicdarkgreen_1000_175_p`|`PLA Basic {color_name}`|`Dark Green`|{"source_file": "filamentworld.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-
-
+| ID                                                | Source template          | Source color        | Axes / upstream                                                                                                                          |
+| ------------------------------------------------- | ------------------------ | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `filamentworld_pla_plabasic-darkgreen_1000_175_p` | `PLA {color_name}`       | `Basic- Dark Green` | {"source_file": "filamentworld.json", "definition_index": 3, "weights": 2, "diameters": 1, "colors": 34, "compiled_records": 68} / False |
+| `filamentworld_pla_plabasicdarkgreen_1000_175_p`  | `PLA Basic {color_name}` | `Dark Green`        | {"source_file": "filamentworld.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "filamentworld_pla_plabasic-darkgreen_1000_175_p": "04A584",
-    "filamentworld_pla_plabasicdarkgreen_1000_175_p": "006400"
-  },
-  "extruder_temp_range": {
-    "filamentworld_pla_plabasic-darkgreen_1000_175_p": [
-      180,
-      210
-    ],
-    "filamentworld_pla_plabasicdarkgreen_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "codes": {
-    "filamentworld_pla_plabasic-darkgreen_1000_175_p": null,
-    "filamentworld_pla_plabasicdarkgreen_1000_175_p": [
-      "PLAXBASX175XDGR"
-    ]
-  }
+    "color_hex": {
+        "filamentworld_pla_plabasic-darkgreen_1000_175_p": "04A584",
+        "filamentworld_pla_plabasicdarkgreen_1000_175_p": "006400"
+    },
+    "extruder_temp_range": {
+        "filamentworld_pla_plabasic-darkgreen_1000_175_p": [180, 210],
+        "filamentworld_pla_plabasicdarkgreen_1000_175_p": [190, 230]
+    },
+    "codes": {
+        "filamentworld_pla_plabasic-darkgreen_1000_175_p": null,
+        "filamentworld_pla_plabasicdarkgreen_1000_175_p": ["PLAXBASX175XDGR"]
+    }
 }
 ```
 
@@ -63,8 +54,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

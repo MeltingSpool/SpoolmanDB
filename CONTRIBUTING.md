@@ -39,8 +39,7 @@ pip install -r requirements.txt
 
 ### Data sources
 
-Data should come from manufacturer pages, documents, package labels, and recorded measurements. When the publisher does not provide (correct) color data, the color(s) should be carefully sampled from product images. Unknown data such as density, country of origin and tare must be left blank rather than guessed.  **Don't use AI to generate the data** as it will hallucinate values it thinks are plausible.
-
+Data should come from manufacturer pages, documents, package labels, and recorded measurements. When the publisher does not provide (correct) color data, the color(s) should be carefully sampled from product images. Unknown data such as density, country of origin and tare must be left blank rather than guessed. **Don't use AI to generate the data** as it will hallucinate values it thinks are plausible.
 
 ### Naming
 

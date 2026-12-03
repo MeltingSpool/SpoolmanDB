@@ -17,59 +17,59 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`dasfilament_petg_petgalu-silber_1000_175_c`|`dasfilament_petg_alu-silber_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Alu-Silber::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petganthrazitv2_1000_175_c`|`dasfilament_petg_anthrazitv2_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Anthrazit V2::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgbeige_1000_175_c`|`dasfilament_petg_beige_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Beige::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgblau_1000_175_c`|`dasfilament_petg_blau_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Blau::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgburntcopper_1000_175_c`|`dasfilament_petg_burntcopper_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Burnt Copper::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgfeuerrot_1000_175_c`|`dasfilament_petg_feuerrot_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Feuerrot::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgflammschutzschwarz_1000_175_c`|`dasfilament_petg_flammschutzschwarz_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Flammschutz Schwarz::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petggrasgrn_1000_175_c`|`dasfilament_petg_grasgrn_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Grasgrün::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgleuchtorange_1000_175_c`|`dasfilament_petg_leuchtorange_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Leuchtorange::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petglila_1000_175_c`|`dasfilament_petg_lila_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Lila::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgmaisgelb_1000_175_c`|`dasfilament_petg_maisgelb_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Maisgelb::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgmelonengelb_1000_175_c`|`dasfilament_petg_melonengelb_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Melonengelb::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgmetallicblau_1000_175_c`|`dasfilament_petg_metallicblau_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Metallic Blau::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgmilitr-grn_1000_175_c`|`dasfilament_petg_militr-grn_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Militär-Grün::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgnatur_1000_175_c`|`dasfilament_petg_natur_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Natur::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgopalgrn_1000_175_c`|`dasfilament_petg_opalgrn_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Opalgrün::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgrubinrot_1000_175_c`|`dasfilament_petg_rubinrot_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Rubinrot::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgsaphirblau_1000_175_c`|`dasfilament_petg_saphirblau_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Saphirblau::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgschiefergrau_1000_175_c`|`dasfilament_petg_schiefergrau_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Schiefergrau::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgschwarz_1000_175_c`|`dasfilament_petg_schwarz_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Schwarz::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgsilber_1000_175_c`|`dasfilament_petg_silber_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Silber::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgsturmgrau_1000_175_c`|`dasfilament_petg_sturmgrau_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Sturmgrau::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgtransluzentneongelb_1000_175_c`|`dasfilament_petg_transluzentneongelb_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Transluzent Neongelb::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgtransluzentneongrn_1000_175_c`|`dasfilament_petg_transluzentneongrn_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Transluzent Neongrün::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgtransparentblau_1000_175_c`|`dasfilament_petg_transparentblau_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Transparent Blau::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgtransparentneongrn_1000_175_c`|`dasfilament_petg_transparentneongrn_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Transparent Neongrün::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgtransparentrot_1000_175_c`|`dasfilament_petg_transparentrot_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Transparent Rot::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_petg_petgwei_1000_175_c`|`dasfilament_petg_wei_1000_175_c`|`dasfilament.json::Das Filament::PETG {color_name}::PETG Weiß::PETG::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plaanthrazitv2_1000_175_c`|`dasfilament_pla_anthrazitv2_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Anthrazit V2::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plabronze_1000_175_c`|`dasfilament_pla_bronze_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Bronze::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plafeuerrot_1000_175_c`|`dasfilament_pla_feuerrot_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Feuerrot::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plagoldv2_1000_175_c`|`dasfilament_pla_goldv2_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Gold V2::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plagrasgrn_1000_175_c`|`dasfilament_pla_grasgrn_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Grasgrün::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plagrau_1000_175_c`|`dasfilament_pla_grau_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Grau::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plahimmelblau_1000_175_c`|`dasfilament_pla_himmelblau_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Himmelblau::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plakastanienbraun_1000_175_c`|`dasfilament_pla_kastanienbraun_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Kastanienbraun::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plakirschrot_1000_175_c`|`dasfilament_pla_kirschrot_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Kirschrot::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plaknigsblau_1000_175_c`|`dasfilament_pla_knigsblau_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Königsblau::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plamagenta_1000_175_c`|`dasfilament_pla_magenta_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Magenta::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plametallicrot_1000_175_c`|`dasfilament_pla_metallicrot_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Metallic Rot::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_planatur_1000_175_c`|`dasfilament_pla_natur_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Natur::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_planeonorange_1000_175_c`|`dasfilament_pla_neonorange_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Neonorange::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plareinorange_1000_175_c`|`dasfilament_pla_reinorange_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Reinorange::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plaschwarz_1000_175_c`|`dasfilament_pla_schwarz_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Schwarz::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plasilber_1000_175_c`|`dasfilament_pla_silber_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Silber::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plasonnengelb_1000_175_c`|`dasfilament_pla_sonnengelb_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Sonnengelb::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_platannengrn_1000_175_c`|`dasfilament_pla_tannengrn_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Tannengrün::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plathermo-rot_1000_175_c`|`dasfilament_pla_thermo-rot_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Thermo-Rot::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_platransluzent-blau_1000_175_c`|`dasfilament_pla_transluzentblau_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Transluzent-Blau::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_platransluzent-grn_1000_175_c`|`dasfilament_pla_transluzentgrn_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Transluzent-Grün::PLA::1000::1.75::cardboard::False`|
-|`dasfilament_pla_plawei_1000_175_c`|`dasfilament_pla_wei_1000_175_c`|`dasfilament.json::Das Filament::PLA {color_name}::PLA Weiß::PLA::1000::1.75::cardboard::False`|
+| Retired ID                                            | Survivor                                          | Original baseline key                                                                                              |
+| ----------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| `dasfilament_petg_petgalu-silber_1000_175_c`          | `dasfilament_petg_alu-silber_1000_175_c`          | `dasfilament.json::Das Filament::PETG {color_name}::PETG Alu-Silber::PETG::1000::1.75::cardboard::False`           |
+| `dasfilament_petg_petganthrazitv2_1000_175_c`         | `dasfilament_petg_anthrazitv2_1000_175_c`         | `dasfilament.json::Das Filament::PETG {color_name}::PETG Anthrazit V2::PETG::1000::1.75::cardboard::False`         |
+| `dasfilament_petg_petgbeige_1000_175_c`               | `dasfilament_petg_beige_1000_175_c`               | `dasfilament.json::Das Filament::PETG {color_name}::PETG Beige::PETG::1000::1.75::cardboard::False`                |
+| `dasfilament_petg_petgblau_1000_175_c`                | `dasfilament_petg_blau_1000_175_c`                | `dasfilament.json::Das Filament::PETG {color_name}::PETG Blau::PETG::1000::1.75::cardboard::False`                 |
+| `dasfilament_petg_petgburntcopper_1000_175_c`         | `dasfilament_petg_burntcopper_1000_175_c`         | `dasfilament.json::Das Filament::PETG {color_name}::PETG Burnt Copper::PETG::1000::1.75::cardboard::False`         |
+| `dasfilament_petg_petgfeuerrot_1000_175_c`            | `dasfilament_petg_feuerrot_1000_175_c`            | `dasfilament.json::Das Filament::PETG {color_name}::PETG Feuerrot::PETG::1000::1.75::cardboard::False`             |
+| `dasfilament_petg_petgflammschutzschwarz_1000_175_c`  | `dasfilament_petg_flammschutzschwarz_1000_175_c`  | `dasfilament.json::Das Filament::PETG {color_name}::PETG Flammschutz Schwarz::PETG::1000::1.75::cardboard::False`  |
+| `dasfilament_petg_petggrasgrn_1000_175_c`             | `dasfilament_petg_grasgrn_1000_175_c`             | `dasfilament.json::Das Filament::PETG {color_name}::PETG Grasgrün::PETG::1000::1.75::cardboard::False`             |
+| `dasfilament_petg_petgleuchtorange_1000_175_c`        | `dasfilament_petg_leuchtorange_1000_175_c`        | `dasfilament.json::Das Filament::PETG {color_name}::PETG Leuchtorange::PETG::1000::1.75::cardboard::False`         |
+| `dasfilament_petg_petglila_1000_175_c`                | `dasfilament_petg_lila_1000_175_c`                | `dasfilament.json::Das Filament::PETG {color_name}::PETG Lila::PETG::1000::1.75::cardboard::False`                 |
+| `dasfilament_petg_petgmaisgelb_1000_175_c`            | `dasfilament_petg_maisgelb_1000_175_c`            | `dasfilament.json::Das Filament::PETG {color_name}::PETG Maisgelb::PETG::1000::1.75::cardboard::False`             |
+| `dasfilament_petg_petgmelonengelb_1000_175_c`         | `dasfilament_petg_melonengelb_1000_175_c`         | `dasfilament.json::Das Filament::PETG {color_name}::PETG Melonengelb::PETG::1000::1.75::cardboard::False`          |
+| `dasfilament_petg_petgmetallicblau_1000_175_c`        | `dasfilament_petg_metallicblau_1000_175_c`        | `dasfilament.json::Das Filament::PETG {color_name}::PETG Metallic Blau::PETG::1000::1.75::cardboard::False`        |
+| `dasfilament_petg_petgmilitr-grn_1000_175_c`          | `dasfilament_petg_militr-grn_1000_175_c`          | `dasfilament.json::Das Filament::PETG {color_name}::PETG Militär-Grün::PETG::1000::1.75::cardboard::False`         |
+| `dasfilament_petg_petgnatur_1000_175_c`               | `dasfilament_petg_natur_1000_175_c`               | `dasfilament.json::Das Filament::PETG {color_name}::PETG Natur::PETG::1000::1.75::cardboard::False`                |
+| `dasfilament_petg_petgopalgrn_1000_175_c`             | `dasfilament_petg_opalgrn_1000_175_c`             | `dasfilament.json::Das Filament::PETG {color_name}::PETG Opalgrün::PETG::1000::1.75::cardboard::False`             |
+| `dasfilament_petg_petgrubinrot_1000_175_c`            | `dasfilament_petg_rubinrot_1000_175_c`            | `dasfilament.json::Das Filament::PETG {color_name}::PETG Rubinrot::PETG::1000::1.75::cardboard::False`             |
+| `dasfilament_petg_petgsaphirblau_1000_175_c`          | `dasfilament_petg_saphirblau_1000_175_c`          | `dasfilament.json::Das Filament::PETG {color_name}::PETG Saphirblau::PETG::1000::1.75::cardboard::False`           |
+| `dasfilament_petg_petgschiefergrau_1000_175_c`        | `dasfilament_petg_schiefergrau_1000_175_c`        | `dasfilament.json::Das Filament::PETG {color_name}::PETG Schiefergrau::PETG::1000::1.75::cardboard::False`         |
+| `dasfilament_petg_petgschwarz_1000_175_c`             | `dasfilament_petg_schwarz_1000_175_c`             | `dasfilament.json::Das Filament::PETG {color_name}::PETG Schwarz::PETG::1000::1.75::cardboard::False`              |
+| `dasfilament_petg_petgsilber_1000_175_c`              | `dasfilament_petg_silber_1000_175_c`              | `dasfilament.json::Das Filament::PETG {color_name}::PETG Silber::PETG::1000::1.75::cardboard::False`               |
+| `dasfilament_petg_petgsturmgrau_1000_175_c`           | `dasfilament_petg_sturmgrau_1000_175_c`           | `dasfilament.json::Das Filament::PETG {color_name}::PETG Sturmgrau::PETG::1000::1.75::cardboard::False`            |
+| `dasfilament_petg_petgtransluzentneongelb_1000_175_c` | `dasfilament_petg_transluzentneongelb_1000_175_c` | `dasfilament.json::Das Filament::PETG {color_name}::PETG Transluzent Neongelb::PETG::1000::1.75::cardboard::False` |
+| `dasfilament_petg_petgtransluzentneongrn_1000_175_c`  | `dasfilament_petg_transluzentneongrn_1000_175_c`  | `dasfilament.json::Das Filament::PETG {color_name}::PETG Transluzent Neongrün::PETG::1000::1.75::cardboard::False` |
+| `dasfilament_petg_petgtransparentblau_1000_175_c`     | `dasfilament_petg_transparentblau_1000_175_c`     | `dasfilament.json::Das Filament::PETG {color_name}::PETG Transparent Blau::PETG::1000::1.75::cardboard::False`     |
+| `dasfilament_petg_petgtransparentneongrn_1000_175_c`  | `dasfilament_petg_transparentneongrn_1000_175_c`  | `dasfilament.json::Das Filament::PETG {color_name}::PETG Transparent Neongrün::PETG::1000::1.75::cardboard::False` |
+| `dasfilament_petg_petgtransparentrot_1000_175_c`      | `dasfilament_petg_transparentrot_1000_175_c`      | `dasfilament.json::Das Filament::PETG {color_name}::PETG Transparent Rot::PETG::1000::1.75::cardboard::False`      |
+| `dasfilament_petg_petgwei_1000_175_c`                 | `dasfilament_petg_wei_1000_175_c`                 | `dasfilament.json::Das Filament::PETG {color_name}::PETG Weiß::PETG::1000::1.75::cardboard::False`                 |
+| `dasfilament_pla_plaanthrazitv2_1000_175_c`           | `dasfilament_pla_anthrazitv2_1000_175_c`          | `dasfilament.json::Das Filament::PLA {color_name}::PLA Anthrazit V2::PLA::1000::1.75::cardboard::False`            |
+| `dasfilament_pla_plabronze_1000_175_c`                | `dasfilament_pla_bronze_1000_175_c`               | `dasfilament.json::Das Filament::PLA {color_name}::PLA Bronze::PLA::1000::1.75::cardboard::False`                  |
+| `dasfilament_pla_plafeuerrot_1000_175_c`              | `dasfilament_pla_feuerrot_1000_175_c`             | `dasfilament.json::Das Filament::PLA {color_name}::PLA Feuerrot::PLA::1000::1.75::cardboard::False`                |
+| `dasfilament_pla_plagoldv2_1000_175_c`                | `dasfilament_pla_goldv2_1000_175_c`               | `dasfilament.json::Das Filament::PLA {color_name}::PLA Gold V2::PLA::1000::1.75::cardboard::False`                 |
+| `dasfilament_pla_plagrasgrn_1000_175_c`               | `dasfilament_pla_grasgrn_1000_175_c`              | `dasfilament.json::Das Filament::PLA {color_name}::PLA Grasgrün::PLA::1000::1.75::cardboard::False`                |
+| `dasfilament_pla_plagrau_1000_175_c`                  | `dasfilament_pla_grau_1000_175_c`                 | `dasfilament.json::Das Filament::PLA {color_name}::PLA Grau::PLA::1000::1.75::cardboard::False`                    |
+| `dasfilament_pla_plahimmelblau_1000_175_c`            | `dasfilament_pla_himmelblau_1000_175_c`           | `dasfilament.json::Das Filament::PLA {color_name}::PLA Himmelblau::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_plakastanienbraun_1000_175_c`        | `dasfilament_pla_kastanienbraun_1000_175_c`       | `dasfilament.json::Das Filament::PLA {color_name}::PLA Kastanienbraun::PLA::1000::1.75::cardboard::False`          |
+| `dasfilament_pla_plakirschrot_1000_175_c`             | `dasfilament_pla_kirschrot_1000_175_c`            | `dasfilament.json::Das Filament::PLA {color_name}::PLA Kirschrot::PLA::1000::1.75::cardboard::False`               |
+| `dasfilament_pla_plaknigsblau_1000_175_c`             | `dasfilament_pla_knigsblau_1000_175_c`            | `dasfilament.json::Das Filament::PLA {color_name}::PLA Königsblau::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_plamagenta_1000_175_c`               | `dasfilament_pla_magenta_1000_175_c`              | `dasfilament.json::Das Filament::PLA {color_name}::PLA Magenta::PLA::1000::1.75::cardboard::False`                 |
+| `dasfilament_pla_plametallicrot_1000_175_c`           | `dasfilament_pla_metallicrot_1000_175_c`          | `dasfilament.json::Das Filament::PLA {color_name}::PLA Metallic Rot::PLA::1000::1.75::cardboard::False`            |
+| `dasfilament_pla_planatur_1000_175_c`                 | `dasfilament_pla_natur_1000_175_c`                | `dasfilament.json::Das Filament::PLA {color_name}::PLA Natur::PLA::1000::1.75::cardboard::False`                   |
+| `dasfilament_pla_planeonorange_1000_175_c`            | `dasfilament_pla_neonorange_1000_175_c`           | `dasfilament.json::Das Filament::PLA {color_name}::PLA Neonorange::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_plareinorange_1000_175_c`            | `dasfilament_pla_reinorange_1000_175_c`           | `dasfilament.json::Das Filament::PLA {color_name}::PLA Reinorange::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_plaschwarz_1000_175_c`               | `dasfilament_pla_schwarz_1000_175_c`              | `dasfilament.json::Das Filament::PLA {color_name}::PLA Schwarz::PLA::1000::1.75::cardboard::False`                 |
+| `dasfilament_pla_plasilber_1000_175_c`                | `dasfilament_pla_silber_1000_175_c`               | `dasfilament.json::Das Filament::PLA {color_name}::PLA Silber::PLA::1000::1.75::cardboard::False`                  |
+| `dasfilament_pla_plasonnengelb_1000_175_c`            | `dasfilament_pla_sonnengelb_1000_175_c`           | `dasfilament.json::Das Filament::PLA {color_name}::PLA Sonnengelb::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_platannengrn_1000_175_c`             | `dasfilament_pla_tannengrn_1000_175_c`            | `dasfilament.json::Das Filament::PLA {color_name}::PLA Tannengrün::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_plathermo-rot_1000_175_c`            | `dasfilament_pla_thermo-rot_1000_175_c`           | `dasfilament.json::Das Filament::PLA {color_name}::PLA Thermo-Rot::PLA::1000::1.75::cardboard::False`              |
+| `dasfilament_pla_platransluzent-blau_1000_175_c`      | `dasfilament_pla_transluzentblau_1000_175_c`      | `dasfilament.json::Das Filament::PLA {color_name}::PLA Transluzent-Blau::PLA::1000::1.75::cardboard::False`        |
+| `dasfilament_pla_platransluzent-grn_1000_175_c`       | `dasfilament_pla_transluzentgrn_1000_175_c`       | `dasfilament.json::Das Filament::PLA {color_name}::PLA Transluzent-Grün::PLA::1000::1.75::cardboard::False`        |
+| `dasfilament_pla_plawei_1000_175_c`                   | `dasfilament_pla_wei_1000_175_c`                  | `dasfilament.json::Das Filament::PLA {color_name}::PLA Weiß::PLA::1000::1.75::cardboard::False`                    |
 
 ## Per-group decisions and unresolved metadata
 
@@ -77,50 +77,45 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `dasfilament_petg_alu-silber_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_alu-silber_1000_175_c`|`{color_name}`|`Alu-silber`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgalu-silber_1000_175_c`|`PETG {color_name}`|`Alu-Silber`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                           | Source template     | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_alu-silber_1000_175_c`     | `{color_name}`      | `Alu-silber` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgalu-silber_1000_175_c` | `PETG {color_name}` | `Alu-Silber` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_alu-silber_1000_175_c": 250,
-    "dasfilament_petg_petgalu-silber_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_alu-silber_1000_175_c": "afafa9",
-    "dasfilament_petg_petgalu-silber_1000_175_c": "C5C5BF"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_alu-silber_1000_175_c": 230,
-    "dasfilament_petg_petgalu-silber_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_alu-silber_1000_175_c": null,
-    "dasfilament_petg_petgalu-silber_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_alu-silber_1000_175_c": 75,
-    "dasfilament_petg_petgalu-silber_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_alu-silber_1000_175_c": null,
-    "dasfilament_petg_petgalu-silber_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "dasfilament_petg_alu-silber_1000_175_c": "glossy",
-    "dasfilament_petg_petgalu-silber_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_alu-silber_1000_175_c": 250,
+        "dasfilament_petg_petgalu-silber_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_alu-silber_1000_175_c": "afafa9",
+        "dasfilament_petg_petgalu-silber_1000_175_c": "C5C5BF"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_alu-silber_1000_175_c": 230,
+        "dasfilament_petg_petgalu-silber_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_alu-silber_1000_175_c": null,
+        "dasfilament_petg_petgalu-silber_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_alu-silber_1000_175_c": 75,
+        "dasfilament_petg_petgalu-silber_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_alu-silber_1000_175_c": null,
+        "dasfilament_petg_petgalu-silber_1000_175_c": [70, 90]
+    },
+    "finish": {
+        "dasfilament_petg_alu-silber_1000_175_c": "glossy",
+        "dasfilament_petg_petgalu-silber_1000_175_c": null
+    }
 }
 ```
 
@@ -128,50 +123,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_anthrazitv2_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_anthrazitv2_1000_175_c`|`{color_name}`|`Anthrazit V2`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petganthrazitv2_1000_175_c`|`PETG {color_name}`|`Anthrazit V2`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                            | Source template     | Source color   | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_anthrazitv2_1000_175_c`     | `{color_name}`      | `Anthrazit V2` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petganthrazitv2_1000_175_c` | `PETG {color_name}` | `Anthrazit V2` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": 250,
-    "dasfilament_petg_petganthrazitv2_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": "313131",
-    "dasfilament_petg_petganthrazitv2_1000_175_c": "6A6C6E"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": 230,
-    "dasfilament_petg_petganthrazitv2_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": null,
-    "dasfilament_petg_petganthrazitv2_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": 75,
-    "dasfilament_petg_petganthrazitv2_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": null,
-    "dasfilament_petg_petganthrazitv2_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "dasfilament_petg_anthrazitv2_1000_175_c": "glossy",
-    "dasfilament_petg_petganthrazitv2_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": 250,
+        "dasfilament_petg_petganthrazitv2_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": "313131",
+        "dasfilament_petg_petganthrazitv2_1000_175_c": "6A6C6E"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": 230,
+        "dasfilament_petg_petganthrazitv2_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": null,
+        "dasfilament_petg_petganthrazitv2_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": 75,
+        "dasfilament_petg_petganthrazitv2_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": null,
+        "dasfilament_petg_petganthrazitv2_1000_175_c": [70, 90]
+    },
+    "finish": {
+        "dasfilament_petg_anthrazitv2_1000_175_c": "glossy",
+        "dasfilament_petg_petganthrazitv2_1000_175_c": null
+    }
 }
 ```
 
@@ -179,46 +169,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_beige_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_beige_1000_175_c`|`{color_name}`|`Beige`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgbeige_1000_175_c`|`PETG {color_name}`|`Beige`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                      | Source template     | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_beige_1000_175_c`     | `{color_name}`      | `Beige`      | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgbeige_1000_175_c` | `PETG {color_name}` | `Beige`      | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_beige_1000_175_c": 250,
-    "dasfilament_petg_petgbeige_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_beige_1000_175_c": "bda791",
-    "dasfilament_petg_petgbeige_1000_175_c": "E9D1C1"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_beige_1000_175_c": 230,
-    "dasfilament_petg_petgbeige_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_beige_1000_175_c": null,
-    "dasfilament_petg_petgbeige_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_beige_1000_175_c": 75,
-    "dasfilament_petg_petgbeige_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_beige_1000_175_c": null,
-    "dasfilament_petg_petgbeige_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_beige_1000_175_c": 250,
+        "dasfilament_petg_petgbeige_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_beige_1000_175_c": "bda791",
+        "dasfilament_petg_petgbeige_1000_175_c": "E9D1C1"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_beige_1000_175_c": 230,
+        "dasfilament_petg_petgbeige_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_beige_1000_175_c": null,
+        "dasfilament_petg_petgbeige_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_beige_1000_175_c": 75,
+        "dasfilament_petg_petgbeige_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_beige_1000_175_c": null,
+        "dasfilament_petg_petgbeige_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -226,46 +211,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_blau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_blau_1000_175_c`|`{color_name}`|`Blau`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgblau_1000_175_c`|`PETG {color_name}`|`Blau`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                     | Source template     | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_blau_1000_175_c`     | `{color_name}`      | `Blau`       | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgblau_1000_175_c` | `PETG {color_name}` | `Blau`       | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_blau_1000_175_c": 250,
-    "dasfilament_petg_petgblau_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_blau_1000_175_c": "006ace",
-    "dasfilament_petg_petgblau_1000_175_c": "0066D9"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_blau_1000_175_c": 230,
-    "dasfilament_petg_petgblau_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_blau_1000_175_c": null,
-    "dasfilament_petg_petgblau_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_blau_1000_175_c": 75,
-    "dasfilament_petg_petgblau_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_blau_1000_175_c": null,
-    "dasfilament_petg_petgblau_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_blau_1000_175_c": 250,
+        "dasfilament_petg_petgblau_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_blau_1000_175_c": "006ace",
+        "dasfilament_petg_petgblau_1000_175_c": "0066D9"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_blau_1000_175_c": 230,
+        "dasfilament_petg_petgblau_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_blau_1000_175_c": null,
+        "dasfilament_petg_petgblau_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_blau_1000_175_c": 75,
+        "dasfilament_petg_petgblau_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_blau_1000_175_c": null,
+        "dasfilament_petg_petgblau_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -273,50 +253,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_burntcopper_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_burntcopper_1000_175_c`|`{color_name}`|`Burnt Copper`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgburntcopper_1000_175_c`|`PETG {color_name}`|`Burnt Copper`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                            | Source template     | Source color   | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_burntcopper_1000_175_c`     | `{color_name}`      | `Burnt Copper` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgburntcopper_1000_175_c` | `PETG {color_name}` | `Burnt Copper` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_burntcopper_1000_175_c": 250,
-    "dasfilament_petg_petgburntcopper_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_burntcopper_1000_175_c": "9d3707",
-    "dasfilament_petg_petgburntcopper_1000_175_c": "C66547"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_burntcopper_1000_175_c": 230,
-    "dasfilament_petg_petgburntcopper_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_burntcopper_1000_175_c": null,
-    "dasfilament_petg_petgburntcopper_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_burntcopper_1000_175_c": 75,
-    "dasfilament_petg_petgburntcopper_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_burntcopper_1000_175_c": null,
-    "dasfilament_petg_petgburntcopper_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "dasfilament_petg_burntcopper_1000_175_c": "glossy",
-    "dasfilament_petg_petgburntcopper_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_burntcopper_1000_175_c": 250,
+        "dasfilament_petg_petgburntcopper_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_burntcopper_1000_175_c": "9d3707",
+        "dasfilament_petg_petgburntcopper_1000_175_c": "C66547"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_burntcopper_1000_175_c": 230,
+        "dasfilament_petg_petgburntcopper_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_burntcopper_1000_175_c": null,
+        "dasfilament_petg_petgburntcopper_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_burntcopper_1000_175_c": 75,
+        "dasfilament_petg_petgburntcopper_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_burntcopper_1000_175_c": null,
+        "dasfilament_petg_petgburntcopper_1000_175_c": [70, 90]
+    },
+    "finish": {
+        "dasfilament_petg_burntcopper_1000_175_c": "glossy",
+        "dasfilament_petg_petgburntcopper_1000_175_c": null
+    }
 }
 ```
 
@@ -324,46 +299,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_feuerrot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_feuerrot_1000_175_c`|`{color_name}`|`Feuerrot`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgfeuerrot_1000_175_c`|`PETG {color_name}`|`Feuerrot`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                         | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_feuerrot_1000_175_c`     | `{color_name}`      | `Feuerrot`   | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgfeuerrot_1000_175_c` | `PETG {color_name}` | `Feuerrot`   | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_feuerrot_1000_175_c": 250,
-    "dasfilament_petg_petgfeuerrot_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_feuerrot_1000_175_c": "d81919",
-    "dasfilament_petg_petgfeuerrot_1000_175_c": "FF2C29"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_feuerrot_1000_175_c": 230,
-    "dasfilament_petg_petgfeuerrot_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_feuerrot_1000_175_c": null,
-    "dasfilament_petg_petgfeuerrot_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_feuerrot_1000_175_c": 75,
-    "dasfilament_petg_petgfeuerrot_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_feuerrot_1000_175_c": null,
-    "dasfilament_petg_petgfeuerrot_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_feuerrot_1000_175_c": 250,
+        "dasfilament_petg_petgfeuerrot_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_feuerrot_1000_175_c": "d81919",
+        "dasfilament_petg_petgfeuerrot_1000_175_c": "FF2C29"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_feuerrot_1000_175_c": 230,
+        "dasfilament_petg_petgfeuerrot_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_feuerrot_1000_175_c": null,
+        "dasfilament_petg_petgfeuerrot_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_feuerrot_1000_175_c": 75,
+        "dasfilament_petg_petgfeuerrot_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_feuerrot_1000_175_c": null,
+        "dasfilament_petg_petgfeuerrot_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -371,46 +341,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_flammschutzschwarz_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_flammschutzschwarz_1000_175_c`|`{color_name}`|`Flammschutz Schwarz`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgflammschutzschwarz_1000_175_c`|`PETG {color_name}`|`Flammschutz Schwarz`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                                   | Source template     | Source color          | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_flammschutzschwarz_1000_175_c`     | `{color_name}`      | `Flammschutz Schwarz` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgflammschutzschwarz_1000_175_c` | `PETG {color_name}` | `Flammschutz Schwarz` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_flammschutzschwarz_1000_175_c": 250,
-    "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
-  },
-  "extruder_temp": {
-    "dasfilament_petg_flammschutzschwarz_1000_175_c": 230,
-    "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_flammschutzschwarz_1000_175_c": null,
-    "dasfilament_petg_petgflammschutzschwarz_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_flammschutzschwarz_1000_175_c": 75,
-    "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_flammschutzschwarz_1000_175_c": null,
-    "dasfilament_petg_petgflammschutzschwarz_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "dasfilament_petg_flammschutzschwarz_1000_175_c": "matte",
-    "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_flammschutzschwarz_1000_175_c": 250,
+        "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
+    },
+    "extruder_temp": {
+        "dasfilament_petg_flammschutzschwarz_1000_175_c": 230,
+        "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_flammschutzschwarz_1000_175_c": null,
+        "dasfilament_petg_petgflammschutzschwarz_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_flammschutzschwarz_1000_175_c": 75,
+        "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_flammschutzschwarz_1000_175_c": null,
+        "dasfilament_petg_petgflammschutzschwarz_1000_175_c": [70, 90]
+    },
+    "finish": {
+        "dasfilament_petg_flammschutzschwarz_1000_175_c": "matte",
+        "dasfilament_petg_petgflammschutzschwarz_1000_175_c": null
+    }
 }
 ```
 
@@ -418,46 +383,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_grasgrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_grasgrn_1000_175_c`|`{color_name}`|`Grasgrün`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petggrasgrn_1000_175_c`|`PETG {color_name}`|`Grasgrün`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_grasgrn_1000_175_c`     | `{color_name}`      | `Grasgrün`   | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petggrasgrn_1000_175_c` | `PETG {color_name}` | `Grasgrün`   | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_grasgrn_1000_175_c": 250,
-    "dasfilament_petg_petggrasgrn_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_grasgrn_1000_175_c": "35934b",
-    "dasfilament_petg_petggrasgrn_1000_175_c": "06B100"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_grasgrn_1000_175_c": 230,
-    "dasfilament_petg_petggrasgrn_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_grasgrn_1000_175_c": null,
-    "dasfilament_petg_petggrasgrn_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_grasgrn_1000_175_c": 75,
-    "dasfilament_petg_petggrasgrn_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_grasgrn_1000_175_c": null,
-    "dasfilament_petg_petggrasgrn_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_grasgrn_1000_175_c": 250,
+        "dasfilament_petg_petggrasgrn_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_grasgrn_1000_175_c": "35934b",
+        "dasfilament_petg_petggrasgrn_1000_175_c": "06B100"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_grasgrn_1000_175_c": 230,
+        "dasfilament_petg_petggrasgrn_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_grasgrn_1000_175_c": null,
+        "dasfilament_petg_petggrasgrn_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_grasgrn_1000_175_c": 75,
+        "dasfilament_petg_petggrasgrn_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_grasgrn_1000_175_c": null,
+        "dasfilament_petg_petggrasgrn_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -465,46 +425,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_leuchtorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_leuchtorange_1000_175_c`|`{color_name}`|`Leuchtorange`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgleuchtorange_1000_175_c`|`PETG {color_name}`|`Leuchtorange`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                             | Source template     | Source color   | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_leuchtorange_1000_175_c`     | `{color_name}`      | `Leuchtorange` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgleuchtorange_1000_175_c` | `PETG {color_name}` | `Leuchtorange` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_leuchtorange_1000_175_c": 250,
-    "dasfilament_petg_petgleuchtorange_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_leuchtorange_1000_175_c": "f05000",
-    "dasfilament_petg_petgleuchtorange_1000_175_c": "EA5E1A"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_leuchtorange_1000_175_c": 230,
-    "dasfilament_petg_petgleuchtorange_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_leuchtorange_1000_175_c": null,
-    "dasfilament_petg_petgleuchtorange_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_leuchtorange_1000_175_c": 75,
-    "dasfilament_petg_petgleuchtorange_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_leuchtorange_1000_175_c": null,
-    "dasfilament_petg_petgleuchtorange_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_leuchtorange_1000_175_c": 250,
+        "dasfilament_petg_petgleuchtorange_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_leuchtorange_1000_175_c": "f05000",
+        "dasfilament_petg_petgleuchtorange_1000_175_c": "EA5E1A"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_leuchtorange_1000_175_c": 230,
+        "dasfilament_petg_petgleuchtorange_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_leuchtorange_1000_175_c": null,
+        "dasfilament_petg_petgleuchtorange_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_leuchtorange_1000_175_c": 75,
+        "dasfilament_petg_petgleuchtorange_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_leuchtorange_1000_175_c": null,
+        "dasfilament_petg_petgleuchtorange_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -512,46 +467,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_lila_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_lila_1000_175_c`|`{color_name}`|`Lila`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petglila_1000_175_c`|`PETG {color_name}`|`Lila`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                     | Source template     | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_lila_1000_175_c`     | `{color_name}`      | `Lila`       | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petglila_1000_175_c` | `PETG {color_name}` | `Lila`       | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_lila_1000_175_c": 250,
-    "dasfilament_petg_petglila_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_lila_1000_175_c": "8804ad",
-    "dasfilament_petg_petglila_1000_175_c": "D93382"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_lila_1000_175_c": 230,
-    "dasfilament_petg_petglila_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_lila_1000_175_c": null,
-    "dasfilament_petg_petglila_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_lila_1000_175_c": 75,
-    "dasfilament_petg_petglila_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_lila_1000_175_c": null,
-    "dasfilament_petg_petglila_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_lila_1000_175_c": 250,
+        "dasfilament_petg_petglila_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_lila_1000_175_c": "8804ad",
+        "dasfilament_petg_petglila_1000_175_c": "D93382"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_lila_1000_175_c": 230,
+        "dasfilament_petg_petglila_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_lila_1000_175_c": null,
+        "dasfilament_petg_petglila_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_lila_1000_175_c": 75,
+        "dasfilament_petg_petglila_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_lila_1000_175_c": null,
+        "dasfilament_petg_petglila_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -559,46 +509,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_maisgelb_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_maisgelb_1000_175_c`|`{color_name}`|`Maisgelb`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgmaisgelb_1000_175_c`|`PETG {color_name}`|`Maisgelb`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                         | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_maisgelb_1000_175_c`     | `{color_name}`      | `Maisgelb`   | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgmaisgelb_1000_175_c` | `PETG {color_name}` | `Maisgelb`   | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_maisgelb_1000_175_c": 250,
-    "dasfilament_petg_petgmaisgelb_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_maisgelb_1000_175_c": "bc9624",
-    "dasfilament_petg_petgmaisgelb_1000_175_c": "E8BD00"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_maisgelb_1000_175_c": 230,
-    "dasfilament_petg_petgmaisgelb_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_maisgelb_1000_175_c": null,
-    "dasfilament_petg_petgmaisgelb_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_maisgelb_1000_175_c": 75,
-    "dasfilament_petg_petgmaisgelb_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_maisgelb_1000_175_c": null,
-    "dasfilament_petg_petgmaisgelb_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_maisgelb_1000_175_c": 250,
+        "dasfilament_petg_petgmaisgelb_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_maisgelb_1000_175_c": "bc9624",
+        "dasfilament_petg_petgmaisgelb_1000_175_c": "E8BD00"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_maisgelb_1000_175_c": 230,
+        "dasfilament_petg_petgmaisgelb_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_maisgelb_1000_175_c": null,
+        "dasfilament_petg_petgmaisgelb_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_maisgelb_1000_175_c": 75,
+        "dasfilament_petg_petgmaisgelb_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_maisgelb_1000_175_c": null,
+        "dasfilament_petg_petgmaisgelb_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -606,46 +551,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_melonengelb_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_melonengelb_1000_175_c`|`{color_name}`|`Melonengelb`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgmelonengelb_1000_175_c`|`PETG {color_name}`|`Melonengelb`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                            | Source template     | Source color  | Axes / upstream                                                                                                                        |
+| --------------------------------------------- | ------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_melonengelb_1000_175_c`     | `{color_name}`      | `Melonengelb` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgmelonengelb_1000_175_c` | `PETG {color_name}` | `Melonengelb` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_melonengelb_1000_175_c": 250,
-    "dasfilament_petg_petgmelonengelb_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_melonengelb_1000_175_c": "bc6831",
-    "dasfilament_petg_petgmelonengelb_1000_175_c": "FF9A14"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_melonengelb_1000_175_c": 230,
-    "dasfilament_petg_petgmelonengelb_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_melonengelb_1000_175_c": null,
-    "dasfilament_petg_petgmelonengelb_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_melonengelb_1000_175_c": 75,
-    "dasfilament_petg_petgmelonengelb_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_melonengelb_1000_175_c": null,
-    "dasfilament_petg_petgmelonengelb_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_melonengelb_1000_175_c": 250,
+        "dasfilament_petg_petgmelonengelb_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_melonengelb_1000_175_c": "bc6831",
+        "dasfilament_petg_petgmelonengelb_1000_175_c": "FF9A14"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_melonengelb_1000_175_c": 230,
+        "dasfilament_petg_petgmelonengelb_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_melonengelb_1000_175_c": null,
+        "dasfilament_petg_petgmelonengelb_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_melonengelb_1000_175_c": 75,
+        "dasfilament_petg_petgmelonengelb_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_melonengelb_1000_175_c": null,
+        "dasfilament_petg_petgmelonengelb_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -653,50 +593,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_metallicblau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_metallicblau_1000_175_c`|`{color_name}`|`Metallic Blau`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgmetallicblau_1000_175_c`|`PETG {color_name}`|`Metallic Blau`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                             | Source template     | Source color    | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_metallicblau_1000_175_c`     | `{color_name}`      | `Metallic Blau` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgmetallicblau_1000_175_c` | `PETG {color_name}` | `Metallic Blau` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_metallicblau_1000_175_c": 250,
-    "dasfilament_petg_petgmetallicblau_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_metallicblau_1000_175_c": "002f68",
-    "dasfilament_petg_petgmetallicblau_1000_175_c": "0353BA"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_metallicblau_1000_175_c": 230,
-    "dasfilament_petg_petgmetallicblau_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_metallicblau_1000_175_c": null,
-    "dasfilament_petg_petgmetallicblau_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_metallicblau_1000_175_c": 75,
-    "dasfilament_petg_petgmetallicblau_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_metallicblau_1000_175_c": null,
-    "dasfilament_petg_petgmetallicblau_1000_175_c": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "dasfilament_petg_metallicblau_1000_175_c": "glossy",
-    "dasfilament_petg_petgmetallicblau_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_metallicblau_1000_175_c": 250,
+        "dasfilament_petg_petgmetallicblau_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_metallicblau_1000_175_c": "002f68",
+        "dasfilament_petg_petgmetallicblau_1000_175_c": "0353BA"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_metallicblau_1000_175_c": 230,
+        "dasfilament_petg_petgmetallicblau_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_metallicblau_1000_175_c": null,
+        "dasfilament_petg_petgmetallicblau_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_metallicblau_1000_175_c": 75,
+        "dasfilament_petg_petgmetallicblau_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_metallicblau_1000_175_c": null,
+        "dasfilament_petg_petgmetallicblau_1000_175_c": [70, 90]
+    },
+    "finish": {
+        "dasfilament_petg_metallicblau_1000_175_c": "glossy",
+        "dasfilament_petg_petgmetallicblau_1000_175_c": null
+    }
 }
 ```
 
@@ -704,46 +639,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_militr-grn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_militr-grn_1000_175_c`|`{color_name}`|`Militär-Grün`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgmilitr-grn_1000_175_c`|`PETG {color_name}`|`Militär-Grün`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                           | Source template     | Source color   | Axes / upstream                                                                                                                        |
+| -------------------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_militr-grn_1000_175_c`     | `{color_name}`      | `Militär-Grün` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgmilitr-grn_1000_175_c` | `PETG {color_name}` | `Militär-Grün` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_militr-grn_1000_175_c": 250,
-    "dasfilament_petg_petgmilitr-grn_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_militr-grn_1000_175_c": "394807",
-    "dasfilament_petg_petgmilitr-grn_1000_175_c": "6E8451"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_militr-grn_1000_175_c": 230,
-    "dasfilament_petg_petgmilitr-grn_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_militr-grn_1000_175_c": null,
-    "dasfilament_petg_petgmilitr-grn_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_militr-grn_1000_175_c": 75,
-    "dasfilament_petg_petgmilitr-grn_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_militr-grn_1000_175_c": null,
-    "dasfilament_petg_petgmilitr-grn_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_militr-grn_1000_175_c": 250,
+        "dasfilament_petg_petgmilitr-grn_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_militr-grn_1000_175_c": "394807",
+        "dasfilament_petg_petgmilitr-grn_1000_175_c": "6E8451"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_militr-grn_1000_175_c": 230,
+        "dasfilament_petg_petgmilitr-grn_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_militr-grn_1000_175_c": null,
+        "dasfilament_petg_petgmilitr-grn_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_militr-grn_1000_175_c": 75,
+        "dasfilament_petg_petgmilitr-grn_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_militr-grn_1000_175_c": null,
+        "dasfilament_petg_petgmilitr-grn_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -751,46 +681,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_natur_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_natur_1000_175_c`|`{color_name}`|`Natur`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgnatur_1000_175_c`|`PETG {color_name}`|`Natur`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                      | Source template     | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_natur_1000_175_c`     | `{color_name}`      | `Natur`      | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgnatur_1000_175_c` | `PETG {color_name}` | `Natur`      | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_natur_1000_175_c": 250,
-    "dasfilament_petg_petgnatur_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_natur_1000_175_c": "ffffff22",
-    "dasfilament_petg_petgnatur_1000_175_c": "D9D8DE"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_natur_1000_175_c": 230,
-    "dasfilament_petg_petgnatur_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_natur_1000_175_c": null,
-    "dasfilament_petg_petgnatur_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_natur_1000_175_c": 75,
-    "dasfilament_petg_petgnatur_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_natur_1000_175_c": null,
-    "dasfilament_petg_petgnatur_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_natur_1000_175_c": 250,
+        "dasfilament_petg_petgnatur_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_natur_1000_175_c": "ffffff22",
+        "dasfilament_petg_petgnatur_1000_175_c": "D9D8DE"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_natur_1000_175_c": 230,
+        "dasfilament_petg_petgnatur_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_natur_1000_175_c": null,
+        "dasfilament_petg_petgnatur_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_natur_1000_175_c": 75,
+        "dasfilament_petg_petgnatur_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_natur_1000_175_c": null,
+        "dasfilament_petg_petgnatur_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -798,46 +723,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_opalgrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_opalgrn_1000_175_c`|`{color_name}`|`Opalgrün`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
-|`dasfilament_petg_petgopalgrn_1000_175_c`|`PETG {color_name}`|`Opalgrün`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_opalgrn_1000_175_c`     | `{color_name}`      | `Opalgrün`   | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
+| `dasfilament_petg_petgopalgrn_1000_175_c` | `PETG {color_name}` | `Opalgrün`   | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_opalgrn_1000_175_c": 250,
-    "dasfilament_petg_petgopalgrn_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_petg_opalgrn_1000_175_c": "004747",
-    "dasfilament_petg_petgopalgrn_1000_175_c": "008059"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_opalgrn_1000_175_c": 230,
-    "dasfilament_petg_petgopalgrn_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_opalgrn_1000_175_c": null,
-    "dasfilament_petg_petgopalgrn_1000_175_c": [
-      220,
-      250
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_petg_opalgrn_1000_175_c": 75,
-    "dasfilament_petg_petgopalgrn_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_opalgrn_1000_175_c": null,
-    "dasfilament_petg_petgopalgrn_1000_175_c": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_petg_opalgrn_1000_175_c": 250,
+        "dasfilament_petg_petgopalgrn_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_petg_opalgrn_1000_175_c": "004747",
+        "dasfilament_petg_petgopalgrn_1000_175_c": "008059"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_opalgrn_1000_175_c": 230,
+        "dasfilament_petg_petgopalgrn_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_opalgrn_1000_175_c": null,
+        "dasfilament_petg_petgopalgrn_1000_175_c": [220, 250]
+    },
+    "bed_temp": {
+        "dasfilament_petg_opalgrn_1000_175_c": 75,
+        "dasfilament_petg_petgopalgrn_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_opalgrn_1000_175_c": null,
+        "dasfilament_petg_petgopalgrn_1000_175_c": [70, 90]
+    }
 }
 ```
 
@@ -845,46 +765,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_rubinrot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgrubinrot_1000_175_c`|`PETG {color_name}`|`Rubinrot`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_rubinrot_1000_175_c`|`{color_name}`|`Rubinrot`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                         | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgrubinrot_1000_175_c` | `PETG {color_name}` | `Rubinrot`   | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_rubinrot_1000_175_c`     | `{color_name}`      | `Rubinrot`   | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgrubinrot_1000_175_c": null,
-    "dasfilament_petg_rubinrot_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgrubinrot_1000_175_c": "AC1A17",
-    "dasfilament_petg_rubinrot_1000_175_c": "8b2411"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgrubinrot_1000_175_c": null,
-    "dasfilament_petg_rubinrot_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgrubinrot_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_rubinrot_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgrubinrot_1000_175_c": null,
-    "dasfilament_petg_rubinrot_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgrubinrot_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_rubinrot_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgrubinrot_1000_175_c": null,
+        "dasfilament_petg_rubinrot_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgrubinrot_1000_175_c": "AC1A17",
+        "dasfilament_petg_rubinrot_1000_175_c": "8b2411"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgrubinrot_1000_175_c": null,
+        "dasfilament_petg_rubinrot_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgrubinrot_1000_175_c": [220, 250],
+        "dasfilament_petg_rubinrot_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgrubinrot_1000_175_c": null,
+        "dasfilament_petg_rubinrot_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgrubinrot_1000_175_c": [70, 90],
+        "dasfilament_petg_rubinrot_1000_175_c": null
+    }
 }
 ```
 
@@ -892,46 +807,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_saphirblau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgsaphirblau_1000_175_c`|`PETG {color_name}`|`Saphirblau`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_saphirblau_1000_175_c`|`{color_name}`|`Saphirblau`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                           | Source template     | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgsaphirblau_1000_175_c` | `PETG {color_name}` | `Saphirblau` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_saphirblau_1000_175_c`     | `{color_name}`      | `Saphirblau` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgsaphirblau_1000_175_c": null,
-    "dasfilament_petg_saphirblau_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgsaphirblau_1000_175_c": "0353BA",
-    "dasfilament_petg_saphirblau_1000_175_c": "02224d"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgsaphirblau_1000_175_c": null,
-    "dasfilament_petg_saphirblau_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgsaphirblau_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_saphirblau_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgsaphirblau_1000_175_c": null,
-    "dasfilament_petg_saphirblau_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgsaphirblau_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_saphirblau_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgsaphirblau_1000_175_c": null,
+        "dasfilament_petg_saphirblau_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgsaphirblau_1000_175_c": "0353BA",
+        "dasfilament_petg_saphirblau_1000_175_c": "02224d"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgsaphirblau_1000_175_c": null,
+        "dasfilament_petg_saphirblau_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgsaphirblau_1000_175_c": [220, 250],
+        "dasfilament_petg_saphirblau_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgsaphirblau_1000_175_c": null,
+        "dasfilament_petg_saphirblau_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgsaphirblau_1000_175_c": [70, 90],
+        "dasfilament_petg_saphirblau_1000_175_c": null
+    }
 }
 ```
 
@@ -939,46 +849,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_schiefergrau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgschiefergrau_1000_175_c`|`PETG {color_name}`|`Schiefergrau`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_schiefergrau_1000_175_c`|`{color_name}`|`Schiefergrau`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                             | Source template     | Source color   | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------- | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgschiefergrau_1000_175_c` | `PETG {color_name}` | `Schiefergrau` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_schiefergrau_1000_175_c`     | `{color_name}`      | `Schiefergrau` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgschiefergrau_1000_175_c": null,
-    "dasfilament_petg_schiefergrau_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgschiefergrau_1000_175_c": "5A696C",
-    "dasfilament_petg_schiefergrau_1000_175_c": "484848"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgschiefergrau_1000_175_c": null,
-    "dasfilament_petg_schiefergrau_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgschiefergrau_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_schiefergrau_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgschiefergrau_1000_175_c": null,
-    "dasfilament_petg_schiefergrau_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgschiefergrau_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_schiefergrau_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgschiefergrau_1000_175_c": null,
+        "dasfilament_petg_schiefergrau_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgschiefergrau_1000_175_c": "5A696C",
+        "dasfilament_petg_schiefergrau_1000_175_c": "484848"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgschiefergrau_1000_175_c": null,
+        "dasfilament_petg_schiefergrau_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgschiefergrau_1000_175_c": [220, 250],
+        "dasfilament_petg_schiefergrau_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgschiefergrau_1000_175_c": null,
+        "dasfilament_petg_schiefergrau_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgschiefergrau_1000_175_c": [70, 90],
+        "dasfilament_petg_schiefergrau_1000_175_c": null
+    }
 }
 ```
 
@@ -986,42 +891,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_schwarz_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgschwarz_1000_175_c`|`PETG {color_name}`|`Schwarz`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_schwarz_1000_175_c`|`{color_name}`|`Schwarz`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                        | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgschwarz_1000_175_c` | `PETG {color_name}` | `Schwarz`    | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_schwarz_1000_175_c`     | `{color_name}`      | `Schwarz`    | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgschwarz_1000_175_c": null,
-    "dasfilament_petg_schwarz_1000_175_c": 250
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgschwarz_1000_175_c": null,
-    "dasfilament_petg_schwarz_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgschwarz_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_schwarz_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgschwarz_1000_175_c": null,
-    "dasfilament_petg_schwarz_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgschwarz_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_schwarz_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgschwarz_1000_175_c": null,
+        "dasfilament_petg_schwarz_1000_175_c": 250
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgschwarz_1000_175_c": null,
+        "dasfilament_petg_schwarz_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgschwarz_1000_175_c": [220, 250],
+        "dasfilament_petg_schwarz_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgschwarz_1000_175_c": null,
+        "dasfilament_petg_schwarz_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgschwarz_1000_175_c": [70, 90],
+        "dasfilament_petg_schwarz_1000_175_c": null
+    }
 }
 ```
 
@@ -1029,50 +929,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_silber_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgsilber_1000_175_c`|`PETG {color_name}`|`Silber`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_silber_1000_175_c`|`{color_name}`|`Silber`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                       | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgsilber_1000_175_c` | `PETG {color_name}` | `Silber`     | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_silber_1000_175_c`     | `{color_name}`      | `Silber`     | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgsilber_1000_175_c": null,
-    "dasfilament_petg_silber_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgsilber_1000_175_c": "A8B0BD",
-    "dasfilament_petg_silber_1000_175_c": "bdbdbd"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgsilber_1000_175_c": null,
-    "dasfilament_petg_silber_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgsilber_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_silber_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgsilber_1000_175_c": null,
-    "dasfilament_petg_silber_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgsilber_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_silber_1000_175_c": null
-  },
-  "finish": {
-    "dasfilament_petg_petgsilber_1000_175_c": null,
-    "dasfilament_petg_silber_1000_175_c": "glossy"
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgsilber_1000_175_c": null,
+        "dasfilament_petg_silber_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgsilber_1000_175_c": "A8B0BD",
+        "dasfilament_petg_silber_1000_175_c": "bdbdbd"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgsilber_1000_175_c": null,
+        "dasfilament_petg_silber_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgsilber_1000_175_c": [220, 250],
+        "dasfilament_petg_silber_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgsilber_1000_175_c": null,
+        "dasfilament_petg_silber_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgsilber_1000_175_c": [70, 90],
+        "dasfilament_petg_silber_1000_175_c": null
+    },
+    "finish": {
+        "dasfilament_petg_petgsilber_1000_175_c": null,
+        "dasfilament_petg_silber_1000_175_c": "glossy"
+    }
 }
 ```
 
@@ -1080,46 +975,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_sturmgrau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgsturmgrau_1000_175_c`|`PETG {color_name}`|`Sturmgrau`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_sturmgrau_1000_175_c`|`{color_name}`|`Sturmgrau`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                          | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgsturmgrau_1000_175_c` | `PETG {color_name}` | `Sturmgrau`  | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_sturmgrau_1000_175_c`     | `{color_name}`      | `Sturmgrau`  | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgsturmgrau_1000_175_c": null,
-    "dasfilament_petg_sturmgrau_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgsturmgrau_1000_175_c": "808080",
-    "dasfilament_petg_sturmgrau_1000_175_c": "434343"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgsturmgrau_1000_175_c": null,
-    "dasfilament_petg_sturmgrau_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgsturmgrau_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_sturmgrau_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgsturmgrau_1000_175_c": null,
-    "dasfilament_petg_sturmgrau_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgsturmgrau_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_sturmgrau_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgsturmgrau_1000_175_c": null,
+        "dasfilament_petg_sturmgrau_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgsturmgrau_1000_175_c": "808080",
+        "dasfilament_petg_sturmgrau_1000_175_c": "434343"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgsturmgrau_1000_175_c": null,
+        "dasfilament_petg_sturmgrau_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgsturmgrau_1000_175_c": [220, 250],
+        "dasfilament_petg_sturmgrau_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgsturmgrau_1000_175_c": null,
+        "dasfilament_petg_sturmgrau_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgsturmgrau_1000_175_c": [70, 90],
+        "dasfilament_petg_sturmgrau_1000_175_c": null
+    }
 }
 ```
 
@@ -1127,46 +1017,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_transluzentneongelb_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgtransluzentneongelb_1000_175_c`|`PETG {color_name}`|`Transluzent Neongelb`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_transluzentneongelb_1000_175_c`|`{color_name}`|`Transluzent Neongelb`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                                    | Source template     | Source color           | Axes / upstream                                                                                                                        |
+| ----------------------------------------------------- | ------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgtransluzentneongelb_1000_175_c` | `PETG {color_name}` | `Transluzent Neongelb` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_transluzentneongelb_1000_175_c`     | `{color_name}`      | `Transluzent Neongelb` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgtransluzentneongelb_1000_175_c": null,
-    "dasfilament_petg_transluzentneongelb_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgtransluzentneongelb_1000_175_c": "E4FF33",
-    "dasfilament_petg_transluzentneongelb_1000_175_c": "e6ff0088"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgtransluzentneongelb_1000_175_c": null,
-    "dasfilament_petg_transluzentneongelb_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgtransluzentneongelb_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_transluzentneongelb_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgtransluzentneongelb_1000_175_c": null,
-    "dasfilament_petg_transluzentneongelb_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgtransluzentneongelb_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_transluzentneongelb_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgtransluzentneongelb_1000_175_c": null,
+        "dasfilament_petg_transluzentneongelb_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgtransluzentneongelb_1000_175_c": "E4FF33",
+        "dasfilament_petg_transluzentneongelb_1000_175_c": "e6ff0088"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgtransluzentneongelb_1000_175_c": null,
+        "dasfilament_petg_transluzentneongelb_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgtransluzentneongelb_1000_175_c": [220, 250],
+        "dasfilament_petg_transluzentneongelb_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgtransluzentneongelb_1000_175_c": null,
+        "dasfilament_petg_transluzentneongelb_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgtransluzentneongelb_1000_175_c": [70, 90],
+        "dasfilament_petg_transluzentneongelb_1000_175_c": null
+    }
 }
 ```
 
@@ -1174,46 +1059,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_transluzentneongrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgtransluzentneongrn_1000_175_c`|`PETG {color_name}`|`Transluzent Neongrün`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_transluzentneongrn_1000_175_c`|`{color_name}`|`Transluzent Neongrün`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                                   | Source template     | Source color           | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgtransluzentneongrn_1000_175_c` | `PETG {color_name}` | `Transluzent Neongrün` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_transluzentneongrn_1000_175_c`     | `{color_name}`      | `Transluzent Neongrün` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgtransluzentneongrn_1000_175_c": null,
-    "dasfilament_petg_transluzentneongrn_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgtransluzentneongrn_1000_175_c": "70FA00",
-    "dasfilament_petg_transluzentneongrn_1000_175_c": "00ff3388"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgtransluzentneongrn_1000_175_c": null,
-    "dasfilament_petg_transluzentneongrn_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgtransluzentneongrn_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_transluzentneongrn_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgtransluzentneongrn_1000_175_c": null,
-    "dasfilament_petg_transluzentneongrn_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgtransluzentneongrn_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_transluzentneongrn_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgtransluzentneongrn_1000_175_c": null,
+        "dasfilament_petg_transluzentneongrn_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgtransluzentneongrn_1000_175_c": "70FA00",
+        "dasfilament_petg_transluzentneongrn_1000_175_c": "00ff3388"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgtransluzentneongrn_1000_175_c": null,
+        "dasfilament_petg_transluzentneongrn_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgtransluzentneongrn_1000_175_c": [220, 250],
+        "dasfilament_petg_transluzentneongrn_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgtransluzentneongrn_1000_175_c": null,
+        "dasfilament_petg_transluzentneongrn_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgtransluzentneongrn_1000_175_c": [70, 90],
+        "dasfilament_petg_transluzentneongrn_1000_175_c": null
+    }
 }
 ```
 
@@ -1221,46 +1101,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_transparentblau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgtransparentblau_1000_175_c`|`PETG {color_name}`|`Transparent Blau`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_transparentblau_1000_175_c`|`{color_name}`|`Transparent Blau`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                                | Source template     | Source color       | Axes / upstream                                                                                                                        |
+| ------------------------------------------------- | ------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgtransparentblau_1000_175_c` | `PETG {color_name}` | `Transparent Blau` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_transparentblau_1000_175_c`     | `{color_name}`      | `Transparent Blau` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgtransparentblau_1000_175_c": null,
-    "dasfilament_petg_transparentblau_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgtransparentblau_1000_175_c": "0353BA",
-    "dasfilament_petg_transparentblau_1000_175_c": "2437b922"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgtransparentblau_1000_175_c": null,
-    "dasfilament_petg_transparentblau_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgtransparentblau_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_transparentblau_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgtransparentblau_1000_175_c": null,
-    "dasfilament_petg_transparentblau_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgtransparentblau_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_transparentblau_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgtransparentblau_1000_175_c": null,
+        "dasfilament_petg_transparentblau_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgtransparentblau_1000_175_c": "0353BA",
+        "dasfilament_petg_transparentblau_1000_175_c": "2437b922"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgtransparentblau_1000_175_c": null,
+        "dasfilament_petg_transparentblau_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgtransparentblau_1000_175_c": [220, 250],
+        "dasfilament_petg_transparentblau_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgtransparentblau_1000_175_c": null,
+        "dasfilament_petg_transparentblau_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgtransparentblau_1000_175_c": [70, 90],
+        "dasfilament_petg_transparentblau_1000_175_c": null
+    }
 }
 ```
 
@@ -1268,46 +1143,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_transparentneongrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgtransparentneongrn_1000_175_c`|`PETG {color_name}`|`Transparent Neongrün`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_transparentneongrn_1000_175_c`|`{color_name}`|`Transparent Neongrün`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                                   | Source template     | Source color           | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgtransparentneongrn_1000_175_c` | `PETG {color_name}` | `Transparent Neongrün` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_transparentneongrn_1000_175_c`     | `{color_name}`      | `Transparent Neongrün` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgtransparentneongrn_1000_175_c": null,
-    "dasfilament_petg_transparentneongrn_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgtransparentneongrn_1000_175_c": "06B100",
-    "dasfilament_petg_transparentneongrn_1000_175_c": "00ff3322"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgtransparentneongrn_1000_175_c": null,
-    "dasfilament_petg_transparentneongrn_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgtransparentneongrn_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_transparentneongrn_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgtransparentneongrn_1000_175_c": null,
-    "dasfilament_petg_transparentneongrn_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgtransparentneongrn_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_transparentneongrn_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgtransparentneongrn_1000_175_c": null,
+        "dasfilament_petg_transparentneongrn_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgtransparentneongrn_1000_175_c": "06B100",
+        "dasfilament_petg_transparentneongrn_1000_175_c": "00ff3322"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgtransparentneongrn_1000_175_c": null,
+        "dasfilament_petg_transparentneongrn_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgtransparentneongrn_1000_175_c": [220, 250],
+        "dasfilament_petg_transparentneongrn_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgtransparentneongrn_1000_175_c": null,
+        "dasfilament_petg_transparentneongrn_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgtransparentneongrn_1000_175_c": [70, 90],
+        "dasfilament_petg_transparentneongrn_1000_175_c": null
+    }
 }
 ```
 
@@ -1315,46 +1185,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_transparentrot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgtransparentrot_1000_175_c`|`PETG {color_name}`|`Transparent Rot`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_transparentrot_1000_175_c`|`{color_name}`|`Transparent Rot`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                               | Source template     | Source color      | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgtransparentrot_1000_175_c` | `PETG {color_name}` | `Transparent Rot` | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_transparentrot_1000_175_c`     | `{color_name}`      | `Transparent Rot` | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgtransparentrot_1000_175_c": null,
-    "dasfilament_petg_transparentrot_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgtransparentrot_1000_175_c": "AC1A17",
-    "dasfilament_petg_transparentrot_1000_175_c": "be000022"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgtransparentrot_1000_175_c": null,
-    "dasfilament_petg_transparentrot_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgtransparentrot_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_transparentrot_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgtransparentrot_1000_175_c": null,
-    "dasfilament_petg_transparentrot_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgtransparentrot_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_transparentrot_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgtransparentrot_1000_175_c": null,
+        "dasfilament_petg_transparentrot_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgtransparentrot_1000_175_c": "AC1A17",
+        "dasfilament_petg_transparentrot_1000_175_c": "be000022"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgtransparentrot_1000_175_c": null,
+        "dasfilament_petg_transparentrot_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgtransparentrot_1000_175_c": [220, 250],
+        "dasfilament_petg_transparentrot_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgtransparentrot_1000_175_c": null,
+        "dasfilament_petg_transparentrot_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgtransparentrot_1000_175_c": [70, 90],
+        "dasfilament_petg_transparentrot_1000_175_c": null
+    }
 }
 ```
 
@@ -1362,46 +1227,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_petg_wei_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_petg_petgwei_1000_175_c`|`PETG {color_name}`|`Weiß`|{"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False|
-|`dasfilament_petg_wei_1000_175_c`|`{color_name}`|`Weiß`|{"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_petg_petgwei_1000_175_c` | `PETG {color_name}` | `Weiß`       | {"source_file": "dasfilament.json", "definition_index": 4, "weights": 1, "diameters": 1, "colors": 30, "compiled_records": 30} / False |
+| `dasfilament_petg_wei_1000_175_c`     | `{color_name}`      | `Weiß`       | {"source_file": "dasfilament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 29, "compiled_records": 29} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_petg_petgwei_1000_175_c": null,
-    "dasfilament_petg_wei_1000_175_c": 250
-  },
-  "color_hex": {
-    "dasfilament_petg_petgwei_1000_175_c": "FFFFFF",
-    "dasfilament_petg_wei_1000_175_c": "ffffff"
-  },
-  "extruder_temp": {
-    "dasfilament_petg_petgwei_1000_175_c": null,
-    "dasfilament_petg_wei_1000_175_c": 230
-  },
-  "extruder_temp_range": {
-    "dasfilament_petg_petgwei_1000_175_c": [
-      220,
-      250
-    ],
-    "dasfilament_petg_wei_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_petg_petgwei_1000_175_c": null,
-    "dasfilament_petg_wei_1000_175_c": 75
-  },
-  "bed_temp_range": {
-    "dasfilament_petg_petgwei_1000_175_c": [
-      70,
-      90
-    ],
-    "dasfilament_petg_wei_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_petg_petgwei_1000_175_c": null,
+        "dasfilament_petg_wei_1000_175_c": 250
+    },
+    "color_hex": {
+        "dasfilament_petg_petgwei_1000_175_c": "FFFFFF",
+        "dasfilament_petg_wei_1000_175_c": "ffffff"
+    },
+    "extruder_temp": {
+        "dasfilament_petg_petgwei_1000_175_c": null,
+        "dasfilament_petg_wei_1000_175_c": 230
+    },
+    "extruder_temp_range": {
+        "dasfilament_petg_petgwei_1000_175_c": [220, 250],
+        "dasfilament_petg_wei_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_petg_petgwei_1000_175_c": null,
+        "dasfilament_petg_wei_1000_175_c": 75
+    },
+    "bed_temp_range": {
+        "dasfilament_petg_petgwei_1000_175_c": [70, 90],
+        "dasfilament_petg_wei_1000_175_c": null
+    }
 }
 ```
 
@@ -1409,50 +1269,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_anthrazitv2_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_anthrazitv2_1000_175_c`|`{color_name}`|`Anthrazit V2`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plaanthrazitv2_1000_175_c`|`PLA {color_name}`|`Anthrazit V2`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                          | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_anthrazitv2_1000_175_c`    | `{color_name}`     | `Anthrazit V2` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plaanthrazitv2_1000_175_c` | `PLA {color_name}` | `Anthrazit V2` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": 212,
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": "313131",
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": "6A6C6E"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": 220,
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": null,
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": 60,
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": null,
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "dasfilament_pla_anthrazitv2_1000_175_c": "glossy",
-    "dasfilament_pla_plaanthrazitv2_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": 212,
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": "313131",
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": "6A6C6E"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": 220,
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": null,
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": 60,
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": null,
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": [50, 70]
+    },
+    "finish": {
+        "dasfilament_pla_anthrazitv2_1000_175_c": "glossy",
+        "dasfilament_pla_plaanthrazitv2_1000_175_c": null
+    }
 }
 ```
 
@@ -1460,50 +1315,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_bronze_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_bronze_1000_175_c`|`{color_name}`|`Bronze`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plabronze_1000_175_c`|`PLA {color_name}`|`Bronze`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_bronze_1000_175_c`    | `{color_name}`     | `Bronze`     | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plabronze_1000_175_c` | `PLA {color_name}` | `Bronze`     | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_bronze_1000_175_c": 212,
-    "dasfilament_pla_plabronze_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_bronze_1000_175_c": "3a2918",
-    "dasfilament_pla_plabronze_1000_175_c": "805F3C"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_bronze_1000_175_c": 220,
-    "dasfilament_pla_plabronze_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_bronze_1000_175_c": null,
-    "dasfilament_pla_plabronze_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_bronze_1000_175_c": 60,
-    "dasfilament_pla_plabronze_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_bronze_1000_175_c": null,
-    "dasfilament_pla_plabronze_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "dasfilament_pla_bronze_1000_175_c": "glossy",
-    "dasfilament_pla_plabronze_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_bronze_1000_175_c": 212,
+        "dasfilament_pla_plabronze_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_bronze_1000_175_c": "3a2918",
+        "dasfilament_pla_plabronze_1000_175_c": "805F3C"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_bronze_1000_175_c": 220,
+        "dasfilament_pla_plabronze_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_bronze_1000_175_c": null,
+        "dasfilament_pla_plabronze_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_bronze_1000_175_c": 60,
+        "dasfilament_pla_plabronze_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_bronze_1000_175_c": null,
+        "dasfilament_pla_plabronze_1000_175_c": [50, 70]
+    },
+    "finish": {
+        "dasfilament_pla_bronze_1000_175_c": "glossy",
+        "dasfilament_pla_plabronze_1000_175_c": null
+    }
 }
 ```
 
@@ -1511,46 +1361,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `dasfilament_pla_dasfilamentgrn_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_dasfilamentgrn_1000_175_c`|`{color_name}`|`DAS FILAMENT Grün`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plagrn_1000_175_c`|`PLA {color_name}`|`Grün`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-
-
+| ID                                          | Source template    | Source color        | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------ | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_dasfilamentgrn_1000_175_c` | `{color_name}`     | `DAS FILAMENT Grün` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plagrn_1000_175_c`         | `PLA {color_name}` | `Grün`              | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_dasfilamentgrn_1000_175_c": 212,
-    "dasfilament_pla_plagrn_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_dasfilamentgrn_1000_175_c": "85ff58",
-    "dasfilament_pla_plagrn_1000_175_c": "7FE200"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_dasfilamentgrn_1000_175_c": 220,
-    "dasfilament_pla_plagrn_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_dasfilamentgrn_1000_175_c": null,
-    "dasfilament_pla_plagrn_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_dasfilamentgrn_1000_175_c": 60,
-    "dasfilament_pla_plagrn_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_dasfilamentgrn_1000_175_c": null,
-    "dasfilament_pla_plagrn_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_dasfilamentgrn_1000_175_c": 212,
+        "dasfilament_pla_plagrn_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_dasfilamentgrn_1000_175_c": "85ff58",
+        "dasfilament_pla_plagrn_1000_175_c": "7FE200"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_dasfilamentgrn_1000_175_c": 220,
+        "dasfilament_pla_plagrn_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_dasfilamentgrn_1000_175_c": null,
+        "dasfilament_pla_plagrn_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_dasfilamentgrn_1000_175_c": 60,
+        "dasfilament_pla_plagrn_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_dasfilamentgrn_1000_175_c": null,
+        "dasfilament_pla_plagrn_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1558,46 +1401,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_feuerrot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_feuerrot_1000_175_c`|`{color_name}`|`Feuerrot`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plafeuerrot_1000_175_c`|`PLA {color_name}`|`Feuerrot`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                       | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_feuerrot_1000_175_c`    | `{color_name}`     | `Feuerrot`   | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plafeuerrot_1000_175_c` | `PLA {color_name}` | `Feuerrot`   | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_feuerrot_1000_175_c": 212,
-    "dasfilament_pla_plafeuerrot_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_feuerrot_1000_175_c": "d81919",
-    "dasfilament_pla_plafeuerrot_1000_175_c": "EC0000"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_feuerrot_1000_175_c": 220,
-    "dasfilament_pla_plafeuerrot_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_feuerrot_1000_175_c": null,
-    "dasfilament_pla_plafeuerrot_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_feuerrot_1000_175_c": 60,
-    "dasfilament_pla_plafeuerrot_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_feuerrot_1000_175_c": null,
-    "dasfilament_pla_plafeuerrot_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_feuerrot_1000_175_c": 212,
+        "dasfilament_pla_plafeuerrot_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_feuerrot_1000_175_c": "d81919",
+        "dasfilament_pla_plafeuerrot_1000_175_c": "EC0000"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_feuerrot_1000_175_c": 220,
+        "dasfilament_pla_plafeuerrot_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_feuerrot_1000_175_c": null,
+        "dasfilament_pla_plafeuerrot_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_feuerrot_1000_175_c": 60,
+        "dasfilament_pla_plafeuerrot_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_feuerrot_1000_175_c": null,
+        "dasfilament_pla_plafeuerrot_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1605,50 +1443,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_goldv2_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_goldv2_1000_175_c`|`{color_name}`|`Gold V2`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plagoldv2_1000_175_c`|`PLA {color_name}`|`Gold V2`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_goldv2_1000_175_c`    | `{color_name}`     | `Gold V2`    | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plagoldv2_1000_175_c` | `PLA {color_name}` | `Gold V2`    | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_goldv2_1000_175_c": 212,
-    "dasfilament_pla_plagoldv2_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_goldv2_1000_175_c": "dddd00",
-    "dasfilament_pla_plagoldv2_1000_175_c": "AF7D00"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_goldv2_1000_175_c": 220,
-    "dasfilament_pla_plagoldv2_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_goldv2_1000_175_c": null,
-    "dasfilament_pla_plagoldv2_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_goldv2_1000_175_c": 60,
-    "dasfilament_pla_plagoldv2_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_goldv2_1000_175_c": null,
-    "dasfilament_pla_plagoldv2_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "dasfilament_pla_goldv2_1000_175_c": "glossy",
-    "dasfilament_pla_plagoldv2_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_goldv2_1000_175_c": 212,
+        "dasfilament_pla_plagoldv2_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_goldv2_1000_175_c": "dddd00",
+        "dasfilament_pla_plagoldv2_1000_175_c": "AF7D00"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_goldv2_1000_175_c": 220,
+        "dasfilament_pla_plagoldv2_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_goldv2_1000_175_c": null,
+        "dasfilament_pla_plagoldv2_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_goldv2_1000_175_c": 60,
+        "dasfilament_pla_plagoldv2_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_goldv2_1000_175_c": null,
+        "dasfilament_pla_plagoldv2_1000_175_c": [50, 70]
+    },
+    "finish": {
+        "dasfilament_pla_goldv2_1000_175_c": "glossy",
+        "dasfilament_pla_plagoldv2_1000_175_c": null
+    }
 }
 ```
 
@@ -1656,46 +1489,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_grasgrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_grasgrn_1000_175_c`|`{color_name}`|`Grasgrün`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plagrasgrn_1000_175_c`|`PLA {color_name}`|`Grasgrün`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_grasgrn_1000_175_c`    | `{color_name}`     | `Grasgrün`   | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plagrasgrn_1000_175_c` | `PLA {color_name}` | `Grasgrün`   | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_grasgrn_1000_175_c": 212,
-    "dasfilament_pla_plagrasgrn_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_grasgrn_1000_175_c": "35934b",
-    "dasfilament_pla_plagrasgrn_1000_175_c": "26A648"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_grasgrn_1000_175_c": 220,
-    "dasfilament_pla_plagrasgrn_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_grasgrn_1000_175_c": null,
-    "dasfilament_pla_plagrasgrn_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_grasgrn_1000_175_c": 60,
-    "dasfilament_pla_plagrasgrn_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_grasgrn_1000_175_c": null,
-    "dasfilament_pla_plagrasgrn_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_grasgrn_1000_175_c": 212,
+        "dasfilament_pla_plagrasgrn_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_grasgrn_1000_175_c": "35934b",
+        "dasfilament_pla_plagrasgrn_1000_175_c": "26A648"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_grasgrn_1000_175_c": 220,
+        "dasfilament_pla_plagrasgrn_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_grasgrn_1000_175_c": null,
+        "dasfilament_pla_plagrasgrn_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_grasgrn_1000_175_c": 60,
+        "dasfilament_pla_plagrasgrn_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_grasgrn_1000_175_c": null,
+        "dasfilament_pla_plagrasgrn_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1703,46 +1531,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_grau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_grau_1000_175_c`|`{color_name}`|`Grau`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plagrau_1000_175_c`|`PLA {color_name}`|`Grau`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                   | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_grau_1000_175_c`    | `{color_name}`     | `Grau`       | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plagrau_1000_175_c` | `PLA {color_name}` | `Grau`       | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_grau_1000_175_c": 212,
-    "dasfilament_pla_plagrau_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_grau_1000_175_c": "797979",
-    "dasfilament_pla_plagrau_1000_175_c": "A2AAAD"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_grau_1000_175_c": 220,
-    "dasfilament_pla_plagrau_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_grau_1000_175_c": null,
-    "dasfilament_pla_plagrau_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_grau_1000_175_c": 60,
-    "dasfilament_pla_plagrau_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_grau_1000_175_c": null,
-    "dasfilament_pla_plagrau_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_grau_1000_175_c": 212,
+        "dasfilament_pla_plagrau_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_grau_1000_175_c": "797979",
+        "dasfilament_pla_plagrau_1000_175_c": "A2AAAD"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_grau_1000_175_c": 220,
+        "dasfilament_pla_plagrau_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_grau_1000_175_c": null,
+        "dasfilament_pla_plagrau_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_grau_1000_175_c": 60,
+        "dasfilament_pla_plagrau_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_grau_1000_175_c": null,
+        "dasfilament_pla_plagrau_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1750,46 +1573,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_himmelblau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_himmelblau_1000_175_c`|`{color_name}`|`Himmelblau`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plahimmelblau_1000_175_c`|`PLA {color_name}`|`Himmelblau`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_himmelblau_1000_175_c`    | `{color_name}`     | `Himmelblau` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plahimmelblau_1000_175_c` | `PLA {color_name}` | `Himmelblau` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_himmelblau_1000_175_c": 212,
-    "dasfilament_pla_plahimmelblau_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_himmelblau_1000_175_c": "1361ab",
-    "dasfilament_pla_plahimmelblau_1000_175_c": "0099E6"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_himmelblau_1000_175_c": 220,
-    "dasfilament_pla_plahimmelblau_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_himmelblau_1000_175_c": null,
-    "dasfilament_pla_plahimmelblau_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_himmelblau_1000_175_c": 60,
-    "dasfilament_pla_plahimmelblau_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_himmelblau_1000_175_c": null,
-    "dasfilament_pla_plahimmelblau_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_himmelblau_1000_175_c": 212,
+        "dasfilament_pla_plahimmelblau_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_himmelblau_1000_175_c": "1361ab",
+        "dasfilament_pla_plahimmelblau_1000_175_c": "0099E6"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_himmelblau_1000_175_c": 220,
+        "dasfilament_pla_plahimmelblau_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_himmelblau_1000_175_c": null,
+        "dasfilament_pla_plahimmelblau_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_himmelblau_1000_175_c": 60,
+        "dasfilament_pla_plahimmelblau_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_himmelblau_1000_175_c": null,
+        "dasfilament_pla_plahimmelblau_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1797,46 +1615,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_kastanienbraun_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_kastanienbraun_1000_175_c`|`{color_name}`|`Kastanienbraun`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plakastanienbraun_1000_175_c`|`PLA {color_name}`|`Kastanienbraun`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                             | Source template    | Source color     | Axes / upstream                                                                                                                        |
+| ---------------------------------------------- | ------------------ | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_kastanienbraun_1000_175_c`    | `{color_name}`     | `Kastanienbraun` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plakastanienbraun_1000_175_c` | `PLA {color_name}` | `Kastanienbraun` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_kastanienbraun_1000_175_c": 212,
-    "dasfilament_pla_plakastanienbraun_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_kastanienbraun_1000_175_c": "6a1904",
-    "dasfilament_pla_plakastanienbraun_1000_175_c": "9A491A"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_kastanienbraun_1000_175_c": 220,
-    "dasfilament_pla_plakastanienbraun_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_kastanienbraun_1000_175_c": null,
-    "dasfilament_pla_plakastanienbraun_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_kastanienbraun_1000_175_c": 60,
-    "dasfilament_pla_plakastanienbraun_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_kastanienbraun_1000_175_c": null,
-    "dasfilament_pla_plakastanienbraun_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_kastanienbraun_1000_175_c": 212,
+        "dasfilament_pla_plakastanienbraun_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_kastanienbraun_1000_175_c": "6a1904",
+        "dasfilament_pla_plakastanienbraun_1000_175_c": "9A491A"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_kastanienbraun_1000_175_c": 220,
+        "dasfilament_pla_plakastanienbraun_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_kastanienbraun_1000_175_c": null,
+        "dasfilament_pla_plakastanienbraun_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_kastanienbraun_1000_175_c": 60,
+        "dasfilament_pla_plakastanienbraun_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_kastanienbraun_1000_175_c": null,
+        "dasfilament_pla_plakastanienbraun_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1844,46 +1657,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_kirschrot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_kirschrot_1000_175_c`|`{color_name}`|`Kirschrot`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plakirschrot_1000_175_c`|`PLA {color_name}`|`Kirschrot`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_kirschrot_1000_175_c`    | `{color_name}`     | `Kirschrot`  | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plakirschrot_1000_175_c` | `PLA {color_name}` | `Kirschrot`  | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_kirschrot_1000_175_c": 212,
-    "dasfilament_pla_plakirschrot_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_kirschrot_1000_175_c": "e70000",
-    "dasfilament_pla_plakirschrot_1000_175_c": "EC0000"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_kirschrot_1000_175_c": 220,
-    "dasfilament_pla_plakirschrot_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_kirschrot_1000_175_c": null,
-    "dasfilament_pla_plakirschrot_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_kirschrot_1000_175_c": 60,
-    "dasfilament_pla_plakirschrot_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_kirschrot_1000_175_c": null,
-    "dasfilament_pla_plakirschrot_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_kirschrot_1000_175_c": 212,
+        "dasfilament_pla_plakirschrot_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_kirschrot_1000_175_c": "e70000",
+        "dasfilament_pla_plakirschrot_1000_175_c": "EC0000"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_kirschrot_1000_175_c": 220,
+        "dasfilament_pla_plakirschrot_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_kirschrot_1000_175_c": null,
+        "dasfilament_pla_plakirschrot_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_kirschrot_1000_175_c": 60,
+        "dasfilament_pla_plakirschrot_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_kirschrot_1000_175_c": null,
+        "dasfilament_pla_plakirschrot_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1891,46 +1699,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_knigsblau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_knigsblau_1000_175_c`|`{color_name}`|`Königsblau`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plaknigsblau_1000_175_c`|`PLA {color_name}`|`Königsblau`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_knigsblau_1000_175_c`    | `{color_name}`     | `Königsblau` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plaknigsblau_1000_175_c` | `PLA {color_name}` | `Königsblau` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_knigsblau_1000_175_c": 212,
-    "dasfilament_pla_plaknigsblau_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_knigsblau_1000_175_c": "040ea3",
-    "dasfilament_pla_plaknigsblau_1000_175_c": "0353BA"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_knigsblau_1000_175_c": 220,
-    "dasfilament_pla_plaknigsblau_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_knigsblau_1000_175_c": null,
-    "dasfilament_pla_plaknigsblau_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_knigsblau_1000_175_c": 60,
-    "dasfilament_pla_plaknigsblau_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_knigsblau_1000_175_c": null,
-    "dasfilament_pla_plaknigsblau_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_knigsblau_1000_175_c": 212,
+        "dasfilament_pla_plaknigsblau_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_knigsblau_1000_175_c": "040ea3",
+        "dasfilament_pla_plaknigsblau_1000_175_c": "0353BA"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_knigsblau_1000_175_c": 220,
+        "dasfilament_pla_plaknigsblau_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_knigsblau_1000_175_c": null,
+        "dasfilament_pla_plaknigsblau_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_knigsblau_1000_175_c": 60,
+        "dasfilament_pla_plaknigsblau_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_knigsblau_1000_175_c": null,
+        "dasfilament_pla_plaknigsblau_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1938,46 +1741,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_magenta_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_magenta_1000_175_c`|`{color_name}`|`Magenta`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plamagenta_1000_175_c`|`PLA {color_name}`|`Magenta`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_magenta_1000_175_c`    | `{color_name}`     | `Magenta`    | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plamagenta_1000_175_c` | `PLA {color_name}` | `Magenta`    | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_magenta_1000_175_c": 212,
-    "dasfilament_pla_plamagenta_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_magenta_1000_175_c": "ca004d",
-    "dasfilament_pla_plamagenta_1000_175_c": "F14147"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_magenta_1000_175_c": 220,
-    "dasfilament_pla_plamagenta_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_magenta_1000_175_c": null,
-    "dasfilament_pla_plamagenta_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_magenta_1000_175_c": 60,
-    "dasfilament_pla_plamagenta_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_magenta_1000_175_c": null,
-    "dasfilament_pla_plamagenta_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_magenta_1000_175_c": 212,
+        "dasfilament_pla_plamagenta_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_magenta_1000_175_c": "ca004d",
+        "dasfilament_pla_plamagenta_1000_175_c": "F14147"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_magenta_1000_175_c": 220,
+        "dasfilament_pla_plamagenta_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_magenta_1000_175_c": null,
+        "dasfilament_pla_plamagenta_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_magenta_1000_175_c": 60,
+        "dasfilament_pla_plamagenta_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_magenta_1000_175_c": null,
+        "dasfilament_pla_plamagenta_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -1985,50 +1783,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_metallicrot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_metallicrot_1000_175_c`|`{color_name}`|`Metallic Rot`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_plametallicrot_1000_175_c`|`PLA {color_name}`|`Metallic Rot`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                          | Source template    | Source color   | Axes / upstream                                                                                                                        |
+| ------------------------------------------- | ------------------ | -------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_metallicrot_1000_175_c`    | `{color_name}`     | `Metallic Rot` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_plametallicrot_1000_175_c` | `PLA {color_name}` | `Metallic Rot` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_metallicrot_1000_175_c": 212,
-    "dasfilament_pla_plametallicrot_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_metallicrot_1000_175_c": "b11111",
-    "dasfilament_pla_plametallicrot_1000_175_c": "AC1A17"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_metallicrot_1000_175_c": 220,
-    "dasfilament_pla_plametallicrot_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_metallicrot_1000_175_c": null,
-    "dasfilament_pla_plametallicrot_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_metallicrot_1000_175_c": 60,
-    "dasfilament_pla_plametallicrot_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_metallicrot_1000_175_c": null,
-    "dasfilament_pla_plametallicrot_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "dasfilament_pla_metallicrot_1000_175_c": "glossy",
-    "dasfilament_pla_plametallicrot_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_metallicrot_1000_175_c": 212,
+        "dasfilament_pla_plametallicrot_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_metallicrot_1000_175_c": "b11111",
+        "dasfilament_pla_plametallicrot_1000_175_c": "AC1A17"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_metallicrot_1000_175_c": 220,
+        "dasfilament_pla_plametallicrot_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_metallicrot_1000_175_c": null,
+        "dasfilament_pla_plametallicrot_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_metallicrot_1000_175_c": 60,
+        "dasfilament_pla_plametallicrot_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_metallicrot_1000_175_c": null,
+        "dasfilament_pla_plametallicrot_1000_175_c": [50, 70]
+    },
+    "finish": {
+        "dasfilament_pla_metallicrot_1000_175_c": "glossy",
+        "dasfilament_pla_plametallicrot_1000_175_c": null
+    }
 }
 ```
 
@@ -2036,50 +1829,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_natur_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_natur_1000_175_c`|`{color_name}`|`Natur`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_planatur_1000_175_c`|`PLA {color_name}`|`Natur`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                    | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_natur_1000_175_c`    | `{color_name}`     | `Natur`      | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_planatur_1000_175_c` | `PLA {color_name}` | `Natur`      | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_natur_1000_175_c": 212,
-    "dasfilament_pla_planatur_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_natur_1000_175_c": "fffbc988",
-    "dasfilament_pla_planatur_1000_175_c": "DFDFD3"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_natur_1000_175_c": 220,
-    "dasfilament_pla_planatur_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_natur_1000_175_c": null,
-    "dasfilament_pla_planatur_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_natur_1000_175_c": 60,
-    "dasfilament_pla_planatur_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_natur_1000_175_c": null,
-    "dasfilament_pla_planatur_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "translucent": {
-    "dasfilament_pla_natur_1000_175_c": true,
-    "dasfilament_pla_planatur_1000_175_c": false
-  }
+    "spool_weight": {
+        "dasfilament_pla_natur_1000_175_c": 212,
+        "dasfilament_pla_planatur_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_natur_1000_175_c": "fffbc988",
+        "dasfilament_pla_planatur_1000_175_c": "DFDFD3"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_natur_1000_175_c": 220,
+        "dasfilament_pla_planatur_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_natur_1000_175_c": null,
+        "dasfilament_pla_planatur_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_natur_1000_175_c": 60,
+        "dasfilament_pla_planatur_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_natur_1000_175_c": null,
+        "dasfilament_pla_planatur_1000_175_c": [50, 70]
+    },
+    "translucent": {
+        "dasfilament_pla_natur_1000_175_c": true,
+        "dasfilament_pla_planatur_1000_175_c": false
+    }
 }
 ```
 
@@ -2087,46 +1875,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_neonorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_neonorange_1000_175_c`|`{color_name}`|`Neonorange`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-|`dasfilament_pla_planeonorange_1000_175_c`|`PLA {color_name}`|`Neonorange`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_neonorange_1000_175_c`    | `{color_name}`     | `Neonorange` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
+| `dasfilament_pla_planeonorange_1000_175_c` | `PLA {color_name}` | `Neonorange` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_neonorange_1000_175_c": 212,
-    "dasfilament_pla_planeonorange_1000_175_c": null
-  },
-  "color_hex": {
-    "dasfilament_pla_neonorange_1000_175_c": "ff5500",
-    "dasfilament_pla_planeonorange_1000_175_c": "FF7A33"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_neonorange_1000_175_c": 220,
-    "dasfilament_pla_planeonorange_1000_175_c": null
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_neonorange_1000_175_c": null,
-    "dasfilament_pla_planeonorange_1000_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp": {
-    "dasfilament_pla_neonorange_1000_175_c": 60,
-    "dasfilament_pla_planeonorange_1000_175_c": null
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_neonorange_1000_175_c": null,
-    "dasfilament_pla_planeonorange_1000_175_c": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "dasfilament_pla_neonorange_1000_175_c": 212,
+        "dasfilament_pla_planeonorange_1000_175_c": null
+    },
+    "color_hex": {
+        "dasfilament_pla_neonorange_1000_175_c": "ff5500",
+        "dasfilament_pla_planeonorange_1000_175_c": "FF7A33"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_neonorange_1000_175_c": 220,
+        "dasfilament_pla_planeonorange_1000_175_c": null
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_neonorange_1000_175_c": null,
+        "dasfilament_pla_planeonorange_1000_175_c": [190, 230]
+    },
+    "bed_temp": {
+        "dasfilament_pla_neonorange_1000_175_c": 60,
+        "dasfilament_pla_planeonorange_1000_175_c": null
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_neonorange_1000_175_c": null,
+        "dasfilament_pla_planeonorange_1000_175_c": [50, 70]
+    }
 }
 ```
 
@@ -2134,46 +1917,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_reinorange_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_plareinorange_1000_175_c`|`PLA {color_name}`|`Reinorange`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_reinorange_1000_175_c`|`{color_name}`|`Reinorange`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_plareinorange_1000_175_c` | `PLA {color_name}` | `Reinorange` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_reinorange_1000_175_c`    | `{color_name}`     | `Reinorange` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_plareinorange_1000_175_c": null,
-    "dasfilament_pla_reinorange_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_plareinorange_1000_175_c": "FF5F2E",
-    "dasfilament_pla_reinorange_1000_175_c": "ca4000"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_plareinorange_1000_175_c": null,
-    "dasfilament_pla_reinorange_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_plareinorange_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_reinorange_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_plareinorange_1000_175_c": null,
-    "dasfilament_pla_reinorange_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_plareinorange_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_reinorange_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_plareinorange_1000_175_c": null,
+        "dasfilament_pla_reinorange_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_plareinorange_1000_175_c": "FF5F2E",
+        "dasfilament_pla_reinorange_1000_175_c": "ca4000"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_plareinorange_1000_175_c": null,
+        "dasfilament_pla_reinorange_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_plareinorange_1000_175_c": [190, 230],
+        "dasfilament_pla_reinorange_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_plareinorange_1000_175_c": null,
+        "dasfilament_pla_reinorange_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_plareinorange_1000_175_c": [50, 70],
+        "dasfilament_pla_reinorange_1000_175_c": null
+    }
 }
 ```
 
@@ -2181,42 +1959,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_schwarz_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_plaschwarz_1000_175_c`|`PLA {color_name}`|`Schwarz`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_schwarz_1000_175_c`|`{color_name}`|`Schwarz`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                      | Source template    | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_plaschwarz_1000_175_c` | `PLA {color_name}` | `Schwarz`    | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_schwarz_1000_175_c`    | `{color_name}`     | `Schwarz`    | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_plaschwarz_1000_175_c": null,
-    "dasfilament_pla_schwarz_1000_175_c": 212
-  },
-  "extruder_temp": {
-    "dasfilament_pla_plaschwarz_1000_175_c": null,
-    "dasfilament_pla_schwarz_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_plaschwarz_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_schwarz_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_plaschwarz_1000_175_c": null,
-    "dasfilament_pla_schwarz_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_plaschwarz_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_schwarz_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_plaschwarz_1000_175_c": null,
+        "dasfilament_pla_schwarz_1000_175_c": 212
+    },
+    "extruder_temp": {
+        "dasfilament_pla_plaschwarz_1000_175_c": null,
+        "dasfilament_pla_schwarz_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_plaschwarz_1000_175_c": [190, 230],
+        "dasfilament_pla_schwarz_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_plaschwarz_1000_175_c": null,
+        "dasfilament_pla_schwarz_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_plaschwarz_1000_175_c": [50, 70],
+        "dasfilament_pla_schwarz_1000_175_c": null
+    }
 }
 ```
 
@@ -2224,50 +1997,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_silber_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_plasilber_1000_175_c`|`PLA {color_name}`|`Silber`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_silber_1000_175_c`|`{color_name}`|`Silber`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_plasilber_1000_175_c` | `PLA {color_name}` | `Silber`     | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_silber_1000_175_c`    | `{color_name}`     | `Silber`     | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_plasilber_1000_175_c": null,
-    "dasfilament_pla_silber_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_plasilber_1000_175_c": "C5C5BF",
-    "dasfilament_pla_silber_1000_175_c": "a2a2a2"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_plasilber_1000_175_c": null,
-    "dasfilament_pla_silber_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_plasilber_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_silber_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_plasilber_1000_175_c": null,
-    "dasfilament_pla_silber_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_plasilber_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_silber_1000_175_c": null
-  },
-  "finish": {
-    "dasfilament_pla_plasilber_1000_175_c": null,
-    "dasfilament_pla_silber_1000_175_c": "glossy"
-  }
+    "spool_weight": {
+        "dasfilament_pla_plasilber_1000_175_c": null,
+        "dasfilament_pla_silber_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_plasilber_1000_175_c": "C5C5BF",
+        "dasfilament_pla_silber_1000_175_c": "a2a2a2"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_plasilber_1000_175_c": null,
+        "dasfilament_pla_silber_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_plasilber_1000_175_c": [190, 230],
+        "dasfilament_pla_silber_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_plasilber_1000_175_c": null,
+        "dasfilament_pla_silber_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_plasilber_1000_175_c": [50, 70],
+        "dasfilament_pla_silber_1000_175_c": null
+    },
+    "finish": {
+        "dasfilament_pla_plasilber_1000_175_c": null,
+        "dasfilament_pla_silber_1000_175_c": "glossy"
+    }
 }
 ```
 
@@ -2275,46 +2043,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_sonnengelb_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_plasonnengelb_1000_175_c`|`PLA {color_name}`|`Sonnengelb`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_sonnengelb_1000_175_c`|`{color_name}`|`Sonnengelb`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_plasonnengelb_1000_175_c` | `PLA {color_name}` | `Sonnengelb` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_sonnengelb_1000_175_c`    | `{color_name}`     | `Sonnengelb` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_plasonnengelb_1000_175_c": null,
-    "dasfilament_pla_sonnengelb_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_plasonnengelb_1000_175_c": "FADB24",
-    "dasfilament_pla_sonnengelb_1000_175_c": "ffd500"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_plasonnengelb_1000_175_c": null,
-    "dasfilament_pla_sonnengelb_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_plasonnengelb_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_sonnengelb_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_plasonnengelb_1000_175_c": null,
-    "dasfilament_pla_sonnengelb_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_plasonnengelb_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_sonnengelb_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_plasonnengelb_1000_175_c": null,
+        "dasfilament_pla_sonnengelb_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_plasonnengelb_1000_175_c": "FADB24",
+        "dasfilament_pla_sonnengelb_1000_175_c": "ffd500"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_plasonnengelb_1000_175_c": null,
+        "dasfilament_pla_sonnengelb_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_plasonnengelb_1000_175_c": [190, 230],
+        "dasfilament_pla_sonnengelb_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_plasonnengelb_1000_175_c": null,
+        "dasfilament_pla_sonnengelb_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_plasonnengelb_1000_175_c": [50, 70],
+        "dasfilament_pla_sonnengelb_1000_175_c": null
+    }
 }
 ```
 
@@ -2322,46 +2085,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_tannengrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_platannengrn_1000_175_c`|`PLA {color_name}`|`Tannengrün`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_tannengrn_1000_175_c`|`{color_name}`|`Tannengrün`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                        | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_platannengrn_1000_175_c` | `PLA {color_name}` | `Tannengrün` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_tannengrn_1000_175_c`    | `{color_name}`     | `Tannengrün` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_platannengrn_1000_175_c": null,
-    "dasfilament_pla_tannengrn_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_platannengrn_1000_175_c": "02776F",
-    "dasfilament_pla_tannengrn_1000_175_c": "23514f"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_platannengrn_1000_175_c": null,
-    "dasfilament_pla_tannengrn_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_platannengrn_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_tannengrn_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_platannengrn_1000_175_c": null,
-    "dasfilament_pla_tannengrn_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_platannengrn_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_tannengrn_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_platannengrn_1000_175_c": null,
+        "dasfilament_pla_tannengrn_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_platannengrn_1000_175_c": "02776F",
+        "dasfilament_pla_tannengrn_1000_175_c": "23514f"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_platannengrn_1000_175_c": null,
+        "dasfilament_pla_tannengrn_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_platannengrn_1000_175_c": [190, 230],
+        "dasfilament_pla_tannengrn_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_platannengrn_1000_175_c": null,
+        "dasfilament_pla_tannengrn_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_platannengrn_1000_175_c": [50, 70],
+        "dasfilament_pla_tannengrn_1000_175_c": null
+    }
 }
 ```
 
@@ -2369,46 +2127,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_thermo-rot_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_plathermo-rot_1000_175_c`|`PLA {color_name}`|`Thermo-Rot`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_thermo-rot_1000_175_c`|`{color_name}`|`Thermo-Rot`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                         | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------ | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_plathermo-rot_1000_175_c` | `PLA {color_name}` | `Thermo-Rot` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_thermo-rot_1000_175_c`    | `{color_name}`     | `Thermo-Rot` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_plathermo-rot_1000_175_c": null,
-    "dasfilament_pla_thermo-rot_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_plathermo-rot_1000_175_c": "EC0000",
-    "dasfilament_pla_thermo-rot_1000_175_c": "bd0000"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_plathermo-rot_1000_175_c": null,
-    "dasfilament_pla_thermo-rot_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_plathermo-rot_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_thermo-rot_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_plathermo-rot_1000_175_c": null,
-    "dasfilament_pla_thermo-rot_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_plathermo-rot_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_thermo-rot_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_plathermo-rot_1000_175_c": null,
+        "dasfilament_pla_thermo-rot_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_plathermo-rot_1000_175_c": "EC0000",
+        "dasfilament_pla_thermo-rot_1000_175_c": "bd0000"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_plathermo-rot_1000_175_c": null,
+        "dasfilament_pla_thermo-rot_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_plathermo-rot_1000_175_c": [190, 230],
+        "dasfilament_pla_thermo-rot_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_plathermo-rot_1000_175_c": null,
+        "dasfilament_pla_thermo-rot_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_plathermo-rot_1000_175_c": [50, 70],
+        "dasfilament_pla_thermo-rot_1000_175_c": null
+    }
 }
 ```
 
@@ -2416,46 +2169,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `dasfilament_pla_toms3dinfinityblue_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_platoms3dinfinityblue_1000_175_c`|`PLA Toms3D {color_name}`|`Infinity Blue`|{"source_file": "dasfilament.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-|`dasfilament_pla_toms3dinfinityblue_1000_175_c`|`{color_name}`|`Toms3D Infinity Blue`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
-
-
+| ID                                                 | Source template           | Source color           | Axes / upstream                                                                                                                       |
+| -------------------------------------------------- | ------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_platoms3dinfinityblue_1000_175_c` | `PLA Toms3D {color_name}` | `Infinity Blue`        | {"source_file": "dasfilament.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False  |
+| `dasfilament_pla_toms3dinfinityblue_1000_175_c`    | `{color_name}`            | `Toms3D Infinity Blue` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_platoms3dinfinityblue_1000_175_c": null,
-    "dasfilament_pla_toms3dinfinityblue_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_platoms3dinfinityblue_1000_175_c": "0099E6",
-    "dasfilament_pla_toms3dinfinityblue_1000_175_c": "007fd4"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_platoms3dinfinityblue_1000_175_c": null,
-    "dasfilament_pla_toms3dinfinityblue_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_platoms3dinfinityblue_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_toms3dinfinityblue_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_platoms3dinfinityblue_1000_175_c": null,
-    "dasfilament_pla_toms3dinfinityblue_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_platoms3dinfinityblue_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_toms3dinfinityblue_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_platoms3dinfinityblue_1000_175_c": null,
+        "dasfilament_pla_toms3dinfinityblue_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_platoms3dinfinityblue_1000_175_c": "0099E6",
+        "dasfilament_pla_toms3dinfinityblue_1000_175_c": "007fd4"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_platoms3dinfinityblue_1000_175_c": null,
+        "dasfilament_pla_toms3dinfinityblue_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_platoms3dinfinityblue_1000_175_c": [190, 230],
+        "dasfilament_pla_toms3dinfinityblue_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_platoms3dinfinityblue_1000_175_c": null,
+        "dasfilament_pla_toms3dinfinityblue_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_platoms3dinfinityblue_1000_175_c": [50, 70],
+        "dasfilament_pla_toms3dinfinityblue_1000_175_c": null
+    }
 }
 ```
 
@@ -2463,46 +2209,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_transluzentblau_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_platransluzent-blau_1000_175_c`|`PLA {color_name}`|`Transluzent-Blau`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_transluzentblau_1000_175_c`|`{color_name}`|`Transluzent Blau`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                               | Source template    | Source color       | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_platransluzent-blau_1000_175_c` | `PLA {color_name}` | `Transluzent-Blau` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_transluzentblau_1000_175_c`     | `{color_name}`     | `Transluzent Blau` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_platransluzent-blau_1000_175_c": null,
-    "dasfilament_pla_transluzentblau_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_platransluzent-blau_1000_175_c": "0078BF",
-    "dasfilament_pla_transluzentblau_1000_175_c": "2437b988"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_platransluzent-blau_1000_175_c": null,
-    "dasfilament_pla_transluzentblau_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_platransluzent-blau_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_transluzentblau_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_platransluzent-blau_1000_175_c": null,
-    "dasfilament_pla_transluzentblau_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_platransluzent-blau_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_transluzentblau_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_platransluzent-blau_1000_175_c": null,
+        "dasfilament_pla_transluzentblau_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_platransluzent-blau_1000_175_c": "0078BF",
+        "dasfilament_pla_transluzentblau_1000_175_c": "2437b988"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_platransluzent-blau_1000_175_c": null,
+        "dasfilament_pla_transluzentblau_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_platransluzent-blau_1000_175_c": [190, 230],
+        "dasfilament_pla_transluzentblau_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_platransluzent-blau_1000_175_c": null,
+        "dasfilament_pla_transluzentblau_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_platransluzent-blau_1000_175_c": [50, 70],
+        "dasfilament_pla_transluzentblau_1000_175_c": null
+    }
 }
 ```
 
@@ -2510,46 +2251,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_transluzentgrn_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_platransluzent-grn_1000_175_c`|`PLA {color_name}`|`Transluzent-Grün`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_transluzentgrn_1000_175_c`|`{color_name}`|`Transluzent Grün`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                              | Source template    | Source color       | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------ | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_platransluzent-grn_1000_175_c` | `PLA {color_name}` | `Transluzent-Grün` | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_transluzentgrn_1000_175_c`     | `{color_name}`     | `Transluzent Grün` | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_platransluzent-grn_1000_175_c": null,
-    "dasfilament_pla_transluzentgrn_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_platransluzent-grn_1000_175_c": "97D7D0",
-    "dasfilament_pla_transluzentgrn_1000_175_c": "44b49c88"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_platransluzent-grn_1000_175_c": null,
-    "dasfilament_pla_transluzentgrn_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_platransluzent-grn_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_transluzentgrn_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_platransluzent-grn_1000_175_c": null,
-    "dasfilament_pla_transluzentgrn_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_platransluzent-grn_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_transluzentgrn_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_platransluzent-grn_1000_175_c": null,
+        "dasfilament_pla_transluzentgrn_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_platransluzent-grn_1000_175_c": "97D7D0",
+        "dasfilament_pla_transluzentgrn_1000_175_c": "44b49c88"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_platransluzent-grn_1000_175_c": null,
+        "dasfilament_pla_transluzentgrn_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_platransluzent-grn_1000_175_c": [190, 230],
+        "dasfilament_pla_transluzentgrn_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_platransluzent-grn_1000_175_c": null,
+        "dasfilament_pla_transluzentgrn_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_platransluzent-grn_1000_175_c": [50, 70],
+        "dasfilament_pla_transluzentgrn_1000_175_c": null
+    }
 }
 ```
 
@@ -2557,46 +2293,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `dasfilament_pla_wei_1000_175_c`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`dasfilament_pla_plawei_1000_175_c`|`PLA {color_name}`|`Weiß`|{"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False|
-|`dasfilament_pla_wei_1000_175_c`|`{color_name}`|`Weiß`|{"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------- | ------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `dasfilament_pla_plawei_1000_175_c` | `PLA {color_name}` | `Weiß`       | {"source_file": "dasfilament.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 31, "compiled_records": 31} / False |
+| `dasfilament_pla_wei_1000_175_c`    | `{color_name}`     | `Weiß`       | {"source_file": "dasfilament.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 27, "compiled_records": 27} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "dasfilament_pla_plawei_1000_175_c": null,
-    "dasfilament_pla_wei_1000_175_c": 212
-  },
-  "color_hex": {
-    "dasfilament_pla_plawei_1000_175_c": "FFFFFF",
-    "dasfilament_pla_wei_1000_175_c": "ffffff"
-  },
-  "extruder_temp": {
-    "dasfilament_pla_plawei_1000_175_c": null,
-    "dasfilament_pla_wei_1000_175_c": 220
-  },
-  "extruder_temp_range": {
-    "dasfilament_pla_plawei_1000_175_c": [
-      190,
-      230
-    ],
-    "dasfilament_pla_wei_1000_175_c": null
-  },
-  "bed_temp": {
-    "dasfilament_pla_plawei_1000_175_c": null,
-    "dasfilament_pla_wei_1000_175_c": 60
-  },
-  "bed_temp_range": {
-    "dasfilament_pla_plawei_1000_175_c": [
-      50,
-      70
-    ],
-    "dasfilament_pla_wei_1000_175_c": null
-  }
+    "spool_weight": {
+        "dasfilament_pla_plawei_1000_175_c": null,
+        "dasfilament_pla_wei_1000_175_c": 212
+    },
+    "color_hex": {
+        "dasfilament_pla_plawei_1000_175_c": "FFFFFF",
+        "dasfilament_pla_wei_1000_175_c": "ffffff"
+    },
+    "extruder_temp": {
+        "dasfilament_pla_plawei_1000_175_c": null,
+        "dasfilament_pla_wei_1000_175_c": 220
+    },
+    "extruder_temp_range": {
+        "dasfilament_pla_plawei_1000_175_c": [190, 230],
+        "dasfilament_pla_wei_1000_175_c": null
+    },
+    "bed_temp": {
+        "dasfilament_pla_plawei_1000_175_c": null,
+        "dasfilament_pla_wei_1000_175_c": 60
+    },
+    "bed_temp_range": {
+        "dasfilament_pla_plawei_1000_175_c": [50, 70],
+        "dasfilament_pla_wei_1000_175_c": null
+    }
 }
 ```
 
@@ -2604,8 +2335,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

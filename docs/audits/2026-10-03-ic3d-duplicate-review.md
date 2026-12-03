@@ -19,22 +19,22 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`ic3d_abs_ic3dabsblack_1000_175_p`|`ic3d_abs_absblack_1000_175_p`|`ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Black::ABS::1000::1.75::plastic::False`|
-|`ic3d_abs_ic3dabsblue_1000_175_p`|`ic3d_abs_absblue_1000_175_p`|`ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Blue::ABS::1000::1.75::plastic::False`|
-|`ic3d_abs_ic3dabsgray_1000_175_p`|`ic3d_abs_absgrey_1000_175_p`|`ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Gray::ABS::1000::1.75::plastic::False`|
-|`ic3d_abs_ic3dabswhite_1000_175_p`|`ic3d_abs_abswhite_1000_175_p`|`ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS White::ABS::1000::1.75::plastic::False`|
-|`ic3d_petg_ic3dpetgblack_1000_175_p`|`ic3d_petg_petgblack_1000_175_p`|`ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Black::PETG::1000::1.75::plastic::False`|
-|`ic3d_petg_ic3dpetgblue_1000_175_p`|`ic3d_petg_petgblue_1000_175_p`|`ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Blue::PETG::1000::1.75::plastic::False`|
-|`ic3d_petg_ic3dpetggray_1000_175_p`|`ic3d_petg_petggrey_1000_175_p`|`ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Gray::PETG::1000::1.75::plastic::False`|
-|`ic3d_petg_ic3dpetgred_1000_175_p`|`ic3d_petg_petgred_1000_175_p`|`ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Red::PETG::1000::1.75::plastic::False`|
-|`ic3d_petg_ic3dpetgwhite_1000_175_p`|`ic3d_petg_petgwhite_1000_175_p`|`ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG White::PETG::1000::1.75::plastic::False`|
-|`ic3d_pla_ic3dplablack_1000_175_p`|`ic3d_pla_plablack_1000_175_p`|`ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Black::PLA::1000::1.75::plastic::False`|
-|`ic3d_pla_ic3dplablue_1000_175_p`|`ic3d_pla_plablue_1000_175_p`|`ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Blue::PLA::1000::1.75::plastic::False`|
-|`ic3d_pla_ic3dplagray_1000_175_p`|`ic3d_pla_plagrey_1000_175_p`|`ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Gray::PLA::1000::1.75::plastic::False`|
-|`ic3d_pla_ic3dplared_1000_175_p`|`ic3d_pla_plared_1000_175_p`|`ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Red::PLA::1000::1.75::plastic::False`|
-|`ic3d_pla_ic3dplawhite_1000_175_p`|`ic3d_pla_plawhite_1000_175_p`|`ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA White::PLA::1000::1.75::plastic::False`|
+| Retired ID                           | Survivor                         | Original baseline key                                                                        |
+| ------------------------------------ | -------------------------------- | -------------------------------------------------------------------------------------------- |
+| `ic3d_abs_ic3dabsblack_1000_175_p`   | `ic3d_abs_absblack_1000_175_p`   | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Black::ABS::1000::1.75::plastic::False`    |
+| `ic3d_abs_ic3dabsblue_1000_175_p`    | `ic3d_abs_absblue_1000_175_p`    | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Blue::ABS::1000::1.75::plastic::False`     |
+| `ic3d_abs_ic3dabsgray_1000_175_p`    | `ic3d_abs_absgrey_1000_175_p`    | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Gray::ABS::1000::1.75::plastic::False`     |
+| `ic3d_abs_ic3dabswhite_1000_175_p`   | `ic3d_abs_abswhite_1000_175_p`   | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS White::ABS::1000::1.75::plastic::False`    |
+| `ic3d_petg_ic3dpetgblack_1000_175_p` | `ic3d_petg_petgblack_1000_175_p` | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Black::PETG::1000::1.75::plastic::False` |
+| `ic3d_petg_ic3dpetgblue_1000_175_p`  | `ic3d_petg_petgblue_1000_175_p`  | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Blue::PETG::1000::1.75::plastic::False`  |
+| `ic3d_petg_ic3dpetggray_1000_175_p`  | `ic3d_petg_petggrey_1000_175_p`  | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Gray::PETG::1000::1.75::plastic::False`  |
+| `ic3d_petg_ic3dpetgred_1000_175_p`   | `ic3d_petg_petgred_1000_175_p`   | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Red::PETG::1000::1.75::plastic::False`   |
+| `ic3d_petg_ic3dpetgwhite_1000_175_p` | `ic3d_petg_petgwhite_1000_175_p` | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG White::PETG::1000::1.75::plastic::False` |
+| `ic3d_pla_ic3dplablack_1000_175_p`   | `ic3d_pla_plablack_1000_175_p`   | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Black::PLA::1000::1.75::plastic::False`    |
+| `ic3d_pla_ic3dplablue_1000_175_p`    | `ic3d_pla_plablue_1000_175_p`    | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Blue::PLA::1000::1.75::plastic::False`     |
+| `ic3d_pla_ic3dplagray_1000_175_p`    | `ic3d_pla_plagrey_1000_175_p`    | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Gray::PLA::1000::1.75::plastic::False`     |
+| `ic3d_pla_ic3dplared_1000_175_p`     | `ic3d_pla_plared_1000_175_p`     | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Red::PLA::1000::1.75::plastic::False`      |
+| `ic3d_pla_ic3dplawhite_1000_175_p`   | `ic3d_pla_plawhite_1000_175_p`   | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA White::PLA::1000::1.75::plastic::False`    |
 
 ## Per-group decisions and unresolved metadata
 
@@ -42,44 +42,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `ic3d_abs_absblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`ic3d_abs_ic3dabsblack_1000_175_p`|`IC3D ABS {color_name}`|`Black`|{"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
+| ID                                 | Source template         | Source color | Axes / upstream                                                                                                                |
+| ---------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ic3d_abs_absblack_1000_175_p`     | `ABS {color_name}`      | `Black`      | {"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `ic3d_abs_ic3dabsblack_1000_175_p` | `IC3D ABS {color_name}` | `Black`      | {"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_abs_absblack_1000_175_p": null,
-    "ic3d_abs_ic3dabsblack_1000_175_p": 250
-  },
-  "color_hex": {
-    "ic3d_abs_absblack_1000_175_p": "000000",
-    "ic3d_abs_ic3dabsblack_1000_175_p": "101010"
-  },
-  "extruder_temp_range": {
-    "ic3d_abs_absblack_1000_175_p": [
-      230,
-      260
-    ],
-    "ic3d_abs_ic3dabsblack_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_abs_absblack_1000_175_p": [
-      90,
-      110
-    ],
-    "ic3d_abs_ic3dabsblack_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "spool_weight": {
+        "ic3d_abs_absblack_1000_175_p": null,
+        "ic3d_abs_ic3dabsblack_1000_175_p": 250
+    },
+    "color_hex": {
+        "ic3d_abs_absblack_1000_175_p": "000000",
+        "ic3d_abs_ic3dabsblack_1000_175_p": "101010"
+    },
+    "extruder_temp_range": {
+        "ic3d_abs_absblack_1000_175_p": [230, 260],
+        "ic3d_abs_ic3dabsblack_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "ic3d_abs_absblack_1000_175_p": [90, 110],
+        "ic3d_abs_ic3dabsblack_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -87,44 +76,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_abs_absblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_abs_absblue_1000_175_p`|`ABS {color_name}`|`Blue`|{"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`ic3d_abs_ic3dabsblue_1000_175_p`|`IC3D ABS {color_name}`|`Blue`|{"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
+| ID                                | Source template         | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ic3d_abs_absblue_1000_175_p`     | `ABS {color_name}`      | `Blue`       | {"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `ic3d_abs_ic3dabsblue_1000_175_p` | `IC3D ABS {color_name}` | `Blue`       | {"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_abs_absblue_1000_175_p": null,
-    "ic3d_abs_ic3dabsblue_1000_175_p": 250
-  },
-  "color_hex": {
-    "ic3d_abs_absblue_1000_175_p": "0022FF",
-    "ic3d_abs_ic3dabsblue_1000_175_p": "1010C0"
-  },
-  "extruder_temp_range": {
-    "ic3d_abs_absblue_1000_175_p": [
-      230,
-      260
-    ],
-    "ic3d_abs_ic3dabsblue_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_abs_absblue_1000_175_p": [
-      90,
-      110
-    ],
-    "ic3d_abs_ic3dabsblue_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "spool_weight": {
+        "ic3d_abs_absblue_1000_175_p": null,
+        "ic3d_abs_ic3dabsblue_1000_175_p": 250
+    },
+    "color_hex": {
+        "ic3d_abs_absblue_1000_175_p": "0022FF",
+        "ic3d_abs_ic3dabsblue_1000_175_p": "1010C0"
+    },
+    "extruder_temp_range": {
+        "ic3d_abs_absblue_1000_175_p": [230, 260],
+        "ic3d_abs_ic3dabsblue_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "ic3d_abs_absblue_1000_175_p": [90, 110],
+        "ic3d_abs_ic3dabsblue_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -132,44 +110,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_abs_absgrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_abs_absgrey_1000_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`ic3d_abs_ic3dabsgray_1000_175_p`|`IC3D ABS {color_name}`|`Gray`|{"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
+| ID                                | Source template         | Source color | Axes / upstream                                                                                                                |
+| --------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ic3d_abs_absgrey_1000_175_p`     | `ABS {color_name}`      | `Grey`       | {"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `ic3d_abs_ic3dabsgray_1000_175_p` | `IC3D ABS {color_name}` | `Gray`       | {"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_abs_absgrey_1000_175_p": null,
-    "ic3d_abs_ic3dabsgray_1000_175_p": 250
-  },
-  "color_hex": {
-    "ic3d_abs_absgrey_1000_175_p": "6F727E",
-    "ic3d_abs_ic3dabsgray_1000_175_p": "808080"
-  },
-  "extruder_temp_range": {
-    "ic3d_abs_absgrey_1000_175_p": [
-      230,
-      260
-    ],
-    "ic3d_abs_ic3dabsgray_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_abs_absgrey_1000_175_p": [
-      90,
-      110
-    ],
-    "ic3d_abs_ic3dabsgray_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "spool_weight": {
+        "ic3d_abs_absgrey_1000_175_p": null,
+        "ic3d_abs_ic3dabsgray_1000_175_p": 250
+    },
+    "color_hex": {
+        "ic3d_abs_absgrey_1000_175_p": "6F727E",
+        "ic3d_abs_ic3dabsgray_1000_175_p": "808080"
+    },
+    "extruder_temp_range": {
+        "ic3d_abs_absgrey_1000_175_p": [230, 260],
+        "ic3d_abs_ic3dabsgray_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "ic3d_abs_absgrey_1000_175_p": [90, 110],
+        "ic3d_abs_ic3dabsgray_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -177,44 +144,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_abs_abswhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False|
-|`ic3d_abs_ic3dabswhite_1000_175_p`|`IC3D ABS {color_name}`|`White`|{"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
+| ID                                 | Source template         | Source color | Axes / upstream                                                                                                                |
+| ---------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| `ic3d_abs_abswhite_1000_175_p`     | `ABS {color_name}`      | `White`      | {"source_file": "ic3d.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 6, "compiled_records": 6} / False  |
+| `ic3d_abs_ic3dabswhite_1000_175_p` | `IC3D ABS {color_name}` | `White`      | {"source_file": "ic3d.json", "definition_index": 2, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_abs_abswhite_1000_175_p": null,
-    "ic3d_abs_ic3dabswhite_1000_175_p": 250
-  },
-  "color_hex": {
-    "ic3d_abs_abswhite_1000_175_p": "FFFFFF",
-    "ic3d_abs_ic3dabswhite_1000_175_p": "F2F2F2"
-  },
-  "extruder_temp_range": {
-    "ic3d_abs_abswhite_1000_175_p": [
-      230,
-      260
-    ],
-    "ic3d_abs_ic3dabswhite_1000_175_p": [
-      220,
-      260
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_abs_abswhite_1000_175_p": [
-      90,
-      110
-    ],
-    "ic3d_abs_ic3dabswhite_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "spool_weight": {
+        "ic3d_abs_abswhite_1000_175_p": null,
+        "ic3d_abs_ic3dabswhite_1000_175_p": 250
+    },
+    "color_hex": {
+        "ic3d_abs_abswhite_1000_175_p": "FFFFFF",
+        "ic3d_abs_ic3dabswhite_1000_175_p": "F2F2F2"
+    },
+    "extruder_temp_range": {
+        "ic3d_abs_abswhite_1000_175_p": [230, 260],
+        "ic3d_abs_ic3dabswhite_1000_175_p": [220, 260]
+    },
+    "bed_temp_range": {
+        "ic3d_abs_abswhite_1000_175_p": [90, 110],
+        "ic3d_abs_ic3dabswhite_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -222,44 +178,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_petg_petgblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_petg_ic3dpetgblack_1000_175_p`|`IC3D PETG {color_name}`|`Black`|{"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                   | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------------ | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_petg_ic3dpetgblack_1000_175_p` | `IC3D PETG {color_name}` | `Black`      | {"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_petg_petgblack_1000_175_p`     | `PETG {color_name}`      | `Black`      | {"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_petg_ic3dpetgblack_1000_175_p": 250,
-    "ic3d_petg_petgblack_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_petg_ic3dpetgblack_1000_175_p": "101010",
-    "ic3d_petg_petgblack_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "ic3d_petg_ic3dpetgblack_1000_175_p": [
-      240,
-      270
-    ],
-    "ic3d_petg_petgblack_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_petg_ic3dpetgblack_1000_175_p": [
-      60,
-      80
-    ],
-    "ic3d_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "ic3d_petg_ic3dpetgblack_1000_175_p": 250,
+        "ic3d_petg_petgblack_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_petg_ic3dpetgblack_1000_175_p": "101010",
+        "ic3d_petg_petgblack_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "ic3d_petg_ic3dpetgblack_1000_175_p": [240, 270],
+        "ic3d_petg_petgblack_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "ic3d_petg_ic3dpetgblack_1000_175_p": [60, 80],
+        "ic3d_petg_petgblack_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -267,44 +212,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_petg_petgblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_petg_ic3dpetgblue_1000_175_p`|`IC3D PETG {color_name}`|`Blue`|{"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                  | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ----------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_petg_ic3dpetgblue_1000_175_p` | `IC3D PETG {color_name}` | `Blue`       | {"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_petg_petgblue_1000_175_p`     | `PETG {color_name}`      | `Blue`       | {"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_petg_ic3dpetgblue_1000_175_p": 250,
-    "ic3d_petg_petgblue_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_petg_ic3dpetgblue_1000_175_p": "1010C0",
-    "ic3d_petg_petgblue_1000_175_p": "0353BA"
-  },
-  "extruder_temp_range": {
-    "ic3d_petg_ic3dpetgblue_1000_175_p": [
-      240,
-      270
-    ],
-    "ic3d_petg_petgblue_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_petg_ic3dpetgblue_1000_175_p": [
-      60,
-      80
-    ],
-    "ic3d_petg_petgblue_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "ic3d_petg_ic3dpetgblue_1000_175_p": 250,
+        "ic3d_petg_petgblue_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_petg_ic3dpetgblue_1000_175_p": "1010C0",
+        "ic3d_petg_petgblue_1000_175_p": "0353BA"
+    },
+    "extruder_temp_range": {
+        "ic3d_petg_ic3dpetgblue_1000_175_p": [240, 270],
+        "ic3d_petg_petgblue_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "ic3d_petg_ic3dpetgblue_1000_175_p": [60, 80],
+        "ic3d_petg_petgblue_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -312,44 +246,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_petg_petggrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_petg_ic3dpetggray_1000_175_p`|`IC3D PETG {color_name}`|`Gray`|{"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_petg_petggrey_1000_175_p`|`PETG {color_name}`|`Grey`|{"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                  | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ----------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_petg_ic3dpetggray_1000_175_p` | `IC3D PETG {color_name}` | `Gray`       | {"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_petg_petggrey_1000_175_p`     | `PETG {color_name}`      | `Grey`       | {"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_petg_ic3dpetggray_1000_175_p": 250,
-    "ic3d_petg_petggrey_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_petg_ic3dpetggray_1000_175_p": "808080",
-    "ic3d_petg_petggrey_1000_175_p": "45444A"
-  },
-  "extruder_temp_range": {
-    "ic3d_petg_ic3dpetggray_1000_175_p": [
-      240,
-      270
-    ],
-    "ic3d_petg_petggrey_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_petg_ic3dpetggray_1000_175_p": [
-      60,
-      80
-    ],
-    "ic3d_petg_petggrey_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "ic3d_petg_ic3dpetggray_1000_175_p": 250,
+        "ic3d_petg_petggrey_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_petg_ic3dpetggray_1000_175_p": "808080",
+        "ic3d_petg_petggrey_1000_175_p": "45444A"
+    },
+    "extruder_temp_range": {
+        "ic3d_petg_ic3dpetggray_1000_175_p": [240, 270],
+        "ic3d_petg_petggrey_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "ic3d_petg_ic3dpetggray_1000_175_p": [60, 80],
+        "ic3d_petg_petggrey_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -357,44 +280,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_petg_petgred_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_petg_ic3dpetgred_1000_175_p`|`IC3D PETG {color_name}`|`Red`|{"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_petg_petgred_1000_175_p`|`PETG {color_name}`|`Red`|{"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                 | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ---------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_petg_ic3dpetgred_1000_175_p` | `IC3D PETG {color_name}` | `Red`        | {"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_petg_petgred_1000_175_p`     | `PETG {color_name}`      | `Red`        | {"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_petg_ic3dpetgred_1000_175_p": 250,
-    "ic3d_petg_petgred_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_petg_ic3dpetgred_1000_175_p": "C01010",
-    "ic3d_petg_petgred_1000_175_p": "E60000"
-  },
-  "extruder_temp_range": {
-    "ic3d_petg_ic3dpetgred_1000_175_p": [
-      240,
-      270
-    ],
-    "ic3d_petg_petgred_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_petg_ic3dpetgred_1000_175_p": [
-      60,
-      80
-    ],
-    "ic3d_petg_petgred_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "ic3d_petg_ic3dpetgred_1000_175_p": 250,
+        "ic3d_petg_petgred_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_petg_ic3dpetgred_1000_175_p": "C01010",
+        "ic3d_petg_petgred_1000_175_p": "E60000"
+    },
+    "extruder_temp_range": {
+        "ic3d_petg_ic3dpetgred_1000_175_p": [240, 270],
+        "ic3d_petg_petgred_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "ic3d_petg_ic3dpetgred_1000_175_p": [60, 80],
+        "ic3d_petg_petgred_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -402,44 +314,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_petg_petgwhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_petg_ic3dpetgwhite_1000_175_p`|`IC3D PETG {color_name}`|`White`|{"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False|
+| ID                                   | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------------ | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_petg_ic3dpetgwhite_1000_175_p` | `IC3D PETG {color_name}` | `White`      | {"source_file": "ic3d.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_petg_petgwhite_1000_175_p`     | `PETG {color_name}`      | `White`      | {"source_file": "ic3d.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 22, "compiled_records": 22} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_petg_ic3dpetgwhite_1000_175_p": 250,
-    "ic3d_petg_petgwhite_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_petg_ic3dpetgwhite_1000_175_p": "F2F2F2",
-    "ic3d_petg_petgwhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "ic3d_petg_ic3dpetgwhite_1000_175_p": [
-      240,
-      270
-    ],
-    "ic3d_petg_petgwhite_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_petg_ic3dpetgwhite_1000_175_p": [
-      60,
-      80
-    ],
-    "ic3d_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ]
-  }
+    "spool_weight": {
+        "ic3d_petg_ic3dpetgwhite_1000_175_p": 250,
+        "ic3d_petg_petgwhite_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_petg_ic3dpetgwhite_1000_175_p": "F2F2F2",
+        "ic3d_petg_petgwhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "ic3d_petg_ic3dpetgwhite_1000_175_p": [240, 270],
+        "ic3d_petg_petgwhite_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "ic3d_petg_ic3dpetgwhite_1000_175_p": [60, 80],
+        "ic3d_petg_petgwhite_1000_175_p": [70, 90]
+    }
 }
 ```
 
@@ -447,44 +348,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_pla_plablack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_pla_ic3dplablack_1000_175_p`|`IC3D PLA {color_name}`|`Black`|{"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
+| ID                                 | Source template         | Source color | Axes / upstream                                                                                                                 |
+| ---------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_pla_ic3dplablack_1000_175_p` | `IC3D PLA {color_name}` | `Black`      | {"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_pla_plablack_1000_175_p`     | `PLA {color_name}`      | `Black`      | {"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_pla_ic3dplablack_1000_175_p": 250,
-    "ic3d_pla_plablack_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_pla_ic3dplablack_1000_175_p": "101010",
-    "ic3d_pla_plablack_1000_175_p": "000000"
-  },
-  "extruder_temp_range": {
-    "ic3d_pla_ic3dplablack_1000_175_p": [
-      200,
-      240
-    ],
-    "ic3d_pla_plablack_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_pla_ic3dplablack_1000_175_p": [
-      0,
-      60
-    ],
-    "ic3d_pla_plablack_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "ic3d_pla_ic3dplablack_1000_175_p": 250,
+        "ic3d_pla_plablack_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_pla_ic3dplablack_1000_175_p": "101010",
+        "ic3d_pla_plablack_1000_175_p": "000000"
+    },
+    "extruder_temp_range": {
+        "ic3d_pla_ic3dplablack_1000_175_p": [200, 240],
+        "ic3d_pla_plablack_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "ic3d_pla_ic3dplablack_1000_175_p": [0, 60],
+        "ic3d_pla_plablack_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -492,44 +382,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_pla_plablue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_pla_ic3dplablue_1000_175_p`|`IC3D PLA {color_name}`|`Blue`|{"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
+| ID                                | Source template         | Source color | Axes / upstream                                                                                                                 |
+| --------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_pla_ic3dplablue_1000_175_p` | `IC3D PLA {color_name}` | `Blue`       | {"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_pla_plablue_1000_175_p`     | `PLA {color_name}`      | `Blue`       | {"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_pla_ic3dplablue_1000_175_p": 250,
-    "ic3d_pla_plablue_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_pla_ic3dplablue_1000_175_p": "1010C0",
-    "ic3d_pla_plablue_1000_175_p": "2E56F1"
-  },
-  "extruder_temp_range": {
-    "ic3d_pla_ic3dplablue_1000_175_p": [
-      200,
-      240
-    ],
-    "ic3d_pla_plablue_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_pla_ic3dplablue_1000_175_p": [
-      0,
-      60
-    ],
-    "ic3d_pla_plablue_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "ic3d_pla_ic3dplablue_1000_175_p": 250,
+        "ic3d_pla_plablue_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_pla_ic3dplablue_1000_175_p": "1010C0",
+        "ic3d_pla_plablue_1000_175_p": "2E56F1"
+    },
+    "extruder_temp_range": {
+        "ic3d_pla_ic3dplablue_1000_175_p": [200, 240],
+        "ic3d_pla_plablue_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "ic3d_pla_ic3dplablue_1000_175_p": [0, 60],
+        "ic3d_pla_plablue_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -537,44 +416,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_pla_plagrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_pla_ic3dplagray_1000_175_p`|`IC3D PLA {color_name}`|`Gray`|{"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
+| ID                                | Source template         | Source color | Axes / upstream                                                                                                                 |
+| --------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_pla_ic3dplagray_1000_175_p` | `IC3D PLA {color_name}` | `Gray`       | {"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_pla_plagrey_1000_175_p`     | `PLA {color_name}`      | `Grey`       | {"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_pla_ic3dplagray_1000_175_p": 250,
-    "ic3d_pla_plagrey_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_pla_ic3dplagray_1000_175_p": "808080",
-    "ic3d_pla_plagrey_1000_175_p": "737282"
-  },
-  "extruder_temp_range": {
-    "ic3d_pla_ic3dplagray_1000_175_p": [
-      200,
-      240
-    ],
-    "ic3d_pla_plagrey_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_pla_ic3dplagray_1000_175_p": [
-      0,
-      60
-    ],
-    "ic3d_pla_plagrey_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "ic3d_pla_ic3dplagray_1000_175_p": 250,
+        "ic3d_pla_plagrey_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_pla_ic3dplagray_1000_175_p": "808080",
+        "ic3d_pla_plagrey_1000_175_p": "737282"
+    },
+    "extruder_temp_range": {
+        "ic3d_pla_ic3dplagray_1000_175_p": [200, 240],
+        "ic3d_pla_plagrey_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "ic3d_pla_ic3dplagray_1000_175_p": [0, 60],
+        "ic3d_pla_plagrey_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -582,44 +450,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_pla_plared_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_pla_ic3dplared_1000_175_p`|`IC3D PLA {color_name}`|`Red`|{"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
+| ID                               | Source template         | Source color | Axes / upstream                                                                                                                 |
+| -------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_pla_ic3dplared_1000_175_p` | `IC3D PLA {color_name}` | `Red`        | {"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_pla_plared_1000_175_p`     | `PLA {color_name}`      | `Red`        | {"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_pla_ic3dplared_1000_175_p": 250,
-    "ic3d_pla_plared_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_pla_ic3dplared_1000_175_p": "C01010",
-    "ic3d_pla_plared_1000_175_p": "E60000"
-  },
-  "extruder_temp_range": {
-    "ic3d_pla_ic3dplared_1000_175_p": [
-      200,
-      240
-    ],
-    "ic3d_pla_plared_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_pla_ic3dplared_1000_175_p": [
-      0,
-      60
-    ],
-    "ic3d_pla_plared_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "ic3d_pla_ic3dplared_1000_175_p": 250,
+        "ic3d_pla_plared_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_pla_ic3dplared_1000_175_p": "C01010",
+        "ic3d_pla_plared_1000_175_p": "E60000"
+    },
+    "extruder_temp_range": {
+        "ic3d_pla_ic3dplared_1000_175_p": [200, 240],
+        "ic3d_pla_plared_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "ic3d_pla_ic3dplared_1000_175_p": [0, 60],
+        "ic3d_pla_plared_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -627,44 +484,33 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ic3d_pla_plawhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ic3d_pla_ic3dplawhite_1000_175_p`|`IC3D PLA {color_name}`|`White`|{"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False|
-|`ic3d_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False|
+| ID                                 | Source template         | Source color | Axes / upstream                                                                                                                 |
+| ---------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `ic3d_pla_ic3dplawhite_1000_175_p` | `IC3D PLA {color_name}` | `White`      | {"source_file": "ic3d.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 6, "compiled_records": 36} / False  |
+| `ic3d_pla_plawhite_1000_175_p`     | `PLA {color_name}`      | `White`      | {"source_file": "ic3d.json", "definition_index": 8, "weights": 1, "diameters": 1, "colors": 14, "compiled_records": 14} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "ic3d_pla_ic3dplawhite_1000_175_p": 250,
-    "ic3d_pla_plawhite_1000_175_p": null
-  },
-  "color_hex": {
-    "ic3d_pla_ic3dplawhite_1000_175_p": "F2F2F2",
-    "ic3d_pla_plawhite_1000_175_p": "FFFFFF"
-  },
-  "extruder_temp_range": {
-    "ic3d_pla_ic3dplawhite_1000_175_p": [
-      200,
-      240
-    ],
-    "ic3d_pla_plawhite_1000_175_p": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "ic3d_pla_ic3dplawhite_1000_175_p": [
-      0,
-      60
-    ],
-    "ic3d_pla_plawhite_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "spool_weight": {
+        "ic3d_pla_ic3dplawhite_1000_175_p": 250,
+        "ic3d_pla_plawhite_1000_175_p": null
+    },
+    "color_hex": {
+        "ic3d_pla_ic3dplawhite_1000_175_p": "F2F2F2",
+        "ic3d_pla_plawhite_1000_175_p": "FFFFFF"
+    },
+    "extruder_temp_range": {
+        "ic3d_pla_ic3dplawhite_1000_175_p": [200, 240],
+        "ic3d_pla_plawhite_1000_175_p": [190, 230]
+    },
+    "bed_temp_range": {
+        "ic3d_pla_ic3dplawhite_1000_175_p": [0, 60],
+        "ic3d_pla_plawhite_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -672,219 +518,177 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "ic3d_petg_petggrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 70
-      },
-      "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_abs_absblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 110
-      },
-      "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_pla_plablue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 60
-      },
-      "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_petg_petgred_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 70
-      },
-      "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_petg_petgblack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 70
-      },
-      "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_pla_plared_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 60
-      },
-      "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_pla_plagrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 60
-      },
-      "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_pla_plawhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 60
-      },
-      "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_abs_abswhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 110
-      },
-      "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_petg_petgwhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 70
-      },
-      "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_pla_plablack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          200,
-          240
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 60
-      },
-      "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_abs_absblack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 110
-      },
-      "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_petg_petgblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          240,
-          270
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 70
-      },
-      "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "ic3d_abs_absgrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          260
-        ],
-        "bed_temp_range": null,
-        "bed_temp": 110
-      },
-      "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "ic3d_petg_petggrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 270],
+                "bed_temp_range": null,
+                "bed_temp": 70
+            },
+            "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_abs_absblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 260],
+                "bed_temp_range": null,
+                "bed_temp": 110
+            },
+            "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_pla_plablue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [200, 240],
+                "bed_temp_range": null,
+                "bed_temp": 60
+            },
+            "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_petg_petgred_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 270],
+                "bed_temp_range": null,
+                "bed_temp": 70
+            },
+            "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_petg_petgblack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 270],
+                "bed_temp_range": null,
+                "bed_temp": 70
+            },
+            "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_pla_plared_1000_175_p",
+            "values": {
+                "extruder_temp_range": [200, 240],
+                "bed_temp_range": null,
+                "bed_temp": 60
+            },
+            "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_pla_plagrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [200, 240],
+                "bed_temp_range": null,
+                "bed_temp": 60
+            },
+            "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_pla_plawhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [200, 240],
+                "bed_temp_range": null,
+                "bed_temp": 60
+            },
+            "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_abs_abswhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 260],
+                "bed_temp_range": null,
+                "bed_temp": 110
+            },
+            "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_petg_petgwhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 270],
+                "bed_temp_range": null,
+                "bed_temp": 70
+            },
+            "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_pla_plablack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [200, 240],
+                "bed_temp_range": null,
+                "bed_temp": 60
+            },
+            "source": "https://www.ic3dprinters.com/shop/pla-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_abs_absblack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 260],
+                "bed_temp_range": null,
+                "bed_temp": 110
+            },
+            "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_petg_petgblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [240, 270],
+                "bed_temp_range": null,
+                "bed_temp": 70
+            },
+            "source": "https://www.ic3dprinters.com/shop/petg-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "ic3d_abs_absgrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 260],
+                "bed_temp_range": null,
+                "bed_temp": 110
+            },
+            "source": "https://www.ic3dprinters.com/shop/abs-filaments/",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

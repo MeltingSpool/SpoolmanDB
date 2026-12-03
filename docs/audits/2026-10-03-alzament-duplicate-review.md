@@ -16,9 +16,9 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`alzament_pla_silkplagold_1000_175_p`|`alzament_pla_plasilkgold_1000_175_p`|`alzament.json::Alzament::Silk PLA {color_name}::Silk PLA Gold::PLA::1000.0::1.75::plastic::False`|
+| Retired ID                            | Survivor                              | Original baseline key                                                                              |
+| ------------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `alzament_pla_silkplagold_1000_175_p` | `alzament_pla_plasilkgold_1000_175_p` | `alzament.json::Alzament::Silk PLA {color_name}::Silk PLA Gold::PLA::1000.0::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -26,20 +26,19 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`alzament_abs_absgray_1000_175_p`|`ABS {color_name}`|`Gray`|{"source_file": "alzament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-|`alzament_abs_absgrey_1000_175_p`|`ABS {color_name}`|`Grey`|{"source_file": "alzament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False|
-
-
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                   |
+| --------------------------------- | ------------------ | ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `alzament_abs_absgray_1000_175_p` | `ABS {color_name}` | `Gray`       | {"source_file": "alzament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
+| `alzament_abs_absgrey_1000_175_p` | `ABS {color_name}` | `Grey`       | {"source_file": "alzament.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 8, "compiled_records": 8} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "alzament_abs_absgray_1000_175_p": "939392",
-    "alzament_abs_absgrey_1000_175_p": "808080"
-  }
+    "color_hex": {
+        "alzament_abs_absgray_1000_175_p": "939392",
+        "alzament_abs_absgrey_1000_175_p": "808080"
+    }
 }
 ```
 
@@ -47,52 +46,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `alzament_pla_plasilkgold_1000_175_p`; Rule 4.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`alzament_pla_plasilkgold_1000_175_p`|`PLA Silk {color_name}`|`Gold`|{"source_file": "alzament.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False|
-|`alzament_pla_silkplagold_1000_175_p`|`Silk PLA {color_name}`|`Gold`|{"source_file": "alzament.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False|
+| ID                                    | Source template         | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `alzament_pla_plasilkgold_1000_175_p` | `PLA Silk {color_name}` | `Gold`       | {"source_file": "alzament.json", "definition_index": 13, "weights": 1, "diameters": 1, "colors": 45, "compiled_records": 45} / False |
+| `alzament_pla_silkplagold_1000_175_p` | `Silk PLA {color_name}` | `Gold`       | {"source_file": "alzament.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 7, "compiled_records": 7} / False    |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "alzament_pla_plasilkgold_1000_175_p": 1.19,
-    "alzament_pla_silkplagold_1000_175_p": 1.24
-  },
-  "color_hex": {
-    "alzament_pla_plasilkgold_1000_175_p": "E4C33F",
-    "alzament_pla_silkplagold_1000_175_p": "d4af37"
-  },
-  "extruder_temp_range": {
-    "alzament_pla_plasilkgold_1000_175_p": [
-      190,
-      230
-    ],
-    "alzament_pla_silkplagold_1000_175_p": [
-      210,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "alzament_pla_plasilkgold_1000_175_p": [
-      50,
-      70
-    ],
-    "alzament_pla_silkplagold_1000_175_p": [
-      45,
-      60
-    ]
-  },
-  "finish": {
-    "alzament_pla_plasilkgold_1000_175_p": null,
-    "alzament_pla_silkplagold_1000_175_p": "glossy"
-  },
-  "country_of_origin": {
-    "alzament_pla_plasilkgold_1000_175_p": "CZ",
-    "alzament_pla_silkplagold_1000_175_p": "ES"
-  }
+    "density": {
+        "alzament_pla_plasilkgold_1000_175_p": 1.19,
+        "alzament_pla_silkplagold_1000_175_p": 1.24
+    },
+    "color_hex": {
+        "alzament_pla_plasilkgold_1000_175_p": "E4C33F",
+        "alzament_pla_silkplagold_1000_175_p": "d4af37"
+    },
+    "extruder_temp_range": {
+        "alzament_pla_plasilkgold_1000_175_p": [190, 230],
+        "alzament_pla_silkplagold_1000_175_p": [210, 230]
+    },
+    "bed_temp_range": {
+        "alzament_pla_plasilkgold_1000_175_p": [50, 70],
+        "alzament_pla_silkplagold_1000_175_p": [45, 60]
+    },
+    "finish": {
+        "alzament_pla_plasilkgold_1000_175_p": null,
+        "alzament_pla_silkplagold_1000_175_p": "glossy"
+    },
+    "country_of_origin": {
+        "alzament_pla_plasilkgold_1000_175_p": "CZ",
+        "alzament_pla_silkplagold_1000_175_p": "ES"
+    }
 }
 ```
 
@@ -100,26 +88,20 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "alzament_pla_plasilkgold_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          210,
-          230
-        ],
-        "bed_temp_range": [
-          45,
-          60
-        ]
-      },
-      "source": "https://www.alza.cz/alzament-pla-silk-1-kg-gold-d12869930.htm",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "alzament_pla_plasilkgold_1000_175_p",
+            "values": {
+                "extruder_temp_range": [210, 230],
+                "bed_temp_range": [45, 60]
+            },
+            "source": "https://www.alza.cz/alzament-pla-silk-1-kg-gold-d12869930.htm",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

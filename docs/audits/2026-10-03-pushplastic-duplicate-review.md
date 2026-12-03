@@ -18,37 +18,37 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`pushplastic_abs_pushplasticabsblack_1000_175_p`|`pushplastic_abs_absblack_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Black::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p`|`pushplastic_abs_absbronzemetallic_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Bronze Metallic::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsbrown_1000_175_p`|`pushplastic_abs_absbrown_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Brown::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsdarkgrey_1000_175_p`|`pushplastic_abs_absdarkgrey_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Dark Grey::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p`|`pushplastic_abs_absflatdarkearth_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Flat Dark Earth::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p`|`pushplastic_abs_absgoldmetallic_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Gold Metallic::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsgreen_1000_175_p`|`pushplastic_abs_absgreen_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Green::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabslightgrey_1000_175_p`|`pushplastic_abs_abslightgrey_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Light Grey::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsnatural_1000_175_p`|`pushplastic_abs_absnatural_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Natural::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsoceanblue_1000_175_p`|`pushplastic_abs_absoceanblue_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Ocean Blue::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsorange_1000_175_p`|`pushplastic_abs_absorange_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Orange::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabspink_1000_175_p`|`pushplastic_abs_abspink_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Pink::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabspurple_1000_175_p`|`pushplastic_abs_abspurple_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Purple::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabssilvermetallic_1000_175_p`|`pushplastic_abs_abssilvermetallic_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Silver Metallic::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsultrablue_1000_175_p`|`pushplastic_abs_absultrablue_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Ultra Blue::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabswhite_1000_175_p`|`pushplastic_abs_abswhite_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS White::ABS::1000::1.75::plastic::False`|
-|`pushplastic_abs_pushplasticabsyellow_1000_175_p`|`pushplastic_abs_absyellow_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Yellow::ABS::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgblack_1000_175_p`|`pushplastic_petg_petgblack_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Black::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetggreen_1000_175_p`|`pushplastic_petg_petggreen_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Green::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetglightgrey_1000_175_p`|`pushplastic_petg_petglightgrey_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Light Grey::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgorange_1000_175_p`|`pushplastic_petg_petgorange_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Orange::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgred_1000_175_p`|`pushplastic_petg_petgred_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Red::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgrust_1000_175_p`|`pushplastic_petg_petgrust_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Rust::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgsilvermetallic_1000_175_p`|`pushplastic_petg_petgsilvermetallic_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Silver Metallic::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgtranslucentamber_1000_175_p`|`pushplastic_petg_petgtranslucentamber_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Translucent Amber::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgtranslucentblue_1000_175_p`|`pushplastic_petg_petgtranslucentblue_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Translucent Blue::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgtranslucentgreen_1000_175_p`|`pushplastic_petg_petgtranslucentgreen_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Translucent Green::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgultrablue_1000_175_p`|`pushplastic_petg_petgultrablue_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Ultra Blue::PETG::1000::1.75::plastic::False`|
-|`pushplastic_petg_pushplasticpetgwhite_1000_175_p`|`pushplastic_petg_petgwhite_1000_175_p`|`pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG White::PETG::1000::1.75::plastic::False`|
+| Retired ID                                                    | Survivor                                           | Original baseline key                                                                                                                   |
+| ------------------------------------------------------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_pushplasticabsblack_1000_175_p`              | `pushplastic_abs_absblack_1000_175_p`              | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Black::ABS::1000::1.75::plastic::False`                |
+| `pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p`     | `pushplastic_abs_absbronzemetallic_1000_175_p`     | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Bronze Metallic::ABS::1000::1.75::plastic::False`      |
+| `pushplastic_abs_pushplasticabsbrown_1000_175_p`              | `pushplastic_abs_absbrown_1000_175_p`              | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Brown::ABS::1000::1.75::plastic::False`                |
+| `pushplastic_abs_pushplasticabsdarkgrey_1000_175_p`           | `pushplastic_abs_absdarkgrey_1000_175_p`           | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Dark Grey::ABS::1000::1.75::plastic::False`            |
+| `pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p`      | `pushplastic_abs_absflatdarkearth_1000_175_p`      | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Flat Dark Earth::ABS::1000::1.75::plastic::False`      |
+| `pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p`       | `pushplastic_abs_absgoldmetallic_1000_175_p`       | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Gold Metallic::ABS::1000::1.75::plastic::False`        |
+| `pushplastic_abs_pushplasticabsgreen_1000_175_p`              | `pushplastic_abs_absgreen_1000_175_p`              | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Green::ABS::1000::1.75::plastic::False`                |
+| `pushplastic_abs_pushplasticabslightgrey_1000_175_p`          | `pushplastic_abs_abslightgrey_1000_175_p`          | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Light Grey::ABS::1000::1.75::plastic::False`           |
+| `pushplastic_abs_pushplasticabsnatural_1000_175_p`            | `pushplastic_abs_absnatural_1000_175_p`            | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Natural::ABS::1000::1.75::plastic::False`              |
+| `pushplastic_abs_pushplasticabsoceanblue_1000_175_p`          | `pushplastic_abs_absoceanblue_1000_175_p`          | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Ocean Blue::ABS::1000::1.75::plastic::False`           |
+| `pushplastic_abs_pushplasticabsorange_1000_175_p`             | `pushplastic_abs_absorange_1000_175_p`             | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Orange::ABS::1000::1.75::plastic::False`               |
+| `pushplastic_abs_pushplasticabspink_1000_175_p`               | `pushplastic_abs_abspink_1000_175_p`               | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Pink::ABS::1000::1.75::plastic::False`                 |
+| `pushplastic_abs_pushplasticabspurple_1000_175_p`             | `pushplastic_abs_abspurple_1000_175_p`             | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Purple::ABS::1000::1.75::plastic::False`               |
+| `pushplastic_abs_pushplasticabssilvermetallic_1000_175_p`     | `pushplastic_abs_abssilvermetallic_1000_175_p`     | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Silver Metallic::ABS::1000::1.75::plastic::False`      |
+| `pushplastic_abs_pushplasticabsultrablue_1000_175_p`          | `pushplastic_abs_absultrablue_1000_175_p`          | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Ultra Blue::ABS::1000::1.75::plastic::False`           |
+| `pushplastic_abs_pushplasticabswhite_1000_175_p`              | `pushplastic_abs_abswhite_1000_175_p`              | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS White::ABS::1000::1.75::plastic::False`                |
+| `pushplastic_abs_pushplasticabsyellow_1000_175_p`             | `pushplastic_abs_absyellow_1000_175_p`             | `pushplastic.json::Push Plastic::Push Plastic ABS {color_name}::Push Plastic ABS Yellow::ABS::1000::1.75::plastic::False`               |
+| `pushplastic_petg_pushplasticpetgblack_1000_175_p`            | `pushplastic_petg_petgblack_1000_175_p`            | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Black::PETG::1000::1.75::plastic::False`             |
+| `pushplastic_petg_pushplasticpetggreen_1000_175_p`            | `pushplastic_petg_petggreen_1000_175_p`            | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Green::PETG::1000::1.75::plastic::False`             |
+| `pushplastic_petg_pushplasticpetglightgrey_1000_175_p`        | `pushplastic_petg_petglightgrey_1000_175_p`        | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Light Grey::PETG::1000::1.75::plastic::False`        |
+| `pushplastic_petg_pushplasticpetgorange_1000_175_p`           | `pushplastic_petg_petgorange_1000_175_p`           | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Orange::PETG::1000::1.75::plastic::False`            |
+| `pushplastic_petg_pushplasticpetgred_1000_175_p`              | `pushplastic_petg_petgred_1000_175_p`              | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Red::PETG::1000::1.75::plastic::False`               |
+| `pushplastic_petg_pushplasticpetgrust_1000_175_p`             | `pushplastic_petg_petgrust_1000_175_p`             | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Rust::PETG::1000::1.75::plastic::False`              |
+| `pushplastic_petg_pushplasticpetgsilvermetallic_1000_175_p`   | `pushplastic_petg_petgsilvermetallic_1000_175_p`   | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Silver Metallic::PETG::1000::1.75::plastic::False`   |
+| `pushplastic_petg_pushplasticpetgtranslucentamber_1000_175_p` | `pushplastic_petg_petgtranslucentamber_1000_175_p` | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Translucent Amber::PETG::1000::1.75::plastic::False` |
+| `pushplastic_petg_pushplasticpetgtranslucentblue_1000_175_p`  | `pushplastic_petg_petgtranslucentblue_1000_175_p`  | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Translucent Blue::PETG::1000::1.75::plastic::False`  |
+| `pushplastic_petg_pushplasticpetgtranslucentgreen_1000_175_p` | `pushplastic_petg_petgtranslucentgreen_1000_175_p` | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Translucent Green::PETG::1000::1.75::plastic::False` |
+| `pushplastic_petg_pushplasticpetgultrablue_1000_175_p`        | `pushplastic_petg_petgultrablue_1000_175_p`        | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG Ultra Blue::PETG::1000::1.75::plastic::False`        |
+| `pushplastic_petg_pushplasticpetgwhite_1000_175_p`            | `pushplastic_petg_petgwhite_1000_175_p`            | `pushplastic.json::Push Plastic::Push Plastic PETG {color_name}::Push Plastic PETG White::PETG::1000::1.75::plastic::False`             |
 
 ## Per-group decisions and unresolved metadata
 
@@ -56,40 +56,29 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `pushplastic_abs_absblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absblack_1000_175_p`|`ABS {color_name}`|`Black`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsblack_1000_175_p`|`Push Plastic ABS {color_name}`|`Black`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absblack_1000_175_p`            | `ABS {color_name}`              | `Black`      | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsblack_1000_175_p` | `Push Plastic ABS {color_name}` | `Black`      | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absblack_1000_175_p": "000000",
-    "pushplastic_abs_pushplasticabsblack_1000_175_p": "1a1a1a"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absblack_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsblack_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absblack_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsblack_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absblack_1000_175_p": "000000",
+        "pushplastic_abs_pushplasticabsblack_1000_175_p": "1a1a1a"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absblack_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsblack_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absblack_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsblack_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -97,40 +86,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absbronzemetallic_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absbronzemetallic_1000_175_p`|`ABS {color_name}`|`Bronze Metallic`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p`|`Push Plastic ABS {color_name}`|`Bronze Metallic`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                        | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absbronzemetallic_1000_175_p`            | `ABS {color_name}`              | `Bronze Metallic` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p` | `Push Plastic ABS {color_name}` | `Bronze Metallic` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absbronzemetallic_1000_175_p": "805F3C",
-    "pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p": "8c6239"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absbronzemetallic_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absbronzemetallic_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absbronzemetallic_1000_175_p": "805F3C",
+        "pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p": "8c6239"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absbronzemetallic_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absbronzemetallic_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsbronzemetallic_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -138,40 +116,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absbrown_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absbrown_1000_175_p`|`ABS {color_name}`|`Brown`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsbrown_1000_175_p`|`Push Plastic ABS {color_name}`|`Brown`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absbrown_1000_175_p`            | `ABS {color_name}`              | `Brown`      | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsbrown_1000_175_p` | `Push Plastic ABS {color_name}` | `Brown`      | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absbrown_1000_175_p": "694D3F",
-    "pushplastic_abs_pushplasticabsbrown_1000_175_p": "6b3e2e"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absbrown_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsbrown_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absbrown_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsbrown_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absbrown_1000_175_p": "694D3F",
+        "pushplastic_abs_pushplasticabsbrown_1000_175_p": "6b3e2e"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absbrown_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsbrown_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absbrown_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsbrown_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -179,40 +146,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absdarkgrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absdarkgrey_1000_175_p`|`ABS {color_name}`|`Dark Grey`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsdarkgrey_1000_175_p`|`Push Plastic ABS {color_name}`|`Dark Grey`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                  | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| --------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absdarkgrey_1000_175_p`            | `ABS {color_name}`              | `Dark Grey`  | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsdarkgrey_1000_175_p` | `Push Plastic ABS {color_name}` | `Dark Grey`  | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absdarkgrey_1000_175_p": "6A6C6E",
-    "pushplastic_abs_pushplasticabsdarkgrey_1000_175_p": "4a4a4a"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absdarkgrey_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsdarkgrey_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absdarkgrey_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsdarkgrey_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absdarkgrey_1000_175_p": "6A6C6E",
+        "pushplastic_abs_pushplasticabsdarkgrey_1000_175_p": "4a4a4a"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absdarkgrey_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsdarkgrey_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absdarkgrey_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsdarkgrey_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -220,40 +176,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absflatdarkearth_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absflatdarkearth_1000_175_p`|`ABS {color_name}`|`Flat Dark Earth`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p`|`Push Plastic ABS {color_name}`|`Flat Dark Earth`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                       | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| -------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absflatdarkearth_1000_175_p`            | `ABS {color_name}`              | `Flat Dark Earth` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p` | `Push Plastic ABS {color_name}` | `Flat Dark Earth` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absflatdarkearth_1000_175_p": "90785E",
-    "pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p": "8b7355"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absflatdarkearth_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absflatdarkearth_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absflatdarkearth_1000_175_p": "90785E",
+        "pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p": "8b7355"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absflatdarkearth_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absflatdarkearth_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsflatdarkearth_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -261,40 +206,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absgoldmetallic_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absgoldmetallic_1000_175_p`|`ABS {color_name}`|`Gold Metallic`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p`|`Push Plastic ABS {color_name}`|`Gold Metallic`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                      | Source template                 | Source color    | Axes / upstream                                                                                                                        |
+| ------------------------------------------------------- | ------------------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absgoldmetallic_1000_175_p`            | `ABS {color_name}`              | `Gold Metallic` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p` | `Push Plastic ABS {color_name}` | `Gold Metallic` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absgoldmetallic_1000_175_p": "6E5E2F",
-    "pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p": "c9a227"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absgoldmetallic_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absgoldmetallic_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absgoldmetallic_1000_175_p": "6E5E2F",
+        "pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p": "c9a227"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absgoldmetallic_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absgoldmetallic_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsgoldmetallic_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -302,40 +236,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absgreen_1000_175_p`|`ABS {color_name}`|`Green`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsgreen_1000_175_p`|`Push Plastic ABS {color_name}`|`Green`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absgreen_1000_175_p`            | `ABS {color_name}`              | `Green`      | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsgreen_1000_175_p` | `Push Plastic ABS {color_name}` | `Green`      | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absgreen_1000_175_p": "26A648",
-    "pushplastic_abs_pushplasticabsgreen_1000_175_p": "2e7d32"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absgreen_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsgreen_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absgreen_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsgreen_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absgreen_1000_175_p": "26A648",
+        "pushplastic_abs_pushplasticabsgreen_1000_175_p": "2e7d32"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absgreen_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsgreen_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absgreen_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsgreen_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -343,40 +266,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_abslightgrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_abslightgrey_1000_175_p`|`ABS {color_name}`|`Light Grey`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabslightgrey_1000_175_p`|`Push Plastic ABS {color_name}`|`Light Grey`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                   | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_abslightgrey_1000_175_p`            | `ABS {color_name}`              | `Light Grey` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabslightgrey_1000_175_p` | `Push Plastic ABS {color_name}` | `Light Grey` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_abslightgrey_1000_175_p": "C5C5BF",
-    "pushplastic_abs_pushplasticabslightgrey_1000_175_p": "a0a0a0"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_abslightgrey_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabslightgrey_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_abslightgrey_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabslightgrey_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_abslightgrey_1000_175_p": "C5C5BF",
+        "pushplastic_abs_pushplasticabslightgrey_1000_175_p": "a0a0a0"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_abslightgrey_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabslightgrey_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_abslightgrey_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabslightgrey_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -384,40 +296,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absnatural_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absnatural_1000_175_p`|`ABS {color_name}`|`Natural`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsnatural_1000_175_p`|`Push Plastic ABS {color_name}`|`Natural`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                 | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| -------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absnatural_1000_175_p`            | `ABS {color_name}`              | `Natural`    | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsnatural_1000_175_p` | `Push Plastic ABS {color_name}` | `Natural`    | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absnatural_1000_175_p": "DFDFD3",
-    "pushplastic_abs_pushplasticabsnatural_1000_175_p": "e8e0d0"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absnatural_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsnatural_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absnatural_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsnatural_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absnatural_1000_175_p": "DFDFD3",
+        "pushplastic_abs_pushplasticabsnatural_1000_175_p": "e8e0d0"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absnatural_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsnatural_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absnatural_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsnatural_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -425,40 +326,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absoceanblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absoceanblue_1000_175_p`|`ABS {color_name}`|`Ocean Blue`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsoceanblue_1000_175_p`|`Push Plastic ABS {color_name}`|`Ocean Blue`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                   | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absoceanblue_1000_175_p`            | `ABS {color_name}`              | `Ocean Blue` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsoceanblue_1000_175_p` | `Push Plastic ABS {color_name}` | `Ocean Blue` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absoceanblue_1000_175_p": "40B6E4",
-    "pushplastic_abs_pushplasticabsoceanblue_1000_175_p": "1b6b8a"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absoceanblue_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsoceanblue_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absoceanblue_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsoceanblue_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absoceanblue_1000_175_p": "40B6E4",
+        "pushplastic_abs_pushplasticabsoceanblue_1000_175_p": "1b6b8a"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absoceanblue_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsoceanblue_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absoceanblue_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsoceanblue_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -466,40 +356,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absorange_1000_175_p`|`ABS {color_name}`|`Orange`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsorange_1000_175_p`|`Push Plastic ABS {color_name}`|`Orange`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absorange_1000_175_p`            | `ABS {color_name}`              | `Orange`     | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsorange_1000_175_p` | `Push Plastic ABS {color_name}` | `Orange`     | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absorange_1000_175_p": "FF5F2E",
-    "pushplastic_abs_pushplasticabsorange_1000_175_p": "f57c00"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absorange_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsorange_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absorange_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsorange_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absorange_1000_175_p": "FF5F2E",
+        "pushplastic_abs_pushplasticabsorange_1000_175_p": "f57c00"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absorange_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsorange_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absorange_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsorange_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -507,40 +386,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_abspink_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_abspink_1000_175_p`|`ABS {color_name}`|`Pink`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabspink_1000_175_p`|`Push Plastic ABS {color_name}`|`Pink`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                              | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ----------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_abspink_1000_175_p`            | `ABS {color_name}`              | `Pink`       | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabspink_1000_175_p` | `Push Plastic ABS {color_name}` | `Pink`       | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_abspink_1000_175_p": "FF72B6",
-    "pushplastic_abs_pushplasticabspink_1000_175_p": "e873a5"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_abspink_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabspink_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_abspink_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabspink_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_abspink_1000_175_p": "FF72B6",
+        "pushplastic_abs_pushplasticabspink_1000_175_p": "e873a5"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_abspink_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabspink_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_abspink_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabspink_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -548,40 +416,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_abspurple_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_abspurple_1000_175_p`|`ABS {color_name}`|`Purple`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabspurple_1000_175_p`|`Push Plastic ABS {color_name}`|`Purple`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_abspurple_1000_175_p`            | `ABS {color_name}`              | `Purple`     | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabspurple_1000_175_p` | `Push Plastic ABS {color_name}` | `Purple`     | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_abspurple_1000_175_p": "AE00FF",
-    "pushplastic_abs_pushplasticabspurple_1000_175_p": "6a1b9a"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_abspurple_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabspurple_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_abspurple_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabspurple_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_abspurple_1000_175_p": "AE00FF",
+        "pushplastic_abs_pushplasticabspurple_1000_175_p": "6a1b9a"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_abspurple_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabspurple_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_abspurple_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabspurple_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -589,40 +446,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_abssilvermetallic_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_abssilvermetallic_1000_175_p`|`ABS {color_name}`|`Silver Metallic`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabssilvermetallic_1000_175_p`|`Push Plastic ABS {color_name}`|`Silver Metallic`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                        | Source template                 | Source color      | Axes / upstream                                                                                                                        |
+| --------------------------------------------------------- | ------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_abssilvermetallic_1000_175_p`            | `ABS {color_name}`              | `Silver Metallic` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabssilvermetallic_1000_175_p` | `Push Plastic ABS {color_name}` | `Silver Metallic` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_abssilvermetallic_1000_175_p": "848484",
-    "pushplastic_abs_pushplasticabssilvermetallic_1000_175_p": "b0b0b0"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_abssilvermetallic_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabssilvermetallic_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_abssilvermetallic_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabssilvermetallic_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_abssilvermetallic_1000_175_p": "848484",
+        "pushplastic_abs_pushplasticabssilvermetallic_1000_175_p": "b0b0b0"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_abssilvermetallic_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabssilvermetallic_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_abssilvermetallic_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabssilvermetallic_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -630,40 +476,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absultrablue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absultrablue_1000_175_p`|`ABS {color_name}`|`Ultra Blue`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsultrablue_1000_175_p`|`Push Plastic ABS {color_name}`|`Ultra Blue`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                   | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ---------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absultrablue_1000_175_p`            | `ABS {color_name}`              | `Ultra Blue` | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsultrablue_1000_175_p` | `Push Plastic ABS {color_name}` | `Ultra Blue` | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absultrablue_1000_175_p": "0022FF",
-    "pushplastic_abs_pushplasticabsultrablue_1000_175_p": "005fe8"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absultrablue_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsultrablue_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absultrablue_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsultrablue_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absultrablue_1000_175_p": "0022FF",
+        "pushplastic_abs_pushplasticabsultrablue_1000_175_p": "005fe8"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absultrablue_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsultrablue_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absultrablue_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsultrablue_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -671,40 +506,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_abswhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_abswhite_1000_175_p`|`ABS {color_name}`|`White`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabswhite_1000_175_p`|`Push Plastic ABS {color_name}`|`White`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                               | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------ | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_abswhite_1000_175_p`            | `ABS {color_name}`              | `White`      | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabswhite_1000_175_p` | `Push Plastic ABS {color_name}` | `White`      | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_abswhite_1000_175_p": "FFFFFF",
-    "pushplastic_abs_pushplasticabswhite_1000_175_p": "f5f5f5"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_abswhite_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabswhite_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_abswhite_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabswhite_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_abswhite_1000_175_p": "FFFFFF",
+        "pushplastic_abs_pushplasticabswhite_1000_175_p": "f5f5f5"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_abswhite_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabswhite_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_abswhite_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabswhite_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -712,40 +536,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_abs_absyellow_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_abs_absyellow_1000_175_p`|`ABS {color_name}`|`Yellow`|{"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False|
-|`pushplastic_abs_pushplasticabsyellow_1000_175_p`|`Push Plastic ABS {color_name}`|`Yellow`|{"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False|
+| ID                                                | Source template                 | Source color | Axes / upstream                                                                                                                        |
+| ------------------------------------------------- | ------------------------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_abs_absyellow_1000_175_p`            | `ABS {color_name}`              | `Yellow`     | {"source_file": "pushplastic.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 24, "compiled_records": 24} / False |
+| `pushplastic_abs_pushplasticabsyellow_1000_175_p` | `Push Plastic ABS {color_name}` | `Yellow`     | {"source_file": "pushplastic.json", "definition_index": 2, "weights": 3, "diameters": 1, "colors": 20, "compiled_records": 60} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_abs_absyellow_1000_175_p": "F2DE00",
-    "pushplastic_abs_pushplasticabsyellow_1000_175_p": "fdd835"
-  },
-  "extruder_temp_range": {
-    "pushplastic_abs_absyellow_1000_175_p": [
-      230,
-      260
-    ],
-    "pushplastic_abs_pushplasticabsyellow_1000_175_p": [
-      220,
-      250
-    ]
-  },
-  "bed_temp_range": {
-    "pushplastic_abs_absyellow_1000_175_p": [
-      90,
-      110
-    ],
-    "pushplastic_abs_pushplasticabsyellow_1000_175_p": [
-      100,
-      120
-    ]
-  }
+    "color_hex": {
+        "pushplastic_abs_absyellow_1000_175_p": "F2DE00",
+        "pushplastic_abs_pushplasticabsyellow_1000_175_p": "fdd835"
+    },
+    "extruder_temp_range": {
+        "pushplastic_abs_absyellow_1000_175_p": [230, 260],
+        "pushplastic_abs_pushplasticabsyellow_1000_175_p": [220, 250]
+    },
+    "bed_temp_range": {
+        "pushplastic_abs_absyellow_1000_175_p": [90, 110],
+        "pushplastic_abs_pushplasticabsyellow_1000_175_p": [100, 120]
+    }
 }
 ```
 
@@ -753,20 +566,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgblack_1000_175_p`|`Push Plastic PETG {color_name}`|`Black`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                 | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgblack_1000_175_p`            | `PETG {color_name}`              | `Black`      | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgblack_1000_175_p` | `Push Plastic PETG {color_name}` | `Black`      | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgblack_1000_175_p": "000000",
-    "pushplastic_petg_pushplasticpetgblack_1000_175_p": "1a1a1a"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgblack_1000_175_p": "000000",
+        "pushplastic_petg_pushplasticpetgblack_1000_175_p": "1a1a1a"
+    }
 }
 ```
 
@@ -774,20 +588,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petggreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petggreen_1000_175_p`|`PETG {color_name}`|`Green`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetggreen_1000_175_p`|`Push Plastic PETG {color_name}`|`Green`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                 | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petggreen_1000_175_p`            | `PETG {color_name}`              | `Green`      | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetggreen_1000_175_p` | `Push Plastic PETG {color_name}` | `Green`      | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petggreen_1000_175_p": "089A45",
-    "pushplastic_petg_pushplasticpetggreen_1000_175_p": "2e7d32"
-  }
+    "color_hex": {
+        "pushplastic_petg_petggreen_1000_175_p": "089A45",
+        "pushplastic_petg_pushplasticpetggreen_1000_175_p": "2e7d32"
+    }
 }
 ```
 
@@ -795,20 +610,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petglightgrey_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petglightgrey_1000_175_p`|`PETG {color_name}`|`Light Grey`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetglightgrey_1000_175_p`|`Push Plastic PETG {color_name}`|`Light Grey`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                     | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petglightgrey_1000_175_p`            | `PETG {color_name}`              | `Light Grey` | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetglightgrey_1000_175_p` | `Push Plastic PETG {color_name}` | `Light Grey` | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petglightgrey_1000_175_p": "C5C5BF",
-    "pushplastic_petg_pushplasticpetglightgrey_1000_175_p": "a0a0a0"
-  }
+    "color_hex": {
+        "pushplastic_petg_petglightgrey_1000_175_p": "C5C5BF",
+        "pushplastic_petg_pushplasticpetglightgrey_1000_175_p": "a0a0a0"
+    }
 }
 ```
 
@@ -816,20 +632,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgorange_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgorange_1000_175_p`|`PETG {color_name}`|`Orange`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgorange_1000_175_p`|`Push Plastic PETG {color_name}`|`Orange`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                  | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| --------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgorange_1000_175_p`            | `PETG {color_name}`              | `Orange`     | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgorange_1000_175_p` | `Push Plastic PETG {color_name}` | `Orange`     | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgorange_1000_175_p": "FF5F2E",
-    "pushplastic_petg_pushplasticpetgorange_1000_175_p": "f57c00"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgorange_1000_175_p": "FF5F2E",
+        "pushplastic_petg_pushplasticpetgorange_1000_175_p": "f57c00"
+    }
 }
 ```
 
@@ -837,20 +654,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgred_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgred_1000_175_p`|`PETG {color_name}`|`Red`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgred_1000_175_p`|`Push Plastic PETG {color_name}`|`Red`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                               | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------ | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgred_1000_175_p`            | `PETG {color_name}`              | `Red`        | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgred_1000_175_p` | `Push Plastic PETG {color_name}` | `Red`        | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgred_1000_175_p": "E60000",
-    "pushplastic_petg_pushplasticpetgred_1000_175_p": "c41e2a"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgred_1000_175_p": "E60000",
+        "pushplastic_petg_pushplasticpetgred_1000_175_p": "c41e2a"
+    }
 }
 ```
 
@@ -858,20 +676,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgrust_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgrust_1000_175_p`|`PETG {color_name}`|`Rust`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgrust_1000_175_p`|`Push Plastic PETG {color_name}`|`Rust`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgrust_1000_175_p`            | `PETG {color_name}`              | `Rust`       | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgrust_1000_175_p` | `Push Plastic PETG {color_name}` | `Rust`       | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgrust_1000_175_p": "A54830",
-    "pushplastic_petg_pushplasticpetgrust_1000_175_p": "b5523a"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgrust_1000_175_p": "A54830",
+        "pushplastic_petg_pushplasticpetgrust_1000_175_p": "b5523a"
+    }
 }
 ```
 
@@ -879,20 +698,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgsilvermetallic_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgsilvermetallic_1000_175_p`|`PETG {color_name}`|`Silver Metallic`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgsilvermetallic_1000_175_p`|`Push Plastic PETG {color_name}`|`Silver Metallic`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                          | Source template                  | Source color      | Axes / upstream                                                                                                                         |
+| ----------------------------------------------------------- | -------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgsilvermetallic_1000_175_p`            | `PETG {color_name}`              | `Silver Metallic` | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgsilvermetallic_1000_175_p` | `Push Plastic PETG {color_name}` | `Silver Metallic` | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgsilvermetallic_1000_175_p": "949597",
-    "pushplastic_petg_pushplasticpetgsilvermetallic_1000_175_p": "b0b0b0"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgsilvermetallic_1000_175_p": "949597",
+        "pushplastic_petg_pushplasticpetgsilvermetallic_1000_175_p": "b0b0b0"
+    }
 }
 ```
 
@@ -900,20 +720,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgtranslucentamber_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgtranslucentamber_1000_175_p`|`PETG {color_name}`|`Translucent Amber`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgtranslucentamber_1000_175_p`|`Push Plastic PETG {color_name}`|`Translucent Amber`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                            | Source template                  | Source color        | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | -------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgtranslucentamber_1000_175_p`            | `PETG {color_name}`              | `Translucent Amber` | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgtranslucentamber_1000_175_p` | `Push Plastic PETG {color_name}` | `Translucent Amber` | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgtranslucentamber_1000_175_p": "FF9A14",
-    "pushplastic_petg_pushplasticpetgtranslucentamber_1000_175_p": "e6a23c"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgtranslucentamber_1000_175_p": "FF9A14",
+        "pushplastic_petg_pushplasticpetgtranslucentamber_1000_175_p": "e6a23c"
+    }
 }
 ```
 
@@ -921,20 +742,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgtranslucentblue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgtranslucentblue_1000_175_p`|`PETG {color_name}`|`Translucent Blue`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgtranslucentblue_1000_175_p`|`Push Plastic PETG {color_name}`|`Translucent Blue`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                           | Source template                  | Source color       | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------ | -------------------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgtranslucentblue_1000_175_p`            | `PETG {color_name}`              | `Translucent Blue` | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgtranslucentblue_1000_175_p` | `Push Plastic PETG {color_name}` | `Translucent Blue` | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgtranslucentblue_1000_175_p": "0353BA",
-    "pushplastic_petg_pushplasticpetgtranslucentblue_1000_175_p": "4da6d9"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgtranslucentblue_1000_175_p": "0353BA",
+        "pushplastic_petg_pushplasticpetgtranslucentblue_1000_175_p": "4da6d9"
+    }
 }
 ```
 
@@ -942,20 +764,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgtranslucentgreen_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgtranslucentgreen_1000_175_p`|`PETG {color_name}`|`Translucent Green`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgtranslucentgreen_1000_175_p`|`Push Plastic PETG {color_name}`|`Translucent Green`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                            | Source template                  | Source color        | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------------- | -------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgtranslucentgreen_1000_175_p`            | `PETG {color_name}`              | `Translucent Green` | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgtranslucentgreen_1000_175_p` | `Push Plastic PETG {color_name}` | `Translucent Green` | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgtranslucentgreen_1000_175_p": "00A594",
-    "pushplastic_petg_pushplasticpetgtranslucentgreen_1000_175_p": "5cb85c"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgtranslucentgreen_1000_175_p": "00A594",
+        "pushplastic_petg_pushplasticpetgtranslucentgreen_1000_175_p": "5cb85c"
+    }
 }
 ```
 
@@ -963,20 +786,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgultrablue_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgultrablue_1000_175_p`|`PETG {color_name}`|`Ultra Blue`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgultrablue_1000_175_p`|`Push Plastic PETG {color_name}`|`Ultra Blue`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                     | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| ------------------------------------------------------ | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgultrablue_1000_175_p`            | `PETG {color_name}`              | `Ultra Blue` | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgultrablue_1000_175_p` | `Push Plastic PETG {color_name}` | `Ultra Blue` | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgultrablue_1000_175_p": "0022FF",
-    "pushplastic_petg_pushplasticpetgultrablue_1000_175_p": "005fe8"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgultrablue_1000_175_p": "0022FF",
+        "pushplastic_petg_pushplasticpetgultrablue_1000_175_p": "005fe8"
+    }
 }
 ```
 
@@ -984,20 +808,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `pushplastic_petg_petgwhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`pushplastic_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`pushplastic_petg_pushplasticpetgwhite_1000_175_p`|`Push Plastic PETG {color_name}`|`White`|{"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False|
+| ID                                                 | Source template                  | Source color | Axes / upstream                                                                                                                         |
+| -------------------------------------------------- | -------------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `pushplastic_petg_petgwhite_1000_175_p`            | `PETG {color_name}`              | `White`      | {"source_file": "pushplastic.json", "definition_index": 14, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `pushplastic_petg_pushplasticpetgwhite_1000_175_p` | `Push Plastic PETG {color_name}` | `White`      | {"source_file": "pushplastic.json", "definition_index": 1, "weights": 3, "diameters": 1, "colors": 17, "compiled_records": 51} / False  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "pushplastic_petg_petgwhite_1000_175_p": "FFFFFF",
-    "pushplastic_petg_pushplasticpetgwhite_1000_175_p": "f5f5f5"
-  }
+    "color_hex": {
+        "pushplastic_petg_petgwhite_1000_175_p": "FFFFFF",
+        "pushplastic_petg_pushplasticpetgwhite_1000_175_p": "f5f5f5"
+    }
 }
 ```
 
@@ -1005,298 +830,196 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "pushplastic_abs_absbronzemetallic_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absultrablue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_abslightgrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absgoldmetallic_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absnatural_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_abspink_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_abssilvermetallic_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absoceanblue_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absgreen_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absdarkgrey_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absblack_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_abspurple_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absflatdarkearth_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absyellow_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absbrown_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_abswhite_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "pushplastic_abs_absorange_1000_175_p",
-      "values": {
-        "extruder_temp_range": [
-          220,
-          250
-        ],
-        "bed_temp_range": [
-          100,
-          120
-        ]
-      },
-      "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "pushplastic_abs_absbronzemetallic_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absultrablue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_abslightgrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absgoldmetallic_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absnatural_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_abspink_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_abssilvermetallic_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absoceanblue_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absgreen_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absdarkgrey_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absblack_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_abspurple_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absflatdarkearth_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absyellow_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absbrown_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_abswhite_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "pushplastic_abs_absorange_1000_175_p",
+            "values": {
+                "extruder_temp_range": [220, 250],
+                "bed_temp_range": [100, 120]
+            },
+            "source": "https://cdn.shopify.com/s/files/1/0260/7421/files/ABS_print_settings.pdf?v=1683905833",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

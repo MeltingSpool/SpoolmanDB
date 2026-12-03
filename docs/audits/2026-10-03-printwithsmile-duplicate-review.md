@@ -18,7 +18,7 @@ This is an audit-only result: no records are retired and no catalog migration is
 ## Complete approved retired ID list
 
 | Retired ID | Survivor | Original baseline key |
-|---|---|---|
+| ---------- | -------- | --------------------- |
 
 ## Per-group decisions and unresolved metadata
 
@@ -26,56 +26,39 @@ This is an audit-only result: no records are retired and no catalog migration is
 
 Status: DEFERRED; survivor `printwithsmile_pla_plahisnatural_500_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_hisplanatural_500_175_c`|`HIS PLA {color_name}`|`natural`|{"source_file": "printwithsmile.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False|
-|`printwithsmile_pla_plahisnatural_500_175_c`|`PLA {color_name}`|`HIS natural`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                           | Source template        | Source color  | Axes / upstream                                                                                                                            |
+| -------------------------------------------- | ---------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_hisplanatural_500_175_c` | `HIS PLA {color_name}` | `natural`     | {"source_file": "printwithsmile.json", "definition_index": 5, "weights": 1, "diameters": 1, "colors": 1, "compiled_records": 1} / False    |
+| `printwithsmile_pla_plahisnatural_500_175_c` | `PLA {color_name}`     | `HIS natural` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_hisplanatural_500_175_c": "f5e6c8",
-    "printwithsmile_pla_plahisnatural_500_175_c": "DFDFD3"
-  },
-  "extruder_temp_range": {
-    "printwithsmile_pla_hisplanatural_500_175_c": [
-      210,
-      250
-    ],
-    "printwithsmile_pla_plahisnatural_500_175_c": [
-      190,
-      230
-    ]
-  },
-  "bed_temp_range": {
-    "printwithsmile_pla_hisplanatural_500_175_c": [
-      40,
-      60
-    ],
-    "printwithsmile_pla_plahisnatural_500_175_c": [
-      60,
-      65
-    ]
-  },
-  "finish": {
-    "printwithsmile_pla_hisplanatural_500_175_c": null,
-    "printwithsmile_pla_plahisnatural_500_175_c": "glossy"
-  },
-  "codes": {
-    "printwithsmile_pla_hisplanatural_500_175_c": [
-      "515"
-    ],
-    "printwithsmile_pla_plahisnatural_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_hisplanatural_500_175_c": [
-      "8594196455154"
-    ],
-    "printwithsmile_pla_plahisnatural_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_hisplanatural_500_175_c": "f5e6c8",
+        "printwithsmile_pla_plahisnatural_500_175_c": "DFDFD3"
+    },
+    "extruder_temp_range": {
+        "printwithsmile_pla_hisplanatural_500_175_c": [210, 250],
+        "printwithsmile_pla_plahisnatural_500_175_c": [190, 230]
+    },
+    "bed_temp_range": {
+        "printwithsmile_pla_hisplanatural_500_175_c": [40, 60],
+        "printwithsmile_pla_plahisnatural_500_175_c": [60, 65]
+    },
+    "finish": {
+        "printwithsmile_pla_hisplanatural_500_175_c": null,
+        "printwithsmile_pla_plahisnatural_500_175_c": "glossy"
+    },
+    "codes": {
+        "printwithsmile_pla_hisplanatural_500_175_c": ["515"],
+        "printwithsmile_pla_plahisnatural_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_hisplanatural_500_175_c": ["8594196455154"],
+        "printwithsmile_pla_plahisnatural_500_175_c": null
+    }
 }
 ```
 
@@ -83,32 +66,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                             | Source template    | Source color                       | Axes / upstream                                                                                                                            |
+| -------------------------------------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC GREEN BROWN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA GREEN BROWN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c": "BA8960",
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c": "8b4513"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c": [
-      "094"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c": [
-      "8594196450944"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c": "BA8960",
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c": "8b4513"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c": ["094"]
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_500_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_500_175_c": [
+            "8594196450944"
+        ]
+    }
 }
 ```
 
@@ -116,32 +96,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                              | Source template    | Source color                       | Axes / upstream                                                                                                                            |
+| --------------------------------------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC GREEN BROWN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA GREEN BROWN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c": "BA8960",
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c": "8b4513"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c": [
-      "094"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c": [
-      "8594196450944"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c": "BA8960",
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c": "8b4513"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c": ["094"]
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_2500_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_2500_175_c": [
+            "8594196450944"
+        ]
+    }
 }
 ```
 
@@ -149,32 +126,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c`|`PLA {color_name}`|`BICOLOR METALLIC GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                             | Source template    | Source color                       | Axes / upstream                                                                                                                            |
+| -------------------------------------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC GREEN BROWN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA GREEN BROWN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c": "BA8960",
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c": "8b4513"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c": [
-      "094"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c": [
-      "8594196450944"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c": "BA8960",
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c": "8b4513"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c": ["094"]
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_750_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_750_175_c": [
+            "8594196450944"
+        ]
+    }
 }
 ```
 
@@ -182,32 +156,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                              | Source template    | Source color                       | Axes / upstream                                                                                                                            |
+| --------------------------------------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC GREEN BROWN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA GREEN BROWN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c": "BA8960",
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c": "8b4513"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c": [
-      "094"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c": [
-      "8594196450944"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c": "BA8960",
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c": "8b4513"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c": ["094"]
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_1000_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_1000_175_c": [
+            "8594196450944"
+        ]
+    }
 }
 ```
 
@@ -215,32 +186,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                              | Source template    | Source color                       | Axes / upstream                                                                                                                            |
+| --------------------------------------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC GREEN BROWN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA GREEN BROWN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c": "BA8960",
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c": "8b4513"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c": [
-      "094"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c": [
-      "8594196450944"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c": "BA8960",
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c": "8b4513"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c": ["094"]
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_2000_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_2000_175_c": [
+            "8594196450944"
+        ]
+    }
 }
 ```
 
@@ -248,32 +216,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA GREEN BROWN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                              | Source template    | Source color                       | Axes / upstream                                                                                                                            |
+| --------------------------------------------------------------- | ------------------ | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC GREEN BROWN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA GREEN BROWN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c": "BA8960",
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c": "8b4513"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c": [
-      "094"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c": null,
-    "printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c": [
-      "8594196450944"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c": "BA8960",
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c": "8b4513"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c": ["094"]
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicgreenbrown_5000_175_c": null,
+        "printwithsmile_pla_plabicolormetallicplagreenbrown_5000_175_c": [
+            "8594196450944"
+        ]
+    }
 }
 ```
 
@@ -281,32 +246,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                | Source template    | Source color                         | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------------------- | ------------------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SILVER` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SILVER`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c": "c0c0c0",
-    "printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c": [
-      "093"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c": [
-      "8594196450937"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c": "c0c0c0",
+        "printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c": [
+            "093"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_5000_175_c": [
+            "8594196450937"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_5000_175_c": null
+    }
 }
 ```
 
@@ -314,32 +278,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                               | Source template    | Source color                         | Axes / upstream                                                                                                                            |
+| ---------------------------------------------------------------- | ------------------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SILVER` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SILVER`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c": "c0c0c0",
-    "printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c": [
-      "093"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c": [
-      "8594196450937"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c": "c0c0c0",
+        "printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c": [
+            "093"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_750_175_c": [
+            "8594196450937"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_750_175_c": null
+    }
 }
 ```
 
@@ -347,32 +310,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                | Source template    | Source color                         | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------------------- | ------------------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SILVER` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SILVER`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c": "c0c0c0",
-    "printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c": [
-      "093"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c": [
-      "8594196450937"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c": "c0c0c0",
+        "printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c": [
+            "093"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_1000_175_c": [
+            "8594196450937"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_1000_175_c": null
+    }
 }
 ```
 
@@ -380,32 +342,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                | Source template    | Source color                         | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------------------- | ------------------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SILVER` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SILVER`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c": "c0c0c0",
-    "printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c": [
-      "093"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c": [
-      "8594196450937"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c": "c0c0c0",
+        "printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c": [
+            "093"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_2500_175_c": [
+            "8594196450937"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_2500_175_c": null
+    }
 }
 ```
 
@@ -413,32 +374,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                | Source template    | Source color                         | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------------------- | ------------------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SILVER` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SILVER`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c": "c0c0c0",
-    "printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c": [
-      "093"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c": [
-      "8594196450937"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c": "c0c0c0",
+        "printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c": [
+            "093"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_2000_175_c": [
+            "8594196450937"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_2000_175_c": null
+    }
 }
 ```
 
@@ -446,32 +406,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SILVER`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                               | Source template    | Source color                         | Axes / upstream                                                                                                                            |
+| ---------------------------------------------------------------- | ------------------ | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SILVER` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SILVER`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c": "c0c0c0",
-    "printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c": [
-      "093"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c": [
-      "8594196450937"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c": "c0c0c0",
+        "printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c": [
+            "093"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsilver_500_175_c": [
+            "8594196450937"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsilver_500_175_c": null
+    }
 }
 ```
 
@@ -479,32 +438,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                 | Source template    | Source color                          | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------------------ | ------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SPARKLE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SPARKLE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c": "8a2be2",
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c": [
-      "092"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c": [
-      "8594196450920"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c": "8a2be2",
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c": [
+            "092"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_1000_175_c": [
+            "8594196450920"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_1000_175_c": null
+    }
 }
 ```
 
@@ -512,32 +470,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                 | Source template    | Source color                          | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------------------ | ------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SPARKLE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SPARKLE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c": "8a2be2",
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c": [
-      "092"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c": [
-      "8594196450920"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c": "8a2be2",
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c": [
+            "092"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_5000_175_c": [
+            "8594196450920"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_5000_175_c": null
+    }
 }
 ```
 
@@ -545,32 +502,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                 | Source template    | Source color                          | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------------------ | ------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SPARKLE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SPARKLE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c": "8a2be2",
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c": [
-      "092"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c": [
-      "8594196450920"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c": "8a2be2",
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c": [
+            "092"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_2500_175_c": [
+            "8594196450920"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_2500_175_c": null
+    }
 }
 ```
 
@@ -578,32 +534,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                | Source template    | Source color                          | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------------------- | ------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SPARKLE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SPARKLE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c": "8a2be2",
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c": [
-      "092"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c": [
-      "8594196450920"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c": "8a2be2",
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c": [
+            "092"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_750_175_c": [
+            "8594196450920"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_750_175_c": null
+    }
 }
 ```
 
@@ -611,32 +566,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                 | Source template    | Source color                          | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------------------ | ------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SPARKLE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SPARKLE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c": "8a2be2",
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c": [
-      "092"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c": [
-      "8594196450920"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c": "8a2be2",
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c": [
+            "092"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_2000_175_c": [
+            "8594196450920"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_2000_175_c": null
+    }
 }
 ```
 
@@ -644,32 +598,31 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC PLA VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c`|`PLA {color_name}`|`BICOLOR METALLIC VIOLET SPARKLE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                                | Source template    | Source color                          | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------------------- | ------------------ | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c` | `PLA {color_name}` | `BICOLOR METALLIC PLA VIOLET SPARKLE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c`    | `PLA {color_name}` | `BICOLOR METALLIC VIOLET SPARKLE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c": "8a2be2",
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c": "583061"
-  },
-  "codes": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c": [
-      "092"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c": [
-      "8594196450920"
-    ],
-    "printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c": "8a2be2",
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c": "583061"
+    },
+    "codes": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c": [
+            "092"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plabicolormetallicplavioletsparkle_500_175_c": [
+            "8594196450920"
+        ],
+        "printwithsmile_pla_plabicolormetallicvioletsparkle_500_175_c": null
+    }
 }
 ```
 
@@ -677,34 +630,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinpeachred_2000_175_c`|`PLA {color_name}`|`SATIN Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinplapeachred_2000_175_c`|`PLA {color_name}`|`SATIN PLA Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                  | Source template    | Source color          | Axes / upstream                                                                                                                            |
+| --------------------------------------------------- | ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinpeachred_2000_175_c`    | `PLA {color_name}` | `SATIN Peach RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinplapeachred_2000_175_c` | `PLA {color_name}` | `SATIN PLA Peach RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinpeachred_2000_175_c": "FC496D",
-    "printwithsmile_pla_plasatinplapeachred_2000_175_c": "cc0000"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinpeachred_2000_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_2000_175_c": [
-      "066",
-      "056"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinpeachred_2000_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_2000_175_c": [
-      "8594196450661",
-      "8594196450562"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinpeachred_2000_175_c": "FC496D",
+        "printwithsmile_pla_plasatinplapeachred_2000_175_c": "cc0000"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinpeachred_2000_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_2000_175_c": ["066", "056"]
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinpeachred_2000_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_2000_175_c": [
+            "8594196450661",
+            "8594196450562"
+        ]
+    }
 }
 ```
 
@@ -712,34 +661,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinpeachred_750_175_c`|`PLA {color_name}`|`SATIN Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinplapeachred_750_175_c`|`PLA {color_name}`|`SATIN PLA Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                 | Source template    | Source color          | Axes / upstream                                                                                                                            |
+| -------------------------------------------------- | ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinpeachred_750_175_c`    | `PLA {color_name}` | `SATIN Peach RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinplapeachred_750_175_c` | `PLA {color_name}` | `SATIN PLA Peach RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinpeachred_750_175_c": "FC496D",
-    "printwithsmile_pla_plasatinplapeachred_750_175_c": "cc0000"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinpeachred_750_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_750_175_c": [
-      "066",
-      "056"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinpeachred_750_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_750_175_c": [
-      "8594196450661",
-      "8594196450562"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinpeachred_750_175_c": "FC496D",
+        "printwithsmile_pla_plasatinplapeachred_750_175_c": "cc0000"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinpeachred_750_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_750_175_c": ["066", "056"]
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinpeachred_750_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_750_175_c": [
+            "8594196450661",
+            "8594196450562"
+        ]
+    }
 }
 ```
 
@@ -747,34 +692,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinpeachred_500_175_c`|`PLA {color_name}`|`SATIN Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinplapeachred_500_175_c`|`PLA {color_name}`|`SATIN PLA Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                 | Source template    | Source color          | Axes / upstream                                                                                                                            |
+| -------------------------------------------------- | ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinpeachred_500_175_c`    | `PLA {color_name}` | `SATIN Peach RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinplapeachred_500_175_c` | `PLA {color_name}` | `SATIN PLA Peach RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinpeachred_500_175_c": "FC496D",
-    "printwithsmile_pla_plasatinplapeachred_500_175_c": "cc0000"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinpeachred_500_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_500_175_c": [
-      "066",
-      "056"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinpeachred_500_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_500_175_c": [
-      "8594196450661",
-      "8594196450562"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinpeachred_500_175_c": "FC496D",
+        "printwithsmile_pla_plasatinplapeachred_500_175_c": "cc0000"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinpeachred_500_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_500_175_c": ["066", "056"]
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinpeachred_500_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_500_175_c": [
+            "8594196450661",
+            "8594196450562"
+        ]
+    }
 }
 ```
 
@@ -782,34 +723,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinpeachred_5000_175_c`|`PLA {color_name}`|`SATIN Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinplapeachred_5000_175_c`|`PLA {color_name}`|`SATIN PLA Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                  | Source template    | Source color          | Axes / upstream                                                                                                                            |
+| --------------------------------------------------- | ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinpeachred_5000_175_c`    | `PLA {color_name}` | `SATIN Peach RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinplapeachred_5000_175_c` | `PLA {color_name}` | `SATIN PLA Peach RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinpeachred_5000_175_c": "FC496D",
-    "printwithsmile_pla_plasatinplapeachred_5000_175_c": "cc0000"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinpeachred_5000_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_5000_175_c": [
-      "066",
-      "056"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinpeachred_5000_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_5000_175_c": [
-      "8594196450661",
-      "8594196450562"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinpeachred_5000_175_c": "FC496D",
+        "printwithsmile_pla_plasatinplapeachred_5000_175_c": "cc0000"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinpeachred_5000_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_5000_175_c": ["066", "056"]
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinpeachred_5000_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_5000_175_c": [
+            "8594196450661",
+            "8594196450562"
+        ]
+    }
 }
 ```
 
@@ -817,34 +754,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinpeachred_1000_175_c`|`PLA {color_name}`|`SATIN Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinplapeachred_1000_175_c`|`PLA {color_name}`|`SATIN PLA Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                  | Source template    | Source color          | Axes / upstream                                                                                                                            |
+| --------------------------------------------------- | ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinpeachred_1000_175_c`    | `PLA {color_name}` | `SATIN Peach RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinplapeachred_1000_175_c` | `PLA {color_name}` | `SATIN PLA Peach RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinpeachred_1000_175_c": "FC496D",
-    "printwithsmile_pla_plasatinplapeachred_1000_175_c": "cc0000"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinpeachred_1000_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_1000_175_c": [
-      "066",
-      "056"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinpeachred_1000_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_1000_175_c": [
-      "8594196450661",
-      "8594196450562"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinpeachred_1000_175_c": "FC496D",
+        "printwithsmile_pla_plasatinplapeachred_1000_175_c": "cc0000"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinpeachred_1000_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_1000_175_c": ["066", "056"]
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinpeachred_1000_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_1000_175_c": [
+            "8594196450661",
+            "8594196450562"
+        ]
+    }
 }
 ```
 
@@ -852,34 +785,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinpeachred_2500_175_c`|`PLA {color_name}`|`SATIN Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinplapeachred_2500_175_c`|`PLA {color_name}`|`SATIN PLA Peach RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                  | Source template    | Source color          | Axes / upstream                                                                                                                            |
+| --------------------------------------------------- | ------------------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinpeachred_2500_175_c`    | `PLA {color_name}` | `SATIN Peach RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinplapeachred_2500_175_c` | `PLA {color_name}` | `SATIN PLA Peach RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinpeachred_2500_175_c": "FC496D",
-    "printwithsmile_pla_plasatinplapeachred_2500_175_c": "cc0000"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinpeachred_2500_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_2500_175_c": [
-      "066",
-      "056"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinpeachred_2500_175_c": null,
-    "printwithsmile_pla_plasatinplapeachred_2500_175_c": [
-      "8594196450661",
-      "8594196450562"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinpeachred_2500_175_c": "FC496D",
+        "printwithsmile_pla_plasatinplapeachred_2500_175_c": "cc0000"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinpeachred_2500_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_2500_175_c": ["066", "056"]
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinpeachred_2500_175_c": null,
+        "printwithsmile_pla_plasatinplapeachred_2500_175_c": [
+            "8594196450661",
+            "8594196450562"
+        ]
+    }
 }
 ```
 
@@ -887,32 +816,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaprincesspink_500_175_c`|`PLA {color_name}`|`SATIN PLA Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinprincesspink_500_175_c`|`PLA {color_name}`|`SATIN Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                     | Source template    | Source color              | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------ | ------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaprincesspink_500_175_c` | `PLA {color_name}` | `SATIN PLA Princess PINK` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinprincesspink_500_175_c`    | `PLA {color_name}` | `SATIN Princess PINK`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaprincesspink_500_175_c": "ff69b4",
-    "printwithsmile_pla_plasatinprincesspink_500_175_c": "FF67F5"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaprincesspink_500_175_c": [
-      "057"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaprincesspink_500_175_c": [
-      "8594196450579"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaprincesspink_500_175_c": "ff69b4",
+        "printwithsmile_pla_plasatinprincesspink_500_175_c": "FF67F5"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaprincesspink_500_175_c": ["057"],
+        "printwithsmile_pla_plasatinprincesspink_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaprincesspink_500_175_c": [
+            "8594196450579"
+        ],
+        "printwithsmile_pla_plasatinprincesspink_500_175_c": null
+    }
 }
 ```
 
@@ -920,32 +846,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaprincesspink_2500_175_c`|`PLA {color_name}`|`SATIN PLA Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinprincesspink_2500_175_c`|`PLA {color_name}`|`SATIN Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                      | Source template    | Source color              | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------- | ------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaprincesspink_2500_175_c` | `PLA {color_name}` | `SATIN PLA Princess PINK` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinprincesspink_2500_175_c`    | `PLA {color_name}` | `SATIN Princess PINK`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaprincesspink_2500_175_c": "ff69b4",
-    "printwithsmile_pla_plasatinprincesspink_2500_175_c": "FF67F5"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaprincesspink_2500_175_c": [
-      "057"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaprincesspink_2500_175_c": [
-      "8594196450579"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaprincesspink_2500_175_c": "ff69b4",
+        "printwithsmile_pla_plasatinprincesspink_2500_175_c": "FF67F5"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaprincesspink_2500_175_c": ["057"],
+        "printwithsmile_pla_plasatinprincesspink_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaprincesspink_2500_175_c": [
+            "8594196450579"
+        ],
+        "printwithsmile_pla_plasatinprincesspink_2500_175_c": null
+    }
 }
 ```
 
@@ -953,32 +876,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaprincesspink_1000_175_c`|`PLA {color_name}`|`SATIN PLA Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinprincesspink_1000_175_c`|`PLA {color_name}`|`SATIN Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                      | Source template    | Source color              | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------- | ------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaprincesspink_1000_175_c` | `PLA {color_name}` | `SATIN PLA Princess PINK` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinprincesspink_1000_175_c`    | `PLA {color_name}` | `SATIN Princess PINK`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaprincesspink_1000_175_c": "ff69b4",
-    "printwithsmile_pla_plasatinprincesspink_1000_175_c": "FF67F5"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaprincesspink_1000_175_c": [
-      "057"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaprincesspink_1000_175_c": [
-      "8594196450579"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaprincesspink_1000_175_c": "ff69b4",
+        "printwithsmile_pla_plasatinprincesspink_1000_175_c": "FF67F5"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaprincesspink_1000_175_c": ["057"],
+        "printwithsmile_pla_plasatinprincesspink_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaprincesspink_1000_175_c": [
+            "8594196450579"
+        ],
+        "printwithsmile_pla_plasatinprincesspink_1000_175_c": null
+    }
 }
 ```
 
@@ -986,32 +906,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaprincesspink_750_175_c`|`PLA {color_name}`|`SATIN PLA Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinprincesspink_750_175_c`|`PLA {color_name}`|`SATIN Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                     | Source template    | Source color              | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------ | ------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaprincesspink_750_175_c` | `PLA {color_name}` | `SATIN PLA Princess PINK` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinprincesspink_750_175_c`    | `PLA {color_name}` | `SATIN Princess PINK`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaprincesspink_750_175_c": "ff69b4",
-    "printwithsmile_pla_plasatinprincesspink_750_175_c": "FF67F5"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaprincesspink_750_175_c": [
-      "057"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaprincesspink_750_175_c": [
-      "8594196450579"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaprincesspink_750_175_c": "ff69b4",
+        "printwithsmile_pla_plasatinprincesspink_750_175_c": "FF67F5"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaprincesspink_750_175_c": ["057"],
+        "printwithsmile_pla_plasatinprincesspink_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaprincesspink_750_175_c": [
+            "8594196450579"
+        ],
+        "printwithsmile_pla_plasatinprincesspink_750_175_c": null
+    }
 }
 ```
 
@@ -1019,32 +936,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaprincesspink_5000_175_c`|`PLA {color_name}`|`SATIN PLA Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinprincesspink_5000_175_c`|`PLA {color_name}`|`SATIN Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                      | Source template    | Source color              | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------- | ------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaprincesspink_5000_175_c` | `PLA {color_name}` | `SATIN PLA Princess PINK` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinprincesspink_5000_175_c`    | `PLA {color_name}` | `SATIN Princess PINK`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaprincesspink_5000_175_c": "ff69b4",
-    "printwithsmile_pla_plasatinprincesspink_5000_175_c": "FF67F5"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaprincesspink_5000_175_c": [
-      "057"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaprincesspink_5000_175_c": [
-      "8594196450579"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaprincesspink_5000_175_c": "ff69b4",
+        "printwithsmile_pla_plasatinprincesspink_5000_175_c": "FF67F5"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaprincesspink_5000_175_c": ["057"],
+        "printwithsmile_pla_plasatinprincesspink_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaprincesspink_5000_175_c": [
+            "8594196450579"
+        ],
+        "printwithsmile_pla_plasatinprincesspink_5000_175_c": null
+    }
 }
 ```
 
@@ -1052,32 +966,29 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaprincesspink_2000_175_c`|`PLA {color_name}`|`SATIN PLA Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinprincesspink_2000_175_c`|`PLA {color_name}`|`SATIN Princess PINK`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                      | Source template    | Source color              | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------- | ------------------ | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaprincesspink_2000_175_c` | `PLA {color_name}` | `SATIN PLA Princess PINK` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinprincesspink_2000_175_c`    | `PLA {color_name}` | `SATIN Princess PINK`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaprincesspink_2000_175_c": "ff69b4",
-    "printwithsmile_pla_plasatinprincesspink_2000_175_c": "FF67F5"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaprincesspink_2000_175_c": [
-      "057"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaprincesspink_2000_175_c": [
-      "8594196450579"
-    ],
-    "printwithsmile_pla_plasatinprincesspink_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaprincesspink_2000_175_c": "ff69b4",
+        "printwithsmile_pla_plasatinprincesspink_2000_175_c": "FF67F5"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaprincesspink_2000_175_c": ["057"],
+        "printwithsmile_pla_plasatinprincesspink_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaprincesspink_2000_175_c": [
+            "8594196450579"
+        ],
+        "printwithsmile_pla_plasatinprincesspink_2000_175_c": null
+    }
 }
 ```
 
@@ -1085,34 +996,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaskyblue_500_175_c`|`PLA {color_name}`|`SATIN PLA Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinskyblue_500_175_c`|`PLA {color_name}`|`SATIN Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color         | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaskyblue_500_175_c` | `PLA {color_name}` | `SATIN PLA Sky BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinskyblue_500_175_c`    | `PLA {color_name}` | `SATIN Sky BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaskyblue_500_175_c": "0066cc",
-    "printwithsmile_pla_plasatinskyblue_500_175_c": "0099E6"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaskyblue_500_175_c": [
-      "068",
-      "058"
-    ],
-    "printwithsmile_pla_plasatinskyblue_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaskyblue_500_175_c": [
-      "8594196450685",
-      "8594196450586"
-    ],
-    "printwithsmile_pla_plasatinskyblue_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaskyblue_500_175_c": "0066cc",
+        "printwithsmile_pla_plasatinskyblue_500_175_c": "0099E6"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaskyblue_500_175_c": ["068", "058"],
+        "printwithsmile_pla_plasatinskyblue_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaskyblue_500_175_c": [
+            "8594196450685",
+            "8594196450586"
+        ],
+        "printwithsmile_pla_plasatinskyblue_500_175_c": null
+    }
 }
 ```
 
@@ -1120,34 +1027,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaskyblue_1000_175_c`|`PLA {color_name}`|`SATIN PLA Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinskyblue_1000_175_c`|`PLA {color_name}`|`SATIN Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                 | Source template    | Source color         | Axes / upstream                                                                                                                            |
+| -------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaskyblue_1000_175_c` | `PLA {color_name}` | `SATIN PLA Sky BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinskyblue_1000_175_c`    | `PLA {color_name}` | `SATIN Sky BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaskyblue_1000_175_c": "0066cc",
-    "printwithsmile_pla_plasatinskyblue_1000_175_c": "0099E6"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaskyblue_1000_175_c": [
-      "068",
-      "058"
-    ],
-    "printwithsmile_pla_plasatinskyblue_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaskyblue_1000_175_c": [
-      "8594196450685",
-      "8594196450586"
-    ],
-    "printwithsmile_pla_plasatinskyblue_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaskyblue_1000_175_c": "0066cc",
+        "printwithsmile_pla_plasatinskyblue_1000_175_c": "0099E6"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaskyblue_1000_175_c": ["068", "058"],
+        "printwithsmile_pla_plasatinskyblue_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaskyblue_1000_175_c": [
+            "8594196450685",
+            "8594196450586"
+        ],
+        "printwithsmile_pla_plasatinskyblue_1000_175_c": null
+    }
 }
 ```
 
@@ -1155,34 +1058,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaskyblue_2500_175_c`|`PLA {color_name}`|`SATIN PLA Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinskyblue_2500_175_c`|`PLA {color_name}`|`SATIN Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                 | Source template    | Source color         | Axes / upstream                                                                                                                            |
+| -------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaskyblue_2500_175_c` | `PLA {color_name}` | `SATIN PLA Sky BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinskyblue_2500_175_c`    | `PLA {color_name}` | `SATIN Sky BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaskyblue_2500_175_c": "0066cc",
-    "printwithsmile_pla_plasatinskyblue_2500_175_c": "0099E6"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaskyblue_2500_175_c": [
-      "068",
-      "058"
-    ],
-    "printwithsmile_pla_plasatinskyblue_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaskyblue_2500_175_c": [
-      "8594196450685",
-      "8594196450586"
-    ],
-    "printwithsmile_pla_plasatinskyblue_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaskyblue_2500_175_c": "0066cc",
+        "printwithsmile_pla_plasatinskyblue_2500_175_c": "0099E6"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaskyblue_2500_175_c": ["068", "058"],
+        "printwithsmile_pla_plasatinskyblue_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaskyblue_2500_175_c": [
+            "8594196450685",
+            "8594196450586"
+        ],
+        "printwithsmile_pla_plasatinskyblue_2500_175_c": null
+    }
 }
 ```
 
@@ -1190,34 +1089,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaskyblue_2000_175_c`|`PLA {color_name}`|`SATIN PLA Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinskyblue_2000_175_c`|`PLA {color_name}`|`SATIN Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                 | Source template    | Source color         | Axes / upstream                                                                                                                            |
+| -------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaskyblue_2000_175_c` | `PLA {color_name}` | `SATIN PLA Sky BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinskyblue_2000_175_c`    | `PLA {color_name}` | `SATIN Sky BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaskyblue_2000_175_c": "0066cc",
-    "printwithsmile_pla_plasatinskyblue_2000_175_c": "0099E6"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaskyblue_2000_175_c": [
-      "068",
-      "058"
-    ],
-    "printwithsmile_pla_plasatinskyblue_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaskyblue_2000_175_c": [
-      "8594196450685",
-      "8594196450586"
-    ],
-    "printwithsmile_pla_plasatinskyblue_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaskyblue_2000_175_c": "0066cc",
+        "printwithsmile_pla_plasatinskyblue_2000_175_c": "0099E6"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaskyblue_2000_175_c": ["068", "058"],
+        "printwithsmile_pla_plasatinskyblue_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaskyblue_2000_175_c": [
+            "8594196450685",
+            "8594196450586"
+        ],
+        "printwithsmile_pla_plasatinskyblue_2000_175_c": null
+    }
 }
 ```
 
@@ -1225,34 +1120,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaskyblue_5000_175_c`|`PLA {color_name}`|`SATIN PLA Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinskyblue_5000_175_c`|`PLA {color_name}`|`SATIN Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                 | Source template    | Source color         | Axes / upstream                                                                                                                            |
+| -------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaskyblue_5000_175_c` | `PLA {color_name}` | `SATIN PLA Sky BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinskyblue_5000_175_c`    | `PLA {color_name}` | `SATIN Sky BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaskyblue_5000_175_c": "0066cc",
-    "printwithsmile_pla_plasatinskyblue_5000_175_c": "0099E6"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaskyblue_5000_175_c": [
-      "068",
-      "058"
-    ],
-    "printwithsmile_pla_plasatinskyblue_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaskyblue_5000_175_c": [
-      "8594196450685",
-      "8594196450586"
-    ],
-    "printwithsmile_pla_plasatinskyblue_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaskyblue_5000_175_c": "0066cc",
+        "printwithsmile_pla_plasatinskyblue_5000_175_c": "0099E6"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaskyblue_5000_175_c": ["068", "058"],
+        "printwithsmile_pla_plasatinskyblue_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaskyblue_5000_175_c": [
+            "8594196450685",
+            "8594196450586"
+        ],
+        "printwithsmile_pla_plasatinskyblue_5000_175_c": null
+    }
 }
 ```
 
@@ -1260,34 +1151,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaskyblue_750_175_c`|`PLA {color_name}`|`SATIN PLA Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinskyblue_750_175_c`|`PLA {color_name}`|`SATIN Sky BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color         | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaskyblue_750_175_c` | `PLA {color_name}` | `SATIN PLA Sky BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinskyblue_750_175_c`    | `PLA {color_name}` | `SATIN Sky BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaskyblue_750_175_c": "0066cc",
-    "printwithsmile_pla_plasatinskyblue_750_175_c": "0099E6"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaskyblue_750_175_c": [
-      "068",
-      "058"
-    ],
-    "printwithsmile_pla_plasatinskyblue_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaskyblue_750_175_c": [
-      "8594196450685",
-      "8594196450586"
-    ],
-    "printwithsmile_pla_plasatinskyblue_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaskyblue_750_175_c": "0066cc",
+        "printwithsmile_pla_plasatinskyblue_750_175_c": "0099E6"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaskyblue_750_175_c": ["068", "058"],
+        "printwithsmile_pla_plasatinskyblue_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaskyblue_750_175_c": [
+            "8594196450685",
+            "8594196450586"
+        ],
+        "printwithsmile_pla_plasatinskyblue_750_175_c": null
+    }
 }
 ```
 
@@ -1295,34 +1182,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaspringgreen_2000_175_c`|`PLA {color_name}`|`SATIN PLA Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinspringgreen_2000_175_c`|`PLA {color_name}`|`SATIN Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                     | Source template    | Source color             | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------ | ------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaspringgreen_2000_175_c` | `PLA {color_name}` | `SATIN PLA Spring GREEN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinspringgreen_2000_175_c`    | `PLA {color_name}` | `SATIN Spring GREEN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaspringgreen_2000_175_c": "228b22",
-    "printwithsmile_pla_plasatinspringgreen_2000_175_c": "26A648"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaspringgreen_2000_175_c": [
-      "069",
-      "059"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaspringgreen_2000_175_c": [
-      "8594196450692",
-      "8594196450593"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaspringgreen_2000_175_c": "228b22",
+        "printwithsmile_pla_plasatinspringgreen_2000_175_c": "26A648"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaspringgreen_2000_175_c": ["069", "059"],
+        "printwithsmile_pla_plasatinspringgreen_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaspringgreen_2000_175_c": [
+            "8594196450692",
+            "8594196450593"
+        ],
+        "printwithsmile_pla_plasatinspringgreen_2000_175_c": null
+    }
 }
 ```
 
@@ -1330,34 +1213,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaspringgreen_500_175_c`|`PLA {color_name}`|`SATIN PLA Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinspringgreen_500_175_c`|`PLA {color_name}`|`SATIN Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                    | Source template    | Source color             | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------- | ------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaspringgreen_500_175_c` | `PLA {color_name}` | `SATIN PLA Spring GREEN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinspringgreen_500_175_c`    | `PLA {color_name}` | `SATIN Spring GREEN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaspringgreen_500_175_c": "228b22",
-    "printwithsmile_pla_plasatinspringgreen_500_175_c": "26A648"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaspringgreen_500_175_c": [
-      "069",
-      "059"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaspringgreen_500_175_c": [
-      "8594196450692",
-      "8594196450593"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaspringgreen_500_175_c": "228b22",
+        "printwithsmile_pla_plasatinspringgreen_500_175_c": "26A648"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaspringgreen_500_175_c": ["069", "059"],
+        "printwithsmile_pla_plasatinspringgreen_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaspringgreen_500_175_c": [
+            "8594196450692",
+            "8594196450593"
+        ],
+        "printwithsmile_pla_plasatinspringgreen_500_175_c": null
+    }
 }
 ```
 
@@ -1365,34 +1244,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaspringgreen_2500_175_c`|`PLA {color_name}`|`SATIN PLA Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinspringgreen_2500_175_c`|`PLA {color_name}`|`SATIN Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                     | Source template    | Source color             | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------ | ------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaspringgreen_2500_175_c` | `PLA {color_name}` | `SATIN PLA Spring GREEN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinspringgreen_2500_175_c`    | `PLA {color_name}` | `SATIN Spring GREEN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaspringgreen_2500_175_c": "228b22",
-    "printwithsmile_pla_plasatinspringgreen_2500_175_c": "26A648"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaspringgreen_2500_175_c": [
-      "069",
-      "059"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaspringgreen_2500_175_c": [
-      "8594196450692",
-      "8594196450593"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaspringgreen_2500_175_c": "228b22",
+        "printwithsmile_pla_plasatinspringgreen_2500_175_c": "26A648"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaspringgreen_2500_175_c": ["069", "059"],
+        "printwithsmile_pla_plasatinspringgreen_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaspringgreen_2500_175_c": [
+            "8594196450692",
+            "8594196450593"
+        ],
+        "printwithsmile_pla_plasatinspringgreen_2500_175_c": null
+    }
 }
 ```
 
@@ -1400,34 +1275,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaspringgreen_750_175_c`|`PLA {color_name}`|`SATIN PLA Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinspringgreen_750_175_c`|`PLA {color_name}`|`SATIN Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                    | Source template    | Source color             | Axes / upstream                                                                                                                            |
+| ----------------------------------------------------- | ------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaspringgreen_750_175_c` | `PLA {color_name}` | `SATIN PLA Spring GREEN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinspringgreen_750_175_c`    | `PLA {color_name}` | `SATIN Spring GREEN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaspringgreen_750_175_c": "228b22",
-    "printwithsmile_pla_plasatinspringgreen_750_175_c": "26A648"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaspringgreen_750_175_c": [
-      "069",
-      "059"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaspringgreen_750_175_c": [
-      "8594196450692",
-      "8594196450593"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaspringgreen_750_175_c": "228b22",
+        "printwithsmile_pla_plasatinspringgreen_750_175_c": "26A648"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaspringgreen_750_175_c": ["069", "059"],
+        "printwithsmile_pla_plasatinspringgreen_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaspringgreen_750_175_c": [
+            "8594196450692",
+            "8594196450593"
+        ],
+        "printwithsmile_pla_plasatinspringgreen_750_175_c": null
+    }
 }
 ```
 
@@ -1435,34 +1306,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaspringgreen_1000_175_c`|`PLA {color_name}`|`SATIN PLA Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinspringgreen_1000_175_c`|`PLA {color_name}`|`SATIN Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                     | Source template    | Source color             | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------ | ------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaspringgreen_1000_175_c` | `PLA {color_name}` | `SATIN PLA Spring GREEN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinspringgreen_1000_175_c`    | `PLA {color_name}` | `SATIN Spring GREEN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaspringgreen_1000_175_c": "228b22",
-    "printwithsmile_pla_plasatinspringgreen_1000_175_c": "26A648"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaspringgreen_1000_175_c": [
-      "069",
-      "059"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaspringgreen_1000_175_c": [
-      "8594196450692",
-      "8594196450593"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaspringgreen_1000_175_c": "228b22",
+        "printwithsmile_pla_plasatinspringgreen_1000_175_c": "26A648"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaspringgreen_1000_175_c": ["069", "059"],
+        "printwithsmile_pla_plasatinspringgreen_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaspringgreen_1000_175_c": [
+            "8594196450692",
+            "8594196450593"
+        ],
+        "printwithsmile_pla_plasatinspringgreen_1000_175_c": null
+    }
 }
 ```
 
@@ -1470,34 +1337,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaspringgreen_5000_175_c`|`PLA {color_name}`|`SATIN PLA Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinspringgreen_5000_175_c`|`PLA {color_name}`|`SATIN Spring GREEN`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                     | Source template    | Source color             | Axes / upstream                                                                                                                            |
+| ------------------------------------------------------ | ------------------ | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaspringgreen_5000_175_c` | `PLA {color_name}` | `SATIN PLA Spring GREEN` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinspringgreen_5000_175_c`    | `PLA {color_name}` | `SATIN Spring GREEN`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaspringgreen_5000_175_c": "228b22",
-    "printwithsmile_pla_plasatinspringgreen_5000_175_c": "26A648"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaspringgreen_5000_175_c": [
-      "069",
-      "059"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaspringgreen_5000_175_c": [
-      "8594196450692",
-      "8594196450593"
-    ],
-    "printwithsmile_pla_plasatinspringgreen_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaspringgreen_5000_175_c": "228b22",
+        "printwithsmile_pla_plasatinspringgreen_5000_175_c": "26A648"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaspringgreen_5000_175_c": ["069", "059"],
+        "printwithsmile_pla_plasatinspringgreen_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaspringgreen_5000_175_c": [
+            "8594196450692",
+            "8594196450593"
+        ],
+        "printwithsmile_pla_plasatinspringgreen_5000_175_c": null
+    }
 }
 ```
 
@@ -1505,34 +1368,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaviolet_2000_175_c`|`PLA {color_name}`|`SATIN PLA Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinviolet_2000_175_c`|`PLA {color_name}`|`SATIN Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaviolet_2000_175_c` | `PLA {color_name}` | `SATIN PLA Violet` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinviolet_2000_175_c`    | `PLA {color_name}` | `SATIN Violet`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaviolet_2000_175_c": "8a2be2",
-    "printwithsmile_pla_plasatinviolet_2000_175_c": "0353BA"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaviolet_2000_175_c": [
-      "070",
-      "060"
-    ],
-    "printwithsmile_pla_plasatinviolet_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaviolet_2000_175_c": [
-      "8594196450708",
-      "8594196450609"
-    ],
-    "printwithsmile_pla_plasatinviolet_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaviolet_2000_175_c": "8a2be2",
+        "printwithsmile_pla_plasatinviolet_2000_175_c": "0353BA"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaviolet_2000_175_c": ["070", "060"],
+        "printwithsmile_pla_plasatinviolet_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaviolet_2000_175_c": [
+            "8594196450708",
+            "8594196450609"
+        ],
+        "printwithsmile_pla_plasatinviolet_2000_175_c": null
+    }
 }
 ```
 
@@ -1540,34 +1399,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaviolet_1000_175_c`|`PLA {color_name}`|`SATIN PLA Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinviolet_1000_175_c`|`PLA {color_name}`|`SATIN Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaviolet_1000_175_c` | `PLA {color_name}` | `SATIN PLA Violet` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinviolet_1000_175_c`    | `PLA {color_name}` | `SATIN Violet`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaviolet_1000_175_c": "8a2be2",
-    "printwithsmile_pla_plasatinviolet_1000_175_c": "0353BA"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaviolet_1000_175_c": [
-      "070",
-      "060"
-    ],
-    "printwithsmile_pla_plasatinviolet_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaviolet_1000_175_c": [
-      "8594196450708",
-      "8594196450609"
-    ],
-    "printwithsmile_pla_plasatinviolet_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaviolet_1000_175_c": "8a2be2",
+        "printwithsmile_pla_plasatinviolet_1000_175_c": "0353BA"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaviolet_1000_175_c": ["070", "060"],
+        "printwithsmile_pla_plasatinviolet_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaviolet_1000_175_c": [
+            "8594196450708",
+            "8594196450609"
+        ],
+        "printwithsmile_pla_plasatinviolet_1000_175_c": null
+    }
 }
 ```
 
@@ -1575,34 +1430,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaviolet_750_175_c`|`PLA {color_name}`|`SATIN PLA Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinviolet_750_175_c`|`PLA {color_name}`|`SATIN Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                               | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------ | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaviolet_750_175_c` | `PLA {color_name}` | `SATIN PLA Violet` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinviolet_750_175_c`    | `PLA {color_name}` | `SATIN Violet`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaviolet_750_175_c": "8a2be2",
-    "printwithsmile_pla_plasatinviolet_750_175_c": "0353BA"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaviolet_750_175_c": [
-      "070",
-      "060"
-    ],
-    "printwithsmile_pla_plasatinviolet_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaviolet_750_175_c": [
-      "8594196450708",
-      "8594196450609"
-    ],
-    "printwithsmile_pla_plasatinviolet_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaviolet_750_175_c": "8a2be2",
+        "printwithsmile_pla_plasatinviolet_750_175_c": "0353BA"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaviolet_750_175_c": ["070", "060"],
+        "printwithsmile_pla_plasatinviolet_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaviolet_750_175_c": [
+            "8594196450708",
+            "8594196450609"
+        ],
+        "printwithsmile_pla_plasatinviolet_750_175_c": null
+    }
 }
 ```
 
@@ -1610,34 +1461,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaviolet_2500_175_c`|`PLA {color_name}`|`SATIN PLA Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinviolet_2500_175_c`|`PLA {color_name}`|`SATIN Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaviolet_2500_175_c` | `PLA {color_name}` | `SATIN PLA Violet` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinviolet_2500_175_c`    | `PLA {color_name}` | `SATIN Violet`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaviolet_2500_175_c": "8a2be2",
-    "printwithsmile_pla_plasatinviolet_2500_175_c": "0353BA"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaviolet_2500_175_c": [
-      "070",
-      "060"
-    ],
-    "printwithsmile_pla_plasatinviolet_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaviolet_2500_175_c": [
-      "8594196450708",
-      "8594196450609"
-    ],
-    "printwithsmile_pla_plasatinviolet_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaviolet_2500_175_c": "8a2be2",
+        "printwithsmile_pla_plasatinviolet_2500_175_c": "0353BA"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaviolet_2500_175_c": ["070", "060"],
+        "printwithsmile_pla_plasatinviolet_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaviolet_2500_175_c": [
+            "8594196450708",
+            "8594196450609"
+        ],
+        "printwithsmile_pla_plasatinviolet_2500_175_c": null
+    }
 }
 ```
 
@@ -1645,34 +1492,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaviolet_500_175_c`|`PLA {color_name}`|`SATIN PLA Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinviolet_500_175_c`|`PLA {color_name}`|`SATIN Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                               | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------ | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaviolet_500_175_c` | `PLA {color_name}` | `SATIN PLA Violet` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinviolet_500_175_c`    | `PLA {color_name}` | `SATIN Violet`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaviolet_500_175_c": "8a2be2",
-    "printwithsmile_pla_plasatinviolet_500_175_c": "0353BA"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaviolet_500_175_c": [
-      "070",
-      "060"
-    ],
-    "printwithsmile_pla_plasatinviolet_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaviolet_500_175_c": [
-      "8594196450708",
-      "8594196450609"
-    ],
-    "printwithsmile_pla_plasatinviolet_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaviolet_500_175_c": "8a2be2",
+        "printwithsmile_pla_plasatinviolet_500_175_c": "0353BA"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaviolet_500_175_c": ["070", "060"],
+        "printwithsmile_pla_plasatinviolet_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaviolet_500_175_c": [
+            "8594196450708",
+            "8594196450609"
+        ],
+        "printwithsmile_pla_plasatinviolet_500_175_c": null
+    }
 }
 ```
 
@@ -1680,34 +1523,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplaviolet_5000_175_c`|`PLA {color_name}`|`SATIN PLA Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinviolet_5000_175_c`|`PLA {color_name}`|`SATIN Violet`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplaviolet_5000_175_c` | `PLA {color_name}` | `SATIN PLA Violet` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinviolet_5000_175_c`    | `PLA {color_name}` | `SATIN Violet`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplaviolet_5000_175_c": "8a2be2",
-    "printwithsmile_pla_plasatinviolet_5000_175_c": "0353BA"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplaviolet_5000_175_c": [
-      "070",
-      "060"
-    ],
-    "printwithsmile_pla_plasatinviolet_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplaviolet_5000_175_c": [
-      "8594196450708",
-      "8594196450609"
-    ],
-    "printwithsmile_pla_plasatinviolet_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplaviolet_5000_175_c": "8a2be2",
+        "printwithsmile_pla_plasatinviolet_5000_175_c": "0353BA"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplaviolet_5000_175_c": ["070", "060"],
+        "printwithsmile_pla_plasatinviolet_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplaviolet_5000_175_c": [
+            "8594196450708",
+            "8594196450609"
+        ],
+        "printwithsmile_pla_plasatinviolet_5000_175_c": null
+    }
 }
 ```
 
@@ -1715,34 +1554,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplayellow_2000_175_c`|`PLA {color_name}`|`SATIN PLA Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinyellow_2000_175_c`|`PLA {color_name}`|`SATIN Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplayellow_2000_175_c` | `PLA {color_name}` | `SATIN PLA Yellow` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinyellow_2000_175_c`    | `PLA {color_name}` | `SATIN Yellow`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplayellow_2000_175_c": "ffff00",
-    "printwithsmile_pla_plasatinyellow_2000_175_c": "F3B400"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplayellow_2000_175_c": [
-      "071",
-      "055"
-    ],
-    "printwithsmile_pla_plasatinyellow_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplayellow_2000_175_c": [
-      "8594196450715",
-      "8594196450555"
-    ],
-    "printwithsmile_pla_plasatinyellow_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplayellow_2000_175_c": "ffff00",
+        "printwithsmile_pla_plasatinyellow_2000_175_c": "F3B400"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplayellow_2000_175_c": ["071", "055"],
+        "printwithsmile_pla_plasatinyellow_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplayellow_2000_175_c": [
+            "8594196450715",
+            "8594196450555"
+        ],
+        "printwithsmile_pla_plasatinyellow_2000_175_c": null
+    }
 }
 ```
 
@@ -1750,34 +1585,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplayellow_2500_175_c`|`PLA {color_name}`|`SATIN PLA Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinyellow_2500_175_c`|`PLA {color_name}`|`SATIN Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplayellow_2500_175_c` | `PLA {color_name}` | `SATIN PLA Yellow` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinyellow_2500_175_c`    | `PLA {color_name}` | `SATIN Yellow`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplayellow_2500_175_c": "ffff00",
-    "printwithsmile_pla_plasatinyellow_2500_175_c": "F3B400"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplayellow_2500_175_c": [
-      "071",
-      "055"
-    ],
-    "printwithsmile_pla_plasatinyellow_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplayellow_2500_175_c": [
-      "8594196450715",
-      "8594196450555"
-    ],
-    "printwithsmile_pla_plasatinyellow_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplayellow_2500_175_c": "ffff00",
+        "printwithsmile_pla_plasatinyellow_2500_175_c": "F3B400"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplayellow_2500_175_c": ["071", "055"],
+        "printwithsmile_pla_plasatinyellow_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplayellow_2500_175_c": [
+            "8594196450715",
+            "8594196450555"
+        ],
+        "printwithsmile_pla_plasatinyellow_2500_175_c": null
+    }
 }
 ```
 
@@ -1785,34 +1616,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplayellow_1000_175_c`|`PLA {color_name}`|`SATIN PLA Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinyellow_1000_175_c`|`PLA {color_name}`|`SATIN Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplayellow_1000_175_c` | `PLA {color_name}` | `SATIN PLA Yellow` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinyellow_1000_175_c`    | `PLA {color_name}` | `SATIN Yellow`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplayellow_1000_175_c": "ffff00",
-    "printwithsmile_pla_plasatinyellow_1000_175_c": "F3B400"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplayellow_1000_175_c": [
-      "071",
-      "055"
-    ],
-    "printwithsmile_pla_plasatinyellow_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplayellow_1000_175_c": [
-      "8594196450715",
-      "8594196450555"
-    ],
-    "printwithsmile_pla_plasatinyellow_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplayellow_1000_175_c": "ffff00",
+        "printwithsmile_pla_plasatinyellow_1000_175_c": "F3B400"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplayellow_1000_175_c": ["071", "055"],
+        "printwithsmile_pla_plasatinyellow_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplayellow_1000_175_c": [
+            "8594196450715",
+            "8594196450555"
+        ],
+        "printwithsmile_pla_plasatinyellow_1000_175_c": null
+    }
 }
 ```
 
@@ -1820,34 +1647,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplayellow_5000_175_c`|`PLA {color_name}`|`SATIN PLA Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinyellow_5000_175_c`|`PLA {color_name}`|`SATIN Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                                | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplayellow_5000_175_c` | `PLA {color_name}` | `SATIN PLA Yellow` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinyellow_5000_175_c`    | `PLA {color_name}` | `SATIN Yellow`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplayellow_5000_175_c": "ffff00",
-    "printwithsmile_pla_plasatinyellow_5000_175_c": "F3B400"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplayellow_5000_175_c": [
-      "071",
-      "055"
-    ],
-    "printwithsmile_pla_plasatinyellow_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplayellow_5000_175_c": [
-      "8594196450715",
-      "8594196450555"
-    ],
-    "printwithsmile_pla_plasatinyellow_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplayellow_5000_175_c": "ffff00",
+        "printwithsmile_pla_plasatinyellow_5000_175_c": "F3B400"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplayellow_5000_175_c": ["071", "055"],
+        "printwithsmile_pla_plasatinyellow_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplayellow_5000_175_c": [
+            "8594196450715",
+            "8594196450555"
+        ],
+        "printwithsmile_pla_plasatinyellow_5000_175_c": null
+    }
 }
 ```
 
@@ -1855,34 +1678,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplayellow_500_175_c`|`PLA {color_name}`|`SATIN PLA Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinyellow_500_175_c`|`PLA {color_name}`|`SATIN Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                               | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------ | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplayellow_500_175_c` | `PLA {color_name}` | `SATIN PLA Yellow` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinyellow_500_175_c`    | `PLA {color_name}` | `SATIN Yellow`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplayellow_500_175_c": "ffff00",
-    "printwithsmile_pla_plasatinyellow_500_175_c": "F3B400"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplayellow_500_175_c": [
-      "071",
-      "055"
-    ],
-    "printwithsmile_pla_plasatinyellow_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplayellow_500_175_c": [
-      "8594196450715",
-      "8594196450555"
-    ],
-    "printwithsmile_pla_plasatinyellow_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplayellow_500_175_c": "ffff00",
+        "printwithsmile_pla_plasatinyellow_500_175_c": "F3B400"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplayellow_500_175_c": ["071", "055"],
+        "printwithsmile_pla_plasatinyellow_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplayellow_500_175_c": [
+            "8594196450715",
+            "8594196450555"
+        ],
+        "printwithsmile_pla_plasatinyellow_500_175_c": null
+    }
 }
 ```
 
@@ -1890,34 +1709,30 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasatinplayellow_750_175_c`|`PLA {color_name}`|`SATIN PLA Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plasatinyellow_750_175_c`|`PLA {color_name}`|`SATIN Yellow`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                               | Source template    | Source color       | Axes / upstream                                                                                                                            |
+| ------------------------------------------------ | ------------------ | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasatinplayellow_750_175_c` | `PLA {color_name}` | `SATIN PLA Yellow` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plasatinyellow_750_175_c`    | `PLA {color_name}` | `SATIN Yellow`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasatinplayellow_750_175_c": "ffff00",
-    "printwithsmile_pla_plasatinyellow_750_175_c": "F3B400"
-  },
-  "codes": {
-    "printwithsmile_pla_plasatinplayellow_750_175_c": [
-      "071",
-      "055"
-    ],
-    "printwithsmile_pla_plasatinyellow_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasatinplayellow_750_175_c": [
-      "8594196450715",
-      "8594196450555"
-    ],
-    "printwithsmile_pla_plasatinyellow_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasatinplayellow_750_175_c": "ffff00",
+        "printwithsmile_pla_plasatinyellow_750_175_c": "F3B400"
+    },
+    "codes": {
+        "printwithsmile_pla_plasatinplayellow_750_175_c": ["071", "055"],
+        "printwithsmile_pla_plasatinyellow_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasatinplayellow_750_175_c": [
+            "8594196450715",
+            "8594196450555"
+        ],
+        "printwithsmile_pla_plasatinyellow_750_175_c": null
+    }
 }
 ```
 
@@ -1925,46 +1740,35 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `printwithsmile_pla_plasilkplaoldgold_1000_175_c`; Rule 5 physical line/color decomposition mismatch.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plasilkplaoldgold_1000_175_c`|`PLA {color_name}`|`SILK PLA OLD GOLD`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_silkplaoldgold_1000_175_c`|`Silk PLA {color_name}`|`OLD GOLD`|{"source_file": "printwithsmile.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False|
-
-
+| ID                                                | Source template         | Source color        | Axes / upstream                                                                                                                            |
+| ------------------------------------------------- | ----------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plasilkplaoldgold_1000_175_c` | `PLA {color_name}`      | `SILK PLA OLD GOLD` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_silkplaoldgold_1000_175_c`    | `Silk PLA {color_name}` | `OLD GOLD`          | {"source_file": "printwithsmile.json", "definition_index": 17, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / False   |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plasilkplaoldgold_1000_175_c": "daa520",
-    "printwithsmile_pla_silkplaoldgold_1000_175_c": "D0BD93"
-  },
-  "bed_temp_range": {
-    "printwithsmile_pla_plasilkplaoldgold_1000_175_c": [
-      60,
-      65
-    ],
-    "printwithsmile_pla_silkplaoldgold_1000_175_c": [
-      50,
-      70
-    ]
-  },
-  "finish": {
-    "printwithsmile_pla_plasilkplaoldgold_1000_175_c": "glossy",
-    "printwithsmile_pla_silkplaoldgold_1000_175_c": null
-  },
-  "codes": {
-    "printwithsmile_pla_plasilkplaoldgold_1000_175_c": [
-      "582"
-    ],
-    "printwithsmile_pla_silkplaoldgold_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plasilkplaoldgold_1000_175_c": [
-      "8594196455826"
-    ],
-    "printwithsmile_pla_silkplaoldgold_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plasilkplaoldgold_1000_175_c": "daa520",
+        "printwithsmile_pla_silkplaoldgold_1000_175_c": "D0BD93"
+    },
+    "bed_temp_range": {
+        "printwithsmile_pla_plasilkplaoldgold_1000_175_c": [60, 65],
+        "printwithsmile_pla_silkplaoldgold_1000_175_c": [50, 70]
+    },
+    "finish": {
+        "printwithsmile_pla_plasilkplaoldgold_1000_175_c": "glossy",
+        "printwithsmile_pla_silkplaoldgold_1000_175_c": null
+    },
+    "codes": {
+        "printwithsmile_pla_plasilkplaoldgold_1000_175_c": ["582"],
+        "printwithsmile_pla_silkplaoldgold_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plasilkplaoldgold_1000_175_c": ["8594196455826"],
+        "printwithsmile_pla_silkplaoldgold_1000_175_c": null
+    }
 }
 ```
 
@@ -1972,32 +1776,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermblue_1000_175_c`|`PLA {color_name}`|`THERM BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermplablue_1000_175_c`|`PLA {color_name}`|`THERM PLA BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                              | Source template    | Source color     | Axes / upstream                                                                                                                            |
+| ----------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermblue_1000_175_c`    | `PLA {color_name}` | `THERM BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermplablue_1000_175_c` | `PLA {color_name}` | `THERM PLA BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermblue_1000_175_c": "DFDFD3",
-    "printwithsmile_pla_plathermplablue_1000_175_c": "0066cc"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermblue_1000_175_c": null,
-    "printwithsmile_pla_plathermplablue_1000_175_c": [
-      "545"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plathermblue_1000_175_c": null,
-    "printwithsmile_pla_plathermplablue_1000_175_c": [
-      "8594196455451"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermblue_1000_175_c": "DFDFD3",
+        "printwithsmile_pla_plathermplablue_1000_175_c": "0066cc"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermblue_1000_175_c": null,
+        "printwithsmile_pla_plathermplablue_1000_175_c": ["545"]
+    },
+    "eans": {
+        "printwithsmile_pla_plathermblue_1000_175_c": null,
+        "printwithsmile_pla_plathermplablue_1000_175_c": ["8594196455451"]
+    }
 }
 ```
 
@@ -2005,32 +1804,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermblue_500_175_c`|`PLA {color_name}`|`THERM BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermplablue_500_175_c`|`PLA {color_name}`|`THERM PLA BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                             | Source template    | Source color     | Axes / upstream                                                                                                                            |
+| ---------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermblue_500_175_c`    | `PLA {color_name}` | `THERM BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermplablue_500_175_c` | `PLA {color_name}` | `THERM PLA BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermblue_500_175_c": "DFDFD3",
-    "printwithsmile_pla_plathermplablue_500_175_c": "0066cc"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermblue_500_175_c": null,
-    "printwithsmile_pla_plathermplablue_500_175_c": [
-      "545"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plathermblue_500_175_c": null,
-    "printwithsmile_pla_plathermplablue_500_175_c": [
-      "8594196455451"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermblue_500_175_c": "DFDFD3",
+        "printwithsmile_pla_plathermplablue_500_175_c": "0066cc"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermblue_500_175_c": null,
+        "printwithsmile_pla_plathermplablue_500_175_c": ["545"]
+    },
+    "eans": {
+        "printwithsmile_pla_plathermblue_500_175_c": null,
+        "printwithsmile_pla_plathermplablue_500_175_c": ["8594196455451"]
+    }
 }
 ```
 
@@ -2038,32 +1832,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermblue_2500_175_c`|`PLA {color_name}`|`THERM BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermplablue_2500_175_c`|`PLA {color_name}`|`THERM PLA BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                              | Source template    | Source color     | Axes / upstream                                                                                                                            |
+| ----------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermblue_2500_175_c`    | `PLA {color_name}` | `THERM BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermplablue_2500_175_c` | `PLA {color_name}` | `THERM PLA BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermblue_2500_175_c": "DFDFD3",
-    "printwithsmile_pla_plathermplablue_2500_175_c": "0066cc"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermblue_2500_175_c": null,
-    "printwithsmile_pla_plathermplablue_2500_175_c": [
-      "545"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plathermblue_2500_175_c": null,
-    "printwithsmile_pla_plathermplablue_2500_175_c": [
-      "8594196455451"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermblue_2500_175_c": "DFDFD3",
+        "printwithsmile_pla_plathermplablue_2500_175_c": "0066cc"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermblue_2500_175_c": null,
+        "printwithsmile_pla_plathermplablue_2500_175_c": ["545"]
+    },
+    "eans": {
+        "printwithsmile_pla_plathermblue_2500_175_c": null,
+        "printwithsmile_pla_plathermplablue_2500_175_c": ["8594196455451"]
+    }
 }
 ```
 
@@ -2071,32 +1860,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermblue_5000_175_c`|`PLA {color_name}`|`THERM BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermplablue_5000_175_c`|`PLA {color_name}`|`THERM PLA BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                              | Source template    | Source color     | Axes / upstream                                                                                                                            |
+| ----------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermblue_5000_175_c`    | `PLA {color_name}` | `THERM BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermplablue_5000_175_c` | `PLA {color_name}` | `THERM PLA BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermblue_5000_175_c": "DFDFD3",
-    "printwithsmile_pla_plathermplablue_5000_175_c": "0066cc"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermblue_5000_175_c": null,
-    "printwithsmile_pla_plathermplablue_5000_175_c": [
-      "545"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plathermblue_5000_175_c": null,
-    "printwithsmile_pla_plathermplablue_5000_175_c": [
-      "8594196455451"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermblue_5000_175_c": "DFDFD3",
+        "printwithsmile_pla_plathermplablue_5000_175_c": "0066cc"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermblue_5000_175_c": null,
+        "printwithsmile_pla_plathermplablue_5000_175_c": ["545"]
+    },
+    "eans": {
+        "printwithsmile_pla_plathermblue_5000_175_c": null,
+        "printwithsmile_pla_plathermplablue_5000_175_c": ["8594196455451"]
+    }
 }
 ```
 
@@ -2104,32 +1888,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermblue_750_175_c`|`PLA {color_name}`|`THERM BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermplablue_750_175_c`|`PLA {color_name}`|`THERM PLA BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                             | Source template    | Source color     | Axes / upstream                                                                                                                            |
+| ---------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermblue_750_175_c`    | `PLA {color_name}` | `THERM BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermplablue_750_175_c` | `PLA {color_name}` | `THERM PLA BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermblue_750_175_c": "DFDFD3",
-    "printwithsmile_pla_plathermplablue_750_175_c": "0066cc"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermblue_750_175_c": null,
-    "printwithsmile_pla_plathermplablue_750_175_c": [
-      "545"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plathermblue_750_175_c": null,
-    "printwithsmile_pla_plathermplablue_750_175_c": [
-      "8594196455451"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermblue_750_175_c": "DFDFD3",
+        "printwithsmile_pla_plathermplablue_750_175_c": "0066cc"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermblue_750_175_c": null,
+        "printwithsmile_pla_plathermplablue_750_175_c": ["545"]
+    },
+    "eans": {
+        "printwithsmile_pla_plathermblue_750_175_c": null,
+        "printwithsmile_pla_plathermplablue_750_175_c": ["8594196455451"]
+    }
 }
 ```
 
@@ -2137,32 +1916,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermblue_2000_175_c`|`PLA {color_name}`|`THERM BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermplablue_2000_175_c`|`PLA {color_name}`|`THERM PLA BLUE`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                              | Source template    | Source color     | Axes / upstream                                                                                                                            |
+| ----------------------------------------------- | ------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermblue_2000_175_c`    | `PLA {color_name}` | `THERM BLUE`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermplablue_2000_175_c` | `PLA {color_name}` | `THERM PLA BLUE` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermblue_2000_175_c": "DFDFD3",
-    "printwithsmile_pla_plathermplablue_2000_175_c": "0066cc"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermblue_2000_175_c": null,
-    "printwithsmile_pla_plathermplablue_2000_175_c": [
-      "545"
-    ]
-  },
-  "eans": {
-    "printwithsmile_pla_plathermblue_2000_175_c": null,
-    "printwithsmile_pla_plathermplablue_2000_175_c": [
-      "8594196455451"
-    ]
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermblue_2000_175_c": "DFDFD3",
+        "printwithsmile_pla_plathermplablue_2000_175_c": "0066cc"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermblue_2000_175_c": null,
+        "printwithsmile_pla_plathermplablue_2000_175_c": ["545"]
+    },
+    "eans": {
+        "printwithsmile_pla_plathermblue_2000_175_c": null,
+        "printwithsmile_pla_plathermplablue_2000_175_c": ["8594196455451"]
+    }
 }
 ```
 
@@ -2170,32 +1944,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermplared_2500_175_c`|`PLA {color_name}`|`THERM PLA RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermred_2500_175_c`|`PLA {color_name}`|`THERM RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                             | Source template    | Source color    | Axes / upstream                                                                                                                            |
+| ---------------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermplared_2500_175_c` | `PLA {color_name}` | `THERM PLA RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermred_2500_175_c`    | `PLA {color_name}` | `THERM RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermplared_2500_175_c": "cc0000",
-    "printwithsmile_pla_plathermred_2500_175_c": "FF7D7A"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermplared_2500_175_c": [
-      "546"
-    ],
-    "printwithsmile_pla_plathermred_2500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plathermplared_2500_175_c": [
-      "8594196455468"
-    ],
-    "printwithsmile_pla_plathermred_2500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermplared_2500_175_c": "cc0000",
+        "printwithsmile_pla_plathermred_2500_175_c": "FF7D7A"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermplared_2500_175_c": ["546"],
+        "printwithsmile_pla_plathermred_2500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plathermplared_2500_175_c": ["8594196455468"],
+        "printwithsmile_pla_plathermred_2500_175_c": null
+    }
 }
 ```
 
@@ -2203,32 +1972,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermplared_500_175_c`|`PLA {color_name}`|`THERM PLA RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermred_500_175_c`|`PLA {color_name}`|`THERM RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                            | Source template    | Source color    | Axes / upstream                                                                                                                            |
+| --------------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermplared_500_175_c` | `PLA {color_name}` | `THERM PLA RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermred_500_175_c`    | `PLA {color_name}` | `THERM RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermplared_500_175_c": "cc0000",
-    "printwithsmile_pla_plathermred_500_175_c": "FF7D7A"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermplared_500_175_c": [
-      "546"
-    ],
-    "printwithsmile_pla_plathermred_500_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plathermplared_500_175_c": [
-      "8594196455468"
-    ],
-    "printwithsmile_pla_plathermred_500_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermplared_500_175_c": "cc0000",
+        "printwithsmile_pla_plathermred_500_175_c": "FF7D7A"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermplared_500_175_c": ["546"],
+        "printwithsmile_pla_plathermred_500_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plathermplared_500_175_c": ["8594196455468"],
+        "printwithsmile_pla_plathermred_500_175_c": null
+    }
 }
 ```
 
@@ -2236,32 +2000,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermplared_750_175_c`|`PLA {color_name}`|`THERM PLA RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermred_750_175_c`|`PLA {color_name}`|`THERM RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                            | Source template    | Source color    | Axes / upstream                                                                                                                            |
+| --------------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermplared_750_175_c` | `PLA {color_name}` | `THERM PLA RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermred_750_175_c`    | `PLA {color_name}` | `THERM RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermplared_750_175_c": "cc0000",
-    "printwithsmile_pla_plathermred_750_175_c": "FF7D7A"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermplared_750_175_c": [
-      "546"
-    ],
-    "printwithsmile_pla_plathermred_750_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plathermplared_750_175_c": [
-      "8594196455468"
-    ],
-    "printwithsmile_pla_plathermred_750_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermplared_750_175_c": "cc0000",
+        "printwithsmile_pla_plathermred_750_175_c": "FF7D7A"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermplared_750_175_c": ["546"],
+        "printwithsmile_pla_plathermred_750_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plathermplared_750_175_c": ["8594196455468"],
+        "printwithsmile_pla_plathermred_750_175_c": null
+    }
 }
 ```
 
@@ -2269,32 +2028,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermplared_2000_175_c`|`PLA {color_name}`|`THERM PLA RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermred_2000_175_c`|`PLA {color_name}`|`THERM RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                             | Source template    | Source color    | Axes / upstream                                                                                                                            |
+| ---------------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermplared_2000_175_c` | `PLA {color_name}` | `THERM PLA RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermred_2000_175_c`    | `PLA {color_name}` | `THERM RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermplared_2000_175_c": "cc0000",
-    "printwithsmile_pla_plathermred_2000_175_c": "FF7D7A"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermplared_2000_175_c": [
-      "546"
-    ],
-    "printwithsmile_pla_plathermred_2000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plathermplared_2000_175_c": [
-      "8594196455468"
-    ],
-    "printwithsmile_pla_plathermred_2000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermplared_2000_175_c": "cc0000",
+        "printwithsmile_pla_plathermred_2000_175_c": "FF7D7A"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermplared_2000_175_c": ["546"],
+        "printwithsmile_pla_plathermred_2000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plathermplared_2000_175_c": ["8594196455468"],
+        "printwithsmile_pla_plathermred_2000_175_c": null
+    }
 }
 ```
 
@@ -2302,32 +2056,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermplared_5000_175_c`|`PLA {color_name}`|`THERM PLA RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermred_5000_175_c`|`PLA {color_name}`|`THERM RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                             | Source template    | Source color    | Axes / upstream                                                                                                                            |
+| ---------------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermplared_5000_175_c` | `PLA {color_name}` | `THERM PLA RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermred_5000_175_c`    | `PLA {color_name}` | `THERM RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermplared_5000_175_c": "cc0000",
-    "printwithsmile_pla_plathermred_5000_175_c": "FF7D7A"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermplared_5000_175_c": [
-      "546"
-    ],
-    "printwithsmile_pla_plathermred_5000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plathermplared_5000_175_c": [
-      "8594196455468"
-    ],
-    "printwithsmile_pla_plathermred_5000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermplared_5000_175_c": "cc0000",
+        "printwithsmile_pla_plathermred_5000_175_c": "FF7D7A"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermplared_5000_175_c": ["546"],
+        "printwithsmile_pla_plathermred_5000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plathermplared_5000_175_c": ["8594196455468"],
+        "printwithsmile_pla_plathermred_5000_175_c": null
+    }
 }
 ```
 
@@ -2335,32 +2084,27 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: DEFERRED; survivor `None`; Identity-only tie: no verified official spelling or same-SKU binding; owner rule6 permits deferral.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`printwithsmile_pla_plathermplared_1000_175_c`|`PLA {color_name}`|`THERM PLA RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-|`printwithsmile_pla_plathermred_1000_175_c`|`PLA {color_name}`|`THERM RED`|{"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False|
-
-
+| ID                                             | Source template    | Source color    | Axes / upstream                                                                                                                            |
+| ---------------------------------------------- | ------------------ | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `printwithsmile_pla_plathermplared_1000_175_c` | `PLA {color_name}` | `THERM PLA RED` | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
+| `printwithsmile_pla_plathermred_1000_175_c`    | `PLA {color_name}` | `THERM RED`     | {"source_file": "printwithsmile.json", "definition_index": 8, "weights": 6, "diameters": 1, "colors": 87, "compiled_records": 522} / False |
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "printwithsmile_pla_plathermplared_1000_175_c": "cc0000",
-    "printwithsmile_pla_plathermred_1000_175_c": "FF7D7A"
-  },
-  "codes": {
-    "printwithsmile_pla_plathermplared_1000_175_c": [
-      "546"
-    ],
-    "printwithsmile_pla_plathermred_1000_175_c": null
-  },
-  "eans": {
-    "printwithsmile_pla_plathermplared_1000_175_c": [
-      "8594196455468"
-    ],
-    "printwithsmile_pla_plathermred_1000_175_c": null
-  }
+    "color_hex": {
+        "printwithsmile_pla_plathermplared_1000_175_c": "cc0000",
+        "printwithsmile_pla_plathermred_1000_175_c": "FF7D7A"
+    },
+    "codes": {
+        "printwithsmile_pla_plathermplared_1000_175_c": ["546"],
+        "printwithsmile_pla_plathermred_1000_175_c": null
+    },
+    "eans": {
+        "printwithsmile_pla_plathermplared_1000_175_c": ["8594196455468"],
+        "printwithsmile_pla_plathermred_1000_175_c": null
+    }
 }
 ```
 
@@ -2368,8 +2112,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

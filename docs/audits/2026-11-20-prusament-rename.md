@@ -4,15 +4,15 @@ Starting commit: `07206f18e85d65fb4c04fd5b12c1ea7c12ac40d6`. Upstream source: [D
 
 This is an **intentional breaking catalog migration**. It applies the upstream Prusament name cleanup: names no longer repeat the material. `PC Blend Carbon Fiber {color_name}` → `Blend {color_name}` (PC-CF).
 
-| Check | Result |
-|---|---|
-| Groups renamed | 1 (1 distinct template rename) |
-| Public IDs retired as renames | 1 |
-| New public IDs | 1, each the registered target of exactly one retirement |
-| Existing retirements re-pointed to the final ID | 0 |
-| Catalog size | 51,434 (unchanged) |
-| Unregistered removals, changed or rekeyed identities | 0 |
-| Material, weight, diameter, spool, colour and metadata changes | None |
+| Check                                                          | Result                                                  |
+| -------------------------------------------------------------- | ------------------------------------------------------- |
+| Groups renamed                                                 | 1 (1 distinct template rename)                          |
+| Public IDs retired as renames                                  | 1                                                       |
+| New public IDs                                                 | 1, each the registered target of exactly one retirement |
+| Existing retirements re-pointed to the final ID                | 0                                                       |
+| Catalog size                                                   | 51,434 (unchanged)                                      |
+| Unregistered removals, changed or rekeyed identities           | 0                                                       |
+| Material, weight, diameter, spool, colour and metadata changes | None                                                    |
 
 Upstream #527 changes no colour names or other fields in this file.
 
@@ -29,8 +29,8 @@ Retired IDs disappear from the published catalog. Existing Spoolman spools keep 
 
 ## Mapping
 
-| Old public ID | New public ID |
-|---|---|
+| Old public ID                                       | New public ID                          |
+| --------------------------------------------------- | -------------------------------------- |
 | `prusament_pc-cf_pcblendcarbonfiberblack_800_175_p` | `prusament_pc-cf_blendblack_800_175_p` |
 
 Rename-only scope check:

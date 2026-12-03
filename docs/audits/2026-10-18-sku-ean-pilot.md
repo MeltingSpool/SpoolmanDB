@@ -8,31 +8,31 @@ Expanded all 490 manufacturer source files using the current compiler (`scripts.
 
 This is a catalog-wide **structural inventory**, not a claim that every shared identifier has been checked against product evidence. A value on multiple IDs is an audit candidate, not automatically an error. Historical packaging aliases and the legacy meaning of `eans_refill` need individual review. No global uniqueness gate or new binding format is introduced.
 
-| Field | Unique raw values before / after | Compiled bindings before / after | Values on multiple IDs before / after |
-| --- | ---: | ---: | ---: |
-| codes | 8,031 / 8,031 | 24,149 / 24,137 | 3,119 / 3,107 |
-| eans | 2,129 / 2,141 | 5,883 / 5,895 | 1,086 / 1,086 |
-| eans_refill | 65 / 65 | 90 / 90 | 5 / 5 |
+| Field       | Unique raw values before / after | Compiled bindings before / after | Values on multiple IDs before / after |
+| ----------- | -------------------------------: | -------------------------------: | ------------------------------------: |
+| codes       |                    8,031 / 8,031 |                  24,149 / 24,137 |                         3,119 / 3,107 |
+| eans        |                    2,129 / 2,141 |                    5,883 / 5,895 |                         1,086 / 1,086 |
+| eans_refill |                          65 / 65 |                          90 / 90 |                                 5 / 5 |
 
 Largest per-manufacturer review queues at the starting commit (shared values, not confirmed errors):
 
-| Manufacturer | Multi-ID codes | Multi-ID eans | Multi-ID eans_refill |
-| --- | ---: | ---: | ---: |
-| Polymaker | 407 | 407 | 0 |
-| Sunlu | 807 | 0 | 0 |
-| 3DE | 316 | 17 | 5 |
-| Fiberlogy | 152 | 152 | 0 |
-| Print With Smile | 102 | 101 | 0 |
-| 3D4Makers | 185 | 0 | 0 |
-| Spectrum | 86 | 86 | 0 |
-| 3DTrcek | 0 | 145 | 0 |
-| Eolas Prints | 70 | 72 | 0 |
-| 3D Printing Canada | 84 | 34 | 0 |
-| Winkle | 118 | 0 | 0 |
-| Protopasta | 105 | 0 | 0 |
-| eSun | 88 | 12 | 0 |
-| Filatech | 97 | 0 | 0 |
-| Formfutura | 41 | 41 | 0 |
+| Manufacturer       | Multi-ID codes | Multi-ID eans | Multi-ID eans_refill |
+| ------------------ | -------------: | ------------: | -------------------: |
+| Polymaker          |            407 |           407 |                    0 |
+| Sunlu              |            807 |             0 |                    0 |
+| 3DE                |            316 |            17 |                    5 |
+| Fiberlogy          |            152 |           152 |                    0 |
+| Print With Smile   |            102 |           101 |                    0 |
+| 3D4Makers          |            185 |             0 |                    0 |
+| Spectrum           |             86 |            86 |                    0 |
+| 3DTrcek            |              0 |           145 |                    0 |
+| Eolas Prints       |             70 |            72 |                    0 |
+| 3D Printing Canada |             84 |            34 |                    0 |
+| Winkle             |            118 |             0 |                    0 |
+| Protopasta         |            105 |             0 |                    0 |
+| eSun               |             88 |            12 |                    0 |
+| Filatech           |             97 |             0 |                    0 |
+| Formfutura         |             41 |            41 |                    0 |
 
 Full before/after inventories, compiled manifests and the exact compiled delta were retained as local audit artifacts. The figures above can be reproduced by grouping the compiler's output by each identifier field and counting distinct public ID memberships; no source-array-position interpretation is used.
 
@@ -48,20 +48,20 @@ The current page rebrands 3D4Makers to 3D4M. The database manufacturer and all h
 
 All source changes preserve the existing color/HEX and original weight objects. Split the ABS definition by weight; keep one matching SKU and add its manufacturer GTIN to each color. Every listed identifier must resolve to the exact target ID only (SKU checked within manufacturer; GTIN checked globally across both EAN fields).
 
-| Exact existing public ID | Manufacturer SKU | GTIN | Exact source |
-| --- | --- | --- | --- |
-| `3d4makers_abs_absfilamentblue(ral5002)_750_175_p` | `ABSXX-5002-175-750-3D4M` | `8721632470086` | [3497129540](https://www.3d4makers.com/products/abs-filament?variant=3497129540) |
-| `3d4makers_abs_absfilamentblue(ral5002)_2300_175_p` | `ABSXX-5002-175-2300-3D4M` | `8721632470093` | [40215259152431](https://www.3d4makers.com/products/abs-filament?variant=40215259152431) |
-| `3d4makers_abs_absfilamentgreen(ral6029)_750_175_p` | `ABSXX-6029-175-750-3D4M` | `8721632470123` | [3497129604](https://www.3d4makers.com/products/abs-filament?variant=3497129604) |
+| Exact existing public ID                             | Manufacturer SKU           | GTIN            | Exact source                                                                             |
+| ---------------------------------------------------- | -------------------------- | --------------- | ---------------------------------------------------------------------------------------- |
+| `3d4makers_abs_absfilamentblue(ral5002)_750_175_p`   | `ABSXX-5002-175-750-3D4M`  | `8721632470086` | [3497129540](https://www.3d4makers.com/products/abs-filament?variant=3497129540)         |
+| `3d4makers_abs_absfilamentblue(ral5002)_2300_175_p`  | `ABSXX-5002-175-2300-3D4M` | `8721632470093` | [40215259152431](https://www.3d4makers.com/products/abs-filament?variant=40215259152431) |
+| `3d4makers_abs_absfilamentgreen(ral6029)_750_175_p`  | `ABSXX-6029-175-750-3D4M`  | `8721632470123` | [3497129604](https://www.3d4makers.com/products/abs-filament?variant=3497129604)         |
 | `3d4makers_abs_absfilamentgreen(ral6029)_2300_175_p` | `ABSXX-6029-175-2300-3D4M` | `8721632470130` | [40215259250735](https://www.3d4makers.com/products/abs-filament?variant=40215259250735) |
-| `3d4makers_abs_absfilamentblack(ral9011)_750_175_p` | `ABSXX-9011-175-750-3D4M` | `8721632470161` | [2697752516](https://www.3d4makers.com/products/abs-filament?variant=2697752516) |
+| `3d4makers_abs_absfilamentblack(ral9011)_750_175_p`  | `ABSXX-9011-175-750-3D4M`  | `8721632470161` | [2697752516](https://www.3d4makers.com/products/abs-filament?variant=2697752516)         |
 | `3d4makers_abs_absfilamentblack(ral9011)_2300_175_p` | `ABSXX-9011-175-2300-3D4M` | `8721632470178` | [40218889125935](https://www.3d4makers.com/products/abs-filament?variant=40218889125935) |
-| `3d4makers_abs_absfilamentwhite(ral9016)_750_175_p` | `ABSXX-9016-175-750-3D4M` | `8721632470208` | [3497129412](https://www.3d4makers.com/products/abs-filament?variant=3497129412) |
+| `3d4makers_abs_absfilamentwhite(ral9016)_750_175_p`  | `ABSXX-9016-175-750-3D4M`  | `8721632470208` | [3497129412](https://www.3d4makers.com/products/abs-filament?variant=3497129412)         |
 | `3d4makers_abs_absfilamentwhite(ral9016)_2300_175_p` | `ABSXX-9016-175-2300-3D4M` | `8721632470215` | [40218889224239](https://www.3d4makers.com/products/abs-filament?variant=40218889224239) |
-| `3d4makers_abs_absfilamentred(ral3020)_750_175_p` | `ABSXX-3020-175-750-3D4M` | `8721632470246` | [3497129476](https://www.3d4makers.com/products/abs-filament?variant=3497129476) |
-| `3d4makers_abs_absfilamentred(ral3020)_2300_175_p` | `ABSXX-3020-175-2300-3D4M` | `8721632470253` | [40218889289775](https://www.3d4makers.com/products/abs-filament?variant=40218889289775) |
-| `3d4makers_abs_absfilamentnatural_750_175_p` | `ABSXX-0000-175-750-3D4M` | `8721632470284` | [3549458820](https://www.3d4makers.com/products/abs-filament?variant=3549458820) |
-| `3d4makers_abs_absfilamentnatural_2300_175_p` | `ABSXX-0000-175-2300-3D4M` | `8721632470291` | [40218889355311](https://www.3d4makers.com/products/abs-filament?variant=40218889355311) |
+| `3d4makers_abs_absfilamentred(ral3020)_750_175_p`    | `ABSXX-3020-175-750-3D4M`  | `8721632470246` | [3497129476](https://www.3d4makers.com/products/abs-filament?variant=3497129476)         |
+| `3d4makers_abs_absfilamentred(ral3020)_2300_175_p`   | `ABSXX-3020-175-2300-3D4M` | `8721632470253` | [40218889289775](https://www.3d4makers.com/products/abs-filament?variant=40218889289775) |
+| `3d4makers_abs_absfilamentnatural_750_175_p`         | `ABSXX-0000-175-750-3D4M`  | `8721632470284` | [3549458820](https://www.3d4makers.com/products/abs-filament?variant=3549458820)         |
+| `3d4makers_abs_absfilamentnatural_2300_175_p`        | `ABSXX-0000-175-2300-3D4M` | `8721632470291` | [40218889355311](https://www.3d4makers.com/products/abs-filament?variant=40218889355311) |
 
 ## Verified delta and regression
 

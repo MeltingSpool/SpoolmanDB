@@ -19,11 +19,11 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`iemai_pc_iemaipcblack_1000_175_p`|`iemai_pc_pcblack_1000_175_p`|`iemai.json::IEMAI::IEMAI PC {color_name}::IEMAI PC Black::PC::1000::1.75::plastic::False`|
-|`iemai_pla_iemaiplablack_1000_175_p`|`iemai_pla_plablack_1000_175_p`|`iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA Black::PLA::1000::1.75::plastic::False`|
-|`iemai_pla_iemaiplawhite_1000_175_p`|`iemai_pla_plawhite_1000_175_p`|`iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA White::PLA::1000::1.75::plastic::False`|
+| Retired ID                           | Survivor                        | Original baseline key                                                                         |
+| ------------------------------------ | ------------------------------- | --------------------------------------------------------------------------------------------- |
+| `iemai_pc_iemaipcblack_1000_175_p`   | `iemai_pc_pcblack_1000_175_p`   | `iemai.json::IEMAI::IEMAI PC {color_name}::IEMAI PC Black::PC::1000::1.75::plastic::False`    |
+| `iemai_pla_iemaiplablack_1000_175_p` | `iemai_pla_plablack_1000_175_p` | `iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA Black::PLA::1000::1.75::plastic::False` |
+| `iemai_pla_iemaiplawhite_1000_175_p` | `iemai_pla_plawhite_1000_175_p` | `iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA White::PLA::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -31,42 +31,37 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `iemai_pc_pcblack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`iemai_pc_iemaipcblack_1000_175_p`|`IEMAI PC {color_name}`|`Black`|{"source_file": "iemai.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
-|`iemai_pc_pcblack_1000_175_p`|`PC {color_name}`|`Black`|{"source_file": "iemai.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
+| ID                                 | Source template         | Source color | Axes / upstream                                                                                                                 |
+| ---------------------------------- | ----------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `iemai_pc_iemaipcblack_1000_175_p` | `IEMAI PC {color_name}` | `Black`      | {"source_file": "iemai.json", "definition_index": 1, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False  |
+| `iemai_pc_pcblack_1000_175_p`      | `PC {color_name}`       | `Black`      | {"source_file": "iemai.json", "definition_index": 12, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "iemai_pc_iemaipcblack_1000_175_p": 200,
-    "iemai_pc_pcblack_1000_175_p": 250
-  },
-  "extruder_temp": {
-    "iemai_pc_iemaipcblack_1000_175_p": 260,
-    "iemai_pc_pcblack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "iemai_pc_iemaipcblack_1000_175_p": null,
-    "iemai_pc_pcblack_1000_175_p": [
-      250,
-      280
-    ]
-  },
-  "bed_temp": {
-    "iemai_pc_iemaipcblack_1000_175_p": 100,
-    "iemai_pc_pcblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "iemai_pc_iemaipcblack_1000_175_p": null,
-    "iemai_pc_pcblack_1000_175_p": [
-      100,
-      110
-    ]
-  }
+    "spool_weight": {
+        "iemai_pc_iemaipcblack_1000_175_p": 200,
+        "iemai_pc_pcblack_1000_175_p": 250
+    },
+    "extruder_temp": {
+        "iemai_pc_iemaipcblack_1000_175_p": 260,
+        "iemai_pc_pcblack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "iemai_pc_iemaipcblack_1000_175_p": null,
+        "iemai_pc_pcblack_1000_175_p": [250, 280]
+    },
+    "bed_temp": {
+        "iemai_pc_iemaipcblack_1000_175_p": 100,
+        "iemai_pc_pcblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "iemai_pc_iemaipcblack_1000_175_p": null,
+        "iemai_pc_pcblack_1000_175_p": [100, 110]
+    }
 }
 ```
 
@@ -74,42 +69,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `iemai_pla_plablack_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`iemai_pla_iemaiplablack_1000_175_p`|`IEMAI PLA {color_name}`|`Black`|{"source_file": "iemai.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`iemai_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "iemai.json", "definition_index": 20, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
+| ID                                   | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------------ | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `iemai_pla_iemaiplablack_1000_175_p` | `IEMAI PLA {color_name}` | `Black`      | {"source_file": "iemai.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False  |
+| `iemai_pla_plablack_1000_175_p`      | `PLA {color_name}`       | `Black`      | {"source_file": "iemai.json", "definition_index": 20, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "iemai_pla_iemaiplablack_1000_175_p": 200,
-    "iemai_pla_plablack_1000_175_p": 250
-  },
-  "extruder_temp": {
-    "iemai_pla_iemaiplablack_1000_175_p": 205,
-    "iemai_pla_plablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "iemai_pla_iemaiplablack_1000_175_p": null,
-    "iemai_pla_plablack_1000_175_p": [
-      190,
-      240
-    ]
-  },
-  "bed_temp": {
-    "iemai_pla_iemaiplablack_1000_175_p": 55,
-    "iemai_pla_plablack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "iemai_pla_iemaiplablack_1000_175_p": null,
-    "iemai_pla_plablack_1000_175_p": [
-      45,
-      60
-    ]
-  }
+    "spool_weight": {
+        "iemai_pla_iemaiplablack_1000_175_p": 200,
+        "iemai_pla_plablack_1000_175_p": 250
+    },
+    "extruder_temp": {
+        "iemai_pla_iemaiplablack_1000_175_p": 205,
+        "iemai_pla_plablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "iemai_pla_iemaiplablack_1000_175_p": null,
+        "iemai_pla_plablack_1000_175_p": [190, 240]
+    },
+    "bed_temp": {
+        "iemai_pla_iemaiplablack_1000_175_p": 55,
+        "iemai_pla_plablack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "iemai_pla_iemaiplablack_1000_175_p": null,
+        "iemai_pla_plablack_1000_175_p": [45, 60]
+    }
 }
 ```
 
@@ -117,42 +107,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `iemai_pla_plawhite_1000_175_p`; Rule 2.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`iemai_pla_iemaiplawhite_1000_175_p`|`IEMAI PLA {color_name}`|`White`|{"source_file": "iemai.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False|
-|`iemai_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "iemai.json", "definition_index": 20, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False|
+| ID                                   | Source template          | Source color | Axes / upstream                                                                                                                 |
+| ------------------------------------ | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| `iemai_pla_iemaiplawhite_1000_175_p` | `IEMAI PLA {color_name}` | `White`      | {"source_file": "iemai.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 3, "compiled_records": 3} / False  |
+| `iemai_pla_plawhite_1000_175_p`      | `PLA {color_name}`       | `White`      | {"source_file": "iemai.json", "definition_index": 20, "weights": 1, "diameters": 1, "colors": 2, "compiled_records": 2} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "iemai_pla_iemaiplawhite_1000_175_p": 200,
-    "iemai_pla_plawhite_1000_175_p": 250
-  },
-  "extruder_temp": {
-    "iemai_pla_iemaiplawhite_1000_175_p": 205,
-    "iemai_pla_plawhite_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "iemai_pla_iemaiplawhite_1000_175_p": null,
-    "iemai_pla_plawhite_1000_175_p": [
-      190,
-      240
-    ]
-  },
-  "bed_temp": {
-    "iemai_pla_iemaiplawhite_1000_175_p": 55,
-    "iemai_pla_plawhite_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "iemai_pla_iemaiplawhite_1000_175_p": null,
-    "iemai_pla_plawhite_1000_175_p": [
-      45,
-      60
-    ]
-  }
+    "spool_weight": {
+        "iemai_pla_iemaiplawhite_1000_175_p": 200,
+        "iemai_pla_plawhite_1000_175_p": 250
+    },
+    "extruder_temp": {
+        "iemai_pla_iemaiplawhite_1000_175_p": 205,
+        "iemai_pla_plawhite_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "iemai_pla_iemaiplawhite_1000_175_p": null,
+        "iemai_pla_plawhite_1000_175_p": [190, 240]
+    },
+    "bed_temp": {
+        "iemai_pla_iemaiplawhite_1000_175_p": 55,
+        "iemai_pla_plawhite_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "iemai_pla_iemaiplawhite_1000_175_p": null,
+        "iemai_pla_plawhite_1000_175_p": [45, 60]
+    }
 }
 ```
 
@@ -160,39 +145,39 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [
-    {
-      "id": "iemai_pla_plawhite_1000_175_p",
-      "values": {
-        "density": 1.17
-      },
-      "source": "https://store.iemai3d.com/wp-content/uploads/2024/01/06_PLA-Filament-TDS.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "iemai_pla_plablack_1000_175_p",
-      "values": {
-        "density": 1.17
-      },
-      "source": "https://store.iemai3d.com/wp-content/uploads/2024/01/06_PLA-Filament-TDS.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    },
-    {
-      "id": "iemai_pc_pcblack_1000_175_p",
-      "values": {
-        "density": 1.19
-      },
-      "source": "https://www.iemai3d.com/wp-content/uploads/2022/11/00_IEMAI_All_Filament_TDS.pdf",
-      "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
-      "same_variant": true,
-      "approved": true
-    }
-  ],
-  "transfers": []
+    "metadata": [
+        {
+            "id": "iemai_pla_plawhite_1000_175_p",
+            "values": {
+                "density": 1.17
+            },
+            "source": "https://store.iemai3d.com/wp-content/uploads/2024/01/06_PLA-Filament-TDS.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "iemai_pla_plablack_1000_175_p",
+            "values": {
+                "density": 1.17
+            },
+            "source": "https://store.iemai3d.com/wp-content/uploads/2024/01/06_PLA-Filament-TDS.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        },
+        {
+            "id": "iemai_pc_pcblack_1000_175_p",
+            "values": {
+                "density": 1.19
+            },
+            "source": "https://www.iemai3d.com/wp-content/uploads/2022/11/00_IEMAI_All_Filament_TDS.pdf",
+            "lot": "current exact product-line manufacturer recommendations; no packaging/tare inference",
+            "same_variant": true,
+            "approved": true
+        }
+    ],
+    "transfers": []
 }
 ```
 

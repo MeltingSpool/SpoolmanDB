@@ -78,12 +78,12 @@ This is an **intentional breaking catalog migration** and the first rename migra
 
 This is an **intentional breaking catalog migration** approved by the owner for [issue #66](https://github.com/Icezaza2543/SpoolmanDB-Community/issues/66). It retires exactly five duplicate records, reducing the compiled catalog from 53,434 to 53,429 records without creating replacement IDs. Each survivor already exists, and its identity and metadata are unchanged.
 
-| Retired public ID | Existing survivor public ID |
-| --- | --- |
-| `kingroon_pla_kingroonplablack_1000_175_p` | `kingroon_pla_plablack_1000_175_p` |
+| Retired public ID                            | Existing survivor public ID          |
+| -------------------------------------------- | ------------------------------------ |
+| `kingroon_pla_kingroonplablack_1000_175_p`   | `kingroon_pla_plablack_1000_175_p`   |
 | `kingroon_petg_kingroonpetgblack_1000_175_p` | `kingroon_petg_petgblack_1000_175_p` |
-| `kingroon_petg_kingroonpetggrey_1000_175_p` | `kingroon_petg_petggray_1000_175_p` |
-| `kingroon_pla_kingroonplawhite_1000_175_p` | `kingroon_pla_plawhite_1000_175_p` |
+| `kingroon_petg_kingroonpetggrey_1000_175_p`  | `kingroon_petg_petggray_1000_175_p`  |
+| `kingroon_pla_kingroonplawhite_1000_175_p`   | `kingroon_pla_plawhite_1000_175_p`   |
 | `kingroon_petg_kingroonpetgwhite_1000_175_p` | `kingroon_petg_petgwhite_1000_175_p` |
 
 PETG Basic remains a separate family: all ten of its records are untouched. The unique `Kingroon PLA` Grey, Red and Blue records retain their original IDs and metadata, as do all refill variants. No other brand is included.

@@ -18,31 +18,31 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`geeetech_petg_petgblack_1000_175_p`|`geeetech_petg_black_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgblue_1000_175_p`|`geeetech_petg_blue_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgbrown_1000_175_p`|`geeetech_petg_brown_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Brown::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petggreen_1000_175_p`|`geeetech_petg_green_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgorange_1000_175_p`|`geeetech_petg_orange_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgpink_1000_175_p`|`geeetech_petg_pink_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Pink::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgpurple_1000_175_p`|`geeetech_petg_purple_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgsilver_1000_175_p`|`geeetech_petg_silver_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Silver::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgtransparent_1000_175_p`|`geeetech_petg_transparent_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgwhite_1000_175_p`|`geeetech_petg_white_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`|
-|`geeetech_petg_petgyellow_1000_175_p`|`geeetech_petg_yellow_1000_175_p`|`geeetech.json::GEEETECH::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`|
-|`geeetech_pla_mattepladarkgrey_1000_175_p`|`geeetech_pla_mattedarkgrey_1000_175_p`|`geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Dark Grey::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_matteplagrey_1000_175_p`|`geeetech_pla_mattegrey_1000_175_p`|`geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Grey::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_matteplaorange_1000_175_p`|`geeetech_pla_matteorange_1000_175_p`|`geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Orange::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_matteplaskin_1000_175_p`|`geeetech_pla_matteskin_1000_175_p`|`geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Skin::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plaapplegreen_1000_175_p`|`geeetech_pla_applegreen_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Apple Green::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plablack_1000_175_p`|`geeetech_pla_black_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plablue_1000_175_p`|`geeetech_pla_blue_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plagrey_1000_175_p`|`geeetech_pla_grey_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plaorange_1000_175_p`|`geeetech_pla_orange_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plared_1000_175_p`|`geeetech_pla_red_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plawaterblue_1000_175_p`|`geeetech_pla_waterblue_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA Water Blue::PLA::1000::1.75::plastic::False`|
-|`geeetech_pla_plawhite_1000_175_p`|`geeetech_pla_white_1000_175_p`|`geeetech.json::GEEETECH::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`|
+| Retired ID                                 | Survivor                                | Original baseline key                                                                                   |
+| ------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgblack_1000_175_p`       | `geeetech_petg_black_1000_175_p`        | `geeetech.json::GEEETECH::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`              |
+| `geeetech_petg_petgblue_1000_175_p`        | `geeetech_petg_blue_1000_175_p`         | `geeetech.json::GEEETECH::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`               |
+| `geeetech_petg_petgbrown_1000_175_p`       | `geeetech_petg_brown_1000_175_p`        | `geeetech.json::GEEETECH::PETG {color_name}::PETG Brown::PETG::1000::1.75::plastic::False`              |
+| `geeetech_petg_petggreen_1000_175_p`       | `geeetech_petg_green_1000_175_p`        | `geeetech.json::GEEETECH::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`              |
+| `geeetech_petg_petgorange_1000_175_p`      | `geeetech_petg_orange_1000_175_p`       | `geeetech.json::GEEETECH::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`             |
+| `geeetech_petg_petgpink_1000_175_p`        | `geeetech_petg_pink_1000_175_p`         | `geeetech.json::GEEETECH::PETG {color_name}::PETG Pink::PETG::1000::1.75::plastic::False`               |
+| `geeetech_petg_petgpurple_1000_175_p`      | `geeetech_petg_purple_1000_175_p`       | `geeetech.json::GEEETECH::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`             |
+| `geeetech_petg_petgsilver_1000_175_p`      | `geeetech_petg_silver_1000_175_p`       | `geeetech.json::GEEETECH::PETG {color_name}::PETG Silver::PETG::1000::1.75::plastic::False`             |
+| `geeetech_petg_petgtransparent_1000_175_p` | `geeetech_petg_transparent_1000_175_p`  | `geeetech.json::GEEETECH::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`        |
+| `geeetech_petg_petgwhite_1000_175_p`       | `geeetech_petg_white_1000_175_p`        | `geeetech.json::GEEETECH::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`              |
+| `geeetech_petg_petgyellow_1000_175_p`      | `geeetech_petg_yellow_1000_175_p`       | `geeetech.json::GEEETECH::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`             |
+| `geeetech_pla_mattepladarkgrey_1000_175_p` | `geeetech_pla_mattedarkgrey_1000_175_p` | `geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Dark Grey::PLA::1000::1.75::plastic::False` |
+| `geeetech_pla_matteplagrey_1000_175_p`     | `geeetech_pla_mattegrey_1000_175_p`     | `geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Grey::PLA::1000::1.75::plastic::False`      |
+| `geeetech_pla_matteplaorange_1000_175_p`   | `geeetech_pla_matteorange_1000_175_p`   | `geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Orange::PLA::1000::1.75::plastic::False`    |
+| `geeetech_pla_matteplaskin_1000_175_p`     | `geeetech_pla_matteskin_1000_175_p`     | `geeetech.json::GEEETECH::Matte PLA {color_name}::Matte PLA Skin::PLA::1000::1.75::plastic::False`      |
+| `geeetech_pla_plaapplegreen_1000_175_p`    | `geeetech_pla_applegreen_1000_175_p`    | `geeetech.json::GEEETECH::PLA {color_name}::PLA Apple Green::PLA::1000::1.75::plastic::False`           |
+| `geeetech_pla_plablack_1000_175_p`         | `geeetech_pla_black_1000_175_p`         | `geeetech.json::GEEETECH::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`                 |
+| `geeetech_pla_plablue_1000_175_p`          | `geeetech_pla_blue_1000_175_p`          | `geeetech.json::GEEETECH::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False`                  |
+| `geeetech_pla_plagrey_1000_175_p`          | `geeetech_pla_grey_1000_175_p`          | `geeetech.json::GEEETECH::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`                  |
+| `geeetech_pla_plaorange_1000_175_p`        | `geeetech_pla_orange_1000_175_p`        | `geeetech.json::GEEETECH::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`                |
+| `geeetech_pla_plared_1000_175_p`           | `geeetech_pla_red_1000_175_p`           | `geeetech.json::GEEETECH::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`                   |
+| `geeetech_pla_plawaterblue_1000_175_p`     | `geeetech_pla_waterblue_1000_175_p`     | `geeetech.json::GEEETECH::PLA {color_name}::PLA Water Blue::PLA::1000::1.75::plastic::False`            |
+| `geeetech_pla_plawhite_1000_175_p`         | `geeetech_pla_white_1000_175_p`         | `geeetech.json::GEEETECH::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`                 |
 
 ## Per-group decisions and unresolved metadata
 
@@ -50,38 +50,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `geeetech_petg_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`geeetech_petg_petgblack_1000_175_p`|`PETG {color_name}`|`Black`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_black_1000_175_p`     | `{color_name}`      | `Black`      | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
+| `geeetech_petg_petgblack_1000_175_p` | `PETG {color_name}` | `Black`      | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_black_1000_175_p": 1.25,
-    "geeetech_petg_petgblack_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "geeetech_petg_black_1000_175_p": 180.0,
-    "geeetech_petg_petgblack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_petg_black_1000_175_p": [
-      80,
-      90
-    ],
-    "geeetech_petg_petgblack_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_black_1000_175_p": "glossy",
-    "geeetech_petg_petgblack_1000_175_p": null
-  }
+    "density": {
+        "geeetech_petg_black_1000_175_p": 1.25,
+        "geeetech_petg_petgblack_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "geeetech_petg_black_1000_175_p": 180.0,
+        "geeetech_petg_petgblack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_petg_black_1000_175_p": [80, 90],
+        "geeetech_petg_petgblack_1000_175_p": [70, 90]
+    },
+    "finish": {
+        "geeetech_petg_black_1000_175_p": "glossy",
+        "geeetech_petg_petgblack_1000_175_p": null
+    }
 }
 ```
 
@@ -89,42 +84,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`geeetech_petg_petgblue_1000_175_p`|`PETG {color_name}`|`Blue`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_blue_1000_175_p`     | `{color_name}`      | `Blue`       | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
+| `geeetech_petg_petgblue_1000_175_p` | `PETG {color_name}` | `Blue`       | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_blue_1000_175_p": 1.25,
-    "geeetech_petg_petgblue_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "geeetech_petg_blue_1000_175_p": 180.0,
-    "geeetech_petg_petgblue_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_petg_blue_1000_175_p": "0067ea",
-    "geeetech_petg_petgblue_1000_175_p": "0E21AE"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_blue_1000_175_p": [
-      80,
-      90
-    ],
-    "geeetech_petg_petgblue_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_blue_1000_175_p": "glossy",
-    "geeetech_petg_petgblue_1000_175_p": null
-  }
+    "density": {
+        "geeetech_petg_blue_1000_175_p": 1.25,
+        "geeetech_petg_petgblue_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "geeetech_petg_blue_1000_175_p": 180.0,
+        "geeetech_petg_petgblue_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_petg_blue_1000_175_p": "0067ea",
+        "geeetech_petg_petgblue_1000_175_p": "0E21AE"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_blue_1000_175_p": [80, 90],
+        "geeetech_petg_petgblue_1000_175_p": [70, 90]
+    },
+    "finish": {
+        "geeetech_petg_blue_1000_175_p": "glossy",
+        "geeetech_petg_petgblue_1000_175_p": null
+    }
 }
 ```
 
@@ -132,42 +122,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_brown_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_brown_1000_175_p`|`{color_name}`|`Brown`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`geeetech_petg_petgbrown_1000_175_p`|`PETG {color_name}`|`Brown`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_brown_1000_175_p`     | `{color_name}`      | `Brown`      | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
+| `geeetech_petg_petgbrown_1000_175_p` | `PETG {color_name}` | `Brown`      | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_brown_1000_175_p": 1.25,
-    "geeetech_petg_petgbrown_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "geeetech_petg_brown_1000_175_p": 180.0,
-    "geeetech_petg_petgbrown_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_petg_brown_1000_175_p": "b56b58",
-    "geeetech_petg_petgbrown_1000_175_p": "A54830"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_brown_1000_175_p": [
-      80,
-      90
-    ],
-    "geeetech_petg_petgbrown_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_brown_1000_175_p": "glossy",
-    "geeetech_petg_petgbrown_1000_175_p": null
-  }
+    "density": {
+        "geeetech_petg_brown_1000_175_p": 1.25,
+        "geeetech_petg_petgbrown_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "geeetech_petg_brown_1000_175_p": 180.0,
+        "geeetech_petg_petgbrown_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_petg_brown_1000_175_p": "b56b58",
+        "geeetech_petg_petgbrown_1000_175_p": "A54830"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_brown_1000_175_p": [80, 90],
+        "geeetech_petg_petgbrown_1000_175_p": [70, 90]
+    },
+    "finish": {
+        "geeetech_petg_brown_1000_175_p": "glossy",
+        "geeetech_petg_petgbrown_1000_175_p": null
+    }
 }
 ```
 
@@ -175,42 +160,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_green_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_green_1000_175_p`|`{color_name}`|`Green`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`geeetech_petg_petggreen_1000_175_p`|`PETG {color_name}`|`Green`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_green_1000_175_p`     | `{color_name}`      | `Green`      | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
+| `geeetech_petg_petggreen_1000_175_p` | `PETG {color_name}` | `Green`      | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_green_1000_175_p": 1.25,
-    "geeetech_petg_petggreen_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "geeetech_petg_green_1000_175_p": 180.0,
-    "geeetech_petg_petggreen_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_petg_green_1000_175_p": "1c8c04",
-    "geeetech_petg_petggreen_1000_175_p": "089A45"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_green_1000_175_p": [
-      80,
-      90
-    ],
-    "geeetech_petg_petggreen_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_green_1000_175_p": "glossy",
-    "geeetech_petg_petggreen_1000_175_p": null
-  }
+    "density": {
+        "geeetech_petg_green_1000_175_p": 1.25,
+        "geeetech_petg_petggreen_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "geeetech_petg_green_1000_175_p": 180.0,
+        "geeetech_petg_petggreen_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_petg_green_1000_175_p": "1c8c04",
+        "geeetech_petg_petggreen_1000_175_p": "089A45"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_green_1000_175_p": [80, 90],
+        "geeetech_petg_petggreen_1000_175_p": [70, 90]
+    },
+    "finish": {
+        "geeetech_petg_green_1000_175_p": "glossy",
+        "geeetech_petg_petggreen_1000_175_p": null
+    }
 }
 ```
 
@@ -218,42 +198,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
-|`geeetech_petg_petgorange_1000_175_p`|`PETG {color_name}`|`Orange`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_orange_1000_175_p`     | `{color_name}`      | `Orange`     | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
+| `geeetech_petg_petgorange_1000_175_p` | `PETG {color_name}` | `Orange`     | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_orange_1000_175_p": 1.25,
-    "geeetech_petg_petgorange_1000_175_p": 1.27
-  },
-  "spool_weight": {
-    "geeetech_petg_orange_1000_175_p": 180.0,
-    "geeetech_petg_petgorange_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_petg_orange_1000_175_p": "f65d33",
-    "geeetech_petg_petgorange_1000_175_p": "F55928"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_orange_1000_175_p": [
-      80,
-      90
-    ],
-    "geeetech_petg_petgorange_1000_175_p": [
-      70,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_orange_1000_175_p": "glossy",
-    "geeetech_petg_petgorange_1000_175_p": null
-  }
+    "density": {
+        "geeetech_petg_orange_1000_175_p": 1.25,
+        "geeetech_petg_petgorange_1000_175_p": 1.27
+    },
+    "spool_weight": {
+        "geeetech_petg_orange_1000_175_p": 180.0,
+        "geeetech_petg_petgorange_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_petg_orange_1000_175_p": "f65d33",
+        "geeetech_petg_petgorange_1000_175_p": "F55928"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_orange_1000_175_p": [80, 90],
+        "geeetech_petg_petgorange_1000_175_p": [70, 90]
+    },
+    "finish": {
+        "geeetech_petg_orange_1000_175_p": "glossy",
+        "geeetech_petg_petgorange_1000_175_p": null
+    }
 }
 ```
 
@@ -261,42 +236,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_pink_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_petgpink_1000_175_p`|`PETG {color_name}`|`Pink`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`geeetech_petg_pink_1000_175_p`|`{color_name}`|`Pink`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                  | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgpink_1000_175_p` | `PETG {color_name}` | `Pink`       | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `geeetech_petg_pink_1000_175_p`     | `{color_name}`      | `Pink`       | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_petgpink_1000_175_p": 1.27,
-    "geeetech_petg_pink_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "geeetech_petg_petgpink_1000_175_p": null,
-    "geeetech_petg_pink_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_petg_petgpink_1000_175_p": "B645A9",
-    "geeetech_petg_pink_1000_175_p": "ec58b8"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_petgpink_1000_175_p": [
-      70,
-      90
-    ],
-    "geeetech_petg_pink_1000_175_p": [
-      80,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_petgpink_1000_175_p": null,
-    "geeetech_petg_pink_1000_175_p": "glossy"
-  }
+    "density": {
+        "geeetech_petg_petgpink_1000_175_p": 1.27,
+        "geeetech_petg_pink_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "geeetech_petg_petgpink_1000_175_p": null,
+        "geeetech_petg_pink_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_petg_petgpink_1000_175_p": "B645A9",
+        "geeetech_petg_pink_1000_175_p": "ec58b8"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_petgpink_1000_175_p": [70, 90],
+        "geeetech_petg_pink_1000_175_p": [80, 90]
+    },
+    "finish": {
+        "geeetech_petg_petgpink_1000_175_p": null,
+        "geeetech_petg_pink_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -304,42 +274,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_purple_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_petgpurple_1000_175_p`|`PETG {color_name}`|`Purple`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`geeetech_petg_purple_1000_175_p`|`{color_name}`|`Purple`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgpurple_1000_175_p` | `PETG {color_name}` | `Purple`     | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `geeetech_petg_purple_1000_175_p`     | `{color_name}`      | `Purple`     | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_petgpurple_1000_175_p": 1.27,
-    "geeetech_petg_purple_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "geeetech_petg_petgpurple_1000_175_p": null,
-    "geeetech_petg_purple_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_petg_petgpurple_1000_175_p": "6C47B2",
-    "geeetech_petg_purple_1000_175_p": "6a24b6"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_petgpurple_1000_175_p": [
-      70,
-      90
-    ],
-    "geeetech_petg_purple_1000_175_p": [
-      80,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_petgpurple_1000_175_p": null,
-    "geeetech_petg_purple_1000_175_p": "glossy"
-  }
+    "density": {
+        "geeetech_petg_petgpurple_1000_175_p": 1.27,
+        "geeetech_petg_purple_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "geeetech_petg_petgpurple_1000_175_p": null,
+        "geeetech_petg_purple_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_petg_petgpurple_1000_175_p": "6C47B2",
+        "geeetech_petg_purple_1000_175_p": "6a24b6"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_petgpurple_1000_175_p": [70, 90],
+        "geeetech_petg_purple_1000_175_p": [80, 90]
+    },
+    "finish": {
+        "geeetech_petg_petgpurple_1000_175_p": null,
+        "geeetech_petg_purple_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -347,42 +312,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_silver_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_petgsilver_1000_175_p`|`PETG {color_name}`|`Silver`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`geeetech_petg_silver_1000_175_p`|`{color_name}`|`Silver`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgsilver_1000_175_p` | `PETG {color_name}` | `Silver`     | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `geeetech_petg_silver_1000_175_p`     | `{color_name}`      | `Silver`     | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_petgsilver_1000_175_p": 1.27,
-    "geeetech_petg_silver_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "geeetech_petg_petgsilver_1000_175_p": null,
-    "geeetech_petg_silver_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_petg_petgsilver_1000_175_p": "A8B0BD",
-    "geeetech_petg_silver_1000_175_p": "e7ecf0"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_petgsilver_1000_175_p": [
-      70,
-      90
-    ],
-    "geeetech_petg_silver_1000_175_p": [
-      80,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_petgsilver_1000_175_p": null,
-    "geeetech_petg_silver_1000_175_p": "glossy"
-  }
+    "density": {
+        "geeetech_petg_petgsilver_1000_175_p": 1.27,
+        "geeetech_petg_silver_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "geeetech_petg_petgsilver_1000_175_p": null,
+        "geeetech_petg_silver_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_petg_petgsilver_1000_175_p": "A8B0BD",
+        "geeetech_petg_silver_1000_175_p": "e7ecf0"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_petgsilver_1000_175_p": [70, 90],
+        "geeetech_petg_silver_1000_175_p": [80, 90]
+    },
+    "finish": {
+        "geeetech_petg_petgsilver_1000_175_p": null,
+        "geeetech_petg_silver_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -390,42 +350,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_transparent_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_petgtransparent_1000_175_p`|`PETG {color_name}`|`Transparent`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`geeetech_petg_transparent_1000_175_p`|`{color_name}`|`Transparent`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                         | Source template     | Source color  | Axes / upstream                                                                                                                     |
+| ------------------------------------------ | ------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgtransparent_1000_175_p` | `PETG {color_name}` | `Transparent` | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `geeetech_petg_transparent_1000_175_p`     | `{color_name}`      | `Transparent` | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_petgtransparent_1000_175_p": 1.27,
-    "geeetech_petg_transparent_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "geeetech_petg_petgtransparent_1000_175_p": null,
-    "geeetech_petg_transparent_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_petg_petgtransparent_1000_175_p": "E4E7E5",
-    "geeetech_petg_transparent_1000_175_p": "ededed"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_petgtransparent_1000_175_p": [
-      70,
-      90
-    ],
-    "geeetech_petg_transparent_1000_175_p": [
-      80,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_petgtransparent_1000_175_p": null,
-    "geeetech_petg_transparent_1000_175_p": "glossy"
-  }
+    "density": {
+        "geeetech_petg_petgtransparent_1000_175_p": 1.27,
+        "geeetech_petg_transparent_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "geeetech_petg_petgtransparent_1000_175_p": null,
+        "geeetech_petg_transparent_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_petg_petgtransparent_1000_175_p": "E4E7E5",
+        "geeetech_petg_transparent_1000_175_p": "ededed"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_petgtransparent_1000_175_p": [70, 90],
+        "geeetech_petg_transparent_1000_175_p": [80, 90]
+    },
+    "finish": {
+        "geeetech_petg_petgtransparent_1000_175_p": null,
+        "geeetech_petg_transparent_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -433,42 +388,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_petgwhite_1000_175_p`|`PETG {color_name}`|`White`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`geeetech_petg_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                   | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------ | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgwhite_1000_175_p` | `PETG {color_name}` | `White`      | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `geeetech_petg_white_1000_175_p`     | `{color_name}`      | `White`      | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_petgwhite_1000_175_p": 1.27,
-    "geeetech_petg_white_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "geeetech_petg_petgwhite_1000_175_p": null,
-    "geeetech_petg_white_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_petg_petgwhite_1000_175_p": "FFFFFF",
-    "geeetech_petg_white_1000_175_p": "fcfefb"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_petgwhite_1000_175_p": [
-      70,
-      90
-    ],
-    "geeetech_petg_white_1000_175_p": [
-      80,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_petgwhite_1000_175_p": null,
-    "geeetech_petg_white_1000_175_p": "glossy"
-  }
+    "density": {
+        "geeetech_petg_petgwhite_1000_175_p": 1.27,
+        "geeetech_petg_white_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "geeetech_petg_petgwhite_1000_175_p": null,
+        "geeetech_petg_white_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_petg_petgwhite_1000_175_p": "FFFFFF",
+        "geeetech_petg_white_1000_175_p": "fcfefb"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_petgwhite_1000_175_p": [70, 90],
+        "geeetech_petg_white_1000_175_p": [80, 90]
+    },
+    "finish": {
+        "geeetech_petg_petgwhite_1000_175_p": null,
+        "geeetech_petg_white_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -476,42 +426,37 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_petg_yellow_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_petg_petgyellow_1000_175_p`|`PETG {color_name}`|`Yellow`|{"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False|
-|`geeetech_petg_yellow_1000_175_p`|`{color_name}`|`Yellow`|{"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True|
+| ID                                    | Source template     | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------- | ------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `geeetech_petg_petgyellow_1000_175_p` | `PETG {color_name}` | `Yellow`     | {"source_file": "geeetech.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 12, "compiled_records": 12} / False |
+| `geeetech_petg_yellow_1000_175_p`     | `{color_name}`      | `Yellow`     | {"source_file": "geeetech.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 16, "compiled_records": 16} / True  |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_petg_petgyellow_1000_175_p": 1.27,
-    "geeetech_petg_yellow_1000_175_p": 1.25
-  },
-  "spool_weight": {
-    "geeetech_petg_petgyellow_1000_175_p": null,
-    "geeetech_petg_yellow_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_petg_petgyellow_1000_175_p": "FFFB00",
-    "geeetech_petg_yellow_1000_175_p": "feea00"
-  },
-  "bed_temp_range": {
-    "geeetech_petg_petgyellow_1000_175_p": [
-      70,
-      90
-    ],
-    "geeetech_petg_yellow_1000_175_p": [
-      80,
-      90
-    ]
-  },
-  "finish": {
-    "geeetech_petg_petgyellow_1000_175_p": null,
-    "geeetech_petg_yellow_1000_175_p": "glossy"
-  }
+    "density": {
+        "geeetech_petg_petgyellow_1000_175_p": 1.27,
+        "geeetech_petg_yellow_1000_175_p": 1.25
+    },
+    "spool_weight": {
+        "geeetech_petg_petgyellow_1000_175_p": null,
+        "geeetech_petg_yellow_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_petg_petgyellow_1000_175_p": "FFFB00",
+        "geeetech_petg_yellow_1000_175_p": "feea00"
+    },
+    "bed_temp_range": {
+        "geeetech_petg_petgyellow_1000_175_p": [70, 90],
+        "geeetech_petg_yellow_1000_175_p": [80, 90]
+    },
+    "finish": {
+        "geeetech_petg_petgyellow_1000_175_p": null,
+        "geeetech_petg_yellow_1000_175_p": "glossy"
+    }
 }
 ```
 
@@ -519,46 +464,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_applegreen_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_applegreen_1000_175_p`|`{color_name}`|`Apple Green`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`geeetech_pla_plaapplegreen_1000_175_p`|`PLA {color_name}`|`Apple Green`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                      | Source template    | Source color  | Axes / upstream                                                                                                                      |
+| --------------------------------------- | ------------------ | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_applegreen_1000_175_p`    | `{color_name}`     | `Apple Green` | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `geeetech_pla_plaapplegreen_1000_175_p` | `PLA {color_name}` | `Apple Green` | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_applegreen_1000_175_p": 180.0,
-    "geeetech_pla_plaapplegreen_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_applegreen_1000_175_p": "B6D649",
-    "geeetech_pla_plaapplegreen_1000_175_p": "BBDB4B"
-  },
-  "extruder_temp": {
-    "geeetech_pla_applegreen_1000_175_p": 205,
-    "geeetech_pla_plaapplegreen_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_applegreen_1000_175_p": null,
-    "geeetech_pla_plaapplegreen_1000_175_p": [
-      185,
-      215
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_applegreen_1000_175_p": 60,
-    "geeetech_pla_plaapplegreen_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_applegreen_1000_175_p": null,
-    "geeetech_pla_plaapplegreen_1000_175_p": [
-      25,
-      60
-    ]
-  }
+    "spool_weight": {
+        "geeetech_pla_applegreen_1000_175_p": 180.0,
+        "geeetech_pla_plaapplegreen_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_applegreen_1000_175_p": "B6D649",
+        "geeetech_pla_plaapplegreen_1000_175_p": "BBDB4B"
+    },
+    "extruder_temp": {
+        "geeetech_pla_applegreen_1000_175_p": 205,
+        "geeetech_pla_plaapplegreen_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_applegreen_1000_175_p": null,
+        "geeetech_pla_plaapplegreen_1000_175_p": [185, 215]
+    },
+    "bed_temp": {
+        "geeetech_pla_applegreen_1000_175_p": 60,
+        "geeetech_pla_plaapplegreen_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_applegreen_1000_175_p": null,
+        "geeetech_pla_plaapplegreen_1000_175_p": [25, 60]
+    }
 }
 ```
 
@@ -566,46 +506,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_black_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_black_1000_175_p`|`{color_name}`|`Black`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`geeetech_pla_plablack_1000_175_p`|`PLA {color_name}`|`Black`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_black_1000_175_p`    | `{color_name}`     | `Black`      | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `geeetech_pla_plablack_1000_175_p` | `PLA {color_name}` | `Black`      | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_black_1000_175_p": 180.0,
-    "geeetech_pla_plablack_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_black_1000_175_p": "3C3C3C",
-    "geeetech_pla_plablack_1000_175_p": "000000"
-  },
-  "extruder_temp": {
-    "geeetech_pla_black_1000_175_p": 205,
-    "geeetech_pla_plablack_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_black_1000_175_p": null,
-    "geeetech_pla_plablack_1000_175_p": [
-      185,
-      215
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_black_1000_175_p": 60,
-    "geeetech_pla_plablack_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_black_1000_175_p": null,
-    "geeetech_pla_plablack_1000_175_p": [
-      25,
-      60
-    ]
-  }
+    "spool_weight": {
+        "geeetech_pla_black_1000_175_p": 180.0,
+        "geeetech_pla_plablack_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_black_1000_175_p": "3C3C3C",
+        "geeetech_pla_plablack_1000_175_p": "000000"
+    },
+    "extruder_temp": {
+        "geeetech_pla_black_1000_175_p": 205,
+        "geeetech_pla_plablack_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_black_1000_175_p": null,
+        "geeetech_pla_plablack_1000_175_p": [185, 215]
+    },
+    "bed_temp": {
+        "geeetech_pla_black_1000_175_p": 60,
+        "geeetech_pla_plablack_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_black_1000_175_p": null,
+        "geeetech_pla_plablack_1000_175_p": [25, 60]
+    }
 }
 ```
 
@@ -613,46 +548,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_blue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_blue_1000_175_p`|`{color_name}`|`Blue`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`geeetech_pla_plablue_1000_175_p`|`PLA {color_name}`|`Blue`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_blue_1000_175_p`    | `{color_name}`     | `Blue`       | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `geeetech_pla_plablue_1000_175_p` | `PLA {color_name}` | `Blue`       | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_blue_1000_175_p": 180.0,
-    "geeetech_pla_plablue_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_blue_1000_175_p": "0071AE",
-    "geeetech_pla_plablue_1000_175_p": "2E56F1"
-  },
-  "extruder_temp": {
-    "geeetech_pla_blue_1000_175_p": 205,
-    "geeetech_pla_plablue_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_blue_1000_175_p": null,
-    "geeetech_pla_plablue_1000_175_p": [
-      185,
-      215
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_blue_1000_175_p": 60,
-    "geeetech_pla_plablue_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_blue_1000_175_p": null,
-    "geeetech_pla_plablue_1000_175_p": [
-      25,
-      60
-    ]
-  }
+    "spool_weight": {
+        "geeetech_pla_blue_1000_175_p": 180.0,
+        "geeetech_pla_plablue_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_blue_1000_175_p": "0071AE",
+        "geeetech_pla_plablue_1000_175_p": "2E56F1"
+    },
+    "extruder_temp": {
+        "geeetech_pla_blue_1000_175_p": 205,
+        "geeetech_pla_plablue_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_blue_1000_175_p": null,
+        "geeetech_pla_plablue_1000_175_p": [185, 215]
+    },
+    "bed_temp": {
+        "geeetech_pla_blue_1000_175_p": 60,
+        "geeetech_pla_plablue_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_blue_1000_175_p": null,
+        "geeetech_pla_plablue_1000_175_p": [25, 60]
+    }
 }
 ```
 
@@ -660,46 +590,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_grey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_grey_1000_175_p`|`{color_name}`|`Grey`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`geeetech_pla_plagrey_1000_175_p`|`PLA {color_name}`|`Grey`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                | Source template    | Source color | Axes / upstream                                                                                                                      |
+| --------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_grey_1000_175_p`    | `{color_name}`     | `Grey`       | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `geeetech_pla_plagrey_1000_175_p` | `PLA {color_name}` | `Grey`       | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_grey_1000_175_p": 180.0,
-    "geeetech_pla_plagrey_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_grey_1000_175_p": "82868A",
-    "geeetech_pla_plagrey_1000_175_p": "C3CCD5"
-  },
-  "extruder_temp": {
-    "geeetech_pla_grey_1000_175_p": 205,
-    "geeetech_pla_plagrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_grey_1000_175_p": null,
-    "geeetech_pla_plagrey_1000_175_p": [
-      185,
-      215
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_grey_1000_175_p": 60,
-    "geeetech_pla_plagrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_grey_1000_175_p": null,
-    "geeetech_pla_plagrey_1000_175_p": [
-      25,
-      60
-    ]
-  }
+    "spool_weight": {
+        "geeetech_pla_grey_1000_175_p": 180.0,
+        "geeetech_pla_plagrey_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_grey_1000_175_p": "82868A",
+        "geeetech_pla_plagrey_1000_175_p": "C3CCD5"
+    },
+    "extruder_temp": {
+        "geeetech_pla_grey_1000_175_p": 205,
+        "geeetech_pla_plagrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_grey_1000_175_p": null,
+        "geeetech_pla_plagrey_1000_175_p": [185, 215]
+    },
+    "bed_temp": {
+        "geeetech_pla_grey_1000_175_p": 60,
+        "geeetech_pla_plagrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_grey_1000_175_p": null,
+        "geeetech_pla_plagrey_1000_175_p": [25, 60]
+    }
 }
 ```
 
@@ -707,50 +632,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_mattedarkgrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_mattedarkgrey_1000_175_p`|`Matte {color_name}`|`Dark Grey`|{"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`geeetech_pla_mattepladarkgrey_1000_175_p`|`Matte PLA {color_name}`|`Dark Grey`|{"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                         | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ------------------------------------------ | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_mattedarkgrey_1000_175_p`    | `Matte {color_name}`     | `Dark Grey`  | {"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True     |
+| `geeetech_pla_mattepladarkgrey_1000_175_p` | `Matte PLA {color_name}` | `Dark Grey`  | {"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": 1.31,
-    "geeetech_pla_mattepladarkgrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": 180.0,
-    "geeetech_pla_mattepladarkgrey_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": "282A2E",
-    "geeetech_pla_mattepladarkgrey_1000_175_p": "A2AAAD"
-  },
-  "extruder_temp": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": 220,
-    "geeetech_pla_mattepladarkgrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": null,
-    "geeetech_pla_mattepladarkgrey_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": 60,
-    "geeetech_pla_mattepladarkgrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_mattedarkgrey_1000_175_p": null,
-    "geeetech_pla_mattepladarkgrey_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": 1.31,
+        "geeetech_pla_mattepladarkgrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": 180.0,
+        "geeetech_pla_mattepladarkgrey_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": "282A2E",
+        "geeetech_pla_mattepladarkgrey_1000_175_p": "A2AAAD"
+    },
+    "extruder_temp": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": 220,
+        "geeetech_pla_mattepladarkgrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": null,
+        "geeetech_pla_mattepladarkgrey_1000_175_p": [190, 220]
+    },
+    "bed_temp": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": 60,
+        "geeetech_pla_mattepladarkgrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_mattedarkgrey_1000_175_p": null,
+        "geeetech_pla_mattepladarkgrey_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -758,50 +678,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_mattegrey_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_mattegrey_1000_175_p`|`Matte {color_name}`|`Grey`|{"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`geeetech_pla_matteplagrey_1000_175_p`|`Matte PLA {color_name}`|`Grey`|{"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_mattegrey_1000_175_p`    | `Matte {color_name}`     | `Grey`       | {"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True     |
+| `geeetech_pla_matteplagrey_1000_175_p` | `Matte PLA {color_name}` | `Grey`       | {"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_pla_mattegrey_1000_175_p": 1.31,
-    "geeetech_pla_matteplagrey_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "geeetech_pla_mattegrey_1000_175_p": 180.0,
-    "geeetech_pla_matteplagrey_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_mattegrey_1000_175_p": "4A4B52",
-    "geeetech_pla_matteplagrey_1000_175_p": "959FA1"
-  },
-  "extruder_temp": {
-    "geeetech_pla_mattegrey_1000_175_p": 220,
-    "geeetech_pla_matteplagrey_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_mattegrey_1000_175_p": null,
-    "geeetech_pla_matteplagrey_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_mattegrey_1000_175_p": 60,
-    "geeetech_pla_matteplagrey_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_mattegrey_1000_175_p": null,
-    "geeetech_pla_matteplagrey_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "geeetech_pla_mattegrey_1000_175_p": 1.31,
+        "geeetech_pla_matteplagrey_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "geeetech_pla_mattegrey_1000_175_p": 180.0,
+        "geeetech_pla_matteplagrey_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_mattegrey_1000_175_p": "4A4B52",
+        "geeetech_pla_matteplagrey_1000_175_p": "959FA1"
+    },
+    "extruder_temp": {
+        "geeetech_pla_mattegrey_1000_175_p": 220,
+        "geeetech_pla_matteplagrey_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_mattegrey_1000_175_p": null,
+        "geeetech_pla_matteplagrey_1000_175_p": [190, 220]
+    },
+    "bed_temp": {
+        "geeetech_pla_mattegrey_1000_175_p": 60,
+        "geeetech_pla_matteplagrey_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_mattegrey_1000_175_p": null,
+        "geeetech_pla_matteplagrey_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -809,50 +724,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_matteorange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_matteorange_1000_175_p`|`Matte {color_name}`|`Orange`|{"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
-|`geeetech_pla_matteplaorange_1000_175_p`|`Matte PLA {color_name}`|`Orange`|{"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                       | Source template          | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_matteorange_1000_175_p`    | `Matte {color_name}`     | `Orange`     | {"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True     |
+| `geeetech_pla_matteplaorange_1000_175_p` | `Matte PLA {color_name}` | `Orange`     | {"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_pla_matteorange_1000_175_p": 1.31,
-    "geeetech_pla_matteplaorange_1000_175_p": 1.24
-  },
-  "spool_weight": {
-    "geeetech_pla_matteorange_1000_175_p": 180.0,
-    "geeetech_pla_matteplaorange_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_matteorange_1000_175_p": "CB8863",
-    "geeetech_pla_matteplaorange_1000_175_p": "DD9879"
-  },
-  "extruder_temp": {
-    "geeetech_pla_matteorange_1000_175_p": 220,
-    "geeetech_pla_matteplaorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_matteorange_1000_175_p": null,
-    "geeetech_pla_matteplaorange_1000_175_p": [
-      190,
-      220
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_matteorange_1000_175_p": 60,
-    "geeetech_pla_matteplaorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_matteorange_1000_175_p": null,
-    "geeetech_pla_matteplaorange_1000_175_p": [
-      50,
-      70
-    ]
-  }
+    "density": {
+        "geeetech_pla_matteorange_1000_175_p": 1.31,
+        "geeetech_pla_matteplaorange_1000_175_p": 1.24
+    },
+    "spool_weight": {
+        "geeetech_pla_matteorange_1000_175_p": 180.0,
+        "geeetech_pla_matteplaorange_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_matteorange_1000_175_p": "CB8863",
+        "geeetech_pla_matteplaorange_1000_175_p": "DD9879"
+    },
+    "extruder_temp": {
+        "geeetech_pla_matteorange_1000_175_p": 220,
+        "geeetech_pla_matteplaorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_matteorange_1000_175_p": null,
+        "geeetech_pla_matteplaorange_1000_175_p": [190, 220]
+    },
+    "bed_temp": {
+        "geeetech_pla_matteorange_1000_175_p": 60,
+        "geeetech_pla_matteplaorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_matteorange_1000_175_p": null,
+        "geeetech_pla_matteplaorange_1000_175_p": [50, 70]
+    }
 }
 ```
 
@@ -860,50 +770,45 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_matteskin_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_matteplaskin_1000_175_p`|`Matte PLA {color_name}`|`Skin`|{"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`geeetech_pla_matteskin_1000_175_p`|`Matte {color_name}`|`Skin`|{"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True|
+| ID                                     | Source template          | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_matteplaskin_1000_175_p` | `Matte PLA {color_name}` | `Skin`       | {"source_file": "geeetech.json", "definition_index": 10, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `geeetech_pla_matteskin_1000_175_p`    | `Matte {color_name}`     | `Skin`       | {"source_file": "geeetech.json", "definition_index": 2, "weights": 1, "diameters": 1, "colors": 5, "compiled_records": 5} / True     |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "density": {
-    "geeetech_pla_matteplaskin_1000_175_p": 1.24,
-    "geeetech_pla_matteskin_1000_175_p": 1.31
-  },
-  "spool_weight": {
-    "geeetech_pla_matteplaskin_1000_175_p": null,
-    "geeetech_pla_matteskin_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_pla_matteplaskin_1000_175_p": "E6BA83",
-    "geeetech_pla_matteskin_1000_175_p": "EBB791"
-  },
-  "extruder_temp": {
-    "geeetech_pla_matteplaskin_1000_175_p": null,
-    "geeetech_pla_matteskin_1000_175_p": 220
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_matteplaskin_1000_175_p": [
-      190,
-      220
-    ],
-    "geeetech_pla_matteskin_1000_175_p": null
-  },
-  "bed_temp": {
-    "geeetech_pla_matteplaskin_1000_175_p": null,
-    "geeetech_pla_matteskin_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "geeetech_pla_matteplaskin_1000_175_p": [
-      50,
-      70
-    ],
-    "geeetech_pla_matteskin_1000_175_p": null
-  }
+    "density": {
+        "geeetech_pla_matteplaskin_1000_175_p": 1.24,
+        "geeetech_pla_matteskin_1000_175_p": 1.31
+    },
+    "spool_weight": {
+        "geeetech_pla_matteplaskin_1000_175_p": null,
+        "geeetech_pla_matteskin_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_pla_matteplaskin_1000_175_p": "E6BA83",
+        "geeetech_pla_matteskin_1000_175_p": "EBB791"
+    },
+    "extruder_temp": {
+        "geeetech_pla_matteplaskin_1000_175_p": null,
+        "geeetech_pla_matteskin_1000_175_p": 220
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_matteplaskin_1000_175_p": [190, 220],
+        "geeetech_pla_matteskin_1000_175_p": null
+    },
+    "bed_temp": {
+        "geeetech_pla_matteplaskin_1000_175_p": null,
+        "geeetech_pla_matteskin_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "geeetech_pla_matteplaskin_1000_175_p": [50, 70],
+        "geeetech_pla_matteskin_1000_175_p": null
+    }
 }
 ```
 
@@ -911,46 +816,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_orange_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_orange_1000_175_p`|`{color_name}`|`Orange`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
-|`geeetech_pla_plaorange_1000_175_p`|`PLA {color_name}`|`Orange`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
+| ID                                  | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ----------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_orange_1000_175_p`    | `{color_name}`     | `Orange`     | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
+| `geeetech_pla_plaorange_1000_175_p` | `PLA {color_name}` | `Orange`     | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_orange_1000_175_p": 180.0,
-    "geeetech_pla_plaorange_1000_175_p": null
-  },
-  "color_hex": {
-    "geeetech_pla_orange_1000_175_p": "E99D48",
-    "geeetech_pla_plaorange_1000_175_p": "FF9100"
-  },
-  "extruder_temp": {
-    "geeetech_pla_orange_1000_175_p": 205,
-    "geeetech_pla_plaorange_1000_175_p": null
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_orange_1000_175_p": null,
-    "geeetech_pla_plaorange_1000_175_p": [
-      185,
-      215
-    ]
-  },
-  "bed_temp": {
-    "geeetech_pla_orange_1000_175_p": 60,
-    "geeetech_pla_plaorange_1000_175_p": null
-  },
-  "bed_temp_range": {
-    "geeetech_pla_orange_1000_175_p": null,
-    "geeetech_pla_plaorange_1000_175_p": [
-      25,
-      60
-    ]
-  }
+    "spool_weight": {
+        "geeetech_pla_orange_1000_175_p": 180.0,
+        "geeetech_pla_plaorange_1000_175_p": null
+    },
+    "color_hex": {
+        "geeetech_pla_orange_1000_175_p": "E99D48",
+        "geeetech_pla_plaorange_1000_175_p": "FF9100"
+    },
+    "extruder_temp": {
+        "geeetech_pla_orange_1000_175_p": 205,
+        "geeetech_pla_plaorange_1000_175_p": null
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_orange_1000_175_p": null,
+        "geeetech_pla_plaorange_1000_175_p": [185, 215]
+    },
+    "bed_temp": {
+        "geeetech_pla_orange_1000_175_p": 60,
+        "geeetech_pla_plaorange_1000_175_p": null
+    },
+    "bed_temp_range": {
+        "geeetech_pla_orange_1000_175_p": null,
+        "geeetech_pla_plaorange_1000_175_p": [25, 60]
+    }
 }
 ```
 
@@ -958,46 +858,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_red_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_plared_1000_175_p`|`PLA {color_name}`|`Red`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`geeetech_pla_red_1000_175_p`|`{color_name}`|`Red`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                               | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_plared_1000_175_p` | `PLA {color_name}` | `Red`        | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `geeetech_pla_red_1000_175_p`    | `{color_name}`     | `Red`        | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_plared_1000_175_p": null,
-    "geeetech_pla_red_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_pla_plared_1000_175_p": "000000",
-    "geeetech_pla_red_1000_175_p": "FA0000"
-  },
-  "extruder_temp": {
-    "geeetech_pla_plared_1000_175_p": null,
-    "geeetech_pla_red_1000_175_p": 205
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_plared_1000_175_p": [
-      185,
-      215
-    ],
-    "geeetech_pla_red_1000_175_p": null
-  },
-  "bed_temp": {
-    "geeetech_pla_plared_1000_175_p": null,
-    "geeetech_pla_red_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "geeetech_pla_plared_1000_175_p": [
-      25,
-      60
-    ],
-    "geeetech_pla_red_1000_175_p": null
-  }
+    "spool_weight": {
+        "geeetech_pla_plared_1000_175_p": null,
+        "geeetech_pla_red_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_pla_plared_1000_175_p": "000000",
+        "geeetech_pla_red_1000_175_p": "FA0000"
+    },
+    "extruder_temp": {
+        "geeetech_pla_plared_1000_175_p": null,
+        "geeetech_pla_red_1000_175_p": 205
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_plared_1000_175_p": [185, 215],
+        "geeetech_pla_red_1000_175_p": null
+    },
+    "bed_temp": {
+        "geeetech_pla_plared_1000_175_p": null,
+        "geeetech_pla_red_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "geeetech_pla_plared_1000_175_p": [25, 60],
+        "geeetech_pla_red_1000_175_p": null
+    }
 }
 ```
 
@@ -1005,46 +900,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_waterblue_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_plawaterblue_1000_175_p`|`PLA {color_name}`|`Water Blue`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`geeetech_pla_waterblue_1000_175_p`|`{color_name}`|`Water Blue`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                     | Source template    | Source color | Axes / upstream                                                                                                                      |
+| -------------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_plawaterblue_1000_175_p` | `PLA {color_name}` | `Water Blue` | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `geeetech_pla_waterblue_1000_175_p`    | `{color_name}`     | `Water Blue` | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_plawaterblue_1000_175_p": null,
-    "geeetech_pla_waterblue_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_pla_plawaterblue_1000_175_p": "1ADAFB",
-    "geeetech_pla_waterblue_1000_175_p": "04AACB"
-  },
-  "extruder_temp": {
-    "geeetech_pla_plawaterblue_1000_175_p": null,
-    "geeetech_pla_waterblue_1000_175_p": 205
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_plawaterblue_1000_175_p": [
-      185,
-      215
-    ],
-    "geeetech_pla_waterblue_1000_175_p": null
-  },
-  "bed_temp": {
-    "geeetech_pla_plawaterblue_1000_175_p": null,
-    "geeetech_pla_waterblue_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "geeetech_pla_plawaterblue_1000_175_p": [
-      25,
-      60
-    ],
-    "geeetech_pla_waterblue_1000_175_p": null
-  }
+    "spool_weight": {
+        "geeetech_pla_plawaterblue_1000_175_p": null,
+        "geeetech_pla_waterblue_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_pla_plawaterblue_1000_175_p": "1ADAFB",
+        "geeetech_pla_waterblue_1000_175_p": "04AACB"
+    },
+    "extruder_temp": {
+        "geeetech_pla_plawaterblue_1000_175_p": null,
+        "geeetech_pla_waterblue_1000_175_p": 205
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_plawaterblue_1000_175_p": [185, 215],
+        "geeetech_pla_waterblue_1000_175_p": null
+    },
+    "bed_temp": {
+        "geeetech_pla_plawaterblue_1000_175_p": null,
+        "geeetech_pla_waterblue_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "geeetech_pla_plawaterblue_1000_175_p": [25, 60],
+        "geeetech_pla_waterblue_1000_175_p": null
+    }
 }
 ```
 
@@ -1052,46 +942,41 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `geeetech_pla_white_1000_175_p`; Rule 1.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`geeetech_pla_plawhite_1000_175_p`|`PLA {color_name}`|`White`|{"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False|
-|`geeetech_pla_white_1000_175_p`|`{color_name}`|`White`|{"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True|
+| ID                                 | Source template    | Source color | Axes / upstream                                                                                                                      |
+| ---------------------------------- | ------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `geeetech_pla_plawhite_1000_175_p` | `PLA {color_name}` | `White`      | {"source_file": "geeetech.json", "definition_index": 11, "weights": 1, "diameters": 1, "colors": 18, "compiled_records": 18} / False |
+| `geeetech_pla_white_1000_175_p`    | `{color_name}`     | `White`      | {"source_file": "geeetech.json", "definition_index": 0, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / True   |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "spool_weight": {
-    "geeetech_pla_plawhite_1000_175_p": null,
-    "geeetech_pla_white_1000_175_p": 180.0
-  },
-  "color_hex": {
-    "geeetech_pla_plawhite_1000_175_p": "FFFFFF",
-    "geeetech_pla_white_1000_175_p": "Dee2E7"
-  },
-  "extruder_temp": {
-    "geeetech_pla_plawhite_1000_175_p": null,
-    "geeetech_pla_white_1000_175_p": 205
-  },
-  "extruder_temp_range": {
-    "geeetech_pla_plawhite_1000_175_p": [
-      185,
-      215
-    ],
-    "geeetech_pla_white_1000_175_p": null
-  },
-  "bed_temp": {
-    "geeetech_pla_plawhite_1000_175_p": null,
-    "geeetech_pla_white_1000_175_p": 60
-  },
-  "bed_temp_range": {
-    "geeetech_pla_plawhite_1000_175_p": [
-      25,
-      60
-    ],
-    "geeetech_pla_white_1000_175_p": null
-  }
+    "spool_weight": {
+        "geeetech_pla_plawhite_1000_175_p": null,
+        "geeetech_pla_white_1000_175_p": 180.0
+    },
+    "color_hex": {
+        "geeetech_pla_plawhite_1000_175_p": "FFFFFF",
+        "geeetech_pla_white_1000_175_p": "Dee2E7"
+    },
+    "extruder_temp": {
+        "geeetech_pla_plawhite_1000_175_p": null,
+        "geeetech_pla_white_1000_175_p": 205
+    },
+    "extruder_temp_range": {
+        "geeetech_pla_plawhite_1000_175_p": [185, 215],
+        "geeetech_pla_white_1000_175_p": null
+    },
+    "bed_temp": {
+        "geeetech_pla_plawhite_1000_175_p": null,
+        "geeetech_pla_white_1000_175_p": 60
+    },
+    "bed_temp_range": {
+        "geeetech_pla_plawhite_1000_175_p": [25, 60],
+        "geeetech_pla_white_1000_175_p": null
+    }
 }
 ```
 
@@ -1099,8 +984,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 

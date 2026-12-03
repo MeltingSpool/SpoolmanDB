@@ -4,15 +4,15 @@ Starting commit: `460cbf0f5e1eca293bb60ffb79e07269a672a6be`. Upstream source: [D
 
 This is an **intentional breaking catalog migration**. It applies the upstream Sunlu name cleanup: names no longer repeat the material. `High Speed Matte PETG - {color_name}` → `High Speed Matte - {color_name}` (PETG).
 
-| Check | Result |
-|---|---|
-| Groups renamed | 1 (1 distinct template rename) |
-| Public IDs retired as renames | 12 |
-| New public IDs | 12, each the registered target of exactly one retirement |
-| Existing retirements re-pointed to the final ID | 0 |
-| Catalog size | 51,434 (unchanged) |
-| Unregistered removals, changed or rekeyed identities | 0 |
-| Material, weight, diameter, spool, colour and metadata changes | None |
+| Check                                                          | Result                                                   |
+| -------------------------------------------------------------- | -------------------------------------------------------- |
+| Groups renamed                                                 | 1 (1 distinct template rename)                           |
+| Public IDs retired as renames                                  | 12                                                       |
+| New public IDs                                                 | 12, each the registered target of exactly one retirement |
+| Existing retirements re-pointed to the final ID                | 0                                                        |
+| Catalog size                                                   | 51,434 (unchanged)                                       |
+| Unregistered removals, changed or rekeyed identities           | 0                                                        |
+| Material, weight, diameter, spool, colour and metadata changes | None                                                     |
 
 Upstream #527 changes no colour names or other fields in this file.
 
@@ -29,20 +29,20 @@ Retired IDs disappear from the published catalog. Existing Spoolman spools keep 
 
 ## Mapping
 
-| Old public ID | New public ID |
-|---|---|
-| `sunlu_petg_highspeedmattepetg-black_1000_175_p` | `sunlu_petg_highspeedmatte-black_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-blue_1000_175_p` | `sunlu_petg_highspeedmatte-blue_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-green_1000_175_p` | `sunlu_petg_highspeedmatte-green_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-grey_1000_175_p` | `sunlu_petg_highspeedmatte-grey_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-mint_1000_175_p` | `sunlu_petg_highspeedmatte-mint_1000_175_p` |
+| Old public ID                                         | New public ID                                     |
+| ----------------------------------------------------- | ------------------------------------------------- |
+| `sunlu_petg_highspeedmattepetg-black_1000_175_p`      | `sunlu_petg_highspeedmatte-black_1000_175_p`      |
+| `sunlu_petg_highspeedmattepetg-blue_1000_175_p`       | `sunlu_petg_highspeedmatte-blue_1000_175_p`       |
+| `sunlu_petg_highspeedmattepetg-green_1000_175_p`      | `sunlu_petg_highspeedmatte-green_1000_175_p`      |
+| `sunlu_petg_highspeedmattepetg-grey_1000_175_p`       | `sunlu_petg_highspeedmatte-grey_1000_175_p`       |
+| `sunlu_petg_highspeedmattepetg-mint_1000_175_p`       | `sunlu_petg_highspeedmatte-mint_1000_175_p`       |
 | `sunlu_petg_highspeedmattepetg-olivegreen_1000_175_p` | `sunlu_petg_highspeedmatte-olivegreen_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-orange_1000_175_p` | `sunlu_petg_highspeedmatte-orange_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-pink_1000_175_p` | `sunlu_petg_highspeedmatte-pink_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-red_1000_175_p` | `sunlu_petg_highspeedmatte-red_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-skyblue_1000_175_p` | `sunlu_petg_highspeedmatte-skyblue_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-white_1000_175_p` | `sunlu_petg_highspeedmatte-white_1000_175_p` |
-| `sunlu_petg_highspeedmattepetg-yellow_1000_175_p` | `sunlu_petg_highspeedmatte-yellow_1000_175_p` |
+| `sunlu_petg_highspeedmattepetg-orange_1000_175_p`     | `sunlu_petg_highspeedmatte-orange_1000_175_p`     |
+| `sunlu_petg_highspeedmattepetg-pink_1000_175_p`       | `sunlu_petg_highspeedmatte-pink_1000_175_p`       |
+| `sunlu_petg_highspeedmattepetg-red_1000_175_p`        | `sunlu_petg_highspeedmatte-red_1000_175_p`        |
+| `sunlu_petg_highspeedmattepetg-skyblue_1000_175_p`    | `sunlu_petg_highspeedmatte-skyblue_1000_175_p`    |
+| `sunlu_petg_highspeedmattepetg-white_1000_175_p`      | `sunlu_petg_highspeedmatte-white_1000_175_p`      |
+| `sunlu_petg_highspeedmattepetg-yellow_1000_175_p`     | `sunlu_petg_highspeedmatte-yellow_1000_175_p`     |
 
 Rename-only scope check:
 

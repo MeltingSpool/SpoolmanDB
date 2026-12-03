@@ -19,28 +19,28 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 ## Complete approved retired ID list
 
-| Retired ID | Survivor | Original baseline key |
-|---|---|---|
-|`ninjatek_tpu_cheetahtpufirered_1000_175_p`|`ninjatek_tpu_cheetahfirered_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Fire Red::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpuflamingopink_1000_175_p`|`ninjatek_tpu_cheetahflamingopink_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Flamingo Pink::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpugrassgreen_1000_175_p`|`ninjatek_tpu_cheetahgrassgreen_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Grass Green::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpulavaorange_1000_175_p`|`ninjatek_tpu_cheetahlavaorange_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Lava Orange::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpumidnightblack_1000_175_p`|`ninjatek_tpu_cheetahmidnightblack_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Midnight Black::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpusapphireblue_1000_175_p`|`ninjatek_tpu_cheetahsapphireblue_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Sapphire Blue::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpusnowwhite_1000_175_p`|`ninjatek_tpu_cheetahsnowwhite_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Snow White::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpusteelgray_1000_175_p`|`ninjatek_tpu_cheetahsteelgray_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Steel Gray::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpusunyellow_1000_175_p`|`ninjatek_tpu_cheetahsunyellow_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Sun Yellow::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p`|`ninjatek_tpu_cheetahwatertranslucent_1000_175_p`|`ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Water Translucent::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpufirered_1000_175_p`|`ninjatek_tpu_ninjaflexfirered_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Fire Red::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpuflamingopink_1000_175_p`|`ninjatek_tpu_ninjaflexflamingopink_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Flamingo Pink::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpugrassgreen_1000_175_p`|`ninjatek_tpu_ninjaflexgrassgreen_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Grass Green::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpulavaorange_1000_175_p`|`ninjatek_tpu_ninjaflexlavaorange_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Lava Orange::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpumidnightblack_1000_175_p`|`ninjatek_tpu_ninjaflexmidnightblack_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Midnight Black::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpusapphireblue_1000_175_p`|`ninjatek_tpu_ninjaflexsapphireblue_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Sapphire Blue::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpusnowwhite_1000_175_p`|`ninjatek_tpu_ninjaflexsnowwhite_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Snow White::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpusteelgray_1000_175_p`|`ninjatek_tpu_ninjaflexsteelgray_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Steel Gray::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpusunyellow_1000_175_p`|`ninjatek_tpu_ninjaflexsunyellow_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Sun Yellow::TPU::1000::1.75::plastic::False`|
-|`ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p`|`ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p`|`ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Water Translucent::TPU::1000::1.75::plastic::False`|
+| Retired ID                                             | Survivor                                            | Original baseline key                                                                                                   |
+| ------------------------------------------------------ | --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahtpufirered_1000_175_p`            | `ninjatek_tpu_cheetahfirered_1000_175_p`            | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Fire Red::TPU::1000::1.75::plastic::False`              |
+| `ninjatek_tpu_cheetahtpuflamingopink_1000_175_p`       | `ninjatek_tpu_cheetahflamingopink_1000_175_p`       | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Flamingo Pink::TPU::1000::1.75::plastic::False`         |
+| `ninjatek_tpu_cheetahtpugrassgreen_1000_175_p`         | `ninjatek_tpu_cheetahgrassgreen_1000_175_p`         | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Grass Green::TPU::1000::1.75::plastic::False`           |
+| `ninjatek_tpu_cheetahtpulavaorange_1000_175_p`         | `ninjatek_tpu_cheetahlavaorange_1000_175_p`         | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Lava Orange::TPU::1000::1.75::plastic::False`           |
+| `ninjatek_tpu_cheetahtpumidnightblack_1000_175_p`      | `ninjatek_tpu_cheetahmidnightblack_1000_175_p`      | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Midnight Black::TPU::1000::1.75::plastic::False`        |
+| `ninjatek_tpu_cheetahtpusapphireblue_1000_175_p`       | `ninjatek_tpu_cheetahsapphireblue_1000_175_p`       | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Sapphire Blue::TPU::1000::1.75::plastic::False`         |
+| `ninjatek_tpu_cheetahtpusnowwhite_1000_175_p`          | `ninjatek_tpu_cheetahsnowwhite_1000_175_p`          | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Snow White::TPU::1000::1.75::plastic::False`            |
+| `ninjatek_tpu_cheetahtpusteelgray_1000_175_p`          | `ninjatek_tpu_cheetahsteelgray_1000_175_p`          | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Steel Gray::TPU::1000::1.75::plastic::False`            |
+| `ninjatek_tpu_cheetahtpusunyellow_1000_175_p`          | `ninjatek_tpu_cheetahsunyellow_1000_175_p`          | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Sun Yellow::TPU::1000::1.75::plastic::False`            |
+| `ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p`   | `ninjatek_tpu_cheetahwatertranslucent_1000_175_p`   | `ninjatek.json::NinjaTek::Cheetah TPU {color_name}::Cheetah TPU Water Translucent::TPU::1000::1.75::plastic::False`     |
+| `ninjatek_tpu_ninjaflextpufirered_1000_175_p`          | `ninjatek_tpu_ninjaflexfirered_1000_175_p`          | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Fire Red::TPU::1000::1.75::plastic::False`          |
+| `ninjatek_tpu_ninjaflextpuflamingopink_1000_175_p`     | `ninjatek_tpu_ninjaflexflamingopink_1000_175_p`     | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Flamingo Pink::TPU::1000::1.75::plastic::False`     |
+| `ninjatek_tpu_ninjaflextpugrassgreen_1000_175_p`       | `ninjatek_tpu_ninjaflexgrassgreen_1000_175_p`       | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Grass Green::TPU::1000::1.75::plastic::False`       |
+| `ninjatek_tpu_ninjaflextpulavaorange_1000_175_p`       | `ninjatek_tpu_ninjaflexlavaorange_1000_175_p`       | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Lava Orange::TPU::1000::1.75::plastic::False`       |
+| `ninjatek_tpu_ninjaflextpumidnightblack_1000_175_p`    | `ninjatek_tpu_ninjaflexmidnightblack_1000_175_p`    | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Midnight Black::TPU::1000::1.75::plastic::False`    |
+| `ninjatek_tpu_ninjaflextpusapphireblue_1000_175_p`     | `ninjatek_tpu_ninjaflexsapphireblue_1000_175_p`     | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Sapphire Blue::TPU::1000::1.75::plastic::False`     |
+| `ninjatek_tpu_ninjaflextpusnowwhite_1000_175_p`        | `ninjatek_tpu_ninjaflexsnowwhite_1000_175_p`        | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Snow White::TPU::1000::1.75::plastic::False`        |
+| `ninjatek_tpu_ninjaflextpusteelgray_1000_175_p`        | `ninjatek_tpu_ninjaflexsteelgray_1000_175_p`        | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Steel Gray::TPU::1000::1.75::plastic::False`        |
+| `ninjatek_tpu_ninjaflextpusunyellow_1000_175_p`        | `ninjatek_tpu_ninjaflexsunyellow_1000_175_p`        | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Sun Yellow::TPU::1000::1.75::plastic::False`        |
+| `ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p` | `ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p` | `ninjatek.json::NinjaTek::NinjaFlex TPU {color_name}::NinjaFlex TPU Water Translucent::TPU::1000::1.75::plastic::False` |
 
 ## Per-group decisions and unresolved metadata
 
@@ -48,20 +48,21 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahfirered_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahfirered_1000_175_p`|`Cheetah {color_name}`|`Fire Red`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpufirered_1000_175_p`|`Cheetah TPU {color_name}`|`Fire Red`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                          | Source template            | Source color | Axes / upstream                                                                                                                     |
+| ------------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahfirered_1000_175_p`    | `Cheetah {color_name}`     | `Fire Red`   | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpufirered_1000_175_p` | `Cheetah TPU {color_name}` | `Fire Red`   | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahfirered_1000_175_p": "e13326",
-    "ninjatek_tpu_cheetahtpufirered_1000_175_p": "C00000"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahfirered_1000_175_p": "e13326",
+        "ninjatek_tpu_cheetahtpufirered_1000_175_p": "C00000"
+    }
 }
 ```
 
@@ -69,20 +70,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahflamingopink_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahflamingopink_1000_175_p`|`Cheetah {color_name}`|`Flamingo Pink`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpuflamingopink_1000_175_p`|`Cheetah TPU {color_name}`|`Flamingo Pink`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                               | Source template            | Source color    | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | -------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahflamingopink_1000_175_p`    | `Cheetah {color_name}`     | `Flamingo Pink` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpuflamingopink_1000_175_p` | `Cheetah TPU {color_name}` | `Flamingo Pink` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahflamingopink_1000_175_p": "fc8eac",
-    "ninjatek_tpu_cheetahtpuflamingopink_1000_175_p": "F06E92"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahflamingopink_1000_175_p": "fc8eac",
+        "ninjatek_tpu_cheetahtpuflamingopink_1000_175_p": "F06E92"
+    }
 }
 ```
 
@@ -90,20 +92,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahgrassgreen_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahgrassgreen_1000_175_p`|`Cheetah {color_name}`|`Grass Green`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpugrassgreen_1000_175_p`|`Cheetah TPU {color_name}`|`Grass Green`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                             | Source template            | Source color  | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | -------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahgrassgreen_1000_175_p`    | `Cheetah {color_name}`     | `Grass Green` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpugrassgreen_1000_175_p` | `Cheetah TPU {color_name}` | `Grass Green` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahgrassgreen_1000_175_p": "8bd25a",
-    "ninjatek_tpu_cheetahtpugrassgreen_1000_175_p": "41A840"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahgrassgreen_1000_175_p": "8bd25a",
+        "ninjatek_tpu_cheetahtpugrassgreen_1000_175_p": "41A840"
+    }
 }
 ```
 
@@ -111,20 +114,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahlavaorange_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahlavaorange_1000_175_p`|`Cheetah {color_name}`|`Lava Orange`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpulavaorange_1000_175_p`|`Cheetah TPU {color_name}`|`Lava Orange`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                             | Source template            | Source color  | Axes / upstream                                                                                                                     |
+| ---------------------------------------------- | -------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahlavaorange_1000_175_p`    | `Cheetah {color_name}`     | `Lava Orange` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpulavaorange_1000_175_p` | `Cheetah TPU {color_name}` | `Lava Orange` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahlavaorange_1000_175_p": "f85a22",
-    "ninjatek_tpu_cheetahtpulavaorange_1000_175_p": "FF5F2E"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahlavaorange_1000_175_p": "f85a22",
+        "ninjatek_tpu_cheetahtpulavaorange_1000_175_p": "FF5F2E"
+    }
 }
 ```
 
@@ -132,20 +136,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahmidnightblack_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahmidnightblack_1000_175_p`|`Cheetah {color_name}`|`Midnight Black`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpumidnightblack_1000_175_p`|`Cheetah TPU {color_name}`|`Midnight Black`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                                | Source template            | Source color     | Axes / upstream                                                                                                                     |
+| ------------------------------------------------- | -------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahmidnightblack_1000_175_p`    | `Cheetah {color_name}`     | `Midnight Black` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpumidnightblack_1000_175_p` | `Cheetah TPU {color_name}` | `Midnight Black` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahmidnightblack_1000_175_p": "323239",
-    "ninjatek_tpu_cheetahtpumidnightblack_1000_175_p": "000000"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahmidnightblack_1000_175_p": "323239",
+        "ninjatek_tpu_cheetahtpumidnightblack_1000_175_p": "000000"
+    }
 }
 ```
 
@@ -153,20 +158,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahsapphireblue_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahsapphireblue_1000_175_p`|`Cheetah {color_name}`|`Sapphire Blue`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpusapphireblue_1000_175_p`|`Cheetah TPU {color_name}`|`Sapphire Blue`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                               | Source template            | Source color    | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | -------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahsapphireblue_1000_175_p`    | `Cheetah {color_name}`     | `Sapphire Blue` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpusapphireblue_1000_175_p` | `Cheetah TPU {color_name}` | `Sapphire Blue` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahsapphireblue_1000_175_p": "1746a1",
-    "ninjatek_tpu_cheetahtpusapphireblue_1000_175_p": "0022FF"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahsapphireblue_1000_175_p": "1746a1",
+        "ninjatek_tpu_cheetahtpusapphireblue_1000_175_p": "0022FF"
+    }
 }
 ```
 
@@ -174,20 +180,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahsnowwhite_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahsnowwhite_1000_175_p`|`Cheetah {color_name}`|`Snow White`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpusnowwhite_1000_175_p`|`Cheetah TPU {color_name}`|`Snow White`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                            | Source template            | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahsnowwhite_1000_175_p`    | `Cheetah {color_name}`     | `Snow White` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpusnowwhite_1000_175_p` | `Cheetah TPU {color_name}` | `Snow White` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahsnowwhite_1000_175_p": "f2f5f8",
-    "ninjatek_tpu_cheetahtpusnowwhite_1000_175_p": "FFFFFF"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahsnowwhite_1000_175_p": "f2f5f8",
+        "ninjatek_tpu_cheetahtpusnowwhite_1000_175_p": "FFFFFF"
+    }
 }
 ```
 
@@ -195,20 +202,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahsteelgray_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahsteelgray_1000_175_p`|`Cheetah {color_name}`|`Steel Gray`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpusteelgray_1000_175_p`|`Cheetah TPU {color_name}`|`Steel Gray`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                            | Source template            | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahsteelgray_1000_175_p`    | `Cheetah {color_name}`     | `Steel Gray` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpusteelgray_1000_175_p` | `Cheetah TPU {color_name}` | `Steel Gray` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahsteelgray_1000_175_p": "b7bab4",
-    "ninjatek_tpu_cheetahtpusteelgray_1000_175_p": "AFAEAB"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahsteelgray_1000_175_p": "b7bab4",
+        "ninjatek_tpu_cheetahtpusteelgray_1000_175_p": "AFAEAB"
+    }
 }
 ```
 
@@ -216,20 +224,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahsunyellow_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahsunyellow_1000_175_p`|`Cheetah {color_name}`|`Sun Yellow`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_cheetahtpusunyellow_1000_175_p`|`Cheetah TPU {color_name}`|`Sun Yellow`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                            | Source template            | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | -------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahsunyellow_1000_175_p`    | `Cheetah {color_name}`     | `Sun Yellow` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_cheetahtpusunyellow_1000_175_p` | `Cheetah TPU {color_name}` | `Sun Yellow` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahsunyellow_1000_175_p": "fbca18",
-    "ninjatek_tpu_cheetahtpusunyellow_1000_175_p": "FFE15B"
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahsunyellow_1000_175_p": "fbca18",
+        "ninjatek_tpu_cheetahtpusunyellow_1000_175_p": "FFE15B"
+    }
 }
 ```
 
@@ -237,24 +246,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_cheetahwatertranslucent_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p`|`Cheetah TPU {color_name}`|`Water Translucent`|{"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ninjatek_tpu_cheetahwatertranslucent_1000_175_p`|`Cheetah {color_name}`|`Water Translucent`|{"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
+| ID                                                   | Source template            | Source color        | Axes / upstream                                                                                                                     |
+| ---------------------------------------------------- | -------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p` | `Cheetah TPU {color_name}` | `Water Translucent` | {"source_file": "ninjatek.json", "definition_index": 3, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ninjatek_tpu_cheetahwatertranslucent_1000_175_p`    | `Cheetah {color_name}`     | `Water Translucent` | {"source_file": "ninjatek.json", "definition_index": 1, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p": "F2EFE9",
-    "ninjatek_tpu_cheetahwatertranslucent_1000_175_p": "eaeaea"
-  },
-  "translucent": {
-    "ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p": false,
-    "ninjatek_tpu_cheetahwatertranslucent_1000_175_p": true
-  }
+    "color_hex": {
+        "ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p": "F2EFE9",
+        "ninjatek_tpu_cheetahwatertranslucent_1000_175_p": "eaeaea"
+    },
+    "translucent": {
+        "ninjatek_tpu_cheetahtpuwatertranslucent_1000_175_p": false,
+        "ninjatek_tpu_cheetahwatertranslucent_1000_175_p": true
+    }
 }
 ```
 
@@ -262,20 +272,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexfirered_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexfirered_1000_175_p`|`NinjaFlex {color_name}`|`Fire Red`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpufirered_1000_175_p`|`NinjaFlex TPU {color_name}`|`Fire Red`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                            | Source template              | Source color | Axes / upstream                                                                                                                     |
+| --------------------------------------------- | ---------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexfirered_1000_175_p`    | `NinjaFlex {color_name}`     | `Fire Red`   | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpufirered_1000_175_p` | `NinjaFlex TPU {color_name}` | `Fire Red`   | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexfirered_1000_175_p": "e13326",
-    "ninjatek_tpu_ninjaflextpufirered_1000_175_p": "D33D3D"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexfirered_1000_175_p": "e13326",
+        "ninjatek_tpu_ninjaflextpufirered_1000_175_p": "D33D3D"
+    }
 }
 ```
 
@@ -283,20 +294,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexflamingopink_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexflamingopink_1000_175_p`|`NinjaFlex {color_name}`|`Flamingo Pink`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpuflamingopink_1000_175_p`|`NinjaFlex TPU {color_name}`|`Flamingo Pink`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                                 | Source template              | Source color    | Axes / upstream                                                                                                                     |
+| -------------------------------------------------- | ---------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexflamingopink_1000_175_p`    | `NinjaFlex {color_name}`     | `Flamingo Pink` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpuflamingopink_1000_175_p` | `NinjaFlex TPU {color_name}` | `Flamingo Pink` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexflamingopink_1000_175_p": "fc8eac",
-    "ninjatek_tpu_ninjaflextpuflamingopink_1000_175_p": "F06E92"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexflamingopink_1000_175_p": "fc8eac",
+        "ninjatek_tpu_ninjaflextpuflamingopink_1000_175_p": "F06E92"
+    }
 }
 ```
 
@@ -304,20 +316,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexgrassgreen_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexgrassgreen_1000_175_p`|`NinjaFlex {color_name}`|`Grass Green`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpugrassgreen_1000_175_p`|`NinjaFlex TPU {color_name}`|`Grass Green`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                               | Source template              | Source color  | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ---------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexgrassgreen_1000_175_p`    | `NinjaFlex {color_name}`     | `Grass Green` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpugrassgreen_1000_175_p` | `NinjaFlex TPU {color_name}` | `Grass Green` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexgrassgreen_1000_175_p": "8bd25a",
-    "ninjatek_tpu_ninjaflextpugrassgreen_1000_175_p": "41A840"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexgrassgreen_1000_175_p": "8bd25a",
+        "ninjatek_tpu_ninjaflextpugrassgreen_1000_175_p": "41A840"
+    }
 }
 ```
 
@@ -325,20 +338,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexlavaorange_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexlavaorange_1000_175_p`|`NinjaFlex {color_name}`|`Lava Orange`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpulavaorange_1000_175_p`|`NinjaFlex TPU {color_name}`|`Lava Orange`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                               | Source template              | Source color  | Axes / upstream                                                                                                                     |
+| ------------------------------------------------ | ---------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexlavaorange_1000_175_p`    | `NinjaFlex {color_name}`     | `Lava Orange` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpulavaorange_1000_175_p` | `NinjaFlex TPU {color_name}` | `Lava Orange` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexlavaorange_1000_175_p": "f85a22",
-    "ninjatek_tpu_ninjaflextpulavaorange_1000_175_p": "FF7A33"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexlavaorange_1000_175_p": "f85a22",
+        "ninjatek_tpu_ninjaflextpulavaorange_1000_175_p": "FF7A33"
+    }
 }
 ```
 
@@ -346,20 +360,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexmidnightblack_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexmidnightblack_1000_175_p`|`NinjaFlex {color_name}`|`Midnight Black`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpumidnightblack_1000_175_p`|`NinjaFlex TPU {color_name}`|`Midnight Black`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                                  | Source template              | Source color     | Axes / upstream                                                                                                                     |
+| --------------------------------------------------- | ---------------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexmidnightblack_1000_175_p`    | `NinjaFlex {color_name}`     | `Midnight Black` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpumidnightblack_1000_175_p` | `NinjaFlex TPU {color_name}` | `Midnight Black` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexmidnightblack_1000_175_p": "323239",
-    "ninjatek_tpu_ninjaflextpumidnightblack_1000_175_p": "000000"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexmidnightblack_1000_175_p": "323239",
+        "ninjatek_tpu_ninjaflextpumidnightblack_1000_175_p": "000000"
+    }
 }
 ```
 
@@ -367,20 +382,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexsapphireblue_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexsapphireblue_1000_175_p`|`NinjaFlex {color_name}`|`Sapphire Blue`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpusapphireblue_1000_175_p`|`NinjaFlex TPU {color_name}`|`Sapphire Blue`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                                 | Source template              | Source color    | Axes / upstream                                                                                                                     |
+| -------------------------------------------------- | ---------------------------- | --------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexsapphireblue_1000_175_p`    | `NinjaFlex {color_name}`     | `Sapphire Blue` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpusapphireblue_1000_175_p` | `NinjaFlex TPU {color_name}` | `Sapphire Blue` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexsapphireblue_1000_175_p": "1746a1",
-    "ninjatek_tpu_ninjaflextpusapphireblue_1000_175_p": "0022FF"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexsapphireblue_1000_175_p": "1746a1",
+        "ninjatek_tpu_ninjaflextpusapphireblue_1000_175_p": "0022FF"
+    }
 }
 ```
 
@@ -388,20 +404,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexsnowwhite_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexsnowwhite_1000_175_p`|`NinjaFlex {color_name}`|`Snow White`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpusnowwhite_1000_175_p`|`NinjaFlex TPU {color_name}`|`Snow White`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                              | Source template              | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | ---------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexsnowwhite_1000_175_p`    | `NinjaFlex {color_name}`     | `Snow White` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpusnowwhite_1000_175_p` | `NinjaFlex TPU {color_name}` | `Snow White` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexsnowwhite_1000_175_p": "f2f5f8",
-    "ninjatek_tpu_ninjaflextpusnowwhite_1000_175_p": "FFFFFF"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexsnowwhite_1000_175_p": "f2f5f8",
+        "ninjatek_tpu_ninjaflextpusnowwhite_1000_175_p": "FFFFFF"
+    }
 }
 ```
 
@@ -409,20 +426,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexsteelgray_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexsteelgray_1000_175_p`|`NinjaFlex {color_name}`|`Steel Gray`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpusteelgray_1000_175_p`|`NinjaFlex TPU {color_name}`|`Steel Gray`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                              | Source template              | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | ---------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexsteelgray_1000_175_p`    | `NinjaFlex {color_name}`     | `Steel Gray` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpusteelgray_1000_175_p` | `NinjaFlex TPU {color_name}` | `Steel Gray` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexsteelgray_1000_175_p": "b7bab4",
-    "ninjatek_tpu_ninjaflextpusteelgray_1000_175_p": "AFAEAB"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexsteelgray_1000_175_p": "b7bab4",
+        "ninjatek_tpu_ninjaflextpusteelgray_1000_175_p": "AFAEAB"
+    }
 }
 ```
 
@@ -430,20 +448,21 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexsunyellow_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflexsunyellow_1000_175_p`|`NinjaFlex {color_name}`|`Sun Yellow`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
-|`ninjatek_tpu_ninjaflextpusunyellow_1000_175_p`|`NinjaFlex TPU {color_name}`|`Sun Yellow`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
+| ID                                              | Source template              | Source color | Axes / upstream                                                                                                                     |
+| ----------------------------------------------- | ---------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflexsunyellow_1000_175_p`    | `NinjaFlex {color_name}`     | `Sun Yellow` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
+| `ninjatek_tpu_ninjaflextpusunyellow_1000_175_p` | `NinjaFlex TPU {color_name}` | `Sun Yellow` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflexsunyellow_1000_175_p": "fbca18",
-    "ninjatek_tpu_ninjaflextpusunyellow_1000_175_p": "FFE15B"
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflexsunyellow_1000_175_p": "fbca18",
+        "ninjatek_tpu_ninjaflextpusunyellow_1000_175_p": "FFE15B"
+    }
 }
 ```
 
@@ -451,24 +470,25 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 Status: APPROVED; survivor `ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p`; Rule 3.
 
-| ID | Source template | Source color | Axes / upstream |
-|---|---|---|---|
-|`ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p`|`NinjaFlex TPU {color_name}`|`Water Translucent`|{"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False|
-|`ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p`|`NinjaFlex {color_name}`|`Water Translucent`|{"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False|
+| ID                                                     | Source template              | Source color        | Axes / upstream                                                                                                                     |
+| ------------------------------------------------------ | ---------------------------- | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p` | `NinjaFlex TPU {color_name}` | `Water Translucent` | {"source_file": "ninjatek.json", "definition_index": 7, "weights": 1, "diameters": 1, "colors": 10, "compiled_records": 10} / False |
+| `ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p`    | `NinjaFlex {color_name}`     | `Water Translucent` | {"source_file": "ninjatek.json", "definition_index": 0, "weights": 3, "diameters": 2, "colors": 11, "compiled_records": 66} / False |
 
 Exact physical identity matches; authorized catalog survivor priority
 
 Conflicts (both original values retained; unresolved unless explicitly corrected below):
+
 ```json
 {
-  "color_hex": {
-    "ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p": "F2EFE9",
-    "ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p": "eaeaea"
-  },
-  "translucent": {
-    "ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p": false,
-    "ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p": true
-  }
+    "color_hex": {
+        "ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p": "F2EFE9",
+        "ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p": "eaeaea"
+    },
+    "translucent": {
+        "ninjatek_tpu_ninjaflextpuwatertranslucent_1000_175_p": false,
+        "ninjatek_tpu_ninjaflexwatertranslucent_1000_175_p": true
+    }
 }
 ```
 
@@ -476,8 +496,8 @@ Conflicts (both original values retained; unresolved unless explicitly corrected
 
 ```json
 {
-  "metadata": [],
-  "transfers": []
+    "metadata": [],
+    "transfers": []
 }
 ```
 
