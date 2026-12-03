@@ -690,16 +690,24 @@
         const option = {
             backgroundColor: "transparent",
             tooltip: {
-                renderMode: "richText",
+                renderMode: "html",
+                z: 100,
                 trigger: "item",
                 formatter: function (params) {
                     const val = params.value;
                     const brandsText = val[5] || "Unknown";
                     const materialsText = val[6] || "Unknown";
-                    return `Hex: ${val[2]}\n` +
-                           `Occurrences: ${val[3]}\n` +
-                           `Brands (${val[4]}): ${brandsText}\n` +
-                           `Materials: ${materialsText}`;
+                    const tooltip = document.createElement("div");
+                    [
+                        `Hex: ${val[2]}`,
+                        `Occurrences: ${val[3]}`,
+                        `Brands (${val[4]}): ${brandsText}`,
+                        `Materials: ${materialsText}`
+                    ].forEach((line, index) => {
+                        if (index > 0) tooltip.appendChild(document.createElement("br"));
+                        tooltip.appendChild(document.createTextNode(line));
+                    });
+                    return tooltip;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: "rgba(245, 158, 11, 0.3)",
