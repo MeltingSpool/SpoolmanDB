@@ -1,6 +1,6 @@
 # SpoolmanDB Maintenance Guide
 
-_This guide is written by AI for AI agents, but is likely outdated as it has been hardly touched since the fork._
+_This guide is written by AI for AI agents. It is maintained alongside the scripts and contracts it describes; where the guide and the code disagree, the code is authoritative._
 
 Use this guide for evidence-backed maintenance. The JSON schemas and compiler are authoritative; the Explorer's relationship diagram is conceptual, not a physical database schema.
 
@@ -68,9 +68,7 @@ python scripts/rename_migration.py ... --apply
 
 For an owner-approved manufacturer spelling correction that also changes the source filename, pass `--previous-file`, `--manufacturer-rename OLD NEW` and a new `--audit docs/audits/...json` path. The correction mode requires explicit `--rename` pairs; it records each exact old/new identity key in the audit and only permits the audited filename, manufacturer and product-name changes. Material, color, weight, diameter, spool type, refill status and all other compiled metadata must still match. The upstream review URL goes in `--ref`, and the reviewed upstream commit SHA or URL goes in `--source`.
 
-In standard mode, it edits only the matching `name` strings; correction mode also changes the explicitly named top-level manufacturer and source filename. Formatting is preserved. It refuses when a renamed ID already exists, when any old ID lacks exactly one new counterpart, or when the catalog stops compiling. An existing retirement that points at a renamed ID (A → B, then B → C) is re-pointed to the final ID (A → C) with its original `reason`, `ref`, `source` and `retired_key`, so no chain forms.
-
-It edits only the matching `name` strings, so formatting is preserved. With `--upstream`, upstream renames of groups that this file does not have are reported as `SKIP` and left out; an explicit `--rename` of a missing group is an error. It refuses when a renamed ID already exists, when any old ID lacks exactly one new counterpart, or when the catalog stops compiling. An existing retirement that points at a renamed ID (A → B, then B → C) is re-pointed to the final ID (A → C) with its original `reason`, `ref`, `source` and `retired_key`, so no chain forms.
+In standard mode it edits only the matching `name` strings, so formatting is preserved; correction mode also changes the explicitly named top-level manufacturer and source filename. With `--upstream`, upstream renames of groups that this file does not have are reported as `SKIP` and left out; an explicit `--rename` of a missing group is an error. It refuses when a renamed ID already exists, when any old ID lacks exactly one new counterpart, or when the catalog stops compiling. An existing retirement that points at a renamed ID (A → B, then B → C) is re-pointed to the final ID (A → C) with its original `reason`, `ref`, `source` and `retired_key`, so no chain forms.
 
 To leave a color out of a group rename, pass `--keep TEMPLATE COLOR` (repeatable). Use it when upstream also changed that color's name, so renaming it now would publish an intermediate ID that would have to be retired again (for example `--keep "Rock PLA {color_name}" "Rock White"`). A group whose colors are all kept is not renamed. Otherwise the kept colors move into a copy of the group under the old template, placed directly after it, so their compiled records and identity keys are unchanged. Splitting a group rewrites the file, which the helper only does when the file is already in the standard 2-space format. A `--keep` that matches no color of a renamed group is an error.
 
@@ -187,7 +185,7 @@ Metadata decisions are explicit objects `{id: SURVIVOR, values: {...}, source: S
 
 CI checks the full current catalog and rejects every unresolved duplicate candidate, existing or new, including surviving subsets after a retirement. Only exact reviewed memberships in `not_duplicates.json` permit exemptions. Candidate detection uses the documented normalized-name and physical-identity matching rules and requests review, not automatic consolidation.
 
-Baseline and retirement checks use a trusted event base: `github.event.before` for pushes and the base SHA for PRs. Only an all-zero push base permits explicit HEAD-only checks; an unavailable nonzero base fails closed. The duplicate guard still checks the full catalog, rather than grandfathering existing candidates as warnings.
+Baseline and retirement checks use a trusted event base: `github.event.before` for pushes and the base SHA for PRs, resolved in CI by `scripts/ci_base_ref.py`. Only an all-zero push base permits explicit HEAD-only checks; an unavailable nonzero base fails closed. The duplicate guard still checks the full catalog, rather than grandfathering existing candidates as warnings.
 
 ## 5. Spool/Refill & Package-Matrix Rules
 
@@ -204,7 +202,7 @@ Packaging belongs inside each source `weights` object:
 
 `sku` and `eans` are arrays on individual source color objects. The compiler carries those arrays to every weight/diameter combination generated for that color; array positions do **not** bind identifiers to different package variants.
 
-Only add exact manufacturer or explicitly approved identifiers. Separate definitions when package-specific bindings differ, or retain the gap in the backlog if the current model cannot express it safely. Identifier enrichment must not alter public IDs.
+Only add exact manufacturer or explicitly approved identifiers. `eans` must be 8, 12, 13 or 14 digits with a valid GTIN Mod-10 checksum: a checksum failure means a transcription error, and the same GTIN in two places is a review warning. Separate definitions when package-specific bindings differ, or retain the gap in the backlog if the current model cannot express it safely. Identifier enrichment must not alter public IDs.
 
 ## 7. Validation Commands
 
@@ -220,11 +218,13 @@ The diff must contain only the intended additions and the corresponding count ch
 ```bash
 python scripts/readme_snapshot.py --write
 python scripts/readme_snapshot.py --check
+python scripts/format_filaments.py
 python scripts/compile_filaments.py
 python scripts/audit_duplicates.py --all
 python scripts/validate.py --strict
 python -m pytest
 node tests/test_display_name.cjs
+node tests/test_explorer_security.cjs
 python scripts/check_spoolman_compat.py --mode stable
 python scripts/check_spoolman_compat.py --mode canary
 python scripts/project_spoolman.py
@@ -232,6 +232,13 @@ python scripts/compile_id_baseline.py --strict --base-ref STARTING_MAIN_SHA
 git diff --check
 git status --short
 ```
+
+`validate.py` runs one pass over the JSON schemas, the lint rules ported from upstream's `lint_filaments.py`, the semantic checks in `scripts/lib/data_semantics.py`, the Public ID baseline comparison and the duplicate-candidate guard; the `compile_id_baseline` and `audit_duplicates` steps repeat the baseline and duplicate checks standalone so each can be reviewed on its own. Lint and semantic findings split into two classes:
+
+- **Errors** (fail the run): a multi-color `name` missing `{color_name}`; a `name` that is just the material or just the manufacturer; `{color_name}` inside a color name; duplicated or untrimmed names; `hexes` set without `multi_color_direction` or vice versa; `extruder_temp` outside 150–450 °C or `bed_temp` outside 0–160 °C; a value outside its own `*_temp_range`, or a reversed range; a filler-only `material` (`CF`, `CF15`, `Carbon Fiber`) or one missing from `materials.json`; the same manufacturer in two source files; an invalid `country_of_origin`; a GTIN with a bad length or Mod-10 checksum.
+- **Warnings** (reported, do not fail): a `name` repeating the material or manufacturer; a density outside the usual band for its base polymer; a pure CSS hex value; a group expanding to more than 60 records; the same GTIN in two places.
+
+Hosted CI runs most of these gates against the trusted event base (formatting as `--check`, no `audit_duplicates.py --all` or `project_spoolman.py`) and additionally runs `rename_migration.py --verify --if-renames`. Two read-only advisors are not gates: `scripts/audit_physical_metadata.py` flags suspicious temperature, density, package and identifier values, and `scripts/reconcile_upstream.py --upstream-ref SHA --community-ref SHA --output DIR` lists field-level drift against an already fetched upstream commit. Run either when adding or correcting a manufacturer; their candidates never authorize edits by themselves.
 
 Stable is required; canary is advisory in hosted CI, so inspect its actual drift/failure output rather than assuming a green overall run means no drift. Frontend changes also require live-browser checks of affected routes and a check that deployed assets/data match the delivered commit.
 
