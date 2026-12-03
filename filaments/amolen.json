@@ -7,8 +7,7 @@
       "density": 1.27,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -44,8 +43,7 @@
       "density": 1.23,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "cardboard"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -77,8 +75,7 @@
       "density": 1.01,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -111,8 +108,7 @@
       "density": 1.27,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -189,8 +185,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -286,8 +281,7 @@
       "density": 1.27,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -382,8 +376,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -439,8 +432,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -528,8 +520,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -581,8 +572,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -685,8 +675,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -784,8 +773,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -840,8 +828,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -948,8 +935,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1008,8 +994,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1121,8 +1106,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1169,8 +1153,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1222,8 +1205,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1275,8 +1257,7 @@
       "density": 1.29,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1363,8 +1344,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1416,8 +1396,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1489,8 +1468,7 @@
       "density": 1.28,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1518,8 +1496,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1550,8 +1527,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1590,8 +1566,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1634,8 +1609,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1667,8 +1641,7 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1743,8 +1716,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1783,8 +1755,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1843,8 +1814,7 @@
       "density": 1.2,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -1892,8 +1862,7 @@
       "density": 1.19,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [

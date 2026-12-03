@@ -44,7 +44,7 @@ These findings were recorded during the evidence-maintenance audit ending at `65
 ### Das Filament 1 kg refills — IDENTITY_DESIGN_REQUIRED
 
 - **Finding:** The [official 1 kg spool/refill FAQ](https://dasfilament.de/2025/10/16/faq-zu-1-kg-spulen-und-1-kg-refills/) provides refill-construction evidence, including the absence of a cardboard core. Legacy PLA/PETG refill definitions retain cardboard/non-refill encoding. Changing their refill semantics changes generated public IDs under current compiler logic.
-- **To unblock:** Design and explicitly approve an identity-safe correction/migration, with tests proving preservation of all historical public IDs and baseline keys. `legacy_id_spool_type` alone does not neutralize a change to refill status. Do not create duplicate refills as a workaround.
+- **To unblock:** Design and explicitly approve an identity-safe correction/migration, with tests and retirement records for any changed public IDs. Do not create duplicate refills as a workaround.
 - **Accepted change in that audit:** None; legacy records preserved.
 
 ### NinjaTek Chinchilla — IDENTITY_DESIGN_REQUIRED

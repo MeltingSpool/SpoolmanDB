@@ -195,8 +195,8 @@ Packaging belongs inside each source `weights` object:
 
 - New physical spool types: `plastic`, `cardboard`, `metal`, or omitted/null when unknown.
 - New spoolless products: `is_refill: true`; do not introduce new legacy `spool_type: "refill"` values.
-- Source `refill` remains accepted as a legacy refill marker. Omit `spool_type` when physical spool material is unknown; use the source-only `legacy_id_spool_type: "unknow"` marker only to preserve a historical `_u` public-ID suffix. Published `spool_type` is only `plastic`, `cardboard`, `metal`, or null; refill status is separately emitted as `is_refill`.
-- `legacy_id_spool_type` is source-only. It can preserve an old spool suffix in some corrections, but it does not automatically make a refill-status change ID-neutral: refill semantics take precedence in ID generation. Verify the complete baseline before considering such a correction safe.
+- Source `refill` remains accepted as a legacy refill marker. Omit `spool_type` when physical spool material is unknown. Published `spool_type` is only `plastic`, `cardboard`, `metal`, or null; refill status is separately emitted as `is_refill`.
+- Public ID suffixes are generated from current spool/refill metadata. Corrections can change IDs; record approved replacements in the retirement registry and baseline rather than preserving obsolete suffixes.
 - `spool_weight` is tare, not shipping weight or filament net mass. Preserve unknown values rather than guessing.
 - Split definitions whenever available combinations differ. Every generated combination must correspond to an evidenced physical variant.
 

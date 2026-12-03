@@ -41,7 +41,7 @@
       "feature": "refill packaging sentinel & explicit is_refill boolean",
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
-      "community_status": "Supported (source 'refill' normalized to null spool_type + explicit is_refill: true, preserving legacy_id_spool_type)",
+      "community_status": "Supported (source 'refill' normalized to null spool_type + explicit is_refill: true)",
       "upstream_references": [
         "Donkie/SpoolmanDB#26"
       ]
@@ -86,13 +86,6 @@
         "Donkie/SpoolmanDB#263",
         "Donkie/Spoolman#789"
       ]
-    },
-    "legacy_public_id_compat": {
-      "feature": "Historical Public ID stability & legacy_id_spool_type compatibility",
-      "status": "extension",
-      "spoolman_support": "Spoolman provides opaque native id: str field in ExternalFilament contract",
-      "community_status": "Protected by automated CI stability gate & legacy_id_spool_type preservation mechanism",
-      "upstream_references": []
     },
     "transmission_distance": {
       "feature": "Per-color light transmission distance in millimeters",

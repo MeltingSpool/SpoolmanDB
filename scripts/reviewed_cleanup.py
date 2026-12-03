@@ -191,7 +191,7 @@ def verify_main(root, base_ref, base_registry, head_registry):
                                  text=True, check=True).stdout
         if listing.strip():
             raise ValueError(f"{ref} already exists in {base_ref}; a cleanup needs its own new audit")
-        base = catalog_records(root, base_ref)
+        base = historical_records(root, base_ref)
         head = catalog_records(root)
     except (ValueError, OSError, KeyError, subprocess.SubprocessError) as exc:
         print(f"ERROR: cannot check cleanup: {exc}", file=sys.stderr)
@@ -219,6 +219,28 @@ def report(problems, limit=200):
 
 def index(rows):
     return {row["record"]["id"]: (row["key"], row["record"]) for row in rows}
+
+
+def historical_records(root, ref):
+    """Use the trusted manifest's IDs when current compiler rules read old source."""
+    rows = catalog_records(root, ref)
+    baseline = json.loads(
+        subprocess.run(
+            ["git", "show", f"{ref}:{BASELINE_PATH.relative_to(ROOT).as_posix()}"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=True,
+        ).stdout
+    )
+    ids_by_key = baseline["manifest"]
+    keys = {row["key"] for row in rows}
+    if keys != set(ids_by_key):
+        raise ValueError("historical source identities do not match the trusted baseline")
+    for row in rows:
+        row["record"] = {**row["record"], "id": ids_by_key[row["key"]]}
+    return rows
 
 
 def automatic_reason(old_key, new_key, historical):
@@ -351,7 +373,7 @@ def main(argv=None, root=ROOT):
         base_registry = load_contract(args.base_ref, root, "retired_ids.json", "retired")
         if load_contract(None, root, "retired_ids.json", "retired") != base_registry:
             raise ValueError("the working-tree registry differs from --base-ref; restore it first")
-        base_records = index(catalog_records(root, args.base_ref))
+        base_records = index(historical_records(root, args.base_ref))
         head_records = index(catalog_records(root))
         registry, audit, problems = build(base_records, base_registry, head_records, decisions,
                                           args.ref, args.source, args.audit)

@@ -37,6 +37,108 @@ def test_current_baseline_passes():
     assert stats["missing"] == 0
 
 
+def test_reviewed_cleanup_allows_an_approved_id_replacement_for_the_same_key(tmp_path):
+    filaments_dir = tmp_path / "filaments"
+    contracts_dir = tmp_path / "contracts"
+    audits_dir = tmp_path / "docs" / "audits"
+    filaments_dir.mkdir()
+    contracts_dir.mkdir()
+    audits_dir.mkdir(parents=True)
+    (filaments_dir / "branda.json").write_text(
+        json.dumps(
+            {
+                "manufacturer": "BrandA",
+                "filaments": [
+                    {
+                        "name": "PLA {color_name}",
+                        "material": "PLA",
+                        "density": 1.24,
+                        "weights": [{"weight": 1000}],
+                        "diameters": [1.75],
+                        "colors": [{"name": "Red", "hex": "FF0000"}],
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    current_manifest, errors = compile_current_id_manifest(filaments_dir)
+    assert errors == []
+    identity_key, new_id = next(iter(current_manifest.items()))
+    old_id = "historical_public_id"
+    audit_ref = "docs/audits/migration.json"
+    (audits_dir / "migration.json").write_text(
+        json.dumps(
+            {
+                "version": 1,
+                "kind": "reviewed-cleanup",
+                "approved": True,
+                "notes": {"id_migration": "Owner-approved public ID migration."},
+                "mappings": {
+                    old_id: {
+                        "key": identity_key,
+                        "replaced_by": new_id,
+                        "new_key": identity_key,
+                        "changes": [],
+                        "note": "id_migration",
+                    }
+                },
+                "removals": {},
+                "additions": [],
+                "rekeys": {},
+                "changes": {},
+            }
+        ),
+        encoding="utf-8",
+    )
+    base_file = tmp_path / "base.json"
+    base_file.write_text(
+        json.dumps(
+            {"version": 1, "count": 1, "manifest": {identity_key: old_id}}
+        ),
+        encoding="utf-8",
+    )
+    head_file = tmp_path / "head.json"
+    head_file.write_text(
+        json.dumps(
+            {"version": 1, "count": 1, "manifest": {identity_key: new_id}}
+        ),
+        encoding="utf-8",
+    )
+    registry_path = contracts_dir / "retired_ids.json"
+    registry_path.write_text(
+        json.dumps(
+            {
+                "version": 1,
+                "retired": {
+                    old_id: {
+                        "replaced_by": new_id,
+                        "reason": "cleanup",
+                        "ref": audit_ref,
+                        "source": "a" * 40,
+                        "retired_key": identity_key,
+                    }
+                },
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    result = check_baseline_manifest_detailed(
+        head_file,
+        filaments_dir,
+        base_baseline_path=base_file,
+        strict_head_sync=True,
+        retired_path=registry_path,
+        base_retired={"version": 1, "retired": {}},
+    )
+
+    assert result.all_errors == []
+    assert result.stats["matched"] == 1
+    assert result.stats["retired"] == 1
+    assert result.stats["changed"] == 0
+
+
 def test_compiled_public_ids_are_unique():
     """2. Compiled Public IDs are unique across all variants compiled in memory."""
     current_manifest, errors = compile_current_id_manifest(ROOT / "filaments")
@@ -853,8 +955,8 @@ def test_regression_legitimate_new_variant(tmp_path):
     assert any("New variant added (not in baseline)" in item for item in res.added_diagnostics)
 
 
-def test_regression_legacy_identity_rekey_preserving_public_id(tmp_path):
-    """42. Regression test: Legacy identity rekeying preserves historical public ID."""
+def test_spool_type_change_changes_public_id_and_requires_migration(tmp_path):
+    """A spool-type correction changes the public ID and must be explicitly migrated."""
     filaments_dir = tmp_path / "filaments"
     filaments_dir.mkdir()
     baseline_file = tmp_path / "baseline.json"
@@ -876,7 +978,7 @@ def test_regression_legacy_identity_rekey_preserving_public_id(tmp_path):
     (filaments_dir / "branda.json").write_text(json.dumps(fil_data_v1), encoding="utf-8")
     write_baseline_manifest(baseline_file, filaments_dir)
 
-    # Rekey source identity to spool_type: cardboard with legacy_id_spool_type: plastic
+    # Correcting the source spool type now derives a matching ID suffix.
     fil_data_v2 = {
         "manufacturer": "BrandA",
         "filaments": [
@@ -885,11 +987,7 @@ def test_regression_legacy_identity_rekey_preserving_public_id(tmp_path):
                 "material": "PLA",
                 "density": 1.24,
                 "weights": [
-                    {
-                        "weight": 1000,
-                        "spool_type": "cardboard",
-                        "legacy_id_spool_type": "plastic",
-                    }
+                    {"weight": 1000, "spool_type": "cardboard"}
                 ],
                 "diameters": [1.75],
                 "colors": [{"name": "Red", "hex": "FF0000"}],
@@ -899,12 +997,11 @@ def test_regression_legacy_identity_rekey_preserving_public_id(tmp_path):
     (filaments_dir / "branda.json").write_text(json.dumps(fil_data_v2), encoding="utf-8")
 
     res = check_baseline_manifest_detailed(baseline_file, filaments_dir)
-    assert res.all_errors == []
-    assert res.stats["matched"] == 0
-    assert res.stats["rekeyed"] == 1
-    assert res.stats["removed"] == 0
+    assert res.all_errors
+    assert res.stats["added"] == 1
+    assert res.stats["rekeyed"] == 0
+    assert res.stats["removed"] == 1
     assert res.stats["changed"] == 0
-    assert any("Source identity rekey with unchanged public ID" in item for item in res.rekeyed_diagnostics)
 
 
 def test_regression_accidental_id_removal(tmp_path):
@@ -1210,8 +1307,8 @@ def test_regression_phantom_id_added_only_to_head_baseline_fails(tmp_path):
     assert any("phantom/stale entry(ies) not present in current compiled source" in err for err in strict_res.all_errors)
 
 
-def test_regression_trusted_legacy_rekey_with_refreshed_head_baseline_passes(tmp_path):
-    """51. Regression test: Trusted legacy rekey with correctly refreshed HEAD baseline passes strict mode."""
+def test_trusted_spool_type_rekey_requires_retirement_even_with_refreshed_baseline(tmp_path):
+    """Refreshing HEAD does not authorize an unregistered historical ID change."""
     filaments_dir = tmp_path / "filaments"
     filaments_dir.mkdir()
     base_file = tmp_path / "base_baseline.json"
@@ -1234,7 +1331,7 @@ def test_regression_trusted_legacy_rekey_with_refreshed_head_baseline_passes(tmp
     (filaments_dir / "branda.json").write_text(json.dumps(fil_data_v1), encoding="utf-8")
     write_baseline_manifest(base_file, filaments_dir)
 
-    # Rekey source identity to cardboard spool_type with legacy_id_spool_type: plastic
+    # Correct the source spool type to cardboard.
     fil_data_v2 = {
         "manufacturer": "BrandA",
         "filaments": [
@@ -1243,11 +1340,7 @@ def test_regression_trusted_legacy_rekey_with_refreshed_head_baseline_passes(tmp
                 "material": "PLA",
                 "density": 1.24,
                 "weights": [
-                    {
-                        "weight": 1000,
-                        "spool_type": "cardboard",
-                        "legacy_id_spool_type": "plastic",
-                    }
+                    {"weight": 1000, "spool_type": "cardboard"}
                 ],
                 "diameters": [1.75],
                 "colors": [{"name": "Red", "hex": "FF0000"}],
@@ -1262,6 +1355,6 @@ def test_regression_trusted_legacy_rekey_with_refreshed_head_baseline_passes(tmp
     strict_res = check_baseline_manifest_detailed(
         head_file, filaments_dir, base_baseline_path=base_file, strict_head_sync=True
     )
-    assert strict_res.all_errors == []
-    assert strict_res.stats["rekeyed"] == 1
-    assert any("Source identity rekey with unchanged public ID" in item for item in strict_res.rekeyed_diagnostics)
+    assert strict_res.all_errors
+    assert strict_res.stats["added"] == 1
+    assert strict_res.stats["removed"] >= 1

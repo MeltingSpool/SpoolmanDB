@@ -55,7 +55,6 @@ Status Enum Definitions:
 | **Product & Article Codes**      | `extension` | Absent from `ExternalFilament`                                                       | Supported in community source files.                                                                                                       | `Donkie/SpoolmanDB#198`, `Donkie/SpoolmanDB#263`, `Donkie/Spoolman#789` |
 | **EAN / GTIN Barcodes**          | `extension` | Absent from `ExternalFilament`                                                       | Supported (`eans` + `eans_refill` metadata in source files).                                                                               | `Donkie/SpoolmanDB#198`, `Donkie/SpoolmanDB#263`, `Donkie/Spoolman#789` |
 | **Transmission distance (TD)**   | `upstream`  | Absent from `ExternalFilament`                                                       | Per-color positive mm; compiled null when unknown; matches database #497.                                                                  | [Merged #497](https://github.com/Donkie/SpoolmanDB/pull/497)            |
-| **Public ID Stability**          | `extension` | Spoolman provides opaque native `id: str` field                                      | Protected by automated CI stability gate & baseline manifest.                                                                              | —                                                                       |
 
 ---
 

@@ -382,6 +382,7 @@ def check_baseline_manifest_detailed(
     head_id_to_ckey: Dict[str, str] = {pub_id: ckey for ckey, pub_id in head_manifest.items()}
 
     from scripts.retired_ids import check_registry, load_contract, reviewed_bindings
+    approved_retirements = {}
     try:
         repository_root = filaments_dir.parent
         registry = load_contract(retired_path, repository_root, "retired_ids.json", "retired")
@@ -413,16 +414,29 @@ def check_baseline_manifest_detailed(
         structural_errors.extend(registry_errors)
         stats["retired"] = len(approved_retired)
         stats["reinstated"] = len(reinstated)
+        if not registry_errors:
+            approved_retirements = registry["retired"]
     except (ValueError, OSError, subprocess.SubprocessError, TypeError) as exc:
         structural_errors.append(f"Failed to check retirement registry: {exc}")
         approved_retired = set()
         reinstated = set()
+
+    def is_approved_replacement(old_id, new_id, identity_key):
+        entry = approved_retirements.get(old_id)
+        return (
+            old_id in approved_retired
+            and entry is not None
+            and entry["replaced_by"] == new_id
+            and entry["retired_key"] == identity_key
+        )
 
     # --- CHECK A: Current Source vs Trusted BASE Baseline ---
     for ckey, current_id in sorted(current_manifest.items()):
         if ckey in base_manifest:
             base_id = base_manifest[ckey]
             if current_id == base_id:
+                stats["matched"] += 1
+            elif is_approved_replacement(base_id, current_id, ckey):
                 stats["matched"] += 1
             else:
                 stats["changed"] += 1
@@ -478,6 +492,8 @@ def check_baseline_manifest_detailed(
             if ckey_base in head_manifest:
                 head_id = head_manifest[ckey_base]
                 if head_id != base_id:
+                    if is_approved_replacement(base_id, head_id, ckey_base):
+                        continue
                     msg = (
                         f"PR baseline tampering detected for variant '{ckey_base}':\n"
                         f"  Historical BASE ID: '{base_id}'\n"

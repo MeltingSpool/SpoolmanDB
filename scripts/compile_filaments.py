@@ -14,10 +14,6 @@ class SpoolType(StrEnum):
     REFILL = "refill"
 
 
-class LegacyIdSpoolType(StrEnum):
-    UNKNOW = "unknow"
-
-
 class Finish(StrEnum):
     MATTE = "matte"
     GLOSSY = "glossy"
@@ -43,7 +39,6 @@ class Weight(TypedDict):
     weight: float
     spool_weight: NotRequired[float]
     spool_type: NotRequired[SpoolType | None]
-    legacy_id_spool_type: NotRequired[SpoolType | LegacyIdSpoolType | None]
     is_refill: NotRequired[bool]
 
 
@@ -95,7 +90,6 @@ SPOOL_TYPE_MAP = {
     SpoolType.CARDBOARD: "c",
     SpoolType.METAL: "m",
     SpoolType.REFILL: "r",
-    LegacyIdSpoolType.UNKNOW: "u",
 }
 
 SPOOLMAN_SPOOL_TYPES = {
@@ -147,7 +141,7 @@ def generate_id(
     material: str,
     weight: float,
     diameter: float,
-    spool_type: SpoolType | LegacyIdSpoolType | str | None,
+    spool_type: SpoolType | str | None,
     is_refill: bool = False,
 ) -> str:
     """Generates a unique ID for the given filament data."""
@@ -191,11 +185,6 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
         weight = weight_obj["weight"]
         spool_weight = weight_obj.get("spool_weight", None)
         spool_type = weight_obj.get("spool_type", None)
-        id_spool_type = (
-            weight_obj["legacy_id_spool_type"]
-            if "legacy_id_spool_type" in weight_obj
-            else spool_type
-        )
         is_refill = resolve_is_refill(
             spool_type,
             weight_obj.get("is_refill", None),
@@ -261,14 +250,13 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     )
 
                 yield {
-                    # We pass the original source spool_type to generate_id to maintain public ID stability.
                     "id": generate_id(
                         manufacturer=manufacturer,
                         name=formatted_name,
                         material=material,
                         weight=weight,
                         diameter=diameter,
-                        spool_type=id_spool_type,
+                        spool_type=spool_type,
                         is_refill=is_refill,
                     ),
                     "manufacturer": manufacturer,

@@ -113,7 +113,7 @@ def test_schema_rejects_unknown_properties():
     assert not validator.is_valid(bad_color)
 
 
-def test_schema_rejects_unknown_spool_type_but_allows_legacy_id_marker():
+def test_schema_rejects_legacy_spool_type_fields():
     schema_path = ROOT / "filaments.schema.json"
     with schema_path.open(encoding="utf-8") as f:
         schema = json.load(f)
@@ -140,7 +140,7 @@ def test_schema_rejects_unknown_spool_type_but_allows_legacy_id_marker():
     data["filaments"][0]["weights"] = [
         {"weight": 1000, "legacy_id_spool_type": "unknow"}
     ]
-    assert validator.is_valid(data)
+    assert not validator.is_valid(data)
 
 
 def test_schema_validates_uri_format():

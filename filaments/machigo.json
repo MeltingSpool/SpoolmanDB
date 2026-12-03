@@ -7,8 +7,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "unknow"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -52,8 +51,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "unknow"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -89,8 +87,7 @@
       "density": 1.27,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "unknow"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -127,8 +124,7 @@
       "density": 1.04,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "unknow"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -164,8 +160,7 @@
       "density": 1.05,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "unknow"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -197,8 +192,7 @@
       "density": 1.21,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "unknow"
+          "weight": 1000
         }
       ],
       "diameters": [
