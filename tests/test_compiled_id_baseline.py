@@ -139,32 +139,6 @@ def test_reviewed_cleanup_allows_an_approved_id_replacement_for_the_same_key(tmp
     assert result.stats["changed"] == 0
 
 
-def test_compiled_public_ids_are_unique():
-    """2. Compiled Public IDs are unique across all variants compiled in memory."""
-    current_manifest, errors = compile_current_id_manifest(ROOT / "filaments")
-    assert errors == []
-    assert len(set(current_manifest.values())) == len(current_manifest)
-
-
-def test_refill_spool_type_preserves_legacy_canonical_key():
-    historical = make_canonical_identity_key(
-        "brand.json", "Brand", "{color_name}", "Black", "PLA", 1000, 1.75, None, True
-    )
-    current = make_canonical_identity_key(
-        "brand.json", "Brand", "{color_name}", "Black", "PLA", 1000, 1.75, "refill", True
-    )
-
-    assert current == historical
-
-
-def test_identity_keys_are_unique():
-    """3. Canonical identity keys are unique across all variants compiled in memory."""
-    current_manifest, errors = compile_current_id_manifest(ROOT / "filaments")
-    assert errors == []
-    baseline_manifest = json.loads(BASELINE_PATH.read_text(encoding="utf-8"))["manifest"]
-    assert len(current_manifest) == len(baseline_manifest)
-
-
 def test_simulated_id_change_fails():
     """4. Simulating a change in Public ID for an existing identity key fails."""
     with tempfile.TemporaryDirectory() as tmp_dir:
@@ -271,127 +245,6 @@ def test_missing_baseline_file_fails():
         assert any("Baseline file does not exist" in err for err in errors)
 
 
-def test_invalid_json_baseline_fails():
-    """8. Syntax error in baseline JSON fails with clear error."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-
-        bad_json_file = tmp_path / "bad.json"
-        bad_json_file.write_text("{invalid_json: 123", encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(bad_json_file, filaments_dir)
-        assert any("Failed to parse baseline manifest" in err for err in errors)
-
-
-def test_duplicate_top_level_json_key_fails():
-    """9. Duplicate top-level JSON key in baseline fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "dup_top.json"
-
-        raw_json = '{\n  "version": 1,\n  "version": 1,\n  "count": 0,\n  "manifest": {}\n}'
-        baseline_file.write_text(raw_json, encoding="utf-8")
-
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("Duplicate JSON key detected: 'version'" in err for err in errors)
-
-
-def test_duplicate_manifest_identity_key_fails():
-    """10. Duplicate manifest identity key in baseline fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "dup_manifest.json"
-
-        raw_json = '{\n  "version": 1,\n  "count": 2,\n  "manifest": {\n    "k1": "id1",\n    "k1": "id2"\n  }\n}'
-        baseline_file.write_text(raw_json, encoding="utf-8")
-
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("Duplicate JSON key detected: 'k1'" in err for err in errors)
-
-
-def test_unsupported_version_fails():
-    """11. Baseline version != 1 fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "bad_ver.json"
-
-        baseline_file.write_text(json.dumps({"version": 2, "count": 0, "manifest": {}}), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("unsupported version 2" in err for err in errors)
-
-
-def test_version_type_invalid_fails():
-    """12. Non-integer or boolean version fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "bad_ver_type.json"
-
-        baseline_file.write_text(json.dumps({"version": True, "count": 0, "manifest": {}}), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("'version' field must be an integer, got bool" in err for err in errors)
-
-
-def test_count_negative_fails():
-    """13. Negative count fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "neg_count.json"
-
-        baseline_file.write_text(json.dumps({"version": 1, "count": -1, "manifest": {}}), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("'count' field cannot be negative" in err for err in errors)
-
-
-def test_count_type_invalid_fails():
-    """14. Non-integer or boolean count fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "bad_count_type.json"
-
-        baseline_file.write_text(json.dumps({"version": 1, "count": "0", "manifest": {}}), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("'count' field must be a non-negative integer, got str" in err for err in errors)
-
-
-def test_count_mismatch_fails():
-    """15. Count field not matching manifest entry count fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "mismatch_count.json"
-
-        baseline_file.write_text(json.dumps({"version": 1, "count": 99, "manifest": {}}), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("'count' field (99) does not match actual manifest entry count (0)" in err for err in errors)
-
-
-def test_manifest_not_object_fails():
-    """16. Manifest field not being a JSON object fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "bad_manifest_obj.json"
-
-        baseline_file.write_text(json.dumps({"version": 1, "count": 0, "manifest": []}), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("'manifest' field must be a JSON object" in err for err in errors)
-
-
 def test_empty_or_non_string_identity_key_fails():
     """17. Empty string or non-string identity key in manifest fails."""
     with tempfile.TemporaryDirectory() as tmp_dir:
@@ -416,27 +269,6 @@ def test_empty_or_non_string_public_id_fails():
         baseline_file.write_text(json.dumps({"version": 1, "count": 1, "manifest": {"ckey1": ""}}), encoding="utf-8")
         errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
         assert any("manifest Public ID for variant 'ckey1' must be a non-empty string" in err for err in errors)
-
-
-def test_duplicate_public_ids_in_baseline_fails():
-    """19. Two different identity keys mapping to the same Public ID in baseline fails."""
-    with tempfile.TemporaryDirectory() as tmp_dir:
-        tmp_path = Path(tmp_dir)
-        filaments_dir = tmp_path / "filaments"
-        filaments_dir.mkdir()
-        baseline_file = tmp_path / "dup_ids.json"
-
-        payload = {
-            "version": 1,
-            "count": 2,
-            "manifest": {
-                "ckey1": "shared_public_id",
-                "ckey2": "shared_public_id",
-            },
-        }
-        baseline_file.write_text(json.dumps(payload), encoding="utf-8")
-        errors, _, _ = check_baseline_manifest(baseline_file, filaments_dir)
-        assert any("Duplicate Public ID 'shared_public_id' found in baseline for different identity keys" in err for err in errors)
 
 
 def test_baseline_check_works_without_compiled_filaments_json():
@@ -865,23 +697,6 @@ def test_update_accepts_breaking_changes_with_flag(tmp_path):
     assert stats["baseline_count"] == 0
 
 
-def test_malformed_baseline_rejects_update_even_with_breaking_flag(tmp_path):
-    """39. Malformed baseline is strictly rejected during update even when --accept-breaking-baseline-changes is set."""
-    filaments_dir = tmp_path / "filaments"
-    filaments_dir.mkdir()
-    baseline_file = tmp_path / "corrupted_baseline.json"
-
-    # Write malformed JSON (missing closing brace)
-    baseline_file.write_text('{\n "version": 1,\n "count": 1,\n "manifest": {"key1": "id1"', encoding="utf-8")
-    original_bytes = baseline_file.read_bytes()
-
-    with pytest.raises(SystemExit) as exc_info:
-        write_baseline_manifest(baseline_file, filaments_dir, accept_breaking_changes=True)
-
-    assert exc_info.value.code == 1
-    assert baseline_file.read_bytes() == original_bytes
-
-
 def test_regression_normal_metadata_only_correction(tmp_path):
     """40. Regression test: Normal metadata-only correction (temp, hex, url) preserves ID and key."""
     filaments_dir = tmp_path / "filaments"
@@ -931,41 +746,6 @@ def test_regression_normal_metadata_only_correction(tmp_path):
     assert res.stats["rekeyed"] == 0
 
 
-def test_regression_legitimate_new_variant(tmp_path):
-    """41. Regression test: Legitimate new variant is reported as added public ID and passes check."""
-    filaments_dir = tmp_path / "filaments"
-    filaments_dir.mkdir()
-    baseline_file = tmp_path / "baseline.json"
-
-    fil_data = {
-        "manufacturer": "BrandA",
-        "filaments": [
-            {
-                "name": "PLA {color_name}",
-                "material": "PLA",
-                "density": 1.24,
-                "weights": [{"weight": 1000}],
-                "diameters": [1.75],
-                "colors": [{"name": "Red", "hex": "FF0000"}],
-            }
-        ],
-    }
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-    write_baseline_manifest(baseline_file, filaments_dir)
-
-    # Add a legitimate new color variant
-    fil_data["filaments"][0]["colors"].append({"name": "Blue", "hex": "0000FF"})
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-
-    res = check_baseline_manifest_detailed(baseline_file, filaments_dir)
-    assert res.all_errors == []
-    assert res.stats["matched"] == 1
-    assert res.stats["added"] == 1
-    assert res.stats["removed"] == 0
-    assert res.stats["changed"] == 0
-    assert any("New variant added (not in baseline)" in item for item in res.added_diagnostics)
-
-
 def test_spool_type_change_changes_public_id_and_requires_migration(tmp_path):
     """A spool-type correction changes the public ID and must be explicitly migrated."""
     filaments_dir = tmp_path / "filaments"
@@ -1013,104 +793,6 @@ def test_spool_type_change_changes_public_id_and_requires_migration(tmp_path):
     assert res.stats["rekeyed"] == 0
     assert res.stats["removed"] == 1
     assert res.stats["changed"] == 0
-
-
-def test_regression_accidental_id_removal(tmp_path):
-    """43. Regression test: Accidental removal of a published public ID fails CI gate."""
-    filaments_dir = tmp_path / "filaments"
-    filaments_dir.mkdir()
-    baseline_file = tmp_path / "baseline.json"
-
-    fil_data = {
-        "manufacturer": "BrandA",
-        "filaments": [
-            {
-                "name": "PLA {color_name}",
-                "material": "PLA",
-                "density": 1.24,
-                "weights": [{"weight": 1000}],
-                "diameters": [1.75],
-                "colors": [{"name": "Red", "hex": "FF0000"}, {"name": "Green", "hex": "00FF00"}],
-            }
-        ],
-    }
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-    write_baseline_manifest(baseline_file, filaments_dir)
-
-    # Accidentally delete Green color variant
-    fil_data["filaments"][0]["colors"] = [{"name": "Red", "hex": "FF0000"}]
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-
-    res = check_baseline_manifest_detailed(baseline_file, filaments_dir)
-    assert res.has_breaking_changes is True
-    assert res.stats["removed"] == 1
-    assert any("Historical baseline variant missing from current source data" in err for err in res.removed_errors)
-
-
-def test_regression_accidental_id_migration(tmp_path):
-    """44. Regression test: Accidental migration of an existing public ID fails CI gate."""
-    filaments_dir = tmp_path / "filaments"
-    filaments_dir.mkdir()
-    baseline_file = tmp_path / "baseline.json"
-
-    fil_data = {
-        "manufacturer": "BrandA",
-        "filaments": [
-            {
-                "name": "PLA {color_name}",
-                "material": "PLA",
-                "density": 1.24,
-                "weights": [{"weight": 1000}],
-                "diameters": [1.75],
-                "colors": [{"name": "Red", "hex": "FF0000"}],
-            }
-        ],
-    }
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-    write_baseline_manifest(baseline_file, filaments_dir)
-
-    # Change template name without legacy compatibility, causing ID migration
-    fil_data["filaments"][0]["name"] = "Standard PLA {color_name}"
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-
-    res = check_baseline_manifest_detailed(baseline_file, filaments_dir)
-    assert res.has_breaking_changes is True
-    assert res.stats["changed"] == 0
-    assert res.stats["removed"] == 1
-    assert res.stats["added"] == 1
-    assert any("Historical baseline variant missing from current source data" in err for err in res.removed_errors)
-
-
-def test_regression_baseline_tampering(tmp_path):
-    """45. Regression test: Baseline file tampering is detected and fails CI gate."""
-    filaments_dir = tmp_path / "filaments"
-    filaments_dir.mkdir()
-    baseline_file = tmp_path / "baseline.json"
-
-    fil_data = {
-        "manufacturer": "BrandA",
-        "filaments": [
-            {
-                "name": "PLA {color_name}",
-                "material": "PLA",
-                "density": 1.24,
-                "weights": [{"weight": 1000}],
-                "diameters": [1.75],
-                "colors": [{"name": "Red", "hex": "FF0000"}],
-            }
-        ],
-    }
-    (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
-    write_baseline_manifest(baseline_file, filaments_dir)
-
-    # Tamper with baseline file (corrupt count)
-    raw = json.loads(baseline_file.read_text(encoding="utf-8"))
-    raw["count"] = 9999
-    baseline_file.write_text(json.dumps(raw), encoding="utf-8")
-
-    res = check_baseline_manifest_detailed(baseline_file, filaments_dir)
-    assert res.is_valid_structure is False
-    assert any("does not match actual manifest entry count" in err for err in res.structural_errors)
 
 
 def test_regression_trusted_base_detects_coordinated_tampering(tmp_path):

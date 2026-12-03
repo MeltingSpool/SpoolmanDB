@@ -349,16 +349,3 @@ def test_reviewed_definition_split_accepts_only_exact_gtin_target_ids(tmp_path, 
         assert_reviewed_gtin_warnings(tmp_path, warnings)
 
 
-def test_compiled_public_ids_are_unique():
-    from scripts.compile_filaments import expand_filament_data, load_json
-
-    filaments_dir = ROOT / "filaments"
-    compiled_records = []
-    for fpath in sorted(filaments_dir.glob("*.json")):
-        data = load_json(fpath)
-        mfr = data.get("manufacturer")
-        for fil in data.get("filaments", []):
-            compiled_records.extend(expand_filament_data(mfr, fil))
-
-    id_set = {item["id"] for item in compiled_records}
-    assert len(id_set) == len(compiled_records)

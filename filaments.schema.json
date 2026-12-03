@@ -519,12 +519,14 @@
           "sds_url": {
             "$comment": "Link to the Safety Data Sheet (SDS).",
             "type": "string",
-            "format": "uri"
+            "format": "uri",
+            "pattern": "^https?://"
           },
           "tds_url": {
             "$comment": "Link to the Technical Data Sheet (TDS).",
             "type": "string",
-            "format": "uri"
+            "format": "uri",
+            "pattern": "^https?://"
           }
         }
       }

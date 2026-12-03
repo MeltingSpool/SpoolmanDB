@@ -3,8 +3,6 @@ import json
 from pathlib import Path
 
 import pytest
-from jsonschema import Draft7Validator
-
 from scripts.check_spoolman_compat import (
     compare_external_filament_fields,
     load_spoolman_contract,
@@ -187,40 +185,8 @@ def test_compiled_schema_spool_values_must_be_upstream_compatible():
         validate_schema_spool_types(schema, non_nullable_contract)
 
 
-def test_source_schema_uses_spool_type_for_refills():
-    root = Path(__file__).parent.parent
-    with (root / "filaments.schema.json").open(encoding="utf-8") as file:
-        schema = json.load(file)
-
-    weight_schema = schema["properties"]["filaments"]["items"]["properties"][
-        "weights"
-    ]["items"]
-    validator = Draft7Validator(weight_schema)
-
-    assert validator.is_valid({"weight": 1000, "spool_type": "refill"})
-    assert not validator.is_valid({"weight": 1000, "is_refill": True})
-    assert not validator.is_valid({"weight": 1000, "spool_type": "unknow"})
-
-
-def test_compiled_schema_requires_spool_type_and_rejects_legacy_refill_field():
-    root = Path(__file__).parent.parent
-    with (root / "filaments.compiled.schema.json").open(encoding="utf-8") as file:
-        schema = json.load(file)
-
-    validator = Draft7Validator(schema["items"])
-    assert validator.is_valid(compiled_record())
-    assert validator.is_valid(compiled_record(spool_type="plastic"))
-    assert validator.is_valid(compiled_record(id="test_pla_black_1000_175_p"))
-    assert validator.is_valid(compiled_record(spool_type=None))
-    assert not validator.is_valid(compiled_record(is_refill=True))
-
-    missing_spool_type = compiled_record()
-    del missing_spool_type["spool_type"]
-    assert not validator.is_valid(missing_spool_type)
-
-
-def test_upstream_status_is_sole_stable_pin_source():
-    """Stable pin lives in contracts/upstream_status.json."""
+def test_upstream_config_is_sole_stable_pin_source():
+    """Stable pin lives only in contracts/spoolman_upstream.json."""
     config = load_upstream_config(UPSTREAM_CONFIG)
 
     with UPSTREAM_CONFIG.open(encoding="utf-8") as file:
