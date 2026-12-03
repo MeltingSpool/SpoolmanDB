@@ -26,28 +26,28 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "B0CJLR62MF"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFF200",
-          "codes": [
+          "sku": [
             "B0CJM935VF"
           ]
         },
         {
           "name": "Red",
           "hex": "ED1C24",
-          "codes": [
+          "sku": [
             "B0CJM4DTFL"
           ]
         },
         {
           "name": "Blue",
           "hex": "005FE8",
-          "codes": [
+          "sku": [
             "B0CJM8WTT7"
           ]
         }
@@ -80,35 +80,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "B0C7G7YRVK"
           ]
         },
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "B0C7G8Z1Y9"
           ]
         },
         {
           "name": "Grey",
           "hex": "7F7F7F",
-          "codes": [
+          "sku": [
             "B0C7G5L66D"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFF200",
-          "codes": [
+          "sku": [
             "B0C7G7Q154"
           ]
         },
         {
           "name": "Blue",
           "hex": "005FE8",
-          "codes": [
+          "sku": [
             "B0C7G55M6M"
           ]
         },
@@ -144,7 +144,7 @@
         {
           "name": "Black",
           "hex": "212322",
-          "codes": [
+          "sku": [
             "B0C7RCM75G"
           ]
         },
@@ -163,14 +163,14 @@
         {
           "name": "Red",
           "hex": "D15B51",
-          "codes": [
+          "sku": [
             "B0C7RBV438"
           ]
         },
         {
           "name": "Blue",
           "hex": "005FE8",
-          "codes": [
+          "sku": [
             "B0C7RDV36B"
           ]
         },
@@ -178,7 +178,7 @@
           "name": "Clear",
           "hex": "00FFFFFF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "B0C7RDGYB5"
           ]
         }
@@ -211,42 +211,42 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "B0D97L4PNB"
           ]
         },
         {
           "name": "Water Green",
           "hex": "8FD4B4",
-          "codes": [
+          "sku": [
             "B0D97N8J7Q"
           ]
         },
         {
           "name": "Light Pink",
           "hex": "E5A6B7",
-          "codes": [
+          "sku": [
             "B0D97MP4Q6"
           ]
         },
         {
           "name": "Goose Yellow",
           "hex": "F5E868",
-          "codes": [
+          "sku": [
             "B0D97MSJCT"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "B0D97P2HTX"
           ]
         },
         {
           "name": "Pink Blue",
           "hex": "9B8EC4",
-          "codes": [
+          "sku": [
             "B0D97ML822"
           ]
         }
@@ -284,7 +284,7 @@
             "005FE8",
             "C21E56"
           ],
-          "codes": [
+          "sku": [
             "B0BFLPR3B6"
           ]
         },
@@ -294,7 +294,7 @@
             "7F00FF",
             "FFF200"
           ],
-          "codes": [
+          "sku": [
             "B0BFLR9SBY"
           ]
         },
@@ -304,7 +304,7 @@
             "D5983E",
             "ED1C24"
           ],
-          "codes": [
+          "sku": [
             "B0BFLRVBJS"
           ]
         },
@@ -314,7 +314,7 @@
             "A6A9AA",
             "1B3A6B"
           ],
-          "codes": [
+          "sku": [
             "B0BFM1WCTH"
           ]
         },
@@ -324,7 +324,7 @@
             "005FE8",
             "22B14C"
           ],
-          "codes": [
+          "sku": [
             "B0BFM1S8MH"
           ]
         },
@@ -334,7 +334,7 @@
             "D5983E",
             "C21E56"
           ],
-          "codes": [
+          "sku": [
             "B0BFLR4W3H"
           ]
         }
@@ -373,7 +373,7 @@
             "ED1C24",
             "22B14C"
           ],
-          "codes": [
+          "sku": [
             "B0BFLW7K4D"
           ]
         },
@@ -384,7 +384,7 @@
             "7F00FF",
             "FFF200"
           ],
-          "codes": [
+          "sku": [
             "B0BFLX8KHW"
           ]
         },
@@ -395,7 +395,7 @@
             "22B14C",
             "FF7F27"
           ],
-          "codes": [
+          "sku": [
             "B0BFLX3FNZ"
           ]
         },
@@ -406,7 +406,7 @@
             "B36A51",
             "000000"
           ],
-          "codes": [
+          "sku": [
             "B0BFLXG5YF"
           ]
         },
@@ -417,7 +417,7 @@
             "A6A9AA",
             "B36A51"
           ],
-          "codes": [
+          "sku": [
             "B0BFLVCPHS"
           ]
         }
@@ -458,7 +458,7 @@
             "00BCD4",
             "1A237E"
           ],
-          "codes": [
+          "sku": [
             "B0C7ZGTGD3"
           ]
         },
@@ -471,7 +471,7 @@
             "81D4FA",
             "E1BEE7"
           ],
-          "codes": [
+          "sku": [
             "B0C7ZFLJ8D"
           ]
         },
@@ -484,7 +484,7 @@
             "33691E",
             "689F38"
           ],
-          "codes": [
+          "sku": [
             "B0C7ZDB2ZZ"
           ]
         },
@@ -528,7 +528,7 @@
         {
           "name": "Beige",
           "hex": "DD9268",
-          "codes": [
+          "sku": [
             "B0D97P1Z47"
           ]
         },
@@ -566,7 +566,7 @@
           "name": "Marble",
           "hex": "C2C0BA",
           "pattern": "marble",
-          "codes": [
+          "sku": [
             "B0D97QFJLM"
           ]
         }

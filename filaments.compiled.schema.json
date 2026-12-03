@@ -170,7 +170,7 @@
       "glow": {
         "type": "boolean"
       },
-      "codes": {
+      "sku": {
         "type": [
           "array",
           "null"

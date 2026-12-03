@@ -27,7 +27,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175B1-DE",
             "HJ-Hyper PLA-175B1-US"
           ],
@@ -35,7 +35,7 @@
         },
         {
           "name": "Blue",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175U1-DE",
             "HJ-Hyper PLA-175U1-US"
           ],
@@ -43,7 +43,7 @@
         },
         {
           "name": "Cold White",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175CW1-DE",
             "HJ-Hyper PLA-175CW1-US"
           ],
@@ -51,7 +51,7 @@
         },
         {
           "name": "Fire Engine Red",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175FR1-DE",
             "HJ-Hyper PLA-175FR1-US"
           ],
@@ -59,7 +59,7 @@
         },
         {
           "name": "Green",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175G1-DE",
             "HJ-Hyper PLA-175G1-US"
           ],
@@ -67,7 +67,7 @@
         },
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175H1-DE",
             "HJ-Hyper PLA-175H1-US"
           ],
@@ -75,7 +75,7 @@
         },
         {
           "name": "Light Blue",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175LU1-DE",
             "HJ-Hyper PLA-175LU1-US"
           ],
@@ -83,7 +83,7 @@
         },
         {
           "name": "Light Gray",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175LH1-DE",
             "HJ-Hyper PLA-175LH1-US"
           ],
@@ -91,7 +91,7 @@
         },
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175O1-DE",
             "HJ-Hyper PLA-175O1-US"
           ],
@@ -99,7 +99,7 @@
         },
         {
           "name": "Pink",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175P1-DE",
             "HJ-Hyper PLA-175P1-US"
           ],
@@ -107,7 +107,7 @@
         },
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175Z1-DE",
             "HJ-Hyper PLA-175Z1-US"
           ],
@@ -115,7 +115,7 @@
         },
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175S1-DE",
             "HJ-Hyper PLA-175S1-US"
           ],
@@ -123,7 +123,7 @@
         },
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "HJ-Hyper PLA-175W1-DE",
             "HJ-Hyper PLA-175W1-US"
           ],
@@ -157,7 +157,7 @@
       "colors": [
         {
           "name": "Flame",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175FL1-US"
           ],
           "hexes": [
@@ -168,7 +168,7 @@
         },
         {
           "name": "Galaxy",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175GA1-US"
           ],
           "hexes": [
@@ -179,7 +179,7 @@
         },
         {
           "name": "Glacier",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175TBW1-US"
           ],
           "hexes": [
@@ -190,7 +190,7 @@
         },
         {
           "name": "Late Autumn",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175LA1-US"
           ],
           "hexes": [
@@ -202,7 +202,7 @@
         },
         {
           "name": "Maple Leaf",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175MF1-US"
           ],
           "hexes": [
@@ -214,7 +214,7 @@
         },
         {
           "name": "Nebulae",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175TBP1-US"
           ],
           "hexes": [
@@ -225,7 +225,7 @@
         },
         {
           "name": "Prairie",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175TBG1-US"
           ],
           "hexes": [
@@ -236,7 +236,7 @@
         },
         {
           "name": "Wheat Field",
-          "codes": [
+          "sku": [
             "HJ-PLA-CrystalRainbow-175WF1-US"
           ],
           "hexes": [
@@ -275,7 +275,7 @@
       "colors": [
         {
           "name": "Almond Yellow",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175Y1KG-DE",
             "HJ-Matte PLA-175Y1KG-US"
           ],
@@ -283,7 +283,7 @@
         },
         {
           "name": "Dark Grey",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175DH1KG-DE",
             "HJ-Matte PLA-175DH1KG-US"
           ],
@@ -291,7 +291,7 @@
         },
         {
           "name": "Deep Black",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175DP1KG-DE",
             "HJ-Matte PLA-175DP1KG-US"
           ],
@@ -299,7 +299,7 @@
         },
         {
           "name": "Light Blue",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175LU1KG-DE",
             "HJ-Matte PLA-175LU1KG-US"
           ],
@@ -307,7 +307,7 @@
         },
         {
           "name": "Light Khaki",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175LK1KG-DE",
             "HJ-Matte PLA-175LK1KG-US"
           ],
@@ -315,7 +315,7 @@
         },
         {
           "name": "Milky White",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175NW1KG-DE",
             "HJ-Matte PLA-175NW1KG-US"
           ],
@@ -323,7 +323,7 @@
         },
         {
           "name": "Mint Green",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175MG1KG-DE",
             "HJ-Matte PLA-175MG1KG-US"
           ],
@@ -331,7 +331,7 @@
         },
         {
           "name": "Morandi Purple",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175Z1KG-DE",
             "HJ-Matte PLA-175Z1KG-US"
           ],
@@ -339,7 +339,7 @@
         },
         {
           "name": "Peach Pink",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175P1KG-DE",
             "HJ-Matte PLA-175P1KG-US"
           ],
@@ -347,7 +347,7 @@
         },
         {
           "name": "Tangerine",
-          "codes": [
+          "sku": [
             "HJ-Matte PLA-175O1KG-DE",
             "HJ-Matte PLA-175O1KG-US"
           ],
@@ -382,70 +382,70 @@
       "colors": [
         {
           "name": "Blue",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SU1KG-US"
           ],
           "hex": "000CBF"
         },
         {
           "name": "Green",
-          "codes": [
+          "sku": [
             "HJ-PETG-175G1KG-US"
           ],
           "hex": "10D059"
         },
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SN1KG-US"
           ],
           "hex": "E1D9E8"
         },
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SO1KG-US"
           ],
           "hex": "FE7B04"
         },
         {
           "name": "Solid Black",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SB1KG-US-001"
           ],
           "hex": "171719"
         },
         {
           "name": "Solid Blue",
-          "codes": [
+          "sku": [
             "HJ-PETG-175U1KG-US"
           ],
           "hex": "1A3373"
         },
         {
           "name": "Solid Grey",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SH1KG-US-001"
           ],
           "hex": "707588"
         },
         {
           "name": "Solid Red",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SR1KG-US"
           ],
           "hex": "FD5958"
         },
         {
           "name": "Solid Silver",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SS1KG-US"
           ],
           "hex": "D6DBDE"
         },
         {
           "name": "Solid White",
-          "codes": [
+          "sku": [
             "HJ-PETG-175SW1KG-US-001"
           ],
           "hex": "FCFAFF"
@@ -478,70 +478,70 @@
       "colors": [
         {
           "name": "Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175U1KG-US"
           ],
           "hex": "1E3E93"
         },
         {
           "name": "Fire Engine Red",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175FR1KG-US"
           ],
           "hex": "93181D"
         },
         {
           "name": "Green",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175G1KG-US"
           ],
           "hex": "0E2B31"
         },
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175B1KG-US"
           ],
           "hex": "111112"
         },
         {
           "name": "Cold White",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175CW1KG-US"
           ],
           "hex": "F5F5F8"
         },
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175H1KG-US"
           ],
           "hex": "888889"
         },
         {
           "name": "Red",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175R1KG-US"
           ],
           "hex": "FF443B"
         },
         {
           "name": "Very Peri",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175F1KG-US"
           ],
           "hex": "6A74CB"
         },
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175W1KG-US"
           ],
           "hex": "FBEDE6"
         },
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "HJ-PLA Lite-175Y1KG-US"
           ],
           "hex": "FEEC01"
@@ -574,14 +574,14 @@
       "colors": [
         {
           "name": "Beige",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175BG1-US"
           ],
           "hex": "F1D0B3"
         },
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175B1KG -DE",
             "HJ-PLA Pro-175B1KG -US"
           ],
@@ -589,7 +589,7 @@
         },
         {
           "name": "Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175U1KG -DE",
             "HJ-PLA Pro-175U1KG -US"
           ],
@@ -597,14 +597,14 @@
         },
         {
           "name": "Bone White",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175BW1"
           ],
           "hex": "D8C9A2"
         },
         {
           "name": "Brown",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175C1",
             "HJ-PLA Pro-175C1-DE"
           ],
@@ -612,7 +612,7 @@
         },
         {
           "name": "Cold White",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175W1KG -DE",
             "HJ-PLA Pro-175W1KG -US"
           ],
@@ -620,14 +620,14 @@
         },
         {
           "name": "Green",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175G1-US"
           ],
           "hex": "11454B"
         },
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175H1KG -DE",
             "HJ-PLA Pro-175H1KG -US"
           ],
@@ -635,14 +635,14 @@
         },
         {
           "name": "Light Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175D1-US"
           ],
           "hex": "3CD0F9"
         },
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175O1-DE",
             "HJ-PLA Pro-175O1-US"
           ],
@@ -650,14 +650,14 @@
         },
         {
           "name": "Peak Green",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175V1"
           ],
           "hex": "4BCB42"
         },
         {
           "name": "Pink",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175P1-DE",
             "HJ-PLA Pro-175P1-US"
           ],
@@ -665,14 +665,14 @@
         },
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175Z1-US"
           ],
           "hex": "843C9F"
         },
         {
           "name": "Red",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175R1KG -DE",
             "HJ-PLA Pro-175R1KG -US"
           ],
@@ -680,7 +680,7 @@
         },
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175S1-US",
             "HJ-PLA Pro-175S1KG -US"
           ],
@@ -688,7 +688,7 @@
         },
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "HJ-PLA Pro-175Y1-DE",
             "HJ-PLA Pro-175Y1-US"
           ],
@@ -722,49 +722,49 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175B1KG-US"
           ],
           "hex": "191A1C"
         },
         {
           "name": "Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175U1KG-US"
           ],
           "hex": "043A86"
         },
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175H1KG-US"
           ],
           "hex": "A09DA6"
         },
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175O1KG-US"
           ],
           "hex": "FE6E37"
         },
         {
           "name": "Red",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175R1KG-US"
           ],
           "hex": "F8211E"
         },
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175W1KG-US"
           ],
           "hex": "ECEBE7"
         },
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "HJ-PLA HS-175Y1KG-US"
           ],
           "hex": "FEBF24"
@@ -797,7 +797,7 @@
       "colors": [
         {
           "name": "Black & Gold",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175BG1-US"
           ],
           "hexes": [
@@ -808,7 +808,7 @@
         },
         {
           "name": "Black & Green",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175BE1-US"
           ],
           "hexes": [
@@ -819,7 +819,7 @@
         },
         {
           "name": "Black & Purple",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175BP1-US"
           ],
           "hexes": [
@@ -830,7 +830,7 @@
         },
         {
           "name": "Black & Red",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175BR1-US"
           ],
           "hexes": [
@@ -841,7 +841,7 @@
         },
         {
           "name": "Blue & Green",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175LG1-US"
           ],
           "hexes": [
@@ -852,7 +852,7 @@
         },
         {
           "name": "Blue & Purple",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175LP1-US"
           ],
           "hexes": [
@@ -863,7 +863,7 @@
         },
         {
           "name": "Blue & Silver",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175LS1-US"
           ],
           "hexes": [
@@ -874,7 +874,7 @@
         },
         {
           "name": "Gold & Silver",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175GS1-US"
           ],
           "hexes": [
@@ -885,7 +885,7 @@
         },
         {
           "name": "Purple & Gold",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175PD1-US"
           ],
           "hexes": [
@@ -896,7 +896,7 @@
         },
         {
           "name": "Purple & Green",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175PG1-US"
           ],
           "hexes": [
@@ -907,7 +907,7 @@
         },
         {
           "name": "Red & Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175RL1-US"
           ],
           "hexes": [
@@ -918,7 +918,7 @@
         },
         {
           "name": "Red & Gold",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175RG1-US"
           ],
           "hexes": [
@@ -929,7 +929,7 @@
         },
         {
           "name": "Red & Green",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMagic-175RE1-US"
           ],
           "hexes": [
@@ -968,7 +968,7 @@
       "colors": [
         {
           "name": "Black-Red-Gold",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175BRG1-US"
           ],
           "hexes": [
@@ -980,7 +980,7 @@
         },
         {
           "name": "Blue-Green-Orange",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175LOG1-US"
           ],
           "hexes": [
@@ -992,7 +992,7 @@
         },
         {
           "name": "Blue-Purple-Red",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175LPR1-US"
           ],
           "hexes": [
@@ -1004,7 +1004,7 @@
         },
         {
           "name": "Gold-Silver-Copper",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175GSO1-US"
           ],
           "hexes": [
@@ -1016,7 +1016,7 @@
         },
         {
           "name": "Red-Gold-Purple",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175RGP1-US"
           ],
           "hexes": [
@@ -1028,7 +1028,7 @@
         },
         {
           "name": "Red-Green-Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175RGL1-US"
           ],
           "hexes": [
@@ -1040,7 +1040,7 @@
         },
         {
           "name": "Red-Yellow-Blue",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkMystic-175RYB1-US"
           ],
           "hexes": [
@@ -1080,7 +1080,7 @@
       "colors": [
         {
           "name": "Blue",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175U1-DE",
             "HJ-Silk PLA-175U1-US"
           ],
@@ -1088,7 +1088,7 @@
         },
         {
           "name": "Bronze",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175BR1-DE",
             "HJ-Silk PLA-175BR1-US"
           ],
@@ -1096,7 +1096,7 @@
         },
         {
           "name": "Copper",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175CO1KG-DE-001",
             "HJ-Silk PLA-175CO1KG-US-001"
           ],
@@ -1104,14 +1104,14 @@
         },
         {
           "name": "Gold",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175J1KG-US-001"
           ],
           "hex": "FEBE26"
         },
         {
           "name": "Green",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175G1-DE",
             "HJ-Silk PLA-175G1-US"
           ],
@@ -1119,28 +1119,28 @@
         },
         {
           "name": "Pink",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175P1-US"
           ],
           "hex": "F0B5C2"
         },
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175Z1-US"
           ],
           "hex": "854193"
         },
         {
           "name": "Red",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175R1-US"
           ],
           "hex": "BB1210"
         },
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175S1KG-DE-001",
             "HJ-Silk PLA-175S1KG-US-001"
           ],
@@ -1148,7 +1148,7 @@
         },
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "HJ-Silk PLA-175W1-US"
           ],
           "hex": "E5E7EB"
@@ -1182,7 +1182,7 @@
       "colors": [
         {
           "name": "Blood Orange",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175BN1-US"
           ],
           "hexes": [
@@ -1194,7 +1194,7 @@
         },
         {
           "name": "Coral Reef",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175CF1-US"
           ],
           "hexes": [
@@ -1206,7 +1206,7 @@
         },
         {
           "name": "Fiery Rose",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175LS1-US"
           ],
           "hexes": [
@@ -1217,7 +1217,7 @@
         },
         {
           "name": "Ivy",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175IV1-US"
           ],
           "hexes": [
@@ -1229,7 +1229,7 @@
         },
         {
           "name": "Lavender",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175LD1-US"
           ],
           "hexes": [
@@ -1241,7 +1241,7 @@
         },
         {
           "name": "Macaron",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175RBA1-US"
           ],
           "hexes": [
@@ -1253,7 +1253,7 @@
         },
         {
           "name": "Tulipa",
-          "codes": [
+          "sku": [
             "HJ-PLA-SilkRainbow-175TU1-US"
           ],
           "hexes": [
@@ -1293,14 +1293,14 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "HJ-TPU-95A175B1"
           ],
           "hex": "000000"
         },
         {
           "name": "Clear",
-          "codes": [
+          "sku": [
             "HJ-TPU-95A175N1"
           ],
           "hex": "E7E6E4",
@@ -1308,14 +1308,14 @@
         },
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "HJ-TPU-95A175H1"
           ],
           "hex": "A0A4A7"
         },
         {
           "name": "Transparent Blue",
-          "codes": [
+          "sku": [
             "HJ-TPU-95A175GU1"
           ],
           "hex": "1094E7",
@@ -1323,7 +1323,7 @@
         },
         {
           "name": "Transparent Red",
-          "codes": [
+          "sku": [
             "HJ-TPU-95A175GR1"
           ],
           "hex": "D21112",
@@ -1331,7 +1331,7 @@
         },
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "HJ-TPU-95A175W1"
           ],
           "hex": "FFFFFF"
@@ -1364,7 +1364,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "HJ-Wood PLA-175N1"
           ],
           "hex": "F0DBA6"

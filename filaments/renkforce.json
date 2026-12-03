@@ -23,7 +23,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-6838912"
           ],
           "eans": [
@@ -33,7 +33,7 @@
         {
           "name": "Ecru",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "RF-6838914"
           ],
           "eans": [
@@ -43,7 +43,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "RF-6838916"
           ],
           "eans": [
@@ -78,7 +78,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-4738584"
           ],
           "eans": [
@@ -113,7 +113,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-6838910"
           ],
           "eans": [
@@ -148,7 +148,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-4738592"
           ],
           "eans": [
@@ -183,7 +183,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-6838904"
           ],
           "eans": [
@@ -193,7 +193,7 @@
         {
           "name": "Ecru",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "RF-6838906"
           ],
           "eans": [
@@ -203,7 +203,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "RF-6838908"
           ],
           "eans": [
@@ -242,7 +242,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-6838918"
           ],
           "eans": [
@@ -278,7 +278,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-5771490"
           ],
           "eans": [
@@ -313,7 +313,7 @@
         {
           "name": "Rainbow",
           "hex": "FF00FF",
-          "codes": [
+          "sku": [
             "RF-6838890"
           ],
           "eans": [
@@ -348,7 +348,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-5771478"
           ],
           "eans": [
@@ -387,7 +387,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-6838892"
           ],
           "eans": [
@@ -397,7 +397,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "RF-6855450"
           ],
           "eans": [
@@ -407,7 +407,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "RF-6838902"
           ],
           "eans": [
@@ -443,7 +443,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-4511188"
           ],
           "eans": [
@@ -453,7 +453,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "RF-4511194"
           ],
           "eans": [
@@ -463,7 +463,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "RF-4511198"
           ],
           "eans": [
@@ -473,7 +473,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "RF-4511192"
           ],
           "eans": [
@@ -483,7 +483,7 @@
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "RF-4511208"
           ],
           "eans": [
@@ -493,7 +493,7 @@
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "RF-4511210"
           ],
           "eans": [
@@ -503,7 +503,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "RF-4511196"
           ],
           "eans": [
@@ -513,7 +513,7 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "RF-4511204"
           ],
           "eans": [
@@ -524,7 +524,7 @@
           "name": "Transparent",
           "hex": "FFFFFF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "RF-4511200"
           ],
           "eans": [
@@ -534,7 +534,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "RF-4511190"
           ],
           "eans": [
@@ -544,7 +544,7 @@
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "RF-4511202"
           ],
           "eans": [
@@ -579,7 +579,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RF-4511228"
           ],
           "eans": [
@@ -589,7 +589,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "RF-4511230"
           ],
           "eans": [

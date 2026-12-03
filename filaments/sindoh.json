@@ -20,14 +20,14 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DP200PWH-RQ"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DP200PBK-RQ"
           ]
         },
@@ -82,7 +82,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DP200AWH-RQ"
           ]
         },
@@ -161,14 +161,14 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "REF3DPFWH-R"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "REF3DPFBK-R"
           ]
         },

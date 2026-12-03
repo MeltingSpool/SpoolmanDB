@@ -28,7 +28,7 @@
           "name": "Transparent",
           "hex": "e8f4f8",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PETG.F.2.85.4.5kg"
           ]
         },
@@ -67,7 +67,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "CPX.KM.F.2.85.3.2k"
           ]
         }
@@ -99,7 +99,7 @@
         {
           "name": "Natural",
           "hex": "f5e6c8",
-          "codes": [
+          "sku": [
             "CPX.PP.F.2.85.3.5kg"
           ]
         }
@@ -131,7 +131,7 @@
         {
           "name": "Natural",
           "hex": "f5e6c8",
-          "codes": [
+          "sku": [
             "PL003#3.5"
           ]
         }

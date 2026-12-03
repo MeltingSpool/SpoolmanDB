@@ -21,56 +21,56 @@
         {
           "name": "Beige",
           "hex": "EDE8D0",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-112"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-101"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-104"
           ]
         },
         {
           "name": "Brown",
           "hex": "743824",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-110"
           ]
         },
         {
           "name": "Green",
           "hex": "2B9A84",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-105"
           ]
         },
         {
           "name": "Grey",
           "hex": "828282",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-107"
           ]
         },
         {
           "name": "Orange",
           "hex": "D0864C",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-108"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-103"
           ]
         },
@@ -78,21 +78,21 @@
           "name": "Transparent",
           "hex": "00FFFFFF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-111"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-102"
           ]
         },
         {
           "name": "Yellow",
           "hex": "DBFF80",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-106"
           ]
         },
@@ -103,7 +103,7 @@
         {
           "name": "Space Grey",
           "hex": "7E7E7E",
-          "codes": [
+          "sku": [
             "SPUK-EL-PTG-113"
           ]
         }
@@ -134,42 +134,42 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-101"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-102"
           ]
         },
         {
           "name": "Grey",
           "hex": "8f949b",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-108"
           ]
         },
         {
           "name": "Silver",
           "hex": "9f9f9f",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-110"
           ]
         },
         {
           "name": "Pink",
           "hex": "f9b0bd",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-111"
           ]
         },
         {
           "name": "Red",
           "hex": "ea140e",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-112"
           ]
         },
@@ -180,7 +180,7 @@
         {
           "name": "Blue",
           "hex": "2240af",
-          "codes": [
+          "sku": [
             "SPUK-EL-GRO-104"
           ]
         },
@@ -944,7 +944,7 @@
         {
           "name": "Beige",
           "hex": "f4e0b8",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-111"
           ]
         }
@@ -1011,7 +1011,7 @@
         {
           "name": "Ice Blue",
           "hex": "b3f3fd",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-110"
           ]
         }
@@ -1046,7 +1046,7 @@
         {
           "name": "Lavender Purple",
           "hex": "9d85d1",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-108"
           ]
         }
@@ -1081,7 +1081,7 @@
         {
           "name": "Mint Green",
           "hex": "dbebba",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-112"
           ]
         }
@@ -1116,7 +1116,7 @@
         {
           "name": "Navy Blue",
           "hex": "2d3f6f",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-104"
           ]
         }
@@ -1151,7 +1151,7 @@
         {
           "name": "Ruby Red",
           "hex": "bb2c2e",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-103"
           ]
         }
@@ -1186,7 +1186,7 @@
         {
           "name": "Sakura Pink",
           "hex": "f9c2d5",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-109"
           ]
         }
@@ -1221,7 +1221,7 @@
         {
           "name": "Slate Grey",
           "hex": "969799",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-107"
           ]
         }
@@ -1256,7 +1256,7 @@
         {
           "name": "Sunshine Yellow",
           "hex": "f7d863",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-106"
           ]
         }
@@ -1291,7 +1291,7 @@
         {
           "name": "Teal Green",
           "hex": "74cdc7",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-105"
           ]
         }
@@ -1358,21 +1358,21 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP01"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP02"
           ]
         },
         {
           "name": "Grey",
           "hex": "b5b7b8",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP03"
           ]
         },
@@ -1383,63 +1383,63 @@
         {
           "name": "Red",
           "hex": "ea140e",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP06"
           ]
         },
         {
           "name": "Orange",
           "hex": "fd7c18",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP08N"
           ]
         },
         {
           "name": "Yellow",
           "hex": "fef406",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP07"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "27b2d0",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-101"
           ]
         },
         {
           "name": "Space Grey",
           "hex": "5d5d5d",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-103"
           ]
         },
         {
           "name": "Purple",
           "hex": "603ba0",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-106"
           ]
         },
         {
           "name": "Sea Green",
           "hex": "1abc83",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-102"
           ]
         },
         {
           "name": "Wood Color",
           "hex": "b19870",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-108"
           ]
         },
         {
           "name": "Brown",
           "hex": "9e6a4b",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-109"
           ]
         }
@@ -1529,77 +1529,77 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-01"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-02"
           ]
         },
         {
           "name": "Grey",
           "hex": "b5b7b8",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-03"
           ]
         },
         {
           "name": "Green",
           "hex": "02e601",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-05"
           ]
         },
         {
           "name": "Blue",
           "hex": "2240af",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-04"
           ]
         },
         {
           "name": "Red",
           "hex": "ea140e",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-06"
           ]
         },
         {
           "name": "Yellow",
           "hex": "fef406",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-08"
           ]
         },
         {
           "name": "Orange",
           "hex": "fd7c18",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-07"
           ]
         },
         {
           "name": "Silver",
           "hex": "9f9f9f",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-09"
           ]
         },
         {
           "name": "Brown",
           "hex": "9e6a4b",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-11"
           ]
         },
         {
           "name": "Beige",
           "hex": "fee7bf",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-12"
           ]
         }
@@ -1739,42 +1739,42 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EL-ABS-001"
           ]
         },
         {
           "name": "Blue",
           "hex": "2240AF",
-          "codes": [
+          "sku": [
             "EL-ABS-005"
           ]
         },
         {
           "name": "Grey",
           "hex": "8F949B",
-          "codes": [
+          "sku": [
             "EL-ABS-004"
           ]
         },
         {
           "name": "Orange",
           "hex": "FD7C18",
-          "codes": [
+          "sku": [
             "EL-ABS-006"
           ]
         },
         {
           "name": "Red",
           "hex": "EA140E",
-          "codes": [
+          "sku": [
             "EL-ABS-003"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "EL-ABS-002"
           ]
         }
@@ -1946,14 +1946,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EL-EPC-001"
           ]
         },
         {
           "name": "Clear Black",
           "hex": "343432",
-          "codes": [
+          "sku": [
             "EL-EPC-003"
           ]
         },
@@ -1965,7 +1965,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "EL-EPC-002"
           ]
         }
@@ -2232,7 +2232,7 @@
         {
           "name": "Black",
           "hex": "0C0908",
-          "codes": [
+          "sku": [
             "EL-GCF-001"
           ]
         },
@@ -2264,7 +2264,7 @@
         {
           "name": "Black",
           "hex": "0C0908",
-          "codes": [
+          "sku": [
             "EL-GGF-001"
           ]
         },
@@ -2300,7 +2300,7 @@
         {
           "name": "Black",
           "hex": "0D162C",
-          "codes": [
+          "sku": [
             "EL-PLA-108"
           ]
         },
@@ -5356,14 +5356,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EL-PLA-N001"
           ]
         },
         {
           "name": "Red",
           "hex": "c12e1f",
-          "codes": [
+          "sku": [
             "EL-PLA-N002"
           ]
         },
@@ -5425,7 +5425,7 @@
         {
           "name": "Beige",
           "hex": "F4E0B8",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-111"
           ]
         }
@@ -5552,7 +5552,7 @@
         {
           "name": "Ice Blue",
           "hex": "B3F3FD",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-110"
           ]
         }
@@ -5586,7 +5586,7 @@
         {
           "name": "Lavender Purple",
           "hex": "9D85D1",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-108"
           ]
         }
@@ -5682,7 +5682,7 @@
         {
           "name": "Mint Green",
           "hex": "DBEBBA",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-112"
           ]
         }
@@ -5716,7 +5716,7 @@
         {
           "name": "Navy Blue",
           "hex": "2D3F6F",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-104"
           ]
         }
@@ -5781,7 +5781,7 @@
         {
           "name": "Ruby Red",
           "hex": "BB2C2E",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-103"
           ]
         }
@@ -5815,7 +5815,7 @@
         {
           "name": "Sakura Pink",
           "hex": "F9C2D5",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-109"
           ]
         }
@@ -5849,7 +5849,7 @@
         {
           "name": "Slate Grey",
           "hex": "969799",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-107"
           ]
         }
@@ -5883,7 +5883,7 @@
         {
           "name": "Sunshine Yellow",
           "hex": "F7D863",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-106"
           ]
         }
@@ -5917,7 +5917,7 @@
         {
           "name": "Teal Green",
           "hex": "74CDC7",
-          "codes": [
+          "sku": [
             "SPUK-EL-MAT-105"
           ]
         }
@@ -6146,7 +6146,7 @@
         {
           "name": "Beige",
           "hex": "F4E0B8",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-107"
           ]
         },
@@ -6161,7 +6161,7 @@
         {
           "name": "Pink",
           "hex": "F9B0BD",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-105"
           ]
         },
@@ -6169,7 +6169,7 @@
           "name": "Translucent",
           "hex": "F5F5F5",
           "translucent": true,
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-104"
           ]
         }
@@ -6200,84 +6200,84 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP01"
           ]
         },
         {
           "name": "Brown",
           "hex": "9E6A4B",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-109"
           ]
         },
         {
           "name": "Grey",
           "hex": "8F949B",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP03"
           ]
         },
         {
           "name": "Orange",
           "hex": "FD7C18",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP08N"
           ]
         },
         {
           "name": "Purple",
           "hex": "603BA0",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-106"
           ]
         },
         {
           "name": "Red",
           "hex": "EA140E",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP06"
           ]
         },
         {
           "name": "Sea Green",
           "hex": "08B690",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-102"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "32D0EC",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-101"
           ]
         },
         {
           "name": "Space Grey",
           "hex": "7E7E7E",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-103"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP02"
           ]
         },
         {
           "name": "Wood Color",
           "hex": "B19870",
-          "codes": [
+          "sku": [
             "SPUK-EL-PP-108"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FBEC07",
-          "codes": [
+          "sku": [
             "SPUK-EL-3D-PP07"
           ]
         }
@@ -6304,70 +6304,70 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-101"
           ]
         },
         {
           "name": "Blue",
           "hex": "2240AF",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-104"
           ]
         },
         {
           "name": "Burgundy Red",
           "hex": "9C2129",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-103"
           ]
         },
         {
           "name": "Green",
           "hex": "08E327",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-106"
           ]
         },
         {
           "name": "Grey",
           "hex": "8F949B",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-108"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "339BF7",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-105"
           ]
         },
         {
           "name": "Purple",
           "hex": "603BA0",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-109"
           ]
         },
         {
           "name": "Silver",
           "hex": "9F9F9F",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-110"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-102"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FBEC07",
-          "codes": [
+          "sku": [
             "SPUK-EL-PPR-107"
           ]
         }
@@ -6394,7 +6394,7 @@
         {
           "name": "Black",
           "hex": "161616",
-          "codes": [
+          "sku": [
             "EL-PLA-132"
           ]
         },
@@ -6493,77 +6493,77 @@
         {
           "name": "Beige",
           "hex": "F4E0B8",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-12"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-01"
           ]
         },
         {
           "name": "Blue",
           "hex": "2240AF",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-04"
           ]
         },
         {
           "name": "Brown",
           "hex": "9E6A4B",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-11"
           ]
         },
         {
           "name": "Green",
           "hex": "08E327",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-05"
           ]
         },
         {
           "name": "Grey",
           "hex": "8F949B",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-03"
           ]
         },
         {
           "name": "Orange",
           "hex": "FD7C18",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-07"
           ]
         },
         {
           "name": "Red",
           "hex": "EA140E",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-06"
           ]
         },
         {
           "name": "Silver",
           "hex": "9F9F9F",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-09"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-02"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FBEC07",
-          "codes": [
+          "sku": [
             "SPUK-EL-RPP-08"
           ]
         }
@@ -6635,21 +6635,21 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EL-RTP-001"
           ]
         },
         {
           "name": "Red",
           "hex": "EA140E",
-          "codes": [
+          "sku": [
             "EL-RTP-003"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "EL-RTP-002"
           ]
         }

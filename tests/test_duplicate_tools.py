@@ -96,7 +96,7 @@ def premium_catalog(root, material):
     definitions = json.loads(source.read_text())["filaments"]
     larger = {**definitions[0], "name": f"{material} Premium {{color_name}}", "material": material}
     smaller = {**definitions[1], "name": f"Premium {material} {{color_name}}", "material": material,
-               "colors": [{"name": "Gray", "hex": "999999", "codes": ["premium-gray-1kg"]}]}
+               "colors": [{"name": "Gray", "hex": "999999", "sku": ["premium-gray-1kg"]}]}
     source.write_text(json.dumps({"manufacturer": "Acme", "filaments": [larger, smaller]}))
     official_name = "Premium PET-G" if material == "PETG" else "Premium PLA"
     return {"official_names": {definition["name"]: {

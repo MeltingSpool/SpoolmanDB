@@ -89,7 +89,7 @@ The source files in `filaments/` are intentionally compact. Deployment expands t
 | `sds_url`               | optional | Safety Data Sheet URL.                                                                                                                                                                                                    |
 | `tds_url`               | optional | Technical Data Sheet URL.                                                                                                                                                                                                 |
 
-Color entries can override `finish`, `multi_color_direction`, `pattern`, `translucent`, and `glow` when a specific color differs from the product default. They can also include a `codes` array for manufacturer product codes, SKUs, or platform variant IDs and an `eans` array for all EAN/GTIN barcodes.
+Color entries can override `finish`, `multi_color_direction`, `pattern`, `translucent`, and `glow` when a specific color differs from the product default. They can also include a `sku` array for manufacturer product codes, SKUs, or platform variant IDs and an `eans` array for all EAN/GTIN barcodes.
 
 ### Display names and upstream compatibility
 

@@ -159,8 +159,8 @@ def test_audit_identifiers_classification():
             {
                 "name": "PLA Family A",
                 "colors": [
-                    {"name": "Red", "codes": ["SKU-SAME-FAM", "SKU-CROSS-FAM", "SKU-CROSS-MFR"]},
-                    {"name": "Blue", "codes": ["SKU-SAME-FAM"]},
+                    {"name": "Red", "sku": ["SKU-SAME-FAM", "SKU-CROSS-FAM", "SKU-CROSS-MFR"]},
+                    {"name": "Blue", "sku": ["SKU-SAME-FAM"]},
                 ],
             },
         ),
@@ -170,7 +170,7 @@ def test_audit_identifiers_classification():
             {
                 "name": "PETG Family B",
                 "colors": [
-                    {"name": "Green", "codes": ["SKU-CROSS-FAM"]},
+                    {"name": "Green", "sku": ["SKU-CROSS-FAM"]},
                 ],
             },
         ),
@@ -180,7 +180,7 @@ def test_audit_identifiers_classification():
             {
                 "name": "ABS Family C",
                 "colors": [
-                    {"name": "Black", "codes": ["SKU-CROSS-MFR"]},
+                    {"name": "Black", "sku": ["SKU-CROSS-MFR"]},
                 ],
             },
         ),
@@ -212,7 +212,7 @@ def test_run_physical_metadata_audit_synthetic(tmp_path: Path):
                         "diameters": [1.75],
                         "extruder_temp_range": [200, 220],
                         "bed_temp_range": [50, 60],
-                        "colors": [{"name": "Black", "hex": "000000", "codes": ["SKU-A1"]}],
+                        "colors": [{"name": "Black", "hex": "000000", "sku": ["SKU-A1"]}],
                     }
                 ],
             }
@@ -234,7 +234,7 @@ def test_run_physical_metadata_audit_synthetic(tmp_path: Path):
                         "diameters": [1.75],
                         "extruder_temp_range": [50, 60],
                         "bed_temp_range": [210, 230],
-                        "colors": [{"name": "White", "hex": "FFFFFF", "codes": ["SKU-A1"]}],
+                        "colors": [{"name": "White", "hex": "FFFFFF", "sku": ["SKU-A1"]}],
                     }
                 ],
             }

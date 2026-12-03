@@ -67,7 +67,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "F3-7050",
             "F3-7059"
           ]
@@ -142,7 +142,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "F3-7089",
             "F3-7090"
           ]
@@ -177,7 +177,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "F3-PAESD-1KG"
           ]
         }

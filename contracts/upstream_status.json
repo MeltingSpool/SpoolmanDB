@@ -65,11 +65,11 @@
         "Donkie/Spoolman#395"
       ]
     },
-    "codes": {
-      "feature": "Manufacturer / product article codes",
+    "sku": {
+      "feature": "Manufacturer SKUs and product identifiers",
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Supported in community source files",
+      "community_status": "Supported as sku metadata in community source files",
       "upstream_references": [
         "Donkie/SpoolmanDB#198",
         "Donkie/SpoolmanDB#263",

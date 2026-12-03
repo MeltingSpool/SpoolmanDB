@@ -43,7 +43,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA2-175-Black-1kg",
             "PLA2-175-Black-2kg",
             "PLA2-175-Black-3kg",
@@ -53,28 +53,28 @@
         {
           "name": "Brown",
           "hex": "8b4513",
-          "codes": [
+          "sku": [
             "PLA2-175-Brown-1kg"
           ]
         },
         {
           "name": "Burnt Orange",
           "hex": "ff6a13",
-          "codes": [
+          "sku": [
             "PLA2-175-Burnt-Orange-1kg"
           ]
         },
         {
           "name": "Classic Blue",
           "hex": "0f4c81",
-          "codes": [
+          "sku": [
             "PLA2-175-ClassicBlue"
           ]
         },
         {
           "name": "Engineering Gray",
           "hex": "b0b0b0",
-          "codes": [
+          "sku": [
             "PLA2-175-Englineering-Gray-1kg",
             "PLA2-175-Englineering-Gray-2kg",
             "PLA2-175-Englineering-Gray-3kg",
@@ -84,7 +84,7 @@
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLA2-175-Gray-1kg",
             "PLA2-175-Gray-2kg",
             "PLA2-175-Gray-3kg",
@@ -94,21 +94,21 @@
         {
           "name": "Grayish Brown",
           "hex": "8b7355",
-          "codes": [
+          "sku": [
             "PLA2-175-Grayish-Brown"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "PLA2-175-Green-1kg"
           ]
         },
         {
           "name": "Greenery",
           "hex": "88b04b",
-          "codes": [
+          "sku": [
             "PLA2-175-Greenery-1kg",
             "PLA2-175-Greenery-2kg",
             "PLA2-175-Greenery-3kg",
@@ -118,112 +118,112 @@
         {
           "name": "Hot Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "PLA2-175-Hot-Pink"
           ]
         },
         {
           "name": "Iced Coffee",
           "hex": "d2b48c",
-          "codes": [
+          "sku": [
             "PLA2-175-Iced-Coffee"
           ]
         },
         {
           "name": "International Harvester Red",
           "hex": "c8102e",
-          "codes": [
+          "sku": [
             "PLA2-175-IHRed"
           ]
         },
         {
           "name": "Ivory White",
           "hex": "fffff0",
-          "codes": [
+          "sku": [
             "PLA2-175-Ivory-White-1kg"
           ]
         },
         {
           "name": "John Deere Green",
           "hex": "367c2b",
-          "codes": [
+          "sku": [
             "PLA2-175-JDGreen"
           ]
         },
         {
           "name": "Leather Brown",
           "hex": "964b00",
-          "codes": [
+          "sku": [
             "PLA2-175-Leather-Brown"
           ]
         },
         {
           "name": "Living Coral",
           "hex": "ff6f61",
-          "codes": [
+          "sku": [
             "PLA2-175-Living-Coral"
           ]
         },
         {
           "name": "Maroon",
           "hex": "800000",
-          "codes": [
+          "sku": [
             "PLA2-175-Maroon-1kg"
           ]
         },
         {
           "name": "Mint Blue",
           "hex": "7fffd4",
-          "codes": [
+          "sku": [
             "PLA2-175-Mint-Blue-1kg"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98fb98",
-          "codes": [
+          "sku": [
             "PLA2-175-mint-green"
           ]
         },
         {
           "name": "Olive Green",
           "hex": "556b2f",
-          "codes": [
+          "sku": [
             "PLA2-175-Olive-Green"
           ]
         },
         {
           "name": "Orange",
           "hex": "ffa500",
-          "codes": [
+          "sku": [
             "PLA2-175-Orange-1kg"
           ]
         },
         {
           "name": "Pink",
           "hex": "ffc0cb",
-          "codes": [
+          "sku": [
             "PLA2-175-Pink-1kg"
           ]
         },
         {
           "name": "Process Cyan",
           "hex": "00b5b8",
-          "codes": [
+          "sku": [
             "PLA2-175-Process-Cyan"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "PLA2-175-Purple-1kg"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "PLA2-175-Red-1kg"
           ]
         },
@@ -234,21 +234,21 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PLA2-175-Silver-1kg"
           ]
         },
         {
           "name": "Skin/Flesh",
           "hex": "e8beac",
-          "codes": [
+          "sku": [
             "PLA2-175-Skin"
           ]
         },
         {
           "name": "Ultra Violet",
           "hex": "5f4b8b",
-          "codes": [
+          "sku": [
             "PLA2-175-Ultra-Violet-1kg",
             "PLA2-175-Ultra-Violet-2kg",
             "PLA2-175-Ultra-Violet-3kg",
@@ -258,7 +258,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PLA2-175-White-1kg",
             "PLA2-175-White-2kg",
             "PLA2-175-White-3kg",
@@ -268,7 +268,7 @@
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "codes": [
+          "sku": [
             "PLA2-175-Yellow-1kg"
           ]
         }

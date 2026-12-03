@@ -27,49 +27,49 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ABS175XBLK"
           ]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "ABS175XSBL"
           ]
         },
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "ABS175XBRN"
           ]
         },
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "ABS175XRED"
           ]
         },
         {
           "name": "Gold",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "ABS175XGLD"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "ABS175XGRY"
           ]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "ABS175XFGN",
             "ABS175XGGN"
           ]
@@ -77,35 +77,35 @@
         {
           "name": "Magenta",
           "hex": "ff00ff",
-          "codes": [
+          "sku": [
             "ABS175XMGA"
           ]
         },
         {
           "name": "Neon Orange",
           "hex": "ff6600",
-          "codes": [
+          "sku": [
             "ABS175XFOR"
           ]
         },
         {
           "name": "Neon Yellow",
           "hex": "ccff00",
-          "codes": [
+          "sku": [
             "ABS175XFYL"
           ]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "codes": [
+          "sku": [
             "ABS175XORG"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "ABS175XSLV"
           ]
         },
@@ -113,21 +113,21 @@
           "name": "Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "codes": [
+          "sku": [
             "ABS175XCLR"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "ABS175XWHT"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "ABS175XNYL"
           ]
         },
@@ -184,35 +184,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLAMTT175XBLK"
           ]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "PLAMTT175XBLU"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAMTT175XGRY"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "PLAMTT175XRED"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PLAMTT175XWHT"
           ]
         }
@@ -246,14 +246,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PETG175XBLK"
           ]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "PETG175XBLU",
             "PETG175XMBL"
           ]
@@ -261,28 +261,28 @@
         {
           "name": "Bronze",
           "hex": "cd7f32",
-          "codes": [
+          "sku": [
             "PETG175XMBR"
           ]
         },
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "PETG175XRED"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PETG175XGRY"
           ]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "PETG175XGRN",
             "PETG175XMGR"
           ]
@@ -290,14 +290,14 @@
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "codes": [
+          "sku": [
             "PETG175XORG"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PETG175XMSL"
           ]
         },
@@ -305,21 +305,21 @@
           "name": "Transparent Clear",
           "hex": "ffffff66",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PETG175XCLR"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PETG175XWHT"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PETG175XYLW"
           ]
         },
@@ -368,7 +368,7 @@
         {
           "name": "Anthracite",
           "hex": "383838",
-          "codes": [
+          "sku": [
             "PLA175XLANT"
           ]
         }
@@ -401,7 +401,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA175XBLK"
           ]
         }
@@ -434,7 +434,7 @@
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "MPLA175XBLGR",
             "MPLA175XBLYE",
             "PLA175XLNAV",
@@ -470,7 +470,7 @@
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "PLA175XBRN"
           ]
         }
@@ -503,7 +503,7 @@
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "PLA175XRED"
           ]
         }
@@ -536,7 +536,7 @@
         {
           "name": "Gold",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "MPLA175XREGO",
             "PLA175XGLD",
             "PLAXBASX175XGLD"
@@ -571,7 +571,7 @@
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLA175XGRY",
             "PLA175XLGRY"
           ]
@@ -605,7 +605,7 @@
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "MPLA175XREGR",
             "PLA175XFGN",
             "PLA175XGGN"
@@ -640,7 +640,7 @@
         {
           "name": "Magenta",
           "hex": "ff00ff",
-          "codes": [
+          "sku": [
             "PLA175XMGA"
           ]
         }
@@ -673,7 +673,7 @@
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "PELXPLAXNAT"
           ]
         }
@@ -706,7 +706,7 @@
         {
           "name": "Neon Orange",
           "hex": "ff6600",
-          "codes": [
+          "sku": [
             "PLA175XFOR"
           ]
         }
@@ -739,7 +739,7 @@
         {
           "name": "Neon Yellow",
           "hex": "ccff00",
-          "codes": [
+          "sku": [
             "PLA175XFYL"
           ]
         }
@@ -772,7 +772,7 @@
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "codes": [
+          "sku": [
             "PLA175XORG",
             "PLAXBASX175XORG"
           ]
@@ -806,7 +806,7 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PLA175XSLV",
             "PLAXBASX175XSLV"
           ]
@@ -841,7 +841,7 @@
           "name": "Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PLA175XCLR"
           ]
         }
@@ -874,7 +874,7 @@
         {
           "name": "Violet",
           "hex": "8b00ff",
-          "codes": [
+          "sku": [
             "MPLA175XGOVI"
           ]
         }
@@ -907,7 +907,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PLA175XWHT"
           ]
         }
@@ -940,7 +940,7 @@
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PLA175XNYL"
           ]
         }
@@ -1453,7 +1453,7 @@
         {
           "name": "Anthracite",
           "hex": "383838",
-          "codes": [
+          "sku": [
             "PLA175XLANT"
           ]
         }
@@ -1486,7 +1486,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA175XBLK"
           ]
         }
@@ -1519,7 +1519,7 @@
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "MPLA175XBLGR",
             "MPLA175XBLYE",
             "PLA175XLNAV",
@@ -1555,7 +1555,7 @@
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "PLA175XBRN"
           ]
         }
@@ -1588,7 +1588,7 @@
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "PLA175XRED"
           ]
         }
@@ -1621,7 +1621,7 @@
         {
           "name": "Gold",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "MPLA175XREGO",
             "PLA175XGLD",
             "PLAXBASX175XGLD"
@@ -1656,7 +1656,7 @@
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLA175XGRY",
             "PLA175XLGRY"
           ]
@@ -1690,7 +1690,7 @@
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "MPLA175XREGR",
             "PLA175XFGN",
             "PLA175XGGN"
@@ -1725,7 +1725,7 @@
         {
           "name": "Magenta",
           "hex": "ff00ff",
-          "codes": [
+          "sku": [
             "PLA175XMGA"
           ]
         }
@@ -1758,7 +1758,7 @@
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "PELXPLAXNAT"
           ]
         }
@@ -1791,7 +1791,7 @@
         {
           "name": "Neon Orange",
           "hex": "ff6600",
-          "codes": [
+          "sku": [
             "PLA175XFOR"
           ]
         }
@@ -1824,7 +1824,7 @@
         {
           "name": "Neon Yellow",
           "hex": "ccff00",
-          "codes": [
+          "sku": [
             "PLA175XFYL"
           ]
         }
@@ -1857,7 +1857,7 @@
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "codes": [
+          "sku": [
             "PLA175XORG",
             "PLAXBASX175XORG"
           ]
@@ -1891,7 +1891,7 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PLA175XSLV",
             "PLAXBASX175XSLV"
           ]
@@ -1926,7 +1926,7 @@
           "name": "Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PLA175XCLR"
           ]
         }
@@ -1959,7 +1959,7 @@
         {
           "name": "Violet",
           "hex": "8b00ff",
-          "codes": [
+          "sku": [
             "MPLA175XGOVI"
           ]
         }
@@ -1992,7 +1992,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PLA175XWHT"
           ]
         }
@@ -2025,7 +2025,7 @@
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PLA175XNYL"
           ]
         }
@@ -2088,7 +2088,7 @@
         {
           "name": "Basic- Dark Green",
           "hex": "04A584",
-          "codes": [
+          "sku": [
             "PLAXBASX175XDGR"
           ]
         }
@@ -2541,7 +2541,7 @@
         {
           "name": "Dark Blue",
           "hex": "003366",
-          "codes": [
+          "sku": [
             "PLAXBASX175XDBLU"
           ]
         }
@@ -2574,7 +2574,7 @@
         {
           "name": "Gold",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PLAXBASX175XGLD"
           ]
         }
@@ -2607,7 +2607,7 @@
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "codes": [
+          "sku": [
             "PLAXBASX175XORG"
           ]
         }
@@ -2640,7 +2640,7 @@
         {
           "name": "Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "PLAXBASX175XPNK"
           ]
         }
@@ -2673,7 +2673,7 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PLAXBASX175XSLV"
           ]
         }
@@ -2706,7 +2706,7 @@
         {
           "name": "Wintershine White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "PLAXBASX175WIN"
           ]
         }
@@ -2739,7 +2739,7 @@
         {
           "name": "Wondrous White",
           "hex": "fafafa",
-          "codes": [
+          "sku": [
             "PLAXBASX175WON"
           ]
         }
@@ -2772,49 +2772,49 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLAPLU175XBLK"
           ]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "PLAPLU175XBLU"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAPLU175XGRY"
           ]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "PLAPLU175XGRN"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "PLAPLU175XTRA"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "PLAPLU175XRED"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PLAPLU175XWHT"
           ]
         }
@@ -2847,56 +2847,56 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLASLK175XBLK"
           ]
         },
         {
           "name": "Copper",
           "hex": "b87333",
-          "codes": [
+          "sku": [
             "PLASLK175XCOP"
           ]
         },
         {
           "name": "Dark Blue",
           "hex": "003366",
-          "codes": [
+          "sku": [
             "PLASLK175XDBLU"
           ]
         },
         {
           "name": "Gold",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PLASLK175XGLD"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "PLASLK175XRED"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PLASLK175XGRY"
           ]
         },
         {
           "name": "Violet",
           "hex": "8b00ff",
-          "codes": [
+          "sku": [
             "PLASLK175XVIO"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PLASLK175XWHT"
           ]
         },

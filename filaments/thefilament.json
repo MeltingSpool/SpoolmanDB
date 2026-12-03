@@ -28,7 +28,7 @@
         {
           "name": "Grass Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24211"
           ],
           "eans": [
@@ -38,7 +38,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24214"
           ],
           "eans": [
@@ -48,7 +48,7 @@
         {
           "name": "Pure Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24210"
           ],
           "eans": [
@@ -58,7 +58,7 @@
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24212"
           ],
           "eans": [
@@ -68,7 +68,7 @@
         {
           "name": "Slate Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24213"
           ],
           "eans": [
@@ -78,7 +78,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24209"
           ],
           "eans": [
@@ -114,7 +114,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24194"
           ],
           "eans": [
@@ -124,7 +124,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24195"
           ],
           "eans": [
@@ -177,7 +177,7 @@
         {
           "name": "Camel Beige",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "TF-24142"
           ],
           "eans": [
@@ -187,7 +187,7 @@
         {
           "name": "Cobalt Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24138"
           ],
           "eans": [
@@ -197,7 +197,7 @@
         {
           "name": "Dark Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24140"
           ],
           "eans": [
@@ -207,7 +207,7 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24143"
           ],
           "eans": [
@@ -217,7 +217,7 @@
         {
           "name": "Light Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24141"
           ],
           "eans": [
@@ -227,7 +227,7 @@
         {
           "name": "Tooling Dark Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24255"
           ],
           "eans": [
@@ -237,7 +237,7 @@
         {
           "name": "Tooling Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24149"
           ],
           "eans": [
@@ -247,7 +247,7 @@
         {
           "name": "Tooling Lime",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24146"
           ],
           "eans": [
@@ -257,7 +257,7 @@
         {
           "name": "Tooling Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24254"
           ],
           "eans": [
@@ -267,7 +267,7 @@
         {
           "name": "Tooling Turquoise",
           "hex": "40E0D0",
-          "codes": [
+          "sku": [
             "TF-24148"
           ],
           "eans": [
@@ -277,7 +277,7 @@
         {
           "name": "Tooling Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24144"
           ],
           "eans": [
@@ -287,7 +287,7 @@
         {
           "name": "Vivid Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24139"
           ],
           "eans": [
@@ -297,7 +297,7 @@
         {
           "name": "Warm White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24137"
           ],
           "eans": [
@@ -333,7 +333,7 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24196"
           ],
           "eans": [
@@ -343,7 +343,7 @@
         {
           "name": "Warm White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24197"
           ],
           "eans": [
@@ -424,7 +424,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24245"
           ],
           "eans": [
@@ -434,7 +434,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24240"
           ],
           "eans": [
@@ -444,7 +444,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24243"
           ],
           "eans": [
@@ -454,7 +454,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24244"
           ],
           "eans": [
@@ -464,7 +464,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24239"
           ],
           "eans": [
@@ -474,7 +474,7 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24241"
           ],
           "eans": [
@@ -484,7 +484,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24238"
           ],
           "eans": [
@@ -494,7 +494,7 @@
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24242"
           ],
           "eans": [
@@ -531,7 +531,7 @@
         {
           "name": "Basalt Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24017"
           ],
           "eans": [
@@ -541,7 +541,7 @@
         {
           "name": "Circuit Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24022"
           ],
           "eans": [
@@ -551,7 +551,7 @@
         {
           "name": "Cloud Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24018"
           ],
           "eans": [
@@ -561,7 +561,7 @@
         {
           "name": "Machinery Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24024"
           ],
           "eans": [
@@ -571,7 +571,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24015"
           ],
           "eans": [
@@ -581,7 +581,7 @@
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24019"
           ],
           "eans": [
@@ -591,7 +591,7 @@
         {
           "name": "Plasma Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24026"
           ],
           "eans": [
@@ -601,7 +601,7 @@
         {
           "name": "Silver Aluminium",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24021"
           ],
           "eans": [
@@ -611,7 +611,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24016"
           ],
           "eans": [
@@ -621,7 +621,7 @@
         {
           "name": "Sorbet Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24023"
           ],
           "eans": [
@@ -631,7 +631,7 @@
         {
           "name": "Strawberry Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "TF-24025"
           ],
           "eans": [
@@ -641,7 +641,7 @@
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24020"
           ],
           "eans": [
@@ -652,7 +652,7 @@
           "name": "Transparent Blue",
           "hex": "0000FF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "TF-24027"
           ],
           "eans": [
@@ -663,7 +663,7 @@
           "name": "Transparent Red",
           "hex": "FF0000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "TF-24028"
           ],
           "eans": [
@@ -699,7 +699,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24084"
           ],
           "eans": [
@@ -709,7 +709,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24085"
           ],
           "eans": [
@@ -745,7 +745,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24090"
           ],
           "eans": [
@@ -755,7 +755,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24091"
           ],
           "eans": [
@@ -842,7 +842,7 @@
         {
           "name": "Energy Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24035"
           ],
           "eans": [
@@ -852,7 +852,7 @@
         {
           "name": "Fire Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24034"
           ],
           "eans": [
@@ -862,7 +862,7 @@
         {
           "name": "Grid Beige",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "TF-24038"
           ],
           "eans": [
@@ -872,7 +872,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24029"
           ],
           "eans": [
@@ -882,7 +882,7 @@
         {
           "name": "Mirage Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24032"
           ],
           "eans": [
@@ -892,7 +892,7 @@
         {
           "name": "Moss Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24039"
           ],
           "eans": [
@@ -902,7 +902,7 @@
         {
           "name": "Moss Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24031"
           ],
           "eans": [
@@ -912,7 +912,7 @@
         {
           "name": "Pure Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24037"
           ],
           "eans": [
@@ -922,7 +922,7 @@
         {
           "name": "Quantum Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24040"
           ],
           "eans": [
@@ -932,7 +932,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24030"
           ],
           "eans": [
@@ -942,7 +942,7 @@
         {
           "name": "Tuscany Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24036"
           ],
           "eans": [
@@ -952,7 +952,7 @@
         {
           "name": "Winter Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24033"
           ],
           "eans": [
@@ -989,7 +989,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24224"
           ],
           "eans": [
@@ -999,7 +999,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24220"
           ],
           "eans": [
@@ -1009,7 +1009,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24222"
           ],
           "eans": [
@@ -1019,7 +1019,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24223"
           ],
           "eans": [
@@ -1029,7 +1029,7 @@
         {
           "name": "Magenta",
           "hex": "FF00FF",
-          "codes": [
+          "sku": [
             "TF-24233"
           ],
           "eans": [
@@ -1039,7 +1039,7 @@
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24232"
           ],
           "eans": [
@@ -1049,7 +1049,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24219"
           ],
           "eans": [
@@ -1059,7 +1059,7 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24234"
           ],
           "eans": [
@@ -1069,7 +1069,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24218"
           ],
           "eans": [
@@ -1079,7 +1079,7 @@
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24221"
           ],
           "eans": [
@@ -1116,7 +1116,7 @@
         {
           "name": "Army Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24200"
           ],
           "eans": [
@@ -1126,7 +1126,7 @@
         {
           "name": "Camo Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24201"
           ],
           "eans": [
@@ -1136,7 +1136,7 @@
         {
           "name": "Desert Beige",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "TF-24202"
           ],
           "eans": [
@@ -1146,7 +1146,7 @@
         {
           "name": "Jungle Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24203"
           ],
           "eans": [
@@ -1156,7 +1156,7 @@
         {
           "name": "Military Olive",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24199"
           ],
           "eans": [
@@ -1166,7 +1166,7 @@
         {
           "name": "Night Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24205"
           ],
           "eans": [
@@ -1176,7 +1176,7 @@
         {
           "name": "October Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24204"
           ],
           "eans": [
@@ -1186,7 +1186,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24198"
           ],
           "eans": [
@@ -1196,7 +1196,7 @@
         {
           "name": "Stealth Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24208"
           ],
           "eans": [
@@ -1206,7 +1206,7 @@
         {
           "name": "Trooper Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24206"
           ],
           "eans": [
@@ -1216,7 +1216,7 @@
         {
           "name": "Urban Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24207"
           ],
           "eans": [
@@ -1252,7 +1252,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24193"
           ],
           "eans": [
@@ -1262,7 +1262,7 @@
         {
           "name": "Stealth Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24192"
           ],
           "eans": [
@@ -1335,7 +1335,7 @@
         {
           "name": "Basalt Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24002"
           ],
           "eans": [
@@ -1345,7 +1345,7 @@
         {
           "name": "Bison Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "TF-24010"
           ],
           "eans": [
@@ -1355,7 +1355,7 @@
         {
           "name": "Circuit Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24007"
           ],
           "eans": [
@@ -1365,7 +1365,7 @@
         {
           "name": "Cloud Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24003"
           ],
           "eans": [
@@ -1375,7 +1375,7 @@
         {
           "name": "Machinery Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24012"
           ],
           "eans": [
@@ -1385,7 +1385,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24000"
           ],
           "eans": [
@@ -1395,7 +1395,7 @@
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24004"
           ],
           "eans": [
@@ -1405,7 +1405,7 @@
         {
           "name": "Plasma Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24014"
           ],
           "eans": [
@@ -1415,7 +1415,7 @@
         {
           "name": "Silver Aluminium",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24006"
           ],
           "eans": [
@@ -1425,7 +1425,7 @@
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24008"
           ],
           "eans": [
@@ -1435,7 +1435,7 @@
         {
           "name": "Sorbet Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24011"
           ],
           "eans": [
@@ -1445,7 +1445,7 @@
         {
           "name": "Strawberry Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "TF-24013"
           ],
           "eans": [
@@ -1455,7 +1455,7 @@
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24005"
           ],
           "eans": [
@@ -1465,7 +1465,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24001"
           ],
           "eans": [
@@ -1475,7 +1475,7 @@
         {
           "name": "Wood Ash",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24009"
           ],
           "eans": [
@@ -1511,7 +1511,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24082"
           ],
           "eans": [
@@ -1521,7 +1521,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24083"
           ],
           "eans": [
@@ -1557,7 +1557,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24088"
           ],
           "eans": [
@@ -1567,7 +1567,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24089"
           ],
           "eans": [
@@ -1656,7 +1656,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24174"
           ],
           "eans": [
@@ -1666,7 +1666,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24175"
           ],
           "eans": [
@@ -1676,7 +1676,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24178"
           ],
           "eans": [
@@ -1686,7 +1686,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24177"
           ],
           "eans": [
@@ -1696,7 +1696,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24176"
           ],
           "eans": [
@@ -1733,7 +1733,7 @@
         {
           "name": "Grass Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24170"
           ],
           "eans": [
@@ -1743,7 +1743,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24173"
           ],
           "eans": [
@@ -1753,7 +1753,7 @@
         {
           "name": "Pure Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24169"
           ],
           "eans": [
@@ -1763,7 +1763,7 @@
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24171"
           ],
           "eans": [
@@ -1773,7 +1773,7 @@
         {
           "name": "Slate Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24172"
           ],
           "eans": [
@@ -1783,7 +1783,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24167"
           ],
           "eans": [
@@ -1820,7 +1820,7 @@
         {
           "name": "Camel Beige",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "TF-24184"
           ],
           "eans": [
@@ -1830,7 +1830,7 @@
         {
           "name": "Cobalt Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24180"
           ],
           "eans": [
@@ -1840,7 +1840,7 @@
         {
           "name": "Dark Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24182"
           ],
           "eans": [
@@ -1850,7 +1850,7 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24185"
           ],
           "eans": [
@@ -1860,7 +1860,7 @@
         {
           "name": "Light Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24183"
           ],
           "eans": [
@@ -1870,7 +1870,7 @@
         {
           "name": "Tooling Dark Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24257"
           ],
           "eans": [
@@ -1880,7 +1880,7 @@
         {
           "name": "Tooling Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24191"
           ],
           "eans": [
@@ -1890,7 +1890,7 @@
         {
           "name": "Tooling Lime",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24188"
           ],
           "eans": [
@@ -1900,7 +1900,7 @@
         {
           "name": "Tooling Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24256"
           ],
           "eans": [
@@ -1910,7 +1910,7 @@
         {
           "name": "Tooling Turquoise",
           "hex": "40E0D0",
-          "codes": [
+          "sku": [
             "TF-24190"
           ],
           "eans": [
@@ -1920,7 +1920,7 @@
         {
           "name": "Tooling Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24186"
           ],
           "eans": [
@@ -1930,7 +1930,7 @@
         {
           "name": "Vivid Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24181"
           ],
           "eans": [
@@ -1940,7 +1940,7 @@
         {
           "name": "Warm White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24179"
           ],
           "eans": [
@@ -1977,7 +1977,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24253"
           ],
           "eans": [
@@ -1987,7 +1987,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24248"
           ],
           "eans": [
@@ -1997,7 +1997,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24251"
           ],
           "eans": [
@@ -2007,7 +2007,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24252"
           ],
           "eans": [
@@ -2017,7 +2017,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24247"
           ],
           "eans": [
@@ -2027,7 +2027,7 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24249"
           ],
           "eans": [
@@ -2037,7 +2037,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24246"
           ],
           "eans": [
@@ -2047,7 +2047,7 @@
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24250"
           ],
           "eans": [
@@ -2084,7 +2084,7 @@
         {
           "name": "Basalt Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24058"
           ],
           "eans": [
@@ -2094,7 +2094,7 @@
         {
           "name": "Cloud Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24059"
           ],
           "eans": [
@@ -2104,7 +2104,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24056"
           ],
           "eans": [
@@ -2114,7 +2114,7 @@
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24060"
           ],
           "eans": [
@@ -2124,7 +2124,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24057"
           ],
           "eans": [
@@ -2134,7 +2134,7 @@
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24061"
           ],
           "eans": [
@@ -2171,7 +2171,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24101"
           ],
           "eans": [
@@ -2181,7 +2181,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24102"
           ],
           "eans": [
@@ -2191,7 +2191,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24107"
           ],
           "eans": [
@@ -2201,7 +2201,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24106"
           ],
           "eans": [
@@ -2211,7 +2211,7 @@
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24105"
           ],
           "eans": [
@@ -2221,7 +2221,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24103"
           ],
           "eans": [
@@ -2231,7 +2231,7 @@
         {
           "name": "Violet",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24104"
           ],
           "eans": [
@@ -2268,7 +2268,7 @@
         {
           "name": "Energy Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24076"
           ],
           "eans": [
@@ -2278,7 +2278,7 @@
         {
           "name": "Fire Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24075"
           ],
           "eans": [
@@ -2288,7 +2288,7 @@
         {
           "name": "Grid Beige",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "TF-24079"
           ],
           "eans": [
@@ -2298,7 +2298,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24070"
           ],
           "eans": [
@@ -2308,7 +2308,7 @@
         {
           "name": "Mirage Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24073"
           ],
           "eans": [
@@ -2318,7 +2318,7 @@
         {
           "name": "Moss Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24080"
           ],
           "eans": [
@@ -2328,7 +2328,7 @@
         {
           "name": "Moss Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24072"
           ],
           "eans": [
@@ -2338,7 +2338,7 @@
         {
           "name": "Pure Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24078"
           ],
           "eans": [
@@ -2348,7 +2348,7 @@
         {
           "name": "Quantum Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24081"
           ],
           "eans": [
@@ -2358,7 +2358,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24071"
           ],
           "eans": [
@@ -2368,7 +2368,7 @@
         {
           "name": "Tuscany Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24077"
           ],
           "eans": [
@@ -2378,7 +2378,7 @@
         {
           "name": "Winter Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24074"
           ],
           "eans": [
@@ -2415,7 +2415,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24231"
           ],
           "eans": [
@@ -2425,7 +2425,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24227"
           ],
           "eans": [
@@ -2435,7 +2435,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24229"
           ],
           "eans": [
@@ -2445,7 +2445,7 @@
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24230"
           ],
           "eans": [
@@ -2455,7 +2455,7 @@
         {
           "name": "Magenta",
           "hex": "FF00FF",
-          "codes": [
+          "sku": [
             "TF-24236"
           ],
           "eans": [
@@ -2465,7 +2465,7 @@
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24235"
           ],
           "eans": [
@@ -2475,7 +2475,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24226"
           ],
           "eans": [
@@ -2485,7 +2485,7 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24237"
           ],
           "eans": [
@@ -2495,7 +2495,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24225"
           ],
           "eans": [
@@ -2505,7 +2505,7 @@
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24228"
           ],
           "eans": [
@@ -2542,7 +2542,7 @@
         {
           "name": "Army Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24158"
           ],
           "eans": [
@@ -2552,7 +2552,7 @@
         {
           "name": "Camo Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24159"
           ],
           "eans": [
@@ -2562,7 +2562,7 @@
         {
           "name": "Desert Beige",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "TF-24160"
           ],
           "eans": [
@@ -2572,7 +2572,7 @@
         {
           "name": "Jungle Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24161"
           ],
           "eans": [
@@ -2582,7 +2582,7 @@
         {
           "name": "Military Olive",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24157"
           ],
           "eans": [
@@ -2592,7 +2592,7 @@
         {
           "name": "Night Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24163"
           ],
           "eans": [
@@ -2602,7 +2602,7 @@
         {
           "name": "October Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24162"
           ],
           "eans": [
@@ -2612,7 +2612,7 @@
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24150"
           ],
           "eans": [
@@ -2622,7 +2622,7 @@
         {
           "name": "Stealth Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24166"
           ],
           "eans": [
@@ -2632,7 +2632,7 @@
         {
           "name": "Trooper Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24164"
           ],
           "eans": [
@@ -2642,7 +2642,7 @@
         {
           "name": "Urban Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24165"
           ],
           "eans": [
@@ -2679,7 +2679,7 @@
         {
           "name": "Basalt Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24043"
           ],
           "eans": [
@@ -2689,7 +2689,7 @@
         {
           "name": "Bison Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "TF-24051"
           ],
           "eans": [
@@ -2699,7 +2699,7 @@
         {
           "name": "Circuit Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24048"
           ],
           "eans": [
@@ -2709,7 +2709,7 @@
         {
           "name": "Cloud Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24044"
           ],
           "eans": [
@@ -2719,7 +2719,7 @@
         {
           "name": "Machinery Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "TF-24053"
           ],
           "eans": [
@@ -2729,7 +2729,7 @@
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24041"
           ],
           "eans": [
@@ -2739,7 +2739,7 @@
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24045"
           ],
           "eans": [
@@ -2749,7 +2749,7 @@
         {
           "name": "Plasma Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "TF-24055"
           ],
           "eans": [
@@ -2759,7 +2759,7 @@
         {
           "name": "Silver Aluminium",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "TF-24047"
           ],
           "eans": [
@@ -2769,7 +2769,7 @@
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24049"
           ],
           "eans": [
@@ -2779,7 +2779,7 @@
         {
           "name": "Sorbet Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "TF-24052"
           ],
           "eans": [
@@ -2789,7 +2789,7 @@
         {
           "name": "Strawberry Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "TF-24054"
           ],
           "eans": [
@@ -2799,7 +2799,7 @@
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24046"
           ],
           "eans": [
@@ -2809,7 +2809,7 @@
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24042"
           ],
           "eans": [
@@ -2819,7 +2819,7 @@
         {
           "name": "Wood Ash",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TF-24050"
           ],
           "eans": [
@@ -2856,7 +2856,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24126"
           ],
           "eans": [
@@ -2866,7 +2866,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24125"
           ],
           "eans": [
@@ -2876,7 +2876,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24124"
           ],
           "eans": [
@@ -2886,7 +2886,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24123"
           ],
           "eans": [
@@ -2896,7 +2896,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24122"
           ],
           "eans": [
@@ -2933,7 +2933,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24131"
           ],
           "eans": [
@@ -2943,7 +2943,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24130"
           ],
           "eans": [
@@ -2953,7 +2953,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24129"
           ],
           "eans": [
@@ -2963,7 +2963,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24128"
           ],
           "eans": [
@@ -2973,7 +2973,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24127"
           ],
           "eans": [
@@ -3010,7 +3010,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TF-24136"
           ],
           "eans": [
@@ -3020,7 +3020,7 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "TF-24135"
           ],
           "eans": [
@@ -3030,7 +3030,7 @@
         {
           "name": "Green",
           "hex": "00FF00",
-          "codes": [
+          "sku": [
             "TF-24134"
           ],
           "eans": [
@@ -3040,7 +3040,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "TF-24133"
           ],
           "eans": [
@@ -3050,7 +3050,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "TF-24132"
           ],
           "eans": [
@@ -3078,7 +3078,7 @@
         {
           "name": "Black",
           "hex": "010006",
-          "codes": [
+          "sku": [
             "TF-24215"
           ],
           "eans": [
@@ -3088,7 +3088,7 @@
         {
           "name": "Blue",
           "hex": "6A9DB2",
-          "codes": [
+          "sku": [
             "TF-24216"
           ],
           "eans": [
@@ -3098,7 +3098,7 @@
         {
           "name": "Green",
           "hex": "63765A",
-          "codes": [
+          "sku": [
             "TF-24121"
           ],
           "eans": [
@@ -3108,7 +3108,7 @@
         {
           "name": "Grey",
           "hex": "636268",
-          "codes": [
+          "sku": [
             "TF-24120"
           ],
           "eans": [
@@ -3118,7 +3118,7 @@
         {
           "name": "Red",
           "hex": "934948",
-          "codes": [
+          "sku": [
             "TF-24217"
           ],
           "eans": [
@@ -3155,7 +3155,7 @@
         {
           "name": "Black",
           "hex": "2D2E30",
-          "codes": [
+          "sku": [
             "TF-24108"
           ],
           "eans": [
@@ -3165,7 +3165,7 @@
         {
           "name": "Blue",
           "hex": "0A748E",
-          "codes": [
+          "sku": [
             "TF-24109"
           ],
           "eans": [
@@ -3175,7 +3175,7 @@
         {
           "name": "Green",
           "hex": "275749",
-          "codes": [
+          "sku": [
             "TF-24113"
           ],
           "eans": [
@@ -3185,7 +3185,7 @@
         {
           "name": "Grey",
           "hex": "5C6E7A",
-          "codes": [
+          "sku": [
             "TF-24112"
           ],
           "eans": [
@@ -3195,7 +3195,7 @@
         {
           "name": "Purple",
           "hex": "5B425F",
-          "codes": [
+          "sku": [
             "TF-24111"
           ],
           "eans": [
@@ -3205,7 +3205,7 @@
         {
           "name": "Red",
           "hex": "71271A",
-          "codes": [
+          "sku": [
             "TF-24110"
           ],
           "eans": [
@@ -3242,7 +3242,7 @@
         {
           "name": "Black",
           "hex": "141819",
-          "codes": [
+          "sku": [
             "TF-24094"
           ],
           "eans": [
@@ -3252,7 +3252,7 @@
         {
           "name": "Blue",
           "hex": "255981",
-          "codes": [
+          "sku": [
             "TF-24095"
           ],
           "eans": [
@@ -3262,7 +3262,7 @@
         {
           "name": "Green",
           "hex": "307B64",
-          "codes": [
+          "sku": [
             "TF-24100"
           ],
           "eans": [
@@ -3272,7 +3272,7 @@
         {
           "name": "Grey",
           "hex": "C7D5D8",
-          "codes": [
+          "sku": [
             "TF-24099"
           ],
           "eans": [
@@ -3282,7 +3282,7 @@
         {
           "name": "Purple",
           "hex": "9079A5",
-          "codes": [
+          "sku": [
             "TF-24098"
           ],
           "eans": [
@@ -3292,7 +3292,7 @@
         {
           "name": "Red",
           "hex": "895255",
-          "codes": [
+          "sku": [
             "TF-24096"
           ],
           "eans": [
@@ -3302,7 +3302,7 @@
         {
           "name": "Violet",
           "hex": "8E486D",
-          "codes": [
+          "sku": [
             "TF-24097"
           ],
           "eans": [

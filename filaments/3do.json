@@ -27,56 +27,56 @@
         {
           "name": "Anthracite",
           "hex": "383e42",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Army Green",
           "hex": "4b5320",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000ff",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Brown",
           "hex": "964b00",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Grass Green",
           "hex": "00ff00",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Makita Blue",
           "hex": "016c78",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
@@ -91,14 +91,14 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Sand White",
           "hex": "fae4d5",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
@@ -109,14 +109,14 @@
         {
           "name": "Steel Blue",
           "hex": "32527b",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
@@ -154,7 +154,7 @@
         {
           "name": "Gold",
           "hex": "cfb53b",
-          "codes": [
+          "sku": [
             "50509"
           ]
         },
@@ -227,14 +227,14 @@
         {
           "name": "Army Green",
           "hex": "4b5320",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
@@ -245,21 +245,21 @@
         {
           "name": "Grass Green",
           "hex": "00ff00",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
         {
           "name": "Makita Blue",
           "hex": "016c78",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
@@ -274,7 +274,7 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "50497"
           ]
         },
@@ -316,7 +316,7 @@
         {
           "name": "Glow In Dark",
           "hex": "befdb7",
-          "codes": [
+          "sku": [
             "51650"
           ],
           "glow": true
@@ -324,7 +324,7 @@
         {
           "name": "Transparent",
           "hex": "ffffff80",
-          "codes": [
+          "sku": [
             "51505"
           ],
           "translucent": true
@@ -362,7 +362,7 @@
         {
           "name": "Anthracite",
           "hex": "383e42",
-          "codes": [
+          "sku": [
             "52581"
           ]
         },
@@ -373,91 +373,91 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "52502"
           ]
         },
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "codes": [
+          "sku": [
             "52580"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "7389f7",
-          "codes": [
+          "sku": [
             "52688"
           ]
         },
         {
           "name": "Makita Blue",
           "hex": "016c78",
-          "codes": [
+          "sku": [
             "52627"
           ]
         },
         {
           "name": "Neon Pink",
           "hex": "fb48c4",
-          "codes": [
+          "sku": [
             "52688"
           ]
         },
         {
           "name": "Neon Yellow",
           "hex": "fff01f",
-          "codes": [
+          "sku": [
             "52649"
           ]
         },
         {
           "name": "Orange",
           "hex": "ffa500",
-          "codes": [
+          "sku": [
             "52648"
           ]
         },
         {
           "name": "Purple",
           "hex": "ff00ff",
-          "codes": [
+          "sku": [
             "52647"
           ]
         },
         {
           "name": "RatRig Green",
           "hex": "7ec620",
-          "codes": [
+          "sku": [
             "52599"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "52501"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "52580"
           ]
         },
         {
           "name": "Steel Blue",
           "hex": "32527b",
-          "codes": [
+          "sku": [
             "52628"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "52500"
           ]
         }
@@ -495,7 +495,7 @@
         {
           "name": "Carbon Black",
           "hex": "232323",
-          "codes": [
+          "sku": [
             "52631"
           ]
         },
@@ -506,7 +506,7 @@
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "codes": [
+          "sku": [
             "52666"
           ]
         },
@@ -545,7 +545,7 @@
         {
           "name": "Magenta",
           "hex": "ff0090",
-          "codes": [
+          "sku": [
             "52631"
           ]
         },
@@ -556,7 +556,7 @@
         {
           "name": "RatRig Green",
           "hex": "7ec620",
-          "codes": [
+          "sku": [
             "52631"
           ]
         }

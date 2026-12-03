@@ -28,7 +28,7 @@
           "name": "Clear",
           "hex": "e8f4f8",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PLA-CLEAR-1KG"
           ]
         },
@@ -190,7 +190,7 @@
           "name": "Glow Green",
           "hex": "adff2f",
           "glow": true,
-          "codes": [
+          "sku": [
             "GLOW-PLA-1KG"
           ]
         },

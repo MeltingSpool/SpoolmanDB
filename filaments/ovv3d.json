@@ -27,28 +27,28 @@
         {
           "name": "Gold",
           "hex": "daa520",
-          "codes": [
+          "sku": [
             "B0BTT2TVKG"
           ]
         },
         {
           "name": "Gold Coffee",
           "hex": "b8860b",
-          "codes": [
+          "sku": [
             "B0BTT2QJ7G"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "B0BTT224RV"
           ]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "B0G6CWC8QY"
           ]
         },
@@ -169,7 +169,7 @@
             "000000",
             "0066cc"
           ],
-          "codes": [
+          "sku": [
             "B0B138D2JL"
           ]
         },
@@ -180,7 +180,7 @@
             "228b22"
           ],
           "pattern": "sparkle",
-          "codes": [
+          "sku": [
             "B0B13N3JHL"
           ]
         },
@@ -190,7 +190,7 @@
             "000000",
             "800080"
           ],
-          "codes": [
+          "sku": [
             "B0B136CDLF",
             "B0GTTVNJ88"
           ]
@@ -201,7 +201,7 @@
             "0066cc",
             "228b22"
           ],
-          "codes": [
+          "sku": [
             "B0BP76FTBP"
           ]
         },
@@ -211,7 +211,7 @@
             "800080",
             "87ceeb"
           ],
-          "codes": [
+          "sku": [
             "B0CZ469ZMT"
           ]
         },
@@ -221,7 +221,7 @@
             "cc0000",
             "daa520"
           ],
-          "codes": [
+          "sku": [
             "B0D4553N1Q"
           ]
         },
@@ -231,7 +231,7 @@
             "c0c0c0",
             "808080"
           ],
-          "codes": [
+          "sku": [
             "B0D8132JTP"
           ]
         },
@@ -241,7 +241,7 @@
             "87ceeb",
             "ff007f"
           ],
-          "codes": [
+          "sku": [
             "B0BKKYB44F"
           ]
         }
@@ -279,7 +279,7 @@
             "228b22",
             "ff8c00"
           ],
-          "codes": [
+          "sku": [
             "B0B9824FXH"
           ]
         },
@@ -290,7 +290,7 @@
             "cc0000",
             "228b22"
           ],
-          "codes": [
+          "sku": [
             "B0B3JV15XH"
           ]
         },
@@ -301,7 +301,7 @@
             "ffff00",
             "0066cc"
           ],
-          "codes": [
+          "sku": [
             "B0B431Y8RJ"
           ]
         },
@@ -312,7 +312,7 @@
             "ff007f",
             "228b22"
           ],
-          "codes": [
+          "sku": [
             "B0CKR7FJ19"
           ]
         }
@@ -350,7 +350,7 @@
             "ffff00",
             "0066cc"
           ],
-          "codes": [
+          "sku": [
             "B0DBZQZBRV"
           ]
         }
@@ -388,7 +388,7 @@
             "ffff00",
             "0066cc"
           ],
-          "codes": [
+          "sku": [
             "B0FPCRTTHF"
           ]
         }
@@ -429,7 +429,7 @@
             "4b0082",
             "8b00ff"
           ],
-          "codes": [
+          "sku": [
             "B0FRXPV5KZ"
           ]
         }
@@ -466,7 +466,7 @@
             "800080"
           ],
           "translucent": true,
-          "codes": [
+          "sku": [
             "B0FRXX4WZ5"
           ]
         }
@@ -504,7 +504,7 @@
             "d2b48c",
             "a0522d"
           ],
-          "codes": [
+          "sku": [
             "B0FRXZ2DWP"
           ]
         }
@@ -543,7 +543,7 @@
             "de3163",
             "b8860b"
           ],
-          "codes": [
+          "sku": [
             "B0BZ8XWX5D"
           ]
         }
@@ -583,7 +583,7 @@
             "228b22",
             "87ceeb"
           ],
-          "codes": [
+          "sku": [
             "B0BKKX9N9T"
           ]
         }

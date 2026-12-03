@@ -95,7 +95,7 @@ def compiled_record(**overrides):
         "pattern": None,
         "translucent": False,
         "glow": False,
-        "codes": ["TEST-001"],
+        "sku": ["TEST-001"],
     }
     record.update(overrides)
     return record

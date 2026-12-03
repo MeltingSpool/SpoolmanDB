@@ -138,7 +138,7 @@
           "name": "White",
           "hex": "FFFFFF",
           "pattern": "marble",
-          "codes": [
+          "sku": [
             "VFFRWT17511"
           ]
         },
@@ -146,14 +146,14 @@
           "name": "Fossil Rock",
           "hex": "C2C0BA",
           "pattern": "marble",
-          "codes": [
+          "sku": [
             "VSA110001"
           ]
         },
         {
           "name": "Sedimentary Rock",
           "hex": "C4B199",
-          "codes": [
+          "sku": [
             "VSA110002"
           ]
         },
@@ -181,7 +181,7 @@
             "4B0082",
             "8B00FF"
           ],
-          "codes": [
+          "sku": [
             "VSA110006"
           ]
         }
@@ -207,70 +207,70 @@
         {
           "name": "White",
           "hex": "DDD4CA",
-          "codes": [
+          "sku": [
             "VFPSWE17511"
           ]
         },
         {
           "name": "Copper",
           "hex": "641501",
-          "codes": [
+          "sku": [
             "VFPSCP17511"
           ]
         },
         {
           "name": "Gray",
           "hex": "394658",
-          "codes": [
+          "sku": [
             "VFPSGA17511"
           ]
         },
         {
           "name": "Gold",
           "hex": "F9E352",
-          "codes": [
+          "sku": [
             "VFPSGO17511"
           ]
         },
         {
           "name": "Neon green",
           "hex": "91C800",
-          "codes": [
+          "sku": [
             "VFPSLN17511"
           ]
         },
         {
           "name": "Green",
           "hex": "018E63",
-          "codes": [
+          "sku": [
             "VFPSEE17511"
           ]
         },
         {
           "name": "Blue",
           "hex": "0353BA",
-          "codes": [
+          "sku": [
             "VFPSBE17511"
           ]
         },
         {
           "name": "Red",
           "hex": "DA445A",
-          "codes": [
+          "sku": [
             "VFPSRE17511"
           ]
         },
         {
           "name": "Silver",
           "hex": "818FA0",
-          "codes": [
+          "sku": [
             "VFPSSV11-010067"
           ]
         },
         {
           "name": "Fresh Red",
           "hex": "CC0201",
-          "codes": [
+          "sku": [
             "OVS-VFPFRD11-010161"
           ]
         },
@@ -281,21 +281,21 @@
         {
           "name": "Caramel",
           "hex": "CD563B",
-          "codes": [
+          "sku": [
             "VSA030013"
           ]
         },
         {
           "name": "Chrome Gray",
           "hex": "6F727E",
-          "codes": [
+          "sku": [
             "VSA030014"
           ]
         },
         {
           "name": "Copper Shore",
           "hex": "AF784D",
-          "codes": [
+          "sku": [
             "VSA030008"
           ]
         },
@@ -338,91 +338,91 @@
         {
           "name": "Evergreen Bronze",
           "hex": "26A648",
-          "codes": [
+          "sku": [
             "VSA030012"
           ]
         },
         {
           "name": "Glacier Flash",
           "hex": "0066D9",
-          "codes": [
+          "sku": [
             "VSA030006"
           ]
         },
         {
           "name": "Golden Ember",
           "hex": "DA445A",
-          "codes": [
+          "sku": [
             "VSA030011"
           ]
         },
         {
           "name": "Lettuce Tomato",
           "hex": "DF3303",
-          "codes": [
+          "sku": [
             "VSA030007"
           ]
         },
         {
           "name": "Lime Surge",
           "hex": "D0FF61",
-          "codes": [
+          "sku": [
             "VSA030003"
           ]
         },
         {
           "name": "Parakeet",
           "hex": "D0FF61",
-          "codes": [
+          "sku": [
             "VSA030010"
           ]
         },
         {
           "name": "Periwinkle",
           "hex": "C7BCF8",
-          "codes": [
+          "sku": [
             "VSA030016"
           ]
         },
         {
           "name": "Punch Pink",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "VSA030009"
           ]
         },
         {
           "name": "Purple",
           "hex": "7769BC",
-          "codes": [
+          "sku": [
             "VFPPL11-010003"
           ]
         },
         {
           "name": "Purple Chrome",
           "hex": "7701B2",
-          "codes": [
+          "sku": [
             "VSA030002"
           ]
         },
         {
           "name": "Tiger Eye",
           "hex": "545252",
-          "codes": [
+          "sku": [
             "VSA030015"
           ]
         },
         {
           "name": "Tropic",
           "hex": "26A648",
-          "codes": [
+          "sku": [
             "VSA030005"
           ]
         },
         {
           "name": "Vaporwave",
           "hex": "D5447E",
-          "codes": [
+          "sku": [
             "VSA030004"
           ]
         }
@@ -449,7 +449,7 @@
         {
           "name": "Carbon Fiber Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "VFCBLK17511"
           ]
         }
@@ -524,7 +524,7 @@
         {
           "name": "Navy Blue",
           "hex": "072E4E",
-          "codes": [
+          "sku": [
             "OVS-VFFMNB11-010145"
           ]
         }
@@ -551,7 +551,7 @@
         {
           "name": "Black",
           "hex": "1D1E1E",
-          "codes": [
+          "sku": [
             "VFFMBK17511"
           ]
         }
@@ -578,7 +578,7 @@
         {
           "name": "Orange",
           "hex": "F3C102",
-          "codes": [
+          "sku": [
             "VFFMOR17511"
           ]
         }
@@ -605,7 +605,7 @@
         {
           "name": "Army Green",
           "hex": "6E8451",
-          "codes": [
+          "sku": [
             "OVS-VFFMAG11-010143"
           ]
         }
@@ -680,7 +680,7 @@
         {
           "name": "Yellow",
           "hex": "EFDC4C",
-          "codes": [
+          "sku": [
             "VFFMYLW17511"
           ]
         }
@@ -707,7 +707,7 @@
         {
           "name": "Green",
           "hex": "519F62",
-          "codes": [
+          "sku": [
             "VFFMGN17511"
           ]
         }
@@ -734,7 +734,7 @@
         {
           "name": "Purple",
           "hex": "8C69B5",
-          "codes": [
+          "sku": [
             "VFFMPP17511"
           ]
         }
@@ -813,7 +813,7 @@
             "000000",
             "FFFFFF"
           ],
-          "codes": [
+          "sku": [
             "VSA040001"
           ]
         }
@@ -840,7 +840,7 @@
         {
           "name": "White",
           "hex": "E6DEDE",
-          "codes": [
+          "sku": [
             "VFFMWT17511"
           ]
         }
@@ -867,7 +867,7 @@
         {
           "name": "Skin",
           "hex": "F0DDC2",
-          "codes": [
+          "sku": [
             "VFFSKI11-010056"
           ]
         }
@@ -894,7 +894,7 @@
         {
           "name": "Light Green",
           "hex": "AFDEB9",
-          "codes": [
+          "sku": [
             "VFFMLG11-010009"
           ]
         }
@@ -925,7 +925,7 @@
             "FCAB59",
             "F02800"
           ],
-          "codes": [
+          "sku": [
             "VSA040002"
           ]
         }
@@ -976,7 +976,7 @@
         {
           "name": "Light Brown",
           "hex": "EDD5A6",
-          "codes": [
+          "sku": [
             "VFFMLB17511"
           ]
         }
@@ -1031,7 +1031,7 @@
             "0074BD",
             "F00024"
           ],
-          "codes": [
+          "sku": [
             "VSA040004"
           ]
         }
@@ -1058,7 +1058,7 @@
         {
           "name": "Pink",
           "hex": "FFE0E1",
-          "codes": [
+          "sku": [
             "VFFPNK17511"
           ]
         }
@@ -1085,7 +1085,7 @@
         {
           "name": "Wood",
           "hex": "CAAC78",
-          "codes": [
+          "sku": [
             "OVS-VFFMWD11-010146"
           ]
         }
@@ -1112,7 +1112,7 @@
         {
           "name": "Light Blue",
           "hex": "99FFFA",
-          "codes": [
+          "sku": [
             "VFFLBE17511"
           ]
         }
@@ -1143,7 +1143,7 @@
             "B8FFFF",
             "FFF49E"
           ],
-          "codes": [
+          "sku": [
             "VSA040003"
           ]
         }
@@ -1251,7 +1251,7 @@
             "4B0082",
             "8B00FF"
           ],
-          "codes": [
+          "sku": [
             "VSA110003"
           ]
         }
@@ -1278,7 +1278,7 @@
         {
           "name": "Red",
           "hex": "EB3B41",
-          "codes": [
+          "sku": [
             "VSA040013"
           ]
         }
@@ -1305,7 +1305,7 @@
         {
           "name": "Chocolate",
           "hex": "503529",
-          "codes": [
+          "sku": [
             "VFFMCC17511"
           ]
         }
@@ -1389,7 +1389,7 @@
         {
           "name": "Brick Red",
           "hex": "D22D2F",
-          "codes": [
+          "sku": [
             "VFFBRE11-010061"
           ]
         }
@@ -1416,7 +1416,7 @@
         {
           "name": "Grass Green",
           "hex": "CEFF5C",
-          "codes": [
+          "sku": [
             "VFFGGR17511"
           ]
         }
@@ -1443,7 +1443,7 @@
         {
           "name": "Blue",
           "hex": "005DA4",
-          "codes": [
+          "sku": [
             "VFFMBU17511"
           ]
         }
@@ -1494,7 +1494,7 @@
         {
           "name": "Baby Pink",
           "hex": "FFE0E0",
-          "codes": [
+          "sku": [
             "VSA040008"
           ]
         }
@@ -1521,7 +1521,7 @@
         {
           "name": "Bamboo Green",
           "hex": "A1D66B",
-          "codes": [
+          "sku": [
             "VSA040009"
           ]
         }
@@ -1548,7 +1548,7 @@
         {
           "name": "Beige",
           "hex": "E7EFD7",
-          "codes": [
+          "sku": [
             "VSA040012"
           ]
         }
@@ -1599,7 +1599,7 @@
         {
           "name": "Butter Yellow",
           "hex": "FCFAA6",
-          "codes": [
+          "sku": [
             "VSA040007"
           ]
         }
@@ -1626,7 +1626,7 @@
         {
           "name": "Candy Rainbow",
           "hex": "8E8E6A",
-          "codes": [
+          "sku": [
             "VSA040006"
           ]
         }
@@ -1701,7 +1701,7 @@
         {
           "name": "Lilac",
           "hex": "ECD1FF",
-          "codes": [
+          "sku": [
             "VSA040010"
           ]
         }
@@ -1728,7 +1728,7 @@
         {
           "name": "Pastel Red",
           "hex": "EB3B41",
-          "codes": [
+          "sku": [
             "VFFMRE17511"
           ]
         }
@@ -1755,7 +1755,7 @@
         {
           "name": "Turquoise",
           "hex": "60F0E7",
-          "codes": [
+          "sku": [
             "VSA040011"
           ]
         }
@@ -2373,14 +2373,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "OVS-VFDBLK11-010199"
           ]
         },
         {
           "name": "Blue",
           "hex": "0378D0",
-          "codes": [
+          "sku": [
             "OVS-VFDBLE11-010202"
           ]
         },
@@ -2388,14 +2388,14 @@
           "name": "Transparent",
           "hex": "F5F5F4",
           "translucent": true,
-          "codes": [
+          "sku": [
             "OVS-VFDTRA11-010203"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "OVS-VFDWTE11-010198"
           ]
         }
@@ -3443,63 +3443,63 @@
         {
           "name": "Beige",
           "hex": "F7F6ED",
-          "codes": [
+          "sku": [
             "VSA090024"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "VFPBLK11-010090"
           ]
         },
         {
           "name": "Caramel",
           "hex": "A88D5D",
-          "codes": [
+          "sku": [
             "VSA090017"
           ]
         },
         {
           "name": "Cobalt Blue",
           "hex": "274DA0",
-          "codes": [
+          "sku": [
             "VSA090022"
           ]
         },
         {
           "name": "Digital Blue",
           "hex": "0696EF",
-          "codes": [
+          "sku": [
             "VFPDBL11-010088"
           ]
         },
         {
           "name": "Green",
           "hex": "4DFF64",
-          "codes": [
+          "sku": [
             "VSA090016"
           ]
         },
         {
           "name": "Magenta",
           "hex": "FD3DB5",
-          "codes": [
+          "sku": [
             "VSA090020"
           ]
         },
         {
           "name": "Natural",
           "hex": "D9D8DE",
-          "codes": [
+          "sku": [
             "VSA090014"
           ]
         },
         {
           "name": "Orange",
           "hex": "FF5F2E",
-          "codes": [
+          "sku": [
             "VSA090015"
           ]
         },
@@ -3510,35 +3510,35 @@
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "VSA090027"
           ]
         },
         {
           "name": "Pumpkin Orange",
           "hex": "FF8D5C",
-          "codes": [
+          "sku": [
             "VSA090026"
           ]
         },
         {
           "name": "Purple",
           "hex": "7B49A2",
-          "codes": [
+          "sku": [
             "VSA090021"
           ]
         },
         {
           "name": "Red",
           "hex": "FF2C29",
-          "codes": [
+          "sku": [
             "VFPRED11-010087"
           ]
         },
         {
           "name": "Rock White",
           "hex": "EDF0F2",
-          "codes": [
+          "sku": [
             "VFPRWT11-010089"
           ]
         },
@@ -3546,7 +3546,7 @@
           "name": "Shimmer Bronze",
           "hex": "81BA6D",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "VSA090007"
           ]
         },
@@ -3554,7 +3554,7 @@
           "name": "Shimmer Dark Green",
           "hex": "008059",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "VSA090005"
           ]
         },
@@ -3562,7 +3562,7 @@
           "name": "Shimmer Purple",
           "hex": "906482",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "VSA090008"
           ]
         },
@@ -3570,7 +3570,7 @@
           "name": "Shimmer Silver Green",
           "hex": "9ECB86",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "VSA090006"
           ]
         },
@@ -3581,28 +3581,28 @@
         {
           "name": "Space Gray",
           "hex": "B2B8B8",
-          "codes": [
+          "sku": [
             "VFPSGR11-010086"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "VFPWTE11-010091"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FCFF66",
-          "codes": [
+          "sku": [
             "VSA090025"
           ]
         },
         {
           "name": "Yolk Yellow",
           "hex": "FFE357",
-          "codes": [
+          "sku": [
             "VSA090018"
           ]
         }
@@ -5174,7 +5174,7 @@
         {
           "name": "Alpine Forest",
           "hex": "669C35",
-          "codes": [
+          "sku": [
             "VSA110016"
           ]
         }
@@ -5200,7 +5200,7 @@
         {
           "name": "Barrier Reef",
           "hex": "C2C0BA",
-          "codes": [
+          "sku": [
             "VSA110014"
           ]
         }
@@ -5226,7 +5226,7 @@
         {
           "name": "Cheesewood",
           "hex": "DA995F",
-          "codes": [
+          "sku": [
             "VSA110022"
           ]
         }
@@ -5252,7 +5252,7 @@
         {
           "name": "Haze Gray",
           "hex": "C3D2DA",
-          "codes": [
+          "sku": [
             "VSA110010"
           ]
         }
@@ -5278,7 +5278,7 @@
         {
           "name": "Jarrah",
           "hex": "B76E5D",
-          "codes": [
+          "sku": [
             "VSA110023"
           ]
         }
@@ -5304,7 +5304,7 @@
         {
           "name": "Marigold Yellow",
           "hex": "FFDA47",
-          "codes": [
+          "sku": [
             "VSA110012"
           ]
         }
@@ -5330,7 +5330,7 @@
         {
           "name": "Mist Gray",
           "hex": "F2F3EC",
-          "codes": [
+          "sku": [
             "VSA110007"
           ]
         }
@@ -5356,7 +5356,7 @@
         {
           "name": "Moonlight Gray",
           "hex": "E4E6E7",
-          "codes": [
+          "sku": [
             "VSA110008"
           ]
         }
@@ -5382,7 +5382,7 @@
         {
           "name": "Muted Gray",
           "hex": "CED2D4",
-          "codes": [
+          "sku": [
             "VSA110009"
           ]
         }
@@ -5408,7 +5408,7 @@
         {
           "name": "Painted Hills",
           "hex": "FFA57D",
-          "codes": [
+          "sku": [
             "VSA110018"
           ]
         }
@@ -5434,7 +5434,7 @@
         {
           "name": "Sedona Red",
           "hex": "E32400",
-          "codes": [
+          "sku": [
             "VSA110015"
           ]
         }
@@ -5460,7 +5460,7 @@
         {
           "name": "Slate Gray",
           "hex": "638BA1",
-          "codes": [
+          "sku": [
             "VSA110011"
           ]
         }
@@ -5486,7 +5486,7 @@
         {
           "name": "Walnut Wood",
           "hex": "976B62",
-          "codes": [
+          "sku": [
             "VSA110024"
           ]
         }
@@ -5512,7 +5512,7 @@
         {
           "name": "Wetland Green",
           "hex": "669C35",
-          "codes": [
+          "sku": [
             "VSA110013"
           ]
         }
@@ -5538,7 +5538,7 @@
         {
           "name": "White Oak",
           "hex": "ECD5AB",
-          "codes": [
+          "sku": [
             "VSA110021"
           ]
         }
@@ -5564,203 +5564,203 @@
         {
           "name": "Army Green",
           "hex": "8A8850",
-          "codes": [
+          "sku": [
             "OVS-VFBAGN11-010163"
           ]
         },
         {
           "name": "Black",
           "hex": "0D110E",
-          "codes": [
+          "sku": [
             "VFBBLA17511"
           ]
         },
         {
           "name": "Bronze",
           "hex": "704515",
-          "codes": [
+          "sku": [
             "VSA070010"
           ]
         },
         {
           "name": "Brown",
           "hex": "AB713E",
-          "codes": [
+          "sku": [
             "VFBBRW11-010047"
           ]
         },
         {
           "name": "Champagne",
           "hex": "F4F4EA",
-          "codes": [
+          "sku": [
             "VSA070012"
           ]
         },
         {
           "name": "Chocolate",
           "hex": "50311E",
-          "codes": [
+          "sku": [
             "VFBCHO11-010048"
           ]
         },
         {
           "name": "Copper",
           "hex": "BB8330",
-          "codes": [
+          "sku": [
             "VSA070009"
           ]
         },
         {
           "name": "Dark Blue",
           "hex": "003B80",
-          "codes": [
+          "sku": [
             "VFBBLE17511"
           ]
         },
         {
           "name": "Digital Blue",
           "hex": "0099E6",
-          "codes": [
+          "sku": [
             "VFBETB17511"
           ]
         },
         {
           "name": "Fresh Red",
           "hex": "F00000",
-          "codes": [
+          "sku": [
             "VFBFRE11-010040"
           ]
         },
         {
           "name": "Gray Blue",
           "hex": "8FBBC1",
-          "codes": [
+          "sku": [
             "VFBGBU11-010050"
           ]
         },
         {
           "name": "Green",
           "hex": "0CCF81",
-          "codes": [
+          "sku": [
             "VFBGRN17511"
           ]
         },
         {
           "name": "Highlight Yellow",
           "hex": "EBFF57",
-          "codes": [
+          "sku": [
             "VSA070001"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "99F1FF",
-          "codes": [
+          "sku": [
             "VFBLBU11-010042"
           ]
         },
         {
           "name": "Light Gray",
           "hex": "74777D",
-          "codes": [
+          "sku": [
             "VFBLGR17511"
           ]
         },
         {
           "name": "Light Green",
           "hex": "BCD69B",
-          "codes": [
+          "sku": [
             "VFBLGR11-010043"
           ]
         },
         {
           "name": "Moonlight Silver",
           "hex": "D5DCDD",
-          "codes": [
+          "sku": [
             "VSA070011"
           ]
         },
         {
           "name": "Olive Green",
           "hex": "B0BE50",
-          "codes": [
+          "sku": [
             "VFBOLI11-010039"
           ]
         },
         {
           "name": "Orange",
           "hex": "FF852E",
-          "codes": [
+          "sku": [
             "VFBORG17511"
           ]
         },
         {
           "name": "Pink",
           "hex": "F092B3",
-          "codes": [
+          "sku": [
             "VFBPNK17511"
           ]
         },
         {
           "name": "Purple",
           "hex": "7659B5",
-          "codes": [
+          "sku": [
             "VFBPPL17511"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0505",
-          "codes": [
+          "sku": [
             "VFBRED17511"
           ]
         },
         {
           "name": "Royal Gold",
           "hex": "E3B145",
-          "codes": [
+          "sku": [
             "VSA070003"
           ]
         },
         {
           "name": "Silver Metal",
           "hex": "C9D0D4",
-          "codes": [
+          "sku": [
             "OVS-VFBSMT11-010164"
           ]
         },
         {
           "name": "Space Gray",
           "hex": "969BA2",
-          "codes": [
+          "sku": [
             "VFBSGR17511"
           ]
         },
         {
           "name": "Sunset Rainbow",
           "hex": "FFB031",
-          "codes": [
+          "sku": [
             "VSA070002"
           ]
         },
         {
           "name": "White",
           "hex": "E8E4DF",
-          "codes": [
+          "sku": [
             "VFBWTE17511"
           ]
         },
         {
           "name": "Wine",
           "hex": "800020",
-          "codes": [
+          "sku": [
             "VSA070004"
           ]
         },
         {
           "name": "Yellow",
           "hex": "EEEA44",
-          "codes": [
+          "sku": [
             "VFBYLW17511"
           ]
         }
@@ -5792,84 +5792,84 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "OVS-VFBBLK11-010173"
           ]
         },
         {
           "name": "Dark Blue",
           "hex": "183681",
-          "codes": [
+          "sku": [
             "OVS-VFBDBU11-010171"
           ]
         },
         {
           "name": "Green",
           "hex": "00D17A",
-          "codes": [
+          "sku": [
             "OVS-VFBGRN11-010169"
           ]
         },
         {
           "name": "Light Brown",
           "hex": "B8AF99",
-          "codes": [
+          "sku": [
             "OVS-VFBLBW11-010176"
           ]
         },
         {
           "name": "Light Gray",
           "hex": "BAC8C9",
-          "codes": [
+          "sku": [
             "OVS-VFBLGR11-010166"
           ]
         },
         {
           "name": "Orange",
           "hex": "FF7A33",
-          "codes": [
+          "sku": [
             "OVS-VFBORG11-010168"
           ]
         },
         {
           "name": "Pink",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "OVS-VFBPNK11-010175"
           ]
         },
         {
           "name": "Purple",
           "hex": "8761C1",
-          "codes": [
+          "sku": [
             "OVS-VFBPUR11-010170"
           ]
         },
         {
           "name": "Red",
           "hex": "E60000",
-          "codes": [
+          "sku": [
             "OVS-VFBRED11-010172"
           ]
         },
         {
           "name": "Sakura Pink",
           "hex": "FFCCCD",
-          "codes": [
+          "sku": [
             "OVS-VFBSKR11-010174"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "OVS-VFBWTE11-010165"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFD342",
-          "codes": [
+          "sku": [
             "OVS-VFBYEL11-010167"
           ]
         }
@@ -5962,28 +5962,28 @@
         {
           "name": "Blue",
           "hex": "274E96",
-          "codes": [
+          "sku": [
             "VFTBLE17511"
           ]
         },
         {
           "name": "Bright Pink",
           "hex": "FFBDD1",
-          "codes": [
+          "sku": [
             "VFTBPN11-010060"
           ]
         },
         {
           "name": "Brown",
           "hex": "A47C48",
-          "codes": [
+          "sku": [
             "VSD010002"
           ]
         },
         {
           "name": "Digital Blue",
           "hex": "0378D0",
-          "codes": [
+          "sku": [
             "VFTETB17511"
           ]
         },
@@ -5994,7 +5994,7 @@
         {
           "name": "Green",
           "hex": "00EB75",
-          "codes": [
+          "sku": [
             "VFTGRN17511"
           ]
         },
@@ -6005,28 +6005,28 @@
         {
           "name": "Light Green",
           "hex": "A0FD62",
-          "codes": [
+          "sku": [
             "VSD010007"
           ]
         },
         {
           "name": "Neon Green",
           "hex": "2EFF6D",
-          "codes": [
+          "sku": [
             "VSD010005"
           ]
         },
         {
           "name": "Neon Orange",
           "hex": "FA8E36",
-          "codes": [
+          "sku": [
             "VSD010006"
           ]
         },
         {
           "name": "Neon Red",
           "hex": "FF3F38",
-          "codes": [
+          "sku": [
             "VSD010004"
           ]
         },
@@ -6037,14 +6037,14 @@
         {
           "name": "Purple",
           "hex": "8B69CE",
-          "codes": [
+          "sku": [
             "VFTPPL17511"
           ]
         },
         {
           "name": "Red",
           "hex": "D7021C",
-          "codes": [
+          "sku": [
             "VFTRED17511"
           ]
         },
@@ -6130,112 +6130,112 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "OT1001015"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "OT1001014"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "OT1001005"
           ]
         },
         {
           "name": "Cold White",
           "hex": "DEDFE3",
-          "codes": [
+          "sku": [
             "OT1001013"
           ]
         },
         {
           "name": "Orange",
           "hex": "FF7A00",
-          "codes": [
+          "sku": [
             "OT1001004"
           ]
         },
         {
           "name": "Light Gray",
           "hex": "9BA0A6",
-          "codes": [
+          "sku": [
             "OT1001012"
           ]
         },
         {
           "name": "Purple",
           "hex": "7B4FC2",
-          "codes": [
+          "sku": [
             "OT1001011"
           ]
         },
         {
           "name": "Pink",
           "hex": "E898B5",
-          "codes": [
+          "sku": [
             "OT1001010"
           ]
         },
         {
           "name": "Fresh Red",
           "hex": "FF3531",
-          "codes": [
+          "sku": [
             "OT1001009"
           ]
         },
         {
           "name": "Red",
           "hex": "E60000",
-          "codes": [
+          "sku": [
             "OT1001008"
           ]
         },
         {
           "name": "Blue",
           "hex": "0057B8",
-          "codes": [
+          "sku": [
             "OT1001007"
           ]
         },
         {
           "name": "Green",
           "hex": "00A651",
-          "codes": [
+          "sku": [
             "OT1001006"
           ]
         },
         {
           "name": "Gray Blue",
           "hex": "4C7593",
-          "codes": [
+          "sku": [
             "OT1001003"
           ]
         },
         {
           "name": "Olive Green",
           "hex": "898524",
-          "codes": [
+          "sku": [
             "OT1001002"
           ]
         },
         {
           "name": "Space Gray",
           "hex": "92999F",
-          "codes": [
+          "sku": [
             "OT1001077"
           ]
         },
         {
           "name": "Chocolate",
           "hex": "573C2B",
-          "codes": [
+          "sku": [
             "OT1001076"
           ]
         }
@@ -6267,112 +6267,112 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "OT1001124"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "OT1001123"
           ]
         },
         {
           "name": "Cold White",
           "hex": "DEDFE3",
-          "codes": [
+          "sku": [
             "OT1001122"
           ]
         },
         {
           "name": "Red",
           "hex": "E60000",
-          "codes": [
+          "sku": [
             "OT1001115"
           ]
         },
         {
           "name": "Fresh Red",
           "hex": "FF3531",
-          "codes": [
+          "sku": [
             "OT1001116"
           ]
         },
         {
           "name": "Orange",
           "hex": "FF7A00",
-          "codes": [
+          "sku": [
             "OT1001111"
           ]
         },
         {
           "name": "Pink",
           "hex": "E898B5",
-          "codes": [
+          "sku": [
             "OT1001117"
           ]
         },
         {
           "name": "Space Gray",
           "hex": "92999F",
-          "codes": [
+          "sku": [
             "OT1001121"
           ]
         },
         {
           "name": "Light Gray",
           "hex": "9BA0A6",
-          "codes": [
+          "sku": [
             "OT1001120"
           ]
         },
         {
           "name": "Chocolate",
           "hex": "280606",
-          "codes": [
+          "sku": [
             "OT1001119"
           ]
         },
         {
           "name": "Purple",
           "hex": "7B4FC2",
-          "codes": [
+          "sku": [
             "OT1001118"
           ]
         },
         {
           "name": "Blue",
           "hex": "0057B8",
-          "codes": [
+          "sku": [
             "OT1001114"
           ]
         },
         {
           "name": "Gray Blue",
           "hex": "4C7593",
-          "codes": [
+          "sku": [
             "OT1001110"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "OT1001112"
           ]
         },
         {
           "name": "Green",
           "hex": "00A651",
-          "codes": [
+          "sku": [
             "OT1001113"
           ]
         },
         {
           "name": "Olive Green",
           "hex": "898524",
-          "codes": [
+          "sku": [
             "OT1001109"
           ]
         }

@@ -25,49 +25,49 @@
         {
           "name": "Yellow",
           "hex": "E2C62E",
-          "codes": [
+          "sku": [
             "105376"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "60A8D8",
-          "codes": [
+          "sku": [
             "105378"
           ]
         },
         {
           "name": "Black",
           "hex": "1A1A1A",
-          "codes": [
+          "sku": [
             "105380"
           ]
         },
         {
           "name": "Beige",
           "hex": "C8B69B",
-          "codes": [
+          "sku": [
             "105420"
           ]
         },
         {
           "name": "Silver",
           "hex": "A6AAAD",
-          "codes": [
+          "sku": [
             "105475"
           ]
         },
         {
           "name": "Red",
           "hex": "C43B3B",
-          "codes": [
+          "sku": [
             "105496"
           ]
         },
         {
           "name": "Grey",
           "hex": "777B7E",
-          "codes": [
+          "sku": [
             "105498"
           ]
         }
@@ -97,7 +97,7 @@
         {
           "name": "Orange",
           "hex": "ED702D",
-          "codes": [
+          "sku": [
             "104329"
           ]
         }

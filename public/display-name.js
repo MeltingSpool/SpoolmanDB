@@ -42,7 +42,7 @@
             spoolValue === "none" ? null : spoolValue,
             item.color_hex,
             ...(Array.isArray(item.color_hexes) ? item.color_hexes : []),
-            ...(Array.isArray(item.codes) ? item.codes : []),
+            ...(Array.isArray(item.sku) ? item.sku : []),
             ...(Array.isArray(item.eans) ? item.eans : []),
         ]
             .filter(Boolean)

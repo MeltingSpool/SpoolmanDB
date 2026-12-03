@@ -27,7 +27,7 @@
       "colors": [
         {
           "name": "Cherry RED",
-          "codes": [
+          "sku": [
             "116"
           ],
           "eans": [
@@ -37,7 +37,7 @@
         },
         {
           "name": "Cobalt BLUE/modrá",
-          "codes": [
+          "sku": [
             "115"
           ],
           "eans": [
@@ -47,7 +47,7 @@
         },
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "121"
           ],
           "eans": [
@@ -57,7 +57,7 @@
         },
         {
           "name": "Lemon DROP",
-          "codes": [
+          "sku": [
             "118"
           ],
           "eans": [
@@ -67,7 +67,7 @@
         },
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "120"
           ],
           "eans": [
@@ -77,7 +77,7 @@
         },
         {
           "name": "NATURAL Ivory",
-          "codes": [
+          "sku": [
             "111"
           ],
           "eans": [
@@ -87,7 +87,7 @@
         },
         {
           "name": "Satine Black",
-          "codes": [
+          "sku": [
             "114"
           ],
           "eans": [
@@ -97,7 +97,7 @@
         },
         {
           "name": "Satine White",
-          "codes": [
+          "sku": [
             "112"
           ],
           "eans": [
@@ -107,7 +107,7 @@
         },
         {
           "name": "SILVER Shine",
-          "codes": [
+          "sku": [
             "119"
           ],
           "eans": [
@@ -117,7 +117,7 @@
         },
         {
           "name": "Sky BLUE",
-          "codes": [
+          "sku": [
             "126"
           ],
           "eans": [
@@ -127,7 +127,7 @@
         },
         {
           "name": "YELLOW",
-          "codes": [
+          "sku": [
             "117"
           ],
           "eans": [
@@ -171,7 +171,7 @@
       "colors": [
         {
           "name": "BLACK volkano",
-          "codes": [
+          "sku": [
             "409"
           ],
           "eans": [
@@ -181,7 +181,7 @@
         },
         {
           "name": "CHERRY RED",
-          "codes": [
+          "sku": [
             "411"
           ],
           "eans": [
@@ -191,7 +191,7 @@
         },
         {
           "name": "DARK BLUE",
-          "codes": [
+          "sku": [
             "410"
           ],
           "eans": [
@@ -201,7 +201,7 @@
         },
         {
           "name": "Dark GREY",
-          "codes": [
+          "sku": [
             "404"
           ],
           "eans": [
@@ -211,7 +211,7 @@
         },
         {
           "name": "NATURAL",
-          "codes": [
+          "sku": [
             "406"
           ],
           "eans": [
@@ -221,7 +221,7 @@
         },
         {
           "name": "ORANGE",
-          "codes": [
+          "sku": [
             "403"
           ],
           "eans": [
@@ -231,7 +231,7 @@
         },
         {
           "name": "SIVER SHINE",
-          "codes": [
+          "sku": [
             "408"
           ],
           "eans": [
@@ -241,7 +241,7 @@
         },
         {
           "name": "WHITE",
-          "codes": [
+          "sku": [
             "407"
           ],
           "eans": [
@@ -251,7 +251,7 @@
         },
         {
           "name": "XXL BLACK Volkano",
-          "codes": [
+          "sku": [
             "421"
           ],
           "eans": [
@@ -261,7 +261,7 @@
         },
         {
           "name": "YELLOW",
-          "codes": [
+          "sku": [
             "405"
           ],
           "eans": [
@@ -271,7 +271,7 @@
         },
         {
           "name": "Yellow GREEN",
-          "codes": [
+          "sku": [
             "402"
           ],
           "eans": [
@@ -312,7 +312,7 @@
       "colors": [
         {
           "name": "Matt WHITE",
-          "codes": [
+          "sku": [
             "518"
           ],
           "eans": [
@@ -322,7 +322,7 @@
         },
         {
           "name": "WOOD",
-          "codes": [
+          "sku": [
             "519"
           ],
           "eans": [
@@ -358,7 +358,7 @@
       "colors": [
         {
           "name": "ASA KEVLAR BLACK",
-          "codes": [
+          "sku": [
             "430",
             "441"
           ],
@@ -396,7 +396,7 @@
       "colors": [
         {
           "name": "natural",
-          "codes": [
+          "sku": [
             "515"
           ],
           "eans": [
@@ -432,7 +432,7 @@
       "colors": [
         {
           "name": "DUAL SILK PLA BLACK/RED",
-          "codes": [
+          "sku": [
             "916"
           ],
           "eans": [
@@ -446,7 +446,7 @@
         },
         {
           "name": "DUAL SILK PLA BLUE/GREEN",
-          "codes": [
+          "sku": [
             "918"
           ],
           "eans": [
@@ -460,7 +460,7 @@
         },
         {
           "name": "DUAL SILK PLA BLUE/ORANGE",
-          "codes": [
+          "sku": [
             "915"
           ],
           "eans": [
@@ -474,7 +474,7 @@
         },
         {
           "name": "DUAL SILK PLA BLUE/YELLOW",
-          "codes": [
+          "sku": [
             "917"
           ],
           "eans": [
@@ -488,7 +488,7 @@
         },
         {
           "name": "DUAL SILK PLA PURPLE/BLUE",
-          "codes": [
+          "sku": [
             "913"
           ],
           "eans": [
@@ -502,7 +502,7 @@
         },
         {
           "name": "DUAL SILK PLA ROSE/JADE",
-          "codes": [
+          "sku": [
             "919"
           ],
           "eans": [
@@ -516,7 +516,7 @@
         },
         {
           "name": "DUAL SILK PLA WINTER",
-          "codes": [
+          "sku": [
             "914"
           ],
           "eans": [
@@ -526,7 +526,7 @@
         },
         {
           "name": "RAINBOW MATTE",
-          "codes": [
+          "sku": [
             "925"
           ],
           "eans": [
@@ -544,7 +544,7 @@
         },
         {
           "name": "SILK PLA PASTEL RAINBOW",
-          "codes": [
+          "sku": [
             "926"
           ],
           "eans": [
@@ -562,7 +562,7 @@
         },
         {
           "name": "SILK PLA RAINBOW",
-          "codes": [
+          "sku": [
             "927"
           ],
           "eans": [
@@ -580,7 +580,7 @@
         },
         {
           "name": "TRIPLE SILK PLA BLUE/PURPLE/YELLOW",
-          "codes": [
+          "sku": [
             "920"
           ],
           "eans": [
@@ -595,7 +595,7 @@
         },
         {
           "name": "TRIPLE SILK PLA GOLD/GREEN/BLACK",
-          "codes": [
+          "sku": [
             "922"
           ],
           "eans": [
@@ -610,7 +610,7 @@
         },
         {
           "name": "TRIPLE SILK PLA GOLD/GREEN/FUCHSIA",
-          "codes": [
+          "sku": [
             "924"
           ],
           "eans": [
@@ -625,7 +625,7 @@
         },
         {
           "name": "TRIPLE SILK PLA RED/GOLD/PURPLE",
-          "codes": [
+          "sku": [
             "921"
           ],
           "eans": [
@@ -640,7 +640,7 @@
         },
         {
           "name": "TRIPLE SILK PLA ROSE RED/GREEN/BLUE",
-          "codes": [
+          "sku": [
             "923"
           ],
           "eans": [
@@ -694,14 +694,14 @@
       "colors": [
         {
           "name": "PET G COLOR CHANGE",
-          "codes": [
+          "sku": [
             "935"
           ],
           "hex": "808080"
         },
         {
           "name": "REC PET G COLOR CHANGE",
-          "codes": [
+          "sku": [
             "299"
           ],
           "eans": [
@@ -711,7 +711,7 @@
         },
         {
           "name": "XXL Satine BLACK",
-          "codes": [
+          "sku": [
             "227"
           ],
           "eans": [
@@ -721,7 +721,7 @@
         },
         {
           "name": "XXL Satine WHITE",
-          "codes": [
+          "sku": [
             "224"
           ],
           "eans": [
@@ -874,7 +874,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PET G GREEN BROWN",
-          "codes": [
+          "sku": [
             "205"
           ],
           "eans": [
@@ -884,7 +884,7 @@
         },
         {
           "name": "BICOLOR METALLIC PET G VIOLET SILVER",
-          "codes": [
+          "sku": [
             "206"
           ],
           "eans": [
@@ -894,7 +894,7 @@
         },
         {
           "name": "BICOLOR METALLIC PET G VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "204"
           ],
           "eans": [
@@ -931,7 +931,7 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
+          "sku": [
             "065"
           ],
           "eans": [
@@ -968,7 +968,7 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
+          "sku": [
             "064"
           ],
           "eans": [
@@ -1005,7 +1005,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
+          "sku": [
             "093"
           ],
           "eans": [
@@ -1042,7 +1042,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "092"
           ],
           "eans": [
@@ -1079,7 +1079,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "041",
             "005"
           ],
@@ -1118,7 +1118,7 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
+          "sku": [
             "063",
             "061"
           ],
@@ -1157,7 +1157,7 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
+          "sku": [
             "042",
             "014"
           ],
@@ -1196,7 +1196,7 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
+          "sku": [
             "021",
             "016"
           ],
@@ -1235,7 +1235,7 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
+          "sku": [
             "040",
             "006"
           ],
@@ -1274,7 +1274,7 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
+          "sku": [
             "050",
             "049"
           ],
@@ -1313,7 +1313,7 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
+          "sku": [
             "031",
             "010"
           ],
@@ -1352,7 +1352,7 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
+          "sku": [
             "019",
             "091"
           ],
@@ -1391,7 +1391,7 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
+          "sku": [
             "023"
           ],
           "eans": [
@@ -1428,7 +1428,7 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
+          "sku": [
             "528"
           ],
           "eans": [
@@ -1465,7 +1465,7 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
+          "sku": [
             "044",
             "015"
           ],
@@ -1504,7 +1504,7 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "037"
           ],
           "eans": [
@@ -1541,7 +1541,7 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
+          "sku": [
             "018"
           ],
           "eans": [
@@ -1578,7 +1578,7 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "026"
           ],
           "eans": [
@@ -1615,7 +1615,7 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
+          "sku": [
             "537"
           ],
           "eans": [
@@ -1652,7 +1652,7 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
+          "sku": [
             "588"
           ],
           "eans": [
@@ -1689,7 +1689,7 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
+          "sku": [
             "542"
           ],
           "eans": [
@@ -1726,7 +1726,7 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
+          "sku": [
             "534"
           ],
           "eans": [
@@ -1763,7 +1763,7 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
+          "sku": [
             "532"
           ],
           "eans": [
@@ -1800,7 +1800,7 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
+          "sku": [
             "029",
             "008"
           ],
@@ -1839,7 +1839,7 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "035",
             "017"
           ],
@@ -1878,7 +1878,7 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
+          "sku": [
             "587"
           ],
           "eans": [
@@ -1915,7 +1915,7 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
+          "sku": [
             "054",
             "053"
           ],
@@ -1954,7 +1954,7 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
+          "sku": [
             "535"
           ],
           "eans": [
@@ -1991,7 +1991,7 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
+          "sku": [
             "536"
           ],
           "eans": [
@@ -2028,7 +2028,7 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
+          "sku": [
             "089",
             "087"
           ],
@@ -2067,7 +2067,7 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
+          "sku": [
             "052",
             "051"
           ],
@@ -2106,7 +2106,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "001"
           ],
           "eans": [
@@ -2143,7 +2143,7 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "033",
             "012"
           ],
@@ -2182,7 +2182,7 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
+          "sku": [
             "028",
             "007"
           ],
@@ -2221,7 +2221,7 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
+          "sku": [
             "533"
           ],
           "eans": [
@@ -2258,7 +2258,7 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "043",
             "004"
           ],
@@ -2297,7 +2297,7 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
+          "sku": [
             "032",
             "011"
           ],
@@ -2336,7 +2336,7 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
+          "sku": [
             "057"
           ],
           "eans": [
@@ -2373,7 +2373,7 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
+          "sku": [
             "068",
             "058"
           ],
@@ -2412,7 +2412,7 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
+          "sku": [
             "069",
             "059"
           ],
@@ -2451,7 +2451,7 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
+          "sku": [
             "070",
             "060"
           ],
@@ -2490,7 +2490,7 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
+          "sku": [
             "071",
             "055"
           ],
@@ -2529,7 +2529,7 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
+          "sku": [
             "592"
           ],
           "eans": [
@@ -2566,7 +2566,7 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
+          "sku": [
             "582"
           ],
           "eans": [
@@ -2603,7 +2603,7 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "038",
             "024"
           ],
@@ -2642,7 +2642,7 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
+          "sku": [
             "048"
           ],
           "eans": [
@@ -2679,7 +2679,7 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
+          "sku": [
             "546"
           ],
           "eans": [
@@ -2716,7 +2716,7 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
+          "sku": [
             "090",
             "088"
           ],
@@ -2755,7 +2755,7 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "025",
             "002"
           ],
@@ -2794,7 +2794,7 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
+          "sku": [
             "046"
           ],
           "eans": [
@@ -2831,7 +2831,7 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
+          "sku": [
             "540"
           ],
           "eans": [
@@ -2868,7 +2868,7 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
+          "sku": [
             "539"
           ],
           "eans": [
@@ -2905,7 +2905,7 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
+          "sku": [
             "045"
           ],
           "eans": [
@@ -2942,7 +2942,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "030",
             "009"
           ],
@@ -2982,7 +2982,7 @@
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
           "hex": "BA8960",
-          "codes": [
+          "sku": [
             "094"
           ],
           "eans": [
@@ -3515,7 +3515,7 @@
         {
           "name": "SATIN Peach RED",
           "hex": "FC496D",
-          "codes": [
+          "sku": [
             "066",
             "056"
           ],
@@ -3554,7 +3554,7 @@
         {
           "name": "THERM BLUE",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "545"
           ],
           "eans": [
@@ -3651,7 +3651,7 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
+          "sku": [
             "065"
           ],
           "eans": [
@@ -3687,7 +3687,7 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
+          "sku": [
             "064"
           ],
           "eans": [
@@ -3723,7 +3723,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
+          "sku": [
             "093"
           ],
           "eans": [
@@ -3759,7 +3759,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "092"
           ],
           "eans": [
@@ -3795,7 +3795,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "041",
             "005"
           ],
@@ -3833,7 +3833,7 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
+          "sku": [
             "063",
             "061"
           ],
@@ -3871,7 +3871,7 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
+          "sku": [
             "042",
             "014"
           ],
@@ -3909,7 +3909,7 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
+          "sku": [
             "021",
             "016"
           ],
@@ -3947,7 +3947,7 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
+          "sku": [
             "040",
             "006"
           ],
@@ -3985,7 +3985,7 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
+          "sku": [
             "050",
             "049"
           ],
@@ -4023,7 +4023,7 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
+          "sku": [
             "031",
             "010"
           ],
@@ -4061,7 +4061,7 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
+          "sku": [
             "019",
             "091"
           ],
@@ -4099,7 +4099,7 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
+          "sku": [
             "023"
           ],
           "eans": [
@@ -4135,7 +4135,7 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
+          "sku": [
             "528"
           ],
           "eans": [
@@ -4171,7 +4171,7 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
+          "sku": [
             "044",
             "015"
           ],
@@ -4209,7 +4209,7 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "037"
           ],
           "eans": [
@@ -4245,7 +4245,7 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
+          "sku": [
             "018"
           ],
           "eans": [
@@ -4281,7 +4281,7 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "026"
           ],
           "eans": [
@@ -4317,7 +4317,7 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
+          "sku": [
             "537"
           ],
           "eans": [
@@ -4353,7 +4353,7 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
+          "sku": [
             "588"
           ],
           "eans": [
@@ -4389,7 +4389,7 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
+          "sku": [
             "542"
           ],
           "eans": [
@@ -4425,7 +4425,7 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
+          "sku": [
             "534"
           ],
           "eans": [
@@ -4461,7 +4461,7 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
+          "sku": [
             "532"
           ],
           "eans": [
@@ -4497,7 +4497,7 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
+          "sku": [
             "029",
             "008"
           ],
@@ -4535,7 +4535,7 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "035",
             "017"
           ],
@@ -4573,7 +4573,7 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
+          "sku": [
             "587"
           ],
           "eans": [
@@ -4609,7 +4609,7 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
+          "sku": [
             "054",
             "053"
           ],
@@ -4647,7 +4647,7 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
+          "sku": [
             "535"
           ],
           "eans": [
@@ -4683,7 +4683,7 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
+          "sku": [
             "536"
           ],
           "eans": [
@@ -4719,7 +4719,7 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
+          "sku": [
             "089",
             "087"
           ],
@@ -4757,7 +4757,7 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
+          "sku": [
             "052",
             "051"
           ],
@@ -4795,7 +4795,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "001"
           ],
           "eans": [
@@ -4831,7 +4831,7 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "033",
             "012"
           ],
@@ -4869,7 +4869,7 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
+          "sku": [
             "028",
             "007"
           ],
@@ -4907,7 +4907,7 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
+          "sku": [
             "533"
           ],
           "eans": [
@@ -4943,7 +4943,7 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "043",
             "004"
           ],
@@ -4981,7 +4981,7 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
+          "sku": [
             "032",
             "011"
           ],
@@ -5019,7 +5019,7 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
+          "sku": [
             "057"
           ],
           "eans": [
@@ -5055,7 +5055,7 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
+          "sku": [
             "068",
             "058"
           ],
@@ -5093,7 +5093,7 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
+          "sku": [
             "069",
             "059"
           ],
@@ -5131,7 +5131,7 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
+          "sku": [
             "070",
             "060"
           ],
@@ -5169,7 +5169,7 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
+          "sku": [
             "071",
             "055"
           ],
@@ -5207,7 +5207,7 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
+          "sku": [
             "592"
           ],
           "eans": [
@@ -5243,7 +5243,7 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
+          "sku": [
             "582"
           ],
           "eans": [
@@ -5279,7 +5279,7 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "038",
             "024"
           ],
@@ -5317,7 +5317,7 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
+          "sku": [
             "048"
           ],
           "eans": [
@@ -5353,7 +5353,7 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
+          "sku": [
             "546"
           ],
           "eans": [
@@ -5389,7 +5389,7 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
+          "sku": [
             "090",
             "088"
           ],
@@ -5427,7 +5427,7 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "025",
             "002"
           ],
@@ -5465,7 +5465,7 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
+          "sku": [
             "046"
           ],
           "eans": [
@@ -5501,7 +5501,7 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
+          "sku": [
             "540"
           ],
           "eans": [
@@ -5537,7 +5537,7 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
+          "sku": [
             "539"
           ],
           "eans": [
@@ -5573,7 +5573,7 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
+          "sku": [
             "045"
           ],
           "eans": [
@@ -5609,7 +5609,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "030",
             "009"
           ],
@@ -5648,7 +5648,7 @@
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
           "hex": "BA8960",
-          "codes": [
+          "sku": [
             "094"
           ],
           "eans": [
@@ -6194,7 +6194,7 @@
         {
           "name": "SATIN Peach RED",
           "hex": "FC496D",
-          "codes": [
+          "sku": [
             "066",
             "056"
           ],
@@ -6232,7 +6232,7 @@
         {
           "name": "THERM BLUE",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "545"
           ],
           "eans": [
@@ -6328,7 +6328,7 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
+          "sku": [
             "065"
           ],
           "eans": [
@@ -6365,7 +6365,7 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
+          "sku": [
             "064"
           ],
           "eans": [
@@ -6402,7 +6402,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
+          "sku": [
             "093"
           ],
           "eans": [
@@ -6439,7 +6439,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "092"
           ],
           "eans": [
@@ -6476,7 +6476,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "041",
             "005"
           ],
@@ -6515,7 +6515,7 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
+          "sku": [
             "063",
             "061"
           ],
@@ -6554,7 +6554,7 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
+          "sku": [
             "042",
             "014"
           ],
@@ -6593,7 +6593,7 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
+          "sku": [
             "021",
             "016"
           ],
@@ -6632,7 +6632,7 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
+          "sku": [
             "040",
             "006"
           ],
@@ -6671,7 +6671,7 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
+          "sku": [
             "050",
             "049"
           ],
@@ -6710,7 +6710,7 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
+          "sku": [
             "031",
             "010"
           ],
@@ -6749,7 +6749,7 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
+          "sku": [
             "019",
             "091"
           ],
@@ -6788,7 +6788,7 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
+          "sku": [
             "023"
           ],
           "eans": [
@@ -6825,7 +6825,7 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
+          "sku": [
             "528"
           ],
           "eans": [
@@ -6862,7 +6862,7 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
+          "sku": [
             "044",
             "015"
           ],
@@ -6901,7 +6901,7 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "037"
           ],
           "eans": [
@@ -6938,7 +6938,7 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
+          "sku": [
             "018"
           ],
           "eans": [
@@ -6975,7 +6975,7 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "026"
           ],
           "eans": [
@@ -7012,7 +7012,7 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
+          "sku": [
             "537"
           ],
           "eans": [
@@ -7049,7 +7049,7 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
+          "sku": [
             "588"
           ],
           "eans": [
@@ -7086,7 +7086,7 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
+          "sku": [
             "542"
           ],
           "eans": [
@@ -7123,7 +7123,7 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
+          "sku": [
             "534"
           ],
           "eans": [
@@ -7160,7 +7160,7 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
+          "sku": [
             "532"
           ],
           "eans": [
@@ -7197,7 +7197,7 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
+          "sku": [
             "029",
             "008"
           ],
@@ -7236,7 +7236,7 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "035",
             "017"
           ],
@@ -7275,7 +7275,7 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
+          "sku": [
             "587"
           ],
           "eans": [
@@ -7312,7 +7312,7 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
+          "sku": [
             "054",
             "053"
           ],
@@ -7351,7 +7351,7 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
+          "sku": [
             "535"
           ],
           "eans": [
@@ -7388,7 +7388,7 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
+          "sku": [
             "536"
           ],
           "eans": [
@@ -7425,7 +7425,7 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
+          "sku": [
             "089",
             "087"
           ],
@@ -7464,7 +7464,7 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
+          "sku": [
             "052",
             "051"
           ],
@@ -7503,7 +7503,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "001"
           ],
           "eans": [
@@ -7540,7 +7540,7 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "033",
             "012"
           ],
@@ -7579,7 +7579,7 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
+          "sku": [
             "028",
             "007"
           ],
@@ -7618,7 +7618,7 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
+          "sku": [
             "533"
           ],
           "eans": [
@@ -7655,7 +7655,7 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "043",
             "004"
           ],
@@ -7694,7 +7694,7 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
+          "sku": [
             "032",
             "011"
           ],
@@ -7733,7 +7733,7 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
+          "sku": [
             "057"
           ],
           "eans": [
@@ -7770,7 +7770,7 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
+          "sku": [
             "068",
             "058"
           ],
@@ -7809,7 +7809,7 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
+          "sku": [
             "069",
             "059"
           ],
@@ -7848,7 +7848,7 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
+          "sku": [
             "070",
             "060"
           ],
@@ -7887,7 +7887,7 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
+          "sku": [
             "071",
             "055"
           ],
@@ -7926,7 +7926,7 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
+          "sku": [
             "592"
           ],
           "eans": [
@@ -7963,7 +7963,7 @@
       "colors": [
         {
           "name": "OLD GOLD",
-          "codes": [
+          "sku": [
             "582"
           ],
           "eans": [
@@ -8000,7 +8000,7 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "038",
             "024"
           ],
@@ -8039,7 +8039,7 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
+          "sku": [
             "048"
           ],
           "eans": [
@@ -8076,7 +8076,7 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
+          "sku": [
             "546"
           ],
           "eans": [
@@ -8113,7 +8113,7 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
+          "sku": [
             "090",
             "088"
           ],
@@ -8152,7 +8152,7 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "025",
             "002"
           ],
@@ -8191,7 +8191,7 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
+          "sku": [
             "046"
           ],
           "eans": [
@@ -8228,7 +8228,7 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
+          "sku": [
             "540"
           ],
           "eans": [
@@ -8265,7 +8265,7 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
+          "sku": [
             "539"
           ],
           "eans": [
@@ -8302,7 +8302,7 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
+          "sku": [
             "045"
           ],
           "eans": [
@@ -8339,7 +8339,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "030",
             "009"
           ],
@@ -8379,7 +8379,7 @@
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
           "hex": "BA8960",
-          "codes": [
+          "sku": [
             "094"
           ],
           "eans": [
@@ -8943,7 +8943,7 @@
         {
           "name": "SATIN Peach RED",
           "hex": "FC496D",
-          "codes": [
+          "sku": [
             "066",
             "056"
           ],
@@ -8982,7 +8982,7 @@
         {
           "name": "THERM BLUE",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "545"
           ],
           "eans": [
@@ -9079,7 +9079,7 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
+          "sku": [
             "065"
           ],
           "eans": [
@@ -9115,7 +9115,7 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
+          "sku": [
             "064"
           ],
           "eans": [
@@ -9151,7 +9151,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
+          "sku": [
             "093"
           ],
           "eans": [
@@ -9187,7 +9187,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "092"
           ],
           "eans": [
@@ -9223,7 +9223,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "041",
             "005"
           ],
@@ -9261,7 +9261,7 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
+          "sku": [
             "063",
             "061"
           ],
@@ -9299,7 +9299,7 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
+          "sku": [
             "042",
             "014"
           ],
@@ -9337,7 +9337,7 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
+          "sku": [
             "021",
             "016"
           ],
@@ -9375,7 +9375,7 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
+          "sku": [
             "040",
             "006"
           ],
@@ -9413,7 +9413,7 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
+          "sku": [
             "050",
             "049"
           ],
@@ -9451,7 +9451,7 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
+          "sku": [
             "031",
             "010"
           ],
@@ -9489,7 +9489,7 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
+          "sku": [
             "019",
             "091"
           ],
@@ -9527,7 +9527,7 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
+          "sku": [
             "023"
           ],
           "eans": [
@@ -9563,7 +9563,7 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
+          "sku": [
             "528"
           ],
           "eans": [
@@ -9599,7 +9599,7 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
+          "sku": [
             "044",
             "015"
           ],
@@ -9637,7 +9637,7 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "037"
           ],
           "eans": [
@@ -9673,7 +9673,7 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
+          "sku": [
             "018"
           ],
           "eans": [
@@ -9709,7 +9709,7 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "026"
           ],
           "eans": [
@@ -9745,7 +9745,7 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
+          "sku": [
             "537"
           ],
           "eans": [
@@ -9781,7 +9781,7 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
+          "sku": [
             "588"
           ],
           "eans": [
@@ -9817,7 +9817,7 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
+          "sku": [
             "542"
           ],
           "eans": [
@@ -9853,7 +9853,7 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
+          "sku": [
             "534"
           ],
           "eans": [
@@ -9889,7 +9889,7 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
+          "sku": [
             "532"
           ],
           "eans": [
@@ -9925,7 +9925,7 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
+          "sku": [
             "029",
             "008"
           ],
@@ -9963,7 +9963,7 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "035",
             "017"
           ],
@@ -10001,7 +10001,7 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
+          "sku": [
             "587"
           ],
           "eans": [
@@ -10037,7 +10037,7 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
+          "sku": [
             "054",
             "053"
           ],
@@ -10075,7 +10075,7 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
+          "sku": [
             "535"
           ],
           "eans": [
@@ -10111,7 +10111,7 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
+          "sku": [
             "536"
           ],
           "eans": [
@@ -10147,7 +10147,7 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
+          "sku": [
             "089",
             "087"
           ],
@@ -10185,7 +10185,7 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
+          "sku": [
             "052",
             "051"
           ],
@@ -10223,7 +10223,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "001"
           ],
           "eans": [
@@ -10259,7 +10259,7 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "033",
             "012"
           ],
@@ -10297,7 +10297,7 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
+          "sku": [
             "028",
             "007"
           ],
@@ -10335,7 +10335,7 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
+          "sku": [
             "533"
           ],
           "eans": [
@@ -10371,7 +10371,7 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "043",
             "004"
           ],
@@ -10409,7 +10409,7 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
+          "sku": [
             "032",
             "011"
           ],
@@ -10447,7 +10447,7 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
+          "sku": [
             "057"
           ],
           "eans": [
@@ -10483,7 +10483,7 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
+          "sku": [
             "068",
             "058"
           ],
@@ -10521,7 +10521,7 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
+          "sku": [
             "069",
             "059"
           ],
@@ -10559,7 +10559,7 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
+          "sku": [
             "070",
             "060"
           ],
@@ -10597,7 +10597,7 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
+          "sku": [
             "071",
             "055"
           ],
@@ -10635,7 +10635,7 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
+          "sku": [
             "592"
           ],
           "eans": [
@@ -10671,7 +10671,7 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
+          "sku": [
             "582"
           ],
           "eans": [
@@ -10707,7 +10707,7 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "038",
             "024"
           ],
@@ -10745,7 +10745,7 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
+          "sku": [
             "048"
           ],
           "eans": [
@@ -10781,7 +10781,7 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
+          "sku": [
             "546"
           ],
           "eans": [
@@ -10817,7 +10817,7 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
+          "sku": [
             "090",
             "088"
           ],
@@ -10855,7 +10855,7 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "025",
             "002"
           ],
@@ -10893,7 +10893,7 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
+          "sku": [
             "046"
           ],
           "eans": [
@@ -10929,7 +10929,7 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
+          "sku": [
             "540"
           ],
           "eans": [
@@ -10965,7 +10965,7 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
+          "sku": [
             "539"
           ],
           "eans": [
@@ -11001,7 +11001,7 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
+          "sku": [
             "045"
           ],
           "eans": [
@@ -11037,7 +11037,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "030",
             "009"
           ],
@@ -11076,7 +11076,7 @@
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
           "hex": "BA8960",
-          "codes": [
+          "sku": [
             "094"
           ],
           "eans": [
@@ -11622,7 +11622,7 @@
         {
           "name": "SATIN Peach RED",
           "hex": "FC496D",
-          "codes": [
+          "sku": [
             "066",
             "056"
           ],
@@ -11660,7 +11660,7 @@
         {
           "name": "THERM BLUE",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "545"
           ],
           "eans": [
@@ -11755,7 +11755,7 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
+          "sku": [
             "065"
           ],
           "eans": [
@@ -11791,7 +11791,7 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
+          "sku": [
             "064"
           ],
           "eans": [
@@ -11827,7 +11827,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
+          "sku": [
             "093"
           ],
           "eans": [
@@ -11863,7 +11863,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "092"
           ],
           "eans": [
@@ -11899,7 +11899,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "041",
             "005"
           ],
@@ -11937,7 +11937,7 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
+          "sku": [
             "063",
             "061"
           ],
@@ -11975,7 +11975,7 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
+          "sku": [
             "042",
             "014"
           ],
@@ -12013,7 +12013,7 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
+          "sku": [
             "021",
             "016"
           ],
@@ -12051,7 +12051,7 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
+          "sku": [
             "040",
             "006"
           ],
@@ -12089,7 +12089,7 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
+          "sku": [
             "050",
             "049"
           ],
@@ -12127,7 +12127,7 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
+          "sku": [
             "031",
             "010"
           ],
@@ -12165,7 +12165,7 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
+          "sku": [
             "019",
             "091"
           ],
@@ -12203,7 +12203,7 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
+          "sku": [
             "023"
           ],
           "eans": [
@@ -12239,7 +12239,7 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
+          "sku": [
             "528"
           ],
           "eans": [
@@ -12275,7 +12275,7 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
+          "sku": [
             "044",
             "015"
           ],
@@ -12313,7 +12313,7 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "037"
           ],
           "eans": [
@@ -12349,7 +12349,7 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
+          "sku": [
             "018"
           ],
           "eans": [
@@ -12385,7 +12385,7 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "026"
           ],
           "eans": [
@@ -12421,7 +12421,7 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
+          "sku": [
             "537"
           ],
           "eans": [
@@ -12457,7 +12457,7 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
+          "sku": [
             "588"
           ],
           "eans": [
@@ -12493,7 +12493,7 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
+          "sku": [
             "542"
           ],
           "eans": [
@@ -12529,7 +12529,7 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
+          "sku": [
             "534"
           ],
           "eans": [
@@ -12565,7 +12565,7 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
+          "sku": [
             "532"
           ],
           "eans": [
@@ -12601,7 +12601,7 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
+          "sku": [
             "029",
             "008"
           ],
@@ -12639,7 +12639,7 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "035",
             "017"
           ],
@@ -12677,7 +12677,7 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
+          "sku": [
             "587"
           ],
           "eans": [
@@ -12713,7 +12713,7 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
+          "sku": [
             "054",
             "053"
           ],
@@ -12751,7 +12751,7 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
+          "sku": [
             "535"
           ],
           "eans": [
@@ -12787,7 +12787,7 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
+          "sku": [
             "536"
           ],
           "eans": [
@@ -12823,7 +12823,7 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
+          "sku": [
             "089",
             "087"
           ],
@@ -12861,7 +12861,7 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
+          "sku": [
             "052",
             "051"
           ],
@@ -12899,7 +12899,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "001"
           ],
           "eans": [
@@ -12935,7 +12935,7 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "033",
             "012"
           ],
@@ -12973,7 +12973,7 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
+          "sku": [
             "028",
             "007"
           ],
@@ -13011,7 +13011,7 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
+          "sku": [
             "533"
           ],
           "eans": [
@@ -13047,7 +13047,7 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "043",
             "004"
           ],
@@ -13085,7 +13085,7 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
+          "sku": [
             "032",
             "011"
           ],
@@ -13123,7 +13123,7 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
+          "sku": [
             "057"
           ],
           "eans": [
@@ -13159,7 +13159,7 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
+          "sku": [
             "068",
             "058"
           ],
@@ -13197,7 +13197,7 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
+          "sku": [
             "069",
             "059"
           ],
@@ -13235,7 +13235,7 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
+          "sku": [
             "070",
             "060"
           ],
@@ -13273,7 +13273,7 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
+          "sku": [
             "071",
             "055"
           ],
@@ -13311,7 +13311,7 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
+          "sku": [
             "592"
           ],
           "eans": [
@@ -13347,7 +13347,7 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
+          "sku": [
             "582"
           ],
           "eans": [
@@ -13383,7 +13383,7 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "038",
             "024"
           ],
@@ -13421,7 +13421,7 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
+          "sku": [
             "048"
           ],
           "eans": [
@@ -13457,7 +13457,7 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
+          "sku": [
             "546"
           ],
           "eans": [
@@ -13493,7 +13493,7 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
+          "sku": [
             "090",
             "088"
           ],
@@ -13531,7 +13531,7 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "025",
             "002"
           ],
@@ -13569,7 +13569,7 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
+          "sku": [
             "046"
           ],
           "eans": [
@@ -13605,7 +13605,7 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
+          "sku": [
             "540"
           ],
           "eans": [
@@ -13641,7 +13641,7 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
+          "sku": [
             "539"
           ],
           "eans": [
@@ -13677,7 +13677,7 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
+          "sku": [
             "045"
           ],
           "eans": [
@@ -13713,7 +13713,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "030",
             "009"
           ],
@@ -13752,7 +13752,7 @@
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
           "hex": "BA8960",
-          "codes": [
+          "sku": [
             "094"
           ],
           "eans": [
@@ -14298,7 +14298,7 @@
         {
           "name": "SATIN Peach RED",
           "hex": "FC496D",
-          "codes": [
+          "sku": [
             "066",
             "056"
           ],
@@ -14336,7 +14336,7 @@
         {
           "name": "THERM BLUE",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "545"
           ],
           "eans": [
@@ -14431,7 +14431,7 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
+          "sku": [
             "065"
           ],
           "eans": [
@@ -14467,7 +14467,7 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
+          "sku": [
             "064"
           ],
           "eans": [
@@ -14503,7 +14503,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
+          "sku": [
             "093"
           ],
           "eans": [
@@ -14539,7 +14539,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
+          "sku": [
             "092"
           ],
           "eans": [
@@ -14575,7 +14575,7 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
+          "sku": [
             "041",
             "005"
           ],
@@ -14613,7 +14613,7 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
+          "sku": [
             "063",
             "061"
           ],
@@ -14651,7 +14651,7 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
+          "sku": [
             "042",
             "014"
           ],
@@ -14689,7 +14689,7 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
+          "sku": [
             "021",
             "016"
           ],
@@ -14727,7 +14727,7 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
+          "sku": [
             "040",
             "006"
           ],
@@ -14765,7 +14765,7 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
+          "sku": [
             "050",
             "049"
           ],
@@ -14803,7 +14803,7 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
+          "sku": [
             "031",
             "010"
           ],
@@ -14841,7 +14841,7 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
+          "sku": [
             "019",
             "091"
           ],
@@ -14879,7 +14879,7 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
+          "sku": [
             "023"
           ],
           "eans": [
@@ -14915,7 +14915,7 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
+          "sku": [
             "528"
           ],
           "eans": [
@@ -14951,7 +14951,7 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
+          "sku": [
             "044",
             "015"
           ],
@@ -14989,7 +14989,7 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
+          "sku": [
             "037"
           ],
           "eans": [
@@ -15025,7 +15025,7 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
+          "sku": [
             "018"
           ],
           "eans": [
@@ -15061,7 +15061,7 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
+          "sku": [
             "026"
           ],
           "eans": [
@@ -15097,7 +15097,7 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
+          "sku": [
             "537"
           ],
           "eans": [
@@ -15133,7 +15133,7 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
+          "sku": [
             "588"
           ],
           "eans": [
@@ -15169,7 +15169,7 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
+          "sku": [
             "542"
           ],
           "eans": [
@@ -15205,7 +15205,7 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
+          "sku": [
             "534"
           ],
           "eans": [
@@ -15241,7 +15241,7 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
+          "sku": [
             "532"
           ],
           "eans": [
@@ -15277,7 +15277,7 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
+          "sku": [
             "029",
             "008"
           ],
@@ -15315,7 +15315,7 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
+          "sku": [
             "035",
             "017"
           ],
@@ -15353,7 +15353,7 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
+          "sku": [
             "587"
           ],
           "eans": [
@@ -15389,7 +15389,7 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
+          "sku": [
             "054",
             "053"
           ],
@@ -15427,7 +15427,7 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
+          "sku": [
             "535"
           ],
           "eans": [
@@ -15463,7 +15463,7 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
+          "sku": [
             "536"
           ],
           "eans": [
@@ -15499,7 +15499,7 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
+          "sku": [
             "089",
             "087"
           ],
@@ -15537,7 +15537,7 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
+          "sku": [
             "052",
             "051"
           ],
@@ -15575,7 +15575,7 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
+          "sku": [
             "001"
           ],
           "eans": [
@@ -15611,7 +15611,7 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
+          "sku": [
             "033",
             "012"
           ],
@@ -15649,7 +15649,7 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
+          "sku": [
             "028",
             "007"
           ],
@@ -15687,7 +15687,7 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
+          "sku": [
             "533"
           ],
           "eans": [
@@ -15723,7 +15723,7 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
+          "sku": [
             "043",
             "004"
           ],
@@ -15761,7 +15761,7 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
+          "sku": [
             "032",
             "011"
           ],
@@ -15799,7 +15799,7 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
+          "sku": [
             "057"
           ],
           "eans": [
@@ -15835,7 +15835,7 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
+          "sku": [
             "068",
             "058"
           ],
@@ -15873,7 +15873,7 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
+          "sku": [
             "069",
             "059"
           ],
@@ -15911,7 +15911,7 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
+          "sku": [
             "070",
             "060"
           ],
@@ -15949,7 +15949,7 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
+          "sku": [
             "071",
             "055"
           ],
@@ -15987,7 +15987,7 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
+          "sku": [
             "592"
           ],
           "eans": [
@@ -16023,7 +16023,7 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
+          "sku": [
             "582"
           ],
           "eans": [
@@ -16059,7 +16059,7 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
+          "sku": [
             "038",
             "024"
           ],
@@ -16097,7 +16097,7 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
+          "sku": [
             "048"
           ],
           "eans": [
@@ -16133,7 +16133,7 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
+          "sku": [
             "546"
           ],
           "eans": [
@@ -16169,7 +16169,7 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
+          "sku": [
             "090",
             "088"
           ],
@@ -16207,7 +16207,7 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
+          "sku": [
             "025",
             "002"
           ],
@@ -16245,7 +16245,7 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
+          "sku": [
             "046"
           ],
           "eans": [
@@ -16281,7 +16281,7 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
+          "sku": [
             "540"
           ],
           "eans": [
@@ -16317,7 +16317,7 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
+          "sku": [
             "539"
           ],
           "eans": [
@@ -16353,7 +16353,7 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
+          "sku": [
             "045"
           ],
           "eans": [
@@ -16389,7 +16389,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
+          "sku": [
             "030",
             "009"
           ],
@@ -16428,7 +16428,7 @@
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
           "hex": "BA8960",
-          "codes": [
+          "sku": [
             "094"
           ],
           "eans": [
@@ -16974,7 +16974,7 @@
         {
           "name": "SATIN Peach RED",
           "hex": "FC496D",
-          "codes": [
+          "sku": [
             "066",
             "056"
           ],
@@ -17012,7 +17012,7 @@
         {
           "name": "THERM BLUE",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "545"
           ],
           "eans": [
@@ -17107,7 +17107,7 @@
       "colors": [
         {
           "name": "EBEN Wood",
-          "codes": [
+          "sku": [
             "507"
           ],
           "eans": [
@@ -17117,7 +17117,7 @@
         },
         {
           "name": "MAHAGON Wood",
-          "codes": [
+          "sku": [
             "508"
           ],
           "eans": [
@@ -17127,7 +17127,7 @@
         },
         {
           "name": "White Wood",
-          "codes": [
+          "sku": [
             "506"
           ],
           "eans": [
@@ -17137,7 +17137,7 @@
         },
         {
           "name": "Wood",
-          "codes": [
+          "sku": [
             "503"
           ],
           "eans": [
@@ -17173,7 +17173,7 @@
       "colors": [
         {
           "name": "BLACK Volkano",
-          "codes": [
+          "sku": [
             "432"
           ],
           "eans": [
@@ -17183,7 +17183,7 @@
         },
         {
           "name": "Dark GREY",
-          "codes": [
+          "sku": [
             "433"
           ],
           "eans": [
@@ -17193,7 +17193,7 @@
         },
         {
           "name": "WHITE",
-          "codes": [
+          "sku": [
             "431"
           ],
           "eans": [
@@ -17229,7 +17229,7 @@
       "colors": [
         {
           "name": "PRINT WS FLEX BLUE 96A",
-          "codes": [
+          "sku": [
             "339"
           ],
           "eans": [
@@ -17239,7 +17239,7 @@
         },
         {
           "name": "PRINT WS FLEX DARK GREY 96A",
-          "codes": [
+          "sku": [
             "337"
           ],
           "eans": [
@@ -17249,7 +17249,7 @@
         },
         {
           "name": "PRINT WS FLEX GREEN 96A",
-          "codes": [
+          "sku": [
             "341"
           ],
           "eans": [
@@ -17259,7 +17259,7 @@
         },
         {
           "name": "PRINT WS FLEX RED 96A",
-          "codes": [
+          "sku": [
             "340"
           ],
           "eans": [
@@ -17269,7 +17269,7 @@
         },
         {
           "name": "PRINT WS FLEX WHITE 96A",
-          "codes": [
+          "sku": [
             "336"
           ],
           "eans": [

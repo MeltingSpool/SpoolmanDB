@@ -31,7 +31,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA17BK1"
           ]
         },
@@ -68,7 +68,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ABS17BK1",
             "ABS30BK1"
           ]
@@ -76,7 +76,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "ABS17WH1",
             "ABS17WH5"
           ]
@@ -84,7 +84,7 @@
         {
           "name": "Brown",
           "hex": "8b4513",
-          "codes": [
+          "sku": [
             "ABS17BR1"
           ]
         },
@@ -180,7 +180,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "HIPS17WH5",
             "HIPS30WH5"
           ]
@@ -213,21 +213,21 @@
         {
           "name": "Green",
           "hex": "39ff14",
-          "codes": [
+          "sku": [
             "PLA17FLGR1"
           ]
         },
         {
           "name": "Red",
           "hex": "ff073a",
-          "codes": [
+          "sku": [
             "PLA17FLRE1"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "codes": [
+          "sku": [
             "PLA17FLYE1"
           ]
         }
@@ -259,7 +259,7 @@
         {
           "name": "Red to Natural",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "PLA17THRE1"
           ]
         }
@@ -326,7 +326,7 @@
         {
           "name": "Green to Yellow",
           "hex": "00a651",
-          "codes": [
+          "sku": [
             "ABS17THGR1"
           ]
         },

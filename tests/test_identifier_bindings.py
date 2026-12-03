@@ -35,12 +35,12 @@ def compiled_catalog():
 @pytest.mark.parametrize("target_id,sku,gtin,variant", ABS_BINDINGS, ids=[row[0] for row in ABS_BINDINGS])
 def test_3d4makers_abs_identifiers_only_match_exact_variant(compiled_catalog, target_id, sku, gtin, variant):
     """Catch cross-weight/diameter/package/color identifier inheritance in real output."""
-    code_targets = {rid for rid, record in compiled_catalog.items()
-                    if record["manufacturer"] == "3D4Makers" and sku in (record.get("codes") or [])}
-    assert code_targets == {target_id}, f"SKU leaked beyond manufacturer variant {variant}"
+    sku_targets = {rid for rid, record in compiled_catalog.items()
+                   if record["manufacturer"] == "3D4Makers" and sku in (record.get("sku") or [])}
+    assert sku_targets == {target_id}, f"SKU leaked beyond manufacturer variant {variant}"
     gtin_targets = {rid for rid, record in compiled_catalog.items()
                     if gtin in (record.get("eans") or [])}
     assert gtin_targets == {target_id}, f"GTIN leaked beyond manufacturer variant {variant}"
     target = compiled_catalog[target_id]
-    assert target["codes"] == [sku]
+    assert target["sku"] == [sku]
     assert target["eans"] == [gtin]

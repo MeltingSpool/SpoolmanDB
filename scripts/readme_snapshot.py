@@ -40,7 +40,7 @@ class Snapshot:
     country_of_origin: int
     tds_links: int
     sds_links: int
-    product_codes: int
+    sku_entries: int
     ean_gtins: int
     spool_counts: dict[str, int]
 
@@ -62,7 +62,7 @@ def collect_snapshot(
     country_of_origin = 0
     tds_links = 0
     sds_links = 0
-    product_codes = 0
+    sku_entries = 0
     ean_gtins = 0
     spool_counts: Counter[str] = Counter()
 
@@ -87,7 +87,7 @@ def collect_snapshot(
                 spool_counts[spool_type] += 1
 
             for color in colors:
-                product_codes += len(color.get("codes") or ())
+                sku_entries += len(color.get("sku") or ())
                 ean_gtins += len(color.get("eans") or ())
 
     unexpected_spool_types = sorted(set(spool_counts) - set(SPOOL_TYPES))
@@ -104,7 +104,7 @@ def collect_snapshot(
         country_of_origin=country_of_origin,
         tds_links=tds_links,
         sds_links=sds_links,
-        product_codes=product_codes,
+        sku_entries=sku_entries,
         ean_gtins=ean_gtins,
         spool_counts={name: spool_counts[name] for name in SPOOL_TYPES},
     )
@@ -135,8 +135,8 @@ def render_snapshot(snapshot: Snapshot) -> str:
         ),
         f"| Source filaments with SDS links | {format_count(snapshot.sds_links)} |",
         (
-            "| Manufacturer product code/ID entries | "
-            f"{format_count(snapshot.product_codes)} |"
+            "| Manufacturer SKU/identifier entries | "
+            f"{format_count(snapshot.sku_entries)} |"
         ),
         f"| EAN/GTIN entries | {format_count(snapshot.ean_gtins)} |",
         "",

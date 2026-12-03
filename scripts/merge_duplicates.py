@@ -19,7 +19,7 @@ from scripts.compile_id_baseline import make_canonical_identity_key, parse_json_
 from scripts.duplicate_catalog import catalog_digest, catalog_records
 from scripts.retired_ids import check_registry, load_contract, reviewed_bindings, valid_source
 
-COLOR_FIELDS = {"color_hex": "hex", "color_hexes": "hexes", **{field: field for field in ("codes", "eans", "fill", "finish", "pattern", "multi_color_direction", "translucent", "glow")}}
+COLOR_FIELDS = {"color_hex": "hex", "color_hexes": "hexes", **{field: field for field in ("sku", "eans", "fill", "finish", "pattern", "multi_color_direction", "translucent", "glow")}}
 FAMILY_FIELDS = {"density", "extruder_temp", "extruder_temp_range", "bed_temp", "bed_temp_range", "country_of_origin", "sds_url", "tds_url"}
 
 

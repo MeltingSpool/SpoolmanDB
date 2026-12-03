@@ -26,7 +26,7 @@
         {
           "name": "Antracit RAL7016",
           "hex": "3f4548",
-          "codes": [
+          "sku": [
             "7046"
           ],
           "eans": [
@@ -36,7 +36,7 @@
         {
           "name": "Hedvábně měděná",
           "hex": "b46a45",
-          "codes": [
+          "sku": [
             "6680"
           ],
           "eans": [
@@ -46,7 +46,7 @@
         {
           "name": "Pastelově tyrkysová",
           "hex": "4aa9aa",
-          "codes": [
+          "sku": [
             "6765"
           ],
           "eans": [
@@ -56,7 +56,7 @@
         {
           "name": "Pistáciová zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6770"
           ],
           "eans": [
@@ -66,7 +66,7 @@
         {
           "name": "Růžová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "7047"
           ],
           "eans": [
@@ -76,7 +76,7 @@
         {
           "name": "Stříbrná",
           "hex": "8b9194",
-          "codes": [
+          "sku": [
             "6692"
           ],
           "eans": [
@@ -86,7 +86,7 @@
         {
           "name": "Světle zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6767"
           ],
           "eans": [
@@ -96,7 +96,7 @@
         {
           "name": "Tmavě modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6764"
           ],
           "eans": [
@@ -106,7 +106,7 @@
         {
           "name": "Travnatě zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6768"
           ],
           "eans": [
@@ -116,7 +116,7 @@
         {
           "name": "Třpytivý antracit",
           "hex": "3f4548",
-          "codes": [
+          "sku": [
             "6769"
           ],
           "eans": [
@@ -126,7 +126,7 @@
         {
           "name": "Tyrkysová modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6766"
           ],
           "eans": [
@@ -136,7 +136,7 @@
         {
           "name": "Zlatá",
           "hex": "b98a32",
-          "codes": [
+          "sku": [
             "6749"
           ],
           "eans": [
@@ -146,7 +146,7 @@
         {
           "name": "Žlutá FLUO",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "7048"
           ],
           "eans": [
@@ -156,7 +156,7 @@
         {
           "name": "Armádní zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6214"
           ],
           "eans": [
@@ -166,7 +166,7 @@
         {
           "name": "Béžová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6255"
           ],
           "eans": [
@@ -176,7 +176,7 @@
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "5904"
           ],
           "eans": [
@@ -186,7 +186,7 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "5907"
           ],
           "eans": [
@@ -196,7 +196,7 @@
         {
           "name": "Červená",
           "hex": "b83232",
-          "codes": [
+          "sku": [
             "5931"
           ],
           "eans": [
@@ -206,7 +206,7 @@
         {
           "name": "Citronově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6259"
           ],
           "eans": [
@@ -216,7 +216,7 @@
         {
           "name": "Čokoládově hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6256"
           ],
           "eans": [
@@ -226,7 +226,7 @@
         {
           "name": "Fialová",
           "hex": "79519b",
-          "codes": [
+          "sku": [
             "6254"
           ],
           "eans": [
@@ -236,7 +236,7 @@
         {
           "name": "Fuchsiová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6262"
           ],
           "eans": [
@@ -246,7 +246,7 @@
         {
           "name": "Levandulová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6263"
           ],
           "eans": [
@@ -256,7 +256,7 @@
         {
           "name": "Modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6170"
           ],
           "eans": [
@@ -266,7 +266,7 @@
         {
           "name": "Pastelově oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6258"
           ],
           "eans": [
@@ -276,7 +276,7 @@
         {
           "name": "Přírodní",
           "hex": "e8e8e3",
-          "codes": [
+          "sku": [
             "5914"
           ],
           "eans": [
@@ -286,7 +286,7 @@
         {
           "name": "Šedá",
           "hex": "8b9194",
-          "codes": [
+          "sku": [
             "6215"
           ],
           "eans": [
@@ -296,7 +296,7 @@
         {
           "name": "Sírově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6260"
           ],
           "eans": [
@@ -306,7 +306,7 @@
         {
           "name": "Světle hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6261"
           ],
           "eans": [
@@ -316,7 +316,7 @@
         {
           "name": "Zářivě oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6257"
           ],
           "eans": [
@@ -326,7 +326,7 @@
         {
           "name": "Zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "5932"
           ],
           "eans": [
@@ -362,7 +362,7 @@
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "6900"
           ],
           "eans": [
@@ -372,7 +372,7 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6899"
           ],
           "eans": [
@@ -408,7 +408,7 @@
         {
           "name": "Antracit",
           "hex": "3f4548",
-          "codes": [
+          "sku": [
             "7500"
           ],
           "eans": [
@@ -418,7 +418,7 @@
         {
           "name": "UV glow bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "7717"
           ],
           "eans": [
@@ -428,7 +428,7 @@
         {
           "name": "Armádní zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6182"
           ],
           "eans": [
@@ -438,7 +438,7 @@
         {
           "name": "Béžová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6452"
           ],
           "eans": [
@@ -448,7 +448,7 @@
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "5910"
           ],
           "eans": [
@@ -458,7 +458,7 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "5913"
           ],
           "eans": [
@@ -468,7 +468,7 @@
         {
           "name": "Červená",
           "hex": "b83232",
-          "codes": [
+          "sku": [
             "6180"
           ],
           "eans": [
@@ -478,7 +478,7 @@
         {
           "name": "Citronově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6482"
           ],
           "eans": [
@@ -488,7 +488,7 @@
         {
           "name": "Čokoládově hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6469"
           ],
           "eans": [
@@ -498,7 +498,7 @@
         {
           "name": "Fialová",
           "hex": "79519b",
-          "codes": [
+          "sku": [
             "6484"
           ],
           "eans": [
@@ -508,7 +508,7 @@
         {
           "name": "Fuchsiová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6479"
           ],
           "eans": [
@@ -518,7 +518,7 @@
         {
           "name": "Levandulová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6483"
           ],
           "eans": [
@@ -528,7 +528,7 @@
         {
           "name": "Modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6171"
           ],
           "eans": [
@@ -538,7 +538,7 @@
         {
           "name": "Pastelově oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6453"
           ],
           "eans": [
@@ -548,7 +548,7 @@
         {
           "name": "Přírodní",
           "hex": "e8e8e3",
-          "codes": [
+          "sku": [
             "6179"
           ],
           "eans": [
@@ -558,7 +558,7 @@
         {
           "name": "Šedá",
           "hex": "8b9194",
-          "codes": [
+          "sku": [
             "6181"
           ],
           "eans": [
@@ -568,7 +568,7 @@
         {
           "name": "Sírově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6481"
           ],
           "eans": [
@@ -578,7 +578,7 @@
         {
           "name": "Světle hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6478"
           ],
           "eans": [
@@ -588,7 +588,7 @@
         {
           "name": "Zářivě oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6480"
           ],
           "eans": [
@@ -598,7 +598,7 @@
         {
           "name": "Zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6199"
           ],
           "eans": [
@@ -634,7 +634,7 @@
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "6866"
           ],
           "eans": [
@@ -644,7 +644,7 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6865"
           ],
           "eans": [
@@ -680,7 +680,7 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6818"
           ],
           "eans": [
@@ -716,7 +716,7 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6849"
           ],
           "eans": [

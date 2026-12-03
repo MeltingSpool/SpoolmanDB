@@ -49,13 +49,13 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
                         {
                             "name": "Black",
                             "hex": "000000",
-                            "codes": ["CODE-1", "PLATFORM-2"],
+                            "sku": ["CODE-1", "PLATFORM-2"],
                             "eans": ["12345678", "1234567890123"],
                         },
                         {
                             "name": "White",
                             "hex": "FFFFFF",
-                            "codes": ["CODE-3"],
+                            "sku": ["CODE-3"],
                         },
                     ],
                     "country_of_origin": "CN",
@@ -95,7 +95,7 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
     assert snapshot.country_of_origin == 2
     assert snapshot.tds_links == 1
     assert snapshot.sds_links == 1
-    assert snapshot.product_codes == 3
+    assert snapshot.sku_entries == 3
     assert snapshot.ean_gtins == 2
     assert snapshot.spool_counts == {
         "plastic": 1,

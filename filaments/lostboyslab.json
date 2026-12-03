@@ -27,7 +27,7 @@
         {
           "name": "P15R",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3d-filament-addnite-p15r"
           ]
         }
@@ -60,84 +60,84 @@
         {
           "name": "Aqua Blue",
           "hex": "00ffff",
-          "codes": [
+          "sku": [
             "blue-aqua-3d-printing-material-rpetg-recycled"
           ]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "copy-of-white-3d-printing-material-rpetg-recycled"
           ]
         },
         {
           "name": "Blizzard White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-blizzard-white"
           ]
         },
         {
           "name": "Eclipse Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-eclipse-black"
           ]
         },
         {
           "name": "Forest Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-forest-green"
           ]
         },
         {
           "name": "Light Wood",
           "hex": "c4a574",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-light-wood"
           ]
         },
         {
           "name": "Misty Grey",
           "hex": "b0b0b0",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-misty-grey"
           ]
         },
         {
           "name": "Moss Green",
           "hex": "8a9a5b",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-moss-green"
           ]
         },
         {
           "name": "Muddy Brown",
           "hex": "8b7355",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-muddy-brown"
           ]
         },
         {
           "name": "Mulberry Red",
           "hex": "c71585",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-mulberry-red"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-sky-blue"
           ]
         },
         {
           "name": "Sunset Orange",
           "hex": "ff7f50",
-          "codes": [
+          "sku": [
             "3d-filament-rpetg-matte-ncs-sunset-orange"
           ]
         }
@@ -169,14 +169,14 @@
         {
           "name": "Ochre",
           "hex": "cc7722",
-          "codes": [
+          "sku": [
             "matte-recycled-pla-ochre"
           ]
         },
         {
           "name": "Terracotta",
           "hex": "e2725b",
-          "codes": [
+          "sku": [
             "matte-recycled-pla-terracotta"
           ]
         }
@@ -209,84 +209,84 @@
         {
           "name": "Almost Black",
           "hex": "2b2b2b",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-almost-black-ncs-s-8000-n"
           ]
         },
         {
           "name": "Beige",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-beige-ncs-s-2005-y50r"
           ]
         },
         {
           "name": "Camel",
           "hex": "c19a6b",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-camel-ncs-s-3020-y20r"
           ]
         },
         {
           "name": "Dark Grey",
           "hex": "696969",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-dark-grey-ncs-s-7000-n"
           ]
         },
         {
           "name": "Darkest Black",
           "hex": "0a0a0a",
-          "codes": [
+          "sku": [
             "3d-filament-matt-rpla-1-75-mm-darkest-black-ncs-s-9000-n-on-1-kg-spool"
           ]
         },
         {
           "name": "Earth",
           "hex": "8b6914",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-earth-ncs-s-6005-y50r"
           ]
         },
         {
           "name": "Light Grey",
           "hex": "d3d3d3",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-light-grey-ncs-s-2500-n"
           ]
         },
         {
           "name": "Medium Grey",
           "hex": "a9a9a9",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-medium-grey-ncs-s-4500-n"
           ]
         },
         {
           "name": "Porcelain",
           "hex": "f5f0e8",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-porcelain-white-ncs-s-1000-n"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-pure-white-ncs-s-0300-n"
           ]
         },
         {
           "name": "Sand",
           "hex": "c2b280",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-sand-ncs-s-1505-y30r"
           ]
         },
         {
           "name": "Stone Grey",
           "hex": "8b8b83",
-          "codes": [
+          "sku": [
             "3d-filament-matte-rpla-1-75-mm-stone-greay-ncs-s-2002-r"
           ]
         }

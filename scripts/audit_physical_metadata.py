@@ -334,10 +334,10 @@ def audit_identifiers(
         for color in fil.get("colors", []):
             color_name = color.get("name", "<unnamed>")
 
-            # Codes / SKUs
-            for code in color.get("codes", []):
-                if code:
-                    sku_locations[str(code)].append((fname, mfr, fam_name, color_name))
+            # Manufacturer-assigned SKU and product identifiers
+            for sku in color.get("sku", []):
+                if sku:
+                    sku_locations[str(sku)].append((fname, mfr, fam_name, color_name))
 
             # EANs / GTINs
             for ean in color.get("eans", []):
@@ -367,7 +367,7 @@ def audit_identifiers(
                     file=locs[0][0],
                     manufacturer=locs[0][1],
                     family=locs[0][2],
-                    field="codes",
+                    field="sku",
                     value=sku,
                     reason=reason,
                     classification=cls,
