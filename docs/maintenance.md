@@ -194,8 +194,8 @@ Baseline and retirement checks use a trusted event base: `github.event.before` f
 Packaging belongs inside each source `weights` object:
 
 - New physical spool types: `plastic`, `cardboard`, `metal`, or omitted/null when unknown.
-- New spoolless products: `is_refill: true`; do not introduce new legacy `spool_type: "refill"` values.
-- Source `refill` remains accepted as a legacy refill marker. Omit `spool_type` when physical spool material is unknown. Published `spool_type` is only `plastic`, `cardboard`, `metal`, or null; refill status is separately emitted as `is_refill`.
+- New spoolless products: `spool_type: "refill"`.
+- Omit `spool_type` when packaging is unknown. Published `spool_type` includes the source packaging value, including `refill`.
 - Public ID suffixes are generated from current spool/refill metadata. Corrections can change IDs; record approved replacements in the retirement registry and baseline rather than preserving obsolete suffixes.
 - `spool_weight` is tare, not shipping weight or filament net mass. Preserve unknown values rather than guessing.
 - Split definitions whenever available combinations differ. Every generated combination must correspond to an evidenced physical variant.

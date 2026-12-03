@@ -41,7 +41,7 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
                         {"weight": 1000, "spool_type": "plastic"},
                         {"weight": 500},
                         {"weight": 250, "spool_type": None},
-                        {"weight": 100, "is_refill": True},
+                        {"weight": 100, "spool_type": "refill"},
                         {"weight": 750, "spool_type": "refill"},
                     ],
                     "diameters": [1.75, 2.85],
@@ -98,14 +98,12 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
     assert snapshot.sds_links == 1
     assert snapshot.product_codes == 3
     assert snapshot.ean_gtins == 2
-    assert snapshot.effective_refills == 2
     assert snapshot.spool_counts == {
         "plastic": 1,
         "cardboard": 1,
         "metal": 0,
-        "refill": 1,
-        "null": 1,
-        "omitted": 2,
+        "refill": 2,
+        "null": 2,
     }
 
 

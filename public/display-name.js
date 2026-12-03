@@ -20,10 +20,6 @@
         if (!item) {
             return "none";
         }
-        if (item.is_refill === true) {
-            return "refill";
-        }
-
         const spoolType = item.spool_type && String(item.spool_type).toLowerCase();
         if (!spoolType || ["null", "none", "unknow", "unknown"].includes(spoolType)) {
             return "none";

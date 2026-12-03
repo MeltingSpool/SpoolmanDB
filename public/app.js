@@ -17,7 +17,6 @@
             return item && item.name ? String(item.name).toLowerCase() : "";
         },
         getSpoolValue: function (item) {
-            if (item && item.is_refill === true) return "refill";
             const spoolType = item && item.spool_type && String(item.spool_type).toLowerCase();
             if (!spoolType || ["null", "none", "unknow", "unknown"].includes(spoolType)) return "none";
             return spoolType;

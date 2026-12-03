@@ -34,9 +34,8 @@ def sample_community_record():
         "finish": "matte",
         "pattern": "marble",
         "multi_color_direction": "coaxial",
-        # Community-only extension fields:
-        "is_refill": True,
         "country_of_origin": "DE",
+        # Extension fields
         "sds_url": "https://example.com/sds.pdf",
         "tds_url": "https://example.com/tds.pdf",
         "codes": ["BA-PLA-RED"],
@@ -68,9 +67,17 @@ def test_native_field_projection_and_extension_stripping(sample_community_record
     assert projected["multi_color_direction"] == "coaxial"
 
     # Extension fields stripped
-    extension_keys = {"is_refill", "country_of_origin", "sds_url", "tds_url", "codes", "eans", "eans_refill", "extra_community_field"}
+    extension_keys = {"country_of_origin", "sds_url", "tds_url", "codes", "eans", "eans_refill", "extra_community_field"}
     for ext_key in extension_keys:
         assert ext_key not in projected, f"Extension key '{ext_key}' was not stripped from projected output"
+
+
+def test_refill_spool_type_projects_to_spoolman(sample_community_record):
+    record = {**sample_community_record, "id": "branda_pla_plared_1000_175_r", "spool_type": "refill"}
+
+    projected = project_single_record(record, get_native_contract())
+
+    assert projected["spool_type"] == "refill"
 
 
 def test_incompatible_primitive_types_fail(sample_community_record):

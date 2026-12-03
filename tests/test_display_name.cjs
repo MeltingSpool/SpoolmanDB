@@ -29,19 +29,12 @@ test("getDisplayName does not treat ePLA as standalone PLA", function () {
     );
 });
 
-test("getSpoolValue preserves refill packaging separately from spool material", function () {
-    assert.strictEqual(getSpoolValue({ spool_type: null, is_refill: true }), "refill");
-    assert.strictEqual(getSpoolValue({ spool_type: "plastic", is_refill: false }), "plastic");
-    assert.strictEqual(getSpoolValue({ spool_type: null, is_refill: false }), "none");
-    assert.strictEqual(getSpoolValue({ spool_type: "unknown" }), "none");
-});
-
 test("buildFilamentSearchText makes refill products searchable", function () {
     const searchText = buildFilamentSearchText({
         manufacturer: "Example",
         name: "Black",
         material: "PLA",
-        is_refill: true,
+        spool_type: "refill",
     });
 
     assert.ok(searchText.includes("refill"));

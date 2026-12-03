@@ -148,7 +148,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -194,7 +194,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         },
         {
           "weight": 2600,
@@ -672,7 +672,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [

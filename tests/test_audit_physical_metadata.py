@@ -124,7 +124,7 @@ def test_audit_package_weights():
 
     # Valid refill with 0g spool tare
     valid_refill = {
-        "weights": [{"weight": 1000, "spool_weight": 0, "is_refill": True}]
+        "weights": [{"weight": 1000, "spool_weight": 0, "spool_type": "refill"}]
     }
     assert len(audit_package_weights(valid_refill, "test.json", "TestBrand")) == 0
 

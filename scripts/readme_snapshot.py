@@ -23,7 +23,6 @@ SPOOL_TYPES = (
     "metal",
     "refill",
     "null",
-    "omitted",
 )
 
 
@@ -43,7 +42,6 @@ class Snapshot:
     sds_links: int
     product_codes: int
     ean_gtins: int
-    effective_refills: int
     spool_counts: dict[str, int]
 
 
@@ -66,7 +64,6 @@ def collect_snapshot(
     sds_links = 0
     product_codes = 0
     ean_gtins = 0
-    effective_refills = 0
     spool_counts: Counter[str] = Counter()
 
     for path in filament_files:
@@ -83,14 +80,7 @@ def collect_snapshot(
             sds_links += bool(filament.get("sds_url"))
 
             for weight in filament["weights"]:
-                if (
-                    weight.get("is_refill") is True
-                    or weight.get("spool_type") == "refill"
-                ):
-                    effective_refills += 1
-                if "spool_type" not in weight:
-                    spool_type = "omitted"
-                elif weight["spool_type"] is None:
+                if "spool_type" not in weight or weight["spool_type"] is None:
                     spool_type = "null"
                 else:
                     spool_type = weight["spool_type"]
@@ -117,7 +107,6 @@ def collect_snapshot(
         sds_links=sds_links,
         product_codes=product_codes,
         ean_gtins=ean_gtins,
-        effective_refills=effective_refills,
         spool_counts={name: spool_counts[name] for name in SPOOL_TYPES},
     )
 
@@ -165,19 +154,13 @@ def render_snapshot(snapshot: Snapshot) -> str:
         "| --- | ---: |",
     ]
     for spool_type in SPOOL_TYPES:
-        if spool_type == "omitted":
-            label = "`spool_type` omitted"
-        elif spool_type == "refill":
-            label = f"`spool_type: {spool_type}` (legacy)"
+        if spool_type == "null":
+            label = "`spool_type` undefined"
         else:
             label = f"`spool_type: {spool_type}`"
         lines.append(
             f"| {label} | {format_count(snapshot.spool_counts[spool_type])} |"
         )
-    lines.append(
-        "| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | "
-        f"{format_count(snapshot.effective_refills)} |"
-    )
     return "\n".join(lines)
 
 

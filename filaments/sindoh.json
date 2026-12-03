@@ -8,7 +8,7 @@
       "weights": [
         {
           "weight": 700,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -70,7 +70,7 @@
       "weights": [
         {
           "weight": 600,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -121,7 +121,7 @@
       "weights": [
         {
           "weight": 1500,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -149,7 +149,7 @@
       "weights": [
         {
           "weight": 500,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -198,7 +198,7 @@
       "weights": [
         {
           "weight": 500,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [

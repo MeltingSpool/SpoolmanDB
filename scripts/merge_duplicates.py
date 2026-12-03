@@ -120,7 +120,17 @@ def plan_merge(root, brand, review, exclude=()):
             after_records[row["record"]["id"]] = row["record"]
     for definition in new_definitions:
         for record in expand_filament_data(source["manufacturer"], definition):
-            key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], record["name"], record["material"], record["weight"], record["diameter"], record["spool_type"], record["is_refill"])
+            key = make_canonical_identity_key(
+                filename,
+                source["manufacturer"],
+                definition["name"],
+                record["name"],
+                record["material"],
+                record["weight"],
+                record["diameter"],
+                record["spool_type"],
+                record["spool_type"] == "refill",
+            )
             if key in after or record["id"] in after_records:
                 raise ValueError("merge creates duplicate ID/identity")
             after[key], after_records[record["id"]] = record["id"], record

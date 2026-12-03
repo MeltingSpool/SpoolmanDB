@@ -146,6 +146,17 @@ def test_compiled_public_ids_are_unique():
     assert len(set(current_manifest.values())) == len(current_manifest)
 
 
+def test_refill_spool_type_preserves_legacy_canonical_key():
+    historical = make_canonical_identity_key(
+        "brand.json", "Brand", "{color_name}", "Black", "PLA", 1000, 1.75, None, True
+    )
+    current = make_canonical_identity_key(
+        "brand.json", "Brand", "{color_name}", "Black", "PLA", 1000, 1.75, "refill", True
+    )
+
+    assert current == historical
+
+
 def test_identity_keys_are_unique():
     """3. Canonical identity keys are unique across all variants compiled in memory."""
     current_manifest, errors = compile_current_id_manifest(ROOT / "filaments")

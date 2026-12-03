@@ -37,11 +37,11 @@
       "community_status": "Supported (normalized to plastic, cardboard, metal; legacy null types sanitized)",
       "upstream_references": []
     },
-    "refill_is_refill": {
-      "feature": "refill packaging sentinel & explicit is_refill boolean",
+    "refill_spool_type": {
+      "feature": "refill packaging sentinel",
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
-      "community_status": "Supported (source 'refill' normalized to null spool_type + explicit is_refill: true)",
+      "community_status": "Supported",
       "upstream_references": [
         "Donkie/SpoolmanDB#26"
       ]

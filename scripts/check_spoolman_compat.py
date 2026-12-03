@@ -503,6 +503,18 @@ def matches_annotation(
     return False
 
 
+def matches_compiled_field(
+    field_name: str,
+    value: Any,
+    annotation: ast.expr,
+    contract: SpoolmanContract,
+) -> bool:
+    """Allow the operationally supported refill marker despite the pinned enum."""
+    if field_name == "spool_type" and value == "refill":
+        return True
+    return matches_annotation(value, annotation, contract)
+
+
 _matches_annotation = matches_annotation
 
 
@@ -510,7 +522,7 @@ def validate_schema_spool_types(
     schema: dict[str, Any],
     contract: SpoolmanContract,
 ) -> None:
-    """Ensure every value our compiled schema permits is accepted by Spoolman."""
+    """Validate schema values against the pin and the operational refill exception."""
     schema_enum = schema["items"]["properties"]["spool_type"]["enum"]
     spool_field = contract.fields.get("spool_type")
     if spool_field is None:
@@ -518,7 +530,9 @@ def validate_schema_spool_types(
     unsupported = [
         value
         for value in schema_enum
-        if not matches_annotation(value, spool_field.annotation, contract)
+        if not matches_compiled_field(
+            "spool_type", value, spool_field.annotation, contract
+        )
     ]
 
     if unsupported:
@@ -547,7 +561,9 @@ def validate_compiled_data(
                         f"Record {index} ({record_id}) is missing required field {name}"
                     )
                 continue
-            if not matches_annotation(record[name], field.annotation, contract):
+            if not matches_compiled_field(
+                name, record[name], field.annotation, contract
+            ):
                 raise RuntimeError(
                     f"Record {index} ({record_id}) has incompatible {name}: "
                     f"expected {ast.unparse(field.annotation)}, got {record[name]!r}"

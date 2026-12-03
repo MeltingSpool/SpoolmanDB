@@ -148,6 +148,8 @@ def make_canonical_identity_key(
     is_refill: bool,
 ) -> str:
     """Generate a deterministic physical identity key for a filament variant."""
+    if spool_type == "refill":
+        spool_type, is_refill = None, True
     return f"{fname}::{manufacturer}::{fil_template_name}::{compiled_name}::{material}::{weight}::{diameter}::{spool_type}::{is_refill}"
 
 
@@ -184,7 +186,7 @@ def compile_current_id_manifest(
                 w = rec["weight"]
                 d = rec["diameter"]
                 st = rec["spool_type"]
-                is_refill = rec["is_refill"]
+                is_refill = st == "refill"
                 pub_id = rec["id"]
 
                 ckey = make_canonical_identity_key(

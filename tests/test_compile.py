@@ -5,8 +5,7 @@ from scripts.compile_filaments import (
     SpoolType,
     Finish,
     MultiColorDirection,
-    normalize_spool_type_for_spoolman,
-    resolve_is_refill,
+    normalize_spool_type,
 )
 
 def test_generate_id_normalization():
@@ -131,25 +130,22 @@ def test_expand_filament_data_upstream_compatible_name():
 
 def test_spool_type_normalization_and_id_stability():
     # Test normalization helper
-    assert normalize_spool_type_for_spoolman(SpoolType.REFILL) is None
-    assert normalize_spool_type_for_spoolman("refill") is None
-    assert normalize_spool_type_for_spoolman("unknown") is None
-    assert normalize_spool_type_for_spoolman(None) is None
+    assert normalize_spool_type(SpoolType.REFILL) == "refill"
+    assert normalize_spool_type("refill") == "refill"
+    assert normalize_spool_type(None) is None
     with pytest.raises(ValueError, match="Unsupported source spool_type"):
-        normalize_spool_type_for_spoolman("unknow")
-
-    assert normalize_spool_type_for_spoolman(SpoolType.PLASTIC) == "plastic"
-    assert normalize_spool_type_for_spoolman(SpoolType.CARDBOARD) == "cardboard"
-    assert normalize_spool_type_for_spoolman(SpoolType.METAL) == "metal"
-    assert normalize_spool_type_for_spoolman("plastic") == "plastic"
-    assert normalize_spool_type_for_spoolman("cardboard") == "cardboard"
-    assert normalize_spool_type_for_spoolman("metal") == "metal"
+        normalize_spool_type("unknown")
     with pytest.raises(ValueError, match="Unsupported source spool_type"):
-        normalize_spool_type_for_spoolman("invalid_value")
+        normalize_spool_type("unknow")
 
-    assert resolve_is_refill(SpoolType.REFILL, None) is True
-    assert resolve_is_refill(None, True) is True
-    assert resolve_is_refill(None, None) is False
+    assert normalize_spool_type(SpoolType.PLASTIC) == "plastic"
+    assert normalize_spool_type(SpoolType.CARDBOARD) == "cardboard"
+    assert normalize_spool_type(SpoolType.METAL) == "metal"
+    assert normalize_spool_type("plastic") == "plastic"
+    assert normalize_spool_type("cardboard") == "cardboard"
+    assert normalize_spool_type("metal") == "metal"
+    with pytest.raises(ValueError, match="Unsupported source spool_type"):
+        normalize_spool_type("invalid_value")
 
     # Test expansion with legacy ID metadata and the supported spool types.
     filament_data = {
@@ -161,8 +157,7 @@ def test_spool_type_normalization_and_id_stability():
             {"weight": 900.0},
             {"weight": 1000.0, "spool_type": SpoolType.METAL},
             {"weight": 1000.0, "spool_type": SpoolType.PLASTIC},
-            {"weight": 1000.0, "spool_type": SpoolType.CARDBOARD},
-            {"weight": 800.0, "spool_type": "unknown"}
+            {"weight": 1000.0, "spool_type": SpoolType.CARDBOARD}
         ],
         "diameters": [1.75],
         "colors": [
@@ -171,39 +166,34 @@ def test_spool_type_normalization_and_id_stability():
     }
 
     results = list(expand_filament_data("TestBrand", filament_data))
-    assert len(results) == 6
+    assert len(results) == 5
 
-    # 1. refill -> normalized to None, ID suffix remains _r
-    assert results[0]["spool_type"] is None
-    assert results[0]["is_refill"] is True
+    # 1. refill remains explicit in the published data and keeps the _r suffix.
+    assert results[0]["spool_type"] == "refill"
+    assert "is_refill" not in results[0]
     assert results[0]["id"] == "testbrand_pla_redpla_1000_175_r"
 
     # 2. An omitted spool type uses the _n suffix.
     assert results[1]["spool_type"] is None
-    assert results[1]["is_refill"] is False
+    assert "is_refill" not in results[1]
     assert results[1]["id"] == "testbrand_pla_redpla_900_175_n"
 
     # 3. metal -> kept as metal, ID suffix is _m
     assert results[2]["spool_type"] == "metal"
-    assert results[2]["is_refill"] is False
+    assert "is_refill" not in results[2]
     assert results[2]["id"] == "testbrand_pla_redpla_1000_175_m"
 
     # 4. plastic -> kept as plastic, ID suffix is _p
     assert results[3]["spool_type"] == "plastic"
-    assert results[3]["is_refill"] is False
+    assert "is_refill" not in results[3]
     assert results[3]["id"] == "testbrand_pla_redpla_1000_175_p"
 
     # 5. cardboard -> kept as cardboard, ID suffix is _c
     assert results[4]["spool_type"] == "cardboard"
-    assert results[4]["is_refill"] is False
+    assert "is_refill" not in results[4]
     assert results[4]["id"] == "testbrand_pla_redpla_1000_175_c"
 
-    # 6. unknown (string) -> normalized to None, ID suffix falls back to _n
-    assert results[5]["spool_type"] is None
-    assert results[5]["is_refill"] is False
-    assert results[5]["id"] == "testbrand_pla_redpla_800_175_n"
-
-    # 7. unexpected invalid spool type -> raises KeyError
+    # 6. unexpected invalid spool type -> raises KeyError
     with pytest.raises(KeyError):
         generate_id(
             manufacturer="TestBrand",
@@ -215,7 +205,7 @@ def test_spool_type_normalization_and_id_stability():
         )
 
 
-def test_explicit_refill_metadata_and_conflicts():
+def test_is_refill_source_field_is_rejected():
     filament_data = {
         "name": "{color_name} PLA",
         "material": "PLA",
@@ -225,21 +215,7 @@ def test_explicit_refill_metadata_and_conflicts():
         "colors": [{"name": "Red", "hex": "FF0000"}],
     }
 
-    result = list(expand_filament_data("TestBrand", filament_data))[0]
-    assert result["spool_type"] is None
-    assert result["is_refill"] is True
-    assert result["id"] == "testbrand_pla_redpla_1000_175_r"
-
-    filament_data["weights"] = [
-        {"weight": 1000.0, "spool_type": SpoolType.PLASTIC, "is_refill": True}
-    ]
-    with pytest.raises(ValueError, match="cannot have another spool_type"):
-        list(expand_filament_data("TestBrand", filament_data))
-
-    filament_data["weights"] = [
-        {"weight": 1000.0, "spool_type": SpoolType.REFILL, "is_refill": False}
-    ]
-    with pytest.raises(ValueError, match="conflicts with is_refill false"):
+    with pytest.raises(ValueError, match="use spool_type 'refill'"):
         list(expand_filament_data("TestBrand", filament_data))
 
 

@@ -95,10 +95,8 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type: plastic` | 8,967 |
 | `spool_type: cardboard` | 2,659 |
 | `spool_type: metal` | 0 |
-| `spool_type: refill` (legacy) | 234 |
-| `spool_type: null` | 0 |
-| `spool_type` omitted | 356 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 274 |
+| `spool_type: refill` | 274 |
+| `spool_type` undefined | 316 |
 <!-- readme-snapshot:end -->
 <!-- prettier-ignore-end -->
 

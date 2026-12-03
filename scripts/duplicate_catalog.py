@@ -396,7 +396,7 @@ def catalog_records(root, ref=None):
                     for ci, color in enumerate(definition["colors"]):
                         cell = {**definition, "weights": [weight], "diameters": [diameter], "colors": [color]}
                         rec = next(expand_filament_data(source["manufacturer"], cell))
-                        key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], rec["name"], rec["material"], rec["weight"], rec["diameter"], rec["spool_type"], rec["is_refill"])
+                        key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], rec["name"], rec["material"], rec["weight"], rec["diameter"], rec["spool_type"], rec["spool_type"] == "refill")
                         if rec["id"] in seen_ids or key in seen_keys:
                             raise ValueError(f"duplicate compiled public ID/key: {rec['id']}")
                         seen_ids.add(rec["id"])
@@ -415,7 +415,7 @@ def candidate_groups(records):
     buckets = {}
     for row in records:
         rec = row["record"]
-        identity = tuple(rec[field] for field in ("manufacturer", "material", "weight", "diameter", "spool_type", "is_refill")) + (normalize_name(rec["name"], rec["manufacturer"], rec["material"]),)
+        identity = tuple(rec[field] for field in ("manufacturer", "material", "weight", "diameter", "spool_type")) + (rec["spool_type"] == "refill", normalize_name(rec["name"], rec["manufacturer"], rec["material"]))
         buckets.setdefault(identity, []).append(row)
     return {group_id(row["record"]["id"] for row in rows): sorted(rows, key=lambda row: row["record"]["id"])
             for rows in buckets.values() if len(rows) > 1}
