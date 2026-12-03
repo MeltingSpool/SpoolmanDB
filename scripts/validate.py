@@ -1,6 +1,7 @@
 import argparse
 import sys
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
@@ -17,6 +18,7 @@ except ImportError:
     sys.exit(1)
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
+PLACEHOLDER = "{color_name}"
 
 @FORMAT_CHECKER.checks("uri")
 def _check_uri(val):
@@ -28,8 +30,70 @@ def _check_uri(val):
     except Exception:
         return False
 
-from scripts.display_name import collect_ambiguous_display_name_warnings
 
+def base_material(material: str) -> str:
+    return re.split(r"[-+]", material)[0]
+
+
+def squash(text: str) -> str:
+    """Lowercase text and drop separators for stable name comparisons."""
+    return re.sub(r"[^a-z0-9]+", "", text.lower().replace("/", "+"))
+
+
+def check_filament_name(
+    where: str,
+    name: str,
+    material: str,
+    manufacturer: str,
+    color_count: int,
+) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
+    """Copy the source-name checks used by lint_filaments.py."""
+    errors: list[tuple[str, str | None]] = []
+    warnings: list[tuple[str, str | None]] = []
+
+    if color_count > 1 and PLACEHOLDER not in name:
+        errors.append((
+            f"name {name!r} is missing the {PLACEHOLDER} placeholder",
+            f'Use "name": "{PLACEHOLDER}"',
+        ))
+        return errors, warnings
+
+    if not name or name != name.strip() or "  " in name:
+        errors.append((
+            f"name {name!r} is empty or has leading, trailing or doubled whitespace",
+            None,
+        ))
+
+    remainder = squash(name.replace(PLACEHOLDER, ""))
+    _material = squash(material)
+    _manufacturer = squash(manufacturer)
+
+    if remainder in {_material, base_material(_material)}:
+        errors.append((
+            f"name {name!r} is just the material, which is already in the material field",
+            f'use "name": "{PLACEHOLDER}"',
+        ))
+    elif _material in remainder or base_material(_material) in remainder:
+        if not (_material == "pp" and " pp " not in remainder):
+            warnings.append((
+                f"name {name!r} repeats the material name",
+                "the material is already a field, drop it from the name unless "
+                "it is genuinely part of the product name",
+            ))
+
+    if remainder in {_manufacturer, _manufacturer + _material}:
+        errors.append((
+            f"name {name!r} is just the manufacturer, which is already in the manufacturer field",
+            f'use "name": "{PLACEHOLDER}"',
+        ))
+    elif _manufacturer and _manufacturer in remainder:
+        warnings.append((
+            f"name {name!r} repeats the manufacturer name",
+            "the manufacturer is already a field, drop it from the name unless "
+            "it is genuinely part of the product name",
+        ))
+
+    return errors, warnings
 
 def validate_json(schema_path: Path, data_path: Path) -> bool:
     try:
@@ -59,6 +123,28 @@ def validate_directory(schema_path: Path, dir_path: Path) -> bool:
             jsonschema.validate(
                 instance=data, schema=schema, format_checker=FORMAT_CHECKER
             )
+            manufacturer = data.get("manufacturer", "")
+            for index, filament in enumerate(data.get("filaments", [])):
+                required = {"name", "material", "colors"}
+                if not required <= filament.keys():
+                    continue
+                where = f"{file.name} filaments[{index}]"
+                errors, warnings = check_filament_name(
+                    where,
+                    filament["name"],
+                    filament["material"],
+                    manufacturer,
+                    len(filament["colors"]),
+                )
+                for message, hint in errors:
+                    print(f"ERROR name: {where}: {message}")
+                    if hint:
+                        print(f"  Hint: {hint}")
+                    all_valid = False
+                for message, hint in warnings:
+                    print(f"WARN name: {where}: {message}")
+                    if hint:
+                        print(f"  Hint: {hint}")
         except Exception as e:
             print(f"Validation failed for {file.name} with schema {schema_path.name}:")
             print(e)
@@ -66,30 +152,8 @@ def validate_directory(schema_path: Path, dir_path: Path) -> bool:
             
     return all_valid
 
-def report_display_name_warnings(filaments_dir: Path, *, strict: bool) -> bool:
-    warnings = collect_ambiguous_display_name_warnings(filaments_dir)
-    if not warnings:
-        print("✓ No ambiguous display-name templates detected.")
-        return True
-
-    print(f"\nDisplay-name warnings ({len(warnings)}):")
-    for warning in warnings:
-        print(warning)
-
-    if strict:
-        print("\nERROR: --strict-display-names enabled and ambiguous templates were found.")
-        return False
-
-    print("\nDisplay-name warnings are informational only and do not fail validation by default.")
-    return True
-
 def main():
     parser = argparse.ArgumentParser(description="Validate SpoolmanDB data files.")
-    parser.add_argument(
-        "--strict-display-names",
-        action="store_true",
-        help="Fail validation when source templates compile to names without a material token.",
-    )
     parser.add_argument(
         "--base-ref",
         "--base-baseline",
@@ -169,9 +233,6 @@ def main():
         success = False
     else:
         print("✓ Public Compiled ID baseline check passed.")
-
-    if not report_display_name_warnings(filaments_dir, strict=args.strict_display_names):
-        success = False
 
     from scripts.duplicate_guard import check_duplicate_candidates
 
