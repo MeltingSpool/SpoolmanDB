@@ -2269,7 +2269,15 @@
             "F3C432"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04043",
+            "PA04018"
+          ],
+          "eans": [
+            "6938936715818",
+            "6938936713319"
+          ]
         },
         {
           "name": "Camouflage (Dark Green-Brown)",
@@ -2278,7 +2286,15 @@
             "795A4D"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04042",
+            "PA04025"
+          ],
+          "eans": [
+            "6938936715801",
+            "6938936713388"
+          ]
         },
         {
           "name": "Flamingo (Pink-Red)",
@@ -2287,7 +2303,15 @@
             "ED2F2E"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04044",
+            "PA04017"
+          ],
+          "eans": [
+            "6938936715825",
+            "6938936713302"
+          ]
         },
         {
           "name": "Foggy Orange (Grey-Orange)",
@@ -2296,7 +2320,15 @@
             "F88B17"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04045",
+            "PA04024"
+          ],
+          "eans": [
+            "6938936715832",
+            "6938936713371"
+          ]
         },
         {
           "name": "Foggy Purple (Grey-Purple)",
@@ -2305,7 +2337,15 @@
             "9572BF"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04046",
+            "PA04023"
+          ],
+          "eans": [
+            "6938936715849",
+            "6938936713364"
+          ]
         },
         {
           "name": "Glacier Blue (Ice-Blue)",
@@ -2314,7 +2354,15 @@
             "0163A6"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04047",
+            "PA04016"
+          ],
+          "eans": [
+            "6938936715856",
+            "6938936713296"
+          ]
         },
         {
           "name": "Mixed Berries (Red-Dark Blue)",
@@ -2323,7 +2371,15 @@
             "2E4462"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04048",
+            "PA04026"
+          ],
+          "eans": [
+            "6938936715863",
+            "6938936713395"
+          ]
         },
         {
           "name": "Shadow Black (White-Black)",
@@ -2332,7 +2388,15 @@
             "2F2E30"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04049",
+            "PA04020"
+          ],
+          "eans": [
+            "6938936715870",
+            "6938936713333"
+          ]
         },
         {
           "name": "Shadow Orange (Orange-Black)",
@@ -2341,7 +2405,15 @@
             "2F2E30"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04050",
+            "PA04021"
+          ],
+          "eans": [
+            "6938936715894",
+            "6938936713340"
+          ]
         },
         {
           "name": "Shadow Red (Black-Red)",
@@ -2350,7 +2422,15 @@
             "ED2F2E"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04051",
+            "PA04022"
+          ],
+          "eans": [
+            "6938936715887",
+            "6938936713357"
+          ]
         },
         {
           "name": "Sunrise (Red-Yellow)",
@@ -2359,12 +2439,20 @@
             "F3C432"
           ],
           "finish": "matte",
-          "multi_color_direction": "coaxial"
+          "multi_color_direction": "coaxial",
+          "codes": [
+            "CA04052",
+            "PA04019"
+          ],
+          "eans": [
+            "6938936715900",
+            "6938936713326"
+          ]
         }
       ],
       "finish": "matte",
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md"
     },
     {
       "name": "PolyLite™ Pro {color_name}",
@@ -4154,122 +4242,138 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Panchroma™ Matte (Formerly PolyTerra™) {color_name}",
+      "name": "Panchroma™ Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.37,
       "weights": [
         {
           "weight": 1000,
           "spool_weight": 140,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 3000,
-          "spool_weight": 425,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
       "colors": [
         {
           "name": "Arctic Teal",
           "hex": "61BCC3",
           "codes": [
             "PM70844",
-            "PM70845",
-            "PA04012"
+            "CA04006"
           ],
           "eans": [
             "6938936708445",
-            "6938936708452",
-            "6938936702092"
+            "6938936714835"
           ]
         },
         {
           "name": "Army Beige",
           "hex": "DBBAA5",
           "codes": [
-            "PM70980"
+            "PM70980",
+            "CA04007"
           ],
           "eans": [
-            "6938936709800"
+            "6938936709800",
+            "6938936714842"
           ]
         },
         {
           "name": "Army Blue",
           "hex": "2E4462",
           "codes": [
-            "PM70956"
+            "PM70956",
+            "CA04008"
           ],
           "eans": [
-            "6938936709565"
+            "6938936709565",
+            "6938936714859"
           ]
         },
         {
           "name": "Army Brown",
           "hex": "795A4D",
           "codes": [
-            "PM70959"
+            "PM70959",
+            "CA04009"
           ],
           "eans": [
-            "6938936709596"
+            "6938936709596",
+            "6938936714866"
           ]
         },
         {
           "name": "Army Dark Green",
           "hex": "5F6244",
           "codes": [
-            "PM70957"
+            "PM70957",
+            "CA04010"
           ],
           "eans": [
-            "6938936709572"
+            "6938936709572",
+            "6938936714873"
           ]
         },
         {
           "name": "Army Light Green",
           "hex": "AB8C02",
           "codes": [
-            "PM70958"
+            "PM70958",
+            "CA04011"
           ],
           "eans": [
-            "6938936709589"
+            "6938936709589",
+            "6938936714880"
           ]
         },
         {
           "name": "Army Purple",
-          "hex": "36364A"
+          "hex": "36364A",
+          "codes": [
+            "CA04012",
+            "PA04032"
+          ],
+          "eans": [
+            "6938936714897",
+            "6938936713838"
+          ]
         },
         {
           "name": "Army Red",
           "hex": "BF312E",
           "codes": [
-            "PM70955"
+            "PM70955",
+            "CA04013"
           ],
           "eans": [
-            "6938936709558"
+            "6938936709558",
+            "6938936714903"
           ]
         },
         {
           "name": "Ash Grey",
-          "hex": "485155"
+          "hex": "485155",
+          "codes": [
+            "CA04014",
+            "PA04033"
+          ],
+          "eans": [
+            "6938936714910",
+            "6938936713845"
+          ]
         },
         {
           "name": "Charcoal Black",
           "hex": "2F2E30",
           "codes": [
             "PM70820",
-            "PM70821",
-            "PA04007"
+            "CA04015"
           ],
           "eans": [
             "6938936708209",
-            "6938936708216",
-            "6938936701934"
+            "6938936714927"
           ]
         },
         {
@@ -4277,43 +4381,64 @@
           "hex": "F4EFEB",
           "codes": [
             "PM70822",
-            "PM70823",
-            "PA04008"
+            "CA04016"
           ],
           "eans": [
             "6938936708223",
-            "6938936708230",
-            "6938936702054"
+            "6938936714934"
           ]
         },
         {
           "name": "Earth Brown",
-          "hex": "7c594a",
+          "hex": "7C594A",
           "codes": [
             "PM70907",
-            "PM70913"
+            "CA04017"
           ],
           "eans": [
             "6938936709077",
-            "6938936709138"
+            "6938936714941"
           ]
         },
         {
           "name": "Electric Indigo",
-          "hex": "6858A9"
+          "hex": "6858A9",
+          "codes": [
+            "CA04018",
+            "PA04039"
+          ],
+          "eans": [
+            "6938936714958",
+            "6938936714088"
+          ]
+        },
+        {
+          "name": "Electric Magenta",
+          "hex": "F05B8F",
+          "codes": [
+            "CA04089"
+          ]
         },
         {
           "name": "Emerald Green",
-          "hex": "22624f"
+          "hex": "22624F",
+          "codes": [
+            "CA04094"
+          ],
+          "eans": [
+            "6938936718284"
+          ]
         },
         {
           "name": "Forest Green",
           "hex": "60AD70",
           "codes": [
-            "PM70846"
+            "PM70846",
+            "CA04019"
           ],
           "eans": [
-            "6938936708469"
+            "6938936708469",
+            "6938936714965"
           ]
         },
         {
@@ -4321,29 +4446,21 @@
           "hex": "8A8C94",
           "codes": [
             "PM70824",
-            "PM70825",
-            "PA04009"
+            "CA04020"
           ],
           "eans": [
             "6938936708247",
-            "6938936708254",
-            "6938936702061"
+            "6938936714972"
           ]
         },
         {
           "name": "Grass Green",
-          "hex": "32bc46"
-        },
-        {
-          "name": "Lavender Purple",
-          "hex": "9572BF",
+          "hex": "32BC46",
           "codes": [
-            "PM70852",
-            "PM70853"
+            "CA04090"
           ],
           "eans": [
-            "6938936708520",
-            "6938936708537"
+            "6938936718246"
           ]
         },
         {
@@ -4351,93 +4468,145 @@
           "hex": "ED2F2E",
           "codes": [
             "PM70826",
-            "PM70827",
-            "PA04010"
+            "CA04021"
           ],
           "eans": [
             "6938936708261",
-            "6938936708278",
-            "6938936702078"
+            "6938936714989"
+          ]
+        },
+        {
+          "name": "Lavender Purple",
+          "hex": "9572BF",
+          "codes": [
+            "PM70852",
+            "CA04022"
+          ],
+          "eans": [
+            "6938936708520",
+            "6938936714996"
           ]
         },
         {
           "name": "Lime Green",
           "hex": "D7D602",
           "codes": [
-            "PA04027"
+            "PA04027",
+            "CA04023"
           ],
           "eans": [
-            "6938936713401"
+            "6938936713401",
+            "6938936715009"
           ]
         },
         {
           "name": "Lotus Pink",
-          "hex": "DD76C0"
+          "hex": "DD76C0",
+          "codes": [
+            "CA04002"
+          ],
+          "eans": [
+            "6938936714545"
+          ]
         },
         {
           "name": "Muted Blue",
           "hex": "5F778E",
           "codes": [
-            "PA04004"
+            "PA04004",
+            "CA04024"
           ],
           "eans": [
-            "6938936713111"
+            "6938936713111",
+            "6938936715016"
           ]
         },
         {
           "name": "Muted Green",
           "hex": "777E71",
           "codes": [
-            "PA04003"
+            "PA04003",
+            "CA04025"
           ],
           "eans": [
-            "6938936713104"
+            "6938936713104",
+            "6938936715023"
           ]
         },
         {
           "name": "Muted Mauve",
-          "hex": "a36d82"
+          "hex": "A36D82",
+          "codes": [
+            "CA04097"
+          ],
+          "eans": [
+            "6938936718314"
+          ]
         },
         {
           "name": "Muted Moss",
-          "hex": "92864f"
+          "hex": "92864F",
+          "codes": [
+            "CA04095"
+          ],
+          "eans": [
+            "6938936718291"
+          ]
         },
         {
           "name": "Muted Purple",
           "hex": "7C5C78",
           "codes": [
-            "PA04005"
+            "PA04005",
+            "CA04026"
           ],
           "eans": [
-            "6938936713128"
+            "6938936713128",
+            "6938936715030"
           ]
         },
         {
           "name": "Muted Red",
           "hex": "D84B2E",
           "codes": [
-            "PA04006"
+            "PA04006",
+            "CA04027"
           ],
           "eans": [
-            "6938936713135"
+            "6938936713135",
+            "6938936715047"
           ]
         },
         {
           "name": "Muted Teal",
-          "hex": "5d989e"
+          "hex": "5D989E",
+          "codes": [
+            "CA04096"
+          ],
+          "eans": [
+            "6938936718307"
+          ]
         },
         {
           "name": "Muted Terracotta",
-          "hex": "c06443"
+          "hex": "C06443",
+          "codes": [
+            "CA04098"
+          ],
+          "eans": [
+            "6938936718321"
+          ]
         },
         {
           "name": "Muted White",
           "hex": "BBADA4",
           "codes": [
-            "PA04002"
+            "PA04002",
+            "CA04028"
           ],
           "eans": [
-            "6938936713098"
+            "6938936713098",
+            "6938936715054"
           ]
         },
         {
@@ -4445,41 +4614,45 @@
           "hex": "F7D475",
           "codes": [
             "PM70865",
-            "PM70866"
+            "CA04029"
           ],
           "eans": [
             "6938936708650",
-            "6938936708667"
+            "6938936715061"
           ]
         },
         {
           "name": "Pastel Beige",
-          "hex": "e4d0b0"
+          "hex": "E4D0B0",
+          "codes": [
+            "CA04100"
+          ],
+          "eans": [
+            "6938936718345"
+          ]
         },
         {
           "name": "Pastel Candy",
           "hex": "F0D6D9",
           "codes": [
             "PM70867",
-            "PM70868"
+            "CA04030"
           ],
           "eans": [
             "6938936708674",
-            "6938936708681"
+            "6938936715078"
           ]
-        },
-        {
-          "name": "Pastel Coral",
-          "hex": "f09a7e"
         },
         {
           "name": "Pastel Ice",
           "hex": "A4D0DF",
           "codes": [
-            "PM70910"
+            "PM70910",
+            "CA04031"
           ],
           "eans": [
-            "6938936709107"
+            "6938936709107",
+            "6938936715085"
           ]
         },
         {
@@ -4487,11 +4660,11 @@
           "hex": "D2DEBB",
           "codes": [
             "PM70869",
-            "PM70870"
+            "CA04032"
           ],
           "eans": [
             "6938936708698",
-            "6938936708704"
+            "6938936715092"
           ]
         },
         {
@@ -4499,51 +4672,69 @@
           "hex": "F6BF8B",
           "codes": [
             "PM70863",
-            "PM70864"
+            "CA04033"
           ],
           "eans": [
             "6938936708636",
-            "6938936708643"
+            "6938936715108"
           ]
         },
         {
           "name": "Pastel Peanut",
           "hex": "BF9573",
           "codes": [
-            "PM70909"
+            "PM70909",
+            "CA04034"
           ],
           "eans": [
-            "6938936709091"
+            "6938936709091",
+            "6938936715115"
           ]
         },
         {
           "name": "Pastel Periwinkle",
-          "hex": "ADB4E6"
+          "hex": "ADB4E6",
+          "codes": [
+            "CA04036",
+            "PA04040"
+          ],
+          "eans": [
+            "6938936715139",
+            "6938936714095"
+          ]
         },
         {
           "name": "Pastel Watermelon",
           "hex": "EE474B",
           "codes": [
-            "PM70943"
+            "PM70943",
+            "CA04035"
           ],
           "eans": [
-            "6938936790433"
+            "6938936790433",
+            "6938936715122"
           ]
         },
         {
           "name": "Raspberry Blue",
-          "hex": "5472d0"
+          "hex": "5472D0",
+          "codes": [
+            "CA04092"
+          ],
+          "eans": [
+            "6938936718260"
+          ]
         },
         {
           "name": "Sakura Pink",
           "hex": "EAADBD",
           "codes": [
             "PM70908",
-            "PM70914"
+            "CA04037"
           ],
           "eans": [
             "6938936709084",
-            "6938936709145"
+            "6938936715146"
           ]
         },
         {
@@ -4551,13 +4742,11 @@
           "hex": "0163A6",
           "codes": [
             "PM70828",
-            "PM70829",
-            "PA04011"
+            "CA04038"
           ],
           "eans": [
             "6938936708285",
-            "6938936708292",
-            "6938936702085"
+            "6938936715153"
           ]
         },
         {
@@ -4565,60 +4754,182 @@
           "hex": "F3C432",
           "codes": [
             "PM70850",
-            "PM70851"
+            "CA04039"
           ],
           "eans": [
             "6938936708506",
-            "6938936708513"
+            "6938936715160"
           ]
         },
         {
           "name": "Seafoam Green",
-          "hex": "7dd4be"
+          "hex": "7DD4BE",
+          "codes": [
+            "CA04091"
+          ],
+          "eans": [
+            "6938936718253"
+          ]
         },
         {
           "name": "Sky Blue",
-          "hex": "1AC5FC"
+          "hex": "1AC5FC",
+          "codes": [
+            "CA04001"
+          ],
+          "eans": [
+            "6938936714538"
+          ]
         },
         {
           "name": "Sunrise Orange",
           "hex": "F88B17",
           "codes": [
             "PM70848",
-            "PM70849"
+            "CA04040"
           ],
           "eans": [
             "6938936708483",
-            "6938936708490"
+            "6938936715177"
           ]
         },
         {
           "name": "Sunshine Yellow",
-          "hex": "F9DA07"
+          "hex": "F9DA07",
+          "codes": [
+            "CA04088"
+          ],
+          "eans": [
+            "6938936718222"
+          ]
         },
         {
           "name": "Wine Burgundy",
-          "hex": "753e4c"
+          "hex": "753E4C",
+          "codes": [
+            "CA04093"
+          ],
+          "eans": [
+            "6938936718277"
+          ]
         },
         {
           "name": "Wood Brown",
           "hex": "AB7449",
           "codes": [
-            "PM70976"
+            "PM70976",
+            "CA04041"
           ],
           "eans": [
-            "6938936709763"
+            "6938936709763",
+            "6938936715184"
           ]
         }
       ],
       "finish": "matte",
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ]
     },
     {
       "name": "Panchroma™ Matte {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.37,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Arctic Teal",
+          "hex": "61BCC3",
+          "codes": [
+            "PA04012"
+          ],
+          "eans": [
+            "6938936702092"
+          ]
+        },
+        {
+          "name": "Charcoal Black",
+          "hex": "2F2E30",
+          "codes": [
+            "PA04007"
+          ],
+          "eans": [
+            "6938936701934"
+          ]
+        },
+        {
+          "name": "Cotton White",
+          "hex": "F4EFEB",
+          "codes": [
+            "PA04008"
+          ],
+          "eans": [
+            "6938936702054"
+          ]
+        },
+        {
+          "name": "Fossil Grey",
+          "hex": "8A8C94",
+          "codes": [
+            "PA04009"
+          ],
+          "eans": [
+            "6938936702061"
+          ]
+        },
+        {
+          "name": "Lava Red",
+          "hex": "ED2F2E",
+          "codes": [
+            "PA04010"
+          ],
+          "eans": [
+            "6938936702078"
+          ]
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "0163A6",
+          "codes": [
+            "PA04011"
+          ],
+          "eans": [
+            "6938936702085"
+          ]
+        }
+      ],
+      "finish": "matte",
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ]
+    },
+    {
+      "name": "Panchroma™ Matte {color_name}",
+      "material": "PLA",
+      "density": 1.37,
       "weights": [
         {
           "weight": 1000,
@@ -4628,17 +4939,369 @@
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
       "colors": [
         {
+          "name": "Arctic Teal",
+          "hex": "61BCC3",
+          "codes": [
+            "CA04079"
+          ]
+        },
+        {
+          "name": "Army Beige",
+          "hex": "DBBAA5",
+          "codes": [
+            "CA04084"
+          ]
+        },
+        {
+          "name": "Army Blue",
+          "hex": "2E4462",
+          "codes": [
+            "CA04082"
+          ]
+        },
+        {
+          "name": "Army Brown",
+          "hex": "795A4D",
+          "codes": [
+            "PC1002003"
+          ]
+        },
+        {
+          "name": "Army Dark Green",
+          "hex": "5F6244",
+          "codes": [
+            "CA04071"
+          ]
+        },
+        {
+          "name": "Army Light Green",
+          "hex": "AB8C02",
+          "codes": [
+            "PC1002004"
+          ]
+        },
+        {
+          "name": "Army Purple",
+          "hex": "36364A",
+          "codes": [
+            "PC1002005"
+          ]
+        },
+        {
+          "name": "Army Red",
+          "hex": "BF312E",
+          "codes": [
+            "CA04083"
+          ]
+        },
+        {
+          "name": "Ash Grey",
+          "hex": "485155",
+          "codes": [
+            "PC1002006"
+          ]
+        },
+        {
+          "name": "Charcoal Black",
+          "hex": "2F2E30",
+          "codes": [
+            "CA04068"
+          ]
+        },
+        {
+          "name": "Cotton White",
+          "hex": "F4EFEB",
+          "codes": [
+            "CA04069"
+          ]
+        },
+        {
+          "name": "Earth Brown",
+          "hex": "7C594A",
+          "codes": [
+            "CA04074"
+          ]
+        },
+        {
+          "name": "Electric Indigo",
+          "hex": "6858A9",
+          "codes": [
+            "PC1002007"
+          ]
+        },
+        {
           "name": "Electric Magenta",
-          "hex": "F05B8F"
+          "hex": "F05B8F",
+          "codes": [
+            "PC1002022"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "22624F",
+          "codes": [
+            "PC1002027"
+          ]
+        },
+        {
+          "name": "Forest Green",
+          "hex": "60AD70",
+          "codes": [
+            "CA04078"
+          ]
+        },
+        {
+          "name": "Fossil Grey",
+          "hex": "8A8C94",
+          "codes": [
+            "CA04070"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "32BC46",
+          "codes": [
+            "PC1002023"
+          ]
+        },
+        {
+          "name": "Lava Red",
+          "hex": "ED2F2E",
+          "codes": [
+            "CA04073"
+          ]
+        },
+        {
+          "name": "Lavender Purple",
+          "hex": "9572BF",
+          "codes": [
+            "CA04085"
+          ]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "D7D602",
+          "codes": [
+            "PC1002008"
+          ]
+        },
+        {
+          "name": "Lotus Pink",
+          "hex": "DD76C0",
+          "codes": [
+            "PC1002002"
+          ]
+        },
+        {
+          "name": "Muted Blue",
+          "hex": "5F778E",
+          "codes": [
+            "PC1002009"
+          ]
+        },
+        {
+          "name": "Muted Green",
+          "hex": "777E71",
+          "codes": [
+            "PC1002010"
+          ]
+        },
+        {
+          "name": "Muted Mauve",
+          "hex": "A36D82",
+          "codes": [
+            "PC1002030"
+          ]
+        },
+        {
+          "name": "Muted Moss",
+          "hex": "92864F",
+          "codes": [
+            "PC1002028"
+          ]
+        },
+        {
+          "name": "Muted Purple",
+          "hex": "7C5C78",
+          "codes": [
+            "PC1002011"
+          ]
+        },
+        {
+          "name": "Muted Red",
+          "hex": "D84B2E",
+          "codes": [
+            "PC1002012"
+          ]
+        },
+        {
+          "name": "Muted Teal",
+          "hex": "5D989E",
+          "codes": [
+            "PC1002029"
+          ]
+        },
+        {
+          "name": "Muted Terracotta",
+          "hex": "C06443",
+          "codes": [
+            "PC1002031"
+          ]
+        },
+        {
+          "name": "Muted White",
+          "hex": "BBADA4",
+          "codes": [
+            "PC1002013"
+          ]
+        },
+        {
+          "name": "Pastel Banana",
+          "hex": "F7D475",
+          "codes": [
+            "PC1002014"
+          ]
+        },
+        {
+          "name": "Pastel Beige",
+          "hex": "E4D0B0",
+          "codes": [
+            "PC1002033"
+          ]
+        },
+        {
+          "name": "Pastel Candy",
+          "hex": "F0D6D9",
+          "codes": [
+            "PC1002015"
+          ]
+        },
+        {
+          "name": "Pastel Ice",
+          "hex": "A4D0DF",
+          "codes": [
+            "PC1002016"
+          ]
+        },
+        {
+          "name": "Pastel Mint",
+          "hex": "D2DEBB",
+          "codes": [
+            "PC1002017"
+          ]
+        },
+        {
+          "name": "Pastel Peach",
+          "hex": "F6BF8B",
+          "codes": [
+            "PC1002018"
+          ]
+        },
+        {
+          "name": "Pastel Peanut",
+          "hex": "BF9573",
+          "codes": [
+            "CA04076"
+          ]
+        },
+        {
+          "name": "Pastel Periwinkle",
+          "hex": "ADB4E6",
+          "codes": [
+            "PC1002020"
+          ]
+        },
+        {
+          "name": "Pastel Watermelon",
+          "hex": "EE474B",
+          "codes": [
+            "PC1002019"
+          ]
+        },
+        {
+          "name": "Raspberry Blue",
+          "hex": "5472D0",
+          "codes": [
+            "PC1002025"
+          ]
+        },
+        {
+          "name": "Sakura Pink",
+          "hex": "EAADBD",
+          "codes": [
+            "CA04081"
+          ]
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "0163A6",
+          "codes": [
+            "CA04072"
+          ]
+        },
+        {
+          "name": "Savannah Yellow",
+          "hex": "F3C432",
+          "codes": [
+            "CA04075"
+          ]
+        },
+        {
+          "name": "Seafoam Green",
+          "hex": "7DD4BE",
+          "codes": [
+            "PC1002024"
+          ]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "1AC5FC",
+          "codes": [
+            "PC1002001"
+          ]
+        },
+        {
+          "name": "Sunrise Orange",
+          "hex": "F88B17",
+          "codes": [
+            "CA04080"
+          ]
+        },
+        {
+          "name": "Sunshine Yellow",
+          "hex": "F9DA07",
+          "codes": [
+            "PC1002021"
+          ]
+        },
+        {
+          "name": "Wine Burgundy",
+          "hex": "753E4C",
+          "codes": [
+            "PC1002026"
+          ]
+        },
+        {
+          "name": "Wood Brown",
+          "hex": "AB7449",
+          "codes": [
+            "CA04077"
+          ]
         }
       ],
       "finish": "matte",
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ]
     },
     {
       "name": "Panchroma™ Translucent {color_name}",
@@ -5951,10 +6614,12 @@
           "finish": "matte",
           "multi_color_direction": "longitudinal",
           "codes": [
-            "PA04029"
+            "PA04029",
+            "CA04055"
           ],
           "eans": [
-            "6938936713432"
+            "6938936713432",
+            "6938936716037"
           ]
         },
         {
@@ -5967,10 +6632,12 @@
           "finish": "matte",
           "multi_color_direction": "longitudinal",
           "codes": [
-            "PA04030"
+            "PA04030",
+            "CA04059"
           ],
           "eans": [
-            "6938936713517"
+            "6938936713517",
+            "6938936716075"
           ]
         },
         {
@@ -5981,7 +6648,15 @@
             "F7D475"
           ],
           "finish": "matte",
-          "multi_color_direction": "longitudinal"
+          "multi_color_direction": "longitudinal",
+          "codes": [
+            "CA04056",
+            "PA04035"
+          ],
+          "eans": [
+            "6938936716044",
+            "6938936713913"
+          ]
         },
         {
           "name": "Summer",
@@ -5991,7 +6666,15 @@
             "ED2F2E"
           ],
           "finish": "matte",
-          "multi_color_direction": "longitudinal"
+          "multi_color_direction": "longitudinal",
+          "codes": [
+            "CA04057",
+            "PA04036"
+          ],
+          "eans": [
+            "6938936716051",
+            "6938936713920"
+          ]
         },
         {
           "name": "Fall",
@@ -6001,7 +6684,15 @@
             "BF312E"
           ],
           "finish": "matte",
-          "multi_color_direction": "longitudinal"
+          "multi_color_direction": "longitudinal",
+          "codes": [
+            "CA04054",
+            "PA04037"
+          ],
+          "eans": [
+            "6938936716020",
+            "6938936713937"
+          ]
         },
         {
           "name": "Winter",
@@ -6011,11 +6702,32 @@
             "F4EFEB"
           ],
           "finish": "matte",
-          "multi_color_direction": "longitudinal"
+          "multi_color_direction": "longitudinal",
+          "codes": [
+            "CA04058",
+            "PA04038"
+          ],
+          "eans": [
+            "6938936716068",
+            "6938936713944"
+          ]
+        },
+        {
+          "name": "Wood",
+          "hex": "875117",
+          "finish": "matte",
+          "codes": [
+            "CA04053",
+            "PA04031"
+          ],
+          "eans": [
+            "6938936716006",
+            "6938936713524"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md"
     },
     {
       "material": "PLA",
@@ -6588,58 +7300,6 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Army Panchroma Matte {color_name}",
-      "material": "PLA",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "CCA897"
-        },
-        {
-          "name": "Blue",
-          "hex": "062B4D"
-        },
-        {
-          "name": "Brown",
-          "hex": "724E3D"
-        },
-        {
-          "name": "Dark Green",
-          "hex": "515234"
-        },
-        {
-          "name": "Purple",
-          "hex": "3F3956"
-        },
-        {
-          "name": "Red",
-          "hex": "AC1A17"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "finish": "matte",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
       "name": "Celestial Panchroma {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -6743,144 +7403,6 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Dual Panchroma Matte {color_name}",
-      "material": "PLA",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Camouflage Dark Green Brown",
-          "hex": "5A7D5A",
-          "codes": [
-            "PA04025"
-          ],
-          "eans": [
-            "6938936713388"
-          ]
-        },
-        {
-          "name": "Chameleon Teal Yellow",
-          "hex": "FBE200",
-          "codes": [
-            "PA04018"
-          ],
-          "eans": [
-            "6938936713319"
-          ]
-        },
-        {
-          "name": "Flamingo Pink Red",
-          "hex": "FFCCCD",
-          "codes": [
-            "PA04017"
-          ],
-          "eans": [
-            "6938936713302"
-          ]
-        },
-        {
-          "name": "Foggy Orange Grey Orange",
-          "hex": "F67405",
-          "codes": [
-            "PA04024"
-          ],
-          "eans": [
-            "6938936713371"
-          ]
-        },
-        {
-          "name": "Foggy Purple Grey Purple",
-          "hex": "C3CCD5",
-          "codes": [
-            "PA04023"
-          ],
-          "eans": [
-            "6938936713364"
-          ]
-        },
-        {
-          "name": "Glacier Ice Blue",
-          "hex": "0095FF",
-          "codes": [
-            "PA04016"
-          ],
-          "eans": [
-            "6938936713296"
-          ]
-        },
-        {
-          "name": "Mixed Berries Red Dark Blue",
-          "hex": "003287",
-          "codes": [
-            "PA04026"
-          ],
-          "eans": [
-            "6938936713395"
-          ]
-        },
-        {
-          "name": "Shadow Black White Black",
-          "hex": "000000",
-          "codes": [
-            "PA04020"
-          ],
-          "eans": [
-            "6938936713333"
-          ]
-        },
-        {
-          "name": "Shadow Orange Orange Black",
-          "hex": "F67405",
-          "codes": [
-            "PA04021"
-          ],
-          "eans": [
-            "6938936713340"
-          ]
-        },
-        {
-          "name": "Shadow Red Black Red",
-          "hex": "E20010",
-          "codes": [
-            "PA04022"
-          ],
-          "eans": [
-            "6938936713357"
-          ]
-        },
-        {
-          "name": "Sunrise Red Yellow",
-          "hex": "FBE200",
-          "codes": [
-            "PA04019"
-          ],
-          "eans": [
-            "6938936713326"
-          ]
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "finish": "matte",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
       "name": "For Production Matte {color_name}",
       "material": "PLA",
       "density": 1.31,
@@ -6961,62 +7483,6 @@
         70
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Gradient Panchroma Matte {color_name}",
-      "material": "PLA",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Cappuccino",
-          "hex": "9F563E"
-        },
-        {
-          "name": "Fall",
-          "hex": "F00C00"
-        },
-        {
-          "name": "Pastel Rainbow",
-          "hex": "BBA0DA"
-        },
-        {
-          "name": "Spring",
-          "hex": "FF5786"
-        },
-        {
-          "name": "Summer",
-          "hex": "9AEE6C"
-        },
-        {
-          "name": "Winter",
-          "hex": "9EF9FF"
-        },
-        {
-          "name": "Wood",
-          "hex": "875117"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "finish": "matte",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
@@ -7453,190 +7919,6 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Muted Panchroma Matte {color_name}",
-      "material": "PLA",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blue",
-          "hex": "4E6A84"
-        },
-        {
-          "name": "Green",
-          "hex": "656D60"
-        },
-        {
-          "name": "Purple",
-          "hex": "7C5577"
-        },
-        {
-          "name": "Red",
-          "hex": "DB3E14"
-        },
-        {
-          "name": "White",
-          "hex": "D1D5C8"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "finish": "matte",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Panchroma Matte {color_name}",
-      "material": "PLA",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        },
-        {
-          "weight": 1000,
-          "spool_type": "refill"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Arctic Teal",
-          "hex": "75C8CE"
-        },
-        {
-          "name": "Ash Grey",
-          "hex": "45444A"
-        },
-        {
-          "name": "Charcoal Black",
-          "hex": "1D1D1D"
-        },
-        {
-          "name": "Cotton White",
-          "hex": "E6DDDB"
-        },
-        {
-          "name": "Earth Brown",
-          "hex": "7C594A"
-        },
-        {
-          "name": "Electric Indigo",
-          "hex": "6C47B2"
-        },
-        {
-          "name": "Forest Green",
-          "hex": "519F61"
-        },
-        {
-          "name": "Fossil Grey",
-          "hex": "6F727E"
-        },
-        {
-          "name": "Lava Red",
-          "hex": "DE1619"
-        },
-        {
-          "name": "Lavender Purple",
-          "hex": "8A68B5"
-        },
-        {
-          "name": "Lime Green",
-          "hex": "DEDE00"
-        },
-        {
-          "name": "Lotus Pink",
-          "hex": "F19DCD"
-        },
-        {
-          "name": "Sakura Pink",
-          "hex": "E0A8BB"
-        },
-        {
-          "name": "Sapphire Blue",
-          "hex": "0066D9"
-        },
-        {
-          "name": "Savannah Yellow",
-          "hex": "FFE15B"
-        },
-        {
-          "name": "Sky Blue",
-          "hex": "1ADAFB"
-        },
-        {
-          "name": "Sunrise Orange",
-          "hex": "F78E0E"
-        },
-        {
-          "name": "Sunshine Yellow",
-          "hex": "F9DA07"
-        },
-        {
-          "name": "Wood Brown",
-          "hex": "AD7441"
-        },
-        {
-          "name": "Matte Lava Red",
-          "hex": "e72f1d"
-        },
-        {
-          "name": "Matte Army Red",
-          "hex": "bf312e"
-        },
-        {
-          "name": "Matte Muted Red",
-          "hex": "d84b2e"
-        },
-        {
-          "name": "Matte Arctic Teal",
-          "hex": "61bcc3"
-        },
-        {
-          "name": "Matte Sunshine Yellow",
-          "hex": "f9e79f"
-        },
-        {
-          "name": "Matte Army Brown",
-          "hex": "795a4d"
-        },
-        {
-          "name": "Matte Earth Brown",
-          "hex": "795a4d"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "finish": "matte",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
       "name": "Panchroma {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -7656,10 +7938,6 @@
       ],
       "colors": [
         {
-          "name": "Army Light Green",
-          "hex": "D0DF00"
-        },
-        {
           "name": "Dual Special Yin Yang",
           "hex": "000000"
         },
@@ -7677,8 +7955,15 @@
         },
         {
           "name": "Matte Pastel Coral",
-          "hex": "f5a9a9",
-          "finish": "matte"
+          "hex": "F09A7E",
+          "finish": "matte",
+          "codes": [
+            "CA04099",
+            "PC1002032"
+          ],
+          "eans": [
+            "6938936718338"
+          ]
         },
         {
           "name": "Scarlet Red",
@@ -7861,66 +8146,6 @@
         60
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Pastel Panchroma Matte {color_name}",
-      "material": "PLA",
-      "density": 1.31,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Banana",
-          "hex": "F5CF6F"
-        },
-        {
-          "name": "Candy",
-          "hex": "DABCC8"
-        },
-        {
-          "name": "Ice",
-          "hex": "95C5D3"
-        },
-        {
-          "name": "Mint",
-          "hex": "BEC9A5"
-        },
-        {
-          "name": "Peach",
-          "hex": "F2B67A"
-        },
-        {
-          "name": "Peanut",
-          "hex": "C29572"
-        },
-        {
-          "name": "Pezriwinkle",
-          "hex": "D3C6FF"
-        },
-        {
-          "name": "Watermelon",
-          "hex": "EE366A"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "finish": "matte",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
