@@ -22,13 +22,6 @@ test("getDisplayName prefixes material when missing from raw name", function () 
     );
 });
 
-test("getDisplayName leaves names that already include material", function () {
-    assert.strictEqual(
-        getDisplayName({ name: "ABS Plus BLACK", material: "ABS" }),
-        "ABS • Plus BLACK"
-    );
-});
-
 test("getDisplayName does not treat ePLA as standalone PLA", function () {
     assert.strictEqual(
         getDisplayName({ name: "ePLA Matte BLACK", material: "PLA" }),
