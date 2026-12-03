@@ -174,17 +174,17 @@ There are certain fields that have been asked to be added, both upstream and her
 
 _(Extension)_ Upstream decided not to add diameter tolerance as it is not consistenly published; however, we may add that data at a later time.
 
-## Validate
+## Testing
 
-Run:
+### Validate data
 
 ```sh
 python scripts/readme_snapshot.py --write
 python scripts/format_filaments.py
 python scripts/compile_filaments.py
 python scripts/validate.py --strict
+python scripts/compile_id_baseline.py --strict
 python scripts/audit_duplicates.py --all
-python -m pytest
 python scripts/check_spoolman_compat.py --mode stable
 ```
 
@@ -205,7 +205,15 @@ python scripts/check_spoolman_compat.py --mode canary
 
 Before opening a pull request, confirm valid JSON and schemas, source evidence, duplicate safety, accurate colors, and minimal unrelated formatting changes.
 
-## Running the explorer locally
+### Verify scripts
+
+If any of the scripts are change, run the unittests with:
+
+```sh
+python -m pytest
+```
+
+### Running the explorer locally
 
 ```sh
 python scripts/compile_filaments.py
