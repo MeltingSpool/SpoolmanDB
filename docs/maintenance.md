@@ -1,5 +1,7 @@
 # SpoolmanDB Maintenance Guide
 
+_This guide is written by AI for AI agents, but is likely outdated as it has been hardly touched since the fork._
+
 Use this guide for evidence-backed maintenance. The JSON schemas and compiler are authoritative; the Explorer's relationship diagram is conceptual, not a physical database schema.
 
 [Read the upstream SpoolmanDB rules](https://github.com/Donkie/SpoolmanDB/blob/main/CONTRIBUTING.md). Data updates should align with the upstream rules as much as possible. If rules conflict, prefer the upstream rules, unless otherwise stated.
