@@ -22,7 +22,6 @@ SPOOL_TYPES = (
     "cardboard",
     "metal",
     "refill",
-    "unknow",
     "null",
     "omitted",
 )
@@ -168,7 +167,7 @@ def render_snapshot(snapshot: Snapshot) -> str:
     for spool_type in SPOOL_TYPES:
         if spool_type == "omitted":
             label = "`spool_type` omitted"
-        elif spool_type in {"refill", "unknow"}:
+        elif spool_type == "refill":
             label = f"`spool_type: {spool_type}` (legacy)"
         else:
             label = f"`spool_type: {spool_type}`"

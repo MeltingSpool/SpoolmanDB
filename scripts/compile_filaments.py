@@ -12,6 +12,9 @@ class SpoolType(StrEnum):
     CARDBOARD = "cardboard"
     METAL = "metal"
     REFILL = "refill"
+
+
+class LegacyIdSpoolType(StrEnum):
     UNKNOW = "unknow"
 
 
@@ -40,7 +43,7 @@ class Weight(TypedDict):
     weight: float
     spool_weight: NotRequired[float]
     spool_type: NotRequired[SpoolType | None]
-    legacy_id_spool_type: NotRequired[SpoolType | None]
+    legacy_id_spool_type: NotRequired[SpoolType | LegacyIdSpoolType | None]
     is_refill: NotRequired[bool]
 
 
@@ -92,7 +95,7 @@ SPOOL_TYPE_MAP = {
     SpoolType.CARDBOARD: "c",
     SpoolType.METAL: "m",
     SpoolType.REFILL: "r",
-    SpoolType.UNKNOW: "u",
+    LegacyIdSpoolType.UNKNOW: "u",
 }
 
 SPOOLMAN_SPOOL_TYPES = {
@@ -106,9 +109,7 @@ SPOOLMAN_SPOOL_TYPES = {
 
 LEGACY_NULL_SPOOL_TYPES = {
     SpoolType.REFILL,
-    SpoolType.UNKNOW,
     "refill",
-    "unknow",
     "unknown",
 }
 
@@ -146,7 +147,7 @@ def generate_id(
     material: str,
     weight: float,
     diameter: float,
-    spool_type: SpoolType | str | None,
+    spool_type: SpoolType | LegacyIdSpoolType | str | None,
     is_refill: bool = False,
 ) -> str:
     """Generates a unique ID for the given filament data."""

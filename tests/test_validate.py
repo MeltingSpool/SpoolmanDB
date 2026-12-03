@@ -113,6 +113,36 @@ def test_schema_rejects_unknown_properties():
     assert not validator.is_valid(bad_color)
 
 
+def test_schema_rejects_unknown_spool_type_but_allows_legacy_id_marker():
+    schema_path = ROOT / "filaments.schema.json"
+    with schema_path.open(encoding="utf-8") as f:
+        schema = json.load(f)
+
+    validator = jsonschema.Draft7Validator(
+        schema, format_checker=FORMAT_CHECKER
+    )
+    data = {
+        "manufacturer": "TestBrand",
+        "filaments": [
+            {
+                "name": "PLA {color_name}",
+                "material": "PLA",
+                "density": 1.24,
+                "weights": [{"weight": 1000, "spool_type": "unknow"}],
+                "diameters": [1.75],
+                "colors": [{"name": "Red", "hex": "FF0000"}],
+            }
+        ],
+    }
+
+    assert not validator.is_valid(data)
+
+    data["filaments"][0]["weights"] = [
+        {"weight": 1000, "legacy_id_spool_type": "unknow"}
+    ]
+    assert validator.is_valid(data)
+
+
 def test_schema_validates_uri_format():
     schema_path = ROOT / "filaments.schema.json"
     with schema_path.open(encoding="utf-8") as f:

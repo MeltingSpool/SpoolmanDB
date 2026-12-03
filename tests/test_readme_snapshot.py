@@ -104,7 +104,6 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
         "cardboard": 1,
         "metal": 0,
         "refill": 1,
-        "unknow": 0,
         "null": 1,
         "omitted": 2,
     }

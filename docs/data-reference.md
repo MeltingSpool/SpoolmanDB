@@ -2,24 +2,6 @@
 
 [README](../README.md) · [Maintenance](maintenance.md) · [Compatibility](UPSTREAM_COMPATIBILITY.md)
 
-## Spool and refill fields
-
-Published `spool_type` is Spoolman's physical-spool enum. `is_refill` carries community refill metadata.
-
-| Source weight metadata               | Published `spool_type` | Published `is_refill` |
-| ------------------------------------ | ---------------------- | --------------------: |
-| `plastic`, `cardboard`, or `metal`   | same value             |               `false` |
-| legacy `refill` or `is_refill: true` | `null`                 |                `true` |
-| legacy `unknow`, `null`, or omitted  | `null`                 |               `false` |
-
-Compatibility is checked in three layers:
-
-1. Compiler normalization uses an explicit allowlist and preserves historical ID suffixes.
-2. The compiled schema rejects values outside Spoolman's public enum.
-3. Normal builds validate every record against a **required stable pin** of Spoolman's `ExternalFilament` contract. Version and commit are defined only in [`contracts/upstream_status.json`](../contracts/upstream_status.json). CI uses the reviewed offline snapshot [`contracts/spoolman_externaldb.py`](../contracts/spoolman_externaldb.py) so merge checks are deterministic and network-free. Details: [docs/spoolman-compatibility.md](spoolman-compatibility.md).
-
-A separate **canary** check fetches current `Donkie/Spoolman:master`, validates against it, and reports exactly which `ExternalFilament` fields or types changed relative to the stable pin. Canary failures are visible in CI (job summary + warning) but **do not block data PRs**. The weekly [Spoolman compatibility workflow](../.github/workflows/spoolman-compatibility.yml) also runs **pin integrity** (`--mode verify-pin`): it fetches the configured stable commit and asserts the local snapshot still matches, without changing offline PR CI.
-
 ## Data model at a glance
 
 <picture>

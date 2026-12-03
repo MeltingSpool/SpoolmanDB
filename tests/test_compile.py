@@ -3,6 +3,7 @@ from scripts.compile_filaments import (
     expand_filament_data,
     generate_id,
     SpoolType,
+    LegacyIdSpoolType,
     Finish,
     MultiColorDirection,
     normalize_spool_type_for_spoolman,
@@ -132,11 +133,11 @@ def test_expand_filament_data_upstream_compatible_name():
 def test_spool_type_normalization_and_id_stability():
     # Test normalization helper
     assert normalize_spool_type_for_spoolman(SpoolType.REFILL) is None
-    assert normalize_spool_type_for_spoolman(SpoolType.UNKNOW) is None
     assert normalize_spool_type_for_spoolman("refill") is None
-    assert normalize_spool_type_for_spoolman("unknow") is None
     assert normalize_spool_type_for_spoolman("unknown") is None
     assert normalize_spool_type_for_spoolman(None) is None
+    with pytest.raises(ValueError, match="Unsupported source spool_type"):
+        normalize_spool_type_for_spoolman("unknow")
 
     assert normalize_spool_type_for_spoolman(SpoolType.PLASTIC) == "plastic"
     assert normalize_spool_type_for_spoolman(SpoolType.CARDBOARD) == "cardboard"
@@ -149,17 +150,16 @@ def test_spool_type_normalization_and_id_stability():
 
     assert resolve_is_refill(SpoolType.REFILL, None) is True
     assert resolve_is_refill(None, True) is True
-    assert resolve_is_refill(SpoolType.UNKNOW, None) is False
     assert resolve_is_refill(None, None) is False
 
-    # Test expand_filament_data with refill, unknow, metal, plastic, cardboard, and unknown
+    # Test expansion with legacy ID metadata and the supported spool types.
     filament_data = {
         "name": "{color_name} PLA",
         "material": "PLA",
         "density": 1.24,
         "weights": [
             {"weight": 1000.0, "spool_type": SpoolType.REFILL},
-            {"weight": 1000.0, "spool_type": SpoolType.UNKNOW},
+            {"weight": 1000.0, "legacy_id_spool_type": LegacyIdSpoolType.UNKNOW},
             {"weight": 1000.0, "spool_type": SpoolType.METAL},
             {"weight": 1000.0, "spool_type": SpoolType.PLASTIC},
             {"weight": 1000.0, "spool_type": SpoolType.CARDBOARD},
@@ -179,7 +179,7 @@ def test_spool_type_normalization_and_id_stability():
     assert results[0]["is_refill"] is True
     assert results[0]["id"] == "testbrand_pla_redpla_1000_175_r"
 
-    # 2. unknow -> normalized to None, ID suffix remains _u
+    # 2. Unknown spool material is omitted, while its historical ID suffix remains _u.
     assert results[1]["spool_type"] is None
     assert results[1]["is_refill"] is False
     assert results[1]["id"] == "testbrand_pla_redpla_1000_175_u"
@@ -241,12 +241,6 @@ def test_explicit_refill_metadata_and_conflicts():
         {"weight": 1000.0, "spool_type": SpoolType.REFILL, "is_refill": False}
     ]
     with pytest.raises(ValueError, match="conflicts with is_refill false"):
-        list(expand_filament_data("TestBrand", filament_data))
-
-    filament_data["weights"] = [
-        {"weight": 1000.0, "spool_type": SpoolType.UNKNOW, "is_refill": True}
-    ]
-    with pytest.raises(ValueError, match="cannot have another spool_type"):
         list(expand_filament_data("TestBrand", filament_data))
 
 
@@ -317,7 +311,7 @@ def test_legacy_id_spool_type_behavior():
             {
                 "weight": 1000.0,
                 "spool_type": SpoolType.PLASTIC,
-                "legacy_id_spool_type": SpoolType.UNKNOW,
+                "legacy_id_spool_type": LegacyIdSpoolType.UNKNOW,
             },
             {
                 "weight": 1000.0,
