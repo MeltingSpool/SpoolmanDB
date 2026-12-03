@@ -107,7 +107,7 @@ Multi-color filaments use `hexes` instead of `hex`, plus `multi_color_direction`
 `coaxial` if the colors run side by side, `longitudinal` if the color changes
 along the spool.
 
-_(Extension):_ `transmission_distance` is a measured positive value in millimeters per color. Never estimate it from a HEX value.
+`transmission_distance` is a measured positive value in millimeters per color. Never estimate it from a HEX value.
 
 ### Spool weight and type
 
