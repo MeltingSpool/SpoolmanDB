@@ -7486,7 +7486,7 @@
     },
     "amolen_peba_90aflexiblepebablack_1000_175_p": {
       "key": "amolen.json::Amolen::90A Flexible PEBA {color_name}::90A Flexible PEBA Black::PEBA::1000::1.75::None::False",
-      "replaced_by": "amolen_peba-90a_black_1000_175_p",
+      "replaced_by": "amolen_peba-90a_black_1000_175_n",
       "new_key": "amolen.json::Amolen::{color_name}::Black::PEBA-90A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -7495,7 +7495,7 @@
     },
     "amolen_peba_90aflexiblepebablue_1000_175_p": {
       "key": "amolen.json::Amolen::90A Flexible PEBA {color_name}::90A Flexible PEBA Blue::PEBA::1000::1.75::None::False",
-      "replaced_by": "amolen_peba-90a_blue_1000_175_p",
+      "replaced_by": "amolen_peba-90a_blue_1000_175_n",
       "new_key": "amolen.json::Amolen::{color_name}::Blue::PEBA-90A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -7504,7 +7504,7 @@
     },
     "amolen_peba_90aflexiblepebabrown_1000_175_p": {
       "key": "amolen.json::Amolen::90A Flexible PEBA {color_name}::90A Flexible PEBA Brown::PEBA::1000::1.75::None::False",
-      "replaced_by": "amolen_peba-90a_brown_1000_175_p",
+      "replaced_by": "amolen_peba-90a_brown_1000_175_n",
       "new_key": "amolen.json::Amolen::{color_name}::Brown::PEBA-90A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -7513,7 +7513,7 @@
     },
     "amolen_peba_90aflexiblepebawhite_1000_175_p": {
       "key": "amolen.json::Amolen::90A Flexible PEBA {color_name}::90A Flexible PEBA White::PEBA::1000::1.75::None::False",
-      "replaced_by": "amolen_peba-90a_white_1000_175_p",
+      "replaced_by": "amolen_peba-90a_white_1000_175_n",
       "new_key": "amolen.json::Amolen::{color_name}::White::PEBA-90A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -7522,56 +7522,56 @@
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplablue_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Blue::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkblue_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkblue_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Blue::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplabluepurplefuchsia_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Blue Purple Fuchsia::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkbluepurplefuchsia_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkbluepurplefuchsia_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Blue Purple Fuchsia::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplafuchsia_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Fuchsia::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkfuchsia_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkfuchsia_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Fuchsia::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplagreen_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Green::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkgreen_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkgreen_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Green::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplaredyellowgreenbluepurple_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Red Yellow Green Blue Purple::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkredyellowgreenbluepurple_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkredyellowgreenbluepurple_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Red Yellow Green Blue Purple::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplashinypolarizedmulticolor_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Shiny Polarized Multicolor::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkshinypolarizedmulticolor_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkshinypolarizedmulticolor_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Shiny Polarized Multicolor::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_galaxysparkleshinygalaxysilkplashinypolarizedpurpleblue_1000_175_p": {
       "key": "amolen.json::Amolen::Galaxy Sparkle Shiny Galaxy Silk PLA {color_name}::Galaxy Sparkle Shiny Galaxy Silk PLA Shiny Polarized Purple Blue::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_galaxysparkleshinysilkshinypolarizedpurpleblue_1000_175_p",
+      "replaced_by": "amolen_pla_galaxysparkleshinysilkshinypolarizedpurpleblue_1000_175_n",
       "new_key": "amolen.json::Amolen::Galaxy Sparkle Shiny Silk {color_name}::Galaxy Sparkle Shiny Silk Shiny Polarized Purple Blue::PLA::1000::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "amolen_pla_highspeedplabasic-applered_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Apple Red::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicapplered_1000_175_p",
+      "replaced_by": "amolen_pla_basicapplered_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Apple Red::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7580,7 +7580,7 @@
     },
     "amolen_pla_highspeedplabasic-armydarkgreen_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Army Dark Green::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicarmydarkgreen_1000_175_p",
+      "replaced_by": "amolen_pla_basicarmydarkgreen_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Army Dark Green::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7589,7 +7589,7 @@
     },
     "amolen_pla_highspeedplabasic-butteryellow_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Butter Yellow::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicbutteryellow_1000_175_p",
+      "replaced_by": "amolen_pla_basicbutteryellow_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Butter Yellow::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7598,7 +7598,7 @@
     },
     "amolen_pla_highspeedplabasic-carrotorange_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Carrot Orange::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiccarrotorange_1000_175_p",
+      "replaced_by": "amolen_pla_basiccarrotorange_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Carrot Orange::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7607,7 +7607,7 @@
     },
     "amolen_pla_highspeedplabasic-charcoalblack_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Charcoal Black::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiccharcoalblack_1000_175_p",
+      "replaced_by": "amolen_pla_basiccharcoalblack_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Charcoal Black::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7616,7 +7616,7 @@
     },
     "amolen_pla_highspeedplabasic-cheeseyellow_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Cheese Yellow::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiccheeseyellow_1000_175_p",
+      "replaced_by": "amolen_pla_basiccheeseyellow_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Cheese Yellow::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7625,7 +7625,7 @@
     },
     "amolen_pla_highspeedplabasic-chestnutbrown_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Chestnut Brown::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicchestnutbrown_1000_175_p",
+      "replaced_by": "amolen_pla_basicchestnutbrown_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Chestnut Brown::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7634,7 +7634,7 @@
     },
     "amolen_pla_highspeedplabasic-creamyellow_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Cream Yellow::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiccreamyellow_1000_175_p",
+      "replaced_by": "amolen_pla_basiccreamyellow_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Cream Yellow::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7643,7 +7643,7 @@
     },
     "amolen_pla_highspeedplabasic-eggntpurple_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Eggnt Purple::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiceggntpurple_1000_175_p",
+      "replaced_by": "amolen_pla_basiceggntpurple_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Eggnt Purple::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7652,7 +7652,7 @@
     },
     "amolen_pla_highspeedplabasic-forestgreen_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Forest Green::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicforestgreen_1000_175_p",
+      "replaced_by": "amolen_pla_basicforestgreen_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Forest Green::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7661,7 +7661,7 @@
     },
     "amolen_pla_highspeedplabasic-iceblue_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Ice Blue::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiciceblue_1000_175_p",
+      "replaced_by": "amolen_pla_basiciceblue_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Ice Blue::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7670,7 +7670,7 @@
     },
     "amolen_pla_highspeedplabasic-koalagrey_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Koala Grey::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basickoalagrey_1000_175_p",
+      "replaced_by": "amolen_pla_basickoalagrey_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Koala Grey::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7679,7 +7679,7 @@
     },
     "amolen_pla_highspeedplabasic-lavenderpurple_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Lavender Purple::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiclavenderpurple_1000_175_p",
+      "replaced_by": "amolen_pla_basiclavenderpurple_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Lavender Purple::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7688,7 +7688,7 @@
     },
     "amolen_pla_highspeedplabasic-limegreen_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Lime Green::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basiclimegreen_1000_175_p",
+      "replaced_by": "amolen_pla_basiclimegreen_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Lime Green::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7697,7 +7697,7 @@
     },
     "amolen_pla_highspeedplabasic-matchagreen_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Matcha Green::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicmatchagreen_1000_175_p",
+      "replaced_by": "amolen_pla_basicmatchagreen_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Matcha Green::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7706,7 +7706,7 @@
     },
     "amolen_pla_highspeedplabasic-oceanblue_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Ocean Blue::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicoceanblue_1000_175_p",
+      "replaced_by": "amolen_pla_basicoceanblue_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Ocean Blue::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7715,7 +7715,7 @@
     },
     "amolen_pla_highspeedplabasic-paperwhite_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Paper White::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicpaperwhite_1000_175_p",
+      "replaced_by": "amolen_pla_basicpaperwhite_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Paper White::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7724,7 +7724,7 @@
     },
     "amolen_pla_highspeedplabasic-peachfuzz_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Peach Fuzz::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicpeachfuzz_1000_175_p",
+      "replaced_by": "amolen_pla_basicpeachfuzz_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Peach Fuzz::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7733,7 +7733,7 @@
     },
     "amolen_pla_highspeedplabasic-realgold_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Real Gold::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicrealgold_1000_175_p",
+      "replaced_by": "amolen_pla_basicrealgold_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Real Gold::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7742,7 +7742,7 @@
     },
     "amolen_pla_highspeedplabasic-sakurapink_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Sakura Pink::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicsakurapink_1000_175_p",
+      "replaced_by": "amolen_pla_basicsakurapink_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Sakura Pink::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -7751,7 +7751,7 @@
     },
     "amolen_pla_highspeedplabasic-sandbeige_1000_175_p": {
       "key": "amolen.json::Amolen::High Speed PLA {color_name}::High Speed PLA Basic- Sand Beige::PLA::1000::1.75::None::False",
-      "replaced_by": "amolen_pla_basicsandbeige_1000_175_p",
+      "replaced_by": "amolen_pla_basicsandbeige_1000_175_n",
       "new_key": "amolen.json::Amolen::Basic {color_name}::Basic Sand Beige::PLA::1000::1.75::None::False",
       "changes": [
         "color"
@@ -8914,7 +8914,7 @@
     },
     "buddy3d_abs+esd_absesdblack_750_175_p": {
       "key": "buddy3d.json::Buddy3D::ABS ESD {color_name}::ABS ESD Black::ABS+ESD::750.0::1.75::None::False",
-      "replaced_by": "buddy3d_abs_esdblack_750_175_p",
+      "replaced_by": "buddy3d_abs_esdblack_750_175_n",
       "new_key": "buddy3d.json::Buddy3D::ESD {color_name}::ESD Black::ABS::750.0::1.75::None::False",
       "changes": [
         "material"
@@ -8923,7 +8923,7 @@
     },
     "buddy3d_abs+fr_absfrblack_750_175_p": {
       "key": "buddy3d.json::Buddy3D::ABS FR {color_name}::ABS FR Black::ABS+FR::750.0::1.75::None::False",
-      "replaced_by": "buddy3d_abs_frblack_750_175_p",
+      "replaced_by": "buddy3d_abs_frblack_750_175_n",
       "new_key": "buddy3d.json::Buddy3D::FR {color_name}::FR Black::ABS::750.0::1.75::None::False",
       "changes": [
         "material"
@@ -8932,7 +8932,7 @@
     },
     "buddy3d_abs+fr_absfrnatural_750_175_p": {
       "key": "buddy3d.json::Buddy3D::ABS FR {color_name}::ABS FR Natural::ABS+FR::750.0::1.75::None::False",
-      "replaced_by": "buddy3d_abs_frnatural_750_175_p",
+      "replaced_by": "buddy3d_abs_frnatural_750_175_n",
       "new_key": "buddy3d.json::Buddy3D::FR {color_name}::FR Natural::ABS::750.0::1.75::None::False",
       "changes": [
         "material"
@@ -8941,7 +8941,7 @@
     },
     "buddy3d_abs_absesdblack_750_175_p": {
       "key": "buddy3d.json::Buddy3D::ABS {color_name}::ABS ESD Black::ABS::750::1.75::None::False",
-      "replaced_by": "buddy3d_abs_esdblack_750_175_p",
+      "replaced_by": "buddy3d_abs_esdblack_750_175_n",
       "new_key": "buddy3d.json::Buddy3D::ESD {color_name}::ESD Black::ABS::750.0::1.75::None::False",
       "changes": [
         "color"
@@ -8950,21 +8950,21 @@
     },
     "buddy3d_petg_petgmattblack_1000_175_p": {
       "key": "buddy3d.json::Buddy3D::PETG Matt {color_name}::PETG Matt Black::PETG::1000.0::1.75::None::False",
-      "replaced_by": "buddy3d_petg_matteblack_1000_175_p",
+      "replaced_by": "buddy3d_petg_matteblack_1000_175_n",
       "new_key": "buddy3d.json::Buddy3D::Matte {color_name}::Matte Black::PETG::1000.0::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "buddy3d_petg_petgmattwhite_1000_175_p": {
       "key": "buddy3d.json::Buddy3D::PETG Matt {color_name}::PETG Matt White::PETG::1000.0::1.75::None::False",
-      "replaced_by": "buddy3d_petg_mattewhite_1000_175_p",
+      "replaced_by": "buddy3d_petg_mattewhite_1000_175_n",
       "new_key": "buddy3d.json::Buddy3D::Matte {color_name}::Matte White::PETG::1000.0::1.75::None::False",
       "changes": [],
       "note": "change-03"
     },
     "buddy3d_pla+_pla+lithophane_1000_175_p": {
       "key": "buddy3d.json::Buddy3D::PLA+ Lithophane::PLA+ Lithophane::PLA+::1000.0::1.75::None::False",
-      "replaced_by": "buddy3d_pla+_lithophane_1000_175_p",
+      "replaced_by": "buddy3d_pla+_lithophane_1000_175_n",
       "new_key": "buddy3d.json::Buddy3D::{color_name}::Lithophane::PLA+::1000.0::1.75::None::False",
       "changes": [
         "color"
@@ -9936,28 +9936,28 @@
     },
     "deenaja3dprinter_petg_petg5kgblack_5000_175_u": {
       "key": "deenaja3dprinter.json::deenaja3dprinter::PETG 5KG {color_name}::PETG 5KG Black::PETG::5000::1.75::plastic::False",
-      "replaced_by": "deenaja3dprinter_petg_skgblack_5000_175_u",
+      "replaced_by": "deenaja3dprinter_petg_skgblack_5000_175_p",
       "new_key": "deenaja3dprinter.json::deenaja3dprinter::SKG {color_name}::SKG Black::PETG::5000::1.75::plastic::False",
       "changes": [],
       "note": "change-03"
     },
     "deenaja3dprinter_petg_petg5kggrey_5000_175_u": {
       "key": "deenaja3dprinter.json::deenaja3dprinter::PETG 5KG {color_name}::PETG 5KG Grey::PETG::5000::1.75::plastic::False",
-      "replaced_by": "deenaja3dprinter_petg_skggrey_5000_175_u",
+      "replaced_by": "deenaja3dprinter_petg_skggrey_5000_175_p",
       "new_key": "deenaja3dprinter.json::deenaja3dprinter::SKG {color_name}::SKG Grey::PETG::5000::1.75::plastic::False",
       "changes": [],
       "note": "change-03"
     },
     "deenaja3dprinter_petg_petg5kgtransparent_5000_175_u": {
       "key": "deenaja3dprinter.json::deenaja3dprinter::PETG 5KG {color_name}::PETG 5KG Transparent::PETG::5000::1.75::plastic::False",
-      "replaced_by": "deenaja3dprinter_petg_skgtransparent_5000_175_u",
+      "replaced_by": "deenaja3dprinter_petg_skgtransparent_5000_175_p",
       "new_key": "deenaja3dprinter.json::deenaja3dprinter::SKG {color_name}::SKG Transparent::PETG::5000::1.75::plastic::False",
       "changes": [],
       "note": "change-03"
     },
     "deenaja3dprinter_petg_petg5kgwhite_5000_175_u": {
       "key": "deenaja3dprinter.json::deenaja3dprinter::PETG 5KG {color_name}::PETG 5KG White::PETG::5000::1.75::plastic::False",
-      "replaced_by": "deenaja3dprinter_petg_skgwhite_5000_175_u",
+      "replaced_by": "deenaja3dprinter_petg_skgwhite_5000_175_p",
       "new_key": "deenaja3dprinter.json::deenaja3dprinter::SKG {color_name}::SKG White::PETG::5000::1.75::plastic::False",
       "changes": [],
       "note": "change-03"
@@ -18212,7 +18212,7 @@
     },
     "machi_go_abs_absblack_1000_175_u": {
       "key": "machi_go.json::Machi_go::ABS {color_name}::ABS Black::ABS::1000::1.75::None::False",
-      "replaced_by": "machi_go_abs_black_1000_175_u",
+      "replaced_by": "machi_go_abs_black_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Black::ABS::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18221,7 +18221,7 @@
     },
     "machi_go_abs_absgrey_1000_175_u": {
       "key": "machi_go.json::Machi_go::ABS {color_name}::ABS Grey::ABS::1000::1.75::None::False",
-      "replaced_by": "machi_go_abs_grey_1000_175_u",
+      "replaced_by": "machi_go_abs_grey_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Grey::ABS::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18230,7 +18230,7 @@
     },
     "machi_go_abs_abswhite_1000_175_u": {
       "key": "machi_go.json::Machi_go::ABS {color_name}::ABS White::ABS::1000::1.75::None::False",
-      "replaced_by": "machi_go_abs_white_1000_175_u",
+      "replaced_by": "machi_go_abs_white_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::White::ABS::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18239,7 +18239,7 @@
     },
     "machi_go_asa_asablack_1000_175_u": {
       "key": "machi_go.json::Machi_go::ASA {color_name}::ASA Black::ASA::1000::1.75::None::False",
-      "replaced_by": "machi_go_asa_black_1000_175_u",
+      "replaced_by": "machi_go_asa_black_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Black::ASA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18248,7 +18248,7 @@
     },
     "machi_go_asa_asawhite_1000_175_u": {
       "key": "machi_go.json::Machi_go::ASA {color_name}::ASA White::ASA::1000::1.75::None::False",
-      "replaced_by": "machi_go_asa_white_1000_175_u",
+      "replaced_by": "machi_go_asa_white_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::White::ASA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18257,7 +18257,7 @@
     },
     "machi_go_petg_petgblack_1000_175_u": {
       "key": "machi_go.json::Machi_go::PETG {color_name}::PETG Black::PETG::1000::1.75::None::False",
-      "replaced_by": "machi_go_petg_black_1000_175_u",
+      "replaced_by": "machi_go_petg_black_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Black::PETG::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18266,7 +18266,7 @@
     },
     "machi_go_petg_petgtransparent_1000_175_u": {
       "key": "machi_go.json::Machi_go::PETG {color_name}::PETG Transparent::PETG::1000::1.75::None::False",
-      "replaced_by": "machi_go_petg_transparent_1000_175_u",
+      "replaced_by": "machi_go_petg_transparent_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Transparent::PETG::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18275,7 +18275,7 @@
     },
     "machi_go_petg_petgwhite_1000_175_u": {
       "key": "machi_go.json::Machi_go::PETG {color_name}::PETG White::PETG::1000::1.75::None::False",
-      "replaced_by": "machi_go_petg_white_1000_175_u",
+      "replaced_by": "machi_go_petg_white_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::White::PETG::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18284,7 +18284,7 @@
     },
     "machi_go_pla+_pla+black_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA+ {color_name}::PLA+ Black::PLA+::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla+_black_1000_175_u",
+      "replaced_by": "machi_go_pla+_black_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Black::PLA+::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18293,7 +18293,7 @@
     },
     "machi_go_pla+_pla+grey_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA+ {color_name}::PLA+ Grey::PLA+::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla+_grey_1000_175_u",
+      "replaced_by": "machi_go_pla+_grey_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Grey::PLA+::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18302,7 +18302,7 @@
     },
     "machi_go_pla+_pla+white_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA+ {color_name}::PLA+ White::PLA+::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla+_white_1000_175_u",
+      "replaced_by": "machi_go_pla+_white_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::White::PLA+::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18311,7 +18311,7 @@
     },
     "machi_go_pla_plablack_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA {color_name}::PLA Black::PLA::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla_black_1000_175_u",
+      "replaced_by": "machi_go_pla_black_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Black::PLA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18320,7 +18320,7 @@
     },
     "machi_go_pla_plablue_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA {color_name}::PLA Blue::PLA::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla_blue_1000_175_u",
+      "replaced_by": "machi_go_pla_blue_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Blue::PLA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18329,7 +18329,7 @@
     },
     "machi_go_pla_plagrey_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA {color_name}::PLA Grey::PLA::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla_grey_1000_175_u",
+      "replaced_by": "machi_go_pla_grey_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Grey::PLA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18338,7 +18338,7 @@
     },
     "machi_go_pla_plared_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA {color_name}::PLA Red::PLA::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla_red_1000_175_u",
+      "replaced_by": "machi_go_pla_red_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Red::PLA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18347,7 +18347,7 @@
     },
     "machi_go_pla_plawhite_1000_175_u": {
       "key": "machi_go.json::Machi_go::PLA {color_name}::PLA White::PLA::1000::1.75::None::False",
-      "replaced_by": "machi_go_pla_white_1000_175_u",
+      "replaced_by": "machi_go_pla_white_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::White::PLA::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18356,7 +18356,7 @@
     },
     "machi_go_tpu_tpublack_1000_175_u": {
       "key": "machi_go.json::Machi_go::TPU {color_name}::TPU Black::TPU::1000::1.75::None::False",
-      "replaced_by": "machi_go_tpu_black_1000_175_u",
+      "replaced_by": "machi_go_tpu_black_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::Black::TPU::1000::1.75::None::False",
       "changes": [
         "file"
@@ -18365,7 +18365,7 @@
     },
     "machi_go_tpu_tpuwhite_1000_175_u": {
       "key": "machi_go.json::Machi_go::TPU {color_name}::TPU White::TPU::1000::1.75::None::False",
-      "replaced_by": "machi_go_tpu_white_1000_175_u",
+      "replaced_by": "machi_go_tpu_white_1000_175_n",
       "new_key": "machigo.json::Machi_go::{color_name}::White::TPU::1000::1.75::None::False",
       "changes": [
         "file"
@@ -22315,7 +22315,7 @@
     },
     "sainsmart_tpu_flexible95agt3tputransparentantibacteria_1000_175_p": {
       "key": "sainsmart.json::SainSmart::Flexible 95A Gt 3 TPU {color_name}::Flexible 95A Gt 3 TPU Transparent Anti Bacteria::TPU::1000::1.75::None::False",
-      "replaced_by": "sainsmart_tpu-95a_gt3transparentantibacteria_1000_175_p",
+      "replaced_by": "sainsmart_tpu-95a_gt3transparentantibacteria_1000_175_n",
       "new_key": "sainsmart.json::SainSmart::Gt 3 {color_name}::Gt 3 Transparent Anti Bacteria::TPU-95A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -22324,7 +22324,7 @@
     },
     "sainsmart_tpu_flexible95amattetpublack_1000_175_p": {
       "key": "sainsmart.json::SainSmart::Flexible 95A Matte TPU {color_name}::Flexible 95A Matte TPU Black::TPU::1000::1.75::None::False",
-      "replaced_by": "sainsmart_tpu-95a_matteblack_1000_175_p",
+      "replaced_by": "sainsmart_tpu-95a_matteblack_1000_175_n",
       "new_key": "sainsmart.json::SainSmart::Matte {color_name}::Matte Black::TPU-95A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -22333,7 +22333,7 @@
     },
     "sainsmart_tpu_flexible95amattetpuwhite_1000_175_p": {
       "key": "sainsmart.json::SainSmart::Flexible 95A Matte TPU {color_name}::Flexible 95A Matte TPU White::TPU::1000::1.75::None::False",
-      "replaced_by": "sainsmart_tpu-95a_mattewhite_1000_175_p",
+      "replaced_by": "sainsmart_tpu-95a_mattewhite_1000_175_n",
       "new_key": "sainsmart.json::SainSmart::Matte {color_name}::Matte White::TPU-95A::1000::1.75::None::False",
       "changes": [
         "material"
@@ -22454,7 +22454,7 @@
     },
     "sainsmart_tpu_temperaturesensitiveflexible95atpuheatdiscoloration_1000_175_p": {
       "key": "sainsmart.json::SainSmart::Temperature Sensitive Flexible 95A TPU {color_name}::Temperature Sensitive Flexible 95A TPU Heat Discoloration::TPU::1000::1.75::None::False",
-      "replaced_by": "sainsmart_tpu-95a_temperaturesensitiveheatdiscoloration_1000_175_p",
+      "replaced_by": "sainsmart_tpu-95a_temperaturesensitiveheatdiscoloration_1000_175_n",
       "new_key": "sainsmart.json::SainSmart::Temperature Sensitive {color_name}::Temperature Sensitive Heat Discoloration::TPU-95A::1000::1.75::None::False",
       "changes": [
         "material"

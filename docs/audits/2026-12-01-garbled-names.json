@@ -405,7 +405,7 @@
     },
     "livingdewise_tpu-90a_peba90ablack_1000_175_u": {
       "key": "livingdewise.json::livingdewise::PEBA 90A {color_name}::PEBA 90A Black::TPU-90A::1000::1.75::plastic::False",
-      "replaced_by": "livingdewise_peba-90a_black_1000_175_u",
+      "replaced_by": "livingdewise_peba-90a_black_1000_175_p",
       "new_key": "livingdewise.json::livingdewise::{color_name}::Black::PEBA-90A::1000::1.75::plastic::False",
       "changes": [
         "material"
@@ -414,7 +414,7 @@
     },
     "livingdewise_tpu-90a_peba90awhite_1000_175_u": {
       "key": "livingdewise.json::livingdewise::PEBA 90A {color_name}::PEBA 90A White::TPU-90A::1000::1.75::plastic::False",
-      "replaced_by": "livingdewise_peba-90a_white_1000_175_u",
+      "replaced_by": "livingdewise_peba-90a_white_1000_175_p",
       "new_key": "livingdewise.json::livingdewise::{color_name}::White::PEBA-90A::1000::1.75::plastic::False",
       "changes": [
         "material"
