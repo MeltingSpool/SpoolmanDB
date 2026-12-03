@@ -1,4 +1,4 @@
-"""Optional real-browser QA: python tests/browser_explorer.py --url http://localhost:8000/public/"""
+"""Optional real-browser QA: python tests/browser_explorer.py --url http://localhost:8998/public/"""
 
 import argparse
 from pathlib import Path
@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--url', default='http://localhost:8000/public/')
+    parser.add_argument('--url', default='http://localhost:8998/public/')
     parser.add_argument('--screenshots', type=Path, default=Path('.git/explorer-qa'))
     parser.add_argument('--browser', choices=['chromium', 'firefox', 'webkit'], default='chromium')
     args = parser.parse_args()

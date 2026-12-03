@@ -230,7 +230,7 @@ node tests/test_display_name.cjs
 node tests/test_explorer_security.cjs
 python scripts/check_spoolman_compat.py --mode stable
 python scripts/readme_snapshot.py --check
-python -m http.server 8000
+python -m http.server 8998
 ```
 
-Open `http://localhost:8000/public/` to preview the Explorer.
+Open `http://localhost:8998/public/` to preview the Explorer.
