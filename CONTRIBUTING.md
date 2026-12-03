@@ -182,7 +182,6 @@ python scripts/validate.py --strict
 python scripts/audit_duplicates.py --all
 python -m pytest -q
 python scripts/check_spoolman_compat.py --mode stable
-git diff --check
 ```
 
 Additions to the published catalog require:
@@ -194,7 +193,7 @@ python scripts/compile_id_baseline.py --strict
 
 Do not update the baseline for ordinary metadata corrections or generated-file-only changes. New public IDs must have a baseline entry, while historical IDs must remain unchanged.
 
-Stable compatibility is merge-blocking and uses the offline contract pinned in [`contracts/spoolman_upstream.json`](contracts/spoolman_upstream.json). The canary check is advisory:
+Stable compatibility is merge-blocking and uses the offline contract pinned in [`contracts/upstream_status.json`](contracts/upstream_status.json). The canary check is advisory:
 
 ```sh
 python scripts/check_spoolman_compat.py --mode canary

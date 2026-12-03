@@ -6,7 +6,15 @@
       "name": "Spoolman (Application Server)",
       "repository": "Donkie/Spoolman",
       "status": "active_upstream",
-      "config_ref": "contracts/spoolman_upstream.json",
+      "contract_path": "spoolman/externaldb.py",
+      "local_snapshot": "contracts/spoolman_externaldb.py",
+      "stable": {
+        "version": "v0.27.1",
+        "commit": "ff8efd517b76a4b2783f29c89e9b9fbcd8cd167b"
+      },
+      "canary": {
+        "ref": "master"
+      },
       "canary_status": "passing",
       "description": "Active upstream application server implementing ExternalFilament contract."
     },

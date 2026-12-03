@@ -4,15 +4,15 @@ This repository validates compiled filament data against Spoolman's `ExternalFil
 
 ## Single pin configuration
 
-Stable version and commit values live only in [`contracts/spoolman_upstream.json`](../contracts/spoolman_upstream.json). Do not duplicate them in workflows, tests, scripts, or documentation.
+Stable version and commit values live only in the Spoolman entry in [`contracts/upstream_status.json`](../contracts/upstream_status.json). Do not duplicate them in workflows, tests, scripts, or documentation.
 
 | Key | Purpose |
 | --- | --- |
-| `stable.version` | Human-readable Spoolman release tag |
-| `stable.commit` | Full git SHA of the required compatibility contract |
-| `canary.ref` | Branch/ref for advisory drift detection (default `master`) |
-| `local_snapshot` | Offline reviewed AST snapshot used by stable CI |
-| `repository` / `contract_path` | Source of `externaldb.py` on GitHub |
+| `upstreams.spoolman.stable.version` | Human-readable Spoolman release tag |
+| `upstreams.spoolman.stable.commit` | Full git SHA of the required compatibility contract |
+| `upstreams.spoolman.canary.ref` | Branch/ref for advisory drift detection (default `master`) |
+| `upstreams.spoolman.local_snapshot` | Offline reviewed AST snapshot used by stable CI |
+| `upstreams.spoolman.repository` / `contract_path` | Source of `externaldb.py` on GitHub |
 
 ## Modes
 
@@ -29,7 +29,7 @@ python scripts/check_spoolman_compat.py --mode stable
 - Runs in the required `compile` job.
 - Failure blocks merge.
 
-Current pin values: see [`contracts/spoolman_upstream.json`](../contracts/spoolman_upstream.json).
+Current pin values: see [`contracts/upstream_status.json`](../contracts/upstream_status.json).
 
 ### Canary
 
@@ -85,7 +85,8 @@ Pin tests mock the fetcher to verify matching and mismatching snapshots.
 
 ## Updating the pin
 
-1. Edit `stable.version` and `stable.commit` in `contracts/spoolman_upstream.json`
+1. Edit `upstreams.spoolman.stable.version` and
+   `upstreams.spoolman.stable.commit` in `contracts/upstream_status.json`
    only.
 2. Refresh `contracts/spoolman_externaldb.py` from that commit's `externaldb.py`
    (reviewed AST-only extract of enums + `ExternalFilament` + `ExternalFilamentsFile`).

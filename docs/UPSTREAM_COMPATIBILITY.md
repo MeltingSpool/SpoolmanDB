@@ -18,7 +18,7 @@ This document tracks the compatibility status, technical divergence, and capabil
 
 ## 2. Tested Upstream Pins
 
-Upstream testing configurations are defined in [`contracts/spoolman_upstream.json`](../contracts/spoolman_upstream.json) and machine-tracked via [`contracts/upstream_status.json`](../contracts/upstream_status.json):
+Upstream testing configurations and machine-tracked status are stored together in [`contracts/upstream_status.json`](../contracts/upstream_status.json):
 
 * **Spoolman Stable Pin (Required Contract)**: `v0.27.1` (`ff8efd517b76a4b2783f29c89e9b9fbcd8cd167b`), verified 2026-11-07.
   * Local snapshot: [`contracts/spoolman_externaldb.py`](../contracts/spoolman_externaldb.py)
@@ -64,7 +64,7 @@ The machine-readable state of this matrix is stored in [`contracts/upstream_stat
 
 Automated CI tests ([`tests/test_upstream_compatibility.py`](../tests/test_upstream_compatibility.py)) validate that:
 1. `contracts/upstream_status.json` is structurally valid and up to date.
-2. The referenced Spoolman stable pin (`contracts/spoolman_upstream.json`) remains consistent and valid.
+2. The Spoolman stable pin in `contracts/upstream_status.json` remains consistent and valid.
 3. All capability status enums match allowed values (`supported`, `extension`, `upstream`, `upstream-pending`, `hold`).
 4. Repository references use qualified repository notation (`Repository#PR`).
 5. SpoolmanDB SHA matches exact 40-character hex SHA.
