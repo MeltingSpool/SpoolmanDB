@@ -31,7 +31,7 @@
     },
     "refill_is_refill": {
       "feature": "refill packaging sentinel & explicit is_refill boolean",
-      "status": "community-extension",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
       "community_status": "Supported (source 'refill' normalized to null spool_type + explicit is_refill: true, preserving legacy_id_spool_type)",
       "upstream_references": [
@@ -40,7 +40,7 @@
     },
     "country_of_origin": {
       "feature": "Country of Origin (COO) ISO alpha-2 codes",
-      "status": "community-extension",
+      "status": "upstream",
       "spoolman_support": "Absent from ExternalFilament contract",
       "community_status": "Assigned ISO alpha-2 codes match upstream #283; all existing values accepted. Application contract still omits COO.",
       "upstream_references": [
@@ -49,7 +49,7 @@
     },
     "sds_tds_urls": {
       "feature": "Safety Data Sheet (SDS) and Technical Data Sheet (TDS) URLs",
-      "status": "community-extension",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract (upstream data/app proposals pending)",
       "community_status": "Supported with strict URI format validation",
       "upstream_references": [
@@ -59,7 +59,7 @@
     },
     "codes": {
       "feature": "Manufacturer / product article codes",
-      "status": "community-extension",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract",
       "community_status": "Supported in community source files",
       "upstream_references": [
@@ -70,7 +70,7 @@
     },
     "eans_gtin": {
       "feature": "EAN / GTIN barcode identifiers (standard & refill)",
-      "status": "community-extension",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract",
       "community_status": "Supported (eans + eans_refill metadata in source files)",
       "upstream_references": [
@@ -81,14 +81,14 @@
     },
     "legacy_public_id_compat": {
       "feature": "Historical Public ID stability & legacy_id_spool_type compatibility",
-      "status": "community-extension",
+      "status": "extension",
       "spoolman_support": "Spoolman provides opaque native id: str field in ExternalFilament contract",
       "community_status": "Protected by automated CI stability gate & legacy_id_spool_type preservation mechanism",
       "upstream_references": []
     },
     "transmission_distance": {
       "feature": "Per-color light transmission distance in millimeters",
-      "status": "community-extension",
+      "status": "upstream",
       "spoolman_support": "Absent from ExternalFilament contract",
       "community_status": "Supported in source and compiled schemas, following SpoolmanDB #497; positive source numbers, null when unknown in compiled output.",
       "upstream_references": [

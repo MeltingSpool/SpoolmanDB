@@ -105,7 +105,7 @@ Counts are generated from repository source data.
 
 ## Data Coverage
 
-The data available in this repository is a superet of SpoolmanDB's available data. It includes all the fields that SpoolmanDB exposes and includes community extensions; see the [compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).
+The data available in this repository is a superet of SpoolmanDB's available data. It includes all the fields that SpoolmanDB exposes and some more; see the [compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).
 
 ## Contribute
 

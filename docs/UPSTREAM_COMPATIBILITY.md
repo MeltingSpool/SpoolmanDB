@@ -40,20 +40,21 @@ Upstream testing configurations are defined in [`contracts/spoolman_upstream.jso
 
 Status Enum Definitions:
 * **`supported`**: Native field/enum in Spoolman's `ExternalFilament` contract.
-* **`community-extension`**: Field or feature maintained in community source metadata; emitted or handled safely without breaking Spoolman's contract.
+* **`extension`**: Field or feature maintained in community source metadata; emitted or handled safely without breaking Spoolman's contract.
+* **`upstream`**: Present in upstream SpoolmanDB but not used by Spoolman itself.
 * **`upstream-pending`**: Proposed feature awaiting upstream review or merge.
 * **`hold`**: Feature held in community pending further consensus or design review.
 
 | Feature / Capability | Status | Upstream Spoolman Behavior | SpoolmanDB Implementation | Upstream References |
 | :--- | :--- | :--- | :--- | :--- |
 | **`spool_type` Material Enum** | `supported` | Native enum in `ExternalFilament` (`plastic`, `cardboard`, `metal`) | Normalized to strict enum; legacy null types sanitized. | — |
-| **Refill & `is_refill` Boolean** | `community-extension` | Absent from `ExternalFilament`; accepts `plastic`/`cardboard`/`metal` or `null` only | Supported (source `refill` normalized to `null` `spool_type` + explicit `is_refill: true`, preserving `legacy_id_spool_type`). | `Donkie/SpoolmanDB#26` |
-| **Country of Origin (COO)** | `community-extension` (application contract) | Absent from `ExternalFilament`; database support is separate | Supported in both databases after #283 merged. Upstream uses an assigned-code enum; Community now uses the same assigned ISO alpha-2 enum. | [Merged #283](https://github.com/Donkie/SpoolmanDB/pull/283) |
-| **SDS & TDS URLs** | `community-extension` | Absent from `ExternalFilament` (upstream proposals pending) | Supported with strict URI format validation. | `Donkie/SpoolmanDB#282`, `Donkie/Spoolman#395` |
-| **Product & Article Codes** | `community-extension` | Absent from `ExternalFilament` | Supported in community source files. | `Donkie/SpoolmanDB#198`, `Donkie/SpoolmanDB#263`, `Donkie/Spoolman#789` |
-| **EAN / GTIN Barcodes** | `community-extension` | Absent from `ExternalFilament` | Supported (`eans` + `eans_refill` metadata in source files). | `Donkie/SpoolmanDB#198`, `Donkie/SpoolmanDB#263`, `Donkie/Spoolman#789` |
-| **Transmission distance (TD)** | `community-extension` (application contract) | Absent from `ExternalFilament` | Per-color positive mm; compiled null when unknown; matches database #497. | [Merged #497](https://github.com/Donkie/SpoolmanDB/pull/497) |
-| **Public ID Stability** | `community-extension` | Spoolman provides opaque native `id: str` field | Protected by automated CI stability gate & baseline manifest. | — |
+| **Refill & `is_refill` Boolean** | `extension` | Absent from `ExternalFilament`; accepts `plastic`/`cardboard`/`metal` or `null` only | Supported (source `refill` normalized to `null` `spool_type` + explicit `is_refill: true`, preserving `legacy_id_spool_type`). | `Donkie/SpoolmanDB#26` |
+| **Country of Origin (COO)** | `upstream` | Absent from `ExternalFilament`; database support is separate | Supported in both databases after #283 merged. Upstream uses an assigned-code enum; Community now uses the same assigned ISO alpha-2 enum. | [Merged #283](https://github.com/Donkie/SpoolmanDB/pull/283) |
+| **SDS & TDS URLs** | `extension` | Absent from `ExternalFilament` (upstream proposals pending) | Supported with strict URI format validation. | `Donkie/SpoolmanDB#282`, `Donkie/Spoolman#395` |
+| **Product & Article Codes** | `extension` | Absent from `ExternalFilament` | Supported in community source files. | `Donkie/SpoolmanDB#198`, `Donkie/SpoolmanDB#263`, `Donkie/Spoolman#789` |
+| **EAN / GTIN Barcodes** | `extension` | Absent from `ExternalFilament` | Supported (`eans` + `eans_refill` metadata in source files). | `Donkie/SpoolmanDB#198`, `Donkie/SpoolmanDB#263`, `Donkie/Spoolman#789` |
+| **Transmission distance (TD)** | `upstream` | Absent from `ExternalFilament` | Per-color positive mm; compiled null when unknown; matches database #497. | [Merged #497](https://github.com/Donkie/SpoolmanDB/pull/497) |
+| **Public ID Stability** | `extension` | Spoolman provides opaque native `id: str` field | Protected by automated CI stability gate & baseline manifest. | — |
 
 ---
 
@@ -64,7 +65,7 @@ The machine-readable state of this matrix is stored in [`contracts/upstream_stat
 Automated CI tests ([`tests/test_upstream_compatibility.py`](../tests/test_upstream_compatibility.py)) validate that:
 1. `contracts/upstream_status.json` is structurally valid and up to date.
 2. The referenced Spoolman stable pin (`contracts/spoolman_upstream.json`) remains consistent and valid.
-3. All capability status enums match allowed values (`supported`, `community-extension`, `upstream-pending`, `hold`).
+3. All capability status enums match allowed values (`supported`, `extension`, `upstream`, `upstream-pending`, `hold`).
 4. Repository references use qualified repository notation (`Repository#PR`).
 5. SpoolmanDB SHA matches exact 40-character hex SHA.
 6. `last_reviewed` matches ISO 8601 date format (`YYYY-MM-DD`).
