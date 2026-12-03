@@ -20,3 +20,6 @@ SHA records the starting catalog state used for the migration.
 | `dyair_pla_pla++grey_1000_175_p` | `dyair_pla_++grey_1000_175_p` |
 | `dyair_pla_pla++red_1000_175_p` | `dyair_pla_++red_1000_175_p` |
 | `dyair_pla_pla++white_1000_175_p` | `dyair_pla_++white_1000_175_p` |
+
+The machine-readable reviewed cleanup record is in
+[`2026-12-02-dyair-name-cleanup.json`](./2026-12-02-dyair-name-cleanup.json).
