@@ -207,7 +207,7 @@ Before opening a pull request, confirm valid JSON and schemas, source evidence, 
 
 ### Verify scripts
 
-If any of the scripts are change, run the unittests with:
+If any of the scripts change, run the unittests with:
 
 ```sh
 python -m pytest
