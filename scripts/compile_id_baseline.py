@@ -155,8 +155,12 @@ def make_canonical_identity_key(
 
 def compile_current_id_manifest(
     filaments_dir: Path = FILAMENTS_DIR,
+    source_data: Dict[str, dict] | None = None,
 ) -> Tuple[Dict[str, str], List[str]]:
     """Compile all source files in filaments_dir in memory and produce mapping of canonical_key -> public_id.
+
+    Pass ``source_data`` (filename -> parsed JSON) to reuse already-loaded
+    source files instead of reading them again.
 
     Returns:
         (manifest, errors): manifest mapping and list of compilation/uniqueness error strings.
@@ -165,14 +169,18 @@ def compile_current_id_manifest(
     errors: List[str] = []
     seen_ids: Dict[str, str] = {}  # public_id -> canonical_key
 
-    for fpath in sorted(filaments_dir.glob("*.json")):
-        fname = fpath.name
-        try:
-            data = load_json(fpath)
-        except Exception as exc:
-            errors.append(f"Failed to load JSON file {fname}: {exc}")
-            continue
+    if source_data is not None:
+        sources = list(source_data.items())
+    else:
+        sources = []
+        for fpath in sorted(filaments_dir.glob("*.json")):
+            fname = fpath.name
+            try:
+                sources.append((fname, load_json(fpath)))
+            except Exception as exc:
+                errors.append(f"Failed to load JSON file {fname}: {exc}")
 
+    for fname, data in sources:
         mfr = data.get("manufacturer")
         if not mfr:
             errors.append(f"{fname}: missing top-level 'manufacturer'")
@@ -309,8 +317,13 @@ def check_baseline_manifest_detailed(
     base_retired: Path | str | dict | None = None,
     audits: dict | None = None,
     enrollment: bool = False,
+    source_data: Dict[str, dict] | None = None,
 ) -> BaselineCheckResult:
-    """Compare current in-memory compiled IDs and PR HEAD baseline against trusted BASE baseline."""
+    """Compare current in-memory compiled IDs and PR HEAD baseline against trusted BASE baseline.
+
+    Pass ``source_data`` (filename -> parsed JSON) to reuse already-loaded
+    source files for the current-manifest compilation.
+    """
     structural_errors: List[str] = []
     changed_errors: List[str] = []
     removed_errors: List[str] = []
@@ -370,7 +383,9 @@ def check_baseline_manifest_detailed(
     stats["baseline_count"] = len(base_manifest)
 
     # 3. Compile current source manifest from filaments_dir
-    current_manifest, compile_errors = compile_current_id_manifest(filaments_dir)
+    current_manifest, compile_errors = compile_current_id_manifest(
+        filaments_dir, source_data=source_data
+    )
     if compile_errors:
         structural_errors.extend(compile_errors)
         return BaselineCheckResult(

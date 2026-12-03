@@ -196,12 +196,8 @@ def check_numbers(
                 f"{field} {filament[field]} is outside {lo}-{hi}",
                 None,
             ))
+        # Reversed ranges (min > max) are reported by check_source_data_semantics.
         rng = filament.get(f"{field}_range")
-        if rng and rng[0] > rng[1]:
-            errors.append((
-                f"{field}_range {rng} is the wrong way round",
-                None,
-            ))
         if rng and field in filament and not (rng[0] <= filament[field] <= rng[1]):
             errors.append((
                 f"{field} {filament[field]} lies outside its own {field}_range {rng}",
@@ -241,46 +237,49 @@ def print_findings(
     return bool(errors)
 
 
-def validate_json(schema_path: Path, data_path: Path) -> bool:
+def load_json(path: Path):
+    with path.open(encoding="utf-8") as f:
+        return json.load(f)
+
+
+def validate_against(
+    schema_path: Path,
+    schema: dict,
+    data,
+    data_name: str,
+) -> bool:
+    """Validate already-loaded JSON data against a schema; print and fail on error."""
     try:
-        with schema_path.open(encoding="utf-8") as f:
-            schema = json.load(f)
-        with data_path.open(encoding="utf-8") as f:
-            data = json.load(f)
-        
         jsonschema.validate(
             instance=data, schema=schema, format_checker=FORMAT_CHECKER
         )
         return True
     except Exception as e:
-        print(f"Validation failed for {data_path.name} with schema {schema_path.name}:")
+        print(f"Validation failed for {data_name} with schema {schema_path.name}:")
         print(e)
         return False
 
-def validate_directory(schema_path: Path, dir_path: Path) -> bool:
+def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> bool:
+    """Run schema and name/color/number checks over already-loaded source files."""
     all_valid = True
-    with schema_path.open(encoding="utf-8") as f:
-        schema = json.load(f)
-    
-    for file in dir_path.glob("*.json"):
+
+    for fname, data in sources.items():
         try:
-            with file.open(encoding="utf-8") as f:
-                data = json.load(f)
             jsonschema.validate(
                 instance=data, schema=schema, format_checker=FORMAT_CHECKER
             )
             manufacturer = data.get("manufacturer", "")
 
             expected_stem = re.sub(r"[^a-z0-9]", "", unidecode(manufacturer.lower()))
-            if expected_stem and file.stem.lower() != expected_stem:
-                print(f"WARN name: {file.name}: filename does not match manufacturer {manufacturer!r}")
+            if expected_stem and fname.removesuffix(".json").lower() != expected_stem:
+                print(f"WARN name: {fname}: filename does not match manufacturer {manufacturer!r}")
                 print(f"  Hint: consider {expected_stem}.json")
 
             for index, filament in enumerate(data.get("filaments", [])):
                 required = {"name", "material", "colors"}
                 if not required <= filament.keys():
                     continue
-                where = f"{file.name} filaments[{index}]"
+                where = f"{fname} filaments[{index}]"
                 if print_findings(
                     "name",
                     where,
@@ -308,10 +307,10 @@ def validate_directory(schema_path: Path, dir_path: Path) -> bool:
                 ):
                     all_valid = False
         except Exception as e:
-            print(f"Validation failed for {file.name} with schema {schema_path.name}:")
+            print(f"Validation failed for {fname} with schema {schema_path.name}:")
             print(e)
             all_valid = False
-            
+
     return all_valid
 
 def main():
@@ -332,21 +331,43 @@ def main():
     )
     args = parser.parse_args()
 
-    materials_schema = ROOT / "materials.schema.json"
-    materials_data = ROOT / "materials.json"
-    filaments_schema = ROOT / "filaments.schema.json"
+    materials_schema_path = ROOT / "materials.schema.json"
+    materials_data_path = ROOT / "materials.json"
+    filaments_schema_path = ROOT / "filaments.schema.json"
     filaments_dir = ROOT / "filaments"
-    
+
     success = True
-    
-    print("Validating materials.json...")
-    if validate_json(materials_schema, materials_data):
+
+    print("Loading materials.json...")
+    try:
+        materials = load_json(materials_data_path)
+    except Exception as e:
+        print(f"Failed to parse {materials_data_path.name}:")
+        print(e)
+        sys.exit(1)
+
+    print("\nValidating materials.json...")
+    if validate_against(
+        materials_schema_path, load_json(materials_schema_path), materials,
+        materials_data_path.name,
+    ):
         print("✓ materials.json is valid.")
     else:
         success = False
-        
+
+    print("\nLoading filaments directory...")
+    sources: dict[str, dict] = {}
+    for fpath in sorted(filaments_dir.glob("*.json")):
+        try:
+            with fpath.open(encoding="utf-8") as f:
+                sources[fpath.name] = json.load(f)
+        except Exception as e:
+            print(f"Failed to parse {fpath.name}:")
+            print(e)
+            success = False
+
     print("\nValidating filaments directory...")
-    if validate_directory(filaments_schema, filaments_dir):
+    if lint_sources(filaments_schema_path, load_json(filaments_schema_path), sources):
         print("✓ All filaments are valid against JSON schema.")
     else:
         success = False
@@ -354,7 +375,10 @@ def main():
     from scripts.lib.data_semantics import check_source_data_semantics
 
     print("\nChecking semantic data integrity...")
-    sem_errors, sem_warnings = check_source_data_semantics(filaments_dir, materials_data)
+    sem_errors, sem_warnings = check_source_data_semantics(
+        filaments_dir, materials_data_path,
+        source_data=sources, materials_data=materials,
+    )
     for warn in sem_warnings:
         print(f"WARN semantics: {warn}")
 
@@ -376,6 +400,7 @@ def main():
         filaments_dir=filaments_dir,
         base_baseline_path=args.base_ref,
         strict_head_sync=args.strict_head_sync,
+        source_data=sources,
     )
     print(
         f"Baseline: {base_result.stats['baseline_count']} | Current: {base_result.stats['current_count']} | "
@@ -399,7 +424,7 @@ def main():
     from scripts.lib.duplicate_guard import check_duplicate_candidates
 
     print("\nChecking duplicate-candidate review guard...")
-    duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, args.base_ref)
+    duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, args.base_ref, source_data=sources)
     print(f"Duplicate candidates: {len(duplicate_warnings)} existing warning(s), {len(duplicate_errors)} error(s).")
     for warning in duplicate_warnings:
         print(f"WARN duplicates: {warning}")
@@ -412,7 +437,10 @@ def main():
     compiled_schema = ROOT / "filaments.compiled.schema.json"
     if compiled_data.exists():
         print("\nValidating compiled filaments.json...")
-        if validate_json(compiled_schema, compiled_data):
+        if validate_against(
+            compiled_schema, load_json(compiled_schema),
+            load_json(compiled_data), compiled_data.name,
+        ):
             print("✓ Compiled filaments.json is valid.")
         else:
             success = False

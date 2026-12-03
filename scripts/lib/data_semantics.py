@@ -44,9 +44,16 @@ def validate_gtin_checksum(gtin_str: str) -> bool:
 
 
 def check_source_data_semantics(
-    filaments_dir: Path, materials_path: Path
+    filaments_dir: Path,
+    materials_path: Path,
+    source_data: Dict[str, dict] | None = None,
+    materials_data: dict | None = None,
 ) -> Tuple[List[str], List[str]]:
     """Perform semantic validation on source filament JSON files.
+
+    Pass ``source_data`` (filename -> parsed JSON) and/or ``materials_data``
+    (parsed materials dict) to reuse data that was already loaded, so the
+    files are not opened a second time.
 
     Returns:
         (errors, warnings): Tuple of error message strings and warning message strings.
@@ -54,14 +61,16 @@ def check_source_data_semantics(
     errors: List[str] = []
     warnings: List[str] = []
 
-    try:
-        with materials_path.open(encoding="utf-8") as f:
-            materials_data = json.load(f)
-        valid_materials = {m["material"] for m in materials_data if "material" in m}
-        valid_materials_lower = {m["material"].lower() for m in materials_data if "material" in m}
-    except Exception as exc:
-        errors.append(f"Failed to load materials from {materials_path}: {exc}")
-        return errors, warnings
+    if materials_data is None:
+        try:
+            with materials_path.open(encoding="utf-8") as f:
+                materials_data = json.load(f)
+        except Exception as exc:
+            errors.append(f"Failed to load materials from {materials_path}: {exc}")
+            return errors, warnings
+
+    valid_materials = {m["material"] for m in materials_data if "material" in m}
+    valid_materials_lower = {m["material"].lower() for m in materials_data if "material" in m}
 
     for mat in sorted(valid_materials):
         if FILLER_ONLY.fullmatch(mat.strip()):
@@ -70,15 +79,19 @@ def check_source_data_semantics(
     mfr_to_file: Dict[str, str] = {}
     gtin_locations: Dict[str, List[Tuple[str, str, str, str, str]]] = {}
 
-    for fpath in sorted(filaments_dir.glob("*.json")):
-        fname = fpath.name
-        try:
-            with fpath.open(encoding="utf-8") as f:
-                data = json.load(f)
-        except Exception as exc:
-            errors.append(f"Failed to parse JSON in {fname}: {exc}")
-            continue
+    if source_data is not None:
+        sources = list(source_data.items())
+    else:
+        sources = []
+        for fpath in sorted(filaments_dir.glob("*.json")):
+            fname = fpath.name
+            try:
+                with fpath.open(encoding="utf-8") as f:
+                    sources.append((fname, json.load(f)))
+            except Exception as exc:
+                errors.append(f"Failed to parse JSON in {fname}: {exc}")
 
+    for fname, data in sources:
         mfr = data.get("manufacturer", "")
         if not mfr:
             errors.append(f"{fname}: missing top-level 'manufacturer'")

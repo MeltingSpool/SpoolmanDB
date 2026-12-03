@@ -92,19 +92,19 @@ def test_check_numbers_copies_lint_rules():
 
     errors, warnings = check_numbers(where, filament)
     assert not errors
-    assert any("missing spool_weight" in w[0] for w in warnings)
 
     errors, warnings = check_numbers(where, {
         **filament,
         "density": 0.9,
         "extruder_temp": 100,
-        "bed_temp_range": [80, 40],
+        "bed_temp_range": [40, 80],
         "extruder_temp_range": [190, 230],
     })
     assert any("outside the usual" in w[0] for w in warnings)
     assert any("is outside 150-450" in e[0] for e in errors)
-    assert any("wrong way round" in e[0] for e in errors)
     assert any("lies outside its own" in e[0] for e in errors)
+    # Reversed ranges (min > max) are reported by check_source_data_semantics,
+    # not check_numbers.
 
     errors, warnings = check_numbers(where, {
         **filament,

@@ -376,8 +376,12 @@ def git_output(root, *args):
     return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, encoding="utf-8", check=True).stdout
 
 
-def catalog_records(root, ref=None):
-    """Expand exact source cells, retaining their locations for a reviewed planner."""
+def catalog_records(root, ref=None, source_data=None):
+    """Expand exact source cells, retaining their locations for a reviewed planner.
+
+    ``source_data`` (filename -> parsed JSON) reuses already-loaded source
+    files; it only applies when no ``ref`` is given.
+    """
     from scripts.compile_filaments import expand_filament_data
     from scripts.compile_id_baseline import make_canonical_identity_key
     root = Path(root)
@@ -385,6 +389,8 @@ def catalog_records(root, ref=None):
         ref = git_output(root, "rev-parse", "--verify", f"{ref}^{{commit}}").strip()
         files = git_output(root, "ls-tree", "-r", "--name-only", ref, "--", "filaments").splitlines()
         sources = [(Path(name).name, json.loads(git_output(root, "show", f"{ref}:{name}"))) for name in files if name.endswith(".json") and Path(name).parent.as_posix() == "filaments"]
+    elif source_data is not None:
+        sources = list(source_data.items())
     else:
         # Match the existing compiler's JSON loader; contract/review parsing is stricter.
         sources = [(path.name, json.loads(path.read_text(encoding="utf-8"))) for path in sorted((root / "filaments").glob("*.json"))]

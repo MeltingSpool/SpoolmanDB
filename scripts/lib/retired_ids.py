@@ -452,6 +452,7 @@ def reviewed_bindings(payload, root):
     bindings = {}
     cleanups = {}
     reviews = {}
+    review_cache = {}
     for old_id, entry in payload.get("retired", {}).items():
         ref = entry.get("ref", "") if isinstance(entry, dict) else ""
         if isinstance(entry, dict) and entry.get("reason") in REVIEWED_REASONS:
@@ -470,7 +471,10 @@ def reviewed_bindings(payload, root):
             raise ValueError("review reference escapes repository")
         if not path.is_file():
             raise ValueError(f"referenced review audit must exist: {ref}")
-        review = load_contract(path, root, path.name, "bindings")
+        # Several retired IDs reference the same audit file; load it once.
+        if ref not in review_cache:
+            review_cache[ref] = load_contract(path, root, path.name, "bindings")
+        review = review_cache[ref]
         if not isinstance(review, dict):
             raise ValueError("review audit must be an object")
         correction = review.get("correction")
