@@ -273,8 +273,7 @@ def test_expand_filament_data_fill_metadata():
     with compiled_schema_path.open(encoding="utf-8") as f:
         compiled_schema = json.load(f)
 
-    validator = jsonschema.Draft7Validator(compiled_schema)
-    validator.validate(results)
+    jsonschema.validate(results, compiled_schema)
 
 
 def test_color_display_name_preserves_public_id_input():
