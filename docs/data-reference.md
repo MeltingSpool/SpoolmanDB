@@ -1,6 +1,6 @@
 # Data reference
 
-[README](../README.md) · [Maintenance](maintenance.md) · [Compatibility](UPSTREAM_COMPATIBILITY.md)
+[README](../README.md) · [Maintenance](maintenance.md)
 
 ## Data model at a glance
 

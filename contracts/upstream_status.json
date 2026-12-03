@@ -30,13 +30,6 @@
     }
   },
   "capabilities": {
-    "spool_type": {
-      "feature": "spool_type material enum (plastic, cardboard, metal)",
-      "status": "supported",
-      "spoolman_support": "Native enum in ExternalFilament contract ('plastic', 'cardboard', 'metal')",
-      "community_status": "Supported (normalized to plastic, cardboard, metal; legacy null types sanitized)",
-      "upstream_references": []
-    },
     "refill_spool_type": {
       "feature": "refill packaging sentinel",
       "status": "extension",
@@ -44,15 +37,6 @@
       "community_status": "Supported",
       "upstream_references": [
         "Donkie/SpoolmanDB#26"
-      ]
-    },
-    "country_of_origin": {
-      "feature": "Country of Origin (COO) ISO alpha-2 codes",
-      "status": "upstream",
-      "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Assigned ISO alpha-2 codes match upstream #283; all existing values accepted. Application contract still omits COO.",
-      "upstream_references": [
-        "Donkie/SpoolmanDB#283"
       ]
     },
     "sds_tds_urls": {
@@ -85,15 +69,6 @@
         "Donkie/SpoolmanDB#198",
         "Donkie/SpoolmanDB#263",
         "Donkie/Spoolman#789"
-      ]
-    },
-    "transmission_distance": {
-      "feature": "Per-color light transmission distance in millimeters",
-      "status": "upstream",
-      "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Supported in source and compiled schemas, following SpoolmanDB #497; positive source numbers, null when unknown in compiled output.",
-      "upstream_references": [
-        "Donkie/SpoolmanDB#497"
       ]
     }
   }

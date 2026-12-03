@@ -145,7 +145,12 @@ _(Extension):_ Upstream suggests leaving the bed temperature out if none is need
 
 ### Other extensions
 
-For additional extensions present in the data, see the [Upstream Compatibility and Divergence Tracker](./docs/UPSTREAM_COMPATIBILITY.md) document.
+This version also supports the following properties:
+
+- `sds_url`: a link to the safety data sheet
+- `tds_url`: a link to the technical data sheet
+- `sku`: the product SKU as provided by the manufacturer
+- `eans`: EAN or GTIN barcodes for the product
 
 ## Keep the diff clean
 

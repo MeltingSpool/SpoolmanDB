@@ -6,8 +6,6 @@
 
 An independent, community-maintained catalog of 3D-printing filament, compatible with [Spoolman](https://github.com/Donkie/Spoolman).
 
-[**Open the Explorer →**](https://meltingspool.github.io/SpoolmanDB/#explorer) · [Contribute data](CONTRIBUTING.md) · [Compatibility](docs/UPSTREAM_COMPATIBILITY.md)
-
 ## Using the Database
 
 ### Use with Spoolman
@@ -39,6 +37,8 @@ Then, run `sudo systemctl restart Spoolman`.
 ### Web-Based Explorer
 
 Not using Spoolman? No problem! Access the complete filament database via the web explorer.
+
+[**Open the Explorer**](https://meltingspool.github.io/SpoolmanDB/#explorer)
 
 ![Explorer showing Sunlu PETG 2.0 variants](docs/assets/explorer/after-desktop.png)
 
