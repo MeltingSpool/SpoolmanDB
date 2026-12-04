@@ -31,9 +31,7 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install dependencies
-        run: |-
-          python -m pip install -r requirements.txt
-          python -m playwright install
+        run: python -m pip install -r requirements.txt
       - name: Resolve trusted event base
         id: trusted-base
         env:
@@ -74,12 +72,28 @@ jobs:
         run: python scripts/rename_migration.py --verify --if-renames --base-ref "$TRUSTED_BASE"
       - name: Check README snapshot
         run: python scripts/readme_snapshot.py --check
-      - name: Run unit tests
-        run: python -m pytest tests/
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Check git whitespace
+        run: git diff-tree --check --no-commit-id -r HEAD
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
           node-version: "24"
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        run: |-
+          python -m pip install -r requirements.txt
+          python -m playwright install
+      - name: Run unit tests
+        run: python -m pytest tests/
       - name: Run display name JavaScript test
         run: node tests/test_display_name.mjs
       - name: Check Explorer untrusted data handling
@@ -90,7 +104,7 @@ jobs:
         run: python tests/browser_explorer.py
   compile:
     runs-on: ubuntu-latest
-    needs: [validate]
+    needs: [validate, unittest]
     steps:
       - uses: actions/checkout@v7
       - name: Set up Python
@@ -117,7 +131,7 @@ jobs:
     # Advisory only: visible diagnostics when main drifts from the stable pin.
     # Failures must not block data PRs (continue-on-error + non-required job).
     runs-on: ubuntu-latest
-    needs: [validate]
+    needs: [validate, unittest]
     continue-on-error: true
     steps:
       - uses: actions/checkout@v7
