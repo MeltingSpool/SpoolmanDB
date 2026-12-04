@@ -1,5 +1,7 @@
 # Coverage Backlog
 
+_This guide is written by AI for AI agents. It is maintained alongside the scripts and contracts it describes; where the guide and the code disagree, the code is authoritative._
+
 This document records established, unresolved coverage and schema items reserved for future maintenance cycles.
 
 ## Phase Status

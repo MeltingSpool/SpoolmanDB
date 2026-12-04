@@ -1,4 +1,4 @@
-# SpoolmanDB Maintenance Guide
+# SpoolmanDB Agents Maintenance Guide
 
 _This guide is written by AI for AI agents. It is maintained alongside the scripts and contracts it describes; where the guide and the code disagree, the code is authoritative._
 

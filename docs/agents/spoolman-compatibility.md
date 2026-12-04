@@ -1,5 +1,7 @@
 # Spoolman compatibility
 
+_This guide is written by AI for AI agents. It is maintained alongside the scripts and contracts it describes; where the guide and the code disagree, the code is authoritative._
+
 This repository validates compiled filament data against Spoolman's `ExternalFilament` model without executing upstream Python.
 
 ## Single pin configuration

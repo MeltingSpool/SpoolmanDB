@@ -1,6 +1,6 @@
-# Data reference
+# Agents data reference
 
-[README](../README.md) · [Maintenance](maintenance.md)
+_This guide is written by AI for AI agents. It is maintained alongside the scripts and contracts it describes; where the guide and the code disagree, the code is authoritative._
 
 ## Data model at a glance
 

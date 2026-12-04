@@ -1,8 +1,8 @@
 # Historical duplicate migration notes
 
-Archived from the README on 2026-10-30. These record prior approved campaigns, not authorization for new migrations.
+_This guide is written by AI for AI agents. It is maintained alongside the scripts and contracts it describes; where the guide and the code disagree, the code is authoritative._
 
-[Maintenance rules](maintenance.md) · [Backlog](coverage-backlog.md)
+Archived from the README on 2026-10-30. These record prior approved campaigns, not authorization for new migrations.
 
 ## Maintenance stance
 
