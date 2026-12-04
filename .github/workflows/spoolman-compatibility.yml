@@ -17,7 +17,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.13"
       - name: Install validation dependencies
         run: python -m pip install -r requirements.txt
       - name: Compile filaments
@@ -35,7 +35,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.13"
       - name: Install validation dependencies
         run: python -m pip install -r requirements.txt
       - name: Verify local snapshot matches configured stable commit
@@ -50,7 +50,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.13"
       - name: Install validation dependencies
         run: python -m pip install -r requirements.txt
       - name: Compile filaments

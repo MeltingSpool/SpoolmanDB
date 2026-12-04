@@ -19,7 +19,7 @@ To update a PR, push to the same branch. Don't open a new one.
 
 ### Setting up dev env
 
-For local development, use Python 3.11+ and Node.js 22. We strongly recommend creating a virtualenv to manage Python dependencies.
+For local development, use Python 3.13+ and Node.js 24+. We strongly recommend creating a virtualenv to manage Python dependencies.
 
 Once you've set up and activated your virtualenv, run the following:
 
