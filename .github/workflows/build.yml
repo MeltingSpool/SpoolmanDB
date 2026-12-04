@@ -100,8 +100,21 @@ jobs:
         run: node tests/test_explorer_security.mjs
       - name: Check schema viewer
         run: node tests/test_schema_viewer.mjs
+      - name: Compile filaments for browser QA
+        run: python scripts/compile_filaments.py
       - name: Run browser Explorer QA tests
-        run: python tests/browser_explorer.py
+        run: |
+          python -m http.server 8998 --bind 127.0.0.1 > "$RUNNER_TEMP/explorer-http-server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8998/public/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:8998/public/ > /dev/null
+          python tests/browser_explorer.py --url http://127.0.0.1:8998/public/
   compile:
     runs-on: ubuntu-latest
     needs: [validate, unittest]
