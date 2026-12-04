@@ -115,16 +115,15 @@ We happily welcome contributions! Depending on your coding knowledge and how inv
 
 Please read [CONTRIBUTING.md] to learn more about the policies and procedures.
 
-## Documentation
+## Documentation for Agents
 
-| Need                                 | Read                                                     |
-| ------------------------------------ | -------------------------------------------------------- |
-| Data format and repository layout    | [Data reference](docs/data-reference.md)                 |
-| Evidence, IDs, and maintenance rules | [Maintenance](docs/maintenance.md)                       |
-| Spoolman fields and compatibility    | [Upstream compatibility](docs/UPSTREAM_COMPATIBILITY.md) |
-| Roadmap and future integrations      | [Roadmap](docs/roadmap.md)                               |
-| Evidence gaps and deferred work      | [Coverage backlog](docs/coverage-backlog.md)             |
-| Approved migration records           | [Migration history](docs/migration-history.md)           |
+| Need                                 | Read                                                            |
+| ------------------------------------ | --------------------------------------------------------------- |
+| Data format and repository layout    | [Data reference](docs/agents/data-reference.md)                 |
+| Evidence, IDs, and maintenance rules | [Maintenance](docs/agents/maintenance.md)                       |
+| Spoolman fields and compatibility    | [Spoolman compatibility](docs/agents/spoolman-compatibility.md) |
+| Roadmap and future integrations      | [Roadmap](docs/roadmap.md)                                      |
+| Evidence gaps and deferred work      | [Coverage backlog](docs/agents/coverage-backlog.md)             |
 
 Published resources: [filaments.json](https://meltingspool.github.io/SpoolmanDB/filaments.json) · [materials.json](https://meltingspool.github.io/SpoolmanDB/materials.json) · [compiled schema](https://meltingspool.github.io/SpoolmanDB/filaments.compiled.schema.json).
 
