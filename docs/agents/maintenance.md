@@ -257,3 +257,7 @@ External contributors should follow [CONTRIBUTING.md](../CONTRIBUTING.md) and op
 ## 9. Backlog Reopening Conditions
 
 Keep unresolved evidence, identity and schema items in [the coverage backlog](coverage-backlog.md). Reopen an item when new official/user-approved evidence or explicit schema authorization addresses its blocker. Maintenance Mode does not mean that every current product worldwide has been audited or represented.
+
+## Maintainer CI bypass
+
+For an intentionally approved baseline-history exception, add the `baseline-history-bypass` label to the pull request. Adding or removing the label reruns CI. The label skips comparisons against the trusted base only; strict synchronization between the PR's current sources and baseline, plus all other validation, still runs. Maintainers should apply this label only after reviewing the historical ID changes.

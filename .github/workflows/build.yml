@@ -7,10 +7,15 @@ on:
   pull_request:
     branches:
       - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - labeled
+      - unlabeled
 
 permissions:
   contents: read
-  pull-requests: read
 
 jobs:
   validate:
@@ -33,17 +38,10 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           PUSH_BEFORE: ${{ github.event.before }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          GH_TOKEN: ${{ github.token }}
+          BASELINE_HISTORY_BYPASS: ${{ contains(github.event.pull_request.labels.*.name, 'baseline-history-bypass') }}
         run: |
-          if [ "$EVENT_NAME" = "pull_request" ]; then
-            association=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" --jq '.author_association')
-            echo "::notice::Pull request author association: $association"
-          else
-            association=""
-          fi
-          if [ "$association" = "OWNER" ] || [ "$association" = "MEMBER" ]; then
-            echo "::notice::Owner/member-authored PR: skipping trusted-base history comparisons; strict current baseline synchronization remains enabled."
+          if [ "$EVENT_NAME" = "pull_request" ] && [ "$BASELINE_HISTORY_BYPASS" = "true" ]; then
+            echo "::notice::Label 'baseline-history-bypass' is present; skipping trusted-base history comparisons. Strict current baseline synchronization remains enabled."
             echo "sha=" >> "$GITHUB_OUTPUT"
           else
             base=$(python scripts/ci_base_ref.py --event "$EVENT_NAME" --before "$PUSH_BEFORE" --pr-base "$PR_BASE" --fetch)
