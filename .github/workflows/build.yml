@@ -38,6 +38,9 @@ jobs:
         run: |
           if [ "$EVENT_NAME" = "pull_request" ]; then
             association=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" --jq '.author_association')
+            echo "::notice::Pull request author association: $association"
+          else
+            association=""
           fi
           if [ "$association" = "OWNER" ] || [ "$association" = "MEMBER" ]; then
             echo "::notice::Owner/member-authored PR: skipping trusted-base history comparisons; strict current baseline synchronization remains enabled."
