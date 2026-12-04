@@ -223,8 +223,9 @@ python scripts/compile_filaments.py
 python scripts/audit_duplicates.py --all
 python scripts/validate.py --strict
 python -m pytest
-node tests/test_display_name.cjs
-node tests/test_explorer_security.cjs
+node tests/test_display_name.mjs
+node tests/test_explorer_security.mjs
+node tests/test_schema_viewer.mjs
 python scripts/check_spoolman_compat.py --mode stable
 python scripts/check_spoolman_compat.py --mode canary
 python scripts/project_spoolman.py

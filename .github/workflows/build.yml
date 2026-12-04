@@ -79,9 +79,9 @@ jobs:
         with:
           node-version: "24"
       - name: Run display name JavaScript test
-        run: node tests/test_display_name.cjs
+        run: node tests/test_display_name.mjs
       - name: Check Explorer untrusted data handling
-        run: node tests/test_explorer_security.cjs
+        run: node tests/test_explorer_security.mjs
       - name: Check schema viewer
         run: node tests/test_schema_viewer.mjs
       - name: Run browser Explorer QA tests
