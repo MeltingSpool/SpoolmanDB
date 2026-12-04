@@ -1,10 +1,10 @@
-const assert = require("node:assert/strict");
-const fs = require("node:fs");
-const path = require("node:path");
-const vm = require("node:vm");
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import vm from "node:vm";
 
 // Exercise the actual app functions without exporting a test API to production.
-const appSource = fs.readFileSync(path.join(__dirname, "../public/app.js"), "utf8");
+const appSource = fs.readFileSync(path.join(import.meta.dirname, "../public/app.js"), "utf8");
 const ending = /\}\)\(\);\s*$/;
 assert.match(appSource, ending);
 const testSource = appSource.replace(ending,
@@ -24,6 +24,8 @@ function element() {
     };
 }
 
+const testDir = import.meta.dirname;
+
 function harness({ pathname = "/SpoolmanDB/", failFile = null } = {}) {
     const nodes = Object.fromEntries([
         "schema-choice", "schema-status", "schema-summary", "schema-fields-body",
@@ -32,6 +34,7 @@ function harness({ pathname = "/SpoolmanDB/", failFile = null } = {}) {
     nodes["#schema-choice"].value = "compiledFilament";
     const requests = [];
     const failure = { file: failFile };
+    const baseDir = testDir;
     const context = {
         window: { location: { pathname, href: "https://example.test" + pathname } },
         document: {
@@ -45,10 +48,14 @@ function harness({ pathname = "/SpoolmanDB/", failFile = null } = {}) {
         fetch: async (url, options) => {
             requests.push({ url, options });
             const file = path.basename(url);
+            const filePath = path.join(baseDir, "..", file);
             if (file === failure.file) return { ok: false, status: 503 };
             return {
                 ok: true,
-                json: async () => JSON.parse(fs.readFileSync(path.join(__dirname, "..", file), "utf8")),
+                json: async () => {
+                    const content = fs.readFileSync(filePath, "utf8");
+                    return JSON.parse(content);
+                }
             };
         },
     };
@@ -56,7 +63,7 @@ function harness({ pathname = "/SpoolmanDB/", failFile = null } = {}) {
     return { api: context.schemaTest, nodes, requests, failure };
 }
 
-module.exports = async function testSchemaViewer() {
+async function testSchemaViewer() {
     for (const pathname of ["/SpoolmanDB/", "/public/"]) {
         const { api, nodes, requests } = harness({ pathname });
         await api.loadSchemas();
@@ -101,6 +108,8 @@ module.exports = async function testSchemaViewer() {
     console.log("ok schema failure is explicit, isolated, and cleared after successful reload");
 };
 
-if (require.main === module) {
-    module.exports().catch(error => { console.error(error); process.exitCode = 1; });
+if (import.meta.main) {
+    await testSchemaViewer();
 }
+
+export default testSchemaViewer;

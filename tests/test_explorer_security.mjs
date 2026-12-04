@@ -1,7 +1,9 @@
-const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const vm = require('node:vm');
-const source = fs.readFileSync(require('node:path').join(__dirname, '../public/app.js'), 'utf8');
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+
+const source = fs.readFileSync(path.join(import.meta.dirname, '../public/app.js'), 'utf8');
 const context = {
     window: { location: { pathname: '/' } },
     document: {

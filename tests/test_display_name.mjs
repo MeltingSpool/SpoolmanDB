@@ -1,9 +1,11 @@
-const assert = require("assert");
+import assert from "node:assert";
+
+import dname from "../public/display-name.js";
 const {
     getDisplayName,
     getSpoolValue,
     buildFilamentSearchText,
-} = require("../public/display-name.js");
+} = dname;
 
 function test(name, fn) {
     try {
