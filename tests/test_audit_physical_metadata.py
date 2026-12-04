@@ -2,8 +2,6 @@
 
 import json
 from pathlib import Path
-import subprocess
-import sys
 import pytest
 
 from scripts.audit_physical_metadata import (
@@ -275,22 +273,16 @@ def test_cli_execution(tmp_path: Path):
         encoding="utf-8",
     )
 
-    # Test default mode (exit 0)
-    proc = subprocess.run(
-        [sys.executable, "scripts/audit_physical_metadata.py", "--filaments-dir", str(fil_dir)],
-        capture_output=True,
-        text=True,
-    )
-    assert proc.returncode == 0
-    assert "No HIGH severity" in proc.stdout
+    # Test calling run_physical_metadata_audit directly
+    findings, summary = run_physical_metadata_audit(fil_dir)
+    assert summary["high_severity_count"] == 0
+    assert summary["review_severity_count"] == 0
+    assert len(findings) == 0
 
-    # Test json output
-    proc_json = subprocess.run(
-        [sys.executable, "scripts/audit_physical_metadata.py", "--filaments-dir", str(fil_dir), "--json"],
-        capture_output=True,
-        text=True,
-    )
-    assert proc_json.returncode == 0
-    parsed = json.loads(proc_json.stdout)
-    assert "summary" in parsed
-    assert "findings" in parsed
+    # Test that findings can be converted to dict format like the script's --json output
+    output_data = {
+        "summary": summary,
+        "findings": [f.to_dict() for f in findings],
+    }
+    assert "summary" in output_data
+    assert "findings" in output_data

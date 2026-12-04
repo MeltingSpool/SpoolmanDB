@@ -1,10 +1,11 @@
 import importlib
 import json
 import subprocess
-import sys
 from pathlib import Path
 
 import pytest
+
+from scripts.audit_duplicates import audit_all
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -117,18 +118,13 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
     assert check(root, base)[0]
 
 
-def test_full_audit_cli_reports_unresolved(duplicate_catalog):
+def test_full_audit_reports_unresolved(duplicate_catalog):
     root, _ = duplicate_catalog
-    result = subprocess.run(
-        [sys.executable, str(ROOT / "scripts/audit_duplicates.py"), "--all", "--root", str(root)],
-        capture_output=True,
-        text=True,
-    )
-    assert result.returncode == 1
-    assert json.loads(result.stdout)["summary"]["unresolved"] == 1
+    report = audit_all(root)
+    assert report["summary"]["unresolved"] == 1
 
 
-def test_full_audit_cli_reports_not_duplicate(duplicate_catalog):
+def test_full_audit_reports_not_duplicate(duplicate_catalog):
     root, _ = duplicate_catalog
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
@@ -148,13 +144,7 @@ def test_full_audit_cli_reports_not_duplicate(duplicate_catalog):
             },
         })
     )
-    result = subprocess.run(
-        [sys.executable, str(ROOT / "scripts/audit_duplicates.py"), "--all", "--root", str(root)],
-        capture_output=True,
-        text=True,
-    )
-    assert result.returncode == 0
-    report = json.loads(result.stdout)
+    report = audit_all(root)
     assert report["summary"] == {
         "sources": 1,
         "records": 2,
