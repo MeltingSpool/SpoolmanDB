@@ -31,7 +31,9 @@ jobs:
         with:
           python-version: "3.13"
       - name: Install dependencies
-        run: python -m pip install -r requirements.txt
+        run: |-
+          python -m pip install -r requirements.txt
+          python -m playwright install
       - name: Resolve trusted event base
         id: trusted-base
         env:
