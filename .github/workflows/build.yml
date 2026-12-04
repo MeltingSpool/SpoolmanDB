@@ -38,13 +38,10 @@ jobs:
         run: |
           if [ "$EVENT_NAME" = "pull_request" ]; then
             association=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER" --jq '.author_association')
-            if [ "$association" = "OWNER" ] || [ "$association" = "MEMBER" ]; then
-              echo "::notice::Owner/member-authored PR: skipping trusted-base history comparisons; strict current baseline synchronization remains enabled."
-              echo "sha=" >> "$GITHUB_OUTPUT"
-            else
-              base=$(python scripts/ci_base_ref.py --event "$EVENT_NAME" --before "$PUSH_BEFORE" --pr-base "$PR_BASE" --fetch)
-              echo "sha=$base" >> "$GITHUB_OUTPUT"
-            fi
+          fi
+          if [ "$association" = "OWNER" ] || [ "$association" = "MEMBER" ]; then
+            echo "::notice::Owner/member-authored PR: skipping trusted-base history comparisons; strict current baseline synchronization remains enabled."
+            echo "sha=" >> "$GITHUB_OUTPUT"
           else
             base=$(python scripts/ci_base_ref.py --event "$EVENT_NAME" --before "$PUSH_BEFORE" --pr-base "$PR_BASE" --fetch)
             echo "sha=$base" >> "$GITHUB_OUTPUT"
