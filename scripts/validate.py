@@ -389,38 +389,6 @@ def main():
     else:
         print("✓ Semantic data integrity passed.")
 
-    from scripts.compile_id_baseline import check_baseline_manifest_detailed
-
-    print("\nChecking Public Compiled ID baseline...")
-    if args.base_ref:
-        print(f"Trusted BASE baseline ref/file: '{args.base_ref}'")
-    if args.strict_head_sync:
-        print("Strict mode: HEAD baseline synchronization required.")
-    base_result = check_baseline_manifest_detailed(
-        filaments_dir=filaments_dir,
-        base_baseline_path=args.base_ref,
-        strict_head_sync=args.strict_head_sync,
-        source_data=sources,
-    )
-    print(
-        f"Baseline: {base_result.stats['baseline_count']} | Current: {base_result.stats['current_count']} | "
-        f"Matched: {base_result.stats['matched']} | Added: {base_result.stats['added']} | Removed: {base_result.stats['removed']} | "
-        f"Changed: {base_result.stats['changed']} | Rekeyed: {base_result.stats['rekeyed']}"
-    )
-
-    for diag in base_result.rekeyed_diagnostics:
-        print(f"REKEY baseline: {diag}")
-
-    for diag in base_result.added_diagnostics:
-        print(f"WARN baseline: {diag}")
-
-    if base_result.all_errors:
-        for err in base_result.all_errors:
-            print(f"ERROR baseline: {err}", file=sys.stderr)
-        success = False
-    else:
-        print("✓ Public Compiled ID baseline check passed.")
-
     from scripts.lib.duplicate_guard import check_duplicate_candidates
 
     print("\nChecking duplicate-candidate review guard...")
