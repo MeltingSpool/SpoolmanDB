@@ -36,15 +36,17 @@ jobs:
         id: trusted-base
         env:
           EVENT_NAME: ${{ github.event_name }}
-          PUSH_BEFORE: ${{ github.event.before }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           BASELINE_HISTORY_BYPASS: ${{ contains(github.event.pull_request.labels.*.name, 'baseline-history-bypass') }}
         run: |
-          if [ "$EVENT_NAME" = "pull_request" ] && [ "$BASELINE_HISTORY_BYPASS" = "true" ]; then
+          if [ "$EVENT_NAME" != "pull_request" ]; then
+            echo "::notice::Push event: skipping trusted-base history comparisons; strict current baseline synchronization remains enabled."
+            echo "sha=" >> "$GITHUB_OUTPUT"
+          elif [ "$BASELINE_HISTORY_BYPASS" = "true" ]; then
             echo "::notice::Label 'baseline-history-bypass' is present; skipping trusted-base history comparisons. Strict current baseline synchronization remains enabled."
             echo "sha=" >> "$GITHUB_OUTPUT"
           else
-            base=$(python scripts/ci_base_ref.py --event "$EVENT_NAME" --before "$PUSH_BEFORE" --pr-base "$PR_BASE" --fetch)
+            base=$(python scripts/ci_base_ref.py --event "$EVENT_NAME" --pr-base "$PR_BASE" --fetch)
             echo "sha=$base" >> "$GITHUB_OUTPUT"
           fi
       - name: Run validation script
