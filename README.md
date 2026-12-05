@@ -115,18 +115,6 @@ We happily welcome contributions! Depending on your coding knowledge and how inv
 
 Please read [CONTRIBUTING.md] to learn more about the policies and procedures.
 
-## Documentation for Agents
-
-| Need                                 | Read                                                            |
-| ------------------------------------ | --------------------------------------------------------------- |
-| Data format and repository layout    | [Data reference](docs/agents/data-reference.md)                 |
-| Evidence, IDs, and maintenance rules | [Maintenance](docs/agents/maintenance.md)                       |
-| Spoolman fields and compatibility    | [Spoolman compatibility](docs/agents/spoolman-compatibility.md) |
-| Roadmap and future integrations      | [Roadmap](docs/roadmap.md)                                      |
-| Evidence gaps and deferred work      | [Coverage backlog](docs/agents/coverage-backlog.md)             |
-
-Published resources: [filaments.json](https://meltingspool.github.io/SpoolmanDB/filaments.json) · [materials.json](https://meltingspool.github.io/SpoolmanDB/materials.json) · [compiled schema](https://meltingspool.github.io/SpoolmanDB/filaments.compiled.schema.json).
-
 ## Thanks to upstream
 
 Thank you to [Donkie](https://github.com/Donkie) for creating and maintaining Spoolman and SpoolmanDB, and to everyone who contributes data and reviews. We appreciate the collaboration on [Inslogic #297](https://github.com/Donkie/SpoolmanDB/pull/297), [country-of-origin support #283](https://github.com/Donkie/SpoolmanDB/pull/283), and the discussion of [material classification #309](https://github.com/Donkie/SpoolmanDB/issues/309).
