@@ -1,13 +1,9 @@
 import importlib
 import json
-import subprocess
-from pathlib import Path
 
 import pytest
 
 from scripts.audit_duplicates import audit_all
-
-ROOT = Path(__file__).resolve().parents[1]
 
 
 @pytest.fixture
@@ -35,38 +31,28 @@ def duplicate_catalog(tmp_path):
         json.dumps({"version": 1, "groups": {}})
     )
 
-    def git(*args):
-        return subprocess.check_output(
-            ["git", *args], cwd=tmp_path, text=True
-        ).strip()
-
-    git("init")
-    git("config", "user.name", "Fixture")
-    git("config", "user.email", "fixture@example.invalid")
-    git("add", ".")
-    git("commit", "-m", "existing duplicate fixture")
-    return tmp_path, git("rev-parse", "HEAD")
+    return tmp_path
 
 
-def check(root, base=None):
+def check(root):
     guard = importlib.import_module("scripts.lib.duplicate_guard")
-    return guard.check_duplicate_candidates(root, base)
+    return guard.check_duplicate_candidates(root)
 
 
 def test_existing_candidate_fails_full_enforcement(duplicate_catalog):
-    root, base = duplicate_catalog
-    errors, warnings = check(root, base)
+    root = duplicate_catalog
+    errors, warnings = check(root)
     assert len(errors) == 1
     assert warnings == []
 
 
 def test_head_only_candidate_fails_full_enforcement(duplicate_catalog):
-    root, _ = duplicate_catalog
+    root = duplicate_catalog
     assert len(check(root)[0]) == 1
 
 
 def test_exact_not_duplicate_membership_passes(duplicate_catalog):
-    root, base = duplicate_catalog
+    root = duplicate_catalog
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
         catalog.candidate_groups(catalog.catalog_records(root)).items()
@@ -85,11 +71,11 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
             },
         })
     )
-    assert check(root, base) == ([], [])
+    assert check(root) == ([], [])
 
 
 def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog):
-    root, base = duplicate_catalog
+    root = duplicate_catalog
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
         catalog.candidate_groups(catalog.catalog_records(root)).items()
@@ -115,17 +101,17 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
         "name": "PETG ({color_name})",
     })
     source.write_text(json.dumps(data))
-    assert check(root, base)[0]
+    assert check(root)[0]
 
 
 def test_full_audit_reports_unresolved(duplicate_catalog):
-    root, _ = duplicate_catalog
+    root = duplicate_catalog
     report = audit_all(root)
     assert report["summary"]["unresolved"] == 1
 
 
 def test_full_audit_reports_not_duplicate(duplicate_catalog):
-    root, _ = duplicate_catalog
+    root = duplicate_catalog
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(
         catalog.candidate_groups(catalog.catalog_records(root)).items()

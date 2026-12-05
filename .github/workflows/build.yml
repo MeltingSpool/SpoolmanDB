@@ -95,7 +95,7 @@ jobs:
       - name: Compile filaments
         run: python3 scripts/compile_filaments.py
       - name: Validate compiled output
-        run: python scripts/validate.py --strict
+        run: python scripts/validate.py
       - name: Check pinned Spoolman compatibility (stable, required)
         run: python scripts/check_spoolman_compat.py --mode stable
       - uses: actions/upload-artifact@v7

@@ -378,7 +378,7 @@ def main():
     from scripts.lib.duplicate_guard import check_duplicate_candidates
 
     print("\nChecking duplicate-candidate review guard...")
-    duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, args.base_ref, source_data=sources)
+    duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, source_data=sources)
     print(f"Duplicate candidates: {len(duplicate_warnings)} existing warning(s), {len(duplicate_errors)} error(s).")
     for warning in duplicate_warnings:
         print(f"WARN duplicates: {warning}")
