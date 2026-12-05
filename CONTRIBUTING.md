@@ -116,10 +116,7 @@ along the spool.
 The `weights` property takes a list of objects, each containing the following optional properties:
 
 - **weight**, number: The _gross_ weight of a spool
-- **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard` or `metal`
-- _(Extension)_ **is_refill**, boolean: marks whether the spool is a refill
-    - This was done in place of adding a new `spool_type` option to maintain upstream compatibility
-    - `spool_type` must be set to `null` if this is set to `true`
+- **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
 
 #### Weights, diameters and colors multiply
 
