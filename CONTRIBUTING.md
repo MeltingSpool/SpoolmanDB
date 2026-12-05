@@ -181,20 +181,10 @@ _(Extension)_ Upstream decided not to add diameter tolerance as it is not consis
 python scripts/readme_snapshot.py --write
 python scripts/format_filaments.py
 python scripts/compile_filaments.py
-python scripts/validate.py --strict
-python scripts/compile_id_baseline.py --strict
+python scripts/validate.py
 python scripts/audit_duplicates.py --all
 python scripts/check_spoolman_compat.py --mode stable
 ```
-
-Additions to the published catalog require:
-
-```sh
-python scripts/compile_id_baseline.py --update
-python scripts/compile_id_baseline.py --strict
-```
-
-Do not update the baseline for ordinary metadata corrections or generated-file-only changes. New public IDs must have a baseline entry, while historical IDs must remain unchanged.
 
 Stable compatibility is merge-blocking and uses the offline contract pinned in [`contracts/upstream_status.json`](contracts/upstream_status.json). The canary check is advisory:
 
@@ -222,8 +212,7 @@ python tests/browser_explorer.py
 
 ```sh
 python scripts/compile_filaments.py
-python scripts/validate.py --strict
-python scripts/compile_id_baseline.py --strict
+python scripts/validate.py
 python -m pytest
 node tests/test_display_name.mjs
 node tests/test_explorer_security.mjs

@@ -4,7 +4,7 @@ from pathlib import Path
 import subprocess
 
 from scripts.lib.duplicate_catalog import candidate_groups, catalog_records, confirmed_nonduplicates
-from scripts.lib.retired_ids import load_contract
+import json
 
 
 def duplicate_review_state(root, rows=None, base_ref=None, source_data=None):
@@ -13,7 +13,8 @@ def duplicate_review_state(root, rows=None, base_ref=None, source_data=None):
     if base_ref:
         subprocess.run(["git", "rev-parse", "--verify", "--end-of-options", f"{base_ref}^{{commit}}"], cwd=root, capture_output=True, check=True)
     current = candidate_groups(catalog_records(root, source_data=source_data) if rows is None else rows)
-    confirmed = confirmed_nonduplicates(load_contract(None, root, "not_duplicates.json", "groups"))
+    path = root / "contracts" / "not_duplicates.json"
+    confirmed = confirmed_nonduplicates(json.loads(path.read_text(encoding="utf-8")))
     return current, confirmed
 
 

@@ -315,20 +315,6 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
 
 def main():
     parser = argparse.ArgumentParser(description="Validate SpoolmanDB data files.")
-    parser.add_argument(
-        "--base-ref",
-        "--base-baseline",
-        dest="base_ref",
-        default=None,
-        help="Git ref (e.g. commit SHA or 'origin/main') or file path to trusted base baseline manifest for PR checking.",
-    )
-    parser.add_argument(
-        "--strict",
-        "--strict-head-sync",
-        dest="strict_head_sync",
-        action="store_true",
-        help="Strict mode: require PR HEAD baseline manifest to match current compiled source manifest exactly.",
-    )
     args = parser.parse_args()
 
     materials_schema_path = ROOT / "materials.schema.json"

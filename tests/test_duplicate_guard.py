@@ -4,9 +4,6 @@ import subprocess
 
 import pytest
 
-from scripts.compile_id_baseline import write_baseline_manifest
-
-
 @pytest.fixture
 def git_catalog(tmp_path):
     def git(*args):
@@ -16,9 +13,7 @@ def git_catalog(tmp_path):
     definition = {"name": "PETG {color_name}", "material": "PETG", "density": 1.27, "weights": [{"weight": 1000, "spool_type": "plastic"}], "diameters": [1.75], "colors": [{"name": "Gray", "hex": "888888"}]}
     source = tmp_path / "filaments/acme.json"
     source.write_text(json.dumps({"manufacturer": "Acme", "filaments": [definition]}))
-    for name, section in (("retired_ids", "retired"), ("not_duplicates", "groups")):
-        (tmp_path / f"contracts/{name}.json").write_text(json.dumps({"version": 1, section: {}}))
-    write_baseline_manifest(tmp_path / "contracts/compiled_id_baseline.json", tmp_path / "filaments")
+    (tmp_path / "contracts/not_duplicates.json").write_text(json.dumps({"version": 1, "groups": {}}))
     git("init")
     git("config", "user.name", "Fixture")
     git("config", "user.email", "fixture@example.invalid")

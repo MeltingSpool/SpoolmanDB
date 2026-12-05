@@ -13,7 +13,7 @@ if str(ROOT) not in sys.path:
 
 from scripts.lib.duplicate_catalog import (candidate_groups, catalog_digest, catalog_records,
                                        confirmed_nonduplicates, git_output, normalize_name)
-from scripts.lib.retired_ids import load_contract
+import json
 
 
 def brand_filename(brand):
@@ -35,7 +35,7 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
     records = [row for row in all_records if row["filename"] == filename]
     if not records:
         raise ValueError(f"brand source not found: {filename}")
-    confirmed = confirmed_nonduplicates(load_contract(None, root, "not_duplicates.json", "groups"))
+    confirmed = confirmed_nonduplicates(json.loads((root / "contracts" / "not_duplicates.json").read_text(encoding="utf-8")))
     upstream_sha, upstream_families = None, set()
     if upstream_ref:
         upstream_sha = git_output(root, "rev-parse", "--verify", f"{upstream_ref}^{{commit}}").strip()
@@ -59,14 +59,22 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
             upstream = (rec["manufacturer"], row["template"]) in upstream_families
             exception = upstream_exceptions.get(row["template"])
             if exception:
-                from scripts.lib.retired_ids import valid_source
+                def valid_source(source):
+                    import re
+                    if not isinstance(source, str):
+                        return False
+                    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
                 if not valid_source(exception.get("source")) or not exception.get("reason"):
                     raise ValueError("upstream-name exception requires manufacturer evidence and reason")
             has_prefix = row["template"].casefold().startswith(rec["manufacturer"].casefold() + " ")
             official = official_names.get(row["template"])
             official_match = False
             if official:
-                from scripts.lib.retired_ids import valid_source
+                def valid_source(source):
+                    import re
+                    if not isinstance(source, str):
+                        return False
+                    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
                 if not isinstance(official, dict) or not valid_source(official.get("source")) or not isinstance(official.get("name"), str):
                     raise ValueError("official name comparison requires manufacturer source")
                 official_match = official_line_tokens(row["line"], rec["manufacturer"], rec["material"]) == official_line_tokens(official["name"], rec["manufacturer"], rec["material"])

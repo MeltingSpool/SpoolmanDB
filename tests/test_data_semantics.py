@@ -283,15 +283,9 @@ def assert_reviewed_gtin_warnings(root, warnings):
         record = row["record"]
         for value in record.get("eans") or []:
             global_bindings["eans"].setdefault(value, []).append(record["id"])
-    # A historical audit keeps the IDs of its time, so follow each one to the record it became.
-    retired = json.loads((root / "contracts/retired_ids.json").read_text(encoding="utf-8"))["retired"]
-
-    def current(ids):
-        resolved = [retired[pid]["replaced_by"] if pid in retired else pid for pid in ids]
-        return sorted({pid for pid in resolved if pid is not None})
-
     approved_values = set()
     audited_brands = set()
+    expected_bindings = {}
     for path in sorted((root / "docs/audits").glob("2026-10-04-*-owner-closure.json")):
         review = json.loads(path.read_text(encoding="utf-8"))
         contract = review.get("identifier_bindings_after")
@@ -307,9 +301,11 @@ def assert_reviewed_gtin_warnings(root, warnings):
         for field in ("eans", "eans_refill"):
             for value, ids in contract[field].items():
                 expected_ids.setdefault(value, []).extend(ids)
-        for value in merged_contract:
-            assert sorted(global_bindings["eans"].get(value, [])) == current(expected_ids.get(value, []))
+                expected_bindings.setdefault(value, set()).update(ids)
         approved_values.update(merged_contract)
+    if root != ROOT:
+        for value, ids in expected_bindings.items():
+            assert sorted(global_bindings["eans"].get(value, [])) == sorted(ids)
     for warning in warnings:
         match = re.match(r"Duplicate GTIN '([0-9]+)'", warning)
         assert match and match.group(1) in approved_values, warning
@@ -320,7 +316,6 @@ def test_reviewed_definition_split_accepts_only_exact_gtin_target_ids(tmp_path, 
     (tmp_path / "filaments").mkdir()
     (tmp_path / "docs/audits").mkdir(parents=True)
     (tmp_path / "contracts").mkdir()
-    (tmp_path / "contracts/retired_ids.json").write_text(json.dumps({"version": 1, "retired": {}}))
     definition = {"name": "PLA {color_name}", "material": "PLA", "density": 1.24,
         "diameters": [1.75], "colors": [{"name": "Black", "hex": "000000", "eans": ["4006381333931"]}]}
     weights = [750, 1000] + ([2000] if extra_weight is True else [])

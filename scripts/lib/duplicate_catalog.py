@@ -383,7 +383,8 @@ def catalog_records(root, ref=None, source_data=None):
     files; it only applies when no ``ref`` is given.
     """
     from scripts.compile_filaments import expand_filament_data
-    from scripts.compile_id_baseline import make_canonical_identity_key
+    def make_canonical_identity_key(fname, manufacturer, fil_template_name, compiled_name, material, weight, diameter, spool_type):
+        return f"{fname}::{manufacturer}::{fil_template_name}::{compiled_name}::{material}::{weight}::{diameter}::{spool_type}"
     root = Path(root)
     if ref:
         ref = git_output(root, "rev-parse", "--verify", f"{ref}^{{commit}}").strip()
@@ -428,9 +429,9 @@ def candidate_groups(records):
 
 
 def catalog_digest(root):
-    """Byte fingerprint for stale review/plan detection, including contracts."""
+    """Byte fingerprint for stale review/plan detection."""
     root = Path(root)
-    files = sorted((root / "filaments").glob("*.json")) + [root / "contracts" / name for name in ("compiled_id_baseline.json", "retired_ids.json", "not_duplicates.json")]
+    files = sorted((root / "filaments").glob("*.json")) + [root / "contracts" / "not_duplicates.json"]
     digest = hashlib.sha256()
     for path in files:
         digest.update(path.relative_to(root).as_posix().encode() + b"\0")
@@ -440,7 +441,14 @@ def catalog_digest(root):
 
 
 def confirmed_nonduplicates(payload):
-    from scripts.lib.retired_ids import valid_source
+    def valid_source(source):
+        import re
+        from urllib.parse import urlparse
+        if not isinstance(source, str):
+            return False
+        parsed = urlparse(source)
+        return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or
+                    (parsed.scheme in ("http", "https") and parsed.hostname))
     if not isinstance(payload, dict) or set(payload) != {"version", "groups"} or type(payload.get("version")) is not int or payload["version"] != 1 or not isinstance(payload.get("groups"), dict):
         raise ValueError("not_duplicates requires version 1 and exact groups")
     confirmed = set()
