@@ -16,16 +16,13 @@ from scripts.compile_filaments import get_filaments_from_data
 
 SNAPSHOT_START = "<!-- readme-snapshot:start -->"
 SNAPSHOT_END = "<!-- readme-snapshot:end -->"
-PUBLISHED_RECORDS_PREFIX = "* **Published records**: "
 
 SPOOL_TYPES = (
     "plastic",
     "cardboard",
     "metal",
     "refill",
-    "unknow",
     "null",
-    "omitted",
 )
 
 
@@ -43,9 +40,8 @@ class Snapshot:
     country_of_origin: int
     tds_links: int
     sds_links: int
-    product_codes: int
+    sku_entries: int
     ean_gtins: int
-    effective_refills: int
     spool_counts: dict[str, int]
 
 
@@ -66,9 +62,8 @@ def collect_snapshot(
     country_of_origin = 0
     tds_links = 0
     sds_links = 0
-    product_codes = 0
+    sku_entries = 0
     ean_gtins = 0
-    effective_refills = 0
     spool_counts: Counter[str] = Counter()
 
     for path in filament_files:
@@ -85,23 +80,15 @@ def collect_snapshot(
             sds_links += bool(filament.get("sds_url"))
 
             for weight in filament["weights"]:
-                if (
-                    weight.get("is_refill") is True
-                    or weight.get("spool_type") == "refill"
-                ):
-                    effective_refills += 1
-                if "spool_type" not in weight:
-                    spool_type = "omitted"
-                elif weight["spool_type"] is None:
+                if "spool_type" not in weight or weight["spool_type"] is None:
                     spool_type = "null"
                 else:
                     spool_type = weight["spool_type"]
                 spool_counts[spool_type] += 1
 
             for color in colors:
-                product_codes += len(color.get("codes") or ())
+                sku_entries += len(color.get("sku") or ())
                 ean_gtins += len(color.get("eans") or ())
-                ean_gtins += len(color.get("eans_refill") or ())
 
     unexpected_spool_types = sorted(set(spool_counts) - set(SPOOL_TYPES))
     if unexpected_spool_types:
@@ -117,9 +104,8 @@ def collect_snapshot(
         country_of_origin=country_of_origin,
         tds_links=tds_links,
         sds_links=sds_links,
-        product_codes=product_codes,
+        sku_entries=sku_entries,
         ean_gtins=ean_gtins,
-        effective_refills=effective_refills,
         spool_counts={name: spool_counts[name] for name in SPOOL_TYPES},
     )
 
@@ -130,6 +116,8 @@ def format_count(value: int) -> str:
 
 def render_snapshot(snapshot: Snapshot) -> str:
     lines = [
+        f"- **Published records**: {format_count(snapshot.compiled_variants)}",
+        "",
         "| Source | Count |",
         "| --- | ---: |",
         f"| Manufacturer source files | {format_count(snapshot.manufacturer_files)} |",
@@ -147,8 +135,8 @@ def render_snapshot(snapshot: Snapshot) -> str:
         ),
         f"| Source filaments with SDS links | {format_count(snapshot.sds_links)} |",
         (
-            "| Manufacturer product code/ID entries | "
-            f"{format_count(snapshot.product_codes)} |"
+            "| Manufacturer SKU/identifier entries | "
+            f"{format_count(snapshot.sku_entries)} |"
         ),
         f"| EAN/GTIN entries | {format_count(snapshot.ean_gtins)} |",
         "",
@@ -165,19 +153,13 @@ def render_snapshot(snapshot: Snapshot) -> str:
         "| --- | ---: |",
     ]
     for spool_type in SPOOL_TYPES:
-        if spool_type == "omitted":
-            label = "`spool_type` omitted"
-        elif spool_type in {"refill", "unknow"}:
-            label = f"`spool_type: {spool_type}` (legacy)"
+        if spool_type == "null":
+            label = "`spool_type` undefined"
         else:
             label = f"`spool_type: {spool_type}`"
         lines.append(
             f"| {label} | {format_count(snapshot.spool_counts[spool_type])} |"
         )
-    lines.append(
-        "| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | "
-        f"{format_count(snapshot.effective_refills)} |"
-    )
     return "\n".join(lines)
 
 
@@ -199,32 +181,6 @@ def replace_snapshot_block(readme: str, rendered_snapshot: str) -> str:
         raise SnapshotError("README snapshot start marker must end its line.")
     rendered = rendered_snapshot.replace("\n", newline)
     return readme[:start] + newline + rendered + newline + readme[end:]
-
-
-def replace_published_records(readme: str, count: int) -> str:
-    lines = readme.splitlines(keepends=True)
-    matches = [
-        index
-        for index, line in enumerate(lines)
-        if line.startswith(PUBLISHED_RECORDS_PREFIX)
-    ]
-    if len(matches) != 1:
-        raise SnapshotError(
-            "README must contain exactly one published-records status line."
-        )
-
-    index = matches[0]
-    line = lines[index]
-    if line.endswith("\r\n"):
-        newline = "\r\n"
-    elif line.endswith("\n"):
-        newline = "\n"
-    elif line.endswith("\r"):
-        newline = "\r"
-    else:
-        newline = ""
-    lines[index] = f"{PUBLISHED_RECORDS_PREFIX}{format_count(count)}{newline}"
-    return "".join(lines)
 
 
 def read_text(path: Path) -> str:
@@ -250,7 +206,6 @@ def expected_readme(root: Path = ROOT) -> tuple[str, str]:
     current = read_text(readme_path)
     snapshot = collect_snapshot(root)
     expected = replace_snapshot_block(current, render_snapshot(snapshot))
-    expected = replace_published_records(expected, snapshot.compiled_variants)
     return current, expected
 
 

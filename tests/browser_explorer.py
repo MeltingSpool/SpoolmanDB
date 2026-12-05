@@ -1,4 +1,4 @@
-"""Optional real-browser QA: python tests/browser_explorer.py --url http://localhost:8000/public/"""
+"""Optional real-browser QA: python tests/browser_explorer.py --url http://localhost:8998/public/"""
 
 import argparse
 from pathlib import Path
@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--url', default='http://localhost:8000/public/')
+    parser.add_argument('--url', default='http://localhost:8998/public/')
     parser.add_argument('--screenshots', type=Path, default=Path('.git/explorer-qa'))
     parser.add_argument('--browser', choices=['chromium', 'firefox', 'webkit'], default='chromium')
     args = parser.parse_args()
@@ -69,10 +69,10 @@ def main():
                 page.keyboard.press('ArrowRight')
                 page.wait_for_function("document.querySelector('.schema-container-wrapper').scrollLeft > 0")
             page.locator('.nav-link[href="#contribute"]').click()
-            command = page.locator('#contribute pre').first
-            command.wait_for(state='visible')
-            command.focus()
-            assert command.evaluate('(element) => document.activeElement === element')
+            repository_link = page.locator('#contribute .repo-cta a.button')
+            repository_link.wait_for(state='visible')
+            repository_link.focus()
+            assert repository_link.evaluate('(element) => document.activeElement === element')
         assert not errors, errors
         page.set_viewport_size({'width': 1440, 'height': 1000})
         page.locator('.header-copy').click()

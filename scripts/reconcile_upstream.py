@@ -10,7 +10,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from scripts.compile_filaments import get_filaments_from_data
-from scripts.duplicate_catalog import normalize_name
+from scripts.lib.duplicate_catalog import normalize_name
 
 
 def candidate_key(record):

@@ -20,10 +20,6 @@
         if (!item) {
             return "none";
         }
-        if (item.is_refill === true) {
-            return "refill";
-        }
-
         const spoolType = item.spool_type && String(item.spool_type).toLowerCase();
         if (!spoolType || ["null", "none", "unknow", "unknown"].includes(spoolType)) {
             return "none";
@@ -46,9 +42,8 @@
             spoolValue === "none" ? null : spoolValue,
             item.color_hex,
             ...(Array.isArray(item.color_hexes) ? item.color_hexes : []),
-            ...(Array.isArray(item.codes) ? item.codes : []),
+            ...(Array.isArray(item.sku) ? item.sku : []),
             ...(Array.isArray(item.eans) ? item.eans : []),
-            ...(Array.isArray(item.eans_refill) ? item.eans_refill : []),
         ]
             .filter(Boolean)
             .join(" ")

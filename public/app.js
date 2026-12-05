@@ -17,7 +17,6 @@
             return item && item.name ? String(item.name).toLowerCase() : "";
         },
         getSpoolValue: function (item) {
-            if (item && item.is_refill === true) return "refill";
             const spoolType = item && item.spool_type && String(item.spool_type).toLowerCase();
             if (!spoolType || ["null", "none", "unknow", "unknown"].includes(spoolType)) return "none";
             return spoolType;
@@ -690,16 +689,24 @@
         const option = {
             backgroundColor: "transparent",
             tooltip: {
-                renderMode: "richText",
+                renderMode: "html",
+                z: 100,
                 trigger: "item",
                 formatter: function (params) {
                     const val = params.value;
                     const brandsText = val[5] || "Unknown";
                     const materialsText = val[6] || "Unknown";
-                    return `Hex: ${val[2]}\n` +
-                           `Occurrences: ${val[3]}\n` +
-                           `Brands (${val[4]}): ${brandsText}\n` +
-                           `Materials: ${materialsText}`;
+                    const tooltip = document.createElement("div");
+                    [
+                        `Hex: ${val[2]}`,
+                        `Occurrences: ${val[3]}`,
+                        `Brands (${val[4]}): ${brandsText}`,
+                        `Materials: ${materialsText}`
+                    ].forEach((line, index) => {
+                        if (index > 0) tooltip.appendChild(document.createElement("br"));
+                        tooltip.appendChild(document.createTextNode(line));
+                    });
+                    return tooltip;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: "rgba(245, 158, 11, 0.3)",
@@ -1221,8 +1228,8 @@
             ["Density", item.density == null ? "Not recorded" : item.density + " g/cm³"],
             ["Nozzle / bed", formatTemps(item)], ["Manufacturing origin", item.country_of_origin || "Not recorded"],
             ["Transmission distance", item.transmission_distance == null ? "Not measured" : item.transmission_distance + " mm"],
-            ["Color HEX", colorLabel(item)], ["Product codes", (item.codes || []).join(", ") || "Not recorded"],
-            ["EAN / GTIN", (item.eans || []).concat(item.eans_refill || []).join(", ") || "Not recorded"],
+            ["Color HEX", colorLabel(item)], ["SKU / identifiers", (item.sku || []).join(", ") || "Not recorded"],
+            ["EAN / GTIN", (item.eans || []).join(", ") || "Not recorded"],
             ["Public ID", item.id],
         ]) {
             const term = document.createElement("dt");
@@ -1416,7 +1423,7 @@
     }
 
     function hasProductIds(item) {
-        return [item.codes, item.eans, item.eans_refill].some(function (value) {
+        return [item.sku, item.eans].some(function (value) {
             return Array.isArray(value) && value.length > 0;
         });
     }

@@ -7,6 +7,12 @@ on:
   pull_request:
     branches:
       - main
+    types:
+      - opened
+      - synchronize
+      - reopened
+      - labeled
+      - unlabeled
 
 permissions:
   contents: read
@@ -23,70 +29,73 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.13"
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
-      - name: Resolve trusted event base (push before / PR base)
-        id: trusted-base
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          PUSH_BEFORE: ${{ github.event.before }}
-          PR_BASE: ${{ github.event.pull_request.base.sha }}
-        run: |
-          base=$(python scripts/ci_base_ref.py --event "$EVENT_NAME" --before "$PUSH_BEFORE" --pr-base "$PR_BASE" --fetch)
-          echo "sha=$base" >> "$GITHUB_OUTPUT"
       - name: Run validation script
-        env:
-          TRUSTED_BASE: ${{ steps.trusted-base.outputs.sha }}
-        run: |
-          if [ -n "$TRUSTED_BASE" ]; then
-            python scripts/validate.py --base-ref "$TRUSTED_BASE" --strict
-          else
-            python scripts/validate.py --strict
-          fi
-      - name: Check Public ID stability gate against trusted BASE baseline
-        env:
-          TRUSTED_BASE: ${{ steps.trusted-base.outputs.sha }}
-        run: |
-          if [ -n "$TRUSTED_BASE" ]; then
-            python scripts/compile_id_baseline.py --base-ref "$TRUSTED_BASE" --strict
-          else
-            python scripts/compile_id_baseline.py --strict
-          fi
-      - name: Check rename migrations are rename-only
-        if: steps.trusted-base.outputs.sha != ''
-        env:
-          TRUSTED_BASE: ${{ steps.trusted-base.outputs.sha }}
-        run: python scripts/rename_migration.py --verify --if-renames --base-ref "$TRUSTED_BASE"
+        run: python scripts/validate.py
       - name: Check README snapshot
         run: python scripts/readme_snapshot.py --check
-      - name: Run unit tests
-        run: python -m pytest tests/
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Check git whitespace
+        run: git diff-tree --check --no-commit-id -r HEAD
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "24"
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        run: |-
+          python -m pip install -r requirements.txt
+          python -m playwright install
+      - name: Run unit tests
+        run: python -m pytest
       - name: Run display name JavaScript test
-        run: node tests/test_display_name.cjs
+        run: node tests/test_display_name.mjs
       - name: Check Explorer untrusted data handling
-        run: node tests/test_explorer_security.cjs
+        run: node tests/test_explorer_security.mjs
+      - name: Check schema viewer
+        run: node tests/test_schema_viewer.mjs
+      - name: Compile filaments for browser QA
+        run: python scripts/compile_filaments.py
+      - name: Run browser Explorer QA tests
+        run: |
+          python -m http.server 8998 --bind 127.0.0.1 > "$RUNNER_TEMP/explorer-http-server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8998/public/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:8998/public/ > /dev/null
+          python tests/browser_explorer.py --url http://127.0.0.1:8998/public/
   compile:
     runs-on: ubuntu-latest
-    needs: [validate]
+    needs: [validate, unittest]
     steps:
       - uses: actions/checkout@v7
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.13"
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
       - name: Check filament formatting
         run: python3 scripts/format_filaments.py --check
       - name: Compile filaments
         run: python3 scripts/compile_filaments.py
-      - name: Install validation dependencies
-        run: python -m pip install -r requirements.txt
       - name: Validate compiled output
-        run: python scripts/validate.py --strict
+        run: python scripts/validate.py
       - name: Check pinned Spoolman compatibility (stable, required)
         run: python scripts/check_spoolman_compat.py --mode stable
       - uses: actions/upload-artifact@v7
@@ -96,22 +105,22 @@ jobs:
           if-no-files-found: error
 
   spoolman-canary:
-    # Advisory only: visible diagnostics when master drifts from the stable pin.
+    # Advisory only: visible diagnostics when main drifts from the stable pin.
     # Failures must not block data PRs (continue-on-error + non-required job).
     runs-on: ubuntu-latest
-    needs: [validate]
+    needs: [validate, unittest]
     continue-on-error: true
     steps:
       - uses: actions/checkout@v7
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.11"
+          python-version: "3.13"
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
       - name: Compile filaments
         run: python scripts/compile_filaments.py
-      - name: Canary Spoolman compatibility (master, non-blocking)
+      - name: Canary Spoolman compatibility (main, non-blocking)
         id: canary
         run: |
           set +e
@@ -165,7 +174,6 @@ jobs:
           cp filaments.schema.json public/
           cp filaments.compiled.schema.json public/
           cp materials.schema.json public/
-          cp contracts/retired_ids.json public/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

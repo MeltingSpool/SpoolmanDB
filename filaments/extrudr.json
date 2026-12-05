@@ -102,7 +102,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241082025"
           ]
         },
@@ -174,7 +174,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241202027"
           ]
         },
@@ -263,7 +263,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241202973"
           ]
         }
@@ -292,7 +292,7 @@
         {
           "name": "Nature",
           "hex": "EAE6CA",
-          "codes": [
+          "sku": [
             "9010241202980"
           ]
         }
@@ -326,7 +326,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241542024"
           ]
         }
@@ -359,7 +359,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241542970"
           ]
         }
@@ -397,7 +397,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241182022"
           ]
         }
@@ -425,7 +425,7 @@
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "codes": [
+          "sku": [
             "9010241182978"
           ]
         }
@@ -4319,7 +4319,7 @@
           "name": "Black",
           "hex": "000000",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400027"
           ]
         },
@@ -4327,7 +4327,7 @@
           "name": "White",
           "hex": "FFFFFF",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400010"
           ]
         },
@@ -4335,7 +4335,7 @@
           "name": "Neon Green",
           "hex": "98FA42",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400270"
           ]
         },
@@ -4343,7 +4343,7 @@
           "name": "Neon Orange",
           "hex": "FF871A",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400287"
           ]
         },
@@ -4351,7 +4351,7 @@
           "name": "Neon Yellow",
           "hex": "F1F02D",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400300"
           ]
         },
@@ -4359,7 +4359,7 @@
           "name": "Hellfire Red",
           "hex": "C05447",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400263"
           ]
         },
@@ -4367,7 +4367,7 @@
           "name": "Navy Blue",
           "hex": "4B4EA2",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400140"
           ]
         },
@@ -4375,14 +4375,14 @@
           "name": "Anthracite",
           "hex": "383E42",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400065"
           ]
         },
         {
           "name": "Metallic",
           "hex": "4D4C50",
-          "codes": [
+          "sku": [
             "9010241400058"
           ]
         },
@@ -4390,7 +4390,7 @@
           "name": "Silver",
           "hex": "C4C5C6",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400089"
           ]
         },
@@ -4398,7 +4398,7 @@
           "name": "Grey",
           "hex": "C6C5BA",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400041"
           ]
         },
@@ -4406,7 +4406,7 @@
           "name": "Military Beige",
           "hex": "C4B09E",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400430"
           ]
         },
@@ -4414,7 +4414,7 @@
           "name": "Yellow",
           "hex": "F4D719",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400164"
           ]
         },
@@ -4422,7 +4422,7 @@
           "name": "Orange",
           "hex": "F6A351",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400171"
           ]
         },
@@ -4430,7 +4430,7 @@
           "name": "Red",
           "hex": "B9333B",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400157"
           ]
         },
@@ -4438,7 +4438,7 @@
           "name": "Light Blue",
           "hex": "008FDF",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400232"
           ]
         },
@@ -4446,7 +4446,7 @@
           "name": "Turquoise",
           "hex": "40B2BE",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400201"
           ]
         },
@@ -4454,14 +4454,14 @@
           "name": "Military Green",
           "hex": "5F7059",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400256"
           ]
         },
         {
           "name": "Military Dark Green",
           "hex": "2A372C",
-          "codes": [
+          "sku": [
             "9010241400447"
           ]
         },
@@ -4469,7 +4469,7 @@
           "name": "Brown",
           "hex": "85654D",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400225"
           ]
         },
@@ -4477,7 +4477,7 @@
           "name": "Pastel Green",
           "hex": "A5D0B7",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400454"
           ]
         },
@@ -4485,7 +4485,7 @@
           "name": "Pastel Blue",
           "hex": "A7C9E5",
           "finish": "glossy",
-          "codes": [
+          "sku": [
             "9010241400461"
           ]
         }

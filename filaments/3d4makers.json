@@ -20,7 +20,7 @@
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
-          "codes": [
+          "sku": [
             "ABSXX-5002-175-750-3D4M"
           ],
           "eans": [
@@ -30,7 +30,7 @@
         {
           "name": "Green (RAL 6029)",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "ABSXX-6029-175-750-3D4M"
           ],
           "eans": [
@@ -40,7 +40,7 @@
         {
           "name": "Black (RAL 9011)",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "ABSXX-9011-175-750-3D4M"
           ],
           "eans": [
@@ -50,7 +50,7 @@
         {
           "name": "White (RAL 9016)",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "ABSXX-9016-175-750-3D4M"
           ],
           "eans": [
@@ -60,7 +60,7 @@
         {
           "name": "Red (RAL 3020)",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "ABSXX-3020-175-750-3D4M"
           ],
           "eans": [
@@ -70,7 +70,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "ABSXX-0000-175-750-3D4M"
           ],
           "eans": [
@@ -105,7 +105,7 @@
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
-          "codes": [
+          "sku": [
             "ABSXX-5002-175-2300-3D4M"
           ],
           "eans": [
@@ -115,7 +115,7 @@
         {
           "name": "Green (RAL 6029)",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "ABSXX-6029-175-2300-3D4M"
           ],
           "eans": [
@@ -125,7 +125,7 @@
         {
           "name": "Black (RAL 9011)",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "ABSXX-9011-175-2300-3D4M"
           ],
           "eans": [
@@ -135,7 +135,7 @@
         {
           "name": "White (RAL 9016)",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "ABSXX-9016-175-2300-3D4M"
           ],
           "eans": [
@@ -145,7 +145,7 @@
         {
           "name": "Red (RAL 3020)",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "ABSXX-3020-175-2300-3D4M"
           ],
           "eans": [
@@ -155,7 +155,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "ABSXX-0000-175-2300-3D4M"
           ],
           "eans": [
@@ -191,7 +191,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "ABSKF-0000-175-500-3D4M"
           ]
         }
@@ -225,14 +225,14 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "ABSES-BK-175-500-3D4M"
           ]
         },
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "ABSES-0000-175-500-3D4M"
           ]
         }
@@ -262,7 +262,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "HEMP-0000-175-750-3D4M"
           ]
         }
@@ -299,7 +299,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "ASAXX-0000-175-750-3D4M",
             "ASAXX-0000-175-2300-3D4M"
           ]
@@ -307,7 +307,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "ASAXX-9011-175-750-3D4M",
             "ASAXX-9011-175-2300-3D4M"
           ]
@@ -355,7 +355,7 @@
         {
           "name": "Nt",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "LPAHT-0000-175-500-3D4M",
             "LPAHT-0000-175-750-3D4M",
             "LPAHT-0000-175-2300-3D4M",
@@ -401,7 +401,7 @@
         {
           "name": "Bk",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "LPAHT-9936-175-500-3D4M",
             "LPAHT-9936-175-750-3D4M",
             "LPAHT-9936-175-1000-3D4M"
@@ -445,7 +445,7 @@
         {
           "name": "Bk",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "LPAFR-0000-175-500-3D4M",
             "LPAFR-0000-175-750-3D4M",
             "LPAFR-0000-175-2300-3D4M"
@@ -489,7 +489,7 @@
         {
           "name": "Bk",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PAHTC-9742-175-500-3D4M",
             "PAHTC-9742-175-750-3D4M",
             "PAHTC-9742-175-2300-3D4M"
@@ -535,7 +535,7 @@
         {
           "name": "Bk",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PAHTC-0000-175-500-3D4M",
             "PAHTC-0000-175-750-3D4M",
             "PAHTC-0000-175-2300-3D4M"
@@ -580,7 +580,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "FC8XX-0000-175-750-3D4M",
             "FC8XX-0000-175-2300-3D4M",
             "FC8XX-0000-175-4500-3D4M"
@@ -589,7 +589,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "FC8XX-BLCK-175-750-3D4M",
             "FC8XX-BLCK-175-2300-3D4M",
             "FC8XX-BLCK-175-4500-3D4M"
@@ -598,7 +598,7 @@
         {
           "name": "Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "FC8XX-GREN-175-750-3D4M",
             "FC8XX-GREN-175-2300-3D4M",
             "FC8XX-GREN-175-4500-3D4M"
@@ -607,7 +607,7 @@
         {
           "name": "Red",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "FC8XX-RED-175-750-3D4M",
             "FC8XX-RED-175-2300-3D4M",
             "FC8XX-RED-175-4500-3D4M"
@@ -616,7 +616,7 @@
         {
           "name": "Blue",
           "hex": "1e3a8a",
-          "codes": [
+          "sku": [
             "FC8XX-BLUE-175-750-3D4M",
             "FC8XX-BLUE-175-2300-3D4M",
             "FC8XX-BLUE-175-4500-3D4M"
@@ -625,7 +625,7 @@
         {
           "name": "Dark Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "FC8XX-DAGR-175-750-3D4M",
             "FC8XX-DAGR-175-2300-3D4M",
             "FC8XX-DAGR-175-4500-3D4M"
@@ -660,7 +660,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "FCHT-0000-175-750-3D4M"
           ]
         }
@@ -702,7 +702,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "FORTO-0000-175-500-3D4M",
             "FORTO-0000-175-750-3D4M",
             "FORTO-0000-175-2300-3D4M"
@@ -741,7 +741,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "FPCL1-0000-175-750-3D4M",
             "FPCL1-0000-175-2300-3D4M"
           ]
@@ -794,7 +794,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "LPEEK-0000-175-500-3D4M",
             "LPEEK-0000-175-750-3D4M",
             "LPEEK-0000-175-200-3D4M",
@@ -850,7 +850,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "LPEKK-0000-175-200-3D4M",
             "LPEKK-0000-175-500-3D4M",
             "LPEKK-0000-175-750-3D4M",
@@ -901,7 +901,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PEEKX-0000-175-500-3D4M",
             "PEEKX-0000-175-750-3D4M",
             "PEEKX-0000-175-200-3D4M",
@@ -946,7 +946,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "RPEEK-0000-175-500-3D4M",
             "RPEEK-0000-175-750-3D4M",
             "RPEEK-0000-175-200-3D4M"
@@ -995,7 +995,7 @@
         {
           "name": "Bk",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PEEKC-0000-175-200-3D4M",
             "PEEKC-0000-175-500-3D4M",
             "PEEKC-0000-175-750-3D4M",
@@ -1042,7 +1042,7 @@
         {
           "name": "Gy",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "LPEI-0000-175-200-3D4M",
             "LPEI-0000-175-750-3D4M",
             "LPEI-0000-175-500-3D4M"
@@ -1086,7 +1086,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PEI10-0000-175-750-3D4M",
             "PEI10-0000-175-200-3D4M",
             "PEI10-0000-175-500-3D4M"
@@ -1140,7 +1140,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PEI11-0000-175-500-3D4M",
             "PEI11-0000-175-750-3D4M",
             "PEI11-0000-175-200-3D4M",
@@ -1196,7 +1196,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PEI90-0000-175-500-3D4M",
             "PEI90-0000-175-750-3D4M",
             "PEI90-0000-175-200-3D4M",
@@ -1207,7 +1207,7 @@
         {
           "name": "Light grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PEI90-LGRY-175-500-3D4M",
             "PEI90-LGRY-175-750-3D4M",
             "PEI90-LGRY-175-200-3D4M",
@@ -1218,7 +1218,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PEI90-BLCK-175-500-3D4M",
             "PEI90-BLCK-175-750-3D4M",
             "PEI90-BLCK-175-200-3D4M",
@@ -1274,7 +1274,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PEKKA-0000-175-500-3D4M",
             "PEKKA-0000-175-200-3D4M",
             "PEKKA-0000-175-750-3D4M",
@@ -1324,7 +1324,7 @@
         {
           "name": "Titanium",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PETGX-TITA-175-750-3D4M",
             "PETGX-TITA-175-4500-3D4M"
           ]
@@ -1332,7 +1332,7 @@
         {
           "name": "Orange (RAL2008)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PETGX-2008-175-750-3D4M"
           ]
         },
@@ -1340,14 +1340,14 @@
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PETGX-0000-175-750-3D4M"
           ]
         },
         {
           "name": "Green (RAL6029)",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "PETGX-6029-175-750-3D4M",
             "PETGX-6029-175-4500-3D4M"
           ]
@@ -1355,14 +1355,14 @@
         {
           "name": "Blue (RAL5002)",
           "hex": "1e3a8a",
-          "codes": [
+          "sku": [
             "PETGX-5002-175-750-3D4M"
           ]
         },
         {
           "name": "Red (RAL3020)",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "PETGX-3020-175-750-3D4M",
             "PETGX-3020-175-2300-3D4M",
             "PETGX-3020-175-4500-3D4M"
@@ -1371,7 +1371,7 @@
         {
           "name": "White (RAL9003)",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "PETGX-9003-175-750-3D4M",
             "PETGX-9003-175-2300-3D4M",
             "PETGX-9003-175-4500-3D4M"
@@ -1380,7 +1380,7 @@
         {
           "name": "Black (RAL9011)",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PETGX-9011-175-750-3D4M",
             "PETGX-9011-175-1000-3D4M",
             "PETGX-9011-175-2300-3D4M",
@@ -1442,7 +1442,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PETCF-0000-175-500-3D4M",
             "PETCF-0000-175-750-3D4M",
             "PETCF-0000-175-1000-3D4M",
@@ -1492,7 +1492,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PIZ2Z-NT-175-750-3D4M",
             "PIZ2Z-NT-175-500-3D4M",
             "PIZ2Z-NT-175-200-3D4M"
@@ -1501,7 +1501,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PIZ2Z-BK-175-750-3D4M",
             "PIZ2Z-BK-175-500-3D4M",
             "PIZ2Z-BK-175-200-3D4M"
@@ -1550,7 +1550,7 @@
         {
           "name": "Bk",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PPSCF-0000-175-500-3D4M",
             "PPSCF-0000-175-750-3D4M",
             "PPSCF-0000-175-1000-3D4M",
@@ -1604,7 +1604,7 @@
         {
           "name": "Orange (RAL 2008)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAXX-2008-175-750-3D4M",
             "PLAXX-2008-175-2300-3D4M"
           ]
@@ -1612,7 +1612,7 @@
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
-          "codes": [
+          "sku": [
             "PLAXX-5002-175-750-3D4M",
             "PLAXX-5002-175-2300-3D4M"
           ]
@@ -1620,7 +1620,7 @@
         {
           "name": "Red (RAL 3020)",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "PLAXX-3020-175-750-3D4M",
             "PLAXX-3020-175-2300-3D4M",
             "PLAXX-3020-175-4500-3D4M"
@@ -1629,7 +1629,7 @@
         {
           "name": "Green (RAL 6029)",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "PLAXX-6029-175-750-3D4M",
             "PLAXX-6029-175-2300-3D4M",
             "PLAXX-6029-175-4500-3D4M"
@@ -1638,7 +1638,7 @@
         {
           "name": "Black (RAL 9011)",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PLAXX-9011-175-750-3D4M",
             "PLAXX-9011-175-2300-3D4M",
             "PLAXX-9011-175-4500-3D4M",
@@ -1648,7 +1648,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PLAXX-0000-175-750-3D4M",
             "PLAXX-0000-175-2300-3D4M"
           ]
@@ -1656,7 +1656,7 @@
         {
           "name": "White (RAL 9003)",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "PLAXX-9003-175-750-3D4M",
             "PLAXX-9003-175-2300-3D4M",
             "PLAXX-9003-175-4500-3D4M",
@@ -1666,7 +1666,7 @@
         {
           "name": "Yellow (RAL 1023)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAXX-1023-175-750-3D4M",
             "PLAXX-1023-175-2300-3D4M"
           ]
@@ -1674,7 +1674,7 @@
         {
           "name": "Apple Green (RAL 6018)",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "PLAXX-6018-175-750-3D4M",
             "PLAXX-6018-175-1000-3D4M",
             "PLAXX-6018-175-2300-3D4M"
@@ -1683,7 +1683,7 @@
         {
           "name": "Sky Blue (RAL 5015)",
           "hex": "1e3a8a",
-          "codes": [
+          "sku": [
             "PLAXX-5015-175-750-3D4M",
             "PLAXX-5015-175-2300-3D4M"
           ]
@@ -1691,7 +1691,7 @@
         {
           "name": "Light Grey (RAL 7035)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAXX-7035-175-750-3D4M",
             "PLAXX-7035-175-2300-3D4M",
             "PLAXX-7035-175-8000-3D4M"
@@ -1700,7 +1700,7 @@
         {
           "name": "Silver (RAL 9006)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAXX-9006-175-750-3D4M",
             "PLAXX-9006-175-2300-3D4M",
             "PLAXX-9006-175-8000-3D4M"
@@ -1709,7 +1709,7 @@
         {
           "name": "Gold (RAL 1036)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAXX-1036-175-750-3D4M",
             "PLAXX-1036-175-2300-3D4M"
           ]
@@ -1717,7 +1717,7 @@
         {
           "name": "Iron Grey (RAL 7011)",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PLAXX-7011-175-750-3D4M",
             "PLAXX-7011-175-1000-3D4M",
             "PLAXX-7011-175-2300-3D4M"
@@ -1752,7 +1752,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PLLAX-0000-175-750-3D4M"
           ]
         }
@@ -1793,7 +1793,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PPGF-0000-175-700-3D4M",
             "PPGF-0000-175-2000-3D4M",
             "PPGF-0000-175-4000-3D4M"
@@ -1839,7 +1839,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PPSUX-0000-175-500-3D4M",
             "PPSUX-0000-175-750-3D4M",
             "PPSUX-0000-175-200-3D4M"

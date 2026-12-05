@@ -30,7 +30,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -65,7 +65,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -100,7 +100,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -136,7 +136,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -171,7 +171,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -206,7 +206,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -241,7 +241,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -276,7 +276,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -311,7 +311,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -346,7 +346,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -381,7 +381,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -416,7 +416,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -451,7 +451,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -486,7 +486,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -521,7 +521,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -556,7 +556,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -1424,7 +1424,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -1911,7 +1911,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -1946,7 +1946,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -1981,7 +1981,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -2017,7 +2017,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -2052,7 +2052,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -2087,7 +2087,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -2122,7 +2122,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -2157,7 +2157,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -2192,7 +2192,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -2227,7 +2227,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -2262,7 +2262,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -2297,7 +2297,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -2332,7 +2332,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -2367,7 +2367,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -2402,7 +2402,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -2437,7 +2437,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -3305,7 +3305,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -3792,7 +3792,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -3827,7 +3827,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -3862,7 +3862,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -3898,7 +3898,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -3933,7 +3933,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -3968,7 +3968,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -4003,7 +4003,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -4038,7 +4038,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -4073,7 +4073,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -4108,7 +4108,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -4143,7 +4143,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -4178,7 +4178,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -4213,7 +4213,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -4248,7 +4248,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -4283,7 +4283,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -4318,7 +4318,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -5186,7 +5186,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -5673,7 +5673,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -5708,7 +5708,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -5743,7 +5743,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -5779,7 +5779,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -5814,7 +5814,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -5849,7 +5849,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -5884,7 +5884,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -5919,7 +5919,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -5954,7 +5954,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -5989,7 +5989,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -6024,7 +6024,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -6059,7 +6059,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -6094,7 +6094,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -6129,7 +6129,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -6164,7 +6164,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -6199,7 +6199,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -7067,7 +7067,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -7554,7 +7554,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -7589,7 +7589,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -7624,7 +7624,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -7660,7 +7660,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -7695,7 +7695,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -7730,7 +7730,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -7765,7 +7765,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -7800,7 +7800,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -7835,7 +7835,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -7870,7 +7870,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -7905,7 +7905,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -7940,7 +7940,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -7975,7 +7975,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -8010,7 +8010,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -8045,7 +8045,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -8080,7 +8080,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -8948,7 +8948,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -9435,7 +9435,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -9470,7 +9470,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -9505,7 +9505,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -9541,7 +9541,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -9576,7 +9576,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -9611,7 +9611,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -9646,7 +9646,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -9681,7 +9681,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -9716,7 +9716,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -9751,7 +9751,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -9786,7 +9786,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -9821,7 +9821,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -9856,7 +9856,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -9891,7 +9891,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -9926,7 +9926,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -9961,7 +9961,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -10829,7 +10829,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -11316,7 +11316,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -11351,7 +11351,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -11386,7 +11386,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -11422,7 +11422,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -11457,7 +11457,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -11492,7 +11492,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -11527,7 +11527,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -11562,7 +11562,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -11597,7 +11597,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -11632,7 +11632,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -11667,7 +11667,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -11702,7 +11702,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -11737,7 +11737,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -11772,7 +11772,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -11807,7 +11807,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -11842,7 +11842,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -12710,7 +12710,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -13197,7 +13197,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -13232,7 +13232,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -13267,7 +13267,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -13303,7 +13303,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -13338,7 +13338,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -13373,7 +13373,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -13408,7 +13408,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -13443,7 +13443,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -13478,7 +13478,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -13513,7 +13513,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -13548,7 +13548,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -13583,7 +13583,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -13618,7 +13618,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -13653,7 +13653,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -13688,7 +13688,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -13723,7 +13723,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -14591,7 +14591,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -15078,7 +15078,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -15113,7 +15113,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -15148,7 +15148,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -15184,7 +15184,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -15219,7 +15219,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -15254,7 +15254,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -15289,7 +15289,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -15324,7 +15324,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -15359,7 +15359,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -15394,7 +15394,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -15429,7 +15429,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -15464,7 +15464,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -15499,7 +15499,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -15534,7 +15534,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -15569,7 +15569,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -15604,7 +15604,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -16472,7 +16472,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -16959,7 +16959,7 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PLA-NOI"
           ]
         }
@@ -16994,7 +16994,7 @@
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PLA-BLA"
           ]
         }
@@ -17029,7 +17029,7 @@
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PLA-VIE"
           ],
           "translucent": true
@@ -17065,7 +17065,7 @@
         {
           "name": "Blue RAL 5002",
           "hex": "20214F",
-          "codes": [
+          "sku": [
             "PLA-5002"
           ]
         }
@@ -17100,7 +17100,7 @@
         {
           "name": "Blue RAL 5015",
           "hex": "007CB0",
-          "codes": [
+          "sku": [
             "PLA-5015"
           ]
         }
@@ -17135,7 +17135,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "00A9A5",
-          "codes": [
+          "sku": [
             "PLA-BLT"
           ]
         }
@@ -17170,7 +17170,7 @@
         {
           "name": "Red RAL 3020",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PLA-3020"
           ]
         }
@@ -17205,7 +17205,7 @@
         {
           "name": "Orange RAL 2003",
           "hex": "F67828",
-          "codes": [
+          "sku": [
             "PLA-2003"
           ]
         }
@@ -17240,7 +17240,7 @@
         {
           "name": "Yellow RAL 1018",
           "hex": "F9A800",
-          "codes": [
+          "sku": [
             "PLA-1018"
           ]
         }
@@ -17275,7 +17275,7 @@
         {
           "name": "Fluorescent Yellow RAL 1026",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PLA-JAU-1026"
           ]
         }
@@ -17310,7 +17310,7 @@
         {
           "name": "Green RAL 6000",
           "hex": "316650",
-          "codes": [
+          "sku": [
             "PLA-6000"
           ]
         }
@@ -17345,7 +17345,7 @@
         {
           "name": "Green RAL 6018",
           "hex": "57A639",
-          "codes": [
+          "sku": [
             "PLA-6018"
           ]
         }
@@ -17380,7 +17380,7 @@
         {
           "name": "Grey RAL 7001",
           "hex": "8A9597",
-          "codes": [
+          "sku": [
             "PLA-7001"
           ]
         }
@@ -17415,7 +17415,7 @@
         {
           "name": "Grey RAL 7040",
           "hex": "9DA3A6",
-          "codes": [
+          "sku": [
             "PLA-7040"
           ]
         }
@@ -17450,7 +17450,7 @@
         {
           "name": "Anthracite RAL 7016",
           "hex": "293133",
-          "codes": [
+          "sku": [
             "PLA-7016"
           ]
         }
@@ -17485,7 +17485,7 @@
         {
           "name": "Phosphorescent Green",
           "hex": "8FD400",
-          "codes": [
+          "sku": [
             "PLA-4003-2"
           ],
           "glow": true
@@ -18353,7 +18353,7 @@
         {
           "name": "Pink - RAL 4003",
           "hex": "FF5786",
-          "codes": [
+          "sku": [
             "PLA-6019-1"
           ]
         }
@@ -18846,21 +18846,21 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "PETG-Noir"
           ]
         },
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "PETG-Blanc"
           ]
         },
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "PETG-Vierge"
           ],
           "translucent": true
@@ -18868,21 +18868,21 @@
         {
           "name": "Blue",
           "hex": "0066B3",
-          "codes": [
+          "sku": [
             "PETG-Bleu"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PETG-Gris"
           ]
         },
         {
           "name": "Red",
           "hex": "CC0605",
-          "codes": [
+          "sku": [
             "PETG-Rouge"
           ]
         },
@@ -18956,21 +18956,21 @@
         {
           "name": "Black",
           "hex": "101010",
-          "codes": [
+          "sku": [
             "ABS-BLA-2"
           ]
         },
         {
           "name": "White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "ABS-BLA"
           ]
         },
         {
           "name": "Virgin",
           "hex": "E8E0C8",
-          "codes": [
+          "sku": [
             "ABS-VIE"
           ],
           "translucent": true

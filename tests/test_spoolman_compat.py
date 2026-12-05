@@ -3,8 +3,6 @@ import json
 from pathlib import Path
 
 import pytest
-from jsonschema import Draft7Validator
-
 from scripts.check_spoolman_compat import (
     compare_external_filament_fields,
     load_spoolman_contract,
@@ -19,8 +17,8 @@ from scripts.check_spoolman_compat import (
 )
 
 ROOT = Path(__file__).parent.parent
-UPSTREAM_CONFIG = ROOT / "contracts" / "spoolman_upstream.json"
-# Version/commit come only from contracts/spoolman_upstream.json (no hardcoded pin).
+UPSTREAM_CONFIG = ROOT / "contracts" / "upstream_status.json"
+# Version/commit come only from contracts/upstream_status.json (no hardcoded pin).
 _UPSTREAM = load_upstream_config(UPSTREAM_CONFIG)
 STABLE_SNAPSHOT = _UPSTREAM.local_snapshot
 
@@ -84,8 +82,7 @@ def compiled_record(**overrides):
         "density": 1.24,
         "weight": 1000,
         "spool_weight": None,
-        "spool_type": None,
-        "is_refill": True,
+        "spool_type": "refill",
         "diameter": 1.75,
         "color_hex": "000000",
         "color_hexes": None,
@@ -96,7 +93,7 @@ def compiled_record(**overrides):
         "pattern": None,
         "translucent": False,
         "glow": False,
-        "codes": ["TEST-001"],
+        "sku": ["TEST-001"],
     }
     record.update(overrides)
     return record
@@ -107,9 +104,14 @@ def test_upstream_model_accepts_community_metadata_and_rejects_bad_spool_type():
 
     validate_compiled_data([compiled_record()], contract)
 
+    validate_compiled_data(
+        [compiled_record(spool_type="refill")],
+        contract,
+    )
+
     with pytest.raises(RuntimeError, match="incompatible spool_type"):
         validate_compiled_data(
-            [compiled_record(spool_type="refill")],
+            [compiled_record(spool_type="wood")],
             contract,
         )
 
@@ -165,8 +167,12 @@ def test_compiled_schema_spool_values_must_be_upstream_compatible():
 
     validate_schema_spool_types(schema, contract)
 
+    refill_allowed = copy.deepcopy(schema)
+    refill_allowed["items"]["properties"]["spool_type"]["enum"].append("refill")
+    validate_schema_spool_types(refill_allowed, contract)
+
     incompatible = copy.deepcopy(schema)
-    incompatible["items"]["properties"]["spool_type"]["enum"].append("refill")
+    incompatible["items"]["properties"]["spool_type"]["enum"].append("wood")
     with pytest.raises(RuntimeError, match="rejected by Spoolman"):
         validate_schema_spool_types(incompatible, contract)
 
@@ -179,51 +185,12 @@ def test_compiled_schema_spool_values_must_be_upstream_compatible():
         validate_schema_spool_types(schema, non_nullable_contract)
 
 
-def test_source_schema_enforces_refill_metadata_consistency():
-    root = Path(__file__).parent.parent
-    with (root / "filaments.schema.json").open(encoding="utf-8") as file:
-        schema = json.load(file)
-
-    weight_schema = schema["properties"]["filaments"]["items"]["properties"][
-        "weights"
-    ]["items"]
-    validator = Draft7Validator(weight_schema)
-
-    assert validator.is_valid({"weight": 1000, "is_refill": True})
-    assert validator.is_valid({"weight": 1000, "spool_type": "refill"})
-    assert not validator.is_valid(
-        {"weight": 1000, "spool_type": "plastic", "is_refill": True}
-    )
-    assert not validator.is_valid(
-        {"weight": 1000, "spool_type": "unknow", "is_refill": True}
-    )
-    assert not validator.is_valid(
-        {"weight": 1000, "spool_type": "refill", "is_refill": False}
-    )
-
-
-def test_compiled_schema_enforces_refill_output_invariants():
-    root = Path(__file__).parent.parent
-    with (root / "filaments.compiled.schema.json").open(encoding="utf-8") as file:
-        schema = json.load(file)
-
-    validator = Draft7Validator(schema["items"])
-    assert validator.is_valid(compiled_record())
-    assert not validator.is_valid(compiled_record(spool_type="plastic"))
-    assert not validator.is_valid(compiled_record(id="test_pla_black_1000_175_p"))
-    assert not validator.is_valid(compiled_record(is_refill=False))
-
-    missing_spool_type = compiled_record()
-    del missing_spool_type["spool_type"]
-    assert not validator.is_valid(missing_spool_type)
-
-
 def test_upstream_config_is_sole_stable_pin_source():
     """Stable pin lives only in contracts/spoolman_upstream.json."""
     config = load_upstream_config(UPSTREAM_CONFIG)
 
     with UPSTREAM_CONFIG.open(encoding="utf-8") as file:
-        raw = json.load(file)
+        raw = json.load(file)["upstreams"]["spoolman"]
 
     assert config.stable_version == raw["stable"]["version"]
     assert config.stable_commit == raw["stable"]["commit"]
@@ -294,7 +261,7 @@ def test_compare_external_filament_fields_reports_exact_drift():
     ).replace(
         "    glow: bool = Field(default=False, description=\"glow\")",
         "    glow: bool = Field(default=False, description=\"glow\")\n"
-        "    is_refill: bool | None = Field(default=None, description=\"refill\")",
+        "    custom_field: bool | None = Field(default=None, description=\"custom\")",
     ).replace(
         "    weight: float = Field(description=\"weight\")\n",
         "",
@@ -310,9 +277,9 @@ def test_compare_external_filament_fields_reports_exact_drift():
     assert by_field[("density", "type_changed")].stable == "float"
     assert by_field[("density", "type_changed")].canary == "int"
 
-    assert ("is_refill", "added") in by_field
-    assert by_field[("is_refill", "added")].canary is not None
-    assert "bool" in by_field[("is_refill", "added")].canary
+    assert ("custom_field", "added") in by_field
+    assert by_field[("custom_field", "added")].canary is not None
+    assert "bool" in by_field[("custom_field", "added")].canary
 
     assert ("weight", "removed") in by_field
     assert by_field[("weight", "removed")].stable is not None

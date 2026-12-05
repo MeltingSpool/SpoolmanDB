@@ -27,35 +27,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.419C"
           ]
         },
         {
           "name": "Brown",
           "hex": "8b4513",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.7629U"
           ]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.361U"
           ]
         },
         {
           "name": "Light Green",
           "hex": "90ee90",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.7742C"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.001C"
           ]
         },
@@ -63,21 +63,21 @@
           "name": "Neon Orange",
           "hex": "ff6600",
           "glow": true,
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.165U"
           ]
         },
         {
           "name": "Squirrel Grey",
           "hex": "8b8680",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.430U"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "A.3DPLA0.175.B1KPTU.000C"
           ]
         },
@@ -113,28 +113,28 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "A.3DPETG0.175.B1KTRU.419C"
           ]
         },
         {
           "name": "Graphite Black",
           "hex": "2b2b2b",
-          "codes": [
+          "sku": [
             "A.3DPETG0.175.B1KTRU.426U"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "A.3DPETG0.175.B1KTRU.001C"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "A.3DPETG0.175.B1KTRU.186U"
           ]
         }
@@ -166,21 +166,21 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.419C"
           ]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.7742C"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.001C"
           ]
         },
@@ -188,14 +188,14 @@
           "name": "Neon Orange",
           "hex": "ff6600",
           "glow": true,
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.165U"
           ]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.186U"
           ]
         },
@@ -203,28 +203,28 @@
           "name": "Signal Yellow",
           "hex": "ffd700",
           "glow": true,
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.1365U"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.430U"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.285U"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "A.3DPLN0.175.B1KTRU.000C"
           ]
         }
@@ -256,14 +256,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "A.3DPA0.175.B1KTRU.419C"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "A.3DPA0.175.B1KTRU.001C"
           ]
         }
@@ -295,7 +295,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "A.3DPA10CF1.175.B1KTRU.419C"
           ]
         }

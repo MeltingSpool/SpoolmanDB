@@ -790,7 +790,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [

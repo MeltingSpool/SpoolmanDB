@@ -27,21 +27,21 @@
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "codes": [
+          "sku": [
             "abs-winkle-filament-glacier-white-0250-kg-175-mm"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "abs-winkle-filament-0250-kg-175-mm-jet-black"
           ]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "codes": [
+          "sku": [
             "abs-winkle-filament-0250-kg-175-mm-natural"
           ]
         }
@@ -73,21 +73,21 @@
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "codes": [
+          "sku": [
             "asa-winkle-filament-0250-kg-175-mm-ash-gray"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "asa-winkle-filament-0250-kg-175-mm-jet-black"
           ]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "codes": [
+          "sku": [
             "asa-winkle-filament-0250-kg-175-mm-natural"
           ]
         }
@@ -158,7 +158,7 @@
         {
           "name": "Carbon Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "winkle-carbon-fiber-petg-filament-175-mm-0300-kg-carbon-black"
           ]
         }
@@ -192,98 +192,98 @@
         {
           "name": "Amber",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "winkle-crystal-petg-filament-175-mm-0300-kg-amber"
           ]
         },
         {
           "name": "Aquamarine blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "winkle-crystal-petg-filament-175-mm-0300-kg-aquamarine-blue"
           ]
         },
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-ash-gray-0300-kg"
           ]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "rpetg-filament-en13501-1-fr-winkle-175-mm-1-kg-black"
           ]
         },
         {
           "name": "Deep Mauve",
           "hex": "e0b0ff",
-          "codes": [
+          "sku": [
             "winkle-crystal-petg-filament-175-mm-0300-kg-deep-mauve"
           ]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-0300-kg-devil-red"
           ]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-glacier-white-175-mm-0300-kg"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-jet-black-0300-kg"
           ]
         },
         {
           "name": "Lemon Yellow",
           "hex": "fff44f",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-0300-kg-lemon-yellow"
           ]
         },
         {
           "name": "Lime",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "winkle-crystal-petg-filament-175-mm-0300-kg-lime"
           ]
         },
         {
           "name": "Pine Green",
           "hex": "01796f",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-0300-kg-pine-green"
           ]
         },
         {
           "name": "Random Color",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "winkle-recycled-petg-filament-175-mm-0300-kg-random-color"
           ]
         },
         {
           "name": "Royal Blue",
           "hex": "4169e1",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-0300-kg-royal-blue"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-0300-kg-silver"
           ]
         },
@@ -291,14 +291,14 @@
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "codes": [
+          "sku": [
             "winkle-petg-filament-175-mm-transparent-0300-kg"
           ]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "rpetg-filament-en13501-1-fr-winkle-175-mm-1-kg-white"
           ]
         },
@@ -361,322 +361,322 @@
         {
           "name": "Alien Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "glow-winkle-hd-pla-glow-winkle-filament-175-mm-0300-kg-alien-green"
           ]
         },
         {
           "name": "Army Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-army-green"
           ]
         },
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-ash-gray-0300-kg"
           ]
         },
         {
           "name": "Avocado Green",
           "hex": "568203",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-avocado-green-0300-kg"
           ]
         },
         {
           "name": "BLUE GRANITE",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-blue-granite"
           ]
         },
         {
           "name": "BRICK",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-brick"
           ]
         },
         {
           "name": "Banana Yellow",
           "hex": "fdd835",
-          "codes": [
+          "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-banana-yellow"
           ]
         },
         {
           "name": "Beige",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-beige"
           ]
         },
         {
           "name": "Blue Night",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-blue-night"
           ]
         },
         {
           "name": "Brown Acacia",
           "hex": "a0522d",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-brown-acacia"
           ]
         },
         {
           "name": "CONCRETE",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-concrete"
           ]
         },
         {
           "name": "Canary Yellow",
           "hex": "ffef00",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-canary-yellow-0300-kg"
           ]
         },
         {
           "name": "Cloud blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-cloud-blue"
           ]
         },
         {
           "name": "Copper",
           "hex": "b87333",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-copper"
           ]
         },
         {
           "name": "Coral",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-coral"
           ]
         },
         {
           "name": "Cotton Candy Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-cotton-candy-pink"
           ]
         },
         {
           "name": "Dark Bronze",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "winkle-interference-hd-pla-filament-175-mm-0300-kg-dark-bronze"
           ]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-devil-red"
           ]
         },
         {
           "name": "Ebony Brown",
           "hex": "3d2314",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-ebony-brown"
           ]
         },
         {
           "name": "Ecotisa Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-ecotisa-green"
           ]
         },
         {
           "name": "Electric Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "winkle-fluorescent-hd-pla-fluorescent-pla-filament-175-mm-0300-kg-electric-green"
           ]
         },
         {
           "name": "Electric Orange",
           "hex": "f57c00",
-          "codes": [
+          "sku": [
             "winkle-fluorescent-hd-pla-fluorescent-pla-filament-175-mm-0300-kg-electric-orange"
           ]
         },
         {
           "name": "Electric Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "winkle-fluorescent-hd-pla-fluorescent-pla-filament-175-mm-0300-kg-electric-pink"
           ]
         },
         {
           "name": "Electric Yellow",
           "hex": "fdd835",
-          "codes": [
+          "sku": [
             "winkle-fluorescent-hd-pla-fluorescent-pla-filament-175-mm-0300-kg-electric-yellow"
           ]
         },
         {
           "name": "Emerald Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "winkle-interference-hd-pla-filament-175-mm-0300-kg-emerald-green"
           ]
         },
         {
           "name": "Galaxy Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-galaxy-black"
           ]
         },
         {
           "name": "Galaxy Blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "winkle-interference-hd-pla-filament-175-mm-0300-kg-galaxy-blue"
           ]
         },
         {
           "name": "Ghost white",
           "hex": "f8f8ff",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-1-kg-ghost-white"
           ]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-glacier-white-175-mm-0300-kg"
           ]
         },
         {
           "name": "Gold",
           "hex": "daa520",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-gold"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-jet-black-0300-kg"
           ]
         },
         {
           "name": "Mahogany Brown",
           "hex": "6d2e1f",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-mahogany-brown"
           ]
         },
         {
           "name": "Marble",
           "hex": "e8e4df",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-marble"
           ]
         },
         {
           "name": "Mauve",
           "hex": "e0b0ff",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-mauve"
           ]
         },
         {
           "name": "Mother-of-pearl",
           "hex": "f0e6d8",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-mother-of-pearl"
           ]
         },
         {
           "name": "Nemo Orange",
           "hex": "ff6600",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-nemo-orange"
           ]
         },
         {
           "name": "Pacific Blue",
           "hex": "1e90ff",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-pacific-blue"
           ]
         },
         {
           "name": "Pink Bubblegum",
           "hex": "ff85a2",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-pink-bubblegum"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-purple"
           ]
         },
         {
           "name": "Purple Winkle",
           "hex": "9966cc",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-purple-winkle"
           ]
         },
         {
           "name": "QUARTZ",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-quartz"
           ]
         },
         {
           "name": "Royal Blue",
           "hex": "4169e1",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-royal-blue"
           ]
         },
         {
           "name": "Sand",
           "hex": "c2b280",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-sand"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-silver"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-0300-kg-sky-blue"
           ]
         },
         {
           "name": "Soft Lilac",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-soft-lilac"
           ]
         },
@@ -684,35 +684,35 @@
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "codes": [
+          "sku": [
             "hd-winkle-pla-filament-175-mm-transparent-0300-kg"
           ]
         },
         {
           "name": "Turmeric Yellow",
           "hex": "fdd835",
-          "codes": [
+          "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-turmeric-yellow"
           ]
         },
         {
           "name": "Turquoise Blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-turquoise-blue"
           ]
         },
         {
           "name": "Violet Agate",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "winkle-interference-hd-pla-filament-175-mm-0300-kg-violet-agate"
           ]
         },
         {
           "name": "YELLOW MARBLE",
           "hex": "fdd835",
-          "codes": [
+          "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-yellow-marble"
           ]
         }
@@ -745,49 +745,49 @@
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-175-mm-1-kg-ash-gray"
           ]
         },
         {
           "name": "Avocado Green",
           "hex": "568203",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-175-mm-1-kg-avocado-green"
           ]
         },
         {
           "name": "Canary Yellow",
           "hex": "ffef00",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-175-mm-1-kg-canary-yellow"
           ]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-175-mm-1-kg-devil-red"
           ]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-glacier-white-175-mm-1-kg"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-175-mm-1-kg-jet-black"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "codes": [
+          "sku": [
             "pla-high-speed-winkle-filament-175-mm-1-kg-sky-blue"
           ]
         }
@@ -825,77 +825,77 @@
         {
           "name": "Irish green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-irish-green"
           ]
         },
         {
           "name": "King Gold",
           "hex": "daa520",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-king-gold"
           ]
         },
         {
           "name": "Mercury Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-mercury-silver"
           ]
         },
         {
           "name": "Old Copper",
           "hex": "b87333",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-old-copper"
           ]
         },
         {
           "name": "Ruby Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-ruby-pink"
           ]
         },
         {
           "name": "Ruby Red",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-ruby-red"
           ]
         },
         {
           "name": "Smile Blue by Maria",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-1-kg-smile-blue-by-maria"
           ]
         },
         {
           "name": "Snow White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-snow-white"
           ]
         },
         {
           "name": "Steel Blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-steel-blue"
           ]
         },
         {
           "name": "White Gold",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "silk-winkle-pla-filament-175-mm-0300-kg-white-gold"
           ]
         },
         {
           "name": "Yellow-Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "pla-silk-tricolor-winkle-pla-filament-175-mm-1kg-175-mm-1-kg-yellow-green"
           ]
         }
@@ -928,21 +928,21 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "pla-ul94-v0-winkle-filament-175-mm-0750-kg-black"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "pla-ul94-v0-winkle-filament-175-mm-0750-kg-gray"
           ]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "pla-ul94-v0-winkle-filament-175-mm-0750-kg-white"
           ]
         }
@@ -980,112 +980,112 @@
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "codes": [
+          "sku": [
             "pla-850-winkle-filament-175-mm-ash-gray-0300-kg"
           ]
         },
         {
           "name": "Avocado Green",
           "hex": "568203",
-          "codes": [
+          "sku": [
             "pla-pro-winkle-filament-175-mm-avocado-green-0300-kg"
           ]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "tough-winkle-pla-filament-175-mm-0300-kg-black"
           ]
         },
         {
           "name": "Canary Yellow",
           "hex": "ffef00",
-          "codes": [
+          "sku": [
             "pla-pro-winkle-filament-175-mm-canary-yellow-0300-kg"
           ]
         },
         {
           "name": "Cobalt Blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "mate-winkle-pla-filament-175-mm-1-kg-cobalt-blue"
           ]
         },
         {
           "name": "Cream White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "mate-winkle-pla-filament-175-mm-1-kg-cream-white"
           ]
         },
         {
           "name": "Dark Blue",
           "hex": "1b4e9b",
-          "codes": [
+          "sku": [
             "tough-winkle-pla-filament-175-mm-0300-kg-dark-blue"
           ]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "pla-pro-winkle-filament-175-mm-0300-kg-devil-red"
           ]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "codes": [
+          "sku": [
             "pla-850-winkle-filament-glacier-white-175-mm-0300-kg"
           ]
         },
         {
           "name": "Graphite Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "mate-winkle-pla-filament-175-mm-1-kg-graphite-black"
           ]
         },
         {
           "name": "Iron Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "tough-winkle-pla-filament-175-mm-0300-kg-iron-gray"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "pla-850-winkle-filament-175-mm-jet-black-0300-kg"
           ]
         },
         {
           "name": "Maple",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "wood-winkle-pla-filament-175-mm-0300-kg-maple"
           ]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "codes": [
+          "sku": [
             "tough-winkle-pla-filament-175-mm-natural-0300-kg"
           ]
         },
         {
           "name": "Pacific Blue",
           "hex": "1e90ff",
-          "codes": [
+          "sku": [
             "pla-pro-winkle-filament-175-mm-0300-kg-pacific-blue"
           ]
         },
         {
           "name": "Raspberry Red",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "mate-winkle-pla-filament-175-mm-1-kg-raspberry-red"
           ]
         },
@@ -1093,7 +1093,7 @@
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "codes": [
+          "sku": [
             "pla-850-winkle-filament-175-mm-1-kg-transparent"
           ]
         },
@@ -1134,21 +1134,21 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "pp-polypropylene-winkle-filament-175-mm-black-700-g"
           ]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "codes": [
+          "sku": [
             "pp-polypropylene-winkle-filament-175-mm-natural-700-g"
           ]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "pp-polypropylene-winkle-filament-175-mm-white-700-g"
           ]
         }

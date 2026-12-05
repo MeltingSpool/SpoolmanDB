@@ -33,7 +33,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "AB120200"
           ]
         },
@@ -41,7 +41,7 @@
           "name": "Dark Orange (Luminous)",
           "hex": "ff4500",
           "glow": true,
-          "codes": [
+          "sku": [
             "AB110702",
             "AB120702"
           ]
@@ -49,14 +49,14 @@
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "AB120000"
           ]
         },
         {
           "name": "Raven Black",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "AB120201"
           ]
         },
@@ -64,14 +64,14 @@
           "name": "Red (Luminous)",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "AB120301"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "AB110100",
             "AB120100"
           ]
@@ -79,7 +79,7 @@
         {
           "name": "Dark Blue (Luminous)",
           "hex": "0066D9",
-          "codes": [
+          "sku": [
             "AB110502",
             "AB120502"
           ]
@@ -87,7 +87,7 @@
         {
           "name": "Dark Green (Luminous)",
           "hex": "06B100",
-          "codes": [
+          "sku": [
             "AB110602",
             "AB120602"
           ]
@@ -95,7 +95,7 @@
         {
           "name": "Dark Yellow (Luminous)",
           "hex": "FADB24",
-          "codes": [
+          "sku": [
             "AB120402"
           ]
         }
@@ -213,7 +213,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "AC110200",
             "AC120200"
           ]
@@ -248,49 +248,49 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PH120200"
           ]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "PH120600"
           ]
         },
         {
           "name": "Light Brown",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PH121407"
           ]
         },
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "PH120000"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PH120900"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PH120100"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PH120400"
           ]
         }
@@ -328,7 +328,7 @@
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "FT110000",
             "FT120000"
           ]
@@ -337,7 +337,7 @@
           "name": "Yellow (Luminous)",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "FT120401"
           ]
         }
@@ -375,7 +375,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HP110200",
             "HP120200"
           ]
@@ -384,7 +384,7 @@
           "name": "Dark Green Luminous",
           "hex": "39ff14",
           "glow": true,
-          "codes": [
+          "sku": [
             "HP110602"
           ]
         },
@@ -392,7 +392,7 @@
           "name": "Dark Orange (Luminous)",
           "hex": "ff4500",
           "glow": true,
-          "codes": [
+          "sku": [
             "HP120702"
           ]
         },
@@ -400,7 +400,7 @@
           "name": "Dark Red Luminous",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "HP110302"
           ]
         },
@@ -408,14 +408,14 @@
           "name": "Dark Yellow Luminous",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "HP110402"
           ]
         },
         {
           "name": "Natural",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "HP110000",
             "HP120000"
           ]
@@ -423,7 +423,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "HP110100",
             "HP120100"
           ]
@@ -458,7 +458,7 @@
           "name": "Dark Yellow Luminous",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "HB120402"
           ]
         }
@@ -491,28 +491,28 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HB120200"
           ]
         },
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "HB120000"
           ]
         },
         {
           "name": "Raven Black",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "HB120201"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "HB120100"
           ]
         }
@@ -545,14 +545,14 @@
         {
           "name": "Dark Orange (Luminous)",
           "hex": "ff4500",
-          "codes": [
+          "sku": [
             "HB120702"
           ]
         },
         {
           "name": "Red (Luminous)",
           "hex": "ff1744",
-          "codes": [
+          "sku": [
             "HB120301"
           ]
         }
@@ -586,7 +586,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HG120200"
           ]
         },
@@ -594,14 +594,14 @@
           "name": "Natural Clear",
           "hex": "ffffff66",
           "translucent": true,
-          "codes": [
+          "sku": [
             "HG120000"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "HG120100"
           ]
         }
@@ -634,28 +634,28 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HL120200"
           ]
         },
         {
           "name": "Bronze Gold",
           "hex": "cd7f32",
-          "codes": [
+          "sku": [
             "HL121104"
           ]
         },
         {
           "name": "Dark Yellow",
           "hex": "cccc00",
-          "codes": [
+          "sku": [
             "HL120403"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "HL120800"
           ]
         },
@@ -663,28 +663,28 @@
           "name": "Natural Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "codes": [
+          "sku": [
             "HL120001"
           ]
         },
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "HL120000"
           ]
         },
         {
           "name": "Snow White",
           "hex": "fffafa",
-          "codes": [
+          "sku": [
             "HL120103"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "HL120400"
           ]
         },
@@ -692,7 +692,7 @@
           "name": "Yellow (Luminous)",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "HL120401"
           ]
         }
@@ -731,14 +731,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PA110200"
           ]
         },
         {
           "name": "Natural",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PA110000",
             "PA120000"
           ]
@@ -747,14 +747,14 @@
           "name": "Red (Luminous)",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "PA110301"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PA110100",
             "PA120100"
           ]
@@ -763,7 +763,7 @@
           "name": "Yellow (Luminous)",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "PA110401",
             "PA120401"
           ]
@@ -802,7 +802,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PC110200"
           ]
         },
@@ -810,7 +810,7 @@
           "name": "Natural Clear",
           "hex": "ffffff66",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PC110000",
             "PC120000"
           ]
@@ -818,7 +818,7 @@
         {
           "name": "Red",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PC110300",
             "PC120300"
           ]
@@ -826,7 +826,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PC110100",
             "PC120100"
           ]
@@ -834,7 +834,7 @@
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PC110400"
           ]
         }
@@ -872,28 +872,28 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PG120200"
           ]
         },
         {
           "name": "Choco Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "PG121402"
           ]
         },
         {
           "name": "Dark Blue",
           "hex": "003366",
-          "codes": [
+          "sku": [
             "PG120503"
           ]
         },
         {
           "name": "Dark Metallic Grey",
           "hex": "4a4a4a",
-          "codes": [
+          "sku": [
             "PG120805"
           ]
         },
@@ -901,7 +901,7 @@
           "name": "Dark Orange (Luminous)",
           "hex": "ff4500",
           "glow": true,
-          "codes": [
+          "sku": [
             "PG120702"
           ]
         },
@@ -909,7 +909,7 @@
           "name": "Dark Red Luminous",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "PG110302",
             "PG120302"
           ]
@@ -918,14 +918,14 @@
           "name": "Dark Yellow Luminous",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "PG110402"
           ]
         },
         {
           "name": "Gold",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PG121300"
           ]
         },
@@ -933,28 +933,28 @@
           "name": "Natural Clear",
           "hex": "ffffff66",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PG120000"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PG120900"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PG120100"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PG120400"
           ]
         }
@@ -987,7 +987,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PL120200",
             "PL140200"
           ]
@@ -995,28 +995,28 @@
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "PL120500"
           ]
         },
         {
           "name": "Choco Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "PL121402"
           ]
         },
         {
           "name": "Dark Green",
           "hex": "006400",
-          "codes": [
+          "sku": [
             "PL120603"
           ]
         },
         {
           "name": "Dark Metallic Grey",
           "hex": "4a4a4a",
-          "codes": [
+          "sku": [
             "PL120805"
           ]
         },
@@ -1024,28 +1024,28 @@
           "name": "Dark Orange (Luminous)",
           "hex": "ff4500",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120702"
           ]
         },
         {
           "name": "Dark Sky Blue",
           "hex": "4169e1",
-          "codes": [
+          "sku": [
             "PL120514"
           ]
         },
         {
           "name": "Dark Yellow",
           "hex": "cccc00",
-          "codes": [
+          "sku": [
             "PL120403"
           ]
         },
         {
           "name": "Gray",
           "hex": "D6D7D8",
-          "codes": [
+          "sku": [
             "PL120800"
           ]
         },
@@ -1053,35 +1053,35 @@
           "name": "Green (Luminous)",
           "hex": "39ff14",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120601"
           ]
         },
         {
           "name": "Hot Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "PL121501"
           ]
         },
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "PL120000"
           ]
         },
         {
           "name": "Olive Gold",
           "hex": "bdb76b",
-          "codes": [
+          "sku": [
             "PL121308"
           ]
         },
         {
           "name": "Pink",
           "hex": "ffc0cb",
-          "codes": [
+          "sku": [
             "PL121500"
           ]
         },
@@ -1089,7 +1089,7 @@
           "name": "Red (Luminous)",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120301",
             "PL140301"
           ]
@@ -1097,28 +1097,28 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PL120901"
           ]
         },
         {
           "name": "Snow White",
           "hex": "fffafa",
-          "codes": [
+          "sku": [
             "PL120103"
           ]
         },
         {
           "name": "Terracotta Brown",
           "hex": "e2725b",
-          "codes": [
+          "sku": [
             "PL121401"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PL120400"
           ]
         },
@@ -1126,7 +1126,7 @@
           "name": "Yellow (Fluorescent)",
           "hex": "ccff00",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120410"
           ]
         },
@@ -1134,7 +1134,7 @@
           "name": "Yellow (Luminous)",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120401"
           ]
         },
@@ -1175,7 +1175,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PL120200",
             "PL140200"
           ]
@@ -1183,28 +1183,28 @@
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "PL120500"
           ]
         },
         {
           "name": "Choco Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "PL121402"
           ]
         },
         {
           "name": "Dark Green",
           "hex": "006400",
-          "codes": [
+          "sku": [
             "PL120603"
           ]
         },
         {
           "name": "Dark Metallic Grey",
           "hex": "4a4a4a",
-          "codes": [
+          "sku": [
             "PL120805"
           ]
         },
@@ -1212,28 +1212,28 @@
           "name": "Dark Orange (Luminous)",
           "hex": "ff4500",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120702"
           ]
         },
         {
           "name": "Dark Sky Blue",
           "hex": "4169e1",
-          "codes": [
+          "sku": [
             "PL120514"
           ]
         },
         {
           "name": "Dark Yellow",
           "hex": "cccc00",
-          "codes": [
+          "sku": [
             "PL120403"
           ]
         },
         {
           "name": "Gray",
           "hex": "D6D7D8",
-          "codes": [
+          "sku": [
             "PL120800"
           ]
         },
@@ -1241,35 +1241,35 @@
           "name": "Green (Luminous)",
           "hex": "39ff14",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120601"
           ]
         },
         {
           "name": "Hot Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "PL121501"
           ]
         },
         {
           "name": "Natural White",
           "hex": "f5f5dc",
-          "codes": [
+          "sku": [
             "PL120000"
           ]
         },
         {
           "name": "Olive Gold",
           "hex": "bdb76b",
-          "codes": [
+          "sku": [
             "PL121308"
           ]
         },
         {
           "name": "Pink",
           "hex": "ffc0cb",
-          "codes": [
+          "sku": [
             "PL121500"
           ]
         },
@@ -1277,7 +1277,7 @@
           "name": "Red (Luminous)",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120301",
             "PL140301"
           ]
@@ -1285,28 +1285,28 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PL120901"
           ]
         },
         {
           "name": "Snow White",
           "hex": "fffafa",
-          "codes": [
+          "sku": [
             "PL120103"
           ]
         },
         {
           "name": "Terracotta Brown",
           "hex": "e2725b",
-          "codes": [
+          "sku": [
             "PL121401"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PL120400"
           ]
         },
@@ -1314,7 +1314,7 @@
           "name": "Yellow (Fluorescent)",
           "hex": "ccff00",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120410"
           ]
         },
@@ -1322,7 +1322,7 @@
           "name": "Yellow (Luminous)",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "PL120401"
           ]
         },
@@ -1406,14 +1406,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PU110200"
           ]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "codes": [
+          "sku": [
             "PU110500",
             "PU120500"
           ]
@@ -1422,7 +1422,7 @@
           "name": "Orange (Luminous)",
           "hex": "ff6600",
           "glow": true,
-          "codes": [
+          "sku": [
             "PU110701",
             "PU120701"
           ]
@@ -1430,7 +1430,7 @@
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "PU110900",
             "PU120900"
           ]
@@ -1438,14 +1438,14 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "PU120100"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "PU110400",
             "PU120400"
           ]
@@ -1480,35 +1480,35 @@
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TE110800"
           ]
         },
         {
           "name": "Orange",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TE110700"
           ]
         },
         {
           "name": "Red",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TE110300"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "TE110900"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "TE110400"
           ]
         }
@@ -1541,35 +1541,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TU110200"
           ]
         },
         {
           "name": "Orange",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TU110700"
           ]
         },
         {
           "name": "Red",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "TU110300"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "TU110100"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "codes": [
+          "sku": [
             "TU110400"
           ]
         }
@@ -1607,14 +1607,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TP120200"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "TP110100"
           ]
         },
@@ -1622,7 +1622,7 @@
           "name": "Yellow (Luminous)",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "TP110401"
           ]
         }
@@ -1660,21 +1660,21 @@
         {
           "name": "Dark Ash",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PL121012"
           ]
         },
         {
           "name": "Mahogany",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PL121011"
           ]
         },
         {
           "name": "Natural Wood",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PL111000",
             "PL121000"
           ]

@@ -11,9 +11,9 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.duplicate_catalog import (candidate_groups, catalog_digest, catalog_records,
+from scripts.lib.duplicate_catalog import (candidate_groups, catalog_digest, catalog_records,
                                        confirmed_nonduplicates, git_output, normalize_name)
-from scripts.retired_ids import load_contract
+import json
 
 
 def brand_filename(brand):
@@ -35,7 +35,7 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
     records = [row for row in all_records if row["filename"] == filename]
     if not records:
         raise ValueError(f"brand source not found: {filename}")
-    confirmed = confirmed_nonduplicates(load_contract(None, root, "not_duplicates.json", "groups"))
+    confirmed = confirmed_nonduplicates(json.loads((root / "contracts" / "not_duplicates.json").read_text(encoding="utf-8")))
     upstream_sha, upstream_families = None, set()
     if upstream_ref:
         upstream_sha = git_output(root, "rev-parse", "--verify", f"{upstream_ref}^{{commit}}").strip()
@@ -59,14 +59,22 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
             upstream = (rec["manufacturer"], row["template"]) in upstream_families
             exception = upstream_exceptions.get(row["template"])
             if exception:
-                from scripts.retired_ids import valid_source
+                def valid_source(source):
+                    import re
+                    if not isinstance(source, str):
+                        return False
+                    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
                 if not valid_source(exception.get("source")) or not exception.get("reason"):
                     raise ValueError("upstream-name exception requires manufacturer evidence and reason")
             has_prefix = row["template"].casefold().startswith(rec["manufacturer"].casefold() + " ")
             official = official_names.get(row["template"])
             official_match = False
             if official:
-                from scripts.retired_ids import valid_source
+                def valid_source(source):
+                    import re
+                    if not isinstance(source, str):
+                        return False
+                    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
                 if not isinstance(official, dict) or not valid_source(official.get("source")) or not isinstance(official.get("name"), str):
                     raise ValueError("official name comparison requires manufacturer source")
                 official_match = official_line_tokens(row["line"], rec["manufacturer"], rec["material"]) == official_line_tokens(official["name"], rec["manufacturer"], rec["material"])
@@ -106,18 +114,17 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
 
 
 def audit_all(root):
-    from scripts.duplicate_guard import duplicate_review_state
+    from scripts.lib.duplicate_guard import duplicate_review_state
     rows = catalog_records(root)
-    current, confirmed, pending = duplicate_review_state(root, rows)
+    current, confirmed = duplicate_review_state(root, rows)
     groups = []
     for gid, members in sorted(current.items()):
-        status = "NOT_DUPLICATE" if gid in confirmed else "OWNER_PENDING" if gid in pending else "UNRESOLVED"
+        status = "NOT_DUPLICATE" if gid in confirmed else "UNRESOLVED"
         groups.append({"group_id": gid, "status": status,
                        "ids": sorted(row["record"]["id"] for row in members),
                        "sources": sorted({row["filename"] for row in members})})
     summary = {"sources": len(list((Path(root) / "filaments").glob("*.json"))), "records": len(rows),
-               "candidates": len(groups), "not_duplicates": sum(g["status"] == "NOT_DUPLICATE" for g in groups),
-               "owner_pending": sum(g["status"] == "OWNER_PENDING" for g in groups),
+               "candidates": len(groups),                "not_duplicates": sum(g["status"] == "NOT_DUPLICATE" for g in groups),
                "unresolved": sum(g["status"] == "UNRESOLVED" for g in groups)}
     return {"version": 1, "scope": "ENTIRE catalog", "digest": catalog_digest(root), "summary": summary, "groups": groups}
 
@@ -133,10 +140,50 @@ def markdown_report(report):
         if group["rule4_cartesian_warning"]:
             lines += ["WARNING: " + group["rule4_cartesian_warning"]["message"],
                       "```json", json.dumps(group["rule4_cartesian_warning"]["definitions"], indent=2), "```", ""]
-        lines += [f"- `{record['id']}` — {record['name']} / {record['weight']} g / {record['diameter']} mm / {record['spool_type']} / refill={record['is_refill']} / upstream={record['upstream']}" for record in group["records"]]
+        lines += [f"- `{record['id']}` — {record['name']} / {record['weight']} g / {record['diameter']} mm / {record['spool_type']} / refill={record['spool_type'] == 'refill'} / upstream={record['upstream']}" for record in group["records"]]
         lines += ["", "Proposed retirements: `" + json.dumps(group["proposed_retirements"], ensure_ascii=False) + "`", "",
                   "Metadata conflicts (older values/evidence retained here; unresolved by default):", "```json", json.dumps(group["metadata_conflicts"], ensure_ascii=False, indent=2), "```", "", group["notes"], ""]
     return "\n".join(lines) + "\n"
+
+
+def console_output(report):
+    if "summary" in report:
+        summary = report["summary"]
+        groups = report["groups"]
+        not_dup_count = sum(g["status"] == "NOT_DUPLICATE" for g in groups)
+        unresolved_count = sum(g["status"] == "UNRESOLVED" for g in groups)
+        lines = []
+        lines.append("Checking duplicates...")
+        lines.append(f"{summary['candidates']} candidates found")
+        if not_dup_count:
+            lines.append("")
+            lines.append(f"{not_dup_count} candidates marked as not-duplicates")
+            for g in groups:
+                if g["status"] == "NOT_DUPLICATE":
+                    ids_str = " → ".join(g["ids"])
+                else:
+                    ids_str = ", ".join(g["ids"])
+                lines.append(f"=> {ids_str}")
+            lines.append("")
+        if unresolved_count > 0:
+            lines.append(f"ERROR: {unresolved_count} candidates unresolved")
+        else:
+            lines.append(f"✓ No unresolved duplicates")
+        return "\n".join(lines)
+    brand = report["brand"]
+    upstream = report["upstream_sha"] or "not provided; upstream preference unresolved"
+    snapshot = report["digest"]
+    groups = report["groups"]
+    lines = []
+    lines.append(f"Duplicate audit: {brand}")
+    lines.append(f"Upstream: {upstream}")
+    lines.append(f"Snapshot: {snapshot}")
+    lines.append("")
+    lines.append("Unconfirmed candidates — no retirement authorization.")
+    for g in groups:
+        ids_str = ", ".join(g["ids"])
+        lines.append(f"- {g['group_id']}: {g['status']} — {ids_str}")
+    return "\n".join(lines)
 
 
 def main():
@@ -165,7 +212,7 @@ def main():
                     raise ValueError(f"report already exists: {path}")
                 path.write_text(content, encoding="utf-8")
         else:
-            print(json.dumps(report, indent=2, ensure_ascii=False))
+            print(console_output(report))
         if args.all and report["summary"]["unresolved"]:
             parser.exit(1)
     except (ValueError, OSError, KeyError) as exc:

@@ -1,6 +1,6 @@
 ---
 name: "⚠️ Report Data Error / Update"
-about: Report incorrect data, wrong color codes, outdated links, or typos in the database.
+about: Report incorrect data, color codes, links, or names.
 title: "[Data Error] "
 labels: ["bug", "data-error"]
 assignees: []

@@ -12,7 +12,6 @@ class SpoolType(StrEnum):
     CARDBOARD = "cardboard"
     METAL = "metal"
     REFILL = "refill"
-    UNKNOW = "unknow"
 
 
 class Finish(StrEnum):
@@ -40,8 +39,6 @@ class Weight(TypedDict):
     weight: float
     spool_weight: NotRequired[float]
     spool_type: NotRequired[SpoolType | None]
-    legacy_id_spool_type: NotRequired[SpoolType | None]
-    is_refill: NotRequired[bool]
 
 
 class Color(TypedDict):
@@ -59,9 +56,8 @@ class Color(TypedDict):
     country_of_origin: NotRequired[str]
     sds_url: NotRequired[str]
     tds_url: NotRequired[str]
-    codes: NotRequired[list[str]]
+    sku: NotRequired[list[str]]
     eans: NotRequired[list[str]]
-    eans_refill: NotRequired[list[str]]
 
 
 class Filament(TypedDict):
@@ -92,51 +88,29 @@ SPOOL_TYPE_MAP = {
     SpoolType.CARDBOARD: "c",
     SpoolType.METAL: "m",
     SpoolType.REFILL: "r",
-    SpoolType.UNKNOW: "u",
 }
 
-SPOOLMAN_SPOOL_TYPES = {
+COMPILED_SPOOL_TYPES = {
     SpoolType.PLASTIC,
     SpoolType.CARDBOARD,
     SpoolType.METAL,
+    SpoolType.REFILL,
     "plastic",
     "cardboard",
     "metal",
-}
-
-LEGACY_NULL_SPOOL_TYPES = {
-    SpoolType.REFILL,
-    SpoolType.UNKNOW,
     "refill",
-    "unknow",
-    "unknown",
 }
 
 
-def normalize_spool_type_for_spoolman(
+def normalize_spool_type(
     spool_type: SpoolType | str | None,
 ) -> str | None:
-    """Normalize source metadata to Spoolman's strict public spool material enum."""
-    if spool_type is None or spool_type in LEGACY_NULL_SPOOL_TYPES:
+    """Normalize source metadata to the published spool_type representation."""
+    if spool_type is None:
         return None
-    if spool_type in SPOOLMAN_SPOOL_TYPES:
+    if spool_type in COMPILED_SPOOL_TYPES:
         return str(spool_type)
     raise ValueError(f"Unsupported source spool_type: {spool_type!r}")
-
-
-def resolve_is_refill(
-    spool_type: SpoolType | str | None,
-    explicit_is_refill: bool | None,
-) -> bool:
-    """Resolve refill packaging while accepting the legacy source sentinel."""
-    legacy_is_refill = spool_type in (SpoolType.REFILL, "refill")
-
-    if explicit_is_refill is False and legacy_is_refill:
-        raise ValueError("spool_type 'refill' conflicts with is_refill false")
-    if explicit_is_refill is True and spool_type not in (None, SpoolType.REFILL, "refill"):
-        raise ValueError("is_refill true cannot have another spool_type")
-
-    return legacy_is_refill if explicit_is_refill is None else explicit_is_refill
 
 
 def generate_id(
@@ -147,18 +121,13 @@ def generate_id(
     weight: float,
     diameter: float,
     spool_type: SpoolType | str | None,
-    is_refill: bool = False,
 ) -> str:
     """Generates a unique ID for the given filament data."""
     # Remove any non-ascii from name
     name = name.encode("ascii", "ignore").decode()
     weight_s = f"{weight:.0f}"
     diameter_s = f"{diameter:.2f}".replace(".", "")
-    # Preserve the historical refill suffix for both legacy and explicit refill metadata.
-    spool_key = SpoolType.REFILL if is_refill else spool_type
-    # Handle the defensive "unknown" string mapped to None ID suffix.
-    spool_key = None if spool_key == "unknown" else spool_key
-    spooltype_s = SPOOL_TYPE_MAP[spool_key]
+    spooltype_s = SPOOL_TYPE_MAP[spool_type]
     return f"{manufacturer.lower()}_{material.lower()}_{name.lower()}_{weight_s}_{diameter_s}_{spooltype_s}".replace(
         " ", ""
     )
@@ -189,16 +158,9 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
     for weight_obj in weights:
         weight = weight_obj["weight"]
         spool_weight = weight_obj.get("spool_weight", None)
-        spool_type = weight_obj.get("spool_type", None)
-        id_spool_type = (
-            weight_obj["legacy_id_spool_type"]
-            if "legacy_id_spool_type" in weight_obj
-            else spool_type
-        )
-        is_refill = resolve_is_refill(
-            spool_type,
-            weight_obj.get("is_refill", None),
-        )
+        if "is_refill" in weight_obj:
+            raise ValueError("is_refill is no longer supported; use spool_type 'refill'")
+        spool_type = normalize_spool_type(weight_obj.get("spool_type", None))
 
         for diameter in diameters:
             for color_obj in colors:
@@ -214,9 +176,8 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                 color_pattern = color_obj.get("pattern", None)
                 color_translucent = color_obj.get("translucent", None)
                 color_glow = color_obj.get("glow", None)
-                color_codes = color_obj.get("codes", None)
+                color_sku = color_obj.get("sku", None)
                 color_eans = color_obj.get("eans", None)
-                color_eans_refill = color_obj.get("eans_refill", None)
 
                 if color_fill is None:
                     color_fill = fill
@@ -260,15 +221,13 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     )
 
                 yield {
-                    # We pass the original source spool_type to generate_id to maintain public ID stability.
                     "id": generate_id(
                         manufacturer=manufacturer,
                         name=formatted_name,
                         material=material,
                         weight=weight,
                         diameter=diameter,
-                        spool_type=id_spool_type,
-                        is_refill=is_refill,
+                        spool_type=spool_type,
                     ),
                     "manufacturer": manufacturer,
                     "name": output_name,
@@ -276,10 +235,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "density": density,
                     "weight": weight,
                     "spool_weight": spool_weight,
-                    # Emitted compiled field is normalized to Spoolman's public schema contract.
-                    "spool_type": normalize_spool_type_for_spoolman(spool_type),
-                    # Community metadata remains explicit even though Spoolman ignores extra fields.
-                    "is_refill": is_refill,
+                    "spool_type": spool_type,
                     "diameter": diameter,
                     "color_hex": color_hex,
                     "color_hexes": color_hexes,
@@ -294,9 +250,8 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "pattern": color_pattern,
                     "translucent": color_translucent,
                     "glow": color_glow,
-                    "codes": color_codes,
+                    "sku": color_sku,
                     "eans": color_eans,
-                    "eans_refill": color_eans_refill,
                     "country_of_origin": country_of_origin,
                     "sds_url": sds_url,
                     "tds_url": tds_url,

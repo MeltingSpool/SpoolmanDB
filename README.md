@@ -1,52 +1,78 @@
-# SpoolmanDB by MeltingSpool
+# MeltingSpool's SpoolmanDB
 
 [![Build](https://github.com/MeltingSpool/SpoolmanDB/actions/workflows/build.yml/badge.svg)](https://github.com/MeltingSpool/SpoolmanDB/actions/workflows/build.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-2ea44f.svg)](CONTRIBUTING.md)
 
-An independent, community-maintained filament catalog that complements [Donkie/SpoolmanDB](https://github.com/Donkie/SpoolmanDB). Browse colors and materials, inspect technical documents, and use the published database with [Spoolman](https://github.com/Donkie/Spoolman).
+An independent, community-maintained catalog of 3D-printing filament, compatible with [Spoolman](https://github.com/Donkie/Spoolman).
 
-[**Open the Explorer →**](https://meltingspool.github.io/SpoolmanDB/#explorer) · [Contribute data](CONTRIBUTING.md) · [Compatibility](docs/UPSTREAM_COMPATIBILITY.md) · [Data policy](POLICY.md)
+## Using the Database
 
-## Use with Spoolman
+### Use with Spoolman
 
-1. Browse the [catalog](https://meltingspool.github.io/SpoolmanDB/#explorer) and check the product and packaging you need.
-2. Set this environment variable in your Spoolman server configuration (for Docker Compose, under your existing service's `environment`):
+To use the database with Spoolman, simply add a couple of lines to your configuration files:
 
-   ```yaml
-   EXTERNAL_DB_URL: https://meltingspool.github.io/SpoolmanDB/
-   ```
+#### Docker Install
 
-3. Restart/recreate your Spoolman service with that configuration, then use its external filament picker. The URL is the **directory**, including the trailing slash; Spoolman requests the JSON files beneath it.
+Add the following lines to the `environment` variable of the `docker-compose.yml`:
 
-The Explorer's copy button only copies the URL. It cannot configure or access your Spoolman server. See [Spoolman's configuration example](https://github.com/Donkie/Spoolman/blob/master/.env.example) for sync settings.
+```yaml
+- EXTERNAL_DB_URL=https://meltingspool.github.io/SpoolmanDB/
+- EXTERNAL_DB_NAME=EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
+```
 
-## Explore the catalog
+Then, run `docker compose up -d` to apply the changes.
 
-![Explorer showing Sunlu PETG 2.0 variants](docs/assets/explorer/after-desktop.png)
+#### Standalone Install
 
-- Browse responsive product cards or switch to a comparison table; open details with the keyboard.
-- Share a filtered search or link to an individual variant.
-- Search by manufacturer, material, color, product code or EAN.
-- Compare diameter, net weight and packaging; missing values remain visible.
-- Follow available TDS/SDS references and inspect the source schemas.
-- Use Analytics for catalog coverage and Contributor Tools to find the right source file.
+Add the following lines to the end of the `.env` file:
 
-Data completeness describes which fields are present. It does **not** certify a product, measurement or printing profile.
+```sh
+EXTERNAL_DB_URL=https://meltingspool.github.io/SpoolmanDB/
+EXTERNAL_DB_NAME=EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
+```
 
-## Data you can review
+Then, run `sudo systemctl restart Spoolman`.
 
-We prefer manufacturer product pages, technical documents and recorded measurements. Unknown density, colors, identifiers and spool tare must not be invented. A catalog entry is reference data; check the exact package and manufacturer's current guidance.
+### Web-Based Explorer
 
-Historical public IDs are protected by a baseline gate. Extensions beyond upstream include document links, product identifiers and refill metadata. Some fields are supported by upstream SpoolmanDB but are not consumed by the Spoolman application. [Read the field compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).
+Not using Spoolman? No problem! Access the complete filament database via the web explorer.
 
-For integrations that store public IDs, consult the [retired-ID registry](https://meltingspool.github.io/SpoolmanDB/retired_ids.json). The [Polymaker migration](docs/audits/2026-11-25-polymaker-rename.md) renamed 1,046 IDs without changing materials or packaging. The [AzureFilm pilot](docs/audits/2026-11-23-azurefilm-reclassification.md) was a separate material correction. Spoolman keeps existing local spool data but does not follow these mappings automatically.
+[**Open the Explorer**](https://meltingspool.github.io/SpoolmanDB/#explorer)
+
+![Explorer showing Sunlu PETG 2.0 variants](./explorer.png)
+
+- Search and filter products, colors, materials, codes, and EAN/GTIN values.
+- Compare weights, diameters, spool types, and identifiers.
+- Open variant links or share filtered searches.
+- Follow available TDS/SDS links.
+- Review missing metadata and catalog coverage.
+
+_Completeness indicates available fields only. It does not certify a product or printing profile._
+
+### Other Programs
+
+If you'd like to access the data programmatically, you can fetch the compiled filaments list via the following URL:
+
+```
+https://meltingspool.github.io/SpoolmanDB/filaments.json
+```
+
+A list of materials is also available:
+
+```
+https://meltingspool.github.io/SpoolmanDB/materials.json
+```
+
+> [!NOTE]
+> The published data is not covered under semantic versioning and properties may change at any time. Compatibility with Spoolman is always guaranteed, but we recommend keeping a local copy of these files with regression tests if properties change.
 
 ## Current snapshot
 
-* **Published records**: 51,339
-
+<!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
+- **Published records**: 51,339
+
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 489 |
@@ -57,7 +83,7 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | Source filaments with country of origin | 8,319 |
 | Source filaments with TDS/product links | 5,286 |
 | Source filaments with SDS links | 1,755 |
-| Manufacturer product code/ID entries | 12,880 |
+| Manufacturer SKU/identifier entries | 12,880 |
 | EAN/GTIN entries | 2,764 |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
@@ -69,58 +95,28 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type: plastic` | 8,967 |
 | `spool_type: cardboard` | 2,659 |
 | `spool_type: metal` | 0 |
-| `spool_type: refill` (legacy) | 234 |
-| `spool_type: unknow` (legacy) | 16 |
-| `spool_type: null` | 0 |
-| `spool_type` omitted | 340 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 274 |
+| `spool_type: refill` | 274 |
+| `spool_type` undefined | 316 |
 <!-- readme-snapshot:end -->
+<!-- prettier-ignore-end -->
 
-Counts describe repository source data. The live site reflects the latest deployed main commit; a draft branch is not deployed.
+Counts are generated from repository source data.
+
+## Data Coverage
+
+The data available in this repository is a superet of SpoolmanDB's available data. It includes all the fields that SpoolmanDB exposes and some more; see the [compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).
 
 ## Contribute
 
-[Report missing or incorrect data](https://github.com/MeltingSpool/SpoolmanDB/issues/new/choose), or send a focused manufacturer PR with source evidence. Start with [CONTRIBUTING.md](CONTRIBUTING.md); maintainers should also read the [maintenance guide](docs/maintenance.md).
+We happily welcome contributions! Depending on your coding knowledge and how involved you wish to get, there are a few ways to do so:
 
-For local development, use Python 3.11+ and Node.js 22:
+- Open an issue and [report missing or incorrect data](https://github.com/MeltingSpool/SpoolmanDB/issues/new/choose)
+- Send a pull request to correct the data
 
-```sh
-python -m pip install -r requirements.txt
-python scripts/compile_filaments.py
-python scripts/validate.py --strict
-python scripts/compile_id_baseline.py --strict
-python -m pytest -q
-node tests/test_display_name.cjs
-node tests/test_explorer_security.cjs
-python scripts/check_spoolman_compat.py --mode stable
-python scripts/readme_snapshot.py --check
-python -m http.server 8000
-```
-
-Open `http://localhost:8000/public/` to preview the Explorer. Do not commit generated `filaments.json`. New, verified identities need safe baseline enrollment as described in the contributor guide.
-
-## Documentation
-
-| Need | Read |
-| --- | --- |
-| Source fields, schemas, compiler and repository map | [Data reference](docs/data-reference.md) |
-| IDs, evidence, packaging and review rules | [Maintenance](docs/maintenance.md) |
-| Native fields, extensions and contract checks | [Upstream compatibility](docs/UPSTREAM_COMPATIBILITY.md) |
-| Accepted imports and deferred conflicts | [Reconciliation audit](docs/audits/2026-10-30-reconciliation.md) |
-| Requested manufacturer identities and evidence gaps | [Manufacturer coverage](docs/audits/2026-10-30-manufacturer-coverage.md) |
-| Discovery, contributions and experimental Orca integration | [Roadmap](docs/roadmap.md) |
-| Tests, browser checks and review limitations | [Quality report](docs/audits/2026-10-30-quality.md) |
-| Missing evidence and reopening conditions | [Coverage backlog](docs/coverage-backlog.md) |
-| Earlier owner-approved duplicate migrations | [Migration history](docs/migration-history.md) |
-
-Published resources: [filaments.json](https://meltingspool.github.io/SpoolmanDB/filaments.json) · [materials.json](https://meltingspool.github.io/SpoolmanDB/materials.json) · [compiled schema](https://meltingspool.github.io/SpoolmanDB/filaments.compiled.schema.json).
+Please read [CONTRIBUTING.md] to learn more about the policies and procedures.
 
 ## Thanks to upstream
 
 Thank you to [Donkie](https://github.com/Donkie) for creating and maintaining Spoolman and SpoolmanDB, and to everyone who contributes data and reviews. We appreciate the collaboration on [Inslogic #297](https://github.com/Donkie/SpoolmanDB/pull/297), [country-of-origin support #283](https://github.com/Donkie/SpoolmanDB/pull/283), and the discussion of [material classification #309](https://github.com/Donkie/SpoolmanDB/issues/309).
 
 This project supports that work through focused, evidence-backed contributions. It is independently maintained and does not claim official status or endorsement.
-
-## License and policies
-
-[MIT license](LICENSE), preserved from upstream. [Terms](TERMS.md) and [data/privacy policy](POLICY.md) explain hosted resources and contribution expectations.

@@ -8,7 +8,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -26,310 +26,310 @@
         {
           "name": "Antracit RAL7016",
           "hex": "3f4548",
-          "codes": [
+          "sku": [
             "7046"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969725"
           ]
         },
         {
           "name": "Hedvábně měděná",
           "hex": "b46a45",
-          "codes": [
+          "sku": [
             "6680"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578222"
           ]
         },
         {
           "name": "Pastelově tyrkysová",
           "hex": "4aa9aa",
-          "codes": [
+          "sku": [
             "6765"
           ],
-          "eans_refill": [
+          "eans": [
             "726529850819"
           ]
         },
         {
           "name": "Pistáciová zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6770"
           ],
-          "eans_refill": [
+          "eans": [
             "07265298508642"
           ]
         },
         {
           "name": "Růžová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "7047"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969718"
           ]
         },
         {
           "name": "Stříbrná",
           "hex": "8b9194",
-          "codes": [
+          "sku": [
             "6692"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578215"
           ]
         },
         {
           "name": "Světle zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6767"
           ],
-          "eans_refill": [
+          "eans": [
             "7265298508338"
           ]
         },
         {
           "name": "Tmavě modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6764"
           ],
-          "eans_refill": [
+          "eans": [
             "07265298508024"
           ]
         },
         {
           "name": "Travnatě zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6768"
           ],
-          "eans_refill": [
+          "eans": [
             "0726529850840"
           ]
         },
         {
           "name": "Třpytivý antracit",
           "hex": "3f4548",
-          "codes": [
+          "sku": [
             "6769"
           ],
-          "eans_refill": [
+          "eans": [
             "0726529850857"
           ]
         },
         {
           "name": "Tyrkysová modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6766"
           ],
-          "eans_refill": [
+          "eans": [
             "0726529850826"
           ]
         },
         {
           "name": "Zlatá",
           "hex": "b98a32",
-          "codes": [
+          "sku": [
             "6749"
           ],
-          "eans_refill": [
+          "eans": [
             "0726529850888"
           ]
         },
         {
           "name": "Žlutá FLUO",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "7048"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969701"
           ]
         },
         {
           "name": "Armádní zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6214"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827222"
           ]
         },
         {
           "name": "Béžová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6255"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578031"
           ]
         },
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "5904"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969749"
           ]
         },
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "5907"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969756"
           ]
         },
         {
           "name": "Červená",
           "hex": "b83232",
-          "codes": [
+          "sku": [
             "5931"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827260"
           ]
         },
         {
           "name": "Citronově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6259"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578093"
           ]
         },
         {
           "name": "Čokoládově hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6256"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578048"
           ]
         },
         {
           "name": "Fialová",
           "hex": "79519b",
-          "codes": [
+          "sku": [
             "6254"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578000"
           ]
         },
         {
           "name": "Fuchsiová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6262"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578024"
           ]
         },
         {
           "name": "Levandulová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6263"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578017"
           ]
         },
         {
           "name": "Modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6170"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827215"
           ]
         },
         {
           "name": "Pastelově oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6258"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578062"
           ]
         },
         {
           "name": "Přírodní",
           "hex": "e8e8e3",
-          "codes": [
+          "sku": [
             "5914"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969787"
           ]
         },
         {
           "name": "Šedá",
           "hex": "8b9194",
-          "codes": [
+          "sku": [
             "6215"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827208"
           ]
         },
         {
           "name": "Sírově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6260"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578086"
           ]
         },
         {
           "name": "Světle hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6261"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578055"
           ]
         },
         {
           "name": "Zářivě oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6257"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578079"
           ]
         },
         {
           "name": "Zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "5932"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827246"
           ]
         }
@@ -344,7 +344,7 @@
       "weights": [
         {
           "weight": 3000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -362,20 +362,20 @@
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "6900"
           ],
-          "eans_refill": [
+          "eans": [
             "0726529850871"
           ]
         },
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6899"
           ],
-          "eans_refill": [
+          "eans": [
             "0735745926567"
           ]
         }
@@ -390,7 +390,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -408,200 +408,200 @@
         {
           "name": "Antracit",
           "hex": "3f4548",
-          "codes": [
+          "sku": [
             "7500"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827253"
           ]
         },
         {
           "name": "UV glow bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "7717"
           ],
-          "eans_refill": [
+          "eans": [
             "0735745926598"
           ]
         },
         {
           "name": "Armádní zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6182"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827291"
           ]
         },
         {
           "name": "Béžová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6452"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578147"
           ]
         },
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "5910"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969763"
           ]
         },
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "5913"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969770"
           ]
         },
         {
           "name": "Červená",
           "hex": "b83232",
-          "codes": [
+          "sku": [
             "6180"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827277"
           ]
         },
         {
           "name": "Citronově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6482"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578208"
           ]
         },
         {
           "name": "Čokoládově hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6469"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578154"
           ]
         },
         {
           "name": "Fialová",
           "hex": "79519b",
-          "codes": [
+          "sku": [
             "6484"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578116"
           ]
         },
         {
           "name": "Fuchsiová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6479"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578130"
           ]
         },
         {
           "name": "Levandulová",
           "hex": "777777",
-          "codes": [
+          "sku": [
             "6483"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578123"
           ]
         },
         {
           "name": "Modrá",
           "hex": "326ea3",
-          "codes": [
+          "sku": [
             "6171"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827284"
           ]
         },
         {
           "name": "Pastelově oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6453"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578178"
           ]
         },
         {
           "name": "Přírodní",
           "hex": "e8e8e3",
-          "codes": [
+          "sku": [
             "6179"
           ],
-          "eans_refill": [
+          "eans": [
             "0796554969794"
           ]
         },
         {
           "name": "Šedá",
           "hex": "8b9194",
-          "codes": [
+          "sku": [
             "6181"
           ],
-          "eans_refill": [
+          "eans": [
             "0735745926529"
           ]
         },
         {
           "name": "Sírově žlutá",
           "hex": "f0d928",
-          "codes": [
+          "sku": [
             "6481"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578192"
           ]
         },
         {
           "name": "Světle hnědá",
           "hex": "70452d",
-          "codes": [
+          "sku": [
             "6478"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578161"
           ]
         },
         {
           "name": "Zářivě oranžová",
           "hex": "ef731d",
-          "codes": [
+          "sku": [
             "6480"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578185"
           ]
         },
         {
           "name": "Zelená",
           "hex": "4f8a4f",
-          "codes": [
+          "sku": [
             "6199"
           ],
-          "eans_refill": [
+          "eans": [
             "0792649827239"
           ]
         }
@@ -616,7 +616,7 @@
       "weights": [
         {
           "weight": 3000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -634,20 +634,20 @@
         {
           "name": "Bílá",
           "hex": "f2f1e8",
-          "codes": [
+          "sku": [
             "6866"
           ],
-          "eans_refill": [
+          "eans": [
             "0726529850895"
           ]
         },
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6865"
           ],
-          "eans_refill": [
+          "eans": [
             "0735745926505"
           ]
         }
@@ -662,7 +662,7 @@
       "weights": [
         {
           "weight": 850,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -680,10 +680,10 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6818"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578246"
           ]
         }
@@ -698,7 +698,7 @@
       "weights": [
         {
           "weight": 850,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -716,10 +716,10 @@
         {
           "name": "Černá",
           "hex": "171717",
-          "codes": [
+          "sku": [
             "6849"
           ],
-          "eans_refill": [
+          "eans": [
             "0721688578239"
           ]
         }

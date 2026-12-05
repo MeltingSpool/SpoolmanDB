@@ -27,7 +27,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PG04001"
           ],
           "eans": [
@@ -70,7 +70,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PG03001",
             "PG03003"
           ],
@@ -147,7 +147,7 @@
         {
           "name": "Grey",
           "hex": "9b9b9b",
-          "codes": [
+          "sku": [
             "PG02001",
             "PG02003"
           ],
@@ -192,7 +192,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PG07001"
           ],
           "eans": [
@@ -340,7 +340,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PB03001",
             "PB03004"
           ],
@@ -531,7 +531,7 @@
         {
           "name": "Natural",
           "hex": "E8E6D0",
-          "codes": [
+          "sku": [
             "PJ03003",
             "PJ03004",
             "PJ03001",
@@ -575,7 +575,7 @@
         {
           "name": "Natural",
           "hex": "E8E6D0",
-          "codes": [
+          "sku": [
             "PH01002",
             "PH01001"
           ],
@@ -615,7 +615,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PD02001",
             "PD02006"
           ],
@@ -627,7 +627,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PD02002",
             "PD02007"
           ],
@@ -639,7 +639,7 @@
         {
           "name": "Grey",
           "hex": "453536",
-          "codes": [
+          "sku": [
             "PD02003",
             "PD02008"
           ],
@@ -651,7 +651,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "2DCCD3",
-          "codes": [
+          "sku": [
             "PD02005",
             "PD02010"
           ],
@@ -663,7 +663,7 @@
         {
           "name": "Clear",
           "hex": "F4FAFC",
-          "codes": [
+          "sku": [
             "PD02004",
             "PD02009"
           ],
@@ -703,7 +703,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PD01001",
             "PD01007"
           ],
@@ -715,7 +715,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PD01002",
             "PD01008"
           ],
@@ -727,7 +727,7 @@
         {
           "name": "Blue",
           "hex": "0076CF",
-          "codes": [
+          "sku": [
             "PD01005",
             "PD01011"
           ],
@@ -739,7 +739,7 @@
         {
           "name": "Red",
           "hex": "D6001C",
-          "codes": [
+          "sku": [
             "PD01003",
             "PD01009"
           ],
@@ -751,7 +751,7 @@
         {
           "name": "Yellow",
           "hex": "FEDD00",
-          "codes": [
+          "sku": [
             "PD01004",
             "PD01010"
           ],
@@ -763,7 +763,7 @@
         {
           "name": "Orange",
           "hex": "FF9E1B",
-          "codes": [
+          "sku": [
             "PD01006",
             "PD01012"
           ],
@@ -803,7 +803,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PD03001",
             "PD03004"
           ],
@@ -815,7 +815,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PD03002",
             "PD03005"
           ],
@@ -827,7 +827,7 @@
         {
           "name": "Clear",
           "hex": "F4FAFC",
-          "codes": [
+          "sku": [
             "PD03003",
             "PD03006"
           ],
@@ -877,7 +877,7 @@
         {
           "name": "Galaxy Dark Grey",
           "hex": "474648",
-          "codes": [
+          "sku": [
             "PE01037"
           ],
           "eans": [
@@ -887,7 +887,7 @@
         {
           "name": "Green",
           "hex": "479161",
-          "codes": [
+          "sku": [
             "PE01005",
             "PE01015"
           ],
@@ -899,7 +899,7 @@
         {
           "name": "Lime",
           "hex": "C4D100",
-          "codes": [
+          "sku": [
             "PE01030"
           ],
           "eans": [
@@ -909,7 +909,7 @@
         {
           "name": "Dark Purple",
           "hex": "292036",
-          "codes": [
+          "sku": [
             "PE01054"
           ],
           "eans": [
@@ -923,7 +923,7 @@
         {
           "name": "Black",
           "hex": "16161A",
-          "codes": [
+          "sku": [
             "PE01001",
             "PE01011",
             "PE01033",
@@ -943,7 +943,7 @@
         {
           "name": "Galaxy Black",
           "hex": "474648",
-          "codes": [
+          "sku": [
             "PE01055"
           ],
           "eans": [
@@ -953,7 +953,7 @@
         {
           "name": "Dark Grey",
           "hex": "474648",
-          "codes": [
+          "sku": [
             "PE01028"
           ],
           "eans": [
@@ -963,7 +963,7 @@
         {
           "name": "Grey",
           "hex": "8C8D93",
-          "codes": [
+          "sku": [
             "PE01003",
             "PE01013",
             "PE01024",
@@ -981,7 +981,7 @@
         {
           "name": "White",
           "hex": "F0EBE8",
-          "codes": [
+          "sku": [
             "PE01002",
             "PE01012",
             "PE01045",
@@ -997,7 +997,7 @@
         {
           "name": "Neon Magenta",
           "hex": "F6162E",
-          "codes": [
+          "sku": [
             "PE01048"
           ],
           "eans": [
@@ -1007,7 +1007,7 @@
         {
           "name": "Pink",
           "hex": "FFA7C4",
-          "codes": [
+          "sku": [
             "PE01029"
           ],
           "eans": [
@@ -1017,7 +1017,7 @@
         {
           "name": "Red",
           "hex": "F3442B",
-          "codes": [
+          "sku": [
             "PE01004",
             "PE01014"
           ],
@@ -1029,7 +1029,7 @@
         {
           "name": "Galaxy Orange",
           "hex": "F57517",
-          "codes": [
+          "sku": [
             "PE01035"
           ],
           "eans": [
@@ -1039,7 +1039,7 @@
         {
           "name": "Neon Orange",
           "hex": "FE602B",
-          "codes": [
+          "sku": [
             "PE01049"
           ],
           "eans": [
@@ -1049,7 +1049,7 @@
         {
           "name": "Orange",
           "hex": "F57517",
-          "codes": [
+          "sku": [
             "PE01009",
             "PE01019"
           ],
@@ -1061,7 +1061,7 @@
         {
           "name": "Gold",
           "hex": "BD6200",
-          "codes": [
+          "sku": [
             "PE01032"
           ],
           "eans": [
@@ -1071,7 +1071,7 @@
         {
           "name": "Neon Yellow",
           "hex": "FFC001",
-          "codes": [
+          "sku": [
             "PE01050"
           ],
           "eans": [
@@ -1081,7 +1081,7 @@
         {
           "name": "Yellow",
           "hex": "EDA900",
-          "codes": [
+          "sku": [
             "PE01006",
             "PE01016"
           ],
@@ -1097,7 +1097,7 @@
         {
           "name": "Neon Green",
           "hex": "77F0A2",
-          "codes": [
+          "sku": [
             "PE01051"
           ],
           "eans": [
@@ -1107,7 +1107,7 @@
         {
           "name": "Blue",
           "hex": "003276",
-          "codes": [
+          "sku": [
             "PE01007",
             "PE01017"
           ],
@@ -1119,7 +1119,7 @@
         {
           "name": "Light Blue",
           "hex": "8EDBEB",
-          "codes": [
+          "sku": [
             "PE01031"
           ],
           "eans": [
@@ -1133,7 +1133,7 @@
         {
           "name": "Galaxy Purple",
           "hex": "6545A5",
-          "codes": [
+          "sku": [
             "PE01036"
           ],
           "eans": [
@@ -1143,7 +1143,7 @@
         {
           "name": "Galaxy Teal",
           "hex": "2DCCD3",
-          "codes": [
+          "sku": [
             "PE01038"
           ],
           "eans": [
@@ -1153,7 +1153,7 @@
         {
           "name": "Teal",
           "hex": "01ACBA",
-          "codes": [
+          "sku": [
             "PE01010",
             "PE01020"
           ],
@@ -1165,7 +1165,7 @@
         {
           "name": "Purple",
           "hex": "6545A5",
-          "codes": [
+          "sku": [
             "PE01008",
             "PE01018"
           ],
@@ -1219,7 +1219,7 @@
         {
           "name": "Jet Black",
           "hex": "0A0A0A",
-          "codes": [
+          "sku": [
             "PF01044"
           ],
           "eans": [
@@ -1229,7 +1229,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PF01001",
             "PF01010",
             "PF01020",
@@ -1247,7 +1247,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PF01002",
             "PF01011",
             "PF01021",
@@ -1265,7 +1265,7 @@
         {
           "name": "Grey",
           "hex": "888B8D",
-          "codes": [
+          "sku": [
             "PF01003",
             "PF01012",
             "PF01023",
@@ -1281,7 +1281,7 @@
         {
           "name": "Blue",
           "hex": "002677",
-          "codes": [
+          "sku": [
             "PF01005",
             "PF01014",
             "PF01033"
@@ -1295,7 +1295,7 @@
         {
           "name": "Red",
           "hex": "AF231C",
-          "codes": [
+          "sku": [
             "PF01004",
             "PF01013"
           ],
@@ -1307,7 +1307,7 @@
         {
           "name": "Green",
           "hex": "00A95C",
-          "codes": [
+          "sku": [
             "PF01030"
           ],
           "eans": [
@@ -1317,7 +1317,7 @@
         {
           "name": "Orange",
           "hex": "FF6A13",
-          "codes": [
+          "sku": [
             "PF01007",
             "PF01016"
           ],
@@ -1329,7 +1329,7 @@
         {
           "name": "Yellow",
           "hex": "FFE800",
-          "codes": [
+          "sku": [
             "PF01031"
           ],
           "eans": [
@@ -1339,7 +1339,7 @@
         {
           "name": "Purple",
           "hex": "7758B3",
-          "codes": [
+          "sku": [
             "PF01008",
             "PF01017"
           ],
@@ -1351,7 +1351,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "00B4BC",
-          "codes": [
+          "sku": [
             "PF01029"
           ],
           "eans": [
@@ -1361,7 +1361,7 @@
         {
           "name": "Natural",
           "hex": "F1E6B2",
-          "codes": [
+          "sku": [
             "PF01006",
             "PF01015",
             "PF01022",
@@ -1377,7 +1377,7 @@
         {
           "name": "Army Green",
           "hex": "68724D",
-          "codes": [
+          "sku": [
             "PF01009",
             "PF01018"
           ],
@@ -1389,7 +1389,7 @@
         {
           "name": "Army Brown",
           "hex": "775C50",
-          "codes": [
+          "sku": [
             "PF01032"
           ],
           "eans": [
@@ -1399,7 +1399,7 @@
         {
           "name": "Dark Grey",
           "hex": "6C6D71",
-          "codes": [
+          "sku": [
             "PF01037",
             "PF01046"
           ],
@@ -1411,7 +1411,7 @@
         {
           "name": "Pop Blue",
           "hex": "2A9BEE",
-          "codes": [
+          "sku": [
             "PF01040"
           ],
           "eans": [
@@ -1421,7 +1421,7 @@
         {
           "name": "Pop Pink",
           "hex": "EA4E8E",
-          "codes": [
+          "sku": [
             "PF01041"
           ],
           "eans": [
@@ -1431,7 +1431,7 @@
         {
           "name": "Pop Green",
           "hex": "3CEE2A",
-          "codes": [
+          "sku": [
             "PF01042"
           ],
           "eans": [
@@ -1441,7 +1441,7 @@
         {
           "name": "Dark Purple",
           "hex": "292036",
-          "codes": [
+          "sku": [
             "PF01047"
           ],
           "eans": [
@@ -1455,7 +1455,7 @@
         {
           "name": "Olive Brown",
           "hex": "A79565",
-          "codes": [
+          "sku": [
             "PF01045"
           ],
           "eans": [
@@ -1465,7 +1465,7 @@
         {
           "name": "Galaxy Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PF01048"
           ],
           "eans": [
@@ -1475,7 +1475,7 @@
         {
           "name": "Galaxy Blue",
           "hex": "0353BA",
-          "codes": [
+          "sku": [
             "PF01034"
           ],
           "eans": [
@@ -1485,7 +1485,7 @@
         {
           "name": "Galaxy Green",
           "hex": "06924D",
-          "codes": [
+          "sku": [
             "PF01036"
           ],
           "eans": [
@@ -1495,7 +1495,7 @@
         {
           "name": "Galaxy Red",
           "hex": "E20010",
-          "codes": [
+          "sku": [
             "PF01035"
           ],
           "eans": [
@@ -1537,7 +1537,7 @@
         {
           "name": "Version A",
           "hex": "B1B1B1",
-          "codes": [
+          "sku": [
             "PA05006",
             "PA05007"
           ],
@@ -1581,7 +1581,7 @@
         {
           "name": "Version B",
           "hex": "B1B1B1",
-          "codes": [
+          "sku": [
             "PA07045",
             "PA07046"
           ],
@@ -1620,7 +1620,7 @@
         {
           "name": "Black",
           "hex": "4C4E56",
-          "codes": [
+          "sku": [
             "PA08001"
           ],
           "eans": [
@@ -1630,7 +1630,7 @@
         {
           "name": "White",
           "hex": "E1DCCD",
-          "codes": [
+          "sku": [
             "PA08002"
           ],
           "eans": [
@@ -1640,7 +1640,7 @@
         {
           "name": "Grey",
           "hex": "A2AAAD",
-          "codes": [
+          "sku": [
             "PA08003"
           ],
           "eans": [
@@ -1650,7 +1650,7 @@
         {
           "name": "Wood",
           "hex": "D2A273",
-          "codes": [
+          "sku": [
             "PA08004"
           ],
           "eans": [
@@ -1660,7 +1660,7 @@
         {
           "name": "Bright Orange",
           "hex": "FA8423",
-          "codes": [
+          "sku": [
             "PA08007"
           ],
           "eans": [
@@ -1670,7 +1670,7 @@
         {
           "name": "Bright Yellow",
           "hex": "FAD61B",
-          "codes": [
+          "sku": [
             "PA08009"
           ],
           "eans": [
@@ -1680,7 +1680,7 @@
         {
           "name": "Bright Green",
           "hex": "D0ED03",
-          "codes": [
+          "sku": [
             "PA08008"
           ],
           "eans": [
@@ -1690,7 +1690,7 @@
         {
           "name": "Bright Red",
           "hex": "E81313",
-          "codes": [
+          "sku": [
             "PA08010"
           ],
           "eans": [
@@ -1733,7 +1733,7 @@
         {
           "name": "Clear",
           "hex": "F4FAFC",
-          "codes": [
+          "sku": [
             "PC01001",
             "PC01003",
             "PC01004",
@@ -1787,7 +1787,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PB01001",
             "PB01014",
             "PB01043",
@@ -1809,7 +1809,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PB01002",
             "PB01015",
             "PB01052",
@@ -1825,7 +1825,7 @@
         {
           "name": "Grey",
           "hex": "91999F",
-          "codes": [
+          "sku": [
             "PB01003",
             "PB01016",
             "PB01053",
@@ -1841,7 +1841,7 @@
         {
           "name": "Blue",
           "hex": "004B87",
-          "codes": [
+          "sku": [
             "PB01007",
             "PB01020"
           ],
@@ -1853,7 +1853,7 @@
         {
           "name": "Red",
           "hex": "DE4343",
-          "codes": [
+          "sku": [
             "PB01004",
             "PB01017",
             "PB01048"
@@ -1867,7 +1867,7 @@
         {
           "name": "Green",
           "hex": "37AD68",
-          "codes": [
+          "sku": [
             "PB01005",
             "PB01018"
           ],
@@ -1879,7 +1879,7 @@
         {
           "name": "Yellow",
           "hex": "FFC845",
-          "codes": [
+          "sku": [
             "PB01006",
             "PB01019"
           ],
@@ -1891,7 +1891,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "2DCCD3",
-          "codes": [
+          "sku": [
             "PB01010",
             "PB01023"
           ],
@@ -1903,7 +1903,7 @@
         {
           "name": "Orange",
           "hex": "FF671F",
-          "codes": [
+          "sku": [
             "PB01009",
             "PB01022",
             "PB01047"
@@ -1917,7 +1917,7 @@
         {
           "name": "Purple",
           "hex": "6E3FA3",
-          "codes": [
+          "sku": [
             "PB01008",
             "PB01021"
           ],
@@ -1929,7 +1929,7 @@
         {
           "name": "Dark Blue",
           "hex": "13294B",
-          "codes": [
+          "sku": [
             "PB01034"
           ],
           "eans": [
@@ -1939,7 +1939,7 @@
         {
           "name": "Dark Green",
           "hex": "3D441E",
-          "codes": [
+          "sku": [
             "PB01035"
           ],
           "eans": [
@@ -1949,7 +1949,7 @@
         {
           "name": "Silver",
           "hex": "75787B",
-          "codes": [
+          "sku": [
             "PB01012",
             "PB01025"
           ],
@@ -1961,7 +1961,7 @@
         {
           "name": "Gold",
           "hex": "CC8A00",
-          "codes": [
+          "sku": [
             "PB01013"
           ],
           "eans": [
@@ -1971,7 +1971,7 @@
         {
           "name": "Magenta",
           "hex": "C6007E",
-          "codes": [
+          "sku": [
             "PB01039"
           ],
           "eans": [
@@ -1981,7 +1981,7 @@
         {
           "name": "Pink",
           "hex": "F59BBB",
-          "codes": [
+          "sku": [
             "PB01040"
           ],
           "eans": [
@@ -1991,7 +1991,7 @@
         {
           "name": "Lime",
           "hex": "C4D600",
-          "codes": [
+          "sku": [
             "PB01041"
           ],
           "eans": [
@@ -2001,7 +2001,7 @@
         {
           "name": "Electric Blue",
           "hex": "0076CF",
-          "codes": [
+          "sku": [
             "PB01042"
           ],
           "eans": [
@@ -2011,7 +2011,7 @@
         {
           "name": "Dark Grey",
           "hex": "6C6D71",
-          "codes": [
+          "sku": [
             "PB01056"
           ],
           "eans": [
@@ -2021,7 +2021,7 @@
         {
           "name": "Dark Purple",
           "hex": "292036",
-          "codes": [
+          "sku": [
             "PB01057"
           ],
           "eans": [
@@ -2031,7 +2031,7 @@
         {
           "name": "Clear",
           "hex": "F4FAFC",
-          "codes": [
+          "sku": [
             "PB01011",
             "PB01024",
             "PB01044",
@@ -2053,7 +2053,7 @@
           "name": "Translucent Blue",
           "hex": "003287",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PB01032"
           ],
           "eans": [
@@ -2064,7 +2064,7 @@
           "name": "Translucent Green",
           "hex": "06924D",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PB01033"
           ],
           "eans": [
@@ -2075,7 +2075,7 @@
           "name": "Translucent Red",
           "hex": "E20010",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PB01031"
           ],
           "eans": [
@@ -2270,7 +2270,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04043",
             "PA04018"
           ],
@@ -2287,7 +2287,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04042",
             "PA04025"
           ],
@@ -2304,7 +2304,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04044",
             "PA04017"
           ],
@@ -2321,7 +2321,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04045",
             "PA04024"
           ],
@@ -2338,7 +2338,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04046",
             "PA04023"
           ],
@@ -2355,7 +2355,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04047",
             "PA04016"
           ],
@@ -2372,7 +2372,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04048",
             "PA04026"
           ],
@@ -2389,7 +2389,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04049",
             "PA04020"
           ],
@@ -2406,7 +2406,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04050",
             "PA04021"
           ],
@@ -2423,7 +2423,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04051",
             "PA04022"
           ],
@@ -2440,7 +2440,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "CA04052",
             "PA04019"
           ],
@@ -2491,7 +2491,7 @@
         {
           "name": "Black",
           "hex": "0C0E0C",
-          "codes": [
+          "sku": [
             "PA07001",
             "PA07013",
             "PA07032",
@@ -2507,7 +2507,7 @@
         {
           "name": "White",
           "hex": "E6E1DE",
-          "codes": [
+          "sku": [
             "PA07002",
             "PA07014",
             "PA07050",
@@ -2523,7 +2523,7 @@
         {
           "name": "Cold White",
           "hex": "EAECF5",
-          "codes": [
+          "sku": [
             "PA07053"
           ],
           "eans": [
@@ -2533,7 +2533,7 @@
         {
           "name": "Orange",
           "hex": "EC6A01",
-          "codes": [
+          "sku": [
             "PA07010"
           ],
           "eans": [
@@ -2543,7 +2543,7 @@
         {
           "name": "Army Beige",
           "hex": "AA6F3E",
-          "codes": [
+          "sku": [
             "PA07027"
           ],
           "eans": [
@@ -2553,7 +2553,7 @@
         {
           "name": "Yellow",
           "hex": "F7B300",
-          "codes": [
+          "sku": [
             "PA07009"
           ],
           "eans": [
@@ -2563,7 +2563,7 @@
         {
           "name": "Light Yellow",
           "hex": "F3D561",
-          "codes": [
+          "sku": [
             "PA07030"
           ],
           "eans": [
@@ -2573,7 +2573,7 @@
         {
           "name": "Army Green",
           "hex": "665A28",
-          "codes": [
+          "sku": [
             "PA07006"
           ],
           "eans": [
@@ -2583,7 +2583,7 @@
         {
           "name": "Light Green",
           "hex": "BBD39B",
-          "codes": [
+          "sku": [
             "PA07029"
           ],
           "eans": [
@@ -2593,7 +2593,7 @@
         {
           "name": "Green",
           "hex": "178D4A",
-          "codes": [
+          "sku": [
             "PA07008"
           ],
           "eans": [
@@ -2603,7 +2603,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "2FA5AE",
-          "codes": [
+          "sku": [
             "PA07012"
           ],
           "eans": [
@@ -2613,7 +2613,7 @@
         {
           "name": "Blue-Green",
           "hex": "00272F",
-          "codes": [
+          "sku": [
             "PA07042"
           ],
           "eans": [
@@ -2623,7 +2623,7 @@
         {
           "name": "Light Blue",
           "hex": "72AECB",
-          "codes": [
+          "sku": [
             "PA07028"
           ],
           "eans": [
@@ -2633,7 +2633,7 @@
         {
           "name": "Blue",
           "hex": "00307E",
-          "codes": [
+          "sku": [
             "PA07005"
           ],
           "eans": [
@@ -2643,7 +2643,7 @@
         {
           "name": "Grey",
           "hex": "73767D",
-          "codes": [
+          "sku": [
             "PA07003",
             "PA07015",
             "PA07051",
@@ -2659,7 +2659,7 @@
         {
           "name": "Purple",
           "hex": "6843B1",
-          "codes": [
+          "sku": [
             "PA07011"
           ],
           "eans": [
@@ -2669,7 +2669,7 @@
         {
           "name": "Dark Purple",
           "hex": "292036",
-          "codes": [
+          "sku": [
             "PA07031"
           ],
           "eans": [
@@ -2679,7 +2679,7 @@
         {
           "name": "Magenta",
           "hex": "E42363",
-          "codes": [
+          "sku": [
             "PA07034"
           ],
           "eans": [
@@ -2689,7 +2689,7 @@
         {
           "name": "Pink",
           "hex": "ED92B0",
-          "codes": [
+          "sku": [
             "PA07026"
           ],
           "eans": [
@@ -2699,7 +2699,7 @@
         {
           "name": "Light Red",
           "hex": "CC4C4B",
-          "codes": [
+          "sku": [
             "PA07035"
           ],
           "eans": [
@@ -2709,7 +2709,7 @@
         {
           "name": "Red",
           "hex": "E62216",
-          "codes": [
+          "sku": [
             "PA07004"
           ],
           "eans": [
@@ -2719,7 +2719,7 @@
         {
           "name": "Brown",
           "hex": "4F2E1E",
-          "codes": [
+          "sku": [
             "PA07033"
           ],
           "eans": [
@@ -2776,7 +2776,7 @@
         {
           "name": "Black",
           "hex": "08090D",
-          "codes": [
+          "sku": [
             "PA02001",
             "PA02016",
             "PA02037",
@@ -2794,7 +2794,7 @@
         {
           "name": "Steel Grey",
           "hex": "616469",
-          "codes": [
+          "sku": [
             "PA02065"
           ],
           "eans": [
@@ -2804,7 +2804,7 @@
         {
           "name": "Grey",
           "hex": "8C9099",
-          "codes": [
+          "sku": [
             "PA02003",
             "PA02018",
             "PA02035",
@@ -2822,7 +2822,7 @@
         {
           "name": "Purple",
           "hex": "6C47B2",
-          "codes": [
+          "sku": [
             "PA02009",
             "PA02024"
           ],
@@ -2834,7 +2834,7 @@
         {
           "name": "Magenta",
           "hex": "F2306E",
-          "codes": [
+          "sku": [
             "PA02054"
           ],
           "eans": [
@@ -2844,7 +2844,7 @@
         {
           "name": "Pink",
           "hex": "F2306E",
-          "codes": [
+          "sku": [
             "PA02053"
           ],
           "eans": [
@@ -2854,7 +2854,7 @@
         {
           "name": "Wine Red",
           "hex": "E0191E",
-          "codes": [
+          "sku": [
             "PA02057"
           ],
           "eans": [
@@ -2864,7 +2864,7 @@
         {
           "name": "Red",
           "hex": "E72F1D",
-          "codes": [
+          "sku": [
             "PA02004",
             "PA02019",
             "PA02066",
@@ -2880,7 +2880,7 @@
         {
           "name": "Brown",
           "hex": "55331A",
-          "codes": [
+          "sku": [
             "PA02052"
           ],
           "eans": [
@@ -2890,7 +2890,7 @@
         {
           "name": "White",
           "hex": "E2DEDB",
-          "codes": [
+          "sku": [
             "PA02002",
             "PA02017",
             "PA02036",
@@ -2908,7 +2908,7 @@
         {
           "name": "Orange",
           "hex": "F67405",
-          "codes": [
+          "sku": [
             "PA02008",
             "PA02023",
             "PA02073"
@@ -2922,7 +2922,7 @@
         {
           "name": "Cream",
           "hex": "E5C8A2",
-          "codes": [
+          "sku": [
             "PA02056"
           ],
           "eans": [
@@ -2932,7 +2932,7 @@
         {
           "name": "Beige",
           "hex": "C6AD74",
-          "codes": [
+          "sku": [
             "PA02055"
           ],
           "eans": [
@@ -2942,7 +2942,7 @@
         {
           "name": "Yellow",
           "hex": "F3B400",
-          "codes": [
+          "sku": [
             "PA02007",
             "PA02022",
             "PA02074"
@@ -2956,7 +2956,7 @@
         {
           "name": "Lemon Yellow",
           "hex": "F1D335",
-          "codes": [
+          "sku": [
             "PA02061"
           ],
           "eans": [
@@ -2966,7 +2966,7 @@
         {
           "name": "Natural",
           "hex": "E8E6D0",
-          "codes": [
+          "sku": [
             "PA02011",
             "PA02026",
             "PA02049"
@@ -2980,7 +2980,7 @@
         {
           "name": "Olive Green",
           "hex": "857C00",
-          "codes": [
+          "sku": [
             "PA02058"
           ],
           "eans": [
@@ -2990,7 +2990,7 @@
         {
           "name": "Lime Green",
           "hex": "DEDE00",
-          "codes": [
+          "sku": [
             "PA02060"
           ],
           "eans": [
@@ -3000,7 +3000,7 @@
         {
           "name": "Jungle Green",
           "hex": "446B20",
-          "codes": [
+          "sku": [
             "PA02059"
           ],
           "eans": [
@@ -3010,7 +3010,7 @@
         {
           "name": "Green",
           "hex": "06924D",
-          "codes": [
+          "sku": [
             "PA02006",
             "PA02021",
             "PA02042"
@@ -3024,7 +3024,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "4CC0C7",
-          "codes": [
+          "sku": [
             "PA02010",
             "PA02025"
           ],
@@ -3036,7 +3036,7 @@
         {
           "name": "Aqua Blue",
           "hex": "39B9DB",
-          "codes": [
+          "sku": [
             "PA02063"
           ],
           "eans": [
@@ -3046,7 +3046,7 @@
         {
           "name": "Stone Blue",
           "hex": "40719A",
-          "codes": [
+          "sku": [
             "PA02062"
           ],
           "eans": [
@@ -3056,7 +3056,7 @@
         {
           "name": "Azure Blue",
           "hex": "0066D9",
-          "codes": [
+          "sku": [
             "PA02064"
           ],
           "eans": [
@@ -3066,7 +3066,7 @@
         {
           "name": "Blue",
           "hex": "003776",
-          "codes": [
+          "sku": [
             "PA02005",
             "PA02020",
             "PA02067",
@@ -3082,7 +3082,7 @@
         {
           "name": "Dark Blue",
           "hex": "041B3D",
-          "codes": [
+          "sku": [
             "PA02075"
           ],
           "eans": [
@@ -3100,7 +3100,7 @@
         {
           "name": "Cold White",
           "hex": "EAECF5",
-          "codes": [
+          "sku": [
             "PA02096"
           ],
           "eans": [
@@ -3118,7 +3118,7 @@
         {
           "name": "Dark Grey",
           "hex": "6A6C6E",
-          "codes": [
+          "sku": [
             "PA02098"
           ],
           "eans": [
@@ -3128,7 +3128,7 @@
         {
           "name": "Dark Grey Green",
           "hex": "4C5E46",
-          "codes": [
+          "sku": [
             "PA02095"
           ],
           "eans": [
@@ -3162,7 +3162,7 @@
         {
           "name": "Olive Brown",
           "hex": "A99465",
-          "codes": [
+          "sku": [
             "PA02094"
           ],
           "eans": [
@@ -3200,7 +3200,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PC04001",
             "PC04003"
           ],
@@ -3212,7 +3212,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PC04002",
             "PC04004"
           ],
@@ -3252,7 +3252,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PC05003"
           ],
           "eans": [
@@ -3262,7 +3262,7 @@
         {
           "name": "Natural",
           "hex": "E8E6D0",
-          "codes": [
+          "sku": [
             "PC05004"
           ],
           "eans": [
@@ -3305,7 +3305,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PC02001",
             "PC02003",
             "PC02007",
@@ -3321,7 +3321,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PC02002",
             "PC02004",
             "PC02006",
@@ -3337,7 +3337,7 @@
         {
           "name": "Grey",
           "hex": "A2AAAD",
-          "codes": [
+          "sku": [
             "PC02005",
             "PC02014"
           ],
@@ -3349,7 +3349,7 @@
         {
           "name": "Blue",
           "hex": "0076CF",
-          "codes": [
+          "sku": [
             "PC02011"
           ],
           "eans": [
@@ -3359,7 +3359,7 @@
         {
           "name": "Red",
           "hex": "D6001C",
-          "codes": [
+          "sku": [
             "PC02010"
           ],
           "eans": [
@@ -3404,7 +3404,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PC03001"
           ],
           "eans": [
@@ -3414,7 +3414,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PC03002"
           ],
           "eans": [
@@ -3452,7 +3452,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PB02003",
             "PB02001"
           ],
@@ -3464,7 +3464,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PB02002",
             "PB02004"
           ],
@@ -3509,7 +3509,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PA06001",
             "PA06011",
             "PA06024",
@@ -3525,7 +3525,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PA06002",
             "PA06012",
             "PA06023",
@@ -3541,7 +3541,7 @@
         {
           "name": "Grey",
           "hex": "91999F",
-          "codes": [
+          "sku": [
             "PA06003",
             "PA06013",
             "PA06025",
@@ -3557,7 +3557,7 @@
         {
           "name": "Blue",
           "hex": "006EB6",
-          "codes": [
+          "sku": [
             "PA06005",
             "PA06015"
           ],
@@ -3569,7 +3569,7 @@
         {
           "name": "Red",
           "hex": "DE4343",
-          "codes": [
+          "sku": [
             "PA06004",
             "PA06014"
           ],
@@ -3581,7 +3581,7 @@
         {
           "name": "Green",
           "hex": "00A95C",
-          "codes": [
+          "sku": [
             "PA06006",
             "PA06016"
           ],
@@ -3593,7 +3593,7 @@
         {
           "name": "Yellow",
           "hex": "FFE800",
-          "codes": [
+          "sku": [
             "PA06007",
             "PA06017"
           ],
@@ -3605,7 +3605,7 @@
         {
           "name": "Orange",
           "hex": "FF9940",
-          "codes": [
+          "sku": [
             "PA06008",
             "PA06018"
           ],
@@ -3617,7 +3617,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "00B4BC",
-          "codes": [
+          "sku": [
             "PA06010",
             "PA06020"
           ],
@@ -3629,7 +3629,7 @@
         {
           "name": "Purple",
           "hex": "7758B3",
-          "codes": [
+          "sku": [
             "PA06009",
             "PA06019"
           ],
@@ -3641,7 +3641,7 @@
         {
           "name": "FDE",
           "hex": "8E7B63",
-          "codes": [
+          "sku": [
             "PA06030"
           ],
           "eans": [
@@ -3651,7 +3651,7 @@
         {
           "name": "Pink",
           "hex": "FD4BAB",
-          "codes": [
+          "sku": [
             "PA06029",
             "PA06022",
             "PA06021"
@@ -3693,7 +3693,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PG05001",
             "PG05002"
           ],
@@ -3733,7 +3733,7 @@
         {
           "name": "Black",
           "hex": "101820",
-          "codes": [
+          "sku": [
             "PJ01001",
             "PJ01013"
           ],
@@ -3745,7 +3745,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PJ01002",
             "PJ01014"
           ],
@@ -3757,7 +3757,7 @@
         {
           "name": "Slate Grey",
           "hex": "7A99AC",
-          "codes": [
+          "sku": [
             "PJ01003",
             "PJ01015"
           ],
@@ -3773,7 +3773,7 @@
         {
           "name": "Coral Red",
           "hex": "E10600",
-          "codes": [
+          "sku": [
             "PJ01004",
             "PJ01016"
           ],
@@ -3785,7 +3785,7 @@
         {
           "name": "Green",
           "hex": "37AD68",
-          "codes": [
+          "sku": [
             "PJ01006",
             "PJ01018"
           ],
@@ -3797,7 +3797,7 @@
         {
           "name": "Yellow",
           "hex": "FFC72C",
-          "codes": [
+          "sku": [
             "PJ01007",
             "PJ01019"
           ],
@@ -3809,7 +3809,7 @@
         {
           "name": "Orange",
           "hex": "FF671F",
-          "codes": [
+          "sku": [
             "PJ01008",
             "PJ01020"
           ],
@@ -3821,7 +3821,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "3CCBDA",
-          "codes": [
+          "sku": [
             "PJ01010",
             "PJ01022"
           ],
@@ -3833,7 +3833,7 @@
         {
           "name": "Pink",
           "hex": "FFB1BB",
-          "codes": [
+          "sku": [
             "PJ01009",
             "PJ01021"
           ],
@@ -3845,7 +3845,7 @@
         {
           "name": "Beige",
           "hex": "E9DF97",
-          "codes": [
+          "sku": [
             "PJ01012",
             "PJ01024"
           ],
@@ -3857,7 +3857,7 @@
         {
           "name": "Clear",
           "hex": "F4FAFC",
-          "codes": [
+          "sku": [
             "PJ01011",
             "PJ01023"
           ],
@@ -3896,7 +3896,7 @@
         {
           "name": "Black",
           "hex": "080A0D",
-          "codes": [
+          "sku": [
             "PA12002"
           ],
           "eans": [
@@ -3906,7 +3906,7 @@
         {
           "name": "White",
           "hex": "E2DEDB",
-          "codes": [
+          "sku": [
             "PA12001"
           ],
           "eans": [
@@ -3916,7 +3916,7 @@
         {
           "name": "Grey",
           "hex": "8C9099",
-          "codes": [
+          "sku": [
             "PA12003"
           ],
           "eans": [
@@ -3926,7 +3926,7 @@
         {
           "name": "Red",
           "hex": "E72F1D",
-          "codes": [
+          "sku": [
             "PA12005"
           ],
           "eans": [
@@ -3936,7 +3936,7 @@
         {
           "name": "Blue",
           "hex": "003776",
-          "codes": [
+          "sku": [
             "PA12004"
           ],
           "eans": [
@@ -3946,7 +3946,7 @@
         {
           "name": "Yellow",
           "hex": "F4c032",
-          "codes": [
+          "sku": [
             "PA12006"
           ],
           "eans": [
@@ -3956,7 +3956,7 @@
         {
           "name": "Green",
           "hex": "2d9e59",
-          "codes": [
+          "sku": [
             "PA12010"
           ],
           "eans": [
@@ -3966,7 +3966,7 @@
         {
           "name": "Orange",
           "hex": "F97429",
-          "codes": [
+          "sku": [
             "PA12007"
           ],
           "eans": [
@@ -3976,7 +3976,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "50dae4",
-          "codes": [
+          "sku": [
             "PA12009"
           ],
           "eans": [
@@ -3986,7 +3986,7 @@
         {
           "name": "Purple",
           "hex": "6c5bb1",
-          "codes": [
+          "sku": [
             "PA12008"
           ],
           "eans": [
@@ -4023,7 +4023,7 @@
         {
           "name": "Black",
           "hex": "080A0D",
-          "codes": [
+          "sku": [
             "PA13002"
           ],
           "eans": [
@@ -4033,7 +4033,7 @@
         {
           "name": "White",
           "hex": "E2DEDB",
-          "codes": [
+          "sku": [
             "PA13001"
           ],
           "eans": [
@@ -4043,7 +4043,7 @@
         {
           "name": "Red",
           "hex": "E20010",
-          "codes": [
+          "sku": [
             "PA13005"
           ],
           "eans": [
@@ -4053,7 +4053,7 @@
         {
           "name": "Blue",
           "hex": "003287",
-          "codes": [
+          "sku": [
             "PA13004"
           ],
           "eans": [
@@ -4063,7 +4063,7 @@
         {
           "name": "Grey",
           "hex": "959fa1",
-          "codes": [
+          "sku": [
             "PA13003"
           ],
           "eans": [
@@ -4073,7 +4073,7 @@
         {
           "name": "Yellow",
           "hex": "F4c032",
-          "codes": [
+          "sku": [
             "PA13006"
           ],
           "eans": [
@@ -4083,7 +4083,7 @@
         {
           "name": "Orange",
           "hex": "F97429",
-          "codes": [
+          "sku": [
             "PA13007"
           ],
           "eans": [
@@ -4093,7 +4093,7 @@
         {
           "name": "Purple",
           "hex": "6c5bb1",
-          "codes": [
+          "sku": [
             "PA13008"
           ],
           "eans": [
@@ -4103,7 +4103,7 @@
         {
           "name": "Polymaker Teal",
           "hex": "50dae4",
-          "codes": [
+          "sku": [
             "PA13009"
           ],
           "eans": [
@@ -4113,7 +4113,7 @@
         {
           "name": "Green",
           "hex": "2d9e59",
-          "codes": [
+          "sku": [
             "PA13010"
           ],
           "eans": [
@@ -4151,7 +4151,7 @@
         {
           "name": "Wood",
           "hex": "D2A273",
-          "codes": [
+          "sku": [
             "PA08005",
             "PA08006"
           ],
@@ -4190,7 +4190,7 @@
         {
           "name": "Orange",
           "hex": "ec7626",
-          "codes": [
+          "sku": [
             "PA02090"
           ],
           "eans": [
@@ -4200,7 +4200,7 @@
         {
           "name": "Yellow",
           "hex": "ccc93c",
-          "codes": [
+          "sku": [
             "PA02093"
           ],
           "eans": [
@@ -4210,7 +4210,7 @@
         {
           "name": "Pink",
           "hex": "f48079",
-          "codes": [
+          "sku": [
             "PA02089"
           ],
           "eans": [
@@ -4220,7 +4220,7 @@
         {
           "name": "Green",
           "hex": "75df69",
-          "codes": [
+          "sku": [
             "PA02091"
           ],
           "eans": [
@@ -4230,7 +4230,7 @@
         {
           "name": "Blue",
           "hex": "419ec2",
-          "codes": [
+          "sku": [
             "PA02092"
           ],
           "eans": [
@@ -4259,7 +4259,7 @@
         {
           "name": "Arctic Teal",
           "hex": "61BCC3",
-          "codes": [
+          "sku": [
             "PM70844",
             "CA04006"
           ],
@@ -4271,7 +4271,7 @@
         {
           "name": "Army Beige",
           "hex": "DBBAA5",
-          "codes": [
+          "sku": [
             "PM70980",
             "CA04007"
           ],
@@ -4283,7 +4283,7 @@
         {
           "name": "Army Blue",
           "hex": "2E4462",
-          "codes": [
+          "sku": [
             "PM70956",
             "CA04008"
           ],
@@ -4295,7 +4295,7 @@
         {
           "name": "Army Brown",
           "hex": "795A4D",
-          "codes": [
+          "sku": [
             "PM70959",
             "CA04009"
           ],
@@ -4307,7 +4307,7 @@
         {
           "name": "Army Dark Green",
           "hex": "5F6244",
-          "codes": [
+          "sku": [
             "PM70957",
             "CA04010"
           ],
@@ -4319,7 +4319,7 @@
         {
           "name": "Army Light Green",
           "hex": "AB8C02",
-          "codes": [
+          "sku": [
             "PM70958",
             "CA04011"
           ],
@@ -4331,7 +4331,7 @@
         {
           "name": "Army Purple",
           "hex": "36364A",
-          "codes": [
+          "sku": [
             "CA04012",
             "PA04032"
           ],
@@ -4343,7 +4343,7 @@
         {
           "name": "Army Red",
           "hex": "BF312E",
-          "codes": [
+          "sku": [
             "PM70955",
             "CA04013"
           ],
@@ -4355,7 +4355,7 @@
         {
           "name": "Ash Grey",
           "hex": "485155",
-          "codes": [
+          "sku": [
             "CA04014",
             "PA04033"
           ],
@@ -4367,7 +4367,7 @@
         {
           "name": "Charcoal Black",
           "hex": "2F2E30",
-          "codes": [
+          "sku": [
             "PM70820",
             "CA04015"
           ],
@@ -4379,7 +4379,7 @@
         {
           "name": "Cotton White",
           "hex": "F4EFEB",
-          "codes": [
+          "sku": [
             "PM70822",
             "CA04016"
           ],
@@ -4391,7 +4391,7 @@
         {
           "name": "Earth Brown",
           "hex": "7C594A",
-          "codes": [
+          "sku": [
             "PM70907",
             "CA04017"
           ],
@@ -4403,7 +4403,7 @@
         {
           "name": "Electric Indigo",
           "hex": "6858A9",
-          "codes": [
+          "sku": [
             "CA04018",
             "PA04039"
           ],
@@ -4415,14 +4415,14 @@
         {
           "name": "Electric Magenta",
           "hex": "F05B8F",
-          "codes": [
+          "sku": [
             "CA04089"
           ]
         },
         {
           "name": "Emerald Green",
           "hex": "22624F",
-          "codes": [
+          "sku": [
             "CA04094"
           ],
           "eans": [
@@ -4432,7 +4432,7 @@
         {
           "name": "Forest Green",
           "hex": "60AD70",
-          "codes": [
+          "sku": [
             "PM70846",
             "CA04019"
           ],
@@ -4444,7 +4444,7 @@
         {
           "name": "Fossil Grey",
           "hex": "8A8C94",
-          "codes": [
+          "sku": [
             "PM70824",
             "CA04020"
           ],
@@ -4456,7 +4456,7 @@
         {
           "name": "Grass Green",
           "hex": "32BC46",
-          "codes": [
+          "sku": [
             "CA04090"
           ],
           "eans": [
@@ -4466,7 +4466,7 @@
         {
           "name": "Lava Red",
           "hex": "ED2F2E",
-          "codes": [
+          "sku": [
             "PM70826",
             "CA04021"
           ],
@@ -4478,7 +4478,7 @@
         {
           "name": "Lavender Purple",
           "hex": "9572BF",
-          "codes": [
+          "sku": [
             "PM70852",
             "CA04022"
           ],
@@ -4490,7 +4490,7 @@
         {
           "name": "Lime Green",
           "hex": "D7D602",
-          "codes": [
+          "sku": [
             "PA04027",
             "CA04023"
           ],
@@ -4502,7 +4502,7 @@
         {
           "name": "Lotus Pink",
           "hex": "DD76C0",
-          "codes": [
+          "sku": [
             "CA04002"
           ],
           "eans": [
@@ -4512,7 +4512,7 @@
         {
           "name": "Muted Blue",
           "hex": "5F778E",
-          "codes": [
+          "sku": [
             "PA04004",
             "CA04024"
           ],
@@ -4524,7 +4524,7 @@
         {
           "name": "Muted Green",
           "hex": "777E71",
-          "codes": [
+          "sku": [
             "PA04003",
             "CA04025"
           ],
@@ -4536,7 +4536,7 @@
         {
           "name": "Muted Mauve",
           "hex": "A36D82",
-          "codes": [
+          "sku": [
             "CA04097"
           ],
           "eans": [
@@ -4546,7 +4546,7 @@
         {
           "name": "Muted Moss",
           "hex": "92864F",
-          "codes": [
+          "sku": [
             "CA04095"
           ],
           "eans": [
@@ -4556,7 +4556,7 @@
         {
           "name": "Muted Purple",
           "hex": "7C5C78",
-          "codes": [
+          "sku": [
             "PA04005",
             "CA04026"
           ],
@@ -4568,7 +4568,7 @@
         {
           "name": "Muted Red",
           "hex": "D84B2E",
-          "codes": [
+          "sku": [
             "PA04006",
             "CA04027"
           ],
@@ -4580,7 +4580,7 @@
         {
           "name": "Muted Teal",
           "hex": "5D989E",
-          "codes": [
+          "sku": [
             "CA04096"
           ],
           "eans": [
@@ -4590,7 +4590,7 @@
         {
           "name": "Muted Terracotta",
           "hex": "C06443",
-          "codes": [
+          "sku": [
             "CA04098"
           ],
           "eans": [
@@ -4600,7 +4600,7 @@
         {
           "name": "Muted White",
           "hex": "BBADA4",
-          "codes": [
+          "sku": [
             "PA04002",
             "CA04028"
           ],
@@ -4612,7 +4612,7 @@
         {
           "name": "Pastel Banana",
           "hex": "F7D475",
-          "codes": [
+          "sku": [
             "PM70865",
             "CA04029"
           ],
@@ -4624,7 +4624,7 @@
         {
           "name": "Pastel Beige",
           "hex": "E4D0B0",
-          "codes": [
+          "sku": [
             "CA04100"
           ],
           "eans": [
@@ -4634,7 +4634,7 @@
         {
           "name": "Pastel Candy",
           "hex": "F0D6D9",
-          "codes": [
+          "sku": [
             "PM70867",
             "CA04030"
           ],
@@ -4646,7 +4646,7 @@
         {
           "name": "Pastel Ice",
           "hex": "A4D0DF",
-          "codes": [
+          "sku": [
             "PM70910",
             "CA04031"
           ],
@@ -4658,7 +4658,7 @@
         {
           "name": "Pastel Mint",
           "hex": "D2DEBB",
-          "codes": [
+          "sku": [
             "PM70869",
             "CA04032"
           ],
@@ -4670,7 +4670,7 @@
         {
           "name": "Pastel Peach",
           "hex": "F6BF8B",
-          "codes": [
+          "sku": [
             "PM70863",
             "CA04033"
           ],
@@ -4682,7 +4682,7 @@
         {
           "name": "Pastel Peanut",
           "hex": "BF9573",
-          "codes": [
+          "sku": [
             "PM70909",
             "CA04034"
           ],
@@ -4694,7 +4694,7 @@
         {
           "name": "Pastel Periwinkle",
           "hex": "ADB4E6",
-          "codes": [
+          "sku": [
             "CA04036",
             "PA04040"
           ],
@@ -4706,7 +4706,7 @@
         {
           "name": "Pastel Watermelon",
           "hex": "EE474B",
-          "codes": [
+          "sku": [
             "PM70943",
             "CA04035"
           ],
@@ -4718,7 +4718,7 @@
         {
           "name": "Raspberry Blue",
           "hex": "5472D0",
-          "codes": [
+          "sku": [
             "CA04092"
           ],
           "eans": [
@@ -4728,7 +4728,7 @@
         {
           "name": "Sakura Pink",
           "hex": "EAADBD",
-          "codes": [
+          "sku": [
             "PM70908",
             "CA04037"
           ],
@@ -4740,7 +4740,7 @@
         {
           "name": "Sapphire Blue",
           "hex": "0163A6",
-          "codes": [
+          "sku": [
             "PM70828",
             "CA04038"
           ],
@@ -4752,7 +4752,7 @@
         {
           "name": "Savannah Yellow",
           "hex": "F3C432",
-          "codes": [
+          "sku": [
             "PM70850",
             "CA04039"
           ],
@@ -4764,7 +4764,7 @@
         {
           "name": "Seafoam Green",
           "hex": "7DD4BE",
-          "codes": [
+          "sku": [
             "CA04091"
           ],
           "eans": [
@@ -4774,7 +4774,7 @@
         {
           "name": "Sky Blue",
           "hex": "1AC5FC",
-          "codes": [
+          "sku": [
             "CA04001"
           ],
           "eans": [
@@ -4784,7 +4784,7 @@
         {
           "name": "Sunrise Orange",
           "hex": "F88B17",
-          "codes": [
+          "sku": [
             "PM70848",
             "CA04040"
           ],
@@ -4796,7 +4796,7 @@
         {
           "name": "Sunshine Yellow",
           "hex": "F9DA07",
-          "codes": [
+          "sku": [
             "CA04088"
           ],
           "eans": [
@@ -4806,7 +4806,7 @@
         {
           "name": "Wine Burgundy",
           "hex": "753E4C",
-          "codes": [
+          "sku": [
             "CA04093"
           ],
           "eans": [
@@ -4816,7 +4816,7 @@
         {
           "name": "Wood Brown",
           "hex": "AB7449",
-          "codes": [
+          "sku": [
             "PM70976",
             "CA04041"
           ],
@@ -4856,7 +4856,7 @@
         {
           "name": "Arctic Teal",
           "hex": "61BCC3",
-          "codes": [
+          "sku": [
             "PA04012"
           ],
           "eans": [
@@ -4866,7 +4866,7 @@
         {
           "name": "Charcoal Black",
           "hex": "2F2E30",
-          "codes": [
+          "sku": [
             "PA04007"
           ],
           "eans": [
@@ -4876,7 +4876,7 @@
         {
           "name": "Cotton White",
           "hex": "F4EFEB",
-          "codes": [
+          "sku": [
             "PA04008"
           ],
           "eans": [
@@ -4886,7 +4886,7 @@
         {
           "name": "Fossil Grey",
           "hex": "8A8C94",
-          "codes": [
+          "sku": [
             "PA04009"
           ],
           "eans": [
@@ -4896,7 +4896,7 @@
         {
           "name": "Lava Red",
           "hex": "ED2F2E",
-          "codes": [
+          "sku": [
             "PA04010"
           ],
           "eans": [
@@ -4906,7 +4906,7 @@
         {
           "name": "Sapphire Blue",
           "hex": "0163A6",
-          "codes": [
+          "sku": [
             "PA04011"
           ],
           "eans": [
@@ -4933,7 +4933,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -4943,350 +4943,350 @@
         {
           "name": "Arctic Teal",
           "hex": "61BCC3",
-          "codes": [
+          "sku": [
             "CA04079"
           ]
         },
         {
           "name": "Army Beige",
           "hex": "DBBAA5",
-          "codes": [
+          "sku": [
             "CA04084"
           ]
         },
         {
           "name": "Army Blue",
           "hex": "2E4462",
-          "codes": [
+          "sku": [
             "CA04082"
           ]
         },
         {
           "name": "Army Brown",
           "hex": "795A4D",
-          "codes": [
+          "sku": [
             "PC1002003"
           ]
         },
         {
           "name": "Army Dark Green",
           "hex": "5F6244",
-          "codes": [
+          "sku": [
             "CA04071"
           ]
         },
         {
           "name": "Army Light Green",
           "hex": "AB8C02",
-          "codes": [
+          "sku": [
             "PC1002004"
           ]
         },
         {
           "name": "Army Purple",
           "hex": "36364A",
-          "codes": [
+          "sku": [
             "PC1002005"
           ]
         },
         {
           "name": "Army Red",
           "hex": "BF312E",
-          "codes": [
+          "sku": [
             "CA04083"
           ]
         },
         {
           "name": "Ash Grey",
           "hex": "485155",
-          "codes": [
+          "sku": [
             "PC1002006"
           ]
         },
         {
           "name": "Charcoal Black",
           "hex": "2F2E30",
-          "codes": [
+          "sku": [
             "CA04068"
           ]
         },
         {
           "name": "Cotton White",
           "hex": "F4EFEB",
-          "codes": [
+          "sku": [
             "CA04069"
           ]
         },
         {
           "name": "Earth Brown",
           "hex": "7C594A",
-          "codes": [
+          "sku": [
             "CA04074"
           ]
         },
         {
           "name": "Electric Indigo",
           "hex": "6858A9",
-          "codes": [
+          "sku": [
             "PC1002007"
           ]
         },
         {
           "name": "Electric Magenta",
           "hex": "F05B8F",
-          "codes": [
+          "sku": [
             "PC1002022"
           ]
         },
         {
           "name": "Emerald Green",
           "hex": "22624F",
-          "codes": [
+          "sku": [
             "PC1002027"
           ]
         },
         {
           "name": "Forest Green",
           "hex": "60AD70",
-          "codes": [
+          "sku": [
             "CA04078"
           ]
         },
         {
           "name": "Fossil Grey",
           "hex": "8A8C94",
-          "codes": [
+          "sku": [
             "CA04070"
           ]
         },
         {
           "name": "Grass Green",
           "hex": "32BC46",
-          "codes": [
+          "sku": [
             "PC1002023"
           ]
         },
         {
           "name": "Lava Red",
           "hex": "ED2F2E",
-          "codes": [
+          "sku": [
             "CA04073"
           ]
         },
         {
           "name": "Lavender Purple",
           "hex": "9572BF",
-          "codes": [
+          "sku": [
             "CA04085"
           ]
         },
         {
           "name": "Lime Green",
           "hex": "D7D602",
-          "codes": [
+          "sku": [
             "PC1002008"
           ]
         },
         {
           "name": "Lotus Pink",
           "hex": "DD76C0",
-          "codes": [
+          "sku": [
             "PC1002002"
           ]
         },
         {
           "name": "Muted Blue",
           "hex": "5F778E",
-          "codes": [
+          "sku": [
             "PC1002009"
           ]
         },
         {
           "name": "Muted Green",
           "hex": "777E71",
-          "codes": [
+          "sku": [
             "PC1002010"
           ]
         },
         {
           "name": "Muted Mauve",
           "hex": "A36D82",
-          "codes": [
+          "sku": [
             "PC1002030"
           ]
         },
         {
           "name": "Muted Moss",
           "hex": "92864F",
-          "codes": [
+          "sku": [
             "PC1002028"
           ]
         },
         {
           "name": "Muted Purple",
           "hex": "7C5C78",
-          "codes": [
+          "sku": [
             "PC1002011"
           ]
         },
         {
           "name": "Muted Red",
           "hex": "D84B2E",
-          "codes": [
+          "sku": [
             "PC1002012"
           ]
         },
         {
           "name": "Muted Teal",
           "hex": "5D989E",
-          "codes": [
+          "sku": [
             "PC1002029"
           ]
         },
         {
           "name": "Muted Terracotta",
           "hex": "C06443",
-          "codes": [
+          "sku": [
             "PC1002031"
           ]
         },
         {
           "name": "Muted White",
           "hex": "BBADA4",
-          "codes": [
+          "sku": [
             "PC1002013"
           ]
         },
         {
           "name": "Pastel Banana",
           "hex": "F7D475",
-          "codes": [
+          "sku": [
             "PC1002014"
           ]
         },
         {
           "name": "Pastel Beige",
           "hex": "E4D0B0",
-          "codes": [
+          "sku": [
             "PC1002033"
           ]
         },
         {
           "name": "Pastel Candy",
           "hex": "F0D6D9",
-          "codes": [
+          "sku": [
             "PC1002015"
           ]
         },
         {
           "name": "Pastel Ice",
           "hex": "A4D0DF",
-          "codes": [
+          "sku": [
             "PC1002016"
           ]
         },
         {
           "name": "Pastel Mint",
           "hex": "D2DEBB",
-          "codes": [
+          "sku": [
             "PC1002017"
           ]
         },
         {
           "name": "Pastel Peach",
           "hex": "F6BF8B",
-          "codes": [
+          "sku": [
             "PC1002018"
           ]
         },
         {
           "name": "Pastel Peanut",
           "hex": "BF9573",
-          "codes": [
+          "sku": [
             "CA04076"
           ]
         },
         {
           "name": "Pastel Periwinkle",
           "hex": "ADB4E6",
-          "codes": [
+          "sku": [
             "PC1002020"
           ]
         },
         {
           "name": "Pastel Watermelon",
           "hex": "EE474B",
-          "codes": [
+          "sku": [
             "PC1002019"
           ]
         },
         {
           "name": "Raspberry Blue",
           "hex": "5472D0",
-          "codes": [
+          "sku": [
             "PC1002025"
           ]
         },
         {
           "name": "Sakura Pink",
           "hex": "EAADBD",
-          "codes": [
+          "sku": [
             "CA04081"
           ]
         },
         {
           "name": "Sapphire Blue",
           "hex": "0163A6",
-          "codes": [
+          "sku": [
             "CA04072"
           ]
         },
         {
           "name": "Savannah Yellow",
           "hex": "F3C432",
-          "codes": [
+          "sku": [
             "CA04075"
           ]
         },
         {
           "name": "Seafoam Green",
           "hex": "7DD4BE",
-          "codes": [
+          "sku": [
             "PC1002024"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "1AC5FC",
-          "codes": [
+          "sku": [
             "PC1002001"
           ]
         },
         {
           "name": "Sunrise Orange",
           "hex": "F88B17",
-          "codes": [
+          "sku": [
             "CA04080"
           ]
         },
         {
           "name": "Sunshine Yellow",
           "hex": "F9DA07",
-          "codes": [
+          "sku": [
             "PC1002021"
           ]
         },
         {
           "name": "Wine Burgundy",
           "hex": "753E4C",
-          "codes": [
+          "sku": [
             "PC1002026"
           ]
         },
         {
           "name": "Wood Brown",
           "hex": "AB7449",
-          "codes": [
+          "sku": [
             "CA04077"
           ]
         }
@@ -5421,7 +5421,7 @@
         {
           "name": "White",
           "hex": "cfccd6",
-          "codes": [
+          "sku": [
             "PM70941"
           ],
           "eans": [
@@ -5431,7 +5431,7 @@
         {
           "name": "Slate Grey",
           "hex": "91c2cc",
-          "codes": [
+          "sku": [
             "PM70942"
           ],
           "eans": [
@@ -5620,7 +5620,7 @@
         {
           "name": "Black",
           "hex": "363538",
-          "codes": [
+          "sku": [
             "PA03017"
           ],
           "eans": [
@@ -5630,7 +5630,7 @@
         {
           "name": "Purple",
           "hex": "786BB0",
-          "codes": [
+          "sku": [
             "PA03007"
           ],
           "eans": [
@@ -5640,7 +5640,7 @@
         {
           "name": "Magenta",
           "hex": "AA538E",
-          "codes": [
+          "sku": [
             "PA03004"
           ],
           "eans": [
@@ -5650,7 +5650,7 @@
         {
           "name": "Rose",
           "hex": "CF6076",
-          "codes": [
+          "sku": [
             "PA03012"
           ],
           "eans": [
@@ -5660,7 +5660,7 @@
         {
           "name": "Red",
           "hex": "C1443F",
-          "codes": [
+          "sku": [
             "PA03019"
           ],
           "eans": [
@@ -5670,7 +5670,7 @@
         {
           "name": "Rose Gold",
           "hex": "CBB0B1",
-          "codes": [
+          "sku": [
             "PA03020"
           ],
           "eans": [
@@ -5684,7 +5684,7 @@
         {
           "name": "Bronze",
           "hex": "AF6B4C",
-          "codes": [
+          "sku": [
             "PA03003"
           ],
           "eans": [
@@ -5694,7 +5694,7 @@
         {
           "name": "Orange",
           "hex": "EB6232",
-          "codes": [
+          "sku": [
             "PA03015"
           ],
           "eans": [
@@ -5704,7 +5704,7 @@
         {
           "name": "White",
           "hex": "DFE4E4",
-          "codes": [
+          "sku": [
             "PA03010"
           ],
           "eans": [
@@ -5714,7 +5714,7 @@
         {
           "name": "Gold",
           "hex": "C49449",
-          "codes": [
+          "sku": [
             "PA03001"
           ],
           "eans": [
@@ -5724,7 +5724,7 @@
         {
           "name": "Yellow",
           "hex": "EEC810",
-          "codes": [
+          "sku": [
             "PA03016"
           ],
           "eans": [
@@ -5734,7 +5734,7 @@
         {
           "name": "Lime",
           "hex": "C4CF4C",
-          "codes": [
+          "sku": [
             "PA03006"
           ],
           "eans": [
@@ -5744,7 +5744,7 @@
         {
           "name": "Green",
           "hex": "55B687",
-          "codes": [
+          "sku": [
             "PA03011"
           ],
           "eans": [
@@ -5754,7 +5754,7 @@
         {
           "name": "Teal",
           "hex": "66C2B6",
-          "codes": [
+          "sku": [
             "PA03018"
           ],
           "eans": [
@@ -5764,7 +5764,7 @@
         {
           "name": "Light Blue",
           "hex": "4CC1CB",
-          "codes": [
+          "sku": [
             "PA03021"
           ],
           "eans": [
@@ -5774,7 +5774,7 @@
         {
           "name": "Blue",
           "hex": "4999C9",
-          "codes": [
+          "sku": [
             "PA03005"
           ],
           "eans": [
@@ -5784,7 +5784,7 @@
         {
           "name": "Chrome",
           "hex": "85898B",
-          "codes": [
+          "sku": [
             "PA03009"
           ],
           "eans": [
@@ -5794,7 +5794,7 @@
         {
           "name": "Silver",
           "hex": "BCC2C8",
-          "codes": [
+          "sku": [
             "PA03002"
           ],
           "eans": [
@@ -5804,7 +5804,7 @@
         {
           "name": "Brass",
           "hex": "968162",
-          "codes": [
+          "sku": [
             "PA03031"
           ],
           "eans": [
@@ -5814,7 +5814,7 @@
         {
           "name": "Peridot Green",
           "hex": "7F865B",
-          "codes": [
+          "sku": [
             "PA03032"
           ],
           "eans": [
@@ -5865,7 +5865,7 @@
           "name": "Black",
           "hex": "161617",
           "pattern": "sparkle",
-          "codes": [
+          "sku": [
             "PA02013"
           ],
           "eans": [
@@ -5876,7 +5876,7 @@
           "name": "Dark Blue",
           "hex": "18192D",
           "pattern": "sparkle",
-          "codes": [
+          "sku": [
             "PA02014"
           ],
           "eans": [
@@ -5892,7 +5892,7 @@
           "name": "Dark Red",
           "hex": "451E14",
           "pattern": "sparkle",
-          "codes": [
+          "sku": [
             "PA02015"
           ],
           "eans": [
@@ -6076,70 +6076,70 @@
         {
           "name": "Black",
           "hex": "302E30",
-          "codes": [
+          "sku": [
             "CA05011"
           ]
         },
         {
           "name": "White",
           "hex": "F5F0EC",
-          "codes": [
+          "sku": [
             "CA05009"
           ]
         },
         {
           "name": "Grey",
           "hex": "797E89",
-          "codes": [
+          "sku": [
             "CA05004"
           ]
         },
         {
           "name": "Orange",
           "hex": "FE9217",
-          "codes": [
+          "sku": [
             "CA05005"
           ]
         },
         {
           "name": "Yellow",
           "hex": "F4C131",
-          "codes": [
+          "sku": [
             "CA05010"
           ]
         },
         {
           "name": "Green",
           "hex": "5EAB71",
-          "codes": [
+          "sku": [
             "CA05003"
           ]
         },
         {
           "name": "Polymaker Teal",
           "hex": "61BBC1",
-          "codes": [
+          "sku": [
             "CA05006"
           ]
         },
         {
           "name": "Blue",
           "hex": "0162A6",
-          "codes": [
+          "sku": [
             "CA05002"
           ]
         },
         {
           "name": "Purple",
           "hex": "9272C1",
-          "codes": [
+          "sku": [
             "CA05007"
           ]
         },
         {
           "name": "Red",
           "hex": "DA1521",
-          "codes": [
+          "sku": [
             "CA05008"
           ]
         }
@@ -6276,7 +6276,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03022"
           ],
           "eans": [
@@ -6291,7 +6291,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03023"
           ],
           "eans": [
@@ -6306,7 +6306,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03024"
           ],
           "eans": [
@@ -6321,7 +6321,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03025"
           ],
           "eans": [
@@ -6336,7 +6336,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03026"
           ],
           "eans": [
@@ -6351,7 +6351,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03027"
           ],
           "eans": [
@@ -6366,7 +6366,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03028"
           ],
           "eans": [
@@ -6381,7 +6381,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03029"
           ],
           "eans": [
@@ -6396,7 +6396,7 @@
           ],
           "finish": "glossy",
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "PA03030"
           ],
           "eans": [
@@ -6613,7 +6613,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "PA04029",
             "CA04055"
           ],
@@ -6631,7 +6631,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "PA04030",
             "CA04059"
           ],
@@ -6649,7 +6649,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "CA04056",
             "PA04035"
           ],
@@ -6667,7 +6667,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "CA04057",
             "PA04036"
           ],
@@ -6685,7 +6685,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "CA04054",
             "PA04037"
           ],
@@ -6703,7 +6703,7 @@
           ],
           "finish": "matte",
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "CA04058",
             "PA04038"
           ],
@@ -6716,7 +6716,7 @@
           "name": "Wood",
           "hex": "875117",
           "finish": "matte",
-          "codes": [
+          "sku": [
             "CA04053",
             "PA04031"
           ],
@@ -7957,7 +7957,7 @@
           "name": "Matte Pastel Coral",
           "hex": "F09A7E",
           "finish": "matte",
-          "codes": [
+          "sku": [
             "CA04099",
             "PC1002032"
           ],
@@ -8240,7 +8240,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PA10001"
           ],
           "eans": [
@@ -8663,42 +8663,42 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "FL02001"
           ]
         },
         {
           "name": "Dark Grey",
           "hex": "0F191F",
-          "codes": [
+          "sku": [
             "FL02005"
           ]
         },
         {
           "name": "Light Grey",
           "hex": "A9ABAF",
-          "codes": [
+          "sku": [
             "FL02004"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "FL02003"
           ]
         },
         {
           "name": "Blue",
           "hex": "6E9EFF",
-          "codes": [
+          "sku": [
             "FL02006"
           ]
         },
         {
           "name": "Red",
           "hex": "CC0033",
-          "codes": [
+          "sku": [
             "FL02007"
           ]
         }
@@ -8731,7 +8731,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "FL02002"
           ]
         }
@@ -8763,42 +8763,42 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "FF02001"
           ]
         },
         {
           "name": "Dark Grey",
           "hex": "4D5E70",
-          "codes": [
+          "sku": [
             "FF02005"
           ]
         },
         {
           "name": "Light Grey",
           "hex": "ADC4D6",
-          "codes": [
+          "sku": [
             "FF02004"
           ]
         },
         {
           "name": "Navy Blue",
           "hex": "30548E",
-          "codes": [
+          "sku": [
             "FF02003"
           ]
         },
         {
           "name": "Dark Red",
           "hex": "855261",
-          "codes": [
+          "sku": [
             "FF02007"
           ]
         },
         {
           "name": "Desert Sand",
           "hex": "CEB69C",
-          "codes": [
+          "sku": [
             "FF02006"
           ]
         }
@@ -8831,7 +8831,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "FF02002"
           ]
         }

@@ -6,7 +6,15 @@
       "name": "Spoolman (Application Server)",
       "repository": "Donkie/Spoolman",
       "status": "active_upstream",
-      "config_ref": "contracts/spoolman_upstream.json",
+      "contract_path": "spoolman/externaldb.py",
+      "local_snapshot": "contracts/spoolman_externaldb.py",
+      "stable": {
+        "version": "v0.27.1",
+        "commit": "ff8efd517b76a4b2783f29c89e9b9fbcd8cd167b"
+      },
+      "canary": {
+        "ref": "master"
+      },
       "canary_status": "passing",
       "description": "Active upstream application server implementing ExternalFilament contract."
     },
@@ -22,34 +30,18 @@
     }
   },
   "capabilities": {
-    "spool_type": {
-      "feature": "spool_type material enum (plastic, cardboard, metal)",
-      "status": "supported",
-      "spoolman_support": "Native enum in ExternalFilament contract ('plastic', 'cardboard', 'metal')",
-      "community_status": "Supported (normalized to plastic, cardboard, metal; legacy null types sanitized)",
-      "upstream_references": []
-    },
-    "refill_is_refill": {
-      "feature": "refill packaging sentinel & explicit is_refill boolean",
-      "status": "community-extension",
+    "refill_spool_type": {
+      "feature": "refill packaging sentinel",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
-      "community_status": "Supported (source 'refill' normalized to null spool_type + explicit is_refill: true, preserving legacy_id_spool_type)",
+      "community_status": "Supported",
       "upstream_references": [
         "Donkie/SpoolmanDB#26"
       ]
     },
-    "country_of_origin": {
-      "feature": "Country of Origin (COO) ISO alpha-2 codes",
-      "status": "community-extension",
-      "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Assigned ISO alpha-2 codes match upstream #283; all existing values accepted. Application contract still omits COO.",
-      "upstream_references": [
-        "Donkie/SpoolmanDB#283"
-      ]
-    },
     "sds_tds_urls": {
       "feature": "Safety Data Sheet (SDS) and Technical Data Sheet (TDS) URLs",
-      "status": "community-extension",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract (upstream data/app proposals pending)",
       "community_status": "Supported with strict URI format validation",
       "upstream_references": [
@@ -57,11 +49,11 @@
         "Donkie/Spoolman#395"
       ]
     },
-    "codes": {
-      "feature": "Manufacturer / product article codes",
-      "status": "community-extension",
+    "sku": {
+      "feature": "Manufacturer SKUs and product identifiers",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Supported in community source files",
+      "community_status": "Supported as sku metadata in community source files",
       "upstream_references": [
         "Donkie/SpoolmanDB#198",
         "Donkie/SpoolmanDB#263",
@@ -69,30 +61,14 @@
       ]
     },
     "eans_gtin": {
-      "feature": "EAN / GTIN barcode identifiers (standard & refill)",
-      "status": "community-extension",
+      "feature": "EAN / GTIN barcode identifiers",
+      "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Supported (eans + eans_refill metadata in source files)",
+      "community_status": "Supported (eans metadata in source files)",
       "upstream_references": [
         "Donkie/SpoolmanDB#198",
         "Donkie/SpoolmanDB#263",
         "Donkie/Spoolman#789"
-      ]
-    },
-    "legacy_public_id_compat": {
-      "feature": "Historical Public ID stability & legacy_id_spool_type compatibility",
-      "status": "community-extension",
-      "spoolman_support": "Spoolman provides opaque native id: str field in ExternalFilament contract",
-      "community_status": "Protected by automated CI stability gate & legacy_id_spool_type preservation mechanism",
-      "upstream_references": []
-    },
-    "transmission_distance": {
-      "feature": "Per-color light transmission distance in millimeters",
-      "status": "community-extension",
-      "spoolman_support": "Absent from ExternalFilament contract",
-      "community_status": "Supported in source and compiled schemas, following SpoolmanDB #497; positive source numbers, null when unknown in compiled output.",
-      "upstream_references": [
-        "Donkie/SpoolmanDB#497"
       ]
     }
   }
