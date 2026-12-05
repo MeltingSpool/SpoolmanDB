@@ -40,7 +40,7 @@ Not using Spoolman? No problem! Access the complete filament database via the we
 
 [**Open the Explorer**](https://meltingspool.github.io/SpoolmanDB/#explorer)
 
-![Explorer showing Sunlu PETG 2.0 variants](docs/assets/explorer/after-desktop.png)
+![Explorer showing Sunlu PETG 2.0 variants](docs/assets/screenshots/desktop.png)
 
 - Search and filter products, colors, materials, codes, and EAN/GTIN values.
 - Compare weights, diameters, spool types, and identifiers.
