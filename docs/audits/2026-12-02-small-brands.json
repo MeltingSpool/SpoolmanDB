@@ -9,45 +9,45 @@
   },
   "mappings": {
     "numakers_pla+_flourescentgreen_1000_175_p": {
-      "key": "Numakers.json::Numakers::{color_name}::Flourescent Green::PLA+::1000::1.75::plastic::False",
+      "key": "Numakers.json::Numakers::{color_name}::Flourescent Green::PLA+::1000::1.75::plastic",
       "replaced_by": "numakers_pla+_fluorescentgreen_1000_175_p",
-      "new_key": "Numakers.json::Numakers::{color_name}::Fluorescent Green::PLA+::1000::1.75::plastic::False",
+      "new_key": "Numakers.json::Numakers::{color_name}::Fluorescent Green::PLA+::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "spelling"
     },
     "numakers_pla+_flourescentorange_1000_175_p": {
-      "key": "Numakers.json::Numakers::{color_name}::Flourescent Orange::PLA+::1000::1.75::plastic::False",
+      "key": "Numakers.json::Numakers::{color_name}::Flourescent Orange::PLA+::1000::1.75::plastic",
       "replaced_by": "numakers_pla+_fluorescentorange_1000_175_p",
-      "new_key": "Numakers.json::Numakers::{color_name}::Fluorescent Orange::PLA+::1000::1.75::plastic::False",
+      "new_key": "Numakers.json::Numakers::{color_name}::Fluorescent Orange::PLA+::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "spelling"
     },
     "numakers_pla+_flourescentyellow_1000_175_p": {
-      "key": "Numakers.json::Numakers::{color_name}::Flourescent Yellow::PLA+::1000::1.75::plastic::False",
+      "key": "Numakers.json::Numakers::{color_name}::Flourescent Yellow::PLA+::1000::1.75::plastic",
       "replaced_by": "numakers_pla+_fluorescentyellow_1000_175_p",
-      "new_key": "Numakers.json::Numakers::{color_name}::Fluorescent Yellow::PLA+::1000::1.75::plastic::False",
+      "new_key": "Numakers.json::Numakers::{color_name}::Fluorescent Yellow::PLA+::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "spelling"
     },
     "numakers_pla+_lavendarviolet_1000_175_p": {
-      "key": "Numakers.json::Numakers::{color_name}::Lavendar Violet::PLA+::1000::1.75::plastic::False",
+      "key": "Numakers.json::Numakers::{color_name}::Lavendar Violet::PLA+::1000::1.75::plastic",
       "replaced_by": "numakers_pla+_lavenderviolet_1000_175_p",
-      "new_key": "Numakers.json::Numakers::{color_name}::Lavender Violet::PLA+::1000::1.75::plastic::False",
+      "new_key": "Numakers.json::Numakers::{color_name}::Lavender Violet::PLA+::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "spelling"
     },
     "snapmaker_pla_glowinthedarkgrn_1000_175_p": {
-      "key": "snapmaker.json::Snapmaker::{color_name}::Glow in the dark Grün::PLA::1000::1.75::plastic::False",
+      "key": "snapmaker.json::Snapmaker::{color_name}::Glow in the dark Grün::PLA::1000::1.75::plastic",
       "replaced_by": "snapmaker_pla_glowgreen_1000_175_p",
-      "new_key": "snapmaker.json::Snapmaker::Glow {color_name}::Glow Green::PLA::1000::1.75::plastic::False",
+      "new_key": "snapmaker.json::Snapmaker::Glow {color_name}::Glow Green::PLA::1000::1.75::plastic",
       "changes": [
         "color"
       ],
@@ -56,7 +56,7 @@
   },
   "removals": {
     "snapmaker_pla_supportbreakawaysupportwhite_1000_175_p": {
-      "key": "snapmaker.json::Snapmaker::Support {color_name}::Support Breakaway Support White::PLA::1000::1.75::plastic::False",
+      "key": "snapmaker.json::Snapmaker::Support {color_name}::Support Breakaway Support White::PLA::1000::1.75::plastic",
       "note": "snapsupport"
     }
   },

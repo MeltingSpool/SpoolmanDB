@@ -466,19 +466,19 @@
   },
   "bindings": {
     "protopasta_petg_petgsimplyclear_1000_175_c": {
-      "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard",
       "line": "Simply",
       "color": "Clear",
       "source_color": "Simply Clear"
     },
     "protopasta_petg_petgsimplyblack_1000_175_c": {
-      "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard",
       "line": "Simply",
       "color": "Black",
       "source_color": "Simply Black"
     },
     "protopasta_petg_petgsimplywhite_1000_175_c": {
-      "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard",
       "line": "Simply",
       "color": "White",
       "source_color": "Simply White"
@@ -622,7 +622,7 @@
       "weight": 1000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::1000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::1000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/static-dissipative-petg",
@@ -698,7 +698,7 @@
       "weight": 1000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Clear::PETG::1000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Clear::PETG::1000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/simply-clear-petg",
@@ -725,7 +725,7 @@
       "weight": 1000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::1000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::1000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/simply-black-petg",
@@ -752,7 +752,7 @@
       "weight": 3000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::3000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::3000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/simply-black-petg",
@@ -779,7 +779,7 @@
       "weight": 3000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::3000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::3000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/simply-white-petg",
@@ -806,7 +806,7 @@
       "weight": 500,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::500::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::500::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/static-dissipative-petg",
@@ -882,7 +882,7 @@
       "weight": 1000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PETG::1000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PETG::1000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/black-recycled-petg",
@@ -936,7 +936,7 @@
       "weight": 1000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::1000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::1000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/simply-white-petg",
@@ -963,7 +963,7 @@
       "weight": 1000,
       "diameter": 1.75,
       "spool_type": "cardboard",
-      "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Carbon Fiber Black::PETG::1000::1.75::cardboard::False",
+      "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Carbon Fiber Black::PETG::1000::1.75::cardboard",
       "status": "OWNER_APPROVED",
       "approved": true,
       "product_source": "https://proto-pasta.com/products/recycled-carbon-fiber-petg",
@@ -1132,287 +1132,287 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Natural::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Natural::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_opaqueplawhite_3000_175_c": {
       "replaced_by": "protopasta_pla_opaquewhite_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::3000::1.75::cardboard"
     },
     "protopasta_pla_basicplawhite_1000_175_c": {
       "replaced_by": "protopasta_pla_basicwhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_recycledplablack_500_175_c": {
       "replaced_by": "protopasta_pla_recycledblack_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::500::1.75::cardboard"
     },
     "protopasta_pla_opaqueplared_1000_175_c": {
       "replaced_by": "protopasta_pla_opaquered_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Red::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Red::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_opaqueplablack_1000_175_c": {
       "replaced_by": "protopasta_pla_opaqueblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_opaqueplanatural_1000_175_c": {
       "replaced_by": "protopasta_pla_opaquenatural_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Natural::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Natural::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_plagreenglow-in-the-darknatural_500_175_c": {
       "replaced_by": "protopasta_pla_greenglow-in-the-darknatural_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard"
     },
     "protopasta_petg_staticdissipativepetgblack_1000_175_c": {
       "replaced_by": "protopasta_petg_staticdissipativeblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::1000::1.75::cardboard"
     },
     "protopasta_pla_basicplablack_1000_175_c": {
       "replaced_by": "protopasta_pla_basicblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_basicplablack_3000_175_c": {
       "replaced_by": "protopasta_pla_basicblack_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::3000::1.75::cardboard"
     },
     "protopasta_petg_petgsimplyclear_1000_175_c": {
       "replaced_by": "protopasta_petg_simplyclear_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard"
     },
     "protopasta_petg_simplypetgclear_1000_175_c": {
       "replaced_by": "protopasta_petg_simplyclear_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Clear::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Clear::PETG::1000::1.75::cardboard"
     },
     "protopasta_pla_basicplawhite_3000_175_c": {
       "replaced_by": "protopasta_pla_basicwhite_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::3000::1.75::cardboard"
     },
     "protopasta_pla_staticdissipativeplablack_1000_175_c": {
       "replaced_by": "protopasta_pla_staticdissipativeblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_staticdissipativecarbonfiberplablack_500_175_c": {
       "replaced_by": "protopasta_pla_staticdissipativecarbonfiberblack_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::500::1.75::cardboard"
     },
     "protopasta_petg_petgsimplyblack_1000_175_c": {
       "replaced_by": "protopasta_petg_simplyblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard"
     },
     "protopasta_petg_simplypetgblack_1000_175_c": {
       "replaced_by": "protopasta_petg_simplyblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::1000::1.75::cardboard"
     },
     "protopasta_pla_plagreenglow-in-the-darkyellow_500_175_c": {
       "replaced_by": "protopasta_pla_greenglow-in-the-darkyellow_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard"
     },
     "protopasta_petg_simplypetgblack_3000_175_c": {
       "replaced_by": "protopasta_petg_simplyblack_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::3000::1.75::cardboard"
     },
     "protopasta_pla_plagreenglow-in-the-darkwhite_500_175_c": {
       "replaced_by": "protopasta_pla_greenglow-in-the-darkwhite_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::500::1.75::cardboard"
     },
     "protopasta_pla_staticdissipativeplablack_500_175_c": {
       "replaced_by": "protopasta_pla_staticdissipativeblack_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::500::1.75::cardboard"
     },
     "protopasta_pla_opaqueplablack_3000_175_c": {
       "replaced_by": "protopasta_pla_opaqueblack_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::3000::1.75::cardboard"
     },
     "protopasta_petg_simplypetgwhite_3000_175_c": {
       "replaced_by": "protopasta_petg_simplywhite_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::3000::1.75::cardboard"
     },
     "protopasta_pla_plagreenglow-in-the-darkyellow_1000_175_c": {
       "replaced_by": "protopasta_pla_greenglow-in-the-darkyellow_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard"
     },
     "protopasta_petg_staticdissipativepetgblack_500_175_c": {
       "replaced_by": "protopasta_petg_staticdissipativeblack_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::500::1.75::cardboard"
     },
     "protopasta_pla_plaautumnorange_500_175_c": {
       "replaced_by": "protopasta_pla_autumnorange_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::500::1.75::cardboard"
     },
     "protopasta_pla_staticdissipativecarbonfiberplablack_1000_175_c": {
       "replaced_by": "protopasta_pla_staticdissipativecarbonfiberblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_fluorescentplayellow_1000_175_c": {
       "replaced_by": "protopasta_pla_fluorescentyellow_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_fluorescentplayellow_500_175_c": {
       "replaced_by": "protopasta_pla_fluorescentyellow_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::500::1.75::cardboard"
     },
     "protopasta_pla_plagreenglow-in-the-darkwhite_1000_175_c": {
       "replaced_by": "protopasta_pla_greenglow-in-the-darkwhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard"
     },
     "protopasta_petg_recycledpetgblack_1000_175_c": {
       "replaced_by": "protopasta_petg_recycledblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Black::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Black::PETG::1000::1.75::cardboard"
     },
     "protopasta_pla_opaqueplablue_1000_175_c": {
       "replaced_by": "protopasta_pla_opaqueblue_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_plaautumnorange_1000_175_c": {
       "replaced_by": "protopasta_pla_autumnorange_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::1000::1.75::cardboard"
     },
     "protopasta_pla_recycledplablack_1000_175_c": {
       "replaced_by": "protopasta_pla_recycledblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::1000::1.75::cardboard"
     },
     "protopasta_petg_petgsimplywhite_1000_175_c": {
       "replaced_by": "protopasta_petg_simplywhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard"
     },
     "protopasta_petg_simplypetgwhite_1000_175_c": {
       "replaced_by": "protopasta_petg_simplywhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::1000::1.75::cardboard"
     },
     "protopasta_pla_opaqueplablue_3000_175_c": {
       "replaced_by": "protopasta_pla_opaqueblue_3000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::3000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::3000::1.75::cardboard"
     },
     "protopasta_pla_plagreenglow-in-the-darknatural_1000_175_c": {
       "replaced_by": "protopasta_pla_greenglow-in-the-darknatural_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard"
     },
     "protopasta_petg_recycledpetgcarbonfiberblack_1000_175_c": {
       "replaced_by": "protopasta_petg_recycledcarbonfiberblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Carbon Fiber Black::PETG::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Carbon Fiber Black::PETG::1000::1.75::cardboard"
     },
     "protopasta_pla_opaqueplawhite_1000_175_c": {
       "replaced_by": "protopasta_pla_opaquewhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-protopasta-duplicate-review.json",
       "source": "221035dc71d94b72c5837e6606eafa71df8a3976",
-      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::1000::1.75::cardboard"
     }
   },
   "reviewed_audit": [
@@ -1432,21 +1432,21 @@
           "definition_index_zero_based": 41,
           "template": "Basic {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic Natural::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic Natural::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_basicplanatural_1000_175_c",
           "definition_index_zero_based": 60,
           "template": "Basic PLA {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Natural::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Natural::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_basicnatural_1000_175_c",
-          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic Natural::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic Natural::PLA::1000::1.75::cardboard",
           "template": "Basic {color_name}",
           "source_color": "Natural",
           "name": "Basic Natural",
@@ -1454,7 +1454,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1472,7 +1471,7 @@
         },
         {
           "id": "protopasta_pla_basicplanatural_1000_175_c",
-          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Natural::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Natural::PLA::1000::1.75::cardboard",
           "template": "Basic PLA {color_name}",
           "source_color": "Natural",
           "name": "Basic PLA Natural",
@@ -1480,7 +1479,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1547,21 +1545,21 @@
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaquewhite_3000_175_c",
           "definition_index_zero_based": 29,
           "template": "Opaque {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueplawhite_3000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::3000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "White",
           "name": "Opaque PLA White",
@@ -1569,7 +1567,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1590,7 +1587,7 @@
         },
         {
           "id": "protopasta_pla_opaquewhite_3000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::3000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "White",
           "name": "Opaque White",
@@ -1598,7 +1595,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -1662,21 +1658,21 @@
           "definition_index_zero_based": 60,
           "template": "Basic PLA {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_basicwhite_1000_175_c",
           "definition_index_zero_based": 42,
           "template": "Basic {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_basicplawhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::1000::1.75::cardboard",
           "template": "Basic PLA {color_name}",
           "source_color": "White",
           "name": "Basic PLA White",
@@ -1684,7 +1680,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1705,7 +1700,7 @@
         },
         {
           "id": "protopasta_pla_basicwhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::1000::1.75::cardboard",
           "template": "Basic {color_name}",
           "source_color": "White",
           "name": "Basic White",
@@ -1713,7 +1708,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1773,21 +1767,21 @@
           "definition_index_zero_based": 43,
           "template": "Recycled {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_recycledplablack_500_175_c",
           "definition_index_zero_based": 79,
           "template": "Recycled PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_recycledblack_500_175_c",
-          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::500::1.75::cardboard",
           "template": "Recycled {color_name}",
           "source_color": "Black",
           "name": "Recycled Black",
@@ -1795,7 +1789,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1813,7 +1806,7 @@
         },
         {
           "id": "protopasta_pla_recycledplablack_500_175_c",
-          "key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::500::1.75::cardboard",
           "template": "Recycled PLA {color_name}",
           "source_color": "Black",
           "name": "Recycled PLA Black",
@@ -1821,7 +1814,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1876,21 +1868,21 @@
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "Red",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Red::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Red::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaquered_1000_175_c",
           "definition_index_zero_based": 30,
           "template": "Opaque {color_name}",
           "source_color": "Red",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Red::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Red::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueplared_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Red::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Red::PLA::1000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "Red",
           "name": "Opaque PLA Red",
@@ -1898,7 +1890,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -1919,7 +1910,7 @@
         },
         {
           "id": "protopasta_pla_opaquered_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Red::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Red::PLA::1000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "Red",
           "name": "Opaque Red",
@@ -1927,7 +1918,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -1991,21 +1981,21 @@
           "definition_index_zero_based": 29,
           "template": "Opaque {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaqueplablack_1000_175_c",
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::1000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "Black",
           "name": "Opaque Black",
@@ -2013,7 +2003,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -2031,7 +2020,7 @@
         },
         {
           "id": "protopasta_pla_opaqueplablack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::1000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "Black",
           "name": "Opaque PLA Black",
@@ -2039,7 +2028,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2102,21 +2090,21 @@
           "definition_index_zero_based": 30,
           "template": "Opaque {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Natural::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Natural::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaqueplanatural_1000_175_c",
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Natural::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Natural::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaquenatural_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Natural::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Natural::PLA::1000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "Natural",
           "name": "Opaque Natural",
@@ -2124,7 +2112,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -2142,7 +2129,7 @@
         },
         {
           "id": "protopasta_pla_opaqueplanatural_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Natural::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Natural::PLA::1000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "Natural",
           "name": "Opaque PLA Natural",
@@ -2150,7 +2137,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2217,21 +2203,21 @@
           "definition_index_zero_based": 46,
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darknatural_500_175_c",
           "definition_index_zero_based": 67,
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_greenglow-in-the-darknatural_500_175_c",
-          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard",
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
           "name": "Green Glow-in-the-Dark Natural",
@@ -2239,7 +2225,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": [
             "HTP2170-GGN",
             "HTP21705-GGN",
@@ -2261,7 +2246,7 @@
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darknatural_500_175_c",
-          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::500::1.75::cardboard",
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
           "name": "PLA Green Glow-in-the-Dark Natural",
@@ -2269,7 +2254,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2346,21 +2330,21 @@
           "definition_index_zero_based": 7,
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_staticdissipativepetgblack_1000_175_c",
           "definition_index_zero_based": 58,
           "template": "Static Dissipative PETG {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_petg_staticdissipativeblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::1000::1.75::cardboard",
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Black",
@@ -2368,7 +2352,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2386,7 +2369,7 @@
         },
         {
           "id": "protopasta_petg_staticdissipativepetgblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::1000::1.75::cardboard",
           "template": "Static Dissipative PETG {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative PETG Black",
@@ -2394,7 +2377,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -2461,21 +2443,21 @@
           "definition_index_zero_based": 42,
           "template": "Basic {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_basicplablack_1000_175_c",
           "definition_index_zero_based": 60,
           "template": "Basic PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_basicblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::1000::1.75::cardboard",
           "template": "Basic {color_name}",
           "source_color": "Black",
           "name": "Basic Black",
@@ -2483,7 +2465,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2501,7 +2482,7 @@
         },
         {
           "id": "protopasta_pla_basicplablack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::1000::1.75::cardboard",
           "template": "Basic PLA {color_name}",
           "source_color": "Black",
           "name": "Basic PLA Black",
@@ -2509,7 +2490,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2568,21 +2548,21 @@
           "definition_index_zero_based": 42,
           "template": "Basic {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_basicplablack_3000_175_c",
           "definition_index_zero_based": 60,
           "template": "Basic PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_basicblack_3000_175_c",
-          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic Black::PLA::3000::1.75::cardboard",
           "template": "Basic {color_name}",
           "source_color": "Black",
           "name": "Basic Black",
@@ -2590,7 +2570,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2608,7 +2587,7 @@
         },
         {
           "id": "protopasta_pla_basicplablack_3000_175_c",
-          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA Black::PLA::3000::1.75::cardboard",
           "template": "Basic PLA {color_name}",
           "source_color": "Black",
           "name": "Basic PLA Black",
@@ -2616,7 +2595,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2676,28 +2654,28 @@
           "definition_index_zero_based": 54,
           "template": "PETG {color_name}",
           "source_color": "Simply Clear",
-          "baseline_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplyclear_1000_175_c",
           "definition_index_zero_based": 5,
           "template": "Simply {color_name}",
           "source_color": "Clear",
-          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Clear::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Clear::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplypetgclear_1000_175_c",
           "definition_index_zero_based": 57,
           "template": "Simply PETG {color_name}",
           "source_color": "Clear",
-          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Clear::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Clear::PETG::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS_WITH_PROPOSED_BINDINGS",
       "records": [
         {
           "id": "protopasta_petg_petgsimplyclear_1000_175_c",
-          "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Clear::PETG::1000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Simply Clear",
           "name": "PETG Simply Clear",
@@ -2705,7 +2683,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -2726,7 +2703,7 @@
         },
         {
           "id": "protopasta_petg_simplyclear_1000_175_c",
-          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply Clear::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply Clear::PETG::1000::1.75::cardboard",
           "template": "Simply {color_name}",
           "source_color": "Clear",
           "name": "Simply Clear",
@@ -2734,7 +2711,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -2749,7 +2725,7 @@
         },
         {
           "id": "protopasta_petg_simplypetgclear_1000_175_c",
-          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Clear::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Clear::PETG::1000::1.75::cardboard",
           "template": "Simply PETG {color_name}",
           "source_color": "Clear",
           "name": "Simply PETG Clear",
@@ -2757,7 +2733,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -2854,21 +2829,21 @@
           "definition_index_zero_based": 60,
           "template": "Basic PLA {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_basicwhite_3000_175_c",
           "definition_index_zero_based": 42,
           "template": "Basic {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_basicplawhite_3000_175_c",
-          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic PLA {color_name}::Basic PLA White::PLA::3000::1.75::cardboard",
           "template": "Basic PLA {color_name}",
           "source_color": "White",
           "name": "Basic PLA White",
@@ -2876,7 +2851,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2897,7 +2871,7 @@
         },
         {
           "id": "protopasta_pla_basicwhite_3000_175_c",
-          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Basic {color_name}::Basic White::PLA::3000::1.75::cardboard",
           "template": "Basic {color_name}",
           "source_color": "White",
           "name": "Basic White",
@@ -2905,7 +2879,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -2965,21 +2938,21 @@
           "definition_index_zero_based": 48,
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_staticdissipativeplablack_1000_175_c",
           "definition_index_zero_based": 84,
           "template": "Static Dissipative PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_staticdissipativeblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::1000::1.75::cardboard",
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Black",
@@ -2987,7 +2960,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3005,7 +2977,7 @@
         },
         {
           "id": "protopasta_pla_staticdissipativeplablack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::1000::1.75::cardboard",
           "template": "Static Dissipative PLA {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative PLA Black",
@@ -3013,7 +2985,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3068,21 +3039,21 @@
           "definition_index_zero_based": 47,
           "template": "Static Dissipative Carbon Fiber {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_staticdissipativecarbonfiberplablack_500_175_c",
           "definition_index_zero_based": 83,
           "template": "Static Dissipative Carbon Fiber PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_staticdissipativecarbonfiberblack_500_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::500::1.75::cardboard",
           "template": "Static Dissipative Carbon Fiber {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Carbon Fiber Black",
@@ -3090,7 +3061,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3108,7 +3078,7 @@
         },
         {
           "id": "protopasta_pla_staticdissipativecarbonfiberplablack_500_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::500::1.75::cardboard",
           "template": "Static Dissipative Carbon Fiber PLA {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Carbon Fiber PLA Black",
@@ -3116,7 +3086,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3172,28 +3141,28 @@
           "definition_index_zero_based": 54,
           "template": "PETG {color_name}",
           "source_color": "Simply Black",
-          "baseline_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplyblack_1000_175_c",
           "definition_index_zero_based": 4,
           "template": "Simply {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplypetgblack_1000_175_c",
           "definition_index_zero_based": 57,
           "template": "Simply PETG {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS_WITH_PROPOSED_BINDINGS",
       "records": [
         {
           "id": "protopasta_petg_petgsimplyblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply Black::PETG::1000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Simply Black",
           "name": "PETG Simply Black",
@@ -3201,7 +3170,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -3222,7 +3190,7 @@
         },
         {
           "id": "protopasta_petg_simplyblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::1000::1.75::cardboard",
           "template": "Simply {color_name}",
           "source_color": "Black",
           "name": "Simply Black",
@@ -3230,7 +3198,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -3245,7 +3212,7 @@
         },
         {
           "id": "protopasta_petg_simplypetgblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::1000::1.75::cardboard",
           "template": "Simply PETG {color_name}",
           "source_color": "Black",
           "name": "Simply PETG Black",
@@ -3253,7 +3220,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -3345,21 +3311,21 @@
           "definition_index_zero_based": 46,
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkyellow_500_175_c",
           "definition_index_zero_based": 67,
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_greenglow-in-the-darkyellow_500_175_c",
-          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard",
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
           "name": "Green Glow-in-the-Dark Yellow",
@@ -3367,7 +3333,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3385,7 +3350,7 @@
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkyellow_500_175_c",
-          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::500::1.75::cardboard",
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
           "name": "PLA Green Glow-in-the-Dark Yellow",
@@ -3393,7 +3358,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3462,21 +3426,21 @@
           "definition_index_zero_based": 4,
           "template": "Simply {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplypetgblack_3000_175_c",
           "definition_index_zero_based": 57,
           "template": "Simply PETG {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_petg_simplyblack_3000_175_c",
-          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply Black::PETG::3000::1.75::cardboard",
           "template": "Simply {color_name}",
           "source_color": "Black",
           "name": "Simply Black",
@@ -3484,7 +3448,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -3499,7 +3462,7 @@
         },
         {
           "id": "protopasta_petg_simplypetgblack_3000_175_c",
-          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG Black::PETG::3000::1.75::cardboard",
           "template": "Simply PETG {color_name}",
           "source_color": "Black",
           "name": "Simply PETG Black",
@@ -3507,7 +3470,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -3577,21 +3539,21 @@
           "definition_index_zero_based": 46,
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkwhite_500_175_c",
           "definition_index_zero_based": 67,
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_greenglow-in-the-darkwhite_500_175_c",
-          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::500::1.75::cardboard",
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
           "name": "Green Glow-in-the-Dark White",
@@ -3599,7 +3561,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": [
             "HTP2170-GGW",
             "HTP21705-GGW",
@@ -3621,7 +3582,7 @@
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkwhite_500_175_c",
-          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::500::1.75::cardboard",
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
           "name": "PLA Green Glow-in-the-Dark White",
@@ -3629,7 +3590,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3706,21 +3666,21 @@
           "definition_index_zero_based": 48,
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_staticdissipativeplablack_500_175_c",
           "definition_index_zero_based": 84,
           "template": "Static Dissipative PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_staticdissipativeblack_500_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PLA::500::1.75::cardboard",
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Black",
@@ -3728,7 +3688,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3746,7 +3705,7 @@
         },
         {
           "id": "protopasta_pla_staticdissipativeplablack_500_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative PLA {color_name}::Static Dissipative PLA Black::PLA::500::1.75::cardboard",
           "template": "Static Dissipative PLA {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative PLA Black",
@@ -3754,7 +3713,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3809,21 +3767,21 @@
           "definition_index_zero_based": 29,
           "template": "Opaque {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaqueplablack_3000_175_c",
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueblack_3000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Black::PLA::3000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "Black",
           "name": "Opaque Black",
@@ -3831,7 +3789,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -3849,7 +3806,7 @@
         },
         {
           "id": "protopasta_pla_opaqueplablack_3000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Black::PLA::3000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "Black",
           "name": "Opaque PLA Black",
@@ -3857,7 +3814,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -3920,21 +3876,21 @@
           "definition_index_zero_based": 57,
           "template": "Simply PETG {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplywhite_3000_175_c",
           "definition_index_zero_based": 4,
           "template": "Simply {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_petg_simplypetgwhite_3000_175_c",
-          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::3000::1.75::cardboard",
           "template": "Simply PETG {color_name}",
           "source_color": "White",
           "name": "Simply PETG White",
@@ -3942,7 +3898,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -3963,7 +3918,7 @@
         },
         {
           "id": "protopasta_petg_simplywhite_3000_175_c",
-          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::3000::1.75::cardboard",
           "template": "Simply {color_name}",
           "source_color": "White",
           "name": "Simply White",
@@ -3971,7 +3926,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -4039,21 +3993,21 @@
           "definition_index_zero_based": 46,
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkyellow_1000_175_c",
           "definition_index_zero_based": 67,
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_greenglow-in-the-darkyellow_1000_175_c",
-          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard",
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
           "name": "Green Glow-in-the-Dark Yellow",
@@ -4061,7 +4015,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4079,7 +4032,7 @@
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkyellow_1000_175_c",
-          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Yellow::PLA::1000::1.75::cardboard",
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Yellow",
           "name": "PLA Green Glow-in-the-Dark Yellow",
@@ -4087,7 +4040,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4156,21 +4108,21 @@
           "definition_index_zero_based": 7,
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::500::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_staticdissipativepetgblack_500_175_c",
           "definition_index_zero_based": 58,
           "template": "Static Dissipative PETG {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_petg_staticdissipativeblack_500_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative {color_name}::Static Dissipative Black::PETG::500::1.75::cardboard",
           "template": "Static Dissipative {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Black",
@@ -4178,7 +4130,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4196,7 +4147,7 @@
         },
         {
           "id": "protopasta_petg_staticdissipativepetgblack_500_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative PETG {color_name}::Static Dissipative PETG Black::PETG::500::1.75::cardboard",
           "template": "Static Dissipative PETG {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative PETG Black",
@@ -4204,7 +4155,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -4271,21 +4221,21 @@
           "definition_index_zero_based": 45,
           "template": "{color_name}",
           "source_color": "Autumn Orange",
-          "baseline_key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plaautumnorange_500_175_c",
           "definition_index_zero_based": 78,
           "template": "PLA {color_name}",
           "source_color": "Autumn Orange",
-          "baseline_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_autumnorange_500_175_c",
-          "key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::500::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "Autumn Orange",
           "name": "Autumn Orange",
@@ -4293,7 +4243,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4311,7 +4260,7 @@
         },
         {
           "id": "protopasta_pla_plaautumnorange_500_175_c",
-          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::500::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "Autumn Orange",
           "name": "PLA Autumn Orange",
@@ -4319,7 +4268,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4388,21 +4336,21 @@
           "definition_index_zero_based": 47,
           "template": "Static Dissipative Carbon Fiber {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_staticdissipativecarbonfiberplablack_1000_175_c",
           "definition_index_zero_based": 83,
           "template": "Static Dissipative Carbon Fiber PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_staticdissipativecarbonfiberblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber {color_name}::Static Dissipative Carbon Fiber Black::PLA::1000::1.75::cardboard",
           "template": "Static Dissipative Carbon Fiber {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Carbon Fiber Black",
@@ -4410,7 +4358,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4428,7 +4375,7 @@
         },
         {
           "id": "protopasta_pla_staticdissipativecarbonfiberplablack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Static Dissipative Carbon Fiber PLA {color_name}::Static Dissipative Carbon Fiber PLA Black::PLA::1000::1.75::cardboard",
           "template": "Static Dissipative Carbon Fiber PLA {color_name}",
           "source_color": "Black",
           "name": "Static Dissipative Carbon Fiber PLA Black",
@@ -4436,7 +4383,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4491,21 +4437,21 @@
           "definition_index_zero_based": 64,
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_fluorescentyellow_1000_175_c",
           "definition_index_zero_based": 35,
           "template": "Fluorescent {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_fluorescentplayellow_1000_175_c",
-          "key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::1000::1.75::cardboard",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Yellow",
           "name": "Fluorescent PLA Yellow",
@@ -4513,7 +4459,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4534,7 +4479,7 @@
         },
         {
           "id": "protopasta_pla_fluorescentyellow_1000_175_c",
-          "key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::1000::1.75::cardboard",
           "template": "Fluorescent {color_name}",
           "source_color": "Yellow",
           "name": "Fluorescent Yellow",
@@ -4542,7 +4487,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4598,21 +4542,21 @@
           "definition_index_zero_based": 64,
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::500::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_fluorescentyellow_500_175_c",
           "definition_index_zero_based": 35,
           "template": "Fluorescent {color_name}",
           "source_color": "Yellow",
-          "baseline_key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::500::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::500::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_fluorescentplayellow_500_175_c",
-          "key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Fluorescent PLA {color_name}::Fluorescent PLA Yellow::PLA::500::1.75::cardboard",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Yellow",
           "name": "Fluorescent PLA Yellow",
@@ -4620,7 +4564,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4641,7 +4584,7 @@
         },
         {
           "id": "protopasta_pla_fluorescentyellow_500_175_c",
-          "key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Fluorescent {color_name}::Fluorescent Yellow::PLA::500::1.75::cardboard",
           "template": "Fluorescent {color_name}",
           "source_color": "Yellow",
           "name": "Fluorescent Yellow",
@@ -4649,7 +4592,6 @@
           "weight": 500,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4705,21 +4647,21 @@
           "definition_index_zero_based": 46,
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkwhite_1000_175_c",
           "definition_index_zero_based": 67,
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_greenglow-in-the-darkwhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard",
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
           "name": "Green Glow-in-the-Dark White",
@@ -4727,7 +4669,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": [
             "HTP2170-GGW",
             "HTP21705-GGW",
@@ -4749,7 +4690,7 @@
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darkwhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark White::PLA::1000::1.75::cardboard",
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "White",
           "name": "PLA Green Glow-in-the-Dark White",
@@ -4757,7 +4698,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4834,21 +4774,21 @@
           "definition_index_zero_based": 6,
           "template": "Recycled {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_recycledpetgblack_1000_175_c",
           "definition_index_zero_based": 55,
           "template": "Recycled PETG {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Black::PETG::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_petg_recycledblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PETG::1000::1.75::cardboard",
           "template": "Recycled {color_name}",
           "source_color": "Black",
           "name": "Recycled Black",
@@ -4856,7 +4796,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -4874,7 +4813,7 @@
         },
         {
           "id": "protopasta_petg_recycledpetgblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Black::PETG::1000::1.75::cardboard",
           "template": "Recycled PETG {color_name}",
           "source_color": "Black",
           "name": "Recycled PETG Black",
@@ -4882,7 +4821,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -4963,21 +4901,21 @@
           "definition_index_zero_based": 29,
           "template": "Opaque {color_name}",
           "source_color": "Blue",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaqueplablue_1000_175_c",
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "Blue",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueblue_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::1000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "Blue",
           "name": "Opaque Blue",
@@ -4985,7 +4923,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -5003,7 +4940,7 @@
         },
         {
           "id": "protopasta_pla_opaqueplablue_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::1000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "Blue",
           "name": "Opaque PLA Blue",
@@ -5011,7 +4948,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5078,21 +5014,21 @@
           "definition_index_zero_based": 45,
           "template": "{color_name}",
           "source_color": "Autumn Orange",
-          "baseline_key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plaautumnorange_1000_175_c",
           "definition_index_zero_based": 78,
           "template": "PLA {color_name}",
           "source_color": "Autumn Orange",
-          "baseline_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_autumnorange_1000_175_c",
-          "key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::{color_name}::Autumn Orange::PLA::1000::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "Autumn Orange",
           "name": "Autumn Orange",
@@ -5100,7 +5036,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5118,7 +5053,7 @@
         },
         {
           "id": "protopasta_pla_plaautumnorange_1000_175_c",
-          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Autumn Orange::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "Autumn Orange",
           "name": "PLA Autumn Orange",
@@ -5126,7 +5061,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5195,21 +5129,21 @@
           "definition_index_zero_based": 43,
           "template": "Recycled {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_recycledplablack_1000_175_c",
           "definition_index_zero_based": 79,
           "template": "Recycled PLA {color_name}",
           "source_color": "Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_recycledblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Black::PLA::1000::1.75::cardboard",
           "template": "Recycled {color_name}",
           "source_color": "Black",
           "name": "Recycled Black",
@@ -5217,7 +5151,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5235,7 +5168,7 @@
         },
         {
           "id": "protopasta_pla_recycledplablack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled PLA {color_name}::Recycled PLA Black::PLA::1000::1.75::cardboard",
           "template": "Recycled PLA {color_name}",
           "source_color": "Black",
           "name": "Recycled PLA Black",
@@ -5243,7 +5176,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5299,28 +5231,28 @@
           "definition_index_zero_based": 54,
           "template": "PETG {color_name}",
           "source_color": "Simply White",
-          "baseline_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplypetgwhite_1000_175_c",
           "definition_index_zero_based": 57,
           "template": "Simply PETG {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_simplywhite_1000_175_c",
           "definition_index_zero_based": 4,
           "template": "Simply {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS_WITH_PROPOSED_BINDINGS",
       "records": [
         {
           "id": "protopasta_petg_petgsimplywhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PETG {color_name}::PETG Simply White::PETG::1000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Simply White",
           "name": "PETG Simply White",
@@ -5328,7 +5260,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -5349,7 +5280,7 @@
         },
         {
           "id": "protopasta_petg_simplypetgwhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply PETG {color_name}::Simply PETG White::PETG::1000::1.75::cardboard",
           "template": "Simply PETG {color_name}",
           "source_color": "White",
           "name": "Simply PETG White",
@@ -5357,7 +5288,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -5378,7 +5308,7 @@
         },
         {
           "id": "protopasta_petg_simplywhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Simply {color_name}::Simply White::PETG::1000::1.75::cardboard",
           "template": "Simply {color_name}",
           "source_color": "White",
           "name": "Simply White",
@@ -5386,7 +5316,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -5472,21 +5401,21 @@
           "definition_index_zero_based": 29,
           "template": "Opaque {color_name}",
           "source_color": "Blue",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::3000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaqueplablue_3000_175_c",
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "Blue",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::3000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::3000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueblue_3000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque Blue::PLA::3000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "Blue",
           "name": "Opaque Blue",
@@ -5494,7 +5423,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,
@@ -5512,7 +5440,7 @@
         },
         {
           "id": "protopasta_pla_opaqueplablue_3000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::3000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA Blue::PLA::3000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "Blue",
           "name": "Opaque PLA Blue",
@@ -5520,7 +5448,6 @@
           "weight": 3000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5587,21 +5514,21 @@
           "definition_index_zero_based": 46,
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darknatural_1000_175_c",
           "definition_index_zero_based": 67,
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
-          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_greenglow-in-the-darknatural_1000_175_c",
-          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Green Glow-in-the-Dark {color_name}::Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard",
           "template": "Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
           "name": "Green Glow-in-the-Dark Natural",
@@ -5609,7 +5536,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": [
             "HTP2170-GGN",
             "HTP21705-GGN",
@@ -5631,7 +5557,7 @@
         },
         {
           "id": "protopasta_pla_plagreenglow-in-the-darknatural_1000_175_c",
-          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA Green Glow-in-the-Dark {color_name}::PLA Green Glow-in-the-Dark Natural::PLA::1000::1.75::cardboard",
           "template": "PLA Green Glow-in-the-Dark {color_name}",
           "source_color": "Natural",
           "name": "PLA Green Glow-in-the-Dark Natural",
@@ -5639,7 +5565,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5716,21 +5641,21 @@
           "definition_index_zero_based": 6,
           "template": "Recycled {color_name}",
           "source_color": "Carbon Fiber Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Carbon Fiber Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Carbon Fiber Black::PETG::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_petg_recycledpetgcarbonfiberblack_1000_175_c",
           "definition_index_zero_based": 55,
           "template": "Recycled PETG {color_name}",
           "source_color": "Carbon Fiber Black",
-          "baseline_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Carbon Fiber Black::PETG::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Carbon Fiber Black::PETG::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_petg_recycledcarbonfiberblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Carbon Fiber Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled {color_name}::Recycled Carbon Fiber Black::PETG::1000::1.75::cardboard",
           "template": "Recycled {color_name}",
           "source_color": "Carbon Fiber Black",
           "name": "Recycled Carbon Fiber Black",
@@ -5738,7 +5663,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5756,7 +5680,7 @@
         },
         {
           "id": "protopasta_petg_recycledpetgcarbonfiberblack_1000_175_c",
-          "key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Carbon Fiber Black::PETG::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Recycled PETG {color_name}::Recycled PETG Carbon Fiber Black::PETG::1000::1.75::cardboard",
           "template": "Recycled PETG {color_name}",
           "source_color": "Carbon Fiber Black",
           "name": "Recycled PETG Carbon Fiber Black",
@@ -5764,7 +5688,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.27,
@@ -5849,21 +5772,21 @@
           "definition_index_zero_based": 76,
           "template": "Opaque PLA {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::1000::1.75::cardboard"
         },
         {
           "id": "protopasta_pla_opaquewhite_1000_175_c",
           "definition_index_zero_based": 29,
           "template": "Opaque {color_name}",
           "source_color": "White",
-          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::1000::1.75::cardboard::False"
+          "baseline_key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::1000::1.75::cardboard"
         }
       ],
       "identity_check_before_owner_approval": "PASS",
       "records": [
         {
           "id": "protopasta_pla_opaqueplawhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque PLA {color_name}::Opaque PLA White::PLA::1000::1.75::cardboard",
           "template": "Opaque PLA {color_name}",
           "source_color": "White",
           "name": "Opaque PLA White",
@@ -5871,7 +5794,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.24,
@@ -5892,7 +5814,7 @@
         },
         {
           "id": "protopasta_pla_opaquewhite_1000_175_c",
-          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::Opaque {color_name}::Opaque White::PLA::1000::1.75::cardboard",
           "template": "Opaque {color_name}",
           "source_color": "White",
           "name": "Opaque White",
@@ -5900,7 +5822,6 @@
           "weight": 1000,
           "diameter": 1.75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "codes": null,
           "eans": null,
           "density": 1.2,

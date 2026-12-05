@@ -38,7 +38,7 @@
   },
   "bindings": {
     "22network_pla_silkdualblue/green_1000_175_p": {
-      "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Blue/Green::PLA::1000::1.75::plastic::False",
+      "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Blue/Green::PLA::1000::1.75::plastic",
       "source_color": "Blue/Green",
       "line": "silk dual",
       "color": "blue green",
@@ -60,11 +60,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic::False",
+      "anchor_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic",
       "anchor_source_color": "Dual Blue Green"
     },
     "22network_pla_silkpladualbluegreen_1000_175_p": {
-      "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic::False",
+      "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic",
       "source_color": "Dual Blue Green",
       "line": "silk dual",
       "color": "blue green",
@@ -86,11 +86,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Blue/Green::PLA::1000::1.75::plastic::False",
+      "anchor_key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Blue/Green::PLA::1000::1.75::plastic",
       "anchor_source_color": "Blue/Green"
     },
     "22network_pla_silkdualpurple/gold_1000_175_p": {
-      "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Purple/Gold::PLA::1000::1.75::plastic::False",
+      "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Purple/Gold::PLA::1000::1.75::plastic",
       "source_color": "Purple/Gold",
       "line": "silk dual",
       "color": "purple gold",
@@ -112,11 +112,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic::False",
+      "anchor_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic",
       "anchor_source_color": "Dual Purple Gold"
     },
     "22network_pla_silkpladualpurplegold_1000_175_p": {
-      "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic::False",
+      "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic",
       "source_color": "Dual Purple Gold",
       "line": "silk dual",
       "color": "purple gold",
@@ -138,11 +138,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Purple/Gold::PLA::1000::1.75::plastic::False",
+      "anchor_key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Purple/Gold::PLA::1000::1.75::plastic",
       "anchor_source_color": "Purple/Gold"
     },
     "22network_pla_silkdualred/gold_1000_175_p": {
-      "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Red/Gold::PLA::1000::1.75::plastic::False",
+      "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Red/Gold::PLA::1000::1.75::plastic",
       "source_color": "Red/Gold",
       "line": "silk dual",
       "color": "red gold",
@@ -164,11 +164,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic::False",
+      "anchor_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic",
       "anchor_source_color": "Dual Red Gold"
     },
     "22network_pla_silkpladualredgold_1000_175_p": {
-      "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic::False",
+      "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic",
       "source_color": "Dual Red Gold",
       "line": "silk dual",
       "color": "red gold",
@@ -190,7 +190,7 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Red/Gold::PLA::1000::1.75::plastic::False",
+      "anchor_key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Red/Gold::PLA::1000::1.75::plastic",
       "anchor_source_color": "Red/Gold"
     }
   },
@@ -218,7 +218,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": null,
           "color_hexes": [
@@ -249,7 +248,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Blue/Green::PLA::1000::1.75::plastic::False",
+          "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Blue/Green::PLA::1000::1.75::plastic",
           "template": "Silk Dual {color_name}",
           "source_color": "Blue/Green",
           "source_line": "Silk Dual",
@@ -273,7 +272,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0000FF",
           "color_hexes": null,
@@ -299,7 +297,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic::False",
+          "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic",
           "template": "Silk PLA {color_name}",
           "source_color": "Dual Blue Green",
           "source_line": "Silk PLA",
@@ -401,7 +399,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": null,
           "color_hexes": [
@@ -432,7 +429,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Purple/Gold::PLA::1000::1.75::plastic::False",
+          "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Purple/Gold::PLA::1000::1.75::plastic",
           "template": "Silk Dual {color_name}",
           "source_color": "Purple/Gold",
           "source_line": "Silk Dual",
@@ -456,7 +453,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "800080",
           "color_hexes": null,
@@ -482,7 +478,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic::False",
+          "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic",
           "template": "Silk PLA {color_name}",
           "source_color": "Dual Purple Gold",
           "source_line": "Silk PLA",
@@ -584,7 +580,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": null,
           "color_hexes": [
@@ -615,7 +610,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Red/Gold::PLA::1000::1.75::plastic::False",
+          "key": "22network.json::22 Network::Silk Dual {color_name}::Silk Dual Red/Gold::PLA::1000::1.75::plastic",
           "template": "Silk Dual {color_name}",
           "source_color": "Red/Gold",
           "source_line": "Silk Dual",
@@ -639,7 +634,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "CC0000",
           "color_hexes": null,
@@ -665,7 +659,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic::False",
+          "key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic",
           "template": "Silk PLA {color_name}",
           "source_color": "Dual Red Gold",
           "source_line": "Silk PLA",
@@ -753,21 +747,21 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-22network-line-color-review.json",
       "source": "3ea46d278f4e11109d4dd6d417d85cc73a889ed1",
-      "retired_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic::False"
+      "retired_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Blue Green::PLA::1000::1.75::plastic"
     },
     "22network_pla_silkpladualpurplegold_1000_175_p": {
       "replaced_by": "22network_pla_silkdualpurple/gold_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-22network-line-color-review.json",
       "source": "3ea46d278f4e11109d4dd6d417d85cc73a889ed1",
-      "retired_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic::False"
+      "retired_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Purple Gold::PLA::1000::1.75::plastic"
     },
     "22network_pla_silkpladualredgold_1000_175_p": {
       "replaced_by": "22network_pla_silkdualred/gold_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-22network-line-color-review.json",
       "source": "3ea46d278f4e11109d4dd6d417d85cc73a889ed1",
-      "retired_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic::False"
+      "retired_key": "22network.json::22 Network::Silk PLA {color_name}::Silk PLA Dual Red Gold::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

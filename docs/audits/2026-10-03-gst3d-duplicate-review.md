@@ -19,10 +19,10 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                        | Survivor                      | Original baseline key                                                                |
 | --------------------------------- | ----------------------------- | ------------------------------------------------------------------------------------ |
-| `gst3d_abs_absblack_1000_175_p`   | `gst3d_abs_black_1000_175_p`  | `gst3d.json::GST3D::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`    |
-| `gst3d_abs_abswhite_1000_175_p`   | `gst3d_abs_white_1000_175_p`  | `gst3d.json::GST3D::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`    |
-| `gst3d_petg_petgblack_1000_175_p` | `gst3d_petg_black_1000_175_p` | `gst3d.json::GST3D::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False` |
-| `gst3d_petg_petgwhite_1000_175_p` | `gst3d_petg_white_1000_175_p` | `gst3d.json::GST3D::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False` |
+| `gst3d_abs_absblack_1000_175_p`   | `gst3d_abs_black_1000_175_p`  | `gst3d.json::GST3D::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic`    |
+| `gst3d_abs_abswhite_1000_175_p`   | `gst3d_abs_white_1000_175_p`  | `gst3d.json::GST3D::ABS {color_name}::ABS White::ABS::1000::1.75::plastic`    |
+| `gst3d_petg_petgblack_1000_175_p` | `gst3d_petg_black_1000_175_p` | `gst3d.json::GST3D::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic` |
+| `gst3d_petg_petgwhite_1000_175_p` | `gst3d_petg_white_1000_175_p` | `gst3d.json::GST3D::PETG {color_name}::PETG White::PETG::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

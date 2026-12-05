@@ -19,14 +19,14 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                              | Survivor                                         | Original baseline key                                                                              |
 | --------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------- |
-| `polymaker_pc_pc-absblack_1000_175_c`   | `polymaker_pc_polymakerpc-absblack_1000_175_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::1.75::cardboard::False`   |
-| `polymaker_pc_pc-absblack_1000_285_c`   | `polymaker_pc_polymakerpc-absblack_1000_285_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::2.85::cardboard::False`   |
-| `polymaker_pc_pc-abswhite_1000_175_c`   | `polymaker_pc_polymakerpc-abswhite_1000_175_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::1.75::cardboard::False`   |
-| `polymaker_pc_pc-abswhite_1000_285_c`   | `polymaker_pc_polymakerpc-abswhite_1000_285_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::2.85::cardboard::False`   |
-| `polymaker_pc_pc-pbtblack_1000_175_c`   | `polymaker_pc_polymakerpc-pbtblack_1000_175_c`   | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::1.75::cardboard::False`   |
-| `polymaker_pc_pc-pbtblack_1000_285_c`   | `polymaker_pc_polymakerpc-pbtblack_1000_285_c`   | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::2.85::cardboard::False`   |
-| `polymaker_pc_pc-pbtnatural_1000_175_c` | `polymaker_pc_polymakerpc-pbtnatural_1000_175_c` | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::1.75::cardboard::False` |
-| `polymaker_pc_pc-pbtnatural_1000_285_c` | `polymaker_pc_polymakerpc-pbtnatural_1000_285_c` | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::2.85::cardboard::False` |
+| `polymaker_pc_pc-absblack_1000_175_c`   | `polymaker_pc_polymakerpc-absblack_1000_175_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::1.75::cardboard`   |
+| `polymaker_pc_pc-absblack_1000_285_c`   | `polymaker_pc_polymakerpc-absblack_1000_285_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS Black::PC::1000::2.85::cardboard`   |
+| `polymaker_pc_pc-abswhite_1000_175_c`   | `polymaker_pc_polymakerpc-abswhite_1000_175_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::1.75::cardboard`   |
+| `polymaker_pc_pc-abswhite_1000_285_c`   | `polymaker_pc_polymakerpc-abswhite_1000_285_c`   | `polymaker.json::Polymaker::PC-ABS {color_name}::PC-ABS White::PC::1000::2.85::cardboard`   |
+| `polymaker_pc_pc-pbtblack_1000_175_c`   | `polymaker_pc_polymakerpc-pbtblack_1000_175_c`   | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::1.75::cardboard`   |
+| `polymaker_pc_pc-pbtblack_1000_285_c`   | `polymaker_pc_polymakerpc-pbtblack_1000_285_c`   | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Black::PC::1000::2.85::cardboard`   |
+| `polymaker_pc_pc-pbtnatural_1000_175_c` | `polymaker_pc_polymakerpc-pbtnatural_1000_175_c` | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::1.75::cardboard` |
+| `polymaker_pc_pc-pbtnatural_1000_285_c` | `polymaker_pc_polymakerpc-pbtnatural_1000_285_c` | `polymaker.json::Polymaker::PC-PBT {color_name}::PC-PBT Natural::PC::1000::2.85::cardboard` |
 
 ## Per-group decisions and unresolved metadata
 

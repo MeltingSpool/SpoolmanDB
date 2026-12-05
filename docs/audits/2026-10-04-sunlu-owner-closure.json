@@ -146,181 +146,181 @@
   },
   "bindings": {
     "sunlu_pla_plaskin(beige)_5000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::1.75::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_5000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::1.75::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_1000_285_r": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::None::True",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::refill",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_1000_285_r": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::None::True",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::refill",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_3000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::2.85::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_3000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::2.85::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_500_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::1.75::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_500_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::1.75::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_2000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::1.75::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_2000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::1.75::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_2000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::2.85::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_2000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::2.85::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_1000_175_r": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::None::True",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::refill",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_1000_175_r": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::None::True",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::refill",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_250_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::2.85::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_250_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::2.85::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plamattegray_1000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Gray::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Gray::PLA::1000::1.75::plastic",
       "source_color": "Gray",
       "line": "matte",
       "color": "gray"
     },
     "sunlu_pla_plamattegrey_1000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic",
       "source_color": "Grey",
       "line": "matte",
       "color": "gray"
     },
     "sunlu_pla_plaskin(beige)_250_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::1.75::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_250_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::1.75::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_1000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_1000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_5000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::2.85::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_5000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::2.85::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_1000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_1000_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_3000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::1.75::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_3000_175_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::1.75::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskin(beige)_500_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::2.85::plastic",
       "source_color": "Skin(Beige)",
       "line": "PLA",
       "color": "skin beige"
     },
     "sunlu_pla_plaskinbeige_500_285_p": {
-      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::2.85::plastic",
       "source_color": "Skin Beige",
       "line": "PLA",
       "color": "skin beige"
@@ -364,7 +364,6 @@
           "weight": 5000,
           "spool_weight": 700,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -395,7 +394,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -419,7 +418,6 @@
           "weight": 5000,
           "spool_weight": 700,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -445,7 +443,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -534,7 +532,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": true,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -565,7 +562,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::None::True",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::refill",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -589,7 +586,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": true,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -615,7 +611,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::None::True",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::refill",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -704,7 +700,6 @@
           "weight": 3000,
           "spool_weight": 480,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -735,7 +730,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -759,7 +754,6 @@
           "weight": 3000,
           "spool_weight": 480,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -785,7 +779,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -874,7 +868,6 @@
           "weight": 500,
           "spool_weight": 130,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -905,7 +898,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -929,7 +922,6 @@
           "weight": 500,
           "spool_weight": 130,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -955,7 +947,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -1044,7 +1036,6 @@
           "weight": 2000,
           "spool_weight": 340,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -1075,7 +1066,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -1099,7 +1090,6 @@
           "weight": 2000,
           "spool_weight": 340,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -1125,7 +1115,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -1214,7 +1204,6 @@
           "weight": 2000,
           "spool_weight": 340,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -1245,7 +1234,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::2000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -1269,7 +1258,6 @@
           "weight": 2000,
           "spool_weight": 340,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -1295,7 +1283,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -1384,7 +1372,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": true,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -1415,7 +1402,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::None::True",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::refill",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -1439,7 +1426,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": true,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -1465,7 +1451,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::None::True",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::refill",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -1554,7 +1540,6 @@
           "weight": 250,
           "spool_weight": 80,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -1585,7 +1570,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -1609,7 +1594,6 @@
           "weight": 250,
           "spool_weight": 80,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -1635,7 +1619,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -1724,7 +1708,6 @@
           "weight": 1000,
           "spool_weight": 215,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A6C6E",
           "color_hexes": null,
@@ -1750,7 +1733,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Gray::PLA::1000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Gray::PLA::1000::1.75::plastic",
           "template": "PLA Matte {color_name}",
           "source_color": "Gray",
           "source_line": "PLA Matte",
@@ -1774,7 +1757,6 @@
           "weight": 1000,
           "spool_weight": 215,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -1805,7 +1787,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic",
           "template": "PLA Matte {color_name}",
           "source_color": "Grey",
           "source_line": "PLA Matte",
@@ -1894,7 +1876,6 @@
           "weight": 250,
           "spool_weight": 80,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -1925,7 +1906,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::250::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -1949,7 +1930,6 @@
           "weight": 250,
           "spool_weight": 80,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -1975,7 +1955,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -2064,7 +2044,6 @@
           "weight": 1000,
           "spool_weight": 215,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -2095,7 +2074,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -2119,7 +2098,6 @@
           "weight": 1000,
           "spool_weight": 215,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -2145,7 +2123,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -2234,7 +2212,6 @@
           "weight": 5000,
           "spool_weight": 700,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -2265,7 +2242,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::5000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -2289,7 +2266,6 @@
           "weight": 5000,
           "spool_weight": 700,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -2315,7 +2291,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -2404,7 +2380,6 @@
           "weight": 1000,
           "spool_weight": 215,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -2435,7 +2410,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::1000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -2459,7 +2434,6 @@
           "weight": 1000,
           "spool_weight": 215,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -2485,7 +2459,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -2574,7 +2548,6 @@
           "weight": 3000,
           "spool_weight": 480,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -2605,7 +2578,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::3000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -2629,7 +2602,6 @@
           "weight": 3000,
           "spool_weight": 480,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -2655,7 +2627,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::1.75::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -2744,7 +2716,6 @@
           "weight": 500,
           "spool_weight": 130,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "EAD8AB",
           "color_hexes": null,
@@ -2775,7 +2746,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin(Beige)::PLA::500::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin(Beige)",
           "source_line": "PLA",
@@ -2799,7 +2770,6 @@
           "weight": 500,
           "spool_weight": 130,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FEC8A4",
           "color_hexes": null,
@@ -2825,7 +2795,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA-TDS.pdf",
-          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::2.85::plastic::False",
+          "key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Skin Beige",
           "source_line": "PLA",
@@ -2901,105 +2871,105 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_1000_285_r": {
       "replaced_by": "sunlu_pla_plaskin(beige)_1000_285_r",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::None::True"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::refill"
     },
     "sunlu_pla_plaskinbeige_3000_285_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_3000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::2.85::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::2.85::plastic"
     },
     "sunlu_pla_plaskinbeige_500_175_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_500_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_2000_175_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_2000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_2000_285_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_2000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::2.85::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::2000::2.85::plastic"
     },
     "sunlu_pla_plaskinbeige_1000_175_r": {
       "replaced_by": "sunlu_pla_plaskin(beige)_1000_175_r",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::None::True"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::refill"
     },
     "sunlu_pla_plaskinbeige_250_285_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_250_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::2.85::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::2.85::plastic"
     },
     "sunlu_pla_plamattegrey_1000_175_p": {
       "replaced_by": "sunlu_pla_plamattegray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_250_175_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_250_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::250::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_1000_175_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_5000_285_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_5000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::2.85::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::5000::2.85::plastic"
     },
     "sunlu_pla_plaskinbeige_1000_285_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_1000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::1000::2.85::plastic"
     },
     "sunlu_pla_plaskinbeige_3000_175_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_3000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::1.75::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::3000::1.75::plastic"
     },
     "sunlu_pla_plaskinbeige_500_285_p": {
       "replaced_by": "sunlu_pla_plaskin(beige)_500_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
-      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::2.85::plastic::False"
+      "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Skin Beige::PLA::500::2.85::plastic"
     }
   },
   "identifier_transfers": [

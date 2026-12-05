@@ -166,50 +166,50 @@ Candidate name comparison removes the material token and finds a matching expand
 - Group: `dup-b493c970cd801e4c46753f998bc7607ea27ea387f249d69bde9943fd14bf7c68`
 - Proposed retire: `devildesign_petg_galaxypetgblack_1000_175_p`
 - Proposed survivor (Rule 1): `devildesign_petg_galaxyblack_1000_175_p`
-- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic::False`
-- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic::False`
-- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":["galaxy"],"color":["black"],"name":["galaxy","black"]}`
-- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":[],"color":["galaxy","black"],"name":["galaxy","black"]}`
+- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic`
+- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic`
+- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":["galaxy"],"color":["black"],"name":["galaxy","black"]}`
+- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":[],"color":["galaxy","black"],"name":["galaxy","black"]}`
 
 ### D032
 
 - Group: `dup-f53e5c6f2a44750c07a09fb4cfe0b47e6580816da3dddc7e335f0db322f056f3`
 - Proposed retire: `devildesign_petg_galaxypetggreen_1000_175_p`
 - Proposed survivor (Rule 1): `devildesign_petg_galaxygreen_1000_175_p`
-- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic::False`
-- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic::False`
-- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":["galaxy"],"color":["green"],"name":["galaxy","green"]}`
-- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":[],"color":["galaxy","green"],"name":["galaxy","green"]}`
+- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic`
+- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic`
+- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":["galaxy"],"color":["green"],"name":["galaxy","green"]}`
+- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":[],"color":["galaxy","green"],"name":["galaxy","green"]}`
 
 ### D033
 
 - Group: `dup-49798db85e848d8ba5062a0d6cb9d67e89de8937d313147248c138877906ff36`
 - Proposed retire: `devildesign_petg_galaxypetgred_1000_175_p`
 - Proposed survivor (Rule 1): `devildesign_petg_galaxyred_1000_175_p`
-- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic::False`
-- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic::False`
-- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":["galaxy"],"color":["red"],"name":["galaxy","red"]}`
-- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":[],"color":["galaxy","red"],"name":["galaxy","red"]}`
+- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic`
+- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic`
+- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":["galaxy"],"color":["red"],"name":["galaxy","red"]}`
+- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":[],"color":["galaxy","red"],"name":["galaxy","red"]}`
 
 ### D034
 
 - Group: `dup-ec0e804e21c0dbb4534a9db1f6b38930a638478658f2d2a399badee24ce15a02`
 - Proposed retire: `devildesign_petg_galaxypetgsuperblue_1000_175_p`
 - Proposed survivor (Rule 1): `devildesign_petg_galaxysuperblue_1000_175_p`
-- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic::False`
-- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic::False`
-- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":["galaxy"],"color":["super","blue"],"name":["galaxy","super","blue"]}`
-- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":[],"color":["galaxy","super","blue"],"name":["galaxy","super","blue"]}`
+- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic`
+- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic`
+- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":["galaxy"],"color":["super","blue"],"name":["galaxy","super","blue"]}`
+- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":[],"color":["galaxy","super","blue"],"name":["galaxy","super","blue"]}`
 
 ### D035
 
 - Group: `dup-d97d3ad7c18c133abb53443428d13fd1efb1b9810da0b74560dced3e64772754`
 - Proposed retire: `devildesign_petg_galaxypetgviolet_1000_175_p`
 - Proposed survivor (Rule 1): `devildesign_petg_galaxyviolet_1000_175_p`
-- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic::False`
-- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic::False`
-- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":["galaxy"],"color":["violet"],"name":["galaxy","violet"]}`
-- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","is_refill":false,"line":[],"color":["galaxy","violet"],"name":["galaxy","violet"]}`
+- Exact retired_key: `devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic`
+- Survivor key: `devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic`
+- Retired identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":["galaxy"],"color":["violet"],"name":["galaxy","violet"]}`
+- Survivor identity: `{"manufacturer":"Devil Design","material":"PETG","weight":1000.0,"diameter":1.75,"spool_type":"plastic","line":[],"color":["galaxy","violet"],"name":["galaxy","violet"]}`
 
 ## Current first-party evidence and unresolved metadata
 
@@ -303,7 +303,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA BLACK::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA BLACK::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -335,7 +335,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA BRIGHT ORANGE::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA BRIGHT ORANGE::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -367,7 +367,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA DARK BROWN::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA DARK BROWN::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -399,7 +399,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA DARK GRAY::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA DARK GRAY::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -431,7 +431,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA LIGHT GRAY::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA LIGHT GRAY::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -463,7 +463,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA NATURAL::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA NATURAL::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -495,7 +495,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA OLIVE GREEN::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA OLIVE GREEN::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -527,7 +527,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA RACE GREEN::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA RACE GREEN::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -559,7 +559,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA RED::ASA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::ASA {color_name}::ASA RED::ASA::1000::1.75::plastic"
     }
 }
 ```
@@ -592,7 +592,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::HIPS {color_name}::HIPS BLACK::HIPS::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::HIPS {color_name}::HIPS BLACK::HIPS::1000::1.75::plastic"
     }
 }
 ```
@@ -625,7 +625,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG AMBER TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG AMBER TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -658,7 +658,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BEIGE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BEIGE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -691,7 +691,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BLACK::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BLACK::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -724,7 +724,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BLOODY RED::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BLOODY RED::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -757,7 +757,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BLUE TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BLUE TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -790,7 +790,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT GREEN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT GREEN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -824,7 +824,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT GREEN TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT GREEN TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -857,7 +857,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT ORANGE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT ORANGE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -890,7 +890,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT ORANGE TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT ORANGE TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -923,7 +923,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT YELLOW::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BRIGHT YELLOW::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -956,7 +956,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BROWN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG BROWN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -989,7 +989,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG COPPER::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG COPPER::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1022,7 +1022,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK BROWN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK BROWN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1055,7 +1055,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK COPPER::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK COPPER::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1088,7 +1088,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK GRAY::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK GRAY::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1121,7 +1121,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK ORANGE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK ORANGE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1154,7 +1154,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK RED::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK RED::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1187,7 +1187,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK STEEL::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK STEEL::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1220,7 +1220,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK VIOLET::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG DARK VIOLET::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1253,7 +1253,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG EMERALD GREEN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG EMERALD GREEN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1287,7 +1287,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1321,7 +1321,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1355,7 +1355,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1389,7 +1389,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1423,7 +1423,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1456,7 +1456,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GOLD::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GOLD::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1489,7 +1489,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GRAPHITE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GRAPHITE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1522,7 +1522,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GRAY::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GRAY::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1555,7 +1555,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GREEN TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG GREEN TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1588,7 +1588,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT BROWN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT BROWN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1621,7 +1621,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT GRAY::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT GRAY::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1654,7 +1654,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT GREEN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT GREEN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1687,7 +1687,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT STEEL::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG LIGHT STEEL::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1720,7 +1720,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG MINT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG MINT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1753,7 +1753,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG OCEAN BLUE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG OCEAN BLUE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1786,7 +1786,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG OLIVE GREEN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG OLIVE GREEN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1819,7 +1819,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG PC GRAY::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG PC GRAY::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1852,7 +1852,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG RACE GREEN::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG RACE GREEN::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1885,7 +1885,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG RED::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG RED::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1918,7 +1918,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG RUBY RED TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG RUBY RED TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1951,7 +1951,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SILVER::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SILVER::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -1984,7 +1984,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SUPER BLUE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SUPER BLUE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2017,7 +2017,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SUPER BLUE TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SUPER BLUE TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2050,7 +2050,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SUPER RED::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG SUPER RED::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2084,7 +2084,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG TRANSPARENT::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG TRANSPARENT::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2117,7 +2117,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG ULTRA BLUE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG ULTRA BLUE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2151,7 +2151,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG ULTRA VIOLET::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG ULTRA VIOLET::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2184,7 +2184,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG WHITE::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG WHITE::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2217,7 +2217,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG YELLOW::PETG::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PETG {color_name}::PETG YELLOW::PETG::1000::1.75::plastic"
     }
 }
 ```
@@ -2249,7 +2249,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BEIGE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BEIGE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2281,7 +2281,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BLACK::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BLACK::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2313,7 +2313,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BLUE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BLUE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2345,7 +2345,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2377,7 +2377,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT ORANGE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT ORANGE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2409,7 +2409,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT PINK::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT PINK::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2441,7 +2441,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT YELLOW::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BRIGHT YELLOW::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2473,7 +2473,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BROWN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA BROWN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2505,7 +2505,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA COPPER::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA COPPER::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2537,7 +2537,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK BROWN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK BROWN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2569,7 +2569,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK COPPER::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK COPPER::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2601,7 +2601,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK GRAY::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK GRAY::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2633,7 +2633,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK ORANGE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK ORANGE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2665,7 +2665,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK RED::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK RED::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2697,7 +2697,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK VIOLET::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA DARK VIOLET::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2729,7 +2729,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA EMERALD GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA EMERALD GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2761,7 +2761,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY BLACK::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY BLACK::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2793,7 +2793,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2825,7 +2825,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY RED::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY RED::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2857,7 +2857,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY SUPER BLUE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY SUPER BLUE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2889,7 +2889,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY VIOLET::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GALAXY VIOLET::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2921,7 +2921,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GOLD::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GOLD::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2953,7 +2953,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GRAPHITE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GRAPHITE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -2985,7 +2985,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GRAY::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GRAY::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3017,7 +3017,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3049,7 +3049,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA HOT RED::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA HOT RED::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3081,7 +3081,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA LIGHT BROWN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA LIGHT BROWN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3113,7 +3113,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA LIGHT GRAY::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA LIGHT GRAY::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3145,7 +3145,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA LIGHT GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA LIGHT GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3177,7 +3177,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA MARBLE DARK::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA MARBLE DARK::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3209,7 +3209,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA MARBLE LIGHT::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA MARBLE LIGHT::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3241,7 +3241,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA MINT::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA MINT::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3273,7 +3273,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA NATURAL::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA NATURAL::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3305,7 +3305,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA NAVY BLUE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA NAVY BLUE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3337,7 +3337,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA OCEAN BLUE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA OCEAN BLUE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3369,7 +3369,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA OLIVE GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA OLIVE GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3401,7 +3401,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA PC GRAY::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA PC GRAY::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3433,7 +3433,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA PINK PEARL::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA PINK PEARL::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3465,7 +3465,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA RACE GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA RACE GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3497,7 +3497,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA RED::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA RED::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3529,7 +3529,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SILVER::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SILVER::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3561,7 +3561,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SUPER BLUE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SUPER BLUE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3593,7 +3593,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SUPER RED::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SUPER RED::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3625,7 +3625,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SUPER YELLOW::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA SUPER YELLOW::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3657,7 +3657,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA WHITE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA WHITE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3689,7 +3689,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA YELLOW::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::PLA {color_name}::PLA YELLOW::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3723,7 +3723,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BLUE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BLUE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3757,7 +3757,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BRIGHT GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BRIGHT GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3791,7 +3791,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BRIGHT PINK::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BRIGHT PINK::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3825,7 +3825,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BRONZE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA BRONZE::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3859,7 +3859,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA COPPER::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA COPPER::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3893,7 +3893,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA GOLD::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA GOLD::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3927,7 +3927,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA GREEN::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA GREEN::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3961,7 +3961,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA LIGHT GOLD::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA LIGHT GOLD::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -3995,7 +3995,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA SILVER::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA SILVER::PLA::1000::1.75::plastic"
     }
 }
 ```
@@ -4029,7 +4029,7 @@ Exact proposed registry entries (not enrolled):
         "reason": "duplicate",
         "ref": "devildesign duplicate review (UNAPPROVED)",
         "source": "20348b2ad88723d6ab2a1c0ecf683e3733d1b3e2",
-        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA WHITE::PLA::1000::1.75::plastic::False"
+        "retired_key": "devildesign.json::Devil Design::Silk PLA {color_name}::Silk PLA WHITE::PLA::1000::1.75::plastic"
     }
 }
 ```

@@ -19,9 +19,9 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                              | Survivor                                    | Original baseline key                                                                        |
 | --------------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| `3de_petg_premiumsolidblue_1000_175_p`  | `3de_petg_premiumpetgsolidblue_1000_175_p`  | `3de.json::3DE::Premium {color_name}::Premium Solid Blue::PETG::1000::1.75::plastic::False`  |
-| `3de_petg_premiumsolidwhite_1000_175_p` | `3de_petg_premiumpetgsolidwhite_1000_175_p` | `3de.json::3DE::Premium {color_name}::Premium Solid White::PETG::1000::1.75::plastic::False` |
-| `3de_pla_premiumflameorange_1000_175_p` | `3de_pla_premiumplaflameorange_1000_175_p`  | `3de.json::3DE::Premium {color_name}::Premium Flame Orange::PLA::1000::1.75::plastic::False` |
+| `3de_petg_premiumsolidblue_1000_175_p`  | `3de_petg_premiumpetgsolidblue_1000_175_p`  | `3de.json::3DE::Premium {color_name}::Premium Solid Blue::PETG::1000::1.75::plastic`  |
+| `3de_petg_premiumsolidwhite_1000_175_p` | `3de_petg_premiumpetgsolidwhite_1000_175_p` | `3de.json::3DE::Premium {color_name}::Premium Solid White::PETG::1000::1.75::plastic` |
+| `3de_pla_premiumflameorange_1000_175_p` | `3de_pla_premiumplaflameorange_1000_175_p`  | `3de.json::3DE::Premium {color_name}::Premium Flame Orange::PLA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

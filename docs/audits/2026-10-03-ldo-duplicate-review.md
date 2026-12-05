@@ -19,17 +19,17 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                           | Survivor                          | Original baseline key                                                                 |
 | ------------------------------------ | --------------------------------- | ------------------------------------------------------------------------------------- |
-| `ldo_abs_absblack_1000_175_p`        | `ldo_abs_black_1000_175_p`        | `ldo.json::LDO::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`         |
-| `ldo_abs_absdarkteal_1000_175_p`     | `ldo_abs_darkteal_1000_175_p`     | `ldo.json::LDO::ABS {color_name}::ABS Dark Teal::ABS::1000::1.75::plastic::False`     |
-| `ldo_abs_abslemonlime_1000_175_p`    | `ldo_abs_lemonlime_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Lemon Lime::ABS::1000::1.75::plastic::False`    |
-| `ldo_abs_abslightblue_1000_175_p`    | `ldo_abs_lightblue_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Light Blue::ABS::1000::1.75::plastic::False`    |
-| `ldo_abs_abspurple_1000_175_p`       | `ldo_abs_purple_1000_175_p`       | `ldo.json::LDO::ABS {color_name}::ABS Purple::ABS::1000::1.75::plastic::False`        |
-| `ldo_abs_absred_1000_175_p`          | `ldo_abs_red_1000_175_p`          | `ldo.json::LDO::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic::False`           |
-| `ldo_abs_abssmokegray_1000_175_p`    | `ldo_abs_smokegray_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Smoke Gray::ABS::1000::1.75::plastic::False`    |
-| `ldo_abs_absstardustgray_1000_175_p` | `ldo_abs_stardustgray_1000_175_p` | `ldo.json::LDO::ABS {color_name}::ABS Stardust Gray::ABS::1000::1.75::plastic::False` |
-| `ldo_abs_abswhite_1000_175_p`        | `ldo_abs_white_1000_175_p`        | `ldo.json::LDO::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`         |
-| `ldo_asa_asaolivegreen_1000_175_p`   | `ldo_asa_olivegreen_1000_175_p`   | `ldo.json::LDO::ASA {color_name}::ASA Olive Green::ASA::1000::1.75::plastic::False`   |
-| `ldo_asa_asaorange_1000_175_p`       | `ldo_asa_orange_1000_175_p`       | `ldo.json::LDO::ASA {color_name}::ASA Orange::ASA::1000::1.75::plastic::False`        |
+| `ldo_abs_absblack_1000_175_p`        | `ldo_abs_black_1000_175_p`        | `ldo.json::LDO::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic`         |
+| `ldo_abs_absdarkteal_1000_175_p`     | `ldo_abs_darkteal_1000_175_p`     | `ldo.json::LDO::ABS {color_name}::ABS Dark Teal::ABS::1000::1.75::plastic`     |
+| `ldo_abs_abslemonlime_1000_175_p`    | `ldo_abs_lemonlime_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Lemon Lime::ABS::1000::1.75::plastic`    |
+| `ldo_abs_abslightblue_1000_175_p`    | `ldo_abs_lightblue_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Light Blue::ABS::1000::1.75::plastic`    |
+| `ldo_abs_abspurple_1000_175_p`       | `ldo_abs_purple_1000_175_p`       | `ldo.json::LDO::ABS {color_name}::ABS Purple::ABS::1000::1.75::plastic`        |
+| `ldo_abs_absred_1000_175_p`          | `ldo_abs_red_1000_175_p`          | `ldo.json::LDO::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic`           |
+| `ldo_abs_abssmokegray_1000_175_p`    | `ldo_abs_smokegray_1000_175_p`    | `ldo.json::LDO::ABS {color_name}::ABS Smoke Gray::ABS::1000::1.75::plastic`    |
+| `ldo_abs_absstardustgray_1000_175_p` | `ldo_abs_stardustgray_1000_175_p` | `ldo.json::LDO::ABS {color_name}::ABS Stardust Gray::ABS::1000::1.75::plastic` |
+| `ldo_abs_abswhite_1000_175_p`        | `ldo_abs_white_1000_175_p`        | `ldo.json::LDO::ABS {color_name}::ABS White::ABS::1000::1.75::plastic`         |
+| `ldo_asa_asaolivegreen_1000_175_p`   | `ldo_asa_olivegreen_1000_175_p`   | `ldo.json::LDO::ASA {color_name}::ASA Olive Green::ASA::1000::1.75::plastic`   |
+| `ldo_asa_asaorange_1000_175_p`       | `ldo_asa_orange_1000_175_p`       | `ldo.json::LDO::ASA {color_name}::ASA Orange::ASA::1000::1.75::plastic`        |
 
 ## Per-group decisions and unresolved metadata
 

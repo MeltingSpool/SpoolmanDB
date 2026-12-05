@@ -80,7 +80,7 @@
   },
   "bindings": {
     "protopasta_tpe_blackflexible_1000_175_c": {
-      "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::1000::1.75::cardboard",
       "source_color": "Black",
       "line": "flexible",
       "color": "black",
@@ -94,11 +94,11 @@
           "token": "flexible"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard",
       "anchor_source_color": "Black Flexible"
     },
     "protopasta_tpe_tpeblackflexible_1000_175_c": {
-      "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard",
       "source_color": "Black Flexible",
       "line": "flexible",
       "color": "black",
@@ -112,11 +112,11 @@
           "token": "flexible"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::1000::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::1000::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "protopasta_pla_platexasteablackwithgoldglitter_1000_175_c": {
-      "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard",
       "source_color": "Texas Tea Black with Gold Glitter",
       "line": "glitter",
       "color": "texas tea black with gold",
@@ -146,11 +146,11 @@
           "token": "glitter"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Texas Tea Black with Gold"
     },
     "protopasta_pla_texasteablackwithgoldglitter_1000_175_c": {
-      "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard",
       "source_color": "Texas Tea Black with Gold",
       "line": "glitter",
       "color": "texas tea black with gold",
@@ -180,11 +180,11 @@
           "token": "glitter"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Texas Tea Black with Gold Glitter"
     },
     "protopasta_tpe_blackflexible_500_175_c": {
-      "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::500::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::500::1.75::cardboard",
       "source_color": "Black",
       "line": "flexible",
       "color": "black",
@@ -198,11 +198,11 @@
           "token": "flexible"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard",
       "anchor_source_color": "Black Flexible"
     },
     "protopasta_tpe_tpeblackflexible_500_175_c": {
-      "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard",
       "source_color": "Black Flexible",
       "line": "flexible",
       "color": "black",
@@ -216,11 +216,11 @@
           "token": "flexible"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::500::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::500::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "protopasta_pla_platexasteablackwithgoldglitter_500_175_c": {
-      "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard",
       "source_color": "Texas Tea Black with Gold Glitter",
       "line": "glitter",
       "color": "texas tea black with gold",
@@ -250,11 +250,11 @@
           "token": "glitter"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard",
       "anchor_source_color": "Texas Tea Black with Gold"
     },
     "protopasta_pla_texasteablackwithgoldglitter_500_175_c": {
-      "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False",
+      "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard",
       "source_color": "Texas Tea Black with Gold",
       "line": "glitter",
       "color": "texas tea black with gold",
@@ -284,7 +284,7 @@
           "token": "glitter"
         }
       ],
-      "anchor_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False",
+      "anchor_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard",
       "anchor_source_color": "Texas Tea Black with Gold Glitter"
     }
   },
@@ -312,7 +312,6 @@
           "weight": 1000,
           "spool_weight": 75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "010204",
           "color_hexes": null,
@@ -335,7 +334,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::1000::1.75::cardboard",
           "template": "{color_name} Flexible",
           "source_color": "Black",
           "source_line": "Flexible",
@@ -359,7 +358,6 @@
           "weight": 1000,
           "spool_weight": 84,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -385,7 +383,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard",
           "template": "TPE {color_name}",
           "source_color": "Black Flexible",
           "source_line": "TPE",
@@ -475,7 +473,6 @@
           "weight": 1000,
           "spool_weight": 84,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -501,7 +498,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686",
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/TDS__Translucent_Sparkly_HTPLA_1.0.0.pdf?1759",
-          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "Texas Tea Black with Gold Glitter",
           "source_line": "PLA",
@@ -525,7 +522,6 @@
           "weight": 1000,
           "spool_weight": 75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "181713",
           "color_hexes": null,
@@ -552,7 +548,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686",
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/TDS__Translucent_Sparkly_HTPLA_1.0.0.pdf?1759",
-          "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard",
           "template": "{color_name} Glitter",
           "source_color": "Texas Tea Black with Gold",
           "source_line": "Glitter",
@@ -646,7 +642,6 @@
           "weight": 500,
           "spool_weight": 75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "010204",
           "color_hexes": null,
@@ -669,7 +664,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::{color_name} Flexible::Black Flexible::TPE::500::1.75::cardboard",
           "template": "{color_name} Flexible",
           "source_color": "Black",
           "source_line": "Flexible",
@@ -693,7 +688,6 @@
           "weight": 500,
           "spool_weight": 130,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -719,7 +713,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard",
           "template": "TPE {color_name}",
           "source_color": "Black Flexible",
           "source_line": "TPE",
@@ -809,7 +803,6 @@
           "weight": 500,
           "spool_weight": 130,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -835,7 +828,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686",
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/TDS__Translucent_Sparkly_HTPLA_1.0.0.pdf?1759",
-          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "Texas Tea Black with Gold Glitter",
           "source_line": "PLA",
@@ -859,7 +852,6 @@
           "weight": 500,
           "spool_weight": 75,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "181713",
           "color_hexes": null,
@@ -886,7 +878,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/PLA_Colors.pdf?v=1773099686",
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/9095/files/TDS__Translucent_Sparkly_HTPLA_1.0.0.pdf?1759",
-          "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False",
+          "key": "protopasta.json::Protopasta::{color_name} Glitter::Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard",
           "template": "{color_name} Glitter",
           "source_color": "Texas Tea Black with Gold",
           "source_line": "Glitter",
@@ -966,28 +958,28 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-protopasta-line-color-review.json",
       "source": "e933c168c154ee4e875dfb1689226ad436816358",
-      "retired_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::1000::1.75::cardboard"
     },
     "protopasta_pla_platexasteablackwithgoldglitter_1000_175_c": {
       "replaced_by": "protopasta_pla_texasteablackwithgoldglitter_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-protopasta-line-color-review.json",
       "source": "e933c168c154ee4e875dfb1689226ad436816358",
-      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::1000::1.75::cardboard"
     },
     "protopasta_tpe_tpeblackflexible_500_175_c": {
       "replaced_by": "protopasta_tpe_blackflexible_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-protopasta-line-color-review.json",
       "source": "e933c168c154ee4e875dfb1689226ad436816358",
-      "retired_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::TPE {color_name}::TPE Black Flexible::TPE::500::1.75::cardboard"
     },
     "protopasta_pla_platexasteablackwithgoldglitter_500_175_c": {
       "replaced_by": "protopasta_pla_texasteablackwithgoldglitter_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-protopasta-line-color-review.json",
       "source": "e933c168c154ee4e875dfb1689226ad436816358",
-      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard::False"
+      "retired_key": "protopasta.json::Protopasta::PLA {color_name}::PLA Texas Tea Black with Gold Glitter::PLA::500::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

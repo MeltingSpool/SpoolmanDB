@@ -7,27 +7,27 @@
   },
   "mappings": {
     "3dhojor_pla_liteliteblack_1000_175_c": {
-      "key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Black::PLA::1000::1.75::cardboard::False",
+      "key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Black::PLA::1000::1.75::cardboard",
       "replaced_by": "3dhojor_pla_liteblack_1000_175_c",
-      "new_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Black::PLA::1000::1.75::cardboard::False",
+      "new_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Black::PLA::1000::1.75::cardboard",
       "changes": [
         "color"
       ],
       "note": "lite"
     },
     "3dhojor_pla_litelitecoldwhite_1000_175_c": {
-      "key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Cold White::PLA::1000::1.75::cardboard::False",
+      "key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Cold White::PLA::1000::1.75::cardboard",
       "replaced_by": "3dhojor_pla_litecoldwhite_1000_175_c",
-      "new_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Cold White::PLA::1000::1.75::cardboard::False",
+      "new_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Cold White::PLA::1000::1.75::cardboard",
       "changes": [
         "color"
       ],
       "note": "lite"
     },
     "3dhojor_pla_litelitegrey_1000_175_c": {
-      "key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::cardboard::False",
+      "key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Lite Grey::PLA::1000::1.75::cardboard",
       "replaced_by": "3dhojor_pla_litegrey_1000_175_c",
-      "new_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Grey::PLA::1000::1.75::cardboard::False",
+      "new_key": "3dhojor.json::3DHoJor::Lite {color_name}::Lite Grey::PLA::1000::1.75::cardboard",
       "changes": [
         "color"
       ],

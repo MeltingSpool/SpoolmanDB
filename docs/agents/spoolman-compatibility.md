@@ -47,7 +47,6 @@ python scripts/check_spoolman_compat.py --mode canary
 
     ```text
     ~ density: type float -> int
-    + is_refill: bool | None (optional) (present on canary only)
     - weight: float (required) (present on stable only)
     ```
 

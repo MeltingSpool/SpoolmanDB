@@ -101,7 +101,7 @@
   },
   "bindings": {
     "gizmodorks_abs_fluorescentabsgreen(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Green (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Green (Black Light Reactive)::ABS::1000::1.75::plastic",
       "source_color": "Green (Black Light Reactive)",
       "line": "fluorescent",
       "color": "green black light reactive",
@@ -127,11 +127,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Green (Black Light Reactive)"
     },
     "gizmodorks_abs_gizmodorksabsfluorescentgreen(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic",
       "source_color": "Fluorescent Green (Black Light Reactive)",
       "line": "fluorescent",
       "color": "green black light reactive",
@@ -157,11 +157,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Green (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Green (Black Light Reactive)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Green (Black Light Reactive)"
     },
     "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Orange (Black Light Reactive)::ABS::1000::1.75::plastic",
       "source_color": "Orange (Black Light Reactive)",
       "line": "fluorescent",
       "color": "orange black light reactive",
@@ -187,11 +187,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Orange (Black Light Reactive)"
     },
     "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic",
       "source_color": "Fluorescent Orange (Black Light Reactive)",
       "line": "fluorescent",
       "color": "orange black light reactive",
@@ -217,11 +217,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Orange (Black Light Reactive)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Orange (Black Light Reactive)"
     },
     "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Yellow (Black Light Reactive)::ABS::1000::1.75::plastic",
       "source_color": "Yellow (Black Light Reactive)",
       "line": "fluorescent",
       "color": "yellow black light reactive",
@@ -247,11 +247,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Yellow (Black Light Reactive)"
     },
     "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic",
       "source_color": "Fluorescent Yellow (Black Light Reactive)",
       "line": "fluorescent",
       "color": "yellow black light reactive",
@@ -277,11 +277,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Yellow (Black Light Reactive)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Yellow (Black Light Reactive)"
     },
     "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic",
       "source_color": "Glow in the Dark",
       "line": "glow",
       "color": "in the dark",
@@ -303,11 +303,11 @@
           "token": "dark"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Glow ABS {color_name}::Glow ABS In the Dark::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Glow ABS {color_name}::Glow ABS In the Dark::ABS::1000::1.75::plastic",
       "anchor_source_color": "In the Dark"
     },
     "gizmodorks_abs_glowabsinthedark_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Glow ABS {color_name}::Glow ABS In the Dark::ABS::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Glow ABS {color_name}::Glow ABS In the Dark::ABS::1000::1.75::plastic",
       "source_color": "In the Dark",
       "line": "glow",
       "color": "in the dark",
@@ -329,11 +329,11 @@
           "token": "dark"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic",
       "anchor_source_color": "Glow in the Dark"
     },
     "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Blue (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Blue (Black Light Reactive)",
       "line": "fluorescent",
       "color": "blue black light reactive",
@@ -359,11 +359,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Blue (Black Light Reactive)"
     },
     "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Fluorescent Blue (Black Light Reactive)",
       "line": "fluorescent",
       "color": "blue black light reactive",
@@ -389,11 +389,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Blue (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Blue (Black Light Reactive)"
     },
     "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Green (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Green (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Green (Black Light Reactive)",
       "line": "fluorescent",
       "color": "green black light reactive",
@@ -419,11 +419,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Green (Black Light Reactive)"
     },
     "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Fluorescent Green (Black Light Reactive)",
       "line": "fluorescent",
       "color": "green black light reactive",
@@ -449,11 +449,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Green (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Green (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Green (Black Light Reactive)"
     },
     "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Orange (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Orange (Black Light Reactive)",
       "line": "fluorescent",
       "color": "orange black light reactive",
@@ -479,11 +479,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Orange (Black Light Reactive)"
     },
     "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Fluorescent Orange (Black Light Reactive)",
       "line": "fluorescent",
       "color": "orange black light reactive",
@@ -509,11 +509,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Orange (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Orange (Black Light Reactive)"
     },
     "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Red (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Red (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Red (Black Light Reactive)",
       "line": "fluorescent",
       "color": "red black light reactive",
@@ -539,11 +539,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Red (Black Light Reactive)"
     },
     "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Fluorescent Red (Black Light Reactive)",
       "line": "fluorescent",
       "color": "red black light reactive",
@@ -569,11 +569,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Red (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Red (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Red (Black Light Reactive)"
     },
     "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Yellow (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Yellow (Black Light Reactive)",
       "line": "fluorescent",
       "color": "yellow black light reactive",
@@ -599,11 +599,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Fluorescent Yellow (Black Light Reactive)"
     },
     "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic",
       "source_color": "Fluorescent Yellow (Black Light Reactive)",
       "line": "fluorescent",
       "color": "yellow black light reactive",
@@ -629,11 +629,11 @@
           "token": "reactive"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Yellow (Black Light Reactive)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Yellow (Black Light Reactive)"
     },
     "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic",
       "source_color": "Glow in the Dark",
       "line": "glow",
       "color": "in the dark",
@@ -655,11 +655,11 @@
           "token": "dark"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Glow PLA {color_name}::Glow PLA In the Dark::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Glow PLA {color_name}::Glow PLA In the Dark::PLA::1000::1.75::plastic",
       "anchor_source_color": "In the Dark"
     },
     "gizmodorks_pla_glowplainthedark_1000_175_p": {
-      "key": "gizmodorks.json::Gizmo Dorks::Glow PLA {color_name}::Glow PLA In the Dark::PLA::1000::1.75::plastic::False",
+      "key": "gizmodorks.json::Gizmo Dorks::Glow PLA {color_name}::Glow PLA In the Dark::PLA::1000::1.75::plastic",
       "source_color": "In the Dark",
       "line": "glow",
       "color": "in the dark",
@@ -681,7 +681,7 @@
           "token": "dark"
         }
       ],
-      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic::False",
+      "anchor_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic",
       "anchor_source_color": "Glow in the Dark"
     }
   },
@@ -709,7 +709,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9FEC41",
           "color_hexes": null,
@@ -735,7 +734,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Green (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Green (Black Light Reactive)::ABS::1000::1.75::plastic",
           "template": "Fluorescent ABS {color_name}",
           "source_color": "Green (Black Light Reactive)",
           "source_line": "Fluorescent ABS",
@@ -759,7 +758,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "39ff14",
           "color_hexes": null,
@@ -782,7 +780,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic",
           "template": "Gizmo Dorks ABS {color_name}",
           "source_color": "Fluorescent Green (Black Light Reactive)",
           "source_line": "Gizmo Dorks ABS",
@@ -860,7 +858,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5F2E",
           "color_hexes": null,
@@ -886,7 +883,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Orange (Black Light Reactive)::ABS::1000::1.75::plastic",
           "template": "Fluorescent ABS {color_name}",
           "source_color": "Orange (Black Light Reactive)",
           "source_line": "Fluorescent ABS",
@@ -910,7 +907,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff6600",
           "color_hexes": null,
@@ -933,7 +929,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic",
           "template": "Gizmo Dorks ABS {color_name}",
           "source_color": "Fluorescent Orange (Black Light Reactive)",
           "source_line": "Gizmo Dorks ABS",
@@ -1011,7 +1007,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFB00",
           "color_hexes": null,
@@ -1037,7 +1032,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent ABS {color_name}::Fluorescent ABS Yellow (Black Light Reactive)::ABS::1000::1.75::plastic",
           "template": "Fluorescent ABS {color_name}",
           "source_color": "Yellow (Black Light Reactive)",
           "source_line": "Fluorescent ABS",
@@ -1061,7 +1056,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ccff00",
           "color_hexes": null,
@@ -1084,7 +1078,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic",
           "template": "Gizmo Dorks ABS {color_name}",
           "source_color": "Fluorescent Yellow (Black Light Reactive)",
           "source_line": "Gizmo Dorks ABS",
@@ -1162,7 +1156,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "c8e6c9",
           "color_hexes": null,
@@ -1185,7 +1178,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic",
           "template": "Gizmo Dorks ABS {color_name}",
           "source_color": "Glow in the Dark",
           "source_line": "Gizmo Dorks ABS",
@@ -1209,7 +1202,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "58C91B",
           "color_hexes": null,
@@ -1235,7 +1227,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Glow ABS {color_name}::Glow ABS In the Dark::ABS::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Glow ABS {color_name}::Glow ABS In the Dark::ABS::1000::1.75::plastic",
           "template": "Glow ABS {color_name}",
           "source_color": "In the Dark",
           "source_line": "Glow ABS",
@@ -1313,7 +1305,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2E56F1",
           "color_hexes": null,
@@ -1339,7 +1330,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Blue (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Blue (Black Light Reactive)",
           "source_line": "Fluorescent PLA",
@@ -1363,7 +1354,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "00bfff",
           "color_hexes": null,
@@ -1386,7 +1376,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Gizmo Dorks PLA {color_name}",
           "source_color": "Fluorescent Blue (Black Light Reactive)",
           "source_line": "Gizmo Dorks PLA",
@@ -1464,7 +1454,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9AEE6C",
           "color_hexes": null,
@@ -1490,7 +1479,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Green (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Green (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Green (Black Light Reactive)",
           "source_line": "Fluorescent PLA",
@@ -1514,7 +1503,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "39ff14",
           "color_hexes": null,
@@ -1537,7 +1525,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Gizmo Dorks PLA {color_name}",
           "source_color": "Fluorescent Green (Black Light Reactive)",
           "source_line": "Gizmo Dorks PLA",
@@ -1615,7 +1603,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5F2E",
           "color_hexes": null,
@@ -1641,7 +1628,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Orange (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Orange (Black Light Reactive)",
           "source_line": "Fluorescent PLA",
@@ -1665,7 +1652,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff6600",
           "color_hexes": null,
@@ -1688,7 +1674,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Gizmo Dorks PLA {color_name}",
           "source_color": "Fluorescent Orange (Black Light Reactive)",
           "source_line": "Gizmo Dorks PLA",
@@ -1766,7 +1752,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ED1536",
           "color_hexes": null,
@@ -1792,7 +1777,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Red (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Red (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Red (Black Light Reactive)",
           "source_line": "Fluorescent PLA",
@@ -1816,7 +1801,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff0040",
           "color_hexes": null,
@@ -1839,7 +1823,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Gizmo Dorks PLA {color_name}",
           "source_color": "Fluorescent Red (Black Light Reactive)",
           "source_line": "Gizmo Dorks PLA",
@@ -1917,7 +1901,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFB00",
           "color_hexes": null,
@@ -1943,7 +1926,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Fluorescent PLA {color_name}::Fluorescent PLA Yellow (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Fluorescent PLA {color_name}",
           "source_color": "Yellow (Black Light Reactive)",
           "source_line": "Fluorescent PLA",
@@ -1967,7 +1950,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ccff00",
           "color_hexes": null,
@@ -1990,7 +1972,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic",
           "template": "Gizmo Dorks PLA {color_name}",
           "source_color": "Fluorescent Yellow (Black Light Reactive)",
           "source_line": "Gizmo Dorks PLA",
@@ -2068,7 +2050,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "c8e6c9",
           "color_hexes": null,
@@ -2091,7 +2072,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic",
           "template": "Gizmo Dorks PLA {color_name}",
           "source_color": "Glow in the Dark",
           "source_line": "Gizmo Dorks PLA",
@@ -2115,7 +2096,6 @@
           "weight": 1000,
           "spool_weight": 230,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F1E6B2",
           "color_hexes": null,
@@ -2141,7 +2121,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "gizmodorks.json::Gizmo Dorks::Glow PLA {color_name}::Glow PLA In the Dark::PLA::1000::1.75::plastic::False",
+          "key": "gizmodorks.json::Gizmo Dorks::Glow PLA {color_name}::Glow PLA In the Dark::PLA::1000::1.75::plastic",
           "template": "Glow PLA {color_name}",
           "source_color": "In the Dark",
           "source_line": "Glow PLA",
@@ -2205,70 +2185,70 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Green (Black Light Reactive)::ABS::1000::1.75::plastic"
     },
     "gizmodorks_abs_gizmodorksabsfluorescentorange(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_abs_fluorescentabsorange(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Orange (Black Light Reactive)::ABS::1000::1.75::plastic"
     },
     "gizmodorks_abs_gizmodorksabsfluorescentyellow(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_abs_fluorescentabsyellow(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Fluorescent Yellow (Black Light Reactive)::ABS::1000::1.75::plastic"
     },
     "gizmodorks_abs_gizmodorksabsglowinthedark_1000_175_p": {
       "replaced_by": "gizmodorks_abs_glowabsinthedark_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks ABS {color_name}::Gizmo Dorks ABS Glow in the Dark::ABS::1000::1.75::plastic"
     },
     "gizmodorks_pla_gizmodorksplafluorescentblue(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_pla_fluorescentplablue(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Blue (Black Light Reactive)::PLA::1000::1.75::plastic"
     },
     "gizmodorks_pla_gizmodorksplafluorescentgreen(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_pla_fluorescentplagreen(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Green (Black Light Reactive)::PLA::1000::1.75::plastic"
     },
     "gizmodorks_pla_gizmodorksplafluorescentorange(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_pla_fluorescentplaorange(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Orange (Black Light Reactive)::PLA::1000::1.75::plastic"
     },
     "gizmodorks_pla_gizmodorksplafluorescentred(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_pla_fluorescentplared(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Red (Black Light Reactive)::PLA::1000::1.75::plastic"
     },
     "gizmodorks_pla_gizmodorksplafluorescentyellow(blacklightreactive)_1000_175_p": {
       "replaced_by": "gizmodorks_pla_fluorescentplayellow(blacklightreactive)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Fluorescent Yellow (Black Light Reactive)::PLA::1000::1.75::plastic"
     },
     "gizmodorks_pla_gizmodorksplaglowinthedark_1000_175_p": {
       "replaced_by": "gizmodorks_pla_glowplainthedark_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-gizmodorks-line-color-review.json",
       "source": "46d4e6a66147f3bbcb5dcd0bd26752e471ba6e81",
-      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic::False"
+      "retired_key": "gizmodorks.json::Gizmo Dorks::Gizmo Dorks PLA {color_name}::Gizmo Dorks PLA Glow in the Dark::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

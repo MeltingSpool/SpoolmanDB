@@ -55,37 +55,37 @@
   },
   "bindings": {
     "winkle_petg_petgashgray_1000_175_c": {
-      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::1000::1.75::cardboard::False",
+      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::1000::1.75::cardboard",
       "source_color": "Ash Gray",
       "line": "PETG",
       "color": "ash gray"
     },
     "winkle_petg_petgashgrey_1000_175_c": {
-      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::1000::1.75::cardboard::False",
+      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::1000::1.75::cardboard",
       "source_color": "Ash Grey",
       "line": "PETG",
       "color": "ash gray"
     },
     "winkle_pla_hdplapurple_1000_175_c": {
-      "key": "winkle.json::Winkle::HD PLA {color_name}::HD PLA Purple::PLA::1000::1.75::cardboard::False",
+      "key": "winkle.json::Winkle::HD PLA {color_name}::HD PLA Purple::PLA::1000::1.75::cardboard",
       "source_color": "Purple",
       "line": "hd",
       "color": "purple"
     },
     "winkle_pla_plahdpurple_1000_175_c": {
-      "key": "winkle.json::Winkle::PLA HD {color_name}::PLA HD Purple::PLA::1000::1.75::cardboard::False",
+      "key": "winkle.json::Winkle::PLA HD {color_name}::PLA HD Purple::PLA::1000::1.75::cardboard",
       "source_color": "Purple",
       "line": "hd",
       "color": "purple"
     },
     "winkle_petg_petgashgray_300_175_c": {
-      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::300::1.75::cardboard::False",
+      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::300::1.75::cardboard",
       "source_color": "Ash Gray",
       "line": "PETG",
       "color": "ash gray"
     },
     "winkle_petg_petgashgrey_300_175_c": {
-      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::300::1.75::cardboard::False",
+      "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::300::1.75::cardboard",
       "source_color": "Ash Grey",
       "line": "PETG",
       "color": "ash gray"
@@ -113,7 +113,6 @@
           "weight": 1000,
           "spool_weight": 175,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "b2beb5",
           "color_hexes": null,
@@ -141,7 +140,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::1000::1.75::cardboard::False",
+          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::1000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Ash Gray",
           "source_line": "PETG",
@@ -165,7 +164,6 @@
           "weight": 1000,
           "spool_weight": 175,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9C9D9D",
           "color_hexes": null,
@@ -191,7 +189,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::1000::1.75::cardboard::False",
+          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::1000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Ash Grey",
           "source_line": "PETG",
@@ -279,7 +277,6 @@
           "weight": 1000,
           "spool_weight": 175,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A368BB",
           "color_hexes": null,
@@ -305,7 +302,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "winkle.json::Winkle::HD PLA {color_name}::HD PLA Purple::PLA::1000::1.75::cardboard::False",
+          "key": "winkle.json::Winkle::HD PLA {color_name}::HD PLA Purple::PLA::1000::1.75::cardboard",
           "template": "HD PLA {color_name}",
           "source_color": "Purple",
           "source_line": "HD PLA",
@@ -329,7 +326,6 @@
           "weight": 1000,
           "spool_weight": 175,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "800080",
           "color_hexes": null,
@@ -357,7 +353,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "winkle.json::Winkle::PLA HD {color_name}::PLA HD Purple::PLA::1000::1.75::cardboard::False",
+          "key": "winkle.json::Winkle::PLA HD {color_name}::PLA HD Purple::PLA::1000::1.75::cardboard",
           "template": "PLA HD {color_name}",
           "source_color": "Purple",
           "source_line": "PLA HD",
@@ -443,7 +439,6 @@
           "weight": 300,
           "spool_weight": 110,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "b2beb5",
           "color_hexes": null,
@@ -471,7 +466,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::300::1.75::cardboard::False",
+          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Gray::PETG::300::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Ash Gray",
           "source_line": "PETG",
@@ -495,7 +490,6 @@
           "weight": 300,
           "spool_weight": 110,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9C9D9D",
           "color_hexes": null,
@@ -521,7 +515,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::300::1.75::cardboard::False",
+          "key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::300::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Ash Grey",
           "source_line": "PETG",
@@ -594,21 +588,21 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-winkle-owner-closure.json",
       "source": "426eb216d1d7140f1fbbd937c0f3c184f673f673",
-      "retired_key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::1000::1.75::cardboard::False"
+      "retired_key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::1000::1.75::cardboard"
     },
     "winkle_pla_hdplapurple_1000_175_c": {
       "replaced_by": "winkle_pla_plahdpurple_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-winkle-owner-closure.json",
       "source": "426eb216d1d7140f1fbbd937c0f3c184f673f673",
-      "retired_key": "winkle.json::Winkle::HD PLA {color_name}::HD PLA Purple::PLA::1000::1.75::cardboard::False"
+      "retired_key": "winkle.json::Winkle::HD PLA {color_name}::HD PLA Purple::PLA::1000::1.75::cardboard"
     },
     "winkle_petg_petgashgrey_300_175_c": {
       "replaced_by": "winkle_petg_petgashgray_300_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-winkle-owner-closure.json",
       "source": "426eb216d1d7140f1fbbd937c0f3c184f673f673",
-      "retired_key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::300::1.75::cardboard::False"
+      "retired_key": "winkle.json::Winkle::PETG {color_name}::PETG Ash Grey::PETG::300::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

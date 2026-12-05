@@ -20,13 +20,13 @@
   },
   "bindings": {
     "alzament_abs_absgray_1000_175_p": {
-      "key": "alzament.json::Alzament::ABS {color_name}::ABS Gray::ABS::1000.0::1.75::plastic::False",
+      "key": "alzament.json::Alzament::ABS {color_name}::ABS Gray::ABS::1000.0::1.75::plastic",
       "source_color": "Gray",
       "line": "ABS",
       "color": "gray"
     },
     "alzament_abs_absgrey_1000_175_p": {
-      "key": "alzament.json::Alzament::ABS {color_name}::ABS Grey::ABS::1000.0::1.75::plastic::False",
+      "key": "alzament.json::Alzament::ABS {color_name}::ABS Grey::ABS::1000.0::1.75::plastic",
       "source_color": "Grey",
       "line": "ABS",
       "color": "gray"
@@ -65,7 +65,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "939392",
           "color_hexes": null,
@@ -91,7 +90,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "alzament.json::Alzament::ABS {color_name}::ABS Gray::ABS::1000.0::1.75::plastic::False",
+          "key": "alzament.json::Alzament::ABS {color_name}::ABS Gray::ABS::1000.0::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Gray",
           "source_line": "ABS",
@@ -115,7 +114,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -141,7 +139,7 @@
           "country_of_origin": "ES",
           "sds_url": null,
           "tds_url": null,
-          "key": "alzament.json::Alzament::ABS {color_name}::ABS Grey::ABS::1000.0::1.75::plastic::False",
+          "key": "alzament.json::Alzament::ABS {color_name}::ABS Grey::ABS::1000.0::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Grey",
           "source_line": "ABS",
@@ -208,7 +206,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-alzament-owner-closure.json",
       "source": "e76fe9345a889c32a4eea6d8e99ccb345bd8c25d",
-      "retired_key": "alzament.json::Alzament::ABS {color_name}::ABS Gray::ABS::1000.0::1.75::plastic::False"
+      "retired_key": "alzament.json::Alzament::ABS {color_name}::ABS Gray::ABS::1000.0::1.75::plastic"
     }
   },
   "identifier_transfers": [],

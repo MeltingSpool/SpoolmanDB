@@ -121,7 +121,7 @@ Leave colours whose detail is not confirmed on their current material and ID wit
 
 Some changes are right but cannot be proven by a rule: merging two names of one product, correcting a material (`PLA` → `PLA+`), moving a product to another file, or removing one that never existed. A reviewed cleanup records these together with ordinary renames in one change. Use it only when the other migrations do not fit, and keep the evidence policy: the audit explains each decision, and a missing source is a reason to leave the record alone.
 
-- `cleanup` maps an exact old key to an exact new key. The replacement may be new or existing, and several IDs may share one. The audit must declare every key part that changes (`file`, `manufacturer`, `material`, `color`, `spool_type`, `is_refill`). A color that cannot be read from the key counts as changed. Weight and diameter can never change: that is another product.
+- `cleanup` maps an exact old key to an exact new key. The replacement may be new or existing, and several IDs may share one. The audit must declare every key part that changes (`file`, `manufacturer`, `material`, `color`, `spool_type`). A color that cannot be read from the key counts as changed. Weight and diameter can never change: that is another product.
 - `removed` retires an ID without a replacement.
 
 Make the data edits first, then list a decision for every removed ID in a JSON file outside the repository directories:

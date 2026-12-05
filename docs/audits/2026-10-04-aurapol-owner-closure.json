@@ -29,25 +29,25 @@
   },
   "bindings": {
     "aurapol_pla_l-egoplared_1000_175_p": {
-      "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Red::PLA::1000::1.75::plastic::False",
+      "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Red::PLA::1000::1.75::plastic",
       "source_color": "Red",
       "line": "l ego",
       "color": "red"
     },
     "aurapol_pla_l-egored_1000_175_p": {
-      "key": "aurapol.json::AURAPOL::{color_name}::L-EGO red::PLA::1000.0::1.75::plastic::False",
+      "key": "aurapol.json::AURAPOL::{color_name}::L-EGO red::PLA::1000.0::1.75::plastic",
       "source_color": "L-EGO red",
       "line": "l ego",
       "color": "red"
     },
     "aurapol_pla_l-egoplayellow_1000_175_p": {
-      "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Yellow::PLA::1000::1.75::plastic::False",
+      "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Yellow::PLA::1000::1.75::plastic",
       "source_color": "Yellow",
       "line": "l ego",
       "color": "yellow"
     },
     "aurapol_pla_l-egoyellow_1000_175_p": {
-      "key": "aurapol.json::AURAPOL::{color_name}::L-EGO yellow::PLA::1000.0::1.75::plastic::False",
+      "key": "aurapol.json::AURAPOL::{color_name}::L-EGO yellow::PLA::1000.0::1.75::plastic",
       "source_color": "L-EGO yellow",
       "line": "l ego",
       "color": "yellow"
@@ -77,7 +77,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E72F1D",
           "color_hexes": null,
@@ -103,7 +102,7 @@
           "country_of_origin": "CZ",
           "sds_url": null,
           "tds_url": null,
-          "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Red::PLA::1000::1.75::plastic::False",
+          "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Red::PLA::1000::1.75::plastic",
           "template": "L-EGO PLA {color_name}",
           "source_color": "Red",
           "source_line": "L-EGO PLA",
@@ -127,7 +126,6 @@
           "weight": 1000.0,
           "spool_weight": 250.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff0000",
           "color_hexes": null,
@@ -153,7 +151,7 @@
           "country_of_origin": "CZ",
           "sds_url": null,
           "tds_url": null,
-          "key": "aurapol.json::AURAPOL::{color_name}::L-EGO red::PLA::1000.0::1.75::plastic::False",
+          "key": "aurapol.json::AURAPOL::{color_name}::L-EGO red::PLA::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "L-EGO red",
           "source_line": "",
@@ -263,7 +261,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFC25",
           "color_hexes": null,
@@ -289,7 +286,7 @@
           "country_of_origin": "CZ",
           "sds_url": null,
           "tds_url": null,
-          "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Yellow::PLA::1000::1.75::plastic::False",
+          "key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Yellow::PLA::1000::1.75::plastic",
           "template": "L-EGO PLA {color_name}",
           "source_color": "Yellow",
           "source_line": "L-EGO PLA",
@@ -313,7 +310,6 @@
           "weight": 1000.0,
           "spool_weight": 250.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffff00",
           "color_hexes": null,
@@ -339,7 +335,7 @@
           "country_of_origin": "CZ",
           "sds_url": null,
           "tds_url": null,
-          "key": "aurapol.json::AURAPOL::{color_name}::L-EGO yellow::PLA::1000.0::1.75::plastic::False",
+          "key": "aurapol.json::AURAPOL::{color_name}::L-EGO yellow::PLA::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "L-EGO yellow",
           "source_line": "",
@@ -434,14 +430,14 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-aurapol-owner-closure.json",
       "source": "9f0cc0be1fea13ac07c94b2af2c02c5e5cacc8b4",
-      "retired_key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Red::PLA::1000::1.75::plastic::False"
+      "retired_key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Red::PLA::1000::1.75::plastic"
     },
     "aurapol_pla_l-egoplayellow_1000_175_p": {
       "replaced_by": "aurapol_pla_l-egoyellow_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-aurapol-owner-closure.json",
       "source": "9f0cc0be1fea13ac07c94b2af2c02c5e5cacc8b4",
-      "retired_key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Yellow::PLA::1000::1.75::plastic::False"
+      "retired_key": "aurapol.json::AURAPOL::L-EGO PLA {color_name}::L-EGO PLA Yellow::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

@@ -47,7 +47,7 @@
   },
   "bindings": {
     "americanfilament_pctg_americanfilamentpctgarmygreen_1000_175_p": {
-      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic",
       "source_color": "Army Green",
       "line": "PCTG",
       "color": "army green",
@@ -61,11 +61,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Army Green::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Army Green::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Army Green"
     },
     "americanfilament_pctg_pctgarmygreen_1000_175_p": {
-      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Army Green::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Army Green::PCTG::1000::1.75::plastic",
       "source_color": "Army Green",
       "line": "PCTG",
       "color": "army green",
@@ -79,11 +79,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Army Green"
     },
     "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": {
-      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic",
       "source_color": "Obsidian Black",
       "line": "PCTG",
       "color": "obsidian black",
@@ -97,11 +97,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Obsidian Black::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Obsidian Black::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Obsidian Black"
     },
     "americanfilament_pctg_pctgobsidianblack_1000_175_p": {
-      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Obsidian Black::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Obsidian Black::PCTG::1000::1.75::plastic",
       "source_color": "Obsidian Black",
       "line": "PCTG",
       "color": "obsidian black",
@@ -115,11 +115,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Obsidian Black"
     },
     "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": {
-      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic",
       "source_color": "Gunmetal Gray",
       "line": "PCTG",
       "color": "gunmetal gray",
@@ -133,11 +133,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Gunmetal Gray::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Gunmetal Gray"
     },
     "americanfilament_pctg_pctggunmetalgray_1000_175_p": {
-      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Gunmetal Gray::PCTG::1000::1.75::plastic",
       "source_color": "Gunmetal Gray",
       "line": "PCTG",
       "color": "gunmetal gray",
@@ -151,11 +151,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Gunmetal Gray"
     },
     "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": {
-      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic",
       "source_color": "Blizzard White",
       "line": "PCTG",
       "color": "blizzard white",
@@ -169,11 +169,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Blizzard White::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Blizzard White::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Blizzard White"
     },
     "americanfilament_pctg_pctgblizzardwhite_1000_175_p": {
-      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Blizzard White::PCTG::1000::1.75::plastic::False",
+      "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Blizzard White::PCTG::1000::1.75::plastic",
       "source_color": "Blizzard White",
       "line": "PCTG",
       "color": "blizzard white",
@@ -187,7 +187,7 @@
           "token": "white"
         }
       ],
-      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic::False",
+      "anchor_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic",
       "anchor_source_color": "Blizzard White"
     }
   },
@@ -300,7 +300,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "36361e",
           "color_hexes": null,
@@ -329,7 +328,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
           "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic",
           "template": "American Filament PCTG {color_name}",
           "source_color": "Army Green",
           "source_line": "American Filament PCTG",
@@ -353,7 +352,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "515234",
           "color_hexes": null,
@@ -379,7 +377,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Army Green::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Army Green::PCTG::1000::1.75::plastic",
           "template": "PCTG {color_name}",
           "source_color": "Army Green",
           "source_line": "PCTG",
@@ -479,7 +477,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2a2a2a",
           "color_hexes": null,
@@ -508,7 +505,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
           "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic",
           "template": "American Filament PCTG {color_name}",
           "source_color": "Obsidian Black",
           "source_line": "American Filament PCTG",
@@ -532,7 +529,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -558,7 +554,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Obsidian Black::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Obsidian Black::PCTG::1000::1.75::plastic",
           "template": "PCTG {color_name}",
           "source_color": "Obsidian Black",
           "source_line": "PCTG",
@@ -658,7 +654,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "363636",
           "color_hexes": null,
@@ -687,7 +682,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
           "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic",
           "template": "American Filament PCTG {color_name}",
           "source_color": "Gunmetal Gray",
           "source_line": "American Filament PCTG",
@@ -711,7 +706,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A6C6E",
           "color_hexes": null,
@@ -737,7 +731,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Gunmetal Gray::PCTG::1000::1.75::plastic",
           "template": "PCTG {color_name}",
           "source_color": "Gunmetal Gray",
           "source_line": "PCTG",
@@ -837,7 +831,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "e8e8e8",
           "color_hexes": null,
@@ -866,7 +859,7 @@
           "country_of_origin": "US",
           "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
           "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic",
           "template": "American Filament PCTG {color_name}",
           "source_color": "Blizzard White",
           "source_line": "American Filament PCTG",
@@ -890,7 +883,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -916,7 +908,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Blizzard White::PCTG::1000::1.75::plastic::False",
+          "key": "americanfilament.json::American Filament::PCTG {color_name}::PCTG Blizzard White::PCTG::1000::1.75::plastic",
           "template": "PCTG {color_name}",
           "source_color": "Blizzard White",
           "source_line": "PCTG",
@@ -1002,28 +994,28 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-americanfilament-full-repo-review.json",
       "source": "64b1b03233bf084e34f6825fb01613a2c1a33e1c",
-      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic::False"
+      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Army Green::PCTG::1000::1.75::plastic"
     },
     "americanfilament_pctg_americanfilamentpctgobsidianblack_1000_175_p": {
       "replaced_by": "americanfilament_pctg_pctgobsidianblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-americanfilament-full-repo-review.json",
       "source": "64b1b03233bf084e34f6825fb01613a2c1a33e1c",
-      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic::False"
+      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Obsidian Black::PCTG::1000::1.75::plastic"
     },
     "americanfilament_pctg_americanfilamentpctggunmetalgray_1000_175_p": {
       "replaced_by": "americanfilament_pctg_pctggunmetalgray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-americanfilament-full-repo-review.json",
       "source": "64b1b03233bf084e34f6825fb01613a2c1a33e1c",
-      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic::False"
+      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Gunmetal Gray::PCTG::1000::1.75::plastic"
     },
     "americanfilament_pctg_americanfilamentpctgblizzardwhite_1000_175_p": {
       "replaced_by": "americanfilament_pctg_pctgblizzardwhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-americanfilament-full-repo-review.json",
       "source": "64b1b03233bf084e34f6825fb01613a2c1a33e1c",
-      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic::False"
+      "retired_key": "americanfilament.json::American Filament::American Filament PCTG {color_name}::American Filament PCTG Blizzard White::PCTG::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [

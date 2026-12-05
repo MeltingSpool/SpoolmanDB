@@ -20,7 +20,7 @@
   },
   "bindings": {
     "overture_abs_glowabsgreen_1000_175_c": {
-      "key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard",
       "source_color": "Green",
       "line": "glow",
       "color": "green",
@@ -34,11 +34,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "overture.json::Overture::{color_name}::Glow Green::ABS::1000.0::1.75::cardboard::False",
+      "anchor_key": "overture.json::Overture::{color_name}::Glow Green::ABS::1000.0::1.75::cardboard",
       "anchor_source_color": "Glow Green"
     },
     "overture_abs_glowgreen_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Glow Green::ABS::1000.0::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Glow Green::ABS::1000.0::1.75::cardboard",
       "source_color": "Glow Green",
       "line": "glow",
       "color": "green",
@@ -52,7 +52,7 @@
           "token": "green"
         }
       ],
-      "anchor_key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard::False",
+      "anchor_key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard",
       "anchor_source_color": "Green"
     }
   },
@@ -80,7 +80,6 @@
           "weight": 1000,
           "spool_weight": 173,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "4DFF64",
           "color_hexes": null,
@@ -106,7 +105,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": null,
-          "key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard::False",
+          "key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard",
           "template": "Glow ABS {color_name}",
           "source_color": "Green",
           "source_line": "Glow ABS",
@@ -130,7 +129,6 @@
           "weight": 1000.0,
           "spool_weight": 147,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ebefee",
           "color_hexes": null,
@@ -156,7 +154,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": null,
-          "key": "overture.json::Overture::{color_name}::Glow Green::ABS::1000.0::1.75::cardboard::False",
+          "key": "overture.json::Overture::{color_name}::Glow Green::ABS::1000.0::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "Glow Green",
           "source_line": "",
@@ -227,7 +225,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-overture-line-color-review.json",
       "source": "39cf047a0da6807d9394cfe1152607cbb17ba8dd",
-      "retired_key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard::False"
+      "retired_key": "overture.json::Overture::Glow ABS {color_name}::Glow ABS Green::ABS::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

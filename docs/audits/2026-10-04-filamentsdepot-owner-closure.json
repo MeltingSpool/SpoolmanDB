@@ -20,13 +20,13 @@
   },
   "bindings": {
     "filamentsdepot_petg_petgstonegray_1000_175_p": {
-      "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Gray::PETG::1000::1.75::plastic::False",
+      "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Gray::PETG::1000::1.75::plastic",
       "source_color": "Stone Gray",
       "line": "PETG",
       "color": "stone gray"
     },
     "filamentsdepot_petg_petgstonegrey_1000_175_p": {
-      "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Grey::PETG::1000::1.75::plastic::False",
+      "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Grey::PETG::1000::1.75::plastic",
       "source_color": "Stone Grey",
       "line": "PETG",
       "color": "stone gray"
@@ -54,7 +54,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "c9bba0",
           "color_hexes": null,
@@ -80,7 +79,7 @@
           "country_of_origin": "CA",
           "sds_url": null,
           "tds_url": null,
-          "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Gray::PETG::1000::1.75::plastic::False",
+          "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Gray::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Stone Gray",
           "source_line": "PETG",
@@ -104,7 +103,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "5c5e61",
           "color_hexes": null,
@@ -130,7 +128,7 @@
           "country_of_origin": "CA",
           "sds_url": null,
           "tds_url": null,
-          "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Grey::PETG::1000::1.75::plastic::False",
+          "key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Grey::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Stone Grey",
           "source_line": "PETG",
@@ -197,7 +195,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filamentsdepot-owner-closure.json",
       "source": "02f82acfc62ab9639d4125e6db17e16ddddb2524",
-      "retired_key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Grey::PETG::1000::1.75::plastic::False"
+      "retired_key": "filamentsdepot.json::Filaments Depot::PETG {color_name}::PETG Stone Grey::PETG::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

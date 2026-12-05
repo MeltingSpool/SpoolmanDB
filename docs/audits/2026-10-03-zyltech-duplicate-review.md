@@ -19,12 +19,12 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                 | Survivor                            | Original baseline key                                                                                    |
 | ------------------------------------------ | ----------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| `zyltech_petg_zyltechpetgblack_1000_175_p` | `zyltech_petg_petgblack_1000_175_p` | `zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG Black::PETG::1000::1.75::plastic::False` |
-| `zyltech_petg_zyltechpetgwhite_1000_175_p` | `zyltech_petg_petgwhite_1000_175_p` | `zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG White::PETG::1000::1.75::plastic::False` |
-| `zyltech_pla_zyltechplagreen_1000_175_p`   | `zyltech_pla_plagreen_1000_175_p`   | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Green::PLA::1000::1.75::plastic::False`    |
-| `zyltech_pla_zyltechplagrey_1000_175_p`    | `zyltech_pla_plagray_1000_175_p`    | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Grey::PLA::1000::1.75::plastic::False`     |
-| `zyltech_pla_zyltechplaorange_1000_175_p`  | `zyltech_pla_plaorange_1000_175_p`  | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Orange::PLA::1000::1.75::plastic::False`   |
-| `zyltech_pla_zyltechplayellow_1000_175_p`  | `zyltech_pla_playellow_1000_175_p`  | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Yellow::PLA::1000::1.75::plastic::False`   |
+| `zyltech_petg_zyltechpetgblack_1000_175_p` | `zyltech_petg_petgblack_1000_175_p` | `zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG Black::PETG::1000::1.75::plastic` |
+| `zyltech_petg_zyltechpetgwhite_1000_175_p` | `zyltech_petg_petgwhite_1000_175_p` | `zyltech.json::Zyltech::Zyltech PETG {color_name}::Zyltech PETG White::PETG::1000::1.75::plastic` |
+| `zyltech_pla_zyltechplagreen_1000_175_p`   | `zyltech_pla_plagreen_1000_175_p`   | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Green::PLA::1000::1.75::plastic`    |
+| `zyltech_pla_zyltechplagrey_1000_175_p`    | `zyltech_pla_plagray_1000_175_p`    | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Grey::PLA::1000::1.75::plastic`     |
+| `zyltech_pla_zyltechplaorange_1000_175_p`  | `zyltech_pla_plaorange_1000_175_p`  | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Orange::PLA::1000::1.75::plastic`   |
+| `zyltech_pla_zyltechplayellow_1000_175_p`  | `zyltech_pla_playellow_1000_175_p`  | `zyltech.json::Zyltech::Zyltech PLA {color_name}::Zyltech PLA Yellow::PLA::1000::1.75::plastic`   |
 
 ## Per-group decisions and unresolved metadata
 

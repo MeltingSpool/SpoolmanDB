@@ -218,7 +218,7 @@
   },
   "bindings": {
     "elegoo_pla_plarapidplusgrey_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Grey",
       "line": "rapid plus",
       "color": "gray",
@@ -236,11 +236,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::250::1.75::cardboard",
       "anchor_source_color": "Grey"
     },
     "elegoo_pla_rapidplaplusgrey_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::250::1.75::cardboard",
       "source_color": "Grey",
       "line": "rapid plus",
       "color": "gray",
@@ -258,11 +258,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Grey"
     },
     "elegoo_pla_plarapidplusbrown_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Brown",
       "line": "rapid plus",
       "color": "brown",
@@ -280,11 +280,11 @@
           "token": "brown"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Brown"
     },
     "elegoo_pla_rapidplaplusbrown_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::1000::1.75::cardboard",
       "source_color": "Brown",
       "line": "rapid plus",
       "color": "brown",
@@ -302,11 +302,11 @@
           "token": "brown"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Brown"
     },
     "elegoo_pla_plarapidplusbeige_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Beige",
       "line": "rapid plus",
       "color": "beige",
@@ -324,11 +324,11 @@
           "token": "beige"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::250::1.75::cardboard",
       "anchor_source_color": "Beige"
     },
     "elegoo_pla_rapidplaplusbeige_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::250::1.75::cardboard",
       "source_color": "Beige",
       "line": "rapid plus",
       "color": "beige",
@@ -346,11 +346,11 @@
           "token": "beige"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Beige"
     },
     "elegoo_pla_plarapidplusred_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Red",
       "line": "rapid plus",
       "color": "red",
@@ -368,11 +368,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::250::1.75::cardboard",
       "anchor_source_color": "Red"
     },
     "elegoo_pla_rapidplaplusred_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::250::1.75::cardboard",
       "source_color": "Red",
       "line": "rapid plus",
       "color": "red",
@@ -390,11 +390,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Red"
     },
     "elegoo_pla_plarapidplusred_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Red",
       "line": "rapid plus",
       "color": "red",
@@ -412,11 +412,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Red"
     },
     "elegoo_pla_rapidplaplusred_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::1000::1.75::cardboard",
       "source_color": "Red",
       "line": "rapid plus",
       "color": "red",
@@ -434,11 +434,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Red"
     },
     "elegoo_pla_plarapidplusblue_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Blue",
       "line": "rapid plus",
       "color": "blue",
@@ -456,11 +456,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Blue"
     },
     "elegoo_pla_rapidplaplusblue_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::1000::1.75::cardboard",
       "source_color": "Blue",
       "line": "rapid plus",
       "color": "blue",
@@ -478,11 +478,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Blue"
     },
     "elegoo_pla_plarapidplusgreen_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Green",
       "line": "rapid plus",
       "color": "green",
@@ -500,11 +500,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Green"
     },
     "elegoo_pla_rapidplaplusgreen_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::1000::1.75::cardboard",
       "source_color": "Green",
       "line": "rapid plus",
       "color": "green",
@@ -522,11 +522,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Green"
     },
     "elegoo_pla_plarapidplusyellow_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Yellow",
       "line": "rapid plus",
       "color": "yellow",
@@ -544,11 +544,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::250::1.75::cardboard",
       "anchor_source_color": "Yellow"
     },
     "elegoo_pla_rapidplaplusyellow_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::250::1.75::cardboard",
       "source_color": "Yellow",
       "line": "rapid plus",
       "color": "yellow",
@@ -566,11 +566,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Yellow"
     },
     "elegoo_pla_plarapidpluswhite_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus White",
       "line": "rapid plus",
       "color": "white",
@@ -588,11 +588,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::1000::1.75::cardboard",
       "anchor_source_color": "White"
     },
     "elegoo_pla_rapidplapluswhite_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::1000::1.75::cardboard",
       "source_color": "White",
       "line": "rapid plus",
       "color": "white",
@@ -610,11 +610,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus White"
     },
     "elegoo_pla_plarapidplusblack_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Black",
       "line": "rapid plus",
       "color": "black",
@@ -632,11 +632,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "elegoo_pla_rapidplaplusblack_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::1000::1.75::cardboard",
       "source_color": "Black",
       "line": "rapid plus",
       "color": "black",
@@ -654,11 +654,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Black"
     },
     "elegoo_pla_plarapidplusyellow_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Yellow",
       "line": "rapid plus",
       "color": "yellow",
@@ -676,11 +676,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Yellow"
     },
     "elegoo_pla_rapidplaplusyellow_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::1000::1.75::cardboard",
       "source_color": "Yellow",
       "line": "rapid plus",
       "color": "yellow",
@@ -698,11 +698,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Yellow"
     },
     "elegoo_pla_plarapidplusgreen_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Green",
       "line": "rapid plus",
       "color": "green",
@@ -720,11 +720,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::250::1.75::cardboard",
       "anchor_source_color": "Green"
     },
     "elegoo_pla_rapidplaplusgreen_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::250::1.75::cardboard",
       "source_color": "Green",
       "line": "rapid plus",
       "color": "green",
@@ -742,11 +742,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Green"
     },
     "elegoo_pla_plarapidplusorange_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Orange",
       "line": "rapid plus",
       "color": "orange",
@@ -764,11 +764,11 @@
           "token": "orange"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Orange"
     },
     "elegoo_pla_rapidplaplusorange_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::1000::1.75::cardboard",
       "source_color": "Orange",
       "line": "rapid plus",
       "color": "orange",
@@ -786,11 +786,11 @@
           "token": "orange"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Orange"
     },
     "elegoo_pla_plarapidplusorange_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Orange",
       "line": "rapid plus",
       "color": "orange",
@@ -808,11 +808,11 @@
           "token": "orange"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::250::1.75::cardboard",
       "anchor_source_color": "Orange"
     },
     "elegoo_pla_rapidplaplusorange_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::250::1.75::cardboard",
       "source_color": "Orange",
       "line": "rapid plus",
       "color": "orange",
@@ -830,11 +830,11 @@
           "token": "orange"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Orange"
     },
     "elegoo_pla_plarapidplusgrey_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Grey",
       "line": "rapid plus",
       "color": "gray",
@@ -852,11 +852,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Grey"
     },
     "elegoo_pla_rapidplaplusgrey_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::1000::1.75::cardboard",
       "source_color": "Grey",
       "line": "rapid plus",
       "color": "gray",
@@ -874,11 +874,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Grey"
     },
     "elegoo_pla_plarapidplussilver_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Silver",
       "line": "rapid plus",
       "color": "silver",
@@ -896,11 +896,11 @@
           "token": "silver"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::250::1.75::cardboard",
       "anchor_source_color": "Silver"
     },
     "elegoo_pla_rapidplaplussilver_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::250::1.75::cardboard",
       "source_color": "Silver",
       "line": "rapid plus",
       "color": "silver",
@@ -918,11 +918,11 @@
           "token": "silver"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Silver"
     },
     "elegoo_pla_plarapidplussilver_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Silver",
       "line": "rapid plus",
       "color": "silver",
@@ -940,11 +940,11 @@
           "token": "silver"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Silver"
     },
     "elegoo_pla_rapidplaplussilver_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::1000::1.75::cardboard",
       "source_color": "Silver",
       "line": "rapid plus",
       "color": "silver",
@@ -962,11 +962,11 @@
           "token": "silver"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Silver"
     },
     "elegoo_pla_plarapidpluswhite_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus White",
       "line": "rapid plus",
       "color": "white",
@@ -984,11 +984,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::250::1.75::cardboard",
       "anchor_source_color": "White"
     },
     "elegoo_pla_rapidplapluswhite_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::250::1.75::cardboard",
       "source_color": "White",
       "line": "rapid plus",
       "color": "white",
@@ -1006,11 +1006,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus White"
     },
     "elegoo_pla_plarapidplusblue_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Blue",
       "line": "rapid plus",
       "color": "blue",
@@ -1028,11 +1028,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::250::1.75::cardboard",
       "anchor_source_color": "Blue"
     },
     "elegoo_pla_rapidplaplusblue_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::250::1.75::cardboard",
       "source_color": "Blue",
       "line": "rapid plus",
       "color": "blue",
@@ -1050,11 +1050,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Blue"
     },
     "elegoo_pla_plarapidplusbeige_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard",
       "source_color": "RAPID Plus Beige",
       "line": "rapid plus",
       "color": "beige",
@@ -1072,11 +1072,11 @@
           "token": "beige"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Beige"
     },
     "elegoo_pla_rapidplaplusbeige_1000_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::1000::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::1000::1.75::cardboard",
       "source_color": "Beige",
       "line": "rapid plus",
       "color": "beige",
@@ -1094,11 +1094,11 @@
           "token": "beige"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Beige"
     },
     "elegoo_pla_plarapidplusbrown_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Brown",
       "line": "rapid plus",
       "color": "brown",
@@ -1116,11 +1116,11 @@
           "token": "brown"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::250::1.75::cardboard",
       "anchor_source_color": "Brown"
     },
     "elegoo_pla_rapidplaplusbrown_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::250::1.75::cardboard",
       "source_color": "Brown",
       "line": "rapid plus",
       "color": "brown",
@@ -1138,11 +1138,11 @@
           "token": "brown"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Brown"
     },
     "elegoo_pla_plarapidplusblack_250_175_c": {
-      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard",
       "source_color": "RAPID Plus Black",
       "line": "rapid plus",
       "color": "black",
@@ -1160,11 +1160,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::250::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "elegoo_pla_rapidplaplusblack_250_175_c": {
-      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::250::1.75::cardboard::False",
+      "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::250::1.75::cardboard",
       "source_color": "Black",
       "line": "rapid plus",
       "color": "black",
@@ -1182,7 +1182,7 @@
           "token": "black"
         }
       ],
-      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard::False",
+      "anchor_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard",
       "anchor_source_color": "RAPID Plus Black"
     }
   },
@@ -1629,7 +1629,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -1655,7 +1654,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Grey",
           "source_line": "PLA",
@@ -1679,7 +1678,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "8F949B",
           "color_hexes": null,
@@ -1701,7 +1699,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Grey",
           "source_line": "RAPID PLA Plus",
@@ -1790,7 +1788,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A45B27",
           "color_hexes": null,
@@ -1816,7 +1813,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Brown",
           "source_line": "PLA",
@@ -1840,7 +1837,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9E6A4B",
           "color_hexes": null,
@@ -1862,7 +1858,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Brown",
           "source_line": "RAPID PLA Plus",
@@ -1951,7 +1947,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DAC7A0",
           "color_hexes": null,
@@ -1977,7 +1972,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Beige",
           "source_line": "PLA",
@@ -2001,7 +1996,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F4E0B8",
           "color_hexes": null,
@@ -2023,7 +2017,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Beige",
           "source_line": "RAPID PLA Plus",
@@ -2112,7 +2106,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DE1619",
           "color_hexes": null,
@@ -2138,7 +2131,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Red",
           "source_line": "PLA",
@@ -2162,7 +2155,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EA140E",
           "color_hexes": null,
@@ -2184,7 +2176,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Red",
           "source_line": "RAPID PLA Plus",
@@ -2273,7 +2265,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DE1619",
           "color_hexes": null,
@@ -2299,7 +2290,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Red",
           "source_line": "PLA",
@@ -2323,7 +2314,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EA140E",
           "color_hexes": null,
@@ -2345,7 +2335,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Red::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Red",
           "source_line": "RAPID PLA Plus",
@@ -2434,7 +2424,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0E21AE",
           "color_hexes": null,
@@ -2460,7 +2449,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Blue",
           "source_line": "PLA",
@@ -2484,7 +2473,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2240AF",
           "color_hexes": null,
@@ -2506,7 +2494,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Blue",
           "source_line": "RAPID PLA Plus",
@@ -2595,7 +2583,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "4DFF64",
           "color_hexes": null,
@@ -2621,7 +2608,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Green",
           "source_line": "PLA",
@@ -2645,7 +2632,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "08E327",
           "color_hexes": null,
@@ -2667,7 +2653,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Green",
           "source_line": "RAPID PLA Plus",
@@ -2756,7 +2742,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FBE200",
           "color_hexes": null,
@@ -2782,7 +2767,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Yellow",
           "source_line": "PLA",
@@ -2806,7 +2791,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FBEC07",
           "color_hexes": null,
@@ -2828,7 +2812,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Yellow",
           "source_line": "RAPID PLA Plus",
@@ -2917,7 +2901,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2943,7 +2926,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus White",
           "source_line": "PLA",
@@ -2967,7 +2950,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2989,7 +2971,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "White",
           "source_line": "RAPID PLA Plus",
@@ -3074,7 +3056,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -3100,7 +3081,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Black",
           "source_line": "PLA",
@@ -3124,7 +3105,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -3146,7 +3126,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Black",
           "source_line": "RAPID PLA Plus",
@@ -3231,7 +3211,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FBE200",
           "color_hexes": null,
@@ -3257,7 +3236,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Yellow",
           "source_line": "PLA",
@@ -3281,7 +3260,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FBEC07",
           "color_hexes": null,
@@ -3303,7 +3281,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Yellow::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Yellow",
           "source_line": "RAPID PLA Plus",
@@ -3392,7 +3370,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "4DFF64",
           "color_hexes": null,
@@ -3418,7 +3395,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Green",
           "source_line": "PLA",
@@ -3442,7 +3419,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "08E327",
           "color_hexes": null,
@@ -3464,7 +3440,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Green::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Green",
           "source_line": "RAPID PLA Plus",
@@ -3553,7 +3529,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF8E24",
           "color_hexes": null,
@@ -3579,7 +3554,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Orange",
           "source_line": "PLA",
@@ -3603,7 +3578,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FD7C18",
           "color_hexes": null,
@@ -3625,7 +3599,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Orange",
           "source_line": "RAPID PLA Plus",
@@ -3714,7 +3688,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF8E24",
           "color_hexes": null,
@@ -3740,7 +3713,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Orange",
           "source_line": "PLA",
@@ -3764,7 +3737,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FD7C18",
           "color_hexes": null,
@@ -3786,7 +3758,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Orange::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Orange",
           "source_line": "RAPID PLA Plus",
@@ -3875,7 +3847,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -3901,7 +3872,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Grey",
           "source_line": "PLA",
@@ -3925,7 +3896,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "8F949B",
           "color_hexes": null,
@@ -3947,7 +3917,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Grey::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Grey",
           "source_line": "RAPID PLA Plus",
@@ -4036,7 +4006,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6F727E",
           "color_hexes": null,
@@ -4062,7 +4031,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Silver",
           "source_line": "PLA",
@@ -4086,7 +4055,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -4108,7 +4076,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Silver",
           "source_line": "RAPID PLA Plus",
@@ -4197,7 +4165,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6F727E",
           "color_hexes": null,
@@ -4223,7 +4190,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Silver",
           "source_line": "PLA",
@@ -4247,7 +4214,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -4269,7 +4235,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Silver::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Silver",
           "source_line": "RAPID PLA Plus",
@@ -4358,7 +4324,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -4384,7 +4349,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus White",
           "source_line": "PLA",
@@ -4408,7 +4373,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -4430,7 +4394,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus White::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "White",
           "source_line": "RAPID PLA Plus",
@@ -4515,7 +4479,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0E21AE",
           "color_hexes": null,
@@ -4541,7 +4504,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Blue",
           "source_line": "PLA",
@@ -4565,7 +4528,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2240AF",
           "color_hexes": null,
@@ -4587,7 +4549,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Blue::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Blue",
           "source_line": "RAPID PLA Plus",
@@ -4676,7 +4638,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DAC7A0",
           "color_hexes": null,
@@ -4702,7 +4663,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Beige",
           "source_line": "PLA",
@@ -4726,7 +4687,6 @@
           "weight": 1000,
           "spool_weight": 154,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F4E0B8",
           "color_hexes": null,
@@ -4748,7 +4708,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::1000::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Beige::PLA::1000::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Beige",
           "source_line": "RAPID PLA Plus",
@@ -4837,7 +4797,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A45B27",
           "color_hexes": null,
@@ -4863,7 +4822,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Brown",
           "source_line": "PLA",
@@ -4887,7 +4846,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9E6A4B",
           "color_hexes": null,
@@ -4909,7 +4867,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Brown::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Brown",
           "source_line": "RAPID PLA Plus",
@@ -4998,7 +4956,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -5024,7 +4981,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "RAPID Plus Black",
           "source_line": "PLA",
@@ -5048,7 +5005,6 @@
           "weight": 250,
           "spool_weight": 90,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -5070,7 +5026,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::250::1.75::cardboard::False",
+          "key": "elegoo.json::ELEGOO::RAPID PLA Plus {color_name}::RAPID PLA Plus Black::PLA::250::1.75::cardboard",
           "template": "RAPID PLA Plus {color_name}",
           "source_color": "Black",
           "source_line": "RAPID PLA Plus",
@@ -5141,154 +5097,154 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusbrown_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusbrown_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusbeige_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusbeige_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusred_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusred_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusred_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusred_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Red::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusblue_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusblue_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusgreen_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusgreen_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusyellow_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusyellow_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidpluswhite_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplapluswhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusblack_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusyellow_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusyellow_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Yellow::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusgreen_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusgreen_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Green::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusorange_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusorange_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusorange_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusorange_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Orange::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusgrey_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusgrey_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Grey::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplussilver_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplussilver_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplussilver_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplussilver_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Silver::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidpluswhite_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplapluswhite_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus White::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusblue_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusblue_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Blue::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusbeige_1000_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusbeige_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Beige::PLA::1000::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusbrown_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusbrown_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Brown::PLA::250::1.75::cardboard"
     },
     "elegoo_pla_plarapidplusblack_250_175_c": {
       "replaced_by": "elegoo_pla_rapidplaplusblack_250_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-elegoo-full-repo-review.json",
       "source": "d2fdc92ac75acb5c20c44b4734f7345af8a9d7a9",
-      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard::False"
+      "retired_key": "elegoo.json::ELEGOO::PLA {color_name}::PLA RAPID Plus Black::PLA::250::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

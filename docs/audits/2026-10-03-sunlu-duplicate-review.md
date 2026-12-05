@@ -22,53 +22,53 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                    | Survivor                                  | Original baseline key                                                                              |
 | --------------------------------------------- | ----------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| `sunlu_abs_absblack_1000_175_p`               | `sunlu_abs_black_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False`                  |
-| `sunlu_abs_absblue_1000_175_p`                | `sunlu_abs_blue_1000_175_p`               | `sunlu.json::Sunlu::ABS {color_name}::ABS Blue::ABS::1000::1.75::plastic::False`                   |
-| `sunlu_abs_absgreen_1000_175_p`               | `sunlu_abs_green_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS Green::ABS::1000::1.75::plastic::False`                  |
-| `sunlu_abs_absgrey_1000_175_p`                | `sunlu_abs_grey_1000_175_p`               | `sunlu.json::Sunlu::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False`                   |
-| `sunlu_abs_absred_1000_175_p`                 | `sunlu_abs_red_1000_175_p`                | `sunlu.json::Sunlu::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic::False`                    |
-| `sunlu_abs_abswhite_1000_175_p`               | `sunlu_abs_white_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False`                  |
-| `sunlu_petg_petgblack_1000_175_p`             | `sunlu_petg_black_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`               |
-| `sunlu_petg_petgblue_1000_175_p`              | `sunlu_petg_blue_1000_175_p`              | `sunlu.json::Sunlu::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False`                |
-| `sunlu_petg_petggreen_1000_175_p`             | `sunlu_petg_green_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False`               |
-| `sunlu_petg_petggrey_1000_175_p`              | `sunlu_petg_grey_1000_175_p`              | `sunlu.json::Sunlu::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False`                |
-| `sunlu_petg_petgorange_1000_175_p`            | `sunlu_petg_orange_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False`              |
-| `sunlu_petg_petgpurple_1000_175_p`            | `sunlu_petg_purple_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False`              |
-| `sunlu_petg_petgred_1000_175_p`               | `sunlu_petg_red_1000_175_p`               | `sunlu.json::Sunlu::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False`                 |
-| `sunlu_petg_petgtransparent_1000_175_p`       | `sunlu_petg_transparent_1000_175_p`       | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic::False`         |
-| `sunlu_petg_petgtransparentblue_1000_175_p`   | `sunlu_petg_transparentblue_1000_175_p`   | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Blue::PETG::1000::1.75::plastic::False`    |
-| `sunlu_petg_petgtransparentgreen_1000_175_p`  | `sunlu_petg_transparentgreen_1000_175_p`  | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Green::PETG::1000::1.75::plastic::False`   |
-| `sunlu_petg_petgtransparentorange_1000_175_p` | `sunlu_petg_transparentorange_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Orange::PETG::1000::1.75::plastic::False`  |
-| `sunlu_petg_petgtransparentpurple_1000_175_p` | `sunlu_petg_transparentpurple_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Purple::PETG::1000::1.75::plastic::False`  |
-| `sunlu_petg_petgtransparentred_1000_175_p`    | `sunlu_petg_transparentred_1000_175_p`    | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Red::PETG::1000::1.75::plastic::False`     |
-| `sunlu_petg_petgtransparentyellow_1000_175_p` | `sunlu_petg_transparentyellow_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Yellow::PETG::1000::1.75::plastic::False`  |
-| `sunlu_petg_petgwhite_1000_175_p`             | `sunlu_petg_white_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False`               |
-| `sunlu_petg_petgyellow_1000_175_p`            | `sunlu_petg_yellow_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False`              |
-| `sunlu_pla_pla-metaapplegreen_1000_175_p`     | `sunlu_pla_metaapplegreen_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Apple Green::PLA::1000::1.75::plastic::False`  |
-| `sunlu_pla_pla-metablack_1000_175_p`          | `sunlu_pla_metablack_1000_175_p`          | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Black::PLA::1000::1.75::plastic::False`        |
-| `sunlu_pla_pla-metacherryred_1000_175_p`      | `sunlu_pla_metacherryred_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cherry Red::PLA::1000::1.75::plastic::False`   |
-| `sunlu_pla_pla-metachocolate_1000_175_p`      | `sunlu_pla_metachocolate_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Chocolate::PLA::1000::1.75::plastic::False`    |
-| `sunlu_pla_pla-metacreamwhite_1000_175_p`     | `sunlu_pla_metacreamwhite_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cream White::PLA::1000::1.75::plastic::False`  |
-| `sunlu_pla_pla-metagrey_1000_175_p`           | `sunlu_pla_metagrey_1000_175_p`           | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Grey::PLA::1000::1.75::plastic::False`         |
-| `sunlu_pla_pla-metaiceblue_1000_175_p`        | `sunlu_pla_metaiceblue_1000_175_p`        | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Ice Blue::PLA::1000::1.75::plastic::False`     |
-| `sunlu_pla_pla-metalemonyellow_1000_175_p`    | `sunlu_pla_metalemonyellow_1000_175_p`    | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Lemon Yellow::PLA::1000::1.75::plastic::False` |
-| `sunlu_pla_pla-metamintgreen_1000_175_p`      | `sunlu_pla_metamintgreen_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Mint Green::PLA::1000::1.75::plastic::False`   |
-| `sunlu_pla_pla-metaolivegreen_1000_175_p`     | `sunlu_pla_metaolivegreen_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Olive Green::PLA::1000::1.75::plastic::False`  |
-| `sunlu_pla_pla-metasakurapink_1000_175_p`     | `sunlu_pla_metasakurapink_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sakura Pink::PLA::1000::1.75::plastic::False`  |
-| `sunlu_pla_pla-metaskyblue_1000_175_p`        | `sunlu_pla_metaskyblue_1000_175_p`        | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sky Blue::PLA::1000::1.75::plastic::False`     |
-| `sunlu_pla_pla-metasunnyorange_1000_175_p`    | `sunlu_pla_metasunnyorange_1000_175_p`    | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sunny Orange::PLA::1000::1.75::plastic::False` |
-| `sunlu_pla_pla-metataropurple_1000_175_p`     | `sunlu_pla_metataropurple_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Taro Purple::PLA::1000::1.75::plastic::False`  |
-| `sunlu_pla_pla-metawhite_1000_175_p`          | `sunlu_pla_metawhite_1000_175_p`          | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta White::PLA::1000::1.75::plastic::False`        |
-| `sunlu_pla_plablack_1000_175_p`               | `sunlu_pla_black_1000_175_p`              | `sunlu.json::Sunlu::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`                  |
-| `sunlu_pla_plagrey_1000_175_p`                | `sunlu_pla_grey_1000_175_p`               | `sunlu.json::Sunlu::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`                   |
-| `sunlu_pla_plared_1000_175_p`                 | `sunlu_pla_red_1000_175_p`                | `sunlu.json::Sunlu::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`                    |
-| `sunlu_pla_plasunnyorange_1000_175_p`         | `sunlu_pla_sunnyorange_1000_175_p`        | `sunlu.json::Sunlu::PLA {color_name}::PLA Sunny Orange::PLA::1000::1.75::plastic::False`           |
-| `sunlu_pla_plawhite_1000_175_p`               | `sunlu_pla_white_1000_175_p`              | `sunlu.json::Sunlu::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False`                  |
-| `sunlu_tpu_tpusilkblack_1000_175_p`           | `sunlu_tpu_silkblack_1000_175_p`          | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Black::TPU::1000::1.75::plastic::False`        |
-| `sunlu_tpu_tpusilkburgundy_1000_175_p`        | `sunlu_tpu_silkburgundy_1000_175_p`       | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Burgundy::TPU::1000::1.75::plastic::False`     |
-| `sunlu_tpu_tpusilkcreamwhite_1000_175_p`      | `sunlu_tpu_silkcreamwhite_1000_175_p`     | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Cream White::TPU::1000::1.75::plastic::False`  |
-| `sunlu_tpu_tpusilkdarkblue_1000_175_p`        | `sunlu_tpu_silkdarkblue_1000_175_p`       | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Dark Blue::TPU::1000::1.75::plastic::False`    |
-| `sunlu_tpu_tpusilklightblue_1000_175_p`       | `sunlu_tpu_silklightblue_1000_175_p`      | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Light Blue::TPU::1000::1.75::plastic::False`   |
+| `sunlu_abs_absblack_1000_175_p`               | `sunlu_abs_black_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic`                  |
+| `sunlu_abs_absblue_1000_175_p`                | `sunlu_abs_blue_1000_175_p`               | `sunlu.json::Sunlu::ABS {color_name}::ABS Blue::ABS::1000::1.75::plastic`                   |
+| `sunlu_abs_absgreen_1000_175_p`               | `sunlu_abs_green_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS Green::ABS::1000::1.75::plastic`                  |
+| `sunlu_abs_absgrey_1000_175_p`                | `sunlu_abs_grey_1000_175_p`               | `sunlu.json::Sunlu::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic`                   |
+| `sunlu_abs_absred_1000_175_p`                 | `sunlu_abs_red_1000_175_p`                | `sunlu.json::Sunlu::ABS {color_name}::ABS Red::ABS::1000::1.75::plastic`                    |
+| `sunlu_abs_abswhite_1000_175_p`               | `sunlu_abs_white_1000_175_p`              | `sunlu.json::Sunlu::ABS {color_name}::ABS White::ABS::1000::1.75::plastic`                  |
+| `sunlu_petg_petgblack_1000_175_p`             | `sunlu_petg_black_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic`               |
+| `sunlu_petg_petgblue_1000_175_p`              | `sunlu_petg_blue_1000_175_p`              | `sunlu.json::Sunlu::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic`                |
+| `sunlu_petg_petggreen_1000_175_p`             | `sunlu_petg_green_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic`               |
+| `sunlu_petg_petggrey_1000_175_p`              | `sunlu_petg_grey_1000_175_p`              | `sunlu.json::Sunlu::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic`                |
+| `sunlu_petg_petgorange_1000_175_p`            | `sunlu_petg_orange_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic`              |
+| `sunlu_petg_petgpurple_1000_175_p`            | `sunlu_petg_purple_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic`              |
+| `sunlu_petg_petgred_1000_175_p`               | `sunlu_petg_red_1000_175_p`               | `sunlu.json::Sunlu::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic`                 |
+| `sunlu_petg_petgtransparent_1000_175_p`       | `sunlu_petg_transparent_1000_175_p`       | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent::PETG::1000::1.75::plastic`         |
+| `sunlu_petg_petgtransparentblue_1000_175_p`   | `sunlu_petg_transparentblue_1000_175_p`   | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Blue::PETG::1000::1.75::plastic`    |
+| `sunlu_petg_petgtransparentgreen_1000_175_p`  | `sunlu_petg_transparentgreen_1000_175_p`  | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Green::PETG::1000::1.75::plastic`   |
+| `sunlu_petg_petgtransparentorange_1000_175_p` | `sunlu_petg_transparentorange_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Orange::PETG::1000::1.75::plastic`  |
+| `sunlu_petg_petgtransparentpurple_1000_175_p` | `sunlu_petg_transparentpurple_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Purple::PETG::1000::1.75::plastic`  |
+| `sunlu_petg_petgtransparentred_1000_175_p`    | `sunlu_petg_transparentred_1000_175_p`    | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Red::PETG::1000::1.75::plastic`     |
+| `sunlu_petg_petgtransparentyellow_1000_175_p` | `sunlu_petg_transparentyellow_1000_175_p` | `sunlu.json::Sunlu::PETG {color_name}::PETG Transparent Yellow::PETG::1000::1.75::plastic`  |
+| `sunlu_petg_petgwhite_1000_175_p`             | `sunlu_petg_white_1000_175_p`             | `sunlu.json::Sunlu::PETG {color_name}::PETG White::PETG::1000::1.75::plastic`               |
+| `sunlu_petg_petgyellow_1000_175_p`            | `sunlu_petg_yellow_1000_175_p`            | `sunlu.json::Sunlu::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic`              |
+| `sunlu_pla_pla-metaapplegreen_1000_175_p`     | `sunlu_pla_metaapplegreen_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Apple Green::PLA::1000::1.75::plastic`  |
+| `sunlu_pla_pla-metablack_1000_175_p`          | `sunlu_pla_metablack_1000_175_p`          | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Black::PLA::1000::1.75::plastic`        |
+| `sunlu_pla_pla-metacherryred_1000_175_p`      | `sunlu_pla_metacherryred_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cherry Red::PLA::1000::1.75::plastic`   |
+| `sunlu_pla_pla-metachocolate_1000_175_p`      | `sunlu_pla_metachocolate_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Chocolate::PLA::1000::1.75::plastic`    |
+| `sunlu_pla_pla-metacreamwhite_1000_175_p`     | `sunlu_pla_metacreamwhite_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Cream White::PLA::1000::1.75::plastic`  |
+| `sunlu_pla_pla-metagrey_1000_175_p`           | `sunlu_pla_metagrey_1000_175_p`           | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Grey::PLA::1000::1.75::plastic`         |
+| `sunlu_pla_pla-metaiceblue_1000_175_p`        | `sunlu_pla_metaiceblue_1000_175_p`        | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Ice Blue::PLA::1000::1.75::plastic`     |
+| `sunlu_pla_pla-metalemonyellow_1000_175_p`    | `sunlu_pla_metalemonyellow_1000_175_p`    | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Lemon Yellow::PLA::1000::1.75::plastic` |
+| `sunlu_pla_pla-metamintgreen_1000_175_p`      | `sunlu_pla_metamintgreen_1000_175_p`      | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Mint Green::PLA::1000::1.75::plastic`   |
+| `sunlu_pla_pla-metaolivegreen_1000_175_p`     | `sunlu_pla_metaolivegreen_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Olive Green::PLA::1000::1.75::plastic`  |
+| `sunlu_pla_pla-metasakurapink_1000_175_p`     | `sunlu_pla_metasakurapink_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sakura Pink::PLA::1000::1.75::plastic`  |
+| `sunlu_pla_pla-metaskyblue_1000_175_p`        | `sunlu_pla_metaskyblue_1000_175_p`        | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sky Blue::PLA::1000::1.75::plastic`     |
+| `sunlu_pla_pla-metasunnyorange_1000_175_p`    | `sunlu_pla_metasunnyorange_1000_175_p`    | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Sunny Orange::PLA::1000::1.75::plastic` |
+| `sunlu_pla_pla-metataropurple_1000_175_p`     | `sunlu_pla_metataropurple_1000_175_p`     | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta Taro Purple::PLA::1000::1.75::plastic`  |
+| `sunlu_pla_pla-metawhite_1000_175_p`          | `sunlu_pla_metawhite_1000_175_p`          | `sunlu.json::Sunlu::PLA-Meta {color_name}::PLA-Meta White::PLA::1000::1.75::plastic`        |
+| `sunlu_pla_plablack_1000_175_p`               | `sunlu_pla_black_1000_175_p`              | `sunlu.json::Sunlu::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic`                  |
+| `sunlu_pla_plagrey_1000_175_p`                | `sunlu_pla_grey_1000_175_p`               | `sunlu.json::Sunlu::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic`                   |
+| `sunlu_pla_plared_1000_175_p`                 | `sunlu_pla_red_1000_175_p`                | `sunlu.json::Sunlu::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic`                    |
+| `sunlu_pla_plasunnyorange_1000_175_p`         | `sunlu_pla_sunnyorange_1000_175_p`        | `sunlu.json::Sunlu::PLA {color_name}::PLA Sunny Orange::PLA::1000::1.75::plastic`           |
+| `sunlu_pla_plawhite_1000_175_p`               | `sunlu_pla_white_1000_175_p`              | `sunlu.json::Sunlu::PLA {color_name}::PLA White::PLA::1000::1.75::plastic`                  |
+| `sunlu_tpu_tpusilkblack_1000_175_p`           | `sunlu_tpu_silkblack_1000_175_p`          | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Black::TPU::1000::1.75::plastic`        |
+| `sunlu_tpu_tpusilkburgundy_1000_175_p`        | `sunlu_tpu_silkburgundy_1000_175_p`       | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Burgundy::TPU::1000::1.75::plastic`     |
+| `sunlu_tpu_tpusilkcreamwhite_1000_175_p`      | `sunlu_tpu_silkcreamwhite_1000_175_p`     | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Cream White::TPU::1000::1.75::plastic`  |
+| `sunlu_tpu_tpusilkdarkblue_1000_175_p`        | `sunlu_tpu_silkdarkblue_1000_175_p`       | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Dark Blue::TPU::1000::1.75::plastic`    |
+| `sunlu_tpu_tpusilklightblue_1000_175_p`       | `sunlu_tpu_silklightblue_1000_175_p`      | `sunlu.json::Sunlu::TPU Silk {color_name}::TPU Silk Light Blue::TPU::1000::1.75::plastic`   |
 
 ## Per-group decisions and unresolved metadata
 

@@ -20,13 +20,13 @@
   },
   "bindings": {
     "sirayatech_petg-cf_cfhf-black_1000_175_p": {
-      "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF - Black::PETG-CF::1000::1.75::plastic::False",
+      "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF - Black::PETG-CF::1000::1.75::plastic",
       "source_color": "HF - Black",
       "line": "cf",
       "color": "hf black"
     },
     "sirayatech_petg-cf_cfhfblack_1000_175_p": {
-      "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF Black::PETG-CF::1000::1.75::plastic::False",
+      "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF Black::PETG-CF::1000::1.75::plastic",
       "source_color": "HF Black",
       "line": "cf",
       "color": "hf black"
@@ -54,7 +54,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -80,7 +79,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF - Black::PETG-CF::1000::1.75::plastic::False",
+          "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF - Black::PETG-CF::1000::1.75::plastic",
           "template": "Cf {color_name}",
           "source_color": "HF - Black",
           "source_line": "Cf",
@@ -104,7 +103,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -130,7 +128,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF Black::PETG-CF::1000::1.75::plastic::False",
+          "key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF Black::PETG-CF::1000::1.75::plastic",
           "template": "Cf {color_name}",
           "source_color": "HF Black",
           "source_line": "Cf",
@@ -192,7 +190,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sirayatech-owner-closure.json",
       "source": "4b49c7f3ae9205ab2e4b97a9cc200fb60b03ca16",
-      "retired_key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF Black::PETG-CF::1000::1.75::plastic::False"
+      "retired_key": "sirayatech.json::Siraya Tech::Cf {color_name}::Cf HF Black::PETG-CF::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

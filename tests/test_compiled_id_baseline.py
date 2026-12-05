@@ -163,7 +163,7 @@ def test_simulated_id_change_fails():
         (filaments_dir / "branda.json").write_text(json.dumps(fil_data), encoding="utf-8")
 
         ckey = make_canonical_identity_key(
-            "branda.json", "BrandA", "PLA {color_name}", "PLA Red", "PLA", 1000, 1.75, None, False
+            "branda.json", "BrandA", "PLA {color_name}", "PLA Red", "PLA", 1000, 1.75, None
         )
         baseline_payload = {
             "version": 1,
@@ -186,7 +186,7 @@ def test_simulated_missing_variant_fails():
         filaments_dir.mkdir()
         baseline_file = tmp_path / "baseline.json"
 
-        missing_ckey = "deleted.json::BrandX::PLA {color_name}::PLA Blue::PLA::1000::1.75::None::False"
+        missing_ckey = "deleted.json::BrandX::PLA {color_name}::PLA Blue::PLA::1000::1.75::None"
         baseline_payload = {
             "version": 1,
             "count": 1,
@@ -989,7 +989,7 @@ def test_regression_phantom_id_added_only_to_head_baseline_fails(tmp_path):
 
     # HEAD baseline is tampered to add a phantom entry not in source
     base_data = json.loads(base_file.read_text(encoding="utf-8"))
-    base_data["manifest"]["phantom.json::BrandA::PLA {color_name}::PLA Phantom::PLA::1000::1.75::None::False"] = "branda_pla_plaphantom_1000_175_n"
+    base_data["manifest"]["phantom.json::BrandA::PLA {color_name}::PLA Phantom::PLA::1000::1.75::None"] = "branda_pla_plaphantom_1000_175_n"
     base_data["count"] = len(base_data["manifest"])
     head_file.write_text(json.dumps(base_data), encoding="utf-8")
 

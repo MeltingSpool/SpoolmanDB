@@ -241,7 +241,6 @@ def audit_package_weights(fil: Dict[str, Any], fname: str, mfr: str) -> List[Aud
         if isinstance(w_obj, dict):
             w = w_obj.get("weight")
             sw = w_obj.get("spool_weight")
-            is_refill = w_obj.get("spool_type") == "refill"
 
             if w is not None and isinstance(w, (int, float)):
                 if w <= 0:
@@ -274,7 +273,7 @@ def audit_package_weights(fil: Dict[str, Any], fname: str, mfr: str) -> List[Aud
                             reason=f"Spool tare weight cannot be negative (found {sw}g)",
                         )
                     )
-                elif sw == 0 and not is_refill:
+                elif sw == 0 and not w_obj.get("spool_type") == "refill":
                     findings.append(
                         AuditFinding(
                             severity="HIGH",

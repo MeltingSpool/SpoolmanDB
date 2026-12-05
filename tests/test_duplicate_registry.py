@@ -11,8 +11,8 @@ from scripts.compile_id_baseline import (
 )
 
 
-def key(template, name, *, weight=1000, diameter=1.75, spool="plastic", refill=False):
-    return make_canonical_identity_key("acme.json", "Acme", template, name, "PETG", weight, diameter, spool, refill)
+def key(template, name, *, weight=1000, diameter=1.75, spool="plastic"):
+    return make_canonical_identity_key("acme.json", "Acme", template, name, "PETG", weight, diameter, spool)
 
 
 OLD_KEY = key("Acme PETG {color_name}", "Acme PETG Grey")
@@ -74,7 +74,7 @@ def test_new_replacement_id_is_rejected():
     key("PETG {color_name}", "PETG Gray", weight=500),
     key("PETG {color_name}", "PETG Gray", diameter=2.85),
     key("PETG {color_name}", "PETG Gray", spool="cardboard"),
-    key("PETG {color_name}", "PETG Gray", spool=None, refill=True),
+    key("PETG {color_name}", "PETG Gray", spool="refill"),
 ])
 def test_cross_identity_mapping_fails(replacement):
     errors, _, _ = check(historical={OLD_KEY: OLD, replacement: KEEP}, current={replacement: KEEP}, enrolled={replacement: KEEP})

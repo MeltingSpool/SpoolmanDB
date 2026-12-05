@@ -20,13 +20,13 @@
   },
   "bindings": {
     "inland_pla_plabasicgray_1000_175_c": {
-      "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Gray::PLA::1000::1.75::cardboard::False",
+      "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Gray::PLA::1000::1.75::cardboard",
       "source_color": "Gray",
       "line": "basic",
       "color": "gray"
     },
     "inland_pla_plabasicgrey_1000_175_c": {
-      "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::cardboard::False",
+      "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::cardboard",
       "source_color": "Grey",
       "line": "basic",
       "color": "gray"
@@ -65,7 +65,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -85,7 +84,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Gray::PLA::1000::1.75::cardboard::False",
+          "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Gray::PLA::1000::1.75::cardboard",
           "template": "PLA Basic {color_name}",
           "source_color": "Gray",
           "source_line": "PLA Basic",
@@ -109,7 +108,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "585B69",
           "color_hexes": null,
@@ -129,7 +127,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::cardboard::False",
+          "key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::cardboard",
           "template": "PLA Basic {color_name}",
           "source_color": "Grey",
           "source_line": "PLA Basic",
@@ -196,7 +194,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-inland-owner-closure.json",
       "source": "0711f8ed70c36510968daefc2ee0bb9d7b9f35c4",
-      "retired_key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::cardboard::False"
+      "retired_key": "inland.json::Inland::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

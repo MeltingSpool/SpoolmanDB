@@ -47,49 +47,49 @@
   },
   "bindings": {
     "arianeplast_pla_plagray_2300_175_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::1.75::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagrey_2300_175_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::1.75::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagray_1000_285_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::2.85::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::2.85::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagrey_1000_285_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::2.85::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::2.85::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagray_1000_175_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::1.75::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagrey_1000_175_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::1.75::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagray_2300_285_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::2.85::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::2.85::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "arianeplast_pla_plagrey_2300_285_p": {
-      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::2.85::plastic::False",
+      "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::2.85::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
@@ -158,7 +158,6 @@
           "weight": 2300.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "545F67",
           "color_hexes": null,
@@ -184,7 +183,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::1.75::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -208,7 +207,6 @@
           "weight": 2300.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -234,7 +232,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::1.75::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -314,7 +312,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "545F67",
           "color_hexes": null,
@@ -340,7 +337,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::2.85::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -364,7 +361,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "808080",
           "color_hexes": null,
@@ -390,7 +386,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::2.85::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -470,7 +466,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "545F67",
           "color_hexes": null,
@@ -496,7 +491,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::1.75::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -520,7 +515,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -546,7 +540,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::1.75::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::1000.0::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -626,7 +620,6 @@
           "weight": 2300.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "545F67",
           "color_hexes": null,
@@ -652,7 +645,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::2.85::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -676,7 +669,6 @@
           "weight": 2300.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "808080",
           "color_hexes": null,
@@ -702,7 +694,7 @@
           "country_of_origin": "FR",
           "sds_url": null,
           "tds_url": null,
-          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::2.85::plastic::False",
+          "key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Grey::PLA::2300.0::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -769,28 +761,28 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-arianeplast-owner-closure.json",
       "source": "96a2d8de70abf79495c5daaef4f5d38d576e5115",
-      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::1.75::plastic::False"
+      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::1.75::plastic"
     },
     "arianeplast_pla_plagray_1000_285_p": {
       "replaced_by": "arianeplast_pla_plagrey_1000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-arianeplast-owner-closure.json",
       "source": "96a2d8de70abf79495c5daaef4f5d38d576e5115",
-      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::2.85::plastic::False"
+      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::2.85::plastic"
     },
     "arianeplast_pla_plagray_1000_175_p": {
       "replaced_by": "arianeplast_pla_plagrey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-arianeplast-owner-closure.json",
       "source": "96a2d8de70abf79495c5daaef4f5d38d576e5115",
-      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::1.75::plastic::False"
+      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::1000.0::1.75::plastic"
     },
     "arianeplast_pla_plagray_2300_285_p": {
       "replaced_by": "arianeplast_pla_plagrey_2300_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-arianeplast-owner-closure.json",
       "source": "96a2d8de70abf79495c5daaef4f5d38d576e5115",
-      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::2.85::plastic::False"
+      "retired_key": "arianeplast.json::Arianeplast::PLA {color_name}::PLA Gray::PLA::2300.0::2.85::plastic"
     }
   },
   "identifier_transfers": [],

@@ -6,7 +6,7 @@ from scripts.lib import duplicate_catalog as catalog
 
 def key(template, color, material="PLA", spool="plastic", weight=1000):
     return "::".join(("acme.json", "Acme", template, template.format(color_name=color),
-                      material, str(weight), "1.75", spool, "False"))
+                      material, str(weight), "1.75", spool))
 
 
 @pytest.mark.parametrize("label,left,lc,right,rc,material,weight,line,color", [

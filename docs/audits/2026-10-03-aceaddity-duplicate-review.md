@@ -16,10 +16,10 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                     | Survivor                                    | Original baseline key                                                                                        |
 | ---------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| `aceaddity_pla_matteplagooseyellow_1000_175_p` | `aceaddity_pla_mattegooseyellow_1000_175_p` | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Goose Yellow::PLA::1000::1.75::plastic::False` |
-| `aceaddity_pla_matteplalightpink_1000_175_p`   | `aceaddity_pla_mattelightpink_1000_175_p`   | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Light Pink::PLA::1000::1.75::plastic::False`   |
-| `aceaddity_pla_matteplapinkblue_1000_175_p`    | `aceaddity_pla_mattepinkblue_1000_175_p`    | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Pink Blue::PLA::1000::1.75::plastic::False`    |
-| `aceaddity_pla_matteplawatergreen_1000_175_p`  | `aceaddity_pla_mattewatergreen_1000_175_p`  | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Water Green::PLA::1000::1.75::plastic::False`  |
+| `aceaddity_pla_matteplagooseyellow_1000_175_p` | `aceaddity_pla_mattegooseyellow_1000_175_p` | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Goose Yellow::PLA::1000::1.75::plastic` |
+| `aceaddity_pla_matteplalightpink_1000_175_p`   | `aceaddity_pla_mattelightpink_1000_175_p`   | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Light Pink::PLA::1000::1.75::plastic`   |
+| `aceaddity_pla_matteplapinkblue_1000_175_p`    | `aceaddity_pla_mattepinkblue_1000_175_p`    | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Pink Blue::PLA::1000::1.75::plastic`    |
+| `aceaddity_pla_matteplawatergreen_1000_175_p`  | `aceaddity_pla_mattewatergreen_1000_175_p`  | `aceaddity.json::Aceaddity::Matte PLA {color_name}::Matte PLA Water Green::PLA::1000::1.75::plastic`  |
 
 ## Per-group decisions and unresolved metadata
 

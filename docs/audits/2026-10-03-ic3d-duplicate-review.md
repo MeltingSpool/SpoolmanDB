@@ -21,20 +21,20 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                           | Survivor                         | Original baseline key                                                                        |
 | ------------------------------------ | -------------------------------- | -------------------------------------------------------------------------------------------- |
-| `ic3d_abs_ic3dabsblack_1000_175_p`   | `ic3d_abs_absblack_1000_175_p`   | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Black::ABS::1000::1.75::plastic::False`    |
-| `ic3d_abs_ic3dabsblue_1000_175_p`    | `ic3d_abs_absblue_1000_175_p`    | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Blue::ABS::1000::1.75::plastic::False`     |
-| `ic3d_abs_ic3dabsgray_1000_175_p`    | `ic3d_abs_absgrey_1000_175_p`    | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Gray::ABS::1000::1.75::plastic::False`     |
-| `ic3d_abs_ic3dabswhite_1000_175_p`   | `ic3d_abs_abswhite_1000_175_p`   | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS White::ABS::1000::1.75::plastic::False`    |
-| `ic3d_petg_ic3dpetgblack_1000_175_p` | `ic3d_petg_petgblack_1000_175_p` | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Black::PETG::1000::1.75::plastic::False` |
-| `ic3d_petg_ic3dpetgblue_1000_175_p`  | `ic3d_petg_petgblue_1000_175_p`  | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Blue::PETG::1000::1.75::plastic::False`  |
-| `ic3d_petg_ic3dpetggray_1000_175_p`  | `ic3d_petg_petggrey_1000_175_p`  | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Gray::PETG::1000::1.75::plastic::False`  |
-| `ic3d_petg_ic3dpetgred_1000_175_p`   | `ic3d_petg_petgred_1000_175_p`   | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Red::PETG::1000::1.75::plastic::False`   |
-| `ic3d_petg_ic3dpetgwhite_1000_175_p` | `ic3d_petg_petgwhite_1000_175_p` | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG White::PETG::1000::1.75::plastic::False` |
-| `ic3d_pla_ic3dplablack_1000_175_p`   | `ic3d_pla_plablack_1000_175_p`   | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Black::PLA::1000::1.75::plastic::False`    |
-| `ic3d_pla_ic3dplablue_1000_175_p`    | `ic3d_pla_plablue_1000_175_p`    | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Blue::PLA::1000::1.75::plastic::False`     |
-| `ic3d_pla_ic3dplagray_1000_175_p`    | `ic3d_pla_plagrey_1000_175_p`    | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Gray::PLA::1000::1.75::plastic::False`     |
-| `ic3d_pla_ic3dplared_1000_175_p`     | `ic3d_pla_plared_1000_175_p`     | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Red::PLA::1000::1.75::plastic::False`      |
-| `ic3d_pla_ic3dplawhite_1000_175_p`   | `ic3d_pla_plawhite_1000_175_p`   | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA White::PLA::1000::1.75::plastic::False`    |
+| `ic3d_abs_ic3dabsblack_1000_175_p`   | `ic3d_abs_absblack_1000_175_p`   | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Black::ABS::1000::1.75::plastic`    |
+| `ic3d_abs_ic3dabsblue_1000_175_p`    | `ic3d_abs_absblue_1000_175_p`    | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Blue::ABS::1000::1.75::plastic`     |
+| `ic3d_abs_ic3dabsgray_1000_175_p`    | `ic3d_abs_absgrey_1000_175_p`    | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS Gray::ABS::1000::1.75::plastic`     |
+| `ic3d_abs_ic3dabswhite_1000_175_p`   | `ic3d_abs_abswhite_1000_175_p`   | `ic3d.json::IC3D::IC3D ABS {color_name}::IC3D ABS White::ABS::1000::1.75::plastic`    |
+| `ic3d_petg_ic3dpetgblack_1000_175_p` | `ic3d_petg_petgblack_1000_175_p` | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Black::PETG::1000::1.75::plastic` |
+| `ic3d_petg_ic3dpetgblue_1000_175_p`  | `ic3d_petg_petgblue_1000_175_p`  | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Blue::PETG::1000::1.75::plastic`  |
+| `ic3d_petg_ic3dpetggray_1000_175_p`  | `ic3d_petg_petggrey_1000_175_p`  | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Gray::PETG::1000::1.75::plastic`  |
+| `ic3d_petg_ic3dpetgred_1000_175_p`   | `ic3d_petg_petgred_1000_175_p`   | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG Red::PETG::1000::1.75::plastic`   |
+| `ic3d_petg_ic3dpetgwhite_1000_175_p` | `ic3d_petg_petgwhite_1000_175_p` | `ic3d.json::IC3D::IC3D PETG {color_name}::IC3D PETG White::PETG::1000::1.75::plastic` |
+| `ic3d_pla_ic3dplablack_1000_175_p`   | `ic3d_pla_plablack_1000_175_p`   | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Black::PLA::1000::1.75::plastic`    |
+| `ic3d_pla_ic3dplablue_1000_175_p`    | `ic3d_pla_plablue_1000_175_p`    | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Blue::PLA::1000::1.75::plastic`     |
+| `ic3d_pla_ic3dplagray_1000_175_p`    | `ic3d_pla_plagrey_1000_175_p`    | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Gray::PLA::1000::1.75::plastic`     |
+| `ic3d_pla_ic3dplared_1000_175_p`     | `ic3d_pla_plared_1000_175_p`     | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA Red::PLA::1000::1.75::plastic`      |
+| `ic3d_pla_ic3dplawhite_1000_175_p`   | `ic3d_pla_plawhite_1000_175_p`   | `ic3d.json::IC3D::IC3D PLA {color_name}::IC3D PLA White::PLA::1000::1.75::plastic`    |
 
 ## Per-group decisions and unresolved metadata
 

@@ -20,7 +20,7 @@
   },
   "bindings": {
     "conjure_pla_plasilkdualblackred_1000_175_p": {
-      "key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic::False",
+      "key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic",
       "source_color": "Dual Black Red",
       "line": "silk dual",
       "color": "black red",
@@ -42,11 +42,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "conjure.json::Conjure::Silk Dual {color_name}::Silk Dual Black Red::PLA::1000::1.75::plastic::False",
+      "anchor_key": "conjure.json::Conjure::Silk Dual {color_name}::Silk Dual Black Red::PLA::1000::1.75::plastic",
       "anchor_source_color": "Black Red"
     },
     "conjure_pla_silkdualblackred_1000_175_p": {
-      "key": "conjure.json::Conjure::Silk Dual {color_name}::Silk Dual Black Red::PLA::1000::1.75::plastic::False",
+      "key": "conjure.json::Conjure::Silk Dual {color_name}::Silk Dual Black Red::PLA::1000::1.75::plastic",
       "source_color": "Black Red",
       "line": "silk dual",
       "color": "black red",
@@ -68,7 +68,7 @@
           "token": "red"
         }
       ],
-      "anchor_key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic::False",
+      "anchor_key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic",
       "anchor_source_color": "Dual Black Red"
     }
   },
@@ -96,7 +96,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -122,7 +121,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic::False",
+          "key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic",
           "template": "PLA Silk {color_name}",
           "source_color": "Dual Black Red",
           "source_line": "PLA Silk",
@@ -146,7 +145,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -172,7 +170,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "conjure.json::Conjure::Silk Dual {color_name}::Silk Dual Black Red::PLA::1000::1.75::plastic::False",
+          "key": "conjure.json::Conjure::Silk Dual {color_name}::Silk Dual Black Red::PLA::1000::1.75::plastic",
           "template": "Silk Dual {color_name}",
           "source_color": "Black Red",
           "source_line": "Silk Dual",
@@ -210,7 +208,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-conjure-line-color-review.json",
       "source": "623b876632b04fe963cb375535d495dc4591221b",
-      "retired_key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic::False"
+      "retired_key": "conjure.json::Conjure::PLA Silk {color_name}::PLA Silk Dual Black Red::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

@@ -29,25 +29,25 @@
   },
   "bindings": {
     "creality_pla_plagray_1000_175_r": {
-      "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::None::True",
+      "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::refill",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "creality_pla_plagrey_1000_175_r": {
-      "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::None::True",
+      "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::refill",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "creality_pla_plagray_1000_175_p": {
-      "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False",
+      "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "creality_pla_plagrey_1000_175_p": {
-      "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False",
+      "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
@@ -75,7 +75,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": true,
           "diameter": 1.75,
           "color_hex": "959FA1",
           "color_hexes": null,
@@ -101,7 +100,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::None::True",
+          "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::refill",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -125,7 +124,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": true,
           "diameter": 1.75,
           "color_hex": "ACB1BA",
           "color_hexes": null,
@@ -151,7 +149,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::None::True",
+          "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::refill",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -231,7 +229,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "959FA1",
           "color_hexes": null,
@@ -257,7 +254,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False",
+          "key": "creality.json::Creality::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -281,7 +278,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ACB1BA",
           "color_hexes": null,
@@ -307,7 +303,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False",
+          "key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -374,14 +370,14 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-creality-owner-closure.json",
       "source": "62c612f97023c962d51da345e1267b9c530094c9",
-      "retired_key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::None::True"
+      "retired_key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::refill"
     },
     "creality_pla_plagrey_1000_175_p": {
       "replaced_by": "creality_pla_plagray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-creality-owner-closure.json",
       "source": "62c612f97023c962d51da345e1267b9c530094c9",
-      "retired_key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "creality.json::Creality::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

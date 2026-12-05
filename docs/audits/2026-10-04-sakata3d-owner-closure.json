@@ -128,157 +128,157 @@
   },
   "bindings": {
     "sakata3d_abs_abs-enatural_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Natural::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Natural::ABS::1000::1.75::cardboard",
       "source_color": "Natural",
       "line": "e",
       "color": "natural"
     },
     "sakata3d_abs_absenatural_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Natural::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Natural::ABS::1000::1.75::cardboard",
       "source_color": "E Natural",
       "line": "e",
       "color": "natural"
     },
     "sakata3d_abs_abs-ered_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Red::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Red::ABS::1000::1.75::cardboard",
       "source_color": "Red",
       "line": "e",
       "color": "red"
     },
     "sakata3d_abs_absered_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Red::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Red::ABS::1000::1.75::cardboard",
       "source_color": "E Red",
       "line": "e",
       "color": "red"
     },
     "sakata3d_abs_abs-elightblue_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Light Blue::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Light Blue::ABS::1000::1.75::cardboard",
       "source_color": "Light Blue",
       "line": "e",
       "color": "light blue"
     },
     "sakata3d_abs_abselightblue_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Light Blue::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Light Blue::ABS::1000::1.75::cardboard",
       "source_color": "E Light Blue",
       "line": "e",
       "color": "light blue"
     },
     "sakata3d_abs_abs-esilver_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Silver::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Silver::ABS::1000::1.75::cardboard",
       "source_color": "Silver",
       "line": "e",
       "color": "silver"
     },
     "sakata3d_abs_absesilver_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Silver::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Silver::ABS::1000::1.75::cardboard",
       "source_color": "E Silver",
       "line": "e",
       "color": "silver"
     },
     "sakata3d_abs_abs-egrey_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Grey::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Grey::ABS::1000::1.75::cardboard",
       "source_color": "Grey",
       "line": "e",
       "color": "gray"
     },
     "sakata3d_abs_absegrey_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Grey::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Grey::ABS::1000::1.75::cardboard",
       "source_color": "E Grey",
       "line": "e",
       "color": "gray"
     },
     "sakata3d_abs_abs-epurple_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Purple::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Purple::ABS::1000::1.75::cardboard",
       "source_color": "Purple",
       "line": "e",
       "color": "purple"
     },
     "sakata3d_abs_absepurple_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Purple::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Purple::ABS::1000::1.75::cardboard",
       "source_color": "E Purple",
       "line": "e",
       "color": "purple"
     },
     "sakata3d_abs_abs-eyellow_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Yellow::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Yellow::ABS::1000::1.75::cardboard",
       "source_color": "Yellow",
       "line": "e",
       "color": "yellow"
     },
     "sakata3d_abs_abseyellow_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Yellow::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Yellow::ABS::1000::1.75::cardboard",
       "source_color": "E Yellow",
       "line": "e",
       "color": "yellow"
     },
     "sakata3d_abs_abs-eblue_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Blue::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Blue::ABS::1000::1.75::cardboard",
       "source_color": "Blue",
       "line": "e",
       "color": "blue"
     },
     "sakata3d_abs_abseblue_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Blue::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Blue::ABS::1000::1.75::cardboard",
       "source_color": "E Blue",
       "line": "e",
       "color": "blue"
     },
     "sakata3d_abs_abs-etile_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Tile::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Tile::ABS::1000::1.75::cardboard",
       "source_color": "Tile",
       "line": "e",
       "color": "tile"
     },
     "sakata3d_abs_absetile_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E TILE::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E TILE::ABS::1000::1.75::cardboard",
       "source_color": "E TILE",
       "line": "e",
       "color": "tile"
     },
     "sakata3d_abs_abs-egreen_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Green::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Green::ABS::1000::1.75::cardboard",
       "source_color": "Green",
       "line": "e",
       "color": "green"
     },
     "sakata3d_abs_absegreen_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Green::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Green::ABS::1000::1.75::cardboard",
       "source_color": "E Green",
       "line": "e",
       "color": "green"
     },
     "sakata3d_abs_abs-ewhite_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E White::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E White::ABS::1000::1.75::cardboard",
       "source_color": "White",
       "line": "e",
       "color": "white"
     },
     "sakata3d_abs_absewhite_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E White::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E White::ABS::1000::1.75::cardboard",
       "source_color": "E White",
       "line": "e",
       "color": "white"
     },
     "sakata3d_abs_abs-ecaramel_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Caramel::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Caramel::ABS::1000::1.75::cardboard",
       "source_color": "Caramel",
       "line": "e",
       "color": "caramel"
     },
     "sakata3d_abs_absecaramel_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Caramel::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Caramel::ABS::1000::1.75::cardboard",
       "source_color": "E Caramel",
       "line": "e",
       "color": "caramel"
     },
     "sakata3d_abs_abs-eblack_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Black::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Black::ABS::1000::1.75::cardboard",
       "source_color": "Black",
       "line": "e",
       "color": "black"
     },
     "sakata3d_abs_abseblack_1000_175_c": {
-      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Black::ABS::1000::1.75::cardboard::False",
+      "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Black::ABS::1000::1.75::cardboard",
       "source_color": "E Black",
       "line": "e",
       "color": "black"
@@ -320,7 +320,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F1F0EA",
           "color_hexes": null,
@@ -346,7 +345,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Natural::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Natural::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Natural",
           "source_line": "ABS-E",
@@ -370,7 +369,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F2EFE9",
           "color_hexes": null,
@@ -396,7 +394,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Natural::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Natural::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Natural",
           "source_line": "ABS",
@@ -514,7 +512,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "CB2821",
           "color_hexes": null,
@@ -540,7 +537,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Red::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Red::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Red",
           "source_line": "ABS-E",
@@ -564,7 +561,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E72F1D",
           "color_hexes": null,
@@ -590,7 +586,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Red::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Red::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Red",
           "source_line": "ABS",
@@ -704,7 +700,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A93B0",
           "color_hexes": null,
@@ -730,7 +725,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Light Blue::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Light Blue::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Light Blue",
           "source_line": "ABS-E",
@@ -754,7 +749,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "40B6E4",
           "color_hexes": null,
@@ -780,7 +774,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Light Blue::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Light Blue::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Light Blue",
           "source_line": "ABS",
@@ -894,7 +888,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "8C9196",
           "color_hexes": null,
@@ -920,7 +913,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Silver::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Silver::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Silver",
           "source_line": "ABS-E",
@@ -944,7 +937,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "CACACA",
           "color_hexes": null,
@@ -970,7 +962,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Silver::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Silver::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Silver",
           "source_line": "ABS",
@@ -1084,7 +1076,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9DA3A6",
           "color_hexes": null,
@@ -1110,7 +1101,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Grey::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Grey::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Grey",
           "source_line": "ABS-E",
@@ -1134,7 +1125,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "B8BAB8",
           "color_hexes": null,
@@ -1160,7 +1150,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Grey::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Grey::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Grey",
           "source_line": "ABS",
@@ -1274,7 +1264,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6D6680",
           "color_hexes": null,
@@ -1300,7 +1289,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Purple::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Purple::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Purple",
           "source_line": "ABS-E",
@@ -1324,7 +1313,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A67DFF",
           "color_hexes": null,
@@ -1350,7 +1338,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Purple::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Purple::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Purple",
           "source_line": "ABS",
@@ -1464,7 +1452,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FAD201",
           "color_hexes": null,
@@ -1490,7 +1477,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Yellow::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Yellow::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Yellow",
           "source_line": "ABS-E",
@@ -1514,7 +1501,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FBE200",
           "color_hexes": null,
@@ -1540,7 +1526,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Yellow::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Yellow::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Yellow",
           "source_line": "ABS",
@@ -1654,7 +1640,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "1E2460",
           "color_hexes": null,
@@ -1680,7 +1665,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Blue::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Blue::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Blue",
           "source_line": "ABS-E",
@@ -1704,7 +1689,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2E56F1",
           "color_hexes": null,
@@ -1730,7 +1714,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Blue::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Blue::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Blue",
           "source_line": "ABS",
@@ -1844,7 +1828,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D05D28",
           "color_hexes": null,
@@ -1870,7 +1853,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Tile::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Tile::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Tile",
           "source_line": "ABS-E",
@@ -1894,7 +1877,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A54830",
           "color_hexes": null,
@@ -1920,7 +1902,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E TILE::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E TILE::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E TILE",
           "source_line": "ABS",
@@ -2034,7 +2016,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "57A639",
           "color_hexes": null,
@@ -2060,7 +2041,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Green::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Green::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Green",
           "source_line": "ABS-E",
@@ -2084,7 +2065,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "41A840",
           "color_hexes": null,
@@ -2110,7 +2090,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Green::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Green::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Green",
           "source_line": "ABS",
@@ -2224,7 +2204,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F6F6F6",
           "color_hexes": null,
@@ -2250,7 +2229,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E White::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E White::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "White",
           "source_line": "ABS-E",
@@ -2274,7 +2253,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2300,7 +2278,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E White::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E White::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E White",
           "source_line": "ABS",
@@ -2414,7 +2392,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "755847",
           "color_hexes": null,
@@ -2440,7 +2417,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Caramel::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Caramel::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Caramel",
           "source_line": "ABS-E",
@@ -2464,7 +2441,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D8BA64",
           "color_hexes": null,
@@ -2490,7 +2466,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Caramel::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Caramel::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Caramel",
           "source_line": "ABS",
@@ -2604,7 +2580,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "211F20",
           "color_hexes": null,
@@ -2630,7 +2605,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Black::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS-E {color_name}::ABS-E Black::ABS::1000::1.75::cardboard",
           "template": "ABS-E {color_name}",
           "source_color": "Black",
           "source_line": "ABS-E",
@@ -2654,7 +2629,6 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -2680,7 +2654,7 @@
           "country_of_origin": "ES",
           "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
           "tds_url": "https://sakata3d.com/es/content/21-abs-e",
-          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Black::ABS::1000::1.75::cardboard::False",
+          "key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Black::ABS::1000::1.75::cardboard",
           "template": "ABS {color_name}",
           "source_color": "E Black",
           "source_line": "ABS",
@@ -2767,91 +2741,91 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Natural::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Natural::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absered_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-ered_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Red::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Red::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_abselightblue_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-elightblue_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Light Blue::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Light Blue::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absesilver_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-esilver_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Silver::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Silver::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absegrey_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-egrey_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Grey::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Grey::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absepurple_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-epurple_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Purple::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Purple::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_abseyellow_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-eyellow_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Yellow::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Yellow::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_abseblue_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-eblue_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Blue::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Blue::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absetile_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-etile_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E TILE::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E TILE::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absegreen_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-egreen_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Green::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Green::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absewhite_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-ewhite_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E White::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E White::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_absecaramel_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-ecaramel_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Caramel::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Caramel::ABS::1000::1.75::cardboard"
     },
     "sakata3d_abs_abseblack_1000_175_c": {
       "replaced_by": "sakata3d_abs_abs-eblack_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sakata3d-owner-closure.json",
       "source": "af60d22b4d767f3c6e3f8ecf1b1dec0a03818ed5",
-      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Black::ABS::1000::1.75::cardboard::False"
+      "retired_key": "sakata3d.json::Sakata 3D::ABS {color_name}::ABS E Black::ABS::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

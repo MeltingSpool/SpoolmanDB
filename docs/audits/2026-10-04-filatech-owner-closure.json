@@ -83,97 +83,97 @@
   },
   "bindings": {
     "filatech_pla_plagray_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "filatech_pla_plagrey_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "filatech_abs_absdarkgreen(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Dark Green (Luminous)",
       "line": "ABS",
       "color": "dark green luminous"
     },
     "filatech_abs_absdarkgreenluminous_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::1000::1.75::plastic",
       "source_color": "Dark Green Luminous",
       "line": "ABS",
       "color": "dark green luminous"
     },
     "filatech_abs_absdarkyellow(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Dark Yellow (Luminous)",
       "line": "ABS",
       "color": "dark yellow luminous"
     },
     "filatech_abs_absdarkyellowluminous_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::1000::1.75::plastic",
       "source_color": "Dark Yellow Luminous",
       "line": "ABS",
       "color": "dark yellow luminous"
     },
     "filatech_abs_absdarkblue(luminous)_500_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::500::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::500::1.75::plastic",
       "source_color": "Dark Blue (Luminous)",
       "line": "ABS",
       "color": "dark blue luminous"
     },
     "filatech_abs_absdarkblueluminous_500_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::500::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::500::1.75::plastic",
       "source_color": "Dark Blue Luminous",
       "line": "ABS",
       "color": "dark blue luminous"
     },
     "filatech_pla_plagray_6000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::6000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::6000::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "filatech_pla_plagrey_6000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::6000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::6000::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "filatech_abs_absdarkblue(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Dark Blue (Luminous)",
       "line": "ABS",
       "color": "dark blue luminous"
     },
     "filatech_abs_absdarkblueluminous_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::1000::1.75::plastic",
       "source_color": "Dark Blue Luminous",
       "line": "ABS",
       "color": "dark blue luminous"
     },
     "filatech_abs_absdarkgreen(luminous)_500_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::500::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::500::1.75::plastic",
       "source_color": "Dark Green (Luminous)",
       "line": "ABS",
       "color": "dark green luminous"
     },
     "filatech_abs_absdarkgreenluminous_500_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::500::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::500::1.75::plastic",
       "source_color": "Dark Green Luminous",
       "line": "ABS",
       "color": "dark green luminous"
     },
     "filatech_abs_absdarkyellow(luminous)_500_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::500::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::500::1.75::plastic",
       "source_color": "Dark Yellow (Luminous)",
       "line": "ABS",
       "color": "dark yellow luminous"
     },
     "filatech_abs_absdarkyellowluminous_500_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::500::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::500::1.75::plastic",
       "source_color": "Dark Yellow Luminous",
       "line": "ABS",
       "color": "dark yellow luminous"
@@ -298,7 +298,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -326,7 +325,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -350,7 +349,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D6D7D8",
           "color_hexes": null,
@@ -376,7 +374,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -462,7 +460,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "06B100",
           "color_hexes": null,
@@ -488,7 +485,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Green (Luminous)",
           "source_line": "ABS",
@@ -512,7 +509,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "39ff14",
           "color_hexes": null,
@@ -541,7 +537,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Green Luminous",
           "source_line": "ABS",
@@ -632,7 +628,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FADB24",
           "color_hexes": null,
@@ -658,7 +653,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Yellow (Luminous)",
           "source_line": "ABS",
@@ -682,7 +677,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffff33",
           "color_hexes": null,
@@ -710,7 +704,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Yellow Luminous",
           "source_line": "ABS",
@@ -800,7 +794,6 @@
           "weight": 500,
           "spool_weight": 160,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0066D9",
           "color_hexes": null,
@@ -826,7 +819,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::500::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::500::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Blue (Luminous)",
           "source_line": "ABS",
@@ -850,7 +843,6 @@
           "weight": 500,
           "spool_weight": 160,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "1e90ff",
           "color_hexes": null,
@@ -879,7 +871,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::500::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::500::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Blue Luminous",
           "source_line": "ABS",
@@ -970,7 +962,6 @@
           "weight": 6000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -998,7 +989,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::6000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Gray::PLA::6000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -1022,7 +1013,6 @@
           "weight": 6000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D6D7D8",
           "color_hexes": null,
@@ -1048,7 +1038,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::6000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::6000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -1134,7 +1124,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0066D9",
           "color_hexes": null,
@@ -1160,7 +1149,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue (Luminous)::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Blue (Luminous)",
           "source_line": "ABS",
@@ -1184,7 +1173,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "1e90ff",
           "color_hexes": null,
@@ -1213,7 +1201,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Blue Luminous",
           "source_line": "ABS",
@@ -1304,7 +1292,6 @@
           "weight": 500,
           "spool_weight": 160,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "06B100",
           "color_hexes": null,
@@ -1330,7 +1317,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::500::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green (Luminous)::ABS::500::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Green (Luminous)",
           "source_line": "ABS",
@@ -1354,7 +1341,6 @@
           "weight": 500,
           "spool_weight": 160,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "39ff14",
           "color_hexes": null,
@@ -1383,7 +1369,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::500::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::500::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Green Luminous",
           "source_line": "ABS",
@@ -1474,7 +1460,6 @@
           "weight": 500,
           "spool_weight": 160,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FADB24",
           "color_hexes": null,
@@ -1500,7 +1485,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::500::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow (Luminous)::ABS::500::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Yellow (Luminous)",
           "source_line": "ABS",
@@ -1524,7 +1509,6 @@
           "weight": 500,
           "spool_weight": 160,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffff33",
           "color_hexes": null,
@@ -1552,7 +1536,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::500::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::500::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Dark Yellow Luminous",
           "source_line": "ABS",
@@ -1629,56 +1613,56 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic"
     },
     "filatech_abs_absdarkgreenluminous_1000_175_p": {
       "replaced_by": "filatech_abs_absdarkgreen(luminous)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::1000::1.75::plastic"
     },
     "filatech_abs_absdarkyellowluminous_1000_175_p": {
       "replaced_by": "filatech_abs_absdarkyellow(luminous)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::1000::1.75::plastic"
     },
     "filatech_abs_absdarkblueluminous_500_175_p": {
       "replaced_by": "filatech_abs_absdarkblue(luminous)_500_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::500::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::500::1.75::plastic"
     },
     "filatech_pla_plagrey_6000_175_p": {
       "replaced_by": "filatech_pla_plagray_6000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::6000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Grey::PLA::6000::1.75::plastic"
     },
     "filatech_abs_absdarkblueluminous_1000_175_p": {
       "replaced_by": "filatech_abs_absdarkblue(luminous)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Blue Luminous::ABS::1000::1.75::plastic"
     },
     "filatech_abs_absdarkgreenluminous_500_175_p": {
       "replaced_by": "filatech_abs_absdarkgreen(luminous)_500_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::500::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Green Luminous::ABS::500::1.75::plastic"
     },
     "filatech_abs_absdarkyellowluminous_500_175_p": {
       "replaced_by": "filatech_abs_absdarkyellow(luminous)_500_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-owner-closure.json",
       "source": "6aef9c7051e1cbe283f77fb4cb982bd2c101c95a",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::500::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Dark Yellow Luminous::ABS::500::1.75::plastic"
     }
   },
   "identifier_transfers": [

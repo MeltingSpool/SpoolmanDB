@@ -19,11 +19,11 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                           | Survivor                         | Original baseline key                                                                       |
 | ------------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------------- |
-| `nobufil_petg_petgblack_1000_175_c`  | `nobufil_petg_black_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG Black::PETG::1000::1.75::cardboard::False`  |
-| `nobufil_petg_petgblue_1000_175_c`   | `nobufil_petg_blue_1000_175_c`   | `nobufil.json::Nobufil::PETG {color_name}::PETG Blue::PETG::1000::1.75::cardboard::False`   |
-| `nobufil_petg_petggreen_1000_175_c`  | `nobufil_petg_green_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG Green::PETG::1000::1.75::cardboard::False`  |
-| `nobufil_petg_petgwhite_1000_175_c`  | `nobufil_petg_white_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG White::PETG::1000::1.75::cardboard::False`  |
-| `nobufil_petg_petgyellow_1000_175_c` | `nobufil_petg_yellow_1000_175_c` | `nobufil.json::Nobufil::PETG {color_name}::PETG Yellow::PETG::1000::1.75::cardboard::False` |
+| `nobufil_petg_petgblack_1000_175_c`  | `nobufil_petg_black_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG Black::PETG::1000::1.75::cardboard`  |
+| `nobufil_petg_petgblue_1000_175_c`   | `nobufil_petg_blue_1000_175_c`   | `nobufil.json::Nobufil::PETG {color_name}::PETG Blue::PETG::1000::1.75::cardboard`   |
+| `nobufil_petg_petggreen_1000_175_c`  | `nobufil_petg_green_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG Green::PETG::1000::1.75::cardboard`  |
+| `nobufil_petg_petgwhite_1000_175_c`  | `nobufil_petg_white_1000_175_c`  | `nobufil.json::Nobufil::PETG {color_name}::PETG White::PETG::1000::1.75::cardboard`  |
+| `nobufil_petg_petgyellow_1000_175_c` | `nobufil_petg_yellow_1000_175_c` | `nobufil.json::Nobufil::PETG {color_name}::PETG Yellow::PETG::1000::1.75::cardboard` |
 
 ## Per-group decisions and unresolved metadata
 

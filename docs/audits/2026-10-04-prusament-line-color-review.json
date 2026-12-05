@@ -20,7 +20,7 @@
   },
   "bindings": {
     "prusament_petg_matteblack_1000_175_c": {
-      "key": "prusament.json::Prusament::{color_name}::Matte Black::PETG::1000.0::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::{color_name}::Matte Black::PETG::1000.0::1.75::cardboard",
       "source_color": "Matte Black",
       "line": "matte",
       "color": "black",
@@ -34,11 +34,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard::False",
+      "anchor_key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "prusament_petg_mattepetgblack_1000_175_c": {
-      "key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard",
       "source_color": "Black",
       "line": "matte",
       "color": "black",
@@ -52,7 +52,7 @@
           "token": "black"
         }
       ],
-      "anchor_key": "prusament.json::Prusament::{color_name}::Matte Black::PETG::1000.0::1.75::cardboard::False",
+      "anchor_key": "prusament.json::Prusament::{color_name}::Matte Black::PETG::1000.0::1.75::cardboard",
       "anchor_source_color": "Matte Black"
     }
   },
@@ -80,7 +80,6 @@
           "weight": 1000.0,
           "spool_weight": 193.0,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "303635",
           "color_hexes": null,
@@ -106,7 +105,7 @@
           "country_of_origin": "CZ",
           "sds_url": null,
           "tds_url": "https://prusament.com/materials/",
-          "key": "prusament.json::Prusament::{color_name}::Matte Black::PETG::1000.0::1.75::cardboard::False",
+          "key": "prusament.json::Prusament::{color_name}::Matte Black::PETG::1000.0::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "Matte Black",
           "source_line": "",
@@ -130,7 +129,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "303635",
           "color_hexes": null,
@@ -156,7 +154,7 @@
           "country_of_origin": "CZ",
           "sds_url": null,
           "tds_url": "https://prusament.com/materials/prusament-petg/",
-          "key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard::False",
+          "key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard",
           "template": "Matte PETG {color_name}",
           "source_color": "Black",
           "source_line": "Matte PETG",
@@ -215,7 +213,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-prusament-line-color-review.json",
       "source": "18c5a1f685bd3d60f230c6129e21f5facc756410",
-      "retired_key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard::False"
+      "retired_key": "prusament.json::Prusament::Matte PETG {color_name}::Matte PETG Black::PETG::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

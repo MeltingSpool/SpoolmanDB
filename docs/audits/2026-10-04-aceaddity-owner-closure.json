@@ -20,13 +20,13 @@
   },
   "bindings": {
     "aceaddity_pla_marblemarble_1000_175_p": {
-      "key": "aceaddity.json::Aceaddity::Marble {color_name}::Marble Marble::PLA::1000.0::1.75::plastic::False",
+      "key": "aceaddity.json::Aceaddity::Marble {color_name}::Marble Marble::PLA::1000.0::1.75::plastic",
       "source_color": "Marble",
       "line": "marble",
       "color": "marble"
     },
     "aceaddity_pla_marbleplamarble_1000_175_p": {
-      "key": "aceaddity.json::Aceaddity::Marble PLA {color_name}::Marble PLA Marble::PLA::1000::1.75::plastic::False",
+      "key": "aceaddity.json::Aceaddity::Marble PLA {color_name}::Marble PLA Marble::PLA::1000::1.75::plastic",
       "source_color": "Marble",
       "line": "marble",
       "color": "marble"
@@ -54,7 +54,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C2C0BA",
           "color_hexes": null,
@@ -82,7 +81,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "aceaddity.json::Aceaddity::Marble {color_name}::Marble Marble::PLA::1000.0::1.75::plastic::False",
+          "key": "aceaddity.json::Aceaddity::Marble {color_name}::Marble Marble::PLA::1000.0::1.75::plastic",
           "template": "Marble {color_name}",
           "source_color": "Marble",
           "source_line": "Marble",
@@ -106,7 +105,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ADB4B9",
           "color_hexes": null,
@@ -132,7 +130,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "aceaddity.json::Aceaddity::Marble PLA {color_name}::Marble PLA Marble::PLA::1000::1.75::plastic::False",
+          "key": "aceaddity.json::Aceaddity::Marble PLA {color_name}::Marble PLA Marble::PLA::1000::1.75::plastic",
           "template": "Marble PLA {color_name}",
           "source_color": "Marble",
           "source_line": "Marble PLA",
@@ -209,7 +207,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-aceaddity-owner-closure.json",
       "source": "64e33d3b6edddfb0c77bb1a556719489f0690857",
-      "retired_key": "aceaddity.json::Aceaddity::Marble PLA {color_name}::Marble PLA Marble::PLA::1000::1.75::plastic::False"
+      "retired_key": "aceaddity.json::Aceaddity::Marble PLA {color_name}::Marble PLA Marble::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

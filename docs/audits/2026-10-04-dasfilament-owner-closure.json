@@ -20,13 +20,13 @@
   },
   "bindings": {
     "dasfilament_pla_dasfilamentgrn_1000_175_c": {
-      "key": "dasfilament.json::Das Filament::{color_name}::DAS FILAMENT Grün::PLA::1000::1.75::cardboard::False",
+      "key": "dasfilament.json::Das Filament::{color_name}::DAS FILAMENT Grün::PLA::1000::1.75::cardboard",
       "source_color": "DAS FILAMENT Grün",
       "line": "PLA",
       "color": "grün"
     },
     "dasfilament_pla_plagrn_1000_175_c": {
-      "key": "dasfilament.json::Das Filament::PLA {color_name}::PLA Grün::PLA::1000::1.75::cardboard::False",
+      "key": "dasfilament.json::Das Filament::PLA {color_name}::PLA Grün::PLA::1000::1.75::cardboard",
       "source_color": "Grün",
       "line": "PLA",
       "color": "grün"
@@ -56,7 +56,6 @@
           "weight": 1000,
           "spool_weight": 212,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "85ff58",
           "color_hexes": null,
@@ -76,7 +75,7 @@
           "country_of_origin": "DE",
           "sds_url": null,
           "tds_url": null,
-          "key": "dasfilament.json::Das Filament::{color_name}::DAS FILAMENT Grün::PLA::1000::1.75::cardboard::False",
+          "key": "dasfilament.json::Das Filament::{color_name}::DAS FILAMENT Grün::PLA::1000::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "DAS FILAMENT Grün",
           "source_line": "",
@@ -100,7 +99,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "7FE200",
           "color_hexes": null,
@@ -126,7 +124,7 @@
           "country_of_origin": "DE",
           "sds_url": null,
           "tds_url": null,
-          "key": "dasfilament.json::Das Filament::PLA {color_name}::PLA Grün::PLA::1000::1.75::cardboard::False",
+          "key": "dasfilament.json::Das Filament::PLA {color_name}::PLA Grün::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "Grün",
           "source_line": "PLA",
@@ -219,7 +217,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-dasfilament-owner-closure.json",
       "source": "74a1257c1155d551979a864c2f58b9c38bd3aaa2",
-      "retired_key": "dasfilament.json::Das Filament::PLA {color_name}::PLA Grün::PLA::1000::1.75::cardboard::False"
+      "retired_key": "dasfilament.json::Das Filament::PLA {color_name}::PLA Grün::PLA::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

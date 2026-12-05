@@ -56,7 +56,7 @@
   },
   "bindings": {
     "devildesign_petg_galaxyblack_1000_175_p": {
-      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic",
       "source_color": "Galaxy Black",
       "line": "galaxy",
       "color": "black",
@@ -70,11 +70,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic",
       "anchor_source_color": "BLACK"
     },
     "devildesign_petg_galaxypetgblack_1000_175_p": {
-      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic",
       "source_color": "BLACK",
       "line": "galaxy",
       "color": "black",
@@ -88,11 +88,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic",
       "anchor_source_color": "Galaxy Black"
     },
     "devildesign_petg_galaxygreen_1000_175_p": {
-      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic",
       "source_color": "Galaxy Green",
       "line": "galaxy",
       "color": "green",
@@ -106,11 +106,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic",
       "anchor_source_color": "GREEN"
     },
     "devildesign_petg_galaxypetggreen_1000_175_p": {
-      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic",
       "source_color": "GREEN",
       "line": "galaxy",
       "color": "green",
@@ -124,11 +124,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic",
       "anchor_source_color": "Galaxy Green"
     },
     "devildesign_petg_galaxypetgred_1000_175_p": {
-      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic",
       "source_color": "RED",
       "line": "galaxy",
       "color": "red",
@@ -142,11 +142,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic",
       "anchor_source_color": "Galaxy Red"
     },
     "devildesign_petg_galaxyred_1000_175_p": {
-      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic",
       "source_color": "Galaxy Red",
       "line": "galaxy",
       "color": "red",
@@ -160,11 +160,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic",
       "anchor_source_color": "RED"
     },
     "devildesign_petg_galaxypetgsuperblue_1000_175_p": {
-      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic",
       "source_color": "SUPER BLUE",
       "line": "galaxy",
       "color": "super blue",
@@ -182,11 +182,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic",
       "anchor_source_color": "Galaxy Super Blue"
     },
     "devildesign_petg_galaxysuperblue_1000_175_p": {
-      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic",
       "source_color": "Galaxy Super Blue",
       "line": "galaxy",
       "color": "super blue",
@@ -204,11 +204,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic",
       "anchor_source_color": "SUPER BLUE"
     },
     "devildesign_petg_galaxypetgviolet_1000_175_p": {
-      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic",
       "source_color": "VIOLET",
       "line": "galaxy",
       "color": "violet",
@@ -222,11 +222,11 @@
           "token": "violet"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic",
       "anchor_source_color": "Galaxy Violet"
     },
     "devildesign_petg_galaxyviolet_1000_175_p": {
-      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic::False",
+      "key": "devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic",
       "source_color": "Galaxy Violet",
       "line": "galaxy",
       "color": "violet",
@@ -240,7 +240,7 @@
           "token": "violet"
         }
       ],
-      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic::False",
+      "anchor_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic",
       "anchor_source_color": "VIOLET"
     }
   },
@@ -364,7 +364,6 @@
           "weight": 1000,
           "spool_weight": 260,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "333333",
           "color_hexes": null,
@@ -384,7 +383,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": "https://devildesign.com/download/PET-G_-_product_card.pdf",
-          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Black::PETG::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Galaxy Black",
           "source_line": "",
@@ -408,7 +407,6 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "292824",
           "color_hexes": null,
@@ -434,7 +432,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic",
           "template": "Galaxy PETG {color_name}",
           "source_color": "BLACK",
           "source_line": "Galaxy PETG",
@@ -525,7 +523,6 @@
           "weight": 1000,
           "spool_weight": 260,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "114232",
           "color_hexes": null,
@@ -545,7 +542,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": "https://devildesign.com/download/PET-G_-_product_card.pdf",
-          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Green::PETG::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Galaxy Green",
           "source_line": "",
@@ -569,7 +566,6 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "314A31",
           "color_hexes": null,
@@ -595,7 +591,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic",
           "template": "Galaxy PETG {color_name}",
           "source_color": "GREEN",
           "source_line": "Galaxy PETG",
@@ -686,7 +682,6 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "AC1A17",
           "color_hexes": null,
@@ -712,7 +707,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic",
           "template": "Galaxy PETG {color_name}",
           "source_color": "RED",
           "source_line": "Galaxy PETG",
@@ -736,7 +731,6 @@
           "weight": 1000,
           "spool_weight": 260,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9b0809",
           "color_hexes": null,
@@ -756,7 +750,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": "https://devildesign.com/download/PET-G_-_product_card.pdf",
-          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Red::PETG::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Galaxy Red",
           "source_line": "",
@@ -847,7 +841,6 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0E21AE",
           "color_hexes": null,
@@ -873,7 +866,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic",
           "template": "Galaxy PETG {color_name}",
           "source_color": "SUPER BLUE",
           "source_line": "Galaxy PETG",
@@ -897,7 +890,6 @@
           "weight": 1000,
           "spool_weight": 260,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2f3b7f",
           "color_hexes": null,
@@ -917,7 +909,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": "https://devildesign.com/download/PET-G_-_product_card.pdf",
-          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Super Blue::PETG::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Galaxy Super Blue",
           "source_line": "",
@@ -1008,7 +1000,6 @@
           "weight": 1000,
           "spool_weight": 250,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2C3294",
           "color_hexes": null,
@@ -1034,7 +1025,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic",
           "template": "Galaxy PETG {color_name}",
           "source_color": "VIOLET",
           "source_line": "Galaxy PETG",
@@ -1058,7 +1049,6 @@
           "weight": 1000,
           "spool_weight": 260,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "4b4370",
           "color_hexes": null,
@@ -1078,7 +1068,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": "https://devildesign.com/download/PET-G_-_product_card.pdf",
-          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic::False",
+          "key": "devildesign.json::Devil Design::{color_name}::Galaxy Violet::PETG::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Galaxy Violet",
           "source_line": "",
@@ -1155,35 +1145,35 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-devildesign-line-color-review.json",
       "source": "2695fe9f151fe7ee07f1373f2e09b2271fab6e11",
-      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic::False"
+      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG BLACK::PETG::1000::1.75::plastic"
     },
     "devildesign_petg_galaxypetggreen_1000_175_p": {
       "replaced_by": "devildesign_petg_galaxygreen_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-devildesign-line-color-review.json",
       "source": "2695fe9f151fe7ee07f1373f2e09b2271fab6e11",
-      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic::False"
+      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG GREEN::PETG::1000::1.75::plastic"
     },
     "devildesign_petg_galaxypetgred_1000_175_p": {
       "replaced_by": "devildesign_petg_galaxyred_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-devildesign-line-color-review.json",
       "source": "2695fe9f151fe7ee07f1373f2e09b2271fab6e11",
-      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic::False"
+      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG RED::PETG::1000::1.75::plastic"
     },
     "devildesign_petg_galaxypetgsuperblue_1000_175_p": {
       "replaced_by": "devildesign_petg_galaxysuperblue_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-devildesign-line-color-review.json",
       "source": "2695fe9f151fe7ee07f1373f2e09b2271fab6e11",
-      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic::False"
+      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG SUPER BLUE::PETG::1000::1.75::plastic"
     },
     "devildesign_petg_galaxypetgviolet_1000_175_p": {
       "replaced_by": "devildesign_petg_galaxyviolet_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-devildesign-line-color-review.json",
       "source": "2695fe9f151fe7ee07f1373f2e09b2271fab6e11",
-      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic::False"
+      "retired_key": "devildesign.json::Devil Design::Galaxy PETG {color_name}::Galaxy PETG VIOLET::PETG::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

@@ -145,12 +145,9 @@ def make_canonical_identity_key(
     weight: float,
     diameter: float,
     spool_type: str | None,
-    is_refill: bool,
 ) -> str:
     """Generate a deterministic physical identity key for a filament variant."""
-    if spool_type == "refill":
-        spool_type, is_refill = None, True
-    return f"{fname}::{manufacturer}::{fil_template_name}::{compiled_name}::{material}::{weight}::{diameter}::{spool_type}::{is_refill}"
+    return f"{fname}::{manufacturer}::{fil_template_name}::{compiled_name}::{material}::{weight}::{diameter}::{spool_type}"
 
 
 def compile_current_id_manifest(
@@ -194,7 +191,6 @@ def compile_current_id_manifest(
                 w = rec["weight"]
                 d = rec["diameter"]
                 st = rec["spool_type"]
-                is_refill = st == "refill"
                 pub_id = rec["id"]
 
                 ckey = make_canonical_identity_key(
@@ -206,7 +202,6 @@ def compile_current_id_manifest(
                     weight=w,
                     diameter=d,
                     spool_type=st,
-                    is_refill=is_refill,
                 )
 
                 if ckey in manifest:
@@ -477,7 +472,7 @@ def check_baseline_manifest_detailed(
                 stats["added"] += 1
                 # Only new products, not enrolled history or an exact reinstatement.
                 # Read the source material from the key, never the name or the opaque ID.
-                material = ckey.rsplit("::", 5)[1]
+                material = ckey.split("::")[4]
                 if current_id not in reinstated and FILLER_ONLY_CF.fullmatch(material.strip()):
                     structural_errors.append(
                         f"New variant '{current_id}' uses '{material}' without a base polymer. "

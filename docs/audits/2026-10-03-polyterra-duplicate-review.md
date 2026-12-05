@@ -19,7 +19,7 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                       | Survivor                                   | Original baseline key                                                                                           |
 | ------------------------------------------------ | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
-| `polyterra_pla_polyterrasapphireblue_1000_175_c` | `polyterra_pla_plasapphireblue_1000_175_c` | `polyterra.json::PolyTerra::Polyterra {color_name}::Polyterra Sapphire Blue::PLA::1000::1.75::cardboard::False` |
+| `polyterra_pla_polyterrasapphireblue_1000_175_c` | `polyterra_pla_plasapphireblue_1000_175_c` | `polyterra.json::PolyTerra::Polyterra {color_name}::Polyterra Sapphire Blue::PLA::1000::1.75::cardboard` |
 
 ## Per-group decisions and unresolved metadata
 

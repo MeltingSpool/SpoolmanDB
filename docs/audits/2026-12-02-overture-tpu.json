@@ -10,234 +10,234 @@
   },
   "mappings": {
     "overture_tpu_black_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Black::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Black::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_black_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Black::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Black::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_blue_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Blue::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Blue::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_blue_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Blue::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Blue::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_brightpink_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Bright Pink::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Bright Pink::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_brightpink_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Bright Pink::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Bright Pink::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_brown_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Brown::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Brown::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_brown_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Brown::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Brown::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_digitalblue_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Digital Blue::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Digital Blue::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_digitalblue_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Digital Blue::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Digital Blue::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_gray_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Gray::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Gray::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_gray_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Gray::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Gray::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_green_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Green::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Green::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_green_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Green::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Green::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_grey_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Grey::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Grey::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_grey_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Grey::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Grey::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_highspeedblack_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Black::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Black::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedblack_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Black::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Black::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedclear_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Clear::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Clear::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedclear_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Clear::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Clear::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedgrassgreen_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Grass Green::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Grass Green::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedgrassgreen_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Grass Green::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Grass Green::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedgray_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Gray::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Gray::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedgray_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Gray::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Gray::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedluminouspink_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Pink::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Pink::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedluminouspink_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Pink::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Pink::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedneonmagenta_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Magenta::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Magenta::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedneonmagenta_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Magenta::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Magenta::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedneonyellow_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Yellow::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Yellow::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedneonyellow_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Yellow::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Neon Yellow::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedorange_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Orange::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Orange::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedorange_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Orange::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Orange::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedpastelrose_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Pastel Rose::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Pastel Rose::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedpastelrose_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Pastel Rose::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Pastel Rose::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedpink_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Pink::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Pink::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedpink_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Pink::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Pink::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedtranslucentblue_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Blue::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Blue::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedtranslucentblue_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Blue::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Blue::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedtranslucentgreen_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Green::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Green::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedtranslucentgreen_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Green::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Green::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedtranslucentorange_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Orange::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Orange::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedtranslucentorange_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Orange::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Orange::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedtranslucentpurple_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Purple::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Purple::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedtranslucentpurple_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Purple::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Purple::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "move"
     },
     "overture_tpu_highspeedtranslucentred_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Red::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Red::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedtranslucentred_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Red::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Translucent Red::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_highspeedwhite_1000_175_c": {
-      "key": "overture.json::Overture::High Speed {color_name}::High Speed White::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::High Speed {color_name}::High Speed White::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedwhite_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed White::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed White::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "dup"
     },
     "overture_tpu_lightgreen_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Light Green::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Light Green::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_lightgreen_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Light Green::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Light Green::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_luminoushighspeedglowblue_1000_175_c": {
-      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Blue::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Blue::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedluminousblue_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Blue::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Blue::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "color",
         "material"
@@ -245,9 +245,9 @@
       "note": "luminous"
     },
     "overture_tpu_luminoushighspeedglowelectricindigo_1000_175_c": {
-      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Electric Indigo::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Electric Indigo::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedluminouselectricindigo_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Electric Indigo::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Electric Indigo::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "color",
         "material"
@@ -255,9 +255,9 @@
       "note": "luminous"
     },
     "overture_tpu_luminoushighspeedglowgreen_1000_175_c": {
-      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Green::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Green::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedluminousgreen_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Green::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Green::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "color",
         "material"
@@ -265,9 +265,9 @@
       "note": "luminous"
     },
     "overture_tpu_luminoushighspeedgloworange_1000_175_c": {
-      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Orange::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::Luminous High Speed Glow {color_name}::Luminous High Speed Glow Orange::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_highspeedluminousorange_1000_175_c",
-      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Orange::TPU-95A::1000.0::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::High Speed {color_name}::High Speed Luminous Orange::TPU-95A::1000.0::1.75::cardboard",
       "changes": [
         "color",
         "material"
@@ -275,90 +275,90 @@
       "note": "luminous"
     },
     "overture_tpu_neongreen_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Neon Green::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Neon Green::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_neongreen_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Neon Green::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Neon Green::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_neonorange_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Neon Orange::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Neon Orange::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_neonorange_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Neon Orange::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Neon Orange::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_neonred_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Neon Red::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Neon Red::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_neonred_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Neon Red::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Neon Red::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_orange_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Orange::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Orange::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_orange_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Orange::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Orange::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_purple_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Purple::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Purple::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_purple_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Purple::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Purple::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_red_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Red::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Red::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_red_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Red::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Red::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_spacegrey_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Space Grey::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Space Grey::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_spacegrey_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Space Grey::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Space Grey::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_transparent_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Transparent::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Transparent::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_transparent_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Transparent::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Transparent::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_white_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::White::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::White::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_white_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::White::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::White::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],
       "note": "reclass"
     },
     "overture_tpu_yellow_1000_175_c": {
-      "key": "overture.json::Overture::{color_name}::Yellow::TPU::1000::1.75::cardboard::False",
+      "key": "overture.json::Overture::{color_name}::Yellow::TPU::1000::1.75::cardboard",
       "replaced_by": "overture_tpu-95a_yellow_1000_175_c",
-      "new_key": "overture.json::Overture::{color_name}::Yellow::TPU-95A::1000::1.75::cardboard::False",
+      "new_key": "overture.json::Overture::{color_name}::Yellow::TPU-95A::1000::1.75::cardboard",
       "changes": [
         "material"
       ],

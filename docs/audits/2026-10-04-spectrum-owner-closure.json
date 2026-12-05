@@ -24,13 +24,13 @@
   },
   "bindings": {
     "spectrum_petg_petg/ptfesignalwhite_1000_175_c": {
-      "key": "spectrum.json::Spectrum::PETG {color_name}::PETG /PTFE Signal White::PETG::1000::1.75::cardboard::False",
+      "key": "spectrum.json::Spectrum::PETG {color_name}::PETG /PTFE Signal White::PETG::1000::1.75::cardboard",
       "source_color": "/PTFE Signal White",
       "line": "ptfe",
       "color": "signal white"
     },
     "spectrum_petg_ptfesignalwhite_1000_175_c": {
-      "key": "spectrum.json::Spectrum::PTFE {color_name}::PTFE Signal White::PETG::1000::1.75::cardboard::False",
+      "key": "spectrum.json::Spectrum::PTFE {color_name}::PTFE Signal White::PETG::1000::1.75::cardboard",
       "source_color": "Signal White",
       "line": "ptfe",
       "color": "signal white"
@@ -60,7 +60,6 @@
           "weight": 1000,
           "spool_weight": 180,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EFEFEF",
           "color_hexes": null,
@@ -86,7 +85,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "spectrum.json::Spectrum::PETG {color_name}::PETG /PTFE Signal White::PETG::1000::1.75::cardboard::False",
+          "key": "spectrum.json::Spectrum::PETG {color_name}::PETG /PTFE Signal White::PETG::1000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "/PTFE Signal White",
           "source_line": "PETG",
@@ -110,7 +109,6 @@
           "weight": 1000,
           "spool_weight": 180,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D9DBD8",
           "color_hexes": null,
@@ -130,7 +128,7 @@
           "country_of_origin": "PL",
           "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_msds_spectrum_petg_ptfe.pdf",
           "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_petg_ptfe.pdf",
-          "key": "spectrum.json::Spectrum::PTFE {color_name}::PTFE Signal White::PETG::1000::1.75::cardboard::False",
+          "key": "spectrum.json::Spectrum::PTFE {color_name}::PTFE Signal White::PETG::1000::1.75::cardboard",
           "template": "PTFE {color_name}",
           "source_color": "Signal White",
           "source_line": "PTFE",
@@ -231,7 +229,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-spectrum-owner-closure.json",
       "source": "bb8300c31c834287bb2eb9460b27c59a1c3c4099",
-      "retired_key": "spectrum.json::Spectrum::PTFE {color_name}::PTFE Signal White::PETG::1000::1.75::cardboard::False"
+      "retired_key": "spectrum.json::Spectrum::PTFE {color_name}::PTFE Signal White::PETG::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

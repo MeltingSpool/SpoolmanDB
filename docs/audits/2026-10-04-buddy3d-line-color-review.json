@@ -37,7 +37,7 @@
   },
   "bindings": {
     "buddy3d_pla_plaglitterblack/gold_1000_175_p": {
-      "key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None::False",
+      "key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None",
       "source_color": "Glitter Black/Gold",
       "line": "glitter",
       "color": "black gold",
@@ -55,11 +55,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "buddy3d.json::Buddy3D::PLA Glitter {color_name}::PLA Glitter Black Gold::PLA::1000.0::1.75::None::False",
+      "anchor_key": "buddy3d.json::Buddy3D::PLA Glitter {color_name}::PLA Glitter Black Gold::PLA::1000.0::1.75::None",
       "anchor_source_color": "Black Gold"
     },
     "buddy3d_pla_plaglitterblackgold_1000_175_p": {
-      "key": "buddy3d.json::Buddy3D::PLA Glitter {color_name}::PLA Glitter Black Gold::PLA::1000.0::1.75::None::False",
+      "key": "buddy3d.json::Buddy3D::PLA Glitter {color_name}::PLA Glitter Black Gold::PLA::1000.0::1.75::None",
       "source_color": "Black Gold",
       "line": "glitter",
       "color": "black gold",
@@ -77,7 +77,7 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None::False",
+      "anchor_key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None",
       "anchor_source_color": "Glitter Black/Gold"
     }
   },
@@ -105,7 +105,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -131,7 +130,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
-          "key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None::False",
+          "key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None",
           "template": "PLA {color_name}",
           "source_color": "Glitter Black/Gold",
           "source_line": "PLA",
@@ -155,7 +154,6 @@
           "weight": 1000.0,
           "spool_weight": null,
           "spool_type": null,
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "141413",
           "color_hexes": null,
@@ -181,7 +179,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
-          "key": "buddy3d.json::Buddy3D::PLA Glitter {color_name}::PLA Glitter Black Gold::PLA::1000.0::1.75::None::False",
+          "key": "buddy3d.json::Buddy3D::PLA Glitter {color_name}::PLA Glitter Black Gold::PLA::1000.0::1.75::None",
           "template": "PLA Glitter {color_name}",
           "source_color": "Black Gold",
           "source_line": "PLA Glitter",
@@ -228,7 +226,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-buddy3d-line-color-review.json",
       "source": "d901e4348e63a721d8d4df6d841441f1dd252f66",
-      "retired_key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None::False"
+      "retired_key": "buddy3d.json::Buddy3D::PLA {color_name}::PLA Glitter Black/Gold::PLA::1000::1.75::None"
     }
   },
   "identifier_transfers": [],

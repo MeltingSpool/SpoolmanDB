@@ -21,33 +21,33 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                   | Survivor                                     | Original baseline key                                                                                    |
 | -------------------------------------------- | -------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| `winkle_pla_hdplaashgray_1000_175_c`         | `winkle_pla_plahdashgray_1000_175_c`         | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ash Gray::PLA::1000::1.75::cardboard::False`           |
-| `winkle_pla_hdplaavocadogreen_1000_175_c`    | `winkle_pla_plahdavocadogreen_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Avocado Green::PLA::1000::1.75::cardboard::False`      |
-| `winkle_pla_hdplabeige_1000_175_c`           | `winkle_pla_plahdbeige_1000_175_c`           | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Beige::PLA::1000::1.75::cardboard::False`              |
-| `winkle_pla_hdplacanaryyellow_1000_175_c`    | `winkle_pla_plahdcanaryyellow_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Canary Yellow::PLA::1000::1.75::cardboard::False`      |
-| `winkle_pla_hdplacopper_1000_175_c`          | `winkle_pla_plahdcopper_1000_175_c`          | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Copper::PLA::1000::1.75::cardboard::False`             |
-| `winkle_pla_hdpladevilred_1000_175_c`        | `winkle_pla_plahddevilred_1000_175_c`        | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Devil Red::PLA::1000::1.75::cardboard::False`          |
-| `winkle_pla_hdplaebonybrown_1000_175_c`      | `winkle_pla_plahdebonybrown_1000_175_c`      | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ebony Brown::PLA::1000::1.75::cardboard::False`        |
-| `winkle_pla_hdplaecotisagreen_1000_175_c`    | `winkle_pla_plahdecotisagreen_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ecotisa Green::PLA::1000::1.75::cardboard::False`      |
-| `winkle_pla_hdplaglacierwhite_1000_175_c`    | `winkle_pla_plahdglacierwhite_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Glacier White::PLA::1000::1.75::cardboard::False`      |
-| `winkle_pla_hdplagold_1000_175_c`            | `winkle_pla_plahdgold_1000_175_c`            | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Gold::PLA::1000::1.75::cardboard::False`               |
-| `winkle_pla_hdplajetblack_1000_175_c`        | `winkle_pla_plahdjetblack_1000_175_c`        | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Jet Black::PLA::1000::1.75::cardboard::False`          |
-| `winkle_pla_hdplamahoganybrown_1000_175_c`   | `winkle_pla_plahdmahoganybrown_1000_175_c`   | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Mahogany Brown::PLA::1000::1.75::cardboard::False`     |
-| `winkle_pla_hdplamauve_1000_175_c`           | `winkle_pla_plahdmauve_1000_175_c`           | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Mauve::PLA::1000::1.75::cardboard::False`              |
-| `winkle_pla_hdplanemoorange_1000_175_c`      | `winkle_pla_plahdnemoorange_1000_175_c`      | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Nemo Orange::PLA::1000::1.75::cardboard::False`        |
-| `winkle_pla_hdplapacificblue_1000_175_c`     | `winkle_pla_plahdpacificblue_1000_175_c`     | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Pacific Blue::PLA::1000::1.75::cardboard::False`       |
-| `winkle_pla_hdplaroyalblue_1000_175_c`       | `winkle_pla_plahdroyalblue_1000_175_c`       | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Royal Blue::PLA::1000::1.75::cardboard::False`         |
-| `winkle_pla_hdplasilver_1000_175_c`          | `winkle_pla_plahdsilver_1000_175_c`          | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Silver::PLA::1000::1.75::cardboard::False`             |
-| `winkle_pla_hdplaskyblue_1000_175_c`         | `winkle_pla_plahdskyblue_1000_175_c`         | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Sky Blue::PLA::1000::1.75::cardboard::False`           |
-| `winkle_pla_hdplatransparent_1000_175_c`     | `winkle_pla_plahdtransparent_1000_175_c`     | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Transparent::PLA::1000::1.75::cardboard::False`        |
-| `winkle_pla_silkplairishgreen_1000_175_c`    | `winkle_pla_plasilkirishgreen_1000_175_c`    | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Irish Green::PLA::1000::1.75::cardboard::False`    |
-| `winkle_pla_silkplakinggold_1000_175_c`      | `winkle_pla_plasilkkinggold_1000_175_c`      | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA King Gold::PLA::1000::1.75::cardboard::False`      |
-| `winkle_pla_silkplamercurysilver_1000_175_c` | `winkle_pla_plasilkmercurysilver_1000_175_c` | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Mercury Silver::PLA::1000::1.75::cardboard::False` |
-| `winkle_pla_silkplarubypink_1000_175_c`      | `winkle_pla_plasilkrubypink_1000_175_c`      | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Pink::PLA::1000::1.75::cardboard::False`      |
-| `winkle_pla_silkplarubyred_1000_175_c`       | `winkle_pla_plasilkrubyred_1000_175_c`       | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Red::PLA::1000::1.75::cardboard::False`       |
-| `winkle_pla_silkplasnowwhite_1000_175_c`     | `winkle_pla_plasilksnowwhite_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Snow White::PLA::1000::1.75::cardboard::False`     |
-| `winkle_pla_silkplasteelblue_1000_175_c`     | `winkle_pla_plasilksteelblue_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Steel Blue::PLA::1000::1.75::cardboard::False`     |
-| `winkle_pla_silkplawhitegold_1000_175_c`     | `winkle_pla_plasilkwhitegold_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA White Gold::PLA::1000::1.75::cardboard::False`     |
+| `winkle_pla_hdplaashgray_1000_175_c`         | `winkle_pla_plahdashgray_1000_175_c`         | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ash Gray::PLA::1000::1.75::cardboard`           |
+| `winkle_pla_hdplaavocadogreen_1000_175_c`    | `winkle_pla_plahdavocadogreen_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Avocado Green::PLA::1000::1.75::cardboard`      |
+| `winkle_pla_hdplabeige_1000_175_c`           | `winkle_pla_plahdbeige_1000_175_c`           | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Beige::PLA::1000::1.75::cardboard`              |
+| `winkle_pla_hdplacanaryyellow_1000_175_c`    | `winkle_pla_plahdcanaryyellow_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Canary Yellow::PLA::1000::1.75::cardboard`      |
+| `winkle_pla_hdplacopper_1000_175_c`          | `winkle_pla_plahdcopper_1000_175_c`          | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Copper::PLA::1000::1.75::cardboard`             |
+| `winkle_pla_hdpladevilred_1000_175_c`        | `winkle_pla_plahddevilred_1000_175_c`        | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Devil Red::PLA::1000::1.75::cardboard`          |
+| `winkle_pla_hdplaebonybrown_1000_175_c`      | `winkle_pla_plahdebonybrown_1000_175_c`      | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ebony Brown::PLA::1000::1.75::cardboard`        |
+| `winkle_pla_hdplaecotisagreen_1000_175_c`    | `winkle_pla_plahdecotisagreen_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Ecotisa Green::PLA::1000::1.75::cardboard`      |
+| `winkle_pla_hdplaglacierwhite_1000_175_c`    | `winkle_pla_plahdglacierwhite_1000_175_c`    | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Glacier White::PLA::1000::1.75::cardboard`      |
+| `winkle_pla_hdplagold_1000_175_c`            | `winkle_pla_plahdgold_1000_175_c`            | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Gold::PLA::1000::1.75::cardboard`               |
+| `winkle_pla_hdplajetblack_1000_175_c`        | `winkle_pla_plahdjetblack_1000_175_c`        | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Jet Black::PLA::1000::1.75::cardboard`          |
+| `winkle_pla_hdplamahoganybrown_1000_175_c`   | `winkle_pla_plahdmahoganybrown_1000_175_c`   | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Mahogany Brown::PLA::1000::1.75::cardboard`     |
+| `winkle_pla_hdplamauve_1000_175_c`           | `winkle_pla_plahdmauve_1000_175_c`           | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Mauve::PLA::1000::1.75::cardboard`              |
+| `winkle_pla_hdplanemoorange_1000_175_c`      | `winkle_pla_plahdnemoorange_1000_175_c`      | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Nemo Orange::PLA::1000::1.75::cardboard`        |
+| `winkle_pla_hdplapacificblue_1000_175_c`     | `winkle_pla_plahdpacificblue_1000_175_c`     | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Pacific Blue::PLA::1000::1.75::cardboard`       |
+| `winkle_pla_hdplaroyalblue_1000_175_c`       | `winkle_pla_plahdroyalblue_1000_175_c`       | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Royal Blue::PLA::1000::1.75::cardboard`         |
+| `winkle_pla_hdplasilver_1000_175_c`          | `winkle_pla_plahdsilver_1000_175_c`          | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Silver::PLA::1000::1.75::cardboard`             |
+| `winkle_pla_hdplaskyblue_1000_175_c`         | `winkle_pla_plahdskyblue_1000_175_c`         | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Sky Blue::PLA::1000::1.75::cardboard`           |
+| `winkle_pla_hdplatransparent_1000_175_c`     | `winkle_pla_plahdtransparent_1000_175_c`     | `winkle.json::Winkle::HD PLA {color_name}::HD PLA Transparent::PLA::1000::1.75::cardboard`        |
+| `winkle_pla_silkplairishgreen_1000_175_c`    | `winkle_pla_plasilkirishgreen_1000_175_c`    | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Irish Green::PLA::1000::1.75::cardboard`    |
+| `winkle_pla_silkplakinggold_1000_175_c`      | `winkle_pla_plasilkkinggold_1000_175_c`      | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA King Gold::PLA::1000::1.75::cardboard`      |
+| `winkle_pla_silkplamercurysilver_1000_175_c` | `winkle_pla_plasilkmercurysilver_1000_175_c` | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Mercury Silver::PLA::1000::1.75::cardboard` |
+| `winkle_pla_silkplarubypink_1000_175_c`      | `winkle_pla_plasilkrubypink_1000_175_c`      | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Pink::PLA::1000::1.75::cardboard`      |
+| `winkle_pla_silkplarubyred_1000_175_c`       | `winkle_pla_plasilkrubyred_1000_175_c`       | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Ruby Red::PLA::1000::1.75::cardboard`       |
+| `winkle_pla_silkplasnowwhite_1000_175_c`     | `winkle_pla_plasilksnowwhite_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Snow White::PLA::1000::1.75::cardboard`     |
+| `winkle_pla_silkplasteelblue_1000_175_c`     | `winkle_pla_plasilksteelblue_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA Steel Blue::PLA::1000::1.75::cardboard`     |
+| `winkle_pla_silkplawhitegold_1000_175_c`     | `winkle_pla_plasilkwhitegold_1000_175_c`     | `winkle.json::Winkle::Silk PLA {color_name}::Silk PLA White Gold::PLA::1000::1.75::cardboard`     |
 
 ## Per-group decisions and unresolved metadata
 

@@ -8,9 +8,9 @@
   },
   "mappings": {
     "prusament_petg_prusagalaxyblack(nfc)_1000_175_c": {
-      "key": "prusament.json::Prusament::{color_name}::Prusa Galaxy Black (NFC)::PETG::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::{color_name}::Prusa Galaxy Black (NFC)::PETG::1000::1.75::cardboard",
       "replaced_by": "prusament_petg_prusagalaxyblack(nfc)_1000_175_p",
-      "new_key": "prusament.json::Prusament::{color_name} (NFC)::Prusa Galaxy Black (NFC)::PETG::1000::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::{color_name} (NFC)::Prusa Galaxy Black (NFC)::PETG::1000::1.75::plastic",
       "changes": [
         "color",
         "spool_type"
@@ -18,9 +18,9 @@
       "note": "nfc"
     },
     "prusament_petg_prusaorange(nfc)_1000_175_c": {
-      "key": "prusament.json::Prusament::{color_name}::Prusa Orange (NFC)::PETG::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::{color_name}::Prusa Orange (NFC)::PETG::1000::1.75::cardboard",
       "replaced_by": "prusament_petg_prusaorange(nfc)_1000_175_p",
-      "new_key": "prusament.json::Prusament::{color_name} (NFC)::Prusa Orange (NFC)::PETG::1000::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::{color_name} (NFC)::Prusa Orange (NFC)::PETG::1000::1.75::plastic",
       "changes": [
         "color",
         "spool_type"
@@ -28,100 +28,100 @@
       "note": "nfc"
     },
     "prusament_pla_blendsilklimegreen_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendlimegreen_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Lime Green::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Lime Green::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilklimegreen_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Lime Green::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendlimegreen_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Lime Green::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Lime Green::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkms.pink_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendms.pink_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Ms. Pink::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Ms. Pink::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkms.pink_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Ms. Pink::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendms.pink_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Ms. Pink::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Ms. Pink::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkmysilverness_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendmysilverness_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend My Silverness::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend My Silverness::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkmysilverness_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk My Silverness::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendmysilverness_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend My Silverness::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend My Silverness::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkohmygold_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendohmygold_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Oh My Gold::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Oh My Gold::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkohmygold_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Oh My Gold::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendohmygold_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Oh My Gold::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Oh My Gold::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkpearlwhite_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendpearlwhite_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Pearl White::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Pearl White::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkpearlwhite_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Pearl White::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendpearlwhite_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Pearl White::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Pearl White::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkroyalblue_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendroyalblue_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Royal Blue::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Royal Blue::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkroyalblue_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Royal Blue::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendroyalblue_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Royal Blue::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Royal Blue::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkvivalabronze_1000_175_c": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::1000::1.75::cardboard::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::1000::1.75::cardboard",
       "replaced_by": "prusament_pla_blendvivalabronze_1000_175_c",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Viva La Bronze::PLA::1000::1.75::cardboard::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Viva La Bronze::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "blend"
     },
     "prusament_pla_blendsilkvivalabronze_970_175_p": {
-      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::970::1.75::plastic::False",
+      "key": "prusament.json::Prusament::Blend Silk {color_name}::Blend Silk Viva La Bronze::PLA::970::1.75::plastic",
       "replaced_by": "prusament_pla_blendvivalabronze_970_175_p",
-      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Viva La Bronze::PLA::970::1.75::plastic::False",
+      "new_key": "prusament.json::Prusament::Blend {color_name}::Blend Viva La Bronze::PLA::970::1.75::plastic",
       "changes": [],
       "note": "blend"
     }

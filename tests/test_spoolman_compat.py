@@ -261,7 +261,7 @@ def test_compare_external_filament_fields_reports_exact_drift():
     ).replace(
         "    glow: bool = Field(default=False, description=\"glow\")",
         "    glow: bool = Field(default=False, description=\"glow\")\n"
-        "    is_refill: bool | None = Field(default=None, description=\"refill\")",
+        "    custom_field: bool | None = Field(default=None, description=\"custom\")",
     ).replace(
         "    weight: float = Field(description=\"weight\")\n",
         "",
@@ -277,9 +277,9 @@ def test_compare_external_filament_fields_reports_exact_drift():
     assert by_field[("density", "type_changed")].stable == "float"
     assert by_field[("density", "type_changed")].canary == "int"
 
-    assert ("is_refill", "added") in by_field
-    assert by_field[("is_refill", "added")].canary is not None
-    assert "bool" in by_field[("is_refill", "added")].canary
+    assert ("custom_field", "added") in by_field
+    assert by_field[("custom_field", "added")].canary is not None
+    assert "bool" in by_field[("custom_field", "added")].canary
 
     assert ("weight", "removed") in by_field
     assert by_field[("weight", "removed")].stable is not None

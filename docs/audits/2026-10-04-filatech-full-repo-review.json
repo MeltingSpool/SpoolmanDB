@@ -172,7 +172,7 @@
   },
   "bindings": {
     "filatech_abs_abshypernaturalwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic",
       "source_color": "Hyper Natural White",
       "line": "hyper",
       "color": "natural white",
@@ -190,11 +190,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Natural White::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Natural White::ABS::1000::1.75::plastic",
       "anchor_source_color": "Natural White"
     },
     "filatech_abs_hyperabsnaturalwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Natural White::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Natural White::ABS::1000::1.75::plastic",
       "source_color": "Natural White",
       "line": "hyper",
       "color": "natural white",
@@ -212,11 +212,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper Natural White"
     },
     "filatech_pla_hyperplanaturalwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural White::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural White::PLA::1000::1.75::plastic",
       "source_color": "Natural White",
       "line": "hyper",
       "color": "natural white",
@@ -234,11 +234,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Natural White"
     },
     "filatech_pla_plahypernaturalwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic",
       "source_color": "Hyper Natural White",
       "line": "hyper",
       "color": "natural white",
@@ -256,11 +256,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural White::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural White::PLA::1000::1.75::plastic",
       "anchor_source_color": "Natural White"
     },
     "filatech_pla_hyperplagray_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Gray::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Gray::PLA::1000::1.75::plastic",
       "source_color": "Gray",
       "line": "hyper",
       "color": "gray",
@@ -274,11 +274,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Grey"
     },
     "filatech_pla_plahypergrey_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic",
       "source_color": "Hyper Grey",
       "line": "hyper",
       "color": "gray",
@@ -292,11 +292,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Gray::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Gray::PLA::1000::1.75::plastic",
       "anchor_source_color": "Gray"
     },
     "filatech_pla_hyperplabronzegold_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Bronze Gold::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Bronze Gold::PLA::1000::1.75::plastic",
       "source_color": "Bronze Gold",
       "line": "hyper",
       "color": "bronze gold",
@@ -314,11 +314,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Bronze Gold"
     },
     "filatech_pla_plahyperbronzegold_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic",
       "source_color": "Hyper Bronze Gold",
       "line": "hyper",
       "color": "bronze gold",
@@ -336,11 +336,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Bronze Gold::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Bronze Gold::PLA::1000::1.75::plastic",
       "anchor_source_color": "Bronze Gold"
     },
     "filatech_pla_hyperplayellow(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow (Luminous)::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow (Luminous)::PLA::1000::1.75::plastic",
       "source_color": "Yellow (Luminous)",
       "line": "hyper",
       "color": "yellow luminous",
@@ -358,11 +358,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Yellow (Luminous)"
     },
     "filatech_pla_plahyperyellow(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic",
       "source_color": "Hyper Yellow (Luminous)",
       "line": "hyper",
       "color": "yellow luminous",
@@ -380,11 +380,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow (Luminous)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow (Luminous)::PLA::1000::1.75::plastic",
       "anchor_source_color": "Yellow (Luminous)"
     },
     "filatech_pla_hyperplablack_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Black::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Black::PLA::1000::1.75::plastic",
       "source_color": "Black",
       "line": "hyper",
       "color": "black",
@@ -398,11 +398,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Black"
     },
     "filatech_pla_plahyperblack_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic",
       "source_color": "Hyper Black",
       "line": "hyper",
       "color": "black",
@@ -416,11 +416,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Black::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Black::PLA::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "filatech_abs_abshyperravenblack_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic",
       "source_color": "Hyper Raven Black",
       "line": "hyper",
       "color": "raven black",
@@ -438,11 +438,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Raven Black::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Raven Black::ABS::1000::1.75::plastic",
       "anchor_source_color": "Raven Black"
     },
     "filatech_abs_hyperabsravenblack_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Raven Black::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Raven Black::ABS::1000::1.75::plastic",
       "source_color": "Raven Black",
       "line": "hyper",
       "color": "raven black",
@@ -460,11 +460,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper Raven Black"
     },
     "filatech_pla_hyperplayellow_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow::PLA::1000::1.75::plastic",
       "source_color": "Yellow",
       "line": "hyper",
       "color": "yellow",
@@ -478,11 +478,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Yellow"
     },
     "filatech_pla_plahyperyellow_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic",
       "source_color": "Hyper Yellow",
       "line": "hyper",
       "color": "yellow",
@@ -496,11 +496,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow::PLA::1000::1.75::plastic",
       "anchor_source_color": "Yellow"
     },
     "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Hyper Dark Orange (Luminous)",
       "line": "hyper",
       "color": "dark orange luminous",
@@ -522,11 +522,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Orange (Luminous)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Orange (Luminous)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Dark Orange (Luminous)"
     },
     "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Orange (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Orange (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Dark Orange (Luminous)",
       "line": "hyper",
       "color": "dark orange luminous",
@@ -548,11 +548,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper Dark Orange (Luminous)"
     },
     "filatech_pla_hyperplasnowwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Snow White::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Snow White::PLA::1000::1.75::plastic",
       "source_color": "Snow White",
       "line": "hyper",
       "color": "snow white",
@@ -570,11 +570,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Snow White"
     },
     "filatech_pla_plahypersnowwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic",
       "source_color": "Hyper Snow White",
       "line": "hyper",
       "color": "snow white",
@@ -592,11 +592,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Snow White::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Snow White::PLA::1000::1.75::plastic",
       "anchor_source_color": "Snow White"
     },
     "filatech_pla_hyperplanaturaltransparent_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural Transparent::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural Transparent::PLA::1000::1.75::plastic",
       "source_color": "Natural Transparent",
       "line": "hyper",
       "color": "natural transparent",
@@ -614,11 +614,11 @@
           "token": "transparent"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Natural Transparent"
     },
     "filatech_pla_plahypernaturaltransparent_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic",
       "source_color": "Hyper Natural Transparent",
       "line": "hyper",
       "color": "natural transparent",
@@ -636,11 +636,11 @@
           "token": "transparent"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural Transparent::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural Transparent::PLA::1000::1.75::plastic",
       "anchor_source_color": "Natural Transparent"
     },
     "filatech_abs_abshyperblack_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic",
       "source_color": "Hyper Black",
       "line": "hyper",
       "color": "black",
@@ -654,11 +654,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Black::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Black::ABS::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "filatech_abs_hyperabsblack_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Black::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Black::ABS::1000::1.75::plastic",
       "source_color": "Black",
       "line": "hyper",
       "color": "black",
@@ -672,11 +672,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper Black"
     },
     "filatech_abs_abshyperred(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Hyper Red (Luminous)",
       "line": "hyper",
       "color": "red luminous",
@@ -694,11 +694,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Red (Luminous)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Red (Luminous)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Red (Luminous)"
     },
     "filatech_abs_hyperabsred(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Red (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Red (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Red (Luminous)",
       "line": "hyper",
       "color": "red luminous",
@@ -716,11 +716,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper Red (Luminous)"
     },
     "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic",
       "source_color": "Hyper Dark Yellow (Luminous)",
       "line": "hyper",
       "color": "dark yellow luminous",
@@ -742,11 +742,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Yellow Luminous::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Yellow Luminous::ABS::1000::1.75::plastic",
       "anchor_source_color": "Dark Yellow Luminous"
     },
     "filatech_abs_hyperabsdarkyellowluminous_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Yellow Luminous::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Yellow Luminous::ABS::1000::1.75::plastic",
       "source_color": "Dark Yellow Luminous",
       "line": "hyper",
       "color": "dark yellow luminous",
@@ -768,11 +768,11 @@
           "token": "luminous"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper Dark Yellow (Luminous)"
     },
     "filatech_pla_hyperpladarkyellow_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Dark Yellow::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Dark Yellow::PLA::1000::1.75::plastic",
       "source_color": "Dark Yellow",
       "line": "hyper",
       "color": "dark yellow",
@@ -790,11 +790,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic",
       "anchor_source_color": "Hyper Dark Yellow"
     },
     "filatech_pla_plahyperdarkyellow_1000_175_p": {
-      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic",
       "source_color": "Hyper Dark Yellow",
       "line": "hyper",
       "color": "dark yellow",
@@ -812,11 +812,11 @@
           "token": "yellow"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Dark Yellow::PLA::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Dark Yellow::PLA::1000::1.75::plastic",
       "anchor_source_color": "Dark Yellow"
     },
     "filatech_abs_abshyperwhite_1000_175_p": {
-      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic",
       "source_color": "Hyper White",
       "line": "hyper",
       "color": "white",
@@ -830,11 +830,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS White::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS White::ABS::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "filatech_abs_hyperabswhite_1000_175_p": {
-      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS White::ABS::1000::1.75::plastic::False",
+      "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS White::ABS::1000::1.75::plastic",
       "source_color": "White",
       "line": "hyper",
       "color": "white",
@@ -848,7 +848,7 @@
           "token": "white"
         }
       ],
-      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic::False",
+      "anchor_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic",
       "anchor_source_color": "Hyper White"
     }
   },
@@ -1103,7 +1103,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EFEFEF",
           "color_hexes": null,
@@ -1129,7 +1128,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper Natural White",
           "source_line": "ABS",
@@ -1153,7 +1152,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "f5f5dc",
           "color_hexes": null,
@@ -1181,7 +1179,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Natural White::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Natural White::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "Natural White",
           "source_line": "Hyper ABS",
@@ -1244,7 +1242,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "f5f5dc",
           "color_hexes": null,
@@ -1272,7 +1269,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural White::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural White::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Natural White",
           "source_line": "Hyper PLA",
@@ -1296,7 +1293,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F2EFE9",
           "color_hexes": null,
@@ -1322,7 +1318,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Natural White",
           "source_line": "PLA",
@@ -1385,7 +1381,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -1413,7 +1408,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Gray::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Gray::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Gray",
           "source_line": "Hyper PLA",
@@ -1437,7 +1432,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D6D7D8",
           "color_hexes": null,
@@ -1463,7 +1457,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Grey",
           "source_line": "PLA",
@@ -1526,7 +1520,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "cd7f32",
           "color_hexes": null,
@@ -1554,7 +1547,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Bronze Gold::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Bronze Gold::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Bronze Gold",
           "source_line": "Hyper PLA",
@@ -1578,7 +1571,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6D6E4A",
           "color_hexes": null,
@@ -1604,7 +1596,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Bronze Gold",
           "source_line": "PLA",
@@ -1667,7 +1659,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffff33",
           "color_hexes": null,
@@ -1695,7 +1686,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow (Luminous)::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow (Luminous)::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Yellow (Luminous)",
           "source_line": "Hyper PLA",
@@ -1719,7 +1710,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FBF942",
           "color_hexes": null,
@@ -1745,7 +1735,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Yellow (Luminous)",
           "source_line": "PLA",
@@ -1812,7 +1802,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -1840,7 +1829,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Black::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Black::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Black",
           "source_line": "Hyper PLA",
@@ -1864,7 +1853,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -1890,7 +1878,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Black",
           "source_line": "PLA",
@@ -1949,7 +1937,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -1975,7 +1962,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper Raven Black",
           "source_line": "ABS",
@@ -1999,7 +1986,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -2027,7 +2013,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Raven Black::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Raven Black::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "Raven Black",
           "source_line": "Hyper ABS",
@@ -2090,7 +2076,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffd700",
           "color_hexes": null,
@@ -2118,7 +2103,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Yellow::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Yellow",
           "source_line": "Hyper PLA",
@@ -2142,7 +2127,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFE15B",
           "color_hexes": null,
@@ -2168,7 +2152,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Yellow",
           "source_line": "PLA",
@@ -2231,7 +2215,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF8E24",
           "color_hexes": null,
@@ -2257,7 +2240,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper Dark Orange (Luminous)",
           "source_line": "ABS",
@@ -2281,7 +2264,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff4500",
           "color_hexes": null,
@@ -2309,7 +2291,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Orange (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Orange (Luminous)::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "Dark Orange (Luminous)",
           "source_line": "Hyper ABS",
@@ -2376,7 +2358,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "fffafa",
           "color_hexes": null,
@@ -2404,7 +2385,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Snow White::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Snow White::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Snow White",
           "source_line": "Hyper PLA",
@@ -2428,7 +2409,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EFEFEF",
           "color_hexes": null,
@@ -2454,7 +2434,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Snow White",
           "source_line": "PLA",
@@ -2517,7 +2497,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffffff80",
           "color_hexes": null,
@@ -2545,7 +2524,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural Transparent::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Natural Transparent::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Natural Transparent",
           "source_line": "Hyper PLA",
@@ -2569,7 +2548,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DFDFD3",
           "color_hexes": null,
@@ -2595,7 +2573,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Natural Transparent",
           "source_line": "PLA",
@@ -2662,7 +2640,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -2688,7 +2665,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper Black",
           "source_line": "ABS",
@@ -2712,7 +2689,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -2740,7 +2716,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Black::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Black::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "Black",
           "source_line": "Hyper ABS",
@@ -2799,7 +2775,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E03F26",
           "color_hexes": null,
@@ -2825,7 +2800,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper Red (Luminous)",
           "source_line": "ABS",
@@ -2849,7 +2824,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff1744",
           "color_hexes": null,
@@ -2877,7 +2851,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Red (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Red (Luminous)::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "Red (Luminous)",
           "source_line": "Hyper ABS",
@@ -2944,7 +2918,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FADB24",
           "color_hexes": null,
@@ -2970,7 +2943,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper Dark Yellow (Luminous)",
           "source_line": "ABS",
@@ -2994,7 +2967,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffff33",
           "color_hexes": null,
@@ -3022,7 +2994,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Yellow Luminous::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS Dark Yellow Luminous::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "Dark Yellow Luminous",
           "source_line": "Hyper ABS",
@@ -3089,7 +3061,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "cccc00",
           "color_hexes": null,
@@ -3117,7 +3088,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Dark Yellow::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper PLA {color_name}::Hyper PLA Dark Yellow::PLA::1000::1.75::plastic",
           "template": "Hyper PLA {color_name}",
           "source_color": "Dark Yellow",
           "source_line": "Hyper PLA",
@@ -3141,7 +3112,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FADB24",
           "color_hexes": null,
@@ -3167,7 +3137,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": "https://fila-tech.store/wp-content/uploads/2021/11/PLA-Datasheet.pdf",
-          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Hyper Dark Yellow",
           "source_line": "PLA",
@@ -3230,7 +3200,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -3256,7 +3225,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Hyper White",
           "source_line": "ABS",
@@ -3280,7 +3249,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffffff",
           "color_hexes": null,
@@ -3308,7 +3276,7 @@
           "country_of_origin": "AE",
           "sds_url": null,
           "tds_url": null,
-          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS White::ABS::1000::1.75::plastic::False",
+          "key": "filatech.json::Filatech::Hyper ABS {color_name}::Hyper ABS White::ABS::1000::1.75::plastic",
           "template": "Hyper ABS {color_name}",
           "source_color": "White",
           "source_line": "Hyper ABS",
@@ -3357,112 +3325,112 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Natural White::ABS::1000::1.75::plastic"
     },
     "filatech_pla_plahypernaturalwhite_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplanaturalwhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural White::PLA::1000::1.75::plastic"
     },
     "filatech_pla_plahypergrey_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplagray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Grey::PLA::1000::1.75::plastic"
     },
     "filatech_pla_plahyperbronzegold_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplabronzegold_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Bronze Gold::PLA::1000::1.75::plastic"
     },
     "filatech_pla_plahyperyellow(luminous)_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplayellow(luminous)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow (Luminous)::PLA::1000::1.75::plastic"
     },
     "filatech_pla_plahyperblack_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplablack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Black::PLA::1000::1.75::plastic"
     },
     "filatech_abs_abshyperravenblack_1000_175_p": {
       "replaced_by": "filatech_abs_hyperabsravenblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Raven Black::ABS::1000::1.75::plastic"
     },
     "filatech_pla_plahyperyellow_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplayellow_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Yellow::PLA::1000::1.75::plastic"
     },
     "filatech_abs_abshyperdarkorange(luminous)_1000_175_p": {
       "replaced_by": "filatech_abs_hyperabsdarkorange(luminous)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Orange (Luminous)::ABS::1000::1.75::plastic"
     },
     "filatech_pla_plahypersnowwhite_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplasnowwhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Snow White::PLA::1000::1.75::plastic"
     },
     "filatech_pla_plahypernaturaltransparent_1000_175_p": {
       "replaced_by": "filatech_pla_hyperplanaturaltransparent_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Natural Transparent::PLA::1000::1.75::plastic"
     },
     "filatech_abs_abshyperblack_1000_175_p": {
       "replaced_by": "filatech_abs_hyperabsblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Black::ABS::1000::1.75::plastic"
     },
     "filatech_abs_abshyperred(luminous)_1000_175_p": {
       "replaced_by": "filatech_abs_hyperabsred(luminous)_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Red (Luminous)::ABS::1000::1.75::plastic"
     },
     "filatech_abs_abshyperdarkyellow(luminous)_1000_175_p": {
       "replaced_by": "filatech_abs_hyperabsdarkyellowluminous_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper Dark Yellow (Luminous)::ABS::1000::1.75::plastic"
     },
     "filatech_pla_plahyperdarkyellow_1000_175_p": {
       "replaced_by": "filatech_pla_hyperpladarkyellow_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::PLA {color_name}::PLA Hyper Dark Yellow::PLA::1000::1.75::plastic"
     },
     "filatech_abs_abshyperwhite_1000_175_p": {
       "replaced_by": "filatech_abs_hyperabswhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filatech-full-repo-review.json",
       "source": "6f777e057d4a3d4e96ceaf902ae5dd05efd8283e",
-      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic::False"
+      "retired_key": "filatech.json::Filatech::ABS {color_name}::ABS Hyper White::ABS::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

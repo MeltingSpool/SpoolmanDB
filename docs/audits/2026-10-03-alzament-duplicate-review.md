@@ -18,7 +18,7 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                            | Survivor                              | Original baseline key                                                                              |
 | ------------------------------------- | ------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| `alzament_pla_silkplagold_1000_175_p` | `alzament_pla_plasilkgold_1000_175_p` | `alzament.json::Alzament::Silk PLA {color_name}::Silk PLA Gold::PLA::1000.0::1.75::plastic::False` |
+| `alzament_pla_silkplagold_1000_175_p` | `alzament_pla_plasilkgold_1000_175_p` | `alzament.json::Alzament::Silk PLA {color_name}::Silk PLA Gold::PLA::1000.0::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

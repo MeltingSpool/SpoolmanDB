@@ -20,7 +20,7 @@
   },
   "bindings": {
     "paramount3d_pla_mattepla(black)_1000_175_p": {
-      "key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic::False",
+      "key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic",
       "source_color": "( Black)",
       "line": "matte",
       "color": "black",
@@ -34,11 +34,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "paramount3d.json::Paramount 3D::Paramount 3D PLA {color_name}::Paramount 3D PLA Matte Black::PLA::1000::1.75::plastic::False",
+      "anchor_key": "paramount3d.json::Paramount 3D::Paramount 3D PLA {color_name}::Paramount 3D PLA Matte Black::PLA::1000::1.75::plastic",
       "anchor_source_color": "Matte Black"
     },
     "paramount3d_pla_paramount3dplamatteblack_1000_175_p": {
-      "key": "paramount3d.json::Paramount 3D::Paramount 3D PLA {color_name}::Paramount 3D PLA Matte Black::PLA::1000::1.75::plastic::False",
+      "key": "paramount3d.json::Paramount 3D::Paramount 3D PLA {color_name}::Paramount 3D PLA Matte Black::PLA::1000::1.75::plastic",
       "source_color": "Matte Black",
       "line": "matte",
       "color": "black",
@@ -52,7 +52,7 @@
           "token": "black"
         }
       ],
-      "anchor_key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic::False",
+      "anchor_key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic",
       "anchor_source_color": "( Black)"
     }
   },
@@ -80,7 +80,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -106,7 +105,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic::False",
+          "key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic",
           "template": "Matte PLA {color_name}",
           "source_color": "( Black)",
           "source_line": "Matte PLA",
@@ -130,7 +129,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0e0e10",
           "color_hexes": null,
@@ -156,7 +154,7 @@
           "country_of_origin": "US",
           "sds_url": null,
           "tds_url": null,
-          "key": "paramount3d.json::Paramount 3D::Paramount 3D PLA {color_name}::Paramount 3D PLA Matte Black::PLA::1000::1.75::plastic::False",
+          "key": "paramount3d.json::Paramount 3D::Paramount 3D PLA {color_name}::Paramount 3D PLA Matte Black::PLA::1000::1.75::plastic",
           "template": "Paramount 3D PLA {color_name}",
           "source_color": "Matte Black",
           "source_line": "Paramount 3D PLA",
@@ -219,7 +217,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-paramount3d-line-color-review.json",
       "source": "e1feeb4d2630e86f77a8c25e05d46147e2fb4368",
-      "retired_key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic::False"
+      "retired_key": "paramount3d.json::Paramount 3D::Matte PLA {color_name}::Matte PLA ( Black)::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

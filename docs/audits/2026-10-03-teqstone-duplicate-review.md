@@ -16,12 +16,12 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                               | Survivor                              | Original baseline key                                                                                 |
 | ---------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `teqstone_pla_glowplagreen_1000_175_p`   | `teqstone_pla_glowgreen_1000_175_p`   | `teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Green::PLA::1000::1.75::plastic::False`     |
-| `teqstone_pla_glowplaorange_1000_175_p`  | `teqstone_pla_gloworange_1000_175_p`  | `teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Orange::PLA::1000::1.75::plastic::False`    |
-| `teqstone_pla_marbleplabrown_1000_175_p` | `teqstone_pla_marblebrown_1000_175_p` | `teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Brown::PLA::1000::1.75::plastic::False` |
-| `teqstone_pla_marbleplagrey_1000_175_p`  | `teqstone_pla_marblegrey_1000_175_p`  | `teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Grey::PLA::1000::1.75::plastic::False`  |
-| `teqstone_pla_silkplacopper_1000_175_p`  | `teqstone_pla_silkcopper_1000_175_p`  | `teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Copper::PLA::1000::1.75::plastic::False`    |
-| `teqstone_pla_silkplagold_1000_175_p`    | `teqstone_pla_silkgold_1000_175_p`    | `teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`      |
+| `teqstone_pla_glowplagreen_1000_175_p`   | `teqstone_pla_glowgreen_1000_175_p`   | `teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Green::PLA::1000::1.75::plastic`     |
+| `teqstone_pla_glowplaorange_1000_175_p`  | `teqstone_pla_gloworange_1000_175_p`  | `teqstone.json::TEQStone::Glow PLA {color_name}::Glow PLA Orange::PLA::1000::1.75::plastic`    |
+| `teqstone_pla_marbleplabrown_1000_175_p` | `teqstone_pla_marblebrown_1000_175_p` | `teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Brown::PLA::1000::1.75::plastic` |
+| `teqstone_pla_marbleplagrey_1000_175_p`  | `teqstone_pla_marblegrey_1000_175_p`  | `teqstone.json::TEQStone::Marble PLA {color_name}::Marble PLA Grey::PLA::1000::1.75::plastic`  |
+| `teqstone_pla_silkplacopper_1000_175_p`  | `teqstone_pla_silkcopper_1000_175_p`  | `teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Copper::PLA::1000::1.75::plastic`    |
+| `teqstone_pla_silkplagold_1000_175_p`    | `teqstone_pla_silkgold_1000_175_p`    | `teqstone.json::TEQStone::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic`      |
 
 ## Per-group decisions and unresolved metadata
 

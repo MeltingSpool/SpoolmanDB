@@ -11,427 +11,427 @@
   },
   "mappings": {
     "azurefilm_tpu-85a_85ablack_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A BLACK::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A BLACK::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_black_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Black::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Black::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85ablue_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A BLUE::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A BLUE::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_blue_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Blue::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Blue::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85aneongreen_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A NEON GREEN::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A NEON GREEN::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_neongreen_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Green::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Green::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85aneonorange_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A NEON ORANGE::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A NEON ORANGE::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_neonorange_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Orange::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Orange::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85aneonyellow_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A NEON YELLOW::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A NEON YELLOW::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_neonyellow_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Yellow::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Yellow::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85ared_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A RED::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A RED::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_red_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Red::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Red::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85atransparent_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A TRANSPARENT::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A TRANSPARENT::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_transparent_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Transparent::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Transparent::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-85a_85awhite_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::85A WHITE::TPU-85A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::85A WHITE::TPU-85A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-85a_white_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::White::TPU-85A::1000::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::White::TPU-85A::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup-85a"
     },
     "azurefilm_tpu-98a_98ablack_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A BLACK::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A BLACK::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_black_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Black::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Black::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98ablue_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A BLUE::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A BLUE::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_blue_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Blue::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Blue::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98aneongreen_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A NEON GREEN::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A NEON GREEN::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_neongreen_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Green::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Green::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98aneonorange_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A NEON ORANGE::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A NEON ORANGE::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_neonorange_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Orange::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Orange::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98aneonyellow_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A NEON YELLOW::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A NEON YELLOW::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_neonyellow_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Yellow::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Neon Yellow::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98ared_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A RED::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A RED::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_red_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Red::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Red::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98atransparent_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A TRANSPARENT::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A TRANSPARENT::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_transparent_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Transparent::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::Transparent::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "azurefilm_tpu-98a_98awhite_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::{color_name}::98A WHITE::TPU-98A::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::{color_name}::98A WHITE::TPU-98A::1000.0::1.75::plastic",
       "replaced_by": "azurefilm_tpu-98a_white_1000_175_p",
-      "new_key": "AzureFilm.json::AzureFilm::{color_name}::White::TPU-98A::1000.0::1.75::plastic::False",
+      "new_key": "AzureFilm.json::AzureFilm::{color_name}::White::TPU-98A::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "color-98a"
     },
     "fiberlogy_petg_mattpetgmattepetgblack_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Black::PETG::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Black::PETG::1000::1.75::plastic",
       "replaced_by": "fiberlogy_petg_matteblack_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Black::PETG::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Black::PETG::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_petg_mattpetgmattepetgblue_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Blue::PETG::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Blue::PETG::1000::1.75::plastic",
       "replaced_by": "fiberlogy_petg_matteblue_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Blue::PETG::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Blue::PETG::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_petg_mattpetgmattepetggraphite_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Graphite::PETG::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Graphite::PETG::1000::1.75::plastic",
       "replaced_by": "fiberlogy_petg_mattegraphite_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Graphite::PETG::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Graphite::PETG::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_petg_mattpetgmattepetggrey_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Grey::PETG::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Grey::PETG::1000::1.75::plastic",
       "replaced_by": "fiberlogy_petg_mattegrey_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Grey::PETG::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Grey::PETG::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_petg_mattpetgmattepetgred_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Red::PETG::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG Red::PETG::1000::1.75::plastic",
       "replaced_by": "fiberlogy_petg_mattered_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Red::PETG::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte Red::PETG::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_petg_mattpetgmattepetgwhite_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG White::PETG::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::Matt PET G Matte PETG {color_name}::Matt PET G Matte PETG White::PETG::1000::1.75::plastic",
       "replaced_by": "fiberlogy_petg_mattewhite_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte White::PETG::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::Matte {color_name}::Matte White::PETG::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplablue_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Blue::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Blue::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearblue_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Blue::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Blue::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplaburgundy_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Burgundy::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Burgundy::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearburgundy_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Burgundy::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Burgundy::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplagreen_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Green::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Green::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hscleargreen_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Green::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Green::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplalightgreen_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Light Green::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Light Green::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearlightgreen_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Light Green::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Light Green::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplanavyblue_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Navy Blue::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Navy Blue::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearnavyblue_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Navy Blue::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Navy Blue::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplaorange_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Orange::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Orange::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearorange_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Orange::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Orange::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplapink_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Pink::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Pink::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearpink_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Pink::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Pink::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplapuretransparent_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Pure Transparent::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Pure Transparent::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearpuretransparent_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Pure Transparent::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Pure Transparent::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fiberlogy_pla_hsclearhighspeedplaturquoise_1000_175_p": {
-      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Turquoise::PLA::1000::1.75::plastic::False",
+      "key": "fiberlogy.json::Fiberlogy::HS Clear High Speed PLA {color_name}::HS Clear High Speed PLA Turquoise::PLA::1000::1.75::plastic",
       "replaced_by": "fiberlogy_pla_hsclearturquoise_1000_175_p",
-      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Turquoise::PLA::1000::1.75::plastic::False",
+      "new_key": "fiberlogy.json::Fiberlogy::HS Clear {color_name}::HS Clear Turquoise::PLA::1000::1.75::plastic",
       "changes": [],
       "note": "name"
     },
     "fibreel_pla_fabplaplusblack_1000_175_n": {
-      "key": "fibreel.json::FibReel::fab PLA Plus {color_name}::fab PLA Plus Black::PLA::1000::1.75::None::False",
+      "key": "fibreel.json::FibReel::fab PLA Plus {color_name}::fab PLA Plus Black::PLA::1000::1.75::None",
       "replaced_by": "fibreel_pla+_fabblack_1000_175_n",
-      "new_key": "fibreel.json::FibReel::fab {color_name}::fab Black::PLA+::1000::1.75::None::False",
+      "new_key": "fibreel.json::FibReel::fab {color_name}::fab Black::PLA+::1000::1.75::None",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "fibreel_pla_fabplaplusgrey_1000_175_n": {
-      "key": "fibreel.json::FibReel::fab PLA Plus {color_name}::fab PLA Plus Grey::PLA::1000::1.75::None::False",
+      "key": "fibreel.json::FibReel::fab PLA Plus {color_name}::fab PLA Plus Grey::PLA::1000::1.75::None",
       "replaced_by": "fibreel_pla+_fabgrey_1000_175_n",
-      "new_key": "fibreel.json::FibReel::fab {color_name}::fab Grey::PLA+::1000::1.75::None::False",
+      "new_key": "fibreel.json::FibReel::fab {color_name}::fab Grey::PLA+::1000::1.75::None",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "fibreel_pla_fabplapluswhite_1000_175_n": {
-      "key": "fibreel.json::FibReel::fab PLA Plus {color_name}::fab PLA Plus White::PLA::1000::1.75::None::False",
+      "key": "fibreel.json::FibReel::fab PLA Plus {color_name}::fab PLA Plus White::PLA::1000::1.75::None",
       "replaced_by": "fibreel_pla+_fabwhite_1000_175_n",
-      "new_key": "fibreel.json::FibReel::fab {color_name}::fab White::PLA+::1000::1.75::None::False",
+      "new_key": "fibreel.json::FibReel::fab {color_name}::fab White::PLA+::1000::1.75::None",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "filanora_pla_filacornplabioplusassorted_1000_175_p": {
-      "key": "filanora.json::Filanora::Filacorn PLA BIO Plus {color_name}::Filacorn PLA BIO Plus Assorted::PLA::1000::1.75::plastic::False",
+      "key": "filanora.json::Filanora::Filacorn PLA BIO Plus {color_name}::Filacorn PLA BIO Plus Assorted::PLA::1000::1.75::plastic",
       "replaced_by": "filanora_pla+_filacornbioassorted_1000_175_p",
-      "new_key": "filanora.json::Filanora::Filacorn BIO {color_name}::Filacorn BIO Assorted::PLA+::1000::1.75::plastic::False",
+      "new_key": "filanora.json::Filanora::Filacorn BIO {color_name}::Filacorn BIO Assorted::PLA+::1000::1.75::plastic",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "filanora_pla_filacornplaplusassorted_1000_175_p": {
-      "key": "filanora.json::Filanora::Filacorn PLA Plus {color_name}::Filacorn PLA Plus Assorted::PLA::1000::1.75::plastic::False",
+      "key": "filanora.json::Filanora::Filacorn PLA Plus {color_name}::Filacorn PLA Plus Assorted::PLA::1000::1.75::plastic",
       "replaced_by": "filanora_pla+_filacornassorted_1000_175_p",
-      "new_key": "filanora.json::Filanora::Filacorn {color_name}::Filacorn Assorted::PLA+::1000::1.75::plastic::False",
+      "new_key": "filanora.json::Filanora::Filacorn {color_name}::Filacorn Assorted::PLA+::1000::1.75::plastic",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "filanora_pla_filacornplaplusassorted_500_175_p": {
-      "key": "filanora.json::Filanora::Filacorn PLA Plus {color_name}::Filacorn PLA Plus Assorted::PLA::500::1.75::plastic::False",
+      "key": "filanora.json::Filanora::Filacorn PLA Plus {color_name}::Filacorn PLA Plus Assorted::PLA::500::1.75::plastic",
       "replaced_by": "filanora_pla+_filacornassorted_500_175_p",
-      "new_key": "filanora.json::Filanora::Filacorn {color_name}::Filacorn Assorted::PLA+::500::1.75::plastic::False",
+      "new_key": "filanora.json::Filanora::Filacorn {color_name}::Filacorn Assorted::PLA+::500::1.75::plastic",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "filanora_pla_filacornplaplusassorted_50_175_p": {
-      "key": "filanora.json::Filanora::Filacorn PLA Plus {color_name}::Filacorn PLA Plus Assorted::PLA::50::1.75::plastic::False",
+      "key": "filanora.json::Filanora::Filacorn PLA Plus {color_name}::Filacorn PLA Plus Assorted::PLA::50::1.75::plastic",
       "replaced_by": "filanora_pla+_filacornassorted_50_175_p",
-      "new_key": "filanora.json::Filanora::Filacorn {color_name}::Filacorn Assorted::PLA+::50::1.75::plastic::False",
+      "new_key": "filanora.json::Filanora::Filacorn {color_name}::Filacorn Assorted::PLA+::50::1.75::plastic",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "formfutura_pla_easyfilematteplaapricot_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Apricot::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Apricot::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamatteapricot_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Apricot::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Apricot::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplalightgrey_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Light Grey::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Light Grey::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattelightgrey_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Light Grey::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Light Grey::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplamauve_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Mauve::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Mauve::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattemauve_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Mauve::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Mauve::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplamintgreen_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Mint Green::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Mint Green::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattemintgreen_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Mint Green::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Mint Green::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplapolarblue_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Polar Blue::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Polar Blue::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattepolarblue_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Polar Blue::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Polar Blue::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplasoftblue_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Soft Blue::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Soft Blue::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattesoftblue_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Soft Blue::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Soft Blue::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplavanillawhite_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Vanilla White::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Vanilla White::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattevanillawhite_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Vanilla White::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Vanilla White::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplawaterblue_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Water Blue::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA Water Blue::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattewaterblue_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Water Blue::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte Water Blue::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilematteplawhite_1000_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA White::PLA::1000::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil e Matte PLA {color_name}::EasyFil e Matte PLA White::PLA::1000::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfileplamattewhite_1000_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte White::PLA::1000::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil ePLA Matte {color_name}::EasyFil ePLA Matte White::PLA::1000::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "formfutura_pla_easyfilpla-glowinthedarkeasyfilplaglowinthedark_2300_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil PLA - Glow in the Dark {color_name}::EasyFil PLA - Glow in the Dark EasyFil PLA – Glow in the Dark::PLA::2300::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil PLA - Glow in the Dark {color_name}::EasyFil PLA - Glow in the Dark EasyFil PLA – Glow in the Dark::PLA::2300::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfilglowinthedarkgreen_2300_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil Glow in the Dark {color_name}::EasyFil Glow in the Dark Green::PLA::2300::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil Glow in the Dark {color_name}::EasyFil Glow in the Dark Green::PLA::2300::1.75::cardboard",
       "changes": [
         "color"
       ],
       "note": "dup-glow"
     },
     "formfutura_pla_easyfilpla-glowinthedarkeasyfilplaglowinthedark_750_175_c": {
-      "key": "formfutura.json::Formfutura::EasyFil PLA - Glow in the Dark {color_name}::EasyFil PLA - Glow in the Dark EasyFil PLA – Glow in the Dark::PLA::750::1.75::cardboard::False",
+      "key": "formfutura.json::Formfutura::EasyFil PLA - Glow in the Dark {color_name}::EasyFil PLA - Glow in the Dark EasyFil PLA – Glow in the Dark::PLA::750::1.75::cardboard",
       "replaced_by": "formfutura_pla_easyfilglowinthedarkgreen_750_175_c",
-      "new_key": "formfutura.json::Formfutura::EasyFil Glow in the Dark {color_name}::EasyFil Glow in the Dark Green::PLA::750::1.75::cardboard::False",
+      "new_key": "formfutura.json::Formfutura::EasyFil Glow in the Dark {color_name}::EasyFil Glow in the Dark Green::PLA::750::1.75::cardboard",
       "changes": [
         "color"
       ],
       "note": "dup-glow"
     },
     "livingdewise_tpu-90a_peba90ablack_1000_175_u": {
-      "key": "livingdewise.json::livingdewise::PEBA 90A {color_name}::PEBA 90A Black::TPU-90A::1000::1.75::plastic::False",
+      "key": "livingdewise.json::livingdewise::PEBA 90A {color_name}::PEBA 90A Black::TPU-90A::1000::1.75::plastic",
       "replaced_by": "livingdewise_peba-90a_black_1000_175_p",
-      "new_key": "livingdewise.json::livingdewise::{color_name}::Black::PEBA-90A::1000::1.75::plastic::False",
+      "new_key": "livingdewise.json::livingdewise::{color_name}::Black::PEBA-90A::1000::1.75::plastic",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "livingdewise_tpu-90a_peba90awhite_1000_175_u": {
-      "key": "livingdewise.json::livingdewise::PEBA 90A {color_name}::PEBA 90A White::TPU-90A::1000::1.75::plastic::False",
+      "key": "livingdewise.json::livingdewise::PEBA 90A {color_name}::PEBA 90A White::TPU-90A::1000::1.75::plastic",
       "replaced_by": "livingdewise_peba-90a_white_1000_175_p",
-      "new_key": "livingdewise.json::livingdewise::{color_name}::White::PEBA-90A::1000::1.75::plastic::False",
+      "new_key": "livingdewise.json::livingdewise::{color_name}::White::PEBA-90A::1000::1.75::plastic",
       "changes": [
         "material"
       ],
       "note": "mat"
     },
     "polymaker_pva_pvapolysupportfornatural_750_175_c": {
-      "key": "polymaker.json::Polymaker::PVA PolySupport for {color_name}::PVA PolySupport for Natural::PVA::750::1.75::cardboard::False",
+      "key": "polymaker.json::Polymaker::PVA PolySupport for {color_name}::PVA PolySupport for Natural::PVA::750::1.75::cardboard",
       "replaced_by": "polymaker_pva_polysupportnatural_750_175_c",
-      "new_key": "polymaker.json::Polymaker::PolySupport {color_name}::PolySupport Natural::PVA::750::1.75::cardboard::False",
+      "new_key": "polymaker.json::Polymaker::PolySupport {color_name}::PolySupport Natural::PVA::750::1.75::cardboard",
       "changes": [],
       "note": "name"
     },
     "polymaker_pva_pvapolysupportfornatural_750_285_c": {
-      "key": "polymaker.json::Polymaker::PVA PolySupport for {color_name}::PVA PolySupport for Natural::PVA::750::2.85::cardboard::False",
+      "key": "polymaker.json::Polymaker::PVA PolySupport for {color_name}::PVA PolySupport for Natural::PVA::750::2.85::cardboard",
       "replaced_by": "polymaker_pva_polysupportnatural_750_285_c",
-      "new_key": "polymaker.json::Polymaker::PolySupport {color_name}::PolySupport Natural::PVA::750::2.85::cardboard::False",
+      "new_key": "polymaker.json::Polymaker::PolySupport {color_name}::PolySupport Natural::PVA::750::2.85::cardboard",
       "changes": [],
       "note": "name"
     }
@@ -440,36 +440,36 @@
   "additions": [],
   "rekeys": {
     "formfutura_pla_reformrplablack_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Black::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Black::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Black::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Black::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplacaramel_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Caramel::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Caramel::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Caramel::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Caramel::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplaelephantgrey_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Elephant Grey::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Elephant Grey::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Elephant Grey::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Elephant Grey::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplamossgrey_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Moss Grey::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Moss Grey::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Moss Grey::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Moss Grey::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplasangriared_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Sangria Red::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Sangria Red::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Sangria Red::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Sangria Red::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplaturkishblue_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Turkish Blue::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Turkish Blue::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Turkish Blue::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Turkish Blue::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplavenomgreen_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Venom Green::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Venom Green::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA Venom Green::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA Venom Green::PLA::1000::1.75::cardboard"
     ],
     "formfutura_pla_reformrplawhite_1000_175_c": [
-      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA White::PLA::1000::1.75::cardboard::False",
-      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA White::PLA::1000::1.75::cardboard::False"
+      "formfutura.json::Formfutura::ReForm r PLA {color_name}::ReForm r PLA White::PLA::1000::1.75::cardboard",
+      "formfutura.json::Formfutura::ReForm rPLA {color_name}::ReForm rPLA White::PLA::1000::1.75::cardboard"
     ]
   },
   "changes": {

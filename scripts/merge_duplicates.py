@@ -129,7 +129,6 @@ def plan_merge(root, brand, review, exclude=()):
                 record["weight"],
                 record["diameter"],
                 record["spool_type"],
-                record["spool_type"] == "refill",
             )
             if key in after or record["id"] in after_records:
                 raise ValueError("merge creates duplicate ID/identity")

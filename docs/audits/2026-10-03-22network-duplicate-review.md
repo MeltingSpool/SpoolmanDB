@@ -19,18 +19,18 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                               | Survivor                              | Original baseline key                                                                                 |
 | ---------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| `22network_pla_plablack_1000_175_p`      | `22network_pla_black_1000_175_p`      | `22network.json::22 Network::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False`            |
-| `22network_pla_plabrown_1000_175_p`      | `22network_pla_brown_1000_175_p`      | `22network.json::22 Network::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False`            |
-| `22network_pla_plagold_1000_175_p`       | `22network_pla_gold_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Gold::PLA::1000::1.75::plastic::False`             |
-| `22network_pla_plagrey_1000_175_p`       | `22network_pla_grey_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False`             |
-| `22network_pla_plaorange_1000_175_p`     | `22network_pla_orange_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic::False`           |
-| `22network_pla_plapink_1000_175_p`       | `22network_pla_pink_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Pink::PLA::1000::1.75::plastic::False`             |
-| `22network_pla_plapurple_1000_175_p`     | `22network_pla_purple_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Purple::PLA::1000::1.75::plastic::False`           |
-| `22network_pla_plared_1000_175_p`        | `22network_pla_red_1000_175_p`        | `22network.json::22 Network::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False`              |
-| `22network_pla_plasilver_1000_175_p`     | `22network_pla_silver_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Silver::PLA::1000::1.75::plastic::False`           |
-| `22network_pla_playellow_1000_175_p`     | `22network_pla_yellow_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic::False`           |
-| `22network_pla_silkplabronze_1000_175_p` | `22network_pla_silkbronze_1000_175_p` | `22network.json::22 Network::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::plastic::False` |
-| `22network_pla_silkplasilver_1000_175_p` | `22network_pla_silksilver_1000_175_p` | `22network.json::22 Network::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False` |
+| `22network_pla_plablack_1000_175_p`      | `22network_pla_black_1000_175_p`      | `22network.json::22 Network::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic`            |
+| `22network_pla_plabrown_1000_175_p`      | `22network_pla_brown_1000_175_p`      | `22network.json::22 Network::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic`            |
+| `22network_pla_plagold_1000_175_p`       | `22network_pla_gold_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Gold::PLA::1000::1.75::plastic`             |
+| `22network_pla_plagrey_1000_175_p`       | `22network_pla_grey_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic`             |
+| `22network_pla_plaorange_1000_175_p`     | `22network_pla_orange_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Orange::PLA::1000::1.75::plastic`           |
+| `22network_pla_plapink_1000_175_p`       | `22network_pla_pink_1000_175_p`       | `22network.json::22 Network::PLA {color_name}::PLA Pink::PLA::1000::1.75::plastic`             |
+| `22network_pla_plapurple_1000_175_p`     | `22network_pla_purple_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Purple::PLA::1000::1.75::plastic`           |
+| `22network_pla_plared_1000_175_p`        | `22network_pla_red_1000_175_p`        | `22network.json::22 Network::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic`              |
+| `22network_pla_plasilver_1000_175_p`     | `22network_pla_silver_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Silver::PLA::1000::1.75::plastic`           |
+| `22network_pla_playellow_1000_175_p`     | `22network_pla_yellow_1000_175_p`     | `22network.json::22 Network::PLA {color_name}::PLA Yellow::PLA::1000::1.75::plastic`           |
+| `22network_pla_silkplabronze_1000_175_p` | `22network_pla_silkbronze_1000_175_p` | `22network.json::22 Network::Silk PLA {color_name}::Silk PLA Bronze::PLA::1000::1.75::plastic` |
+| `22network_pla_silkplasilver_1000_175_p` | `22network_pla_silksilver_1000_175_p` | `22network.json::22 Network::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

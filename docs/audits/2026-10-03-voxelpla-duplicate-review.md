@@ -20,9 +20,9 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                 | Survivor                                | Original baseline key                                                                             |
 | ------------------------------------------ | --------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `voxelpla_petg_petgblack_1000_175_p`       | `voxelpla_petg_black_1000_175_p`        | `voxelpla.json::VOXELPLA::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False`        |
-| `voxelpla_pla_plabrown_1000_175_p`         | `voxelpla_pla_brown_1000_175_p`         | `voxelpla.json::VOXELPLA::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic::False`           |
-| `voxelpla_pla_plafireenginered_1000_175_p` | `voxelpla_pla_fireenginered_1000_175_p` | `voxelpla.json::VOXELPLA::PLA {color_name}::PLA Fire Engine Red::PLA::1000::1.75::plastic::False` |
+| `voxelpla_petg_petgblack_1000_175_p`       | `voxelpla_petg_black_1000_175_p`        | `voxelpla.json::VOXELPLA::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic`        |
+| `voxelpla_pla_plabrown_1000_175_p`         | `voxelpla_pla_brown_1000_175_p`         | `voxelpla.json::VOXELPLA::PLA {color_name}::PLA Brown::PLA::1000::1.75::plastic`           |
+| `voxelpla_pla_plafireenginered_1000_175_p` | `voxelpla_pla_fireenginered_1000_175_p` | `voxelpla.json::VOXELPLA::PLA {color_name}::PLA Fire Engine Red::PLA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

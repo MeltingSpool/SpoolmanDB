@@ -26,9 +26,9 @@ def line_color_bindings(left_key, left_color, right_key, right_color):
     if not all(isinstance(key, str) for key in keys):
         raise ValueError("paired identity keys must be strings")
     fields = [key.split("::") for key in keys]
-    if any(len(f) != 9 for f in fields):
+    if any(len(f) != 8 for f in fields):
         raise ValueError("invalid paired identity key")
-    if (any(fields[0][i] != fields[1][i] for i in (0, 1, 4, 7, 8)) or
+    if (any(fields[0][i] != fields[1][i] for i in (0, 1, 4, 7)) or
             any(float(fields[0][i]) != float(fields[1][i]) for i in (5, 6))):
         raise ValueError("different material or package identity")
     parts, lines, names = [], [], []
@@ -94,10 +94,10 @@ def normalize_name(name, manufacturer="", material="", color=False):
 
 def identity_from_key(key, binding=None):
     """Decode stored identity, optionally using a lossless reviewed line/color split."""
-    if not isinstance(key, str) or len(key.split("::")) != 9:
-        raise ValueError("identity key must contain exactly nine components")
-    filename, manufacturer, template, name, material, weight, diameter, spool, refill = key.split("::")
-    if not all((filename, manufacturer, template, name, material)) or refill not in ("True", "False") or spool not in ("None", "plastic", "cardboard", "metal"):
+    if not isinstance(key, str) or len(key.split("::")) != 8:
+        raise ValueError("identity key must contain exactly eight components")
+    filename, manufacturer, template, name, material, weight, diameter, spool = key.split("::")
+    if not all((filename, manufacturer, template, name, material)) or spool not in ("None", "plastic", "cardboard", "metal", "refill"):
         raise ValueError("invalid identity key fields")
     numbers = tuple(float(value) for value in (weight, diameter))
     if any(not math.isfinite(value) or value <= 0 for value in numbers):
@@ -146,7 +146,7 @@ def identity_from_key(key, binding=None):
     return {
         "manufacturer": manufacturer, "material": material, "weight": numbers[0],
         "diameter": numbers[1], "spool_type": None if spool == "None" else spool,
-        "is_refill": refill == "True", "line": normalize_name(line, manufacturer, material),
+        "line": normalize_name(line, manufacturer, material),
         "color": normalize_name(color, color=True),
         "name": normalize_name(physical_name, manufacturer, material),
     }
@@ -196,15 +196,15 @@ def rename_identity(key):
     material (``"PETG - {color_name}"`` -> ``"{color_name}"`` for PETG), which is
     the upstream SpoolmanDB naming convention. Material changes are not renames.
     """
-    if not isinstance(key, str) or len(key.split("::")) != 9:
-        raise ValueError("identity key must contain exactly nine components")
+    if not isinstance(key, str) or len(key.split("::")) != 8:
+        raise ValueError("identity key must contain exactly eight components")
     filename, manufacturer, template, name, material = key.split("::")[:5]
     if template.count("{color_name}") != 1:
         raise ValueError("rename requires a single {color_name} template")
     base = identity_from_key(key)
     prefix, suffix = template.split("{color_name}")
     return {"filename": filename, **{field: base[field] for field in
-            ("manufacturer", "material", "weight", "diameter", "spool_type", "is_refill", "color")},
+            ("manufacturer", "material", "weight", "diameter", "spool_type", "color")},
             # Text before and after the color is kept apart: a rename never moves
             # a qualifier across the color.
             "line": (_rename_line_tokens(prefix, manufacturer, material),
@@ -221,7 +221,7 @@ def corrected_rename_identity(key):
     """
     identity = identity_from_key(key)
     return {field: identity[field] for field in
-            ("material", "weight", "diameter", "spool_type", "is_refill", "color")}
+            ("material", "weight", "diameter", "spool_type", "color")}
 
 
 def manufacturer_spelling(old, new):
@@ -252,7 +252,7 @@ def corrected_rename_pair(old_key, new_key, correction):
 
     old_parts = old_key.split("::")
     new_parts = new_key.split("::")
-    if len(old_parts) != 9 or len(new_parts) != 9:
+    if len(old_parts) != 8 or len(new_parts) != 8:
         raise ValueError("invalid correction identity key")
     if (old_parts[0], old_parts[1]) != (old_file, old_manufacturer):
         raise ValueError("old identity key does not match reviewed manufacturer/file correction")
@@ -402,7 +402,7 @@ def catalog_records(root, ref=None, source_data=None):
                     for ci, color in enumerate(definition["colors"]):
                         cell = {**definition, "weights": [weight], "diameters": [diameter], "colors": [color]}
                         rec = next(expand_filament_data(source["manufacturer"], cell))
-                        key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], rec["name"], rec["material"], rec["weight"], rec["diameter"], rec["spool_type"], rec["spool_type"] == "refill")
+                        key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], rec["name"], rec["material"], rec["weight"], rec["diameter"], rec["spool_type"])
                         if rec["id"] in seen_ids or key in seen_keys:
                             raise ValueError(f"duplicate compiled public ID/key: {rec['id']}")
                         seen_ids.add(rec["id"])
@@ -421,7 +421,7 @@ def candidate_groups(records):
     buckets = {}
     for row in records:
         rec = row["record"]
-        identity = tuple(rec[field] for field in ("manufacturer", "material", "weight", "diameter", "spool_type")) + (rec["spool_type"] == "refill", normalize_name(rec["name"], rec["manufacturer"], rec["material"]))
+        identity = tuple(rec[field] for field in ("manufacturer", "material", "weight", "diameter", "spool_type")) + (normalize_name(rec["name"], rec["manufacturer"], rec["material"]),)
         buckets.setdefault(identity, []).append(row)
     return {group_id(row["record"]["id"] for row in rows): sorted(rows, key=lambda row: row["record"]["id"])
             for rows in buckets.values() if len(rows) > 1}

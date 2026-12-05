@@ -10,530 +10,530 @@
   },
   "mappings": {
     "sunlu_pla_apladarkgreen(olivergreen)_1000_175_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::1000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_1000_285_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::1000::2.85::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_1000_285_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::1000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::1000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_2000_175_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::2000::1.75::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_2000_175_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::2000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::2000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_2000_285_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::2000::2.85::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_2000_285_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::2000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::2000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_250_175_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::250::1.75::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_250_175_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::250::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::250::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_250_285_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::250::2.85::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_250_285_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::250::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::250::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_3000_175_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::3000::1.75::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_3000_175_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::3000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::3000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_3000_285_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::3000::2.85::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_3000_285_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::3000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::3000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_5000_175_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::5000::1.75::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_5000_175_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::5000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::5000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_5000_285_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::5000::2.85::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_5000_285_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::5000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::5000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_500_175_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::500::1.75::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_500_175_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::500::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::500::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_apladarkgreen(olivergreen)_500_285_p": {
-      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::APLA {color_name}::APLA Dark Green(Oliver Green)::PLA::500::2.85::plastic",
       "replaced_by": "sunlu_pla_aplaolivegreen_500_285_p",
-      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::500::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::APLA {color_name}::APLA Olive Green::PLA::500::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "apla"
     },
     "sunlu_pla_highspeedmattecmykcyan_1000_175_p": {
-      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Cyan::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Cyan::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_highspeedmattepri-cyan_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-Cyan::PLA::1000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-Cyan::PLA::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "pri"
     },
     "sunlu_pla_highspeedmattecmykmagenta_1000_175_p": {
-      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Magenta::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Magenta::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_highspeedmattepri-magenta_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-Magenta::PLA::1000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-Magenta::PLA::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "pri"
     },
     "sunlu_pla_highspeedmattecmykwhite_1000_175_p": {
-      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK White::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK White::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_highspeedmattepri-white_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-White::PLA::1000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-White::PLA::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "pri"
     },
     "sunlu_pla_highspeedmattecmykyellow_1000_175_p": {
-      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Yellow::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte CMYK Yellow::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_highspeedmattepri-yellow_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-Yellow::PLA::1000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::High Speed Matte {color_name}::High Speed Matte Pri-Yellow::PLA::1000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "pri"
     },
     "sunlu_pla_woodcherrywood_1000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_cherrywood_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::1000.0::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup"
     },
     "sunlu_pla_woodcherrywood_1000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::1000::2.85::plastic",
       "replaced_by": "sunlu_pla_cherrywood_1000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::1000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::1000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_2000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::2000::1.75::plastic",
       "replaced_by": "sunlu_pla_cherrywood_2000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::2000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::2000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_2000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::2000::2.85::plastic",
       "replaced_by": "sunlu_pla_cherrywood_2000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::2000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::2000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_250_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::250::1.75::plastic",
       "replaced_by": "sunlu_pla_cherrywood_250_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::250::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::250::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_250_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::250::2.85::plastic",
       "replaced_by": "sunlu_pla_cherrywood_250_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::250::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::250::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_3000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::3000::1.75::plastic",
       "replaced_by": "sunlu_pla_cherrywood_3000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::3000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::3000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_3000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::3000::2.85::plastic",
       "replaced_by": "sunlu_pla_cherrywood_3000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::3000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::3000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_5000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::5000::1.75::plastic",
       "replaced_by": "sunlu_pla_cherrywood_5000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::5000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::5000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_5000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::5000::2.85::plastic",
       "replaced_by": "sunlu_pla_cherrywood_5000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::5000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::5000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_500_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::500::1.75::plastic",
       "replaced_by": "sunlu_pla_cherrywood_500_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::500::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::500::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodcherrywood_500_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Cherry Wood::PLA::500::2.85::plastic",
       "replaced_by": "sunlu_pla_cherrywood_500_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::500::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Cherry Wood::PLA::500::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_1000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_maplewood_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::1000.0::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::1000.0::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "dup"
     },
     "sunlu_pla_woodmaplewood_1000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::1000::2.85::plastic",
       "replaced_by": "sunlu_pla_maplewood_1000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::1000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::1000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_2000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::2000::1.75::plastic",
       "replaced_by": "sunlu_pla_maplewood_2000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::2000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::2000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_2000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::2000::2.85::plastic",
       "replaced_by": "sunlu_pla_maplewood_2000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::2000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::2000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_250_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::250::1.75::plastic",
       "replaced_by": "sunlu_pla_maplewood_250_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::250::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::250::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_250_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::250::2.85::plastic",
       "replaced_by": "sunlu_pla_maplewood_250_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::250::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::250::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_3000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::3000::1.75::plastic",
       "replaced_by": "sunlu_pla_maplewood_3000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::3000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::3000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_3000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::3000::2.85::plastic",
       "replaced_by": "sunlu_pla_maplewood_3000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::3000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::3000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_5000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::5000::1.75::plastic",
       "replaced_by": "sunlu_pla_maplewood_5000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::5000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::5000::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_5000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::5000::2.85::plastic",
       "replaced_by": "sunlu_pla_maplewood_5000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::5000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::5000::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_500_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::500::1.75::plastic",
       "replaced_by": "sunlu_pla_maplewood_500_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::500::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::500::1.75::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodmaplewood_500_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Maple Wood::PLA::500::2.85::plastic",
       "replaced_by": "sunlu_pla_maplewood_500_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::500::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Maple Wood::PLA::500::2.85::plastic",
       "changes": [
         "color"
       ],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_1000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::1000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::1000::1.75::plastic",
       "replaced_by": "sunlu_pla_walnutwood_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::1000.0::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::1000.0::1.75::plastic",
       "changes": [],
       "note": "dup"
     },
     "sunlu_pla_woodwalnut_1000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::1000::2.85::plastic",
       "replaced_by": "sunlu_pla_walnutwood_1000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::1000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::1000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_2000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::2000::1.75::plastic",
       "replaced_by": "sunlu_pla_walnutwood_2000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::2000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::2000::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_2000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::2000::2.85::plastic",
       "replaced_by": "sunlu_pla_walnutwood_2000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::2000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::2000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_250_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::250::1.75::plastic",
       "replaced_by": "sunlu_pla_walnutwood_250_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::250::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::250::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_250_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::250::2.85::plastic",
       "replaced_by": "sunlu_pla_walnutwood_250_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::250::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::250::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_3000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::3000::1.75::plastic",
       "replaced_by": "sunlu_pla_walnutwood_3000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::3000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::3000::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_3000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::3000::2.85::plastic",
       "replaced_by": "sunlu_pla_walnutwood_3000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::3000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::3000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_5000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::5000::1.75::plastic",
       "replaced_by": "sunlu_pla_walnutwood_5000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::5000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::5000::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_5000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::5000::2.85::plastic",
       "replaced_by": "sunlu_pla_walnutwood_5000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::5000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::5000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_500_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::500::1.75::plastic",
       "replaced_by": "sunlu_pla_walnutwood_500_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::500::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::500::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwalnut_500_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Walnut::PLA::500::2.85::plastic",
       "replaced_by": "sunlu_pla_walnutwood_500_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::500::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name} Wood::Walnut Wood::PLA::500::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_1000_175_p": {
-      "key": "sunlu.json::Sunlu::{color_name} Wood::Wood Wood::PLA::1000.0::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::{color_name} Wood::Wood Wood::PLA::1000.0::1.75::plastic",
       "replaced_by": "sunlu_pla_wood_1000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::1000.0::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::1000.0::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_1000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::1000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::1000::2.85::plastic",
       "replaced_by": "sunlu_pla_wood_1000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::1000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::1000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_2000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::2000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::2000::1.75::plastic",
       "replaced_by": "sunlu_pla_wood_2000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::2000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::2000::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_2000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::2000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::2000::2.85::plastic",
       "replaced_by": "sunlu_pla_wood_2000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::2000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::2000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_250_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::250::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::250::1.75::plastic",
       "replaced_by": "sunlu_pla_wood_250_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::250::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::250::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_250_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::250::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::250::2.85::plastic",
       "replaced_by": "sunlu_pla_wood_250_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::250::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::250::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_3000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::3000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::3000::1.75::plastic",
       "replaced_by": "sunlu_pla_wood_3000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::3000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::3000::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_3000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::3000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::3000::2.85::plastic",
       "replaced_by": "sunlu_pla_wood_3000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::3000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::3000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_5000_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::5000::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::5000::1.75::plastic",
       "replaced_by": "sunlu_pla_wood_5000_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::5000::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::5000::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_5000_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::5000::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::5000::2.85::plastic",
       "replaced_by": "sunlu_pla_wood_5000_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::5000::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::5000::2.85::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_500_175_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::500::1.75::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::500::1.75::plastic",
       "replaced_by": "sunlu_pla_wood_500_175_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::500::1.75::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::500::1.75::plastic",
       "changes": [],
       "note": "wood"
     },
     "sunlu_pla_woodwood_500_285_p": {
-      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::500::2.85::plastic::False",
+      "key": "sunlu.json::Sunlu::Wood {color_name}::Wood Wood::PLA::500::2.85::plastic",
       "replaced_by": "sunlu_pla_wood_500_285_p",
-      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::500::2.85::plastic::False",
+      "new_key": "sunlu.json::Sunlu::{color_name}::Wood::PLA::500::2.85::plastic",
       "changes": [],
       "note": "wood"
     }

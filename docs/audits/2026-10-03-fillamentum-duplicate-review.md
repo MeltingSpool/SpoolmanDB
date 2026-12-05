@@ -192,7 +192,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -270,7 +270,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -348,7 +348,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -412,7 +412,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Anthracite Grey::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -476,7 +476,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -554,7 +554,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -632,7 +632,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -696,7 +696,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Dijon Mustard::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -760,7 +760,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -838,7 +838,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -916,7 +916,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -980,7 +980,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Green Grass::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -1044,7 +1044,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -1122,7 +1122,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -1200,7 +1200,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -1264,7 +1264,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Grey Blue::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -1328,7 +1328,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -1406,7 +1406,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -1484,7 +1484,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -1562,7 +1562,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Metallic Grey::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -1626,7 +1626,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -1704,7 +1704,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -1782,7 +1782,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -1860,7 +1860,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Natural::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -1938,7 +1938,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -2022,7 +2022,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -2106,7 +2106,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -2176,7 +2176,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Show White::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -2246,7 +2246,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -2324,7 +2324,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -2402,7 +2402,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -2480,7 +2480,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Sky Blue::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -2558,7 +2558,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -2636,7 +2636,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -2714,7 +2714,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -2792,7 +2792,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Black::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -2870,7 +2870,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -2948,7 +2948,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -3026,7 +3026,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -3090,7 +3090,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Red::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -3154,7 +3154,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -3232,7 +3232,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -3310,7 +3310,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -3388,7 +3388,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic White::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -3466,7 +3466,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -3544,7 +3544,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -3622,7 +3622,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -3686,7 +3686,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Traffic Yellow::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -3750,7 +3750,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -3828,7 +3828,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -3906,7 +3906,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -3970,7 +3970,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vertigo Grey::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -4034,7 +4034,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -4112,7 +4112,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -4190,7 +4190,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -4254,7 +4254,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill Vivid Pink::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -4318,7 +4318,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::750::1.75::plastic"
     }
 }
 ```
@@ -4396,7 +4396,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::750::2.85::plastic"
     }
 }
 ```
@@ -4474,7 +4474,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::2500::1.75::plastic"
     }
 }
 ```
@@ -4538,7 +4538,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::ASA Extrafill {color_name}::ASA Extrafill White Aluminium::ASA::2500::2.85::plastic"
     }
 }
 ```
@@ -4602,7 +4602,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -4666,7 +4666,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -4730,7 +4730,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -4794,7 +4794,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Cobalt Blue::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -4858,7 +4858,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -4926,7 +4926,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -4994,7 +4994,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -5062,7 +5062,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Concrete Grey::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -5130,7 +5130,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -5194,7 +5194,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -5258,7 +5258,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -5322,7 +5322,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Everybody's Magenta::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -5386,7 +5386,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -5450,7 +5450,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -5514,7 +5514,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -5578,7 +5578,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Green Grass::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -5642,7 +5642,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -5706,7 +5706,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -5770,7 +5770,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -5834,7 +5834,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Metallic Grey::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -5898,7 +5898,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -5963,7 +5963,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -6042,7 +6042,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -6107,7 +6107,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Natural::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -6172,7 +6172,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -6240,7 +6240,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -6322,7 +6322,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -6390,7 +6390,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Peppered Mustard::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -6458,7 +6458,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -6526,7 +6526,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -6594,7 +6594,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -6662,7 +6662,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Rapunzel Silver::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -6730,7 +6730,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -6794,7 +6794,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -6858,7 +6858,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -6922,7 +6922,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Sky Blue::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -6986,7 +6986,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -7050,7 +7050,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -7114,7 +7114,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -7178,7 +7178,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Black::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -7242,7 +7242,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -7306,7 +7306,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -7370,7 +7370,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -7434,7 +7434,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Red::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -7498,7 +7498,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -7562,7 +7562,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -7626,7 +7626,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -7690,7 +7690,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic White::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -7754,7 +7754,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -7818,7 +7818,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -7882,7 +7882,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -7946,7 +7946,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Traffic Yellow::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -8010,7 +8010,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -8078,7 +8078,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -8146,7 +8146,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -8214,7 +8214,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Turquoise Blue::PLA::2500::2.85::plastic"
     }
 }
 ```
@@ -8282,7 +8282,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::750::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::750::1.75::plastic"
     }
 }
 ```
@@ -8346,7 +8346,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::750::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::750::2.85::plastic"
     }
 }
 ```
@@ -8410,7 +8410,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::2500::1.75::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::2500::1.75::plastic"
     }
 }
 ```
@@ -8474,7 +8474,7 @@ Proposed registry entry (reason=duplicate; source is immutable audit/base commit
         "reason": "duplicate",
         "ref": "docs/audits/2026-10-03-fillamentum-duplicate-review.json",
         "source": "e5e15c65934a92c99654b44d22a74e2926cdfe4a",
-        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::2500::2.85::plastic::False"
+        "retired_key": "fillamentum.json::Fillamentum::PLA Extrafill {color_name}::PLA Extrafill Vertigo Grey::PLA::2500::2.85::plastic"
     }
 }
 ```

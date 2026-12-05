@@ -16,9 +16,9 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                  | Survivor                                 | Original baseline key                                                                                      |
 | ------------------------------------------- | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| `amazonbasics_pla_silkplablue_1000_175_p`   | `amazonbasics_pla_silkblue_1000_175_p`   | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Blue::PLA::1000::1.75::plastic::False`   |
-| `amazonbasics_pla_silkplagold_1000_175_p`   | `amazonbasics_pla_silkgold_1000_175_p`   | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic::False`   |
-| `amazonbasics_pla_silkplasilver_1000_175_p` | `amazonbasics_pla_silksilver_1000_175_p` | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic::False` |
+| `amazonbasics_pla_silkplablue_1000_175_p`   | `amazonbasics_pla_silkblue_1000_175_p`   | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Blue::PLA::1000::1.75::plastic`   |
+| `amazonbasics_pla_silkplagold_1000_175_p`   | `amazonbasics_pla_silkgold_1000_175_p`   | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Gold::PLA::1000::1.75::plastic`   |
+| `amazonbasics_pla_silkplasilver_1000_175_p` | `amazonbasics_pla_silksilver_1000_175_p` | `AmazonBasics.json::AmazonBasics::Silk PLA {color_name}::Silk PLA Silver::PLA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

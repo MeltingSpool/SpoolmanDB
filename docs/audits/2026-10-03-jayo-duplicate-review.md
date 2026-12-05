@@ -19,12 +19,12 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                           | Survivor                         | Original baseline key                                                                   |
 | ------------------------------------ | -------------------------------- | --------------------------------------------------------------------------------------- |
-| `jayo_petg_petgblack_1100_175_p`     | `jayo_petg_black_1100_175_p`     | `jayo.json::JAYO::PETG {color_name}::PETG Black::PETG::1100::1.75::plastic::False`      |
-| `jayo_petg_petgmintgreen_1100_175_p` | `jayo_petg_mintgreen_1100_175_p` | `jayo.json::JAYO::PETG {color_name}::PETG Mint Green::PETG::1100::1.75::plastic::False` |
-| `jayo_petg_petgorange_1100_175_p`    | `jayo_petg_orange_1100_175_p`    | `jayo.json::JAYO::PETG {color_name}::PETG Orange::PETG::1100::1.75::plastic::False`     |
-| `jayo_petg_petgred_1100_175_p`       | `jayo_petg_red_1100_175_p`       | `jayo.json::JAYO::PETG {color_name}::PETG Red::PETG::1100::1.75::plastic::False`        |
-| `jayo_petg_petgwhite_1100_175_p`     | `jayo_petg_white_1100_175_p`     | `jayo.json::JAYO::PETG {color_name}::PETG White::PETG::1100::1.75::plastic::False`      |
-| `jayo_pla_plaolivegreen_1100_175_p`  | `jayo_pla_olivegreen_1100_175_p` | `jayo.json::JAYO::PLA {color_name}::PLA Olive Green::PLA::1100::1.75::plastic::False`   |
+| `jayo_petg_petgblack_1100_175_p`     | `jayo_petg_black_1100_175_p`     | `jayo.json::JAYO::PETG {color_name}::PETG Black::PETG::1100::1.75::plastic`      |
+| `jayo_petg_petgmintgreen_1100_175_p` | `jayo_petg_mintgreen_1100_175_p` | `jayo.json::JAYO::PETG {color_name}::PETG Mint Green::PETG::1100::1.75::plastic` |
+| `jayo_petg_petgorange_1100_175_p`    | `jayo_petg_orange_1100_175_p`    | `jayo.json::JAYO::PETG {color_name}::PETG Orange::PETG::1100::1.75::plastic`     |
+| `jayo_petg_petgred_1100_175_p`       | `jayo_petg_red_1100_175_p`       | `jayo.json::JAYO::PETG {color_name}::PETG Red::PETG::1100::1.75::plastic`        |
+| `jayo_petg_petgwhite_1100_175_p`     | `jayo_petg_white_1100_175_p`     | `jayo.json::JAYO::PETG {color_name}::PETG White::PETG::1100::1.75::plastic`      |
+| `jayo_pla_plaolivegreen_1100_175_p`  | `jayo_pla_olivegreen_1100_175_p` | `jayo.json::JAYO::PLA {color_name}::PLA Olive Green::PLA::1100::1.75::plastic`   |
 
 ## Per-group decisions and unresolved metadata
 

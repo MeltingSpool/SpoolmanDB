@@ -101,121 +101,121 @@
   },
   "bindings": {
     "francofil_pla_plapink-ral4003_10000_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::2.85::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_10000_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::2.85::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_500_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::1.75::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_500_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::1.75::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_500_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::2.85::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_500_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::2.85::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_750_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::1.75::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_750_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::1.75::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_5000_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::2.85::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_5000_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::2.85::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_1000_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::2.85::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_1000_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::2.85::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_750_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::2.85::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_750_285_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::2.85::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::2.85::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_5000_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::1.75::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_5000_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::1.75::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_1000_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::1.75::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_1000_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::1.75::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapink-ral4003_10000_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::1.75::plastic",
       "source_color": "Pink - RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
     },
     "francofil_pla_plapinkral4003_10000_175_p": {
-      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::1.75::plastic::False",
+      "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::1.75::plastic",
       "source_color": "Pink RAL 4003",
       "line": "PLA",
       "color": "pink ral 4003"
@@ -364,7 +364,6 @@
           "weight": 10000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -390,7 +389,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -414,7 +413,6 @@
           "weight": 10000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -442,7 +440,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -528,7 +526,6 @@
           "weight": 500,
           "spool_weight": 227,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -554,7 +551,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -578,7 +575,6 @@
           "weight": 500,
           "spool_weight": 227,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -606,7 +602,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -692,7 +688,6 @@
           "weight": 500,
           "spool_weight": 227,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -718,7 +713,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::500::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -742,7 +737,6 @@
           "weight": 500,
           "spool_weight": 227,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -770,7 +764,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -856,7 +850,6 @@
           "weight": 750,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -882,7 +875,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -906,7 +899,6 @@
           "weight": 750,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -934,7 +926,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1020,7 +1012,6 @@
           "weight": 5000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -1046,7 +1037,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -1070,7 +1061,6 @@
           "weight": 5000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -1098,7 +1088,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1184,7 +1174,6 @@
           "weight": 1000,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -1210,7 +1199,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -1234,7 +1223,6 @@
           "weight": 1000,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -1262,7 +1250,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1348,7 +1336,6 @@
           "weight": 750,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -1374,7 +1361,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::750::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -1398,7 +1385,6 @@
           "weight": 750,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 2.85,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -1426,7 +1412,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::2.85::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::2.85::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1512,7 +1498,6 @@
           "weight": 5000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -1538,7 +1523,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::5000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -1562,7 +1547,6 @@
           "weight": 5000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -1590,7 +1574,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1676,7 +1660,6 @@
           "weight": 1000,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -1702,7 +1685,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -1726,7 +1709,6 @@
           "weight": 1000,
           "spool_weight": 246,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -1754,7 +1736,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1840,7 +1822,6 @@
           "weight": 10000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF5786",
           "color_hexes": null,
@@ -1866,7 +1847,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink - RAL 4003::PLA::10000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink - RAL 4003",
           "source_line": "PLA",
@@ -1890,7 +1871,6 @@
           "weight": 10000,
           "spool_weight": 1050,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C63678",
           "color_hexes": null,
@@ -1918,7 +1898,7 @@
           "country_of_origin": "FR",
           "sds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-de-Securite-PLA.pdf",
           "tds_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
-          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::1.75::plastic::False",
+          "key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Pink RAL 4003",
           "source_line": "PLA",
@@ -1991,70 +1971,70 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::2.85::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::2.85::plastic"
     },
     "francofil_pla_plapinkral4003_500_175_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_500_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::1.75::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::1.75::plastic"
     },
     "francofil_pla_plapinkral4003_500_285_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_500_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::2.85::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::500::2.85::plastic"
     },
     "francofil_pla_plapinkral4003_750_175_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_750_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::1.75::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::1.75::plastic"
     },
     "francofil_pla_plapinkral4003_5000_285_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_5000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::2.85::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::2.85::plastic"
     },
     "francofil_pla_plapinkral4003_1000_285_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_1000_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::2.85::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::2.85::plastic"
     },
     "francofil_pla_plapinkral4003_750_285_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_750_285_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::2.85::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::750::2.85::plastic"
     },
     "francofil_pla_plapinkral4003_5000_175_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_5000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::1.75::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::5000::1.75::plastic"
     },
     "francofil_pla_plapinkral4003_1000_175_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::1.75::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::1000::1.75::plastic"
     },
     "francofil_pla_plapinkral4003_10000_175_p": {
       "replaced_by": "francofil_pla_plapink-ral4003_10000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-francofil-owner-closure.json",
       "source": "fe49d9201f7ea37e771b7709a0559e232498d502",
-      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::1.75::plastic::False"
+      "retired_key": "francofil.json::Francofil::PLA {color_name}::PLA Pink RAL 4003::PLA::10000::1.75::plastic"
     }
   },
   "identifier_transfers": [

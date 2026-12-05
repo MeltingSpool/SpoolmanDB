@@ -20,13 +20,13 @@
   },
   "bindings": {
     "splice3d_pla_plaindustrialgray_1000_175_p": {
-      "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Gray::PLA::1000::1.75::plastic::False",
+      "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Gray::PLA::1000::1.75::plastic",
       "source_color": "Industrial Gray",
       "line": "PLA",
       "color": "industrial gray"
     },
     "splice3d_pla_plaindustrialgrey_1000_175_p": {
-      "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic::False",
+      "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic",
       "source_color": "Industrial Grey",
       "line": "PLA",
       "color": "industrial gray"
@@ -54,7 +54,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "bdb7b9",
           "color_hexes": null,
@@ -80,7 +79,7 @@
           "country_of_origin": "GB",
           "sds_url": null,
           "tds_url": null,
-          "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Gray::PLA::1000::1.75::plastic::False",
+          "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Gray::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Industrial Gray",
           "source_line": "PLA",
@@ -104,7 +103,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "5a5955",
           "color_hexes": null,
@@ -130,7 +128,7 @@
           "country_of_origin": "GB",
           "sds_url": null,
           "tds_url": null,
-          "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic::False",
+          "key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Industrial Grey",
           "source_line": "PLA",
@@ -197,7 +195,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-splice3d-owner-closure.json",
       "source": "b0fccc68c5394a1d8da755a4d6bd2c04f9035921",
-      "retired_key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

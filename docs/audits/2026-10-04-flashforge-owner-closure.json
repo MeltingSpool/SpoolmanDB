@@ -29,25 +29,25 @@
   },
   "bindings": {
     "flashforge_pla_pla-gray_500_175_p": {
-      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::500.0::1.75::plastic::False",
+      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::500.0::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "flashforge_pla_pla-grey_500_175_p": {
-      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic::False",
+      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
     },
     "flashforge_pla_pla-gray_1000_175_p": {
-      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::1000.0::1.75::plastic::False",
+      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::1000.0::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "flashforge_pla_pla-grey_1000_175_p": {
-      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::1000.0::1.75::plastic::False",
+      "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::1000.0::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
@@ -75,7 +75,6 @@
           "weight": 500.0,
           "spool_weight": 142.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "515F6C",
           "color_hexes": null,
@@ -95,7 +94,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_TDS_EN.pdf",
-          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::500.0::1.75::plastic::False",
+          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::500.0::1.75::plastic",
           "template": "PLA - {color_name}",
           "source_color": "Gray",
           "source_line": "PLA -",
@@ -119,7 +118,6 @@
           "weight": 500.0,
           "spool_weight": 142.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "4D6383",
           "color_hexes": null,
@@ -139,7 +137,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_TDS_EN.pdf",
-          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic::False",
+          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic",
           "template": "PLA - {color_name}",
           "source_color": "Grey",
           "source_line": "PLA -",
@@ -219,7 +217,6 @@
           "weight": 1000.0,
           "spool_weight": 170.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "515F6C",
           "color_hexes": null,
@@ -239,7 +236,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_TDS_EN.pdf",
-          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::1000.0::1.75::plastic::False",
+          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::1000.0::1.75::plastic",
           "template": "PLA - {color_name}",
           "source_color": "Gray",
           "source_line": "PLA -",
@@ -263,7 +260,6 @@
           "weight": 1000.0,
           "spool_weight": 170.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "4D6383",
           "color_hexes": null,
@@ -283,7 +279,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_TDS_EN.pdf",
-          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::1000.0::1.75::plastic::False",
+          "key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::1000.0::1.75::plastic",
           "template": "PLA - {color_name}",
           "source_color": "Grey",
           "source_line": "PLA -",
@@ -350,14 +346,14 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-flashforge-owner-closure.json",
       "source": "9dc99984c5f5e63f79a3d4fc9c11ca650427a9dc",
-      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic::False"
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic"
     },
     "flashforge_pla_pla-grey_1000_175_p": {
       "replaced_by": "flashforge_pla_pla-gray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-flashforge-owner-closure.json",
       "source": "9dc99984c5f5e63f79a3d4fc9c11ca650427a9dc",
-      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::1000.0::1.75::plastic::False"
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::1000.0::1.75::plastic"
     }
   },
   "identifier_transfers": [],

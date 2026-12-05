@@ -450,7 +450,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "212721",
           "color_hexes": null,
@@ -470,7 +469,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Black",
           "source_line": "ABS",
@@ -494,7 +493,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -514,7 +512,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Black::ABS::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Black::ABS::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Black",
           "source_line": "",
@@ -582,7 +580,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A7A8AA",
           "color_hexes": null,
@@ -602,7 +599,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Grey",
           "source_line": "ABS",
@@ -626,7 +623,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "63666A",
           "color_hexes": null,
@@ -646,7 +642,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::ABS::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::ABS::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Grey",
           "source_line": "",
@@ -714,7 +710,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F1F0ED",
           "color_hexes": null,
@@ -734,7 +729,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS White::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "White",
           "source_line": "ABS",
@@ -758,7 +753,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -778,7 +772,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::White::ABS::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::White::ABS::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "White",
           "source_line": "",
@@ -846,7 +840,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -866,7 +859,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Black::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Black::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Black",
           "source_line": "",
@@ -890,7 +883,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "212721",
           "color_hexes": null,
@@ -910,7 +902,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Black",
           "source_line": "PETG",
@@ -982,7 +974,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "0762C8",
           "color_hexes": null,
@@ -1002,7 +993,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Blue::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Blue::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Blue",
           "source_line": "",
@@ -1026,7 +1017,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "003594",
           "color_hexes": null,
@@ -1046,7 +1036,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Blue",
           "source_line": "PETG",
@@ -1118,7 +1108,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "00FFFFFF",
           "color_hexes": null,
@@ -1138,7 +1127,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Clear::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Clear::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Clear",
           "source_line": "",
@@ -1162,7 +1151,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -1182,7 +1170,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Clear",
           "source_line": "PETG",
@@ -1258,7 +1246,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "009639",
           "color_hexes": null,
@@ -1278,7 +1265,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Green::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Green::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Green",
           "source_line": "",
@@ -1302,7 +1289,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "009639",
           "color_hexes": null,
@@ -1322,7 +1308,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Green",
           "source_line": "PETG",
@@ -1390,7 +1376,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "B1B3B3",
           "color_hexes": null,
@@ -1410,7 +1395,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Grey",
           "source_line": "",
@@ -1434,7 +1419,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "97999B",
           "color_hexes": null,
@@ -1454,7 +1438,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Grey",
           "source_line": "PETG",
@@ -1526,7 +1510,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF7F32",
           "color_hexes": null,
@@ -1546,7 +1529,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Orange::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Orange::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Orange",
           "source_line": "",
@@ -1570,7 +1553,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF7F32",
           "color_hexes": null,
@@ -1590,7 +1572,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Orange",
           "source_line": "PETG",
@@ -1658,7 +1640,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A6DCD",
           "color_hexes": null,
@@ -1678,7 +1659,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Purple",
           "source_line": "PETG",
@@ -1702,7 +1683,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A6DCD",
           "color_hexes": null,
@@ -1722,7 +1702,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Purple::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Purple::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Purple",
           "source_line": "",
@@ -1790,7 +1770,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EFF0F1",
           "color_hexes": null,
@@ -1810,7 +1789,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "White",
           "source_line": "PETG",
@@ -1834,7 +1813,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -1854,7 +1832,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::White::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::White::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "White",
           "source_line": "",
@@ -1926,7 +1904,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F3E500",
           "color_hexes": null,
@@ -1946,7 +1923,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Yellow",
           "source_line": "PETG",
@@ -1970,7 +1947,6 @@
           "weight": 1000.0,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F3E500",
           "color_hexes": null,
@@ -1990,7 +1966,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Yellow::PETG::1000.0::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Yellow::PETG::1000.0::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Yellow",
           "source_line": "",
@@ -2058,7 +2034,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D4B996",
           "color_hexes": null,
@@ -2078,7 +2053,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Beige::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Beige::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Beige",
           "source_line": "Basic",
@@ -2102,7 +2077,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D4B996",
           "color_hexes": null,
@@ -2122,7 +2096,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Beige",
           "source_line": "PLA Basic",
@@ -2186,7 +2160,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "212721",
           "color_hexes": null,
@@ -2206,7 +2179,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Black::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Black::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Black",
           "source_line": "Basic",
@@ -2230,7 +2203,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "212721",
           "color_hexes": null,
@@ -2250,7 +2222,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Black",
           "source_line": "PLA Basic",
@@ -2314,7 +2286,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "7C4D3A",
           "color_hexes": null,
@@ -2334,7 +2305,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Bronze::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Bronze::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Bronze",
           "source_line": "Basic",
@@ -2358,7 +2329,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "7C4D3A",
           "color_hexes": null,
@@ -2378,7 +2348,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bronze::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bronze::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Bronze",
           "source_line": "PLA Basic",
@@ -2442,7 +2412,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "927968",
           "color_hexes": null,
@@ -2462,7 +2431,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Brown::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Brown::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Brown",
           "source_line": "Basic",
@@ -2486,7 +2455,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "927968",
           "color_hexes": null,
@@ -2506,7 +2474,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Brown",
           "source_line": "PLA Basic",
@@ -2570,7 +2538,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "00FFFFFF",
           "color_hexes": null,
@@ -2590,7 +2557,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Clear::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Clear::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Clear",
           "source_line": "Basic",
@@ -2614,7 +2581,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2634,7 +2600,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Clear",
           "source_line": "PLA Basic",
@@ -2702,7 +2668,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "23A3C7",
           "color_hexes": null,
@@ -2722,7 +2687,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Cyan::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Cyan::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Cyan",
           "source_line": "Basic",
@@ -2746,7 +2711,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "23A3C7",
           "color_hexes": null,
@@ -2766,7 +2730,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Cyan",
           "source_line": "PLA Basic",
@@ -2830,7 +2794,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "975E3E",
           "color_hexes": null,
@@ -2850,7 +2813,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Dark Brown::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Dark Brown::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Dark Brown",
           "source_line": "Basic",
@@ -2874,7 +2837,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "975E3E",
           "color_hexes": null,
@@ -2894,7 +2856,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Dark Brown::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Dark Brown::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Dark Brown",
           "source_line": "PLA Basic",
@@ -2958,7 +2920,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "75CB5D",
           "color_hexes": null,
@@ -2978,7 +2939,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Green Flash::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Green Flash::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Green Flash",
           "source_line": "Basic",
@@ -3002,7 +2963,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "75CB5D",
           "color_hexes": null,
@@ -3022,7 +2982,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green Flash::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green Flash::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Green Flash",
           "source_line": "PLA Basic",
@@ -3086,7 +3046,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "CF4F80",
           "color_hexes": null,
@@ -3106,7 +3065,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Magenta::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Magenta::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Magenta",
           "source_line": "Basic",
@@ -3130,7 +3089,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "CF4F80",
           "color_hexes": null,
@@ -3150,7 +3108,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Magenta",
           "source_line": "PLA Basic",
@@ -3214,7 +3172,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF7F32",
           "color_hexes": null,
@@ -3234,7 +3191,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Orange::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Orange::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Orange",
           "source_line": "Basic",
@@ -3258,7 +3215,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF7F32",
           "color_hexes": null,
@@ -3278,7 +3234,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Orange",
           "source_line": "PLA Basic",
@@ -3342,7 +3298,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF8DA1",
           "color_hexes": null,
@@ -3362,7 +3317,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Pink::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Pink::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Pink",
           "source_line": "Basic",
@@ -3386,7 +3341,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF8DA1",
           "color_hexes": null,
@@ -3406,7 +3360,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Pink",
           "source_line": "PLA Basic",
@@ -3470,7 +3424,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A6DCD",
           "color_hexes": null,
@@ -3490,7 +3443,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Purple::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Purple::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Purple",
           "source_line": "Basic",
@@ -3514,7 +3467,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "6A6DCD",
           "color_hexes": null,
@@ -3534,7 +3486,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Purple",
           "source_line": "PLA Basic",
@@ -3598,7 +3550,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "75787B",
           "color_hexes": null,
@@ -3618,7 +3569,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Texture Grey::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Texture Grey::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Texture Grey",
           "source_line": "Basic",
@@ -3642,7 +3593,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "75787B",
           "color_hexes": null,
@@ -3662,7 +3612,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Texture Grey",
           "source_line": "PLA Basic",
@@ -3726,7 +3676,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EFF0F1",
           "color_hexes": null,
@@ -3746,7 +3695,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic White::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic White::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "White",
           "source_line": "Basic",
@@ -3770,7 +3719,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "EFF0F1",
           "color_hexes": null,
@@ -3790,7 +3738,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "White",
           "source_line": "PLA Basic",
@@ -3854,7 +3802,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F3E500",
           "color_hexes": null,
@@ -3874,7 +3821,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Yellow::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Yellow::PLA::1000::1.75::plastic",
           "template": "Basic {color_name}",
           "source_color": "Yellow",
           "source_line": "Basic",
@@ -3898,7 +3845,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F3E500",
           "color_hexes": null,
@@ -3918,7 +3864,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Yellow",
           "source_line": "PLA Basic",
@@ -3982,7 +3928,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "212721",
           "color_hexes": null,
@@ -4002,7 +3947,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Black::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Black::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Black",
           "source_line": "",
@@ -4026,7 +3971,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "212721",
           "color_hexes": null,
@@ -4046,7 +3990,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Black",
           "source_line": "TPU",
@@ -4110,7 +4054,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "005EB8",
           "color_hexes": null,
@@ -4130,7 +4073,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Blue::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Blue::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Blue",
           "source_line": "",
@@ -4154,7 +4097,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "005EB8",
           "color_hexes": null,
@@ -4174,7 +4116,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Blue",
           "source_line": "TPU",
@@ -4238,7 +4180,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "00FFFFFF",
           "color_hexes": null,
@@ -4258,7 +4199,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Clear::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Clear::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Clear",
           "source_line": "",
@@ -4282,7 +4223,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -4302,7 +4242,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Clear::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Clear::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Clear",
           "source_line": "TPU",
@@ -4374,7 +4314,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "79C000",
           "color_hexes": null,
@@ -4394,7 +4333,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Green::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Green::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Green",
           "source_line": "",
@@ -4418,7 +4357,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "79C000",
           "color_hexes": null,
@@ -4438,7 +4376,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Green",
           "source_line": "TPU",
@@ -4502,7 +4440,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "63666A",
           "color_hexes": null,
@@ -4522,7 +4459,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Grey",
           "source_line": "",
@@ -4546,7 +4483,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "63666A",
           "color_hexes": null,
@@ -4566,7 +4502,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Grey::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Grey::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Grey",
           "source_line": "TPU",
@@ -4630,7 +4566,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E9E9E7",
           "color_hexes": null,
@@ -4650,7 +4585,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Milky White::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Milky White::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Milky White",
           "source_line": "",
@@ -4674,7 +4609,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E9E9E7",
           "color_hexes": null,
@@ -4694,7 +4628,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Milky White::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Milky White::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Milky White",
           "source_line": "TPU",
@@ -4758,7 +4692,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF6A13",
           "color_hexes": null,
@@ -4778,7 +4711,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Orange::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Orange::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Orange",
           "source_line": "",
@@ -4802,7 +4735,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FF6A13",
           "color_hexes": null,
@@ -4822,7 +4754,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Orange",
           "source_line": "TPU",
@@ -4886,7 +4818,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A438A8",
           "color_hexes": null,
@@ -4906,7 +4837,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Purple::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Purple::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Purple",
           "source_line": "",
@@ -4930,7 +4861,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A438A8",
           "color_hexes": null,
@@ -4950,7 +4880,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Purple::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Purple::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Purple",
           "source_line": "TPU",
@@ -5014,7 +4944,6 @@
           "weight": 1000,
           "spool_weight": 127,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D22630",
           "color_hexes": null,
@@ -5034,7 +4963,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::{color_name}::Red::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::{color_name}::Red::TPU::1000::1.75::plastic",
           "template": "{color_name}",
           "source_color": "Red",
           "source_line": "",
@@ -5058,7 +4987,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D22630",
           "color_hexes": null,
@@ -5078,7 +5006,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic::False",
+          "key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic",
           "template": "TPU {color_name}",
           "source_color": "Red",
           "source_line": "TPU",
@@ -5129,252 +5057,252 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic"
     },
     "anycubic_abs_absgrey_1000_175_p": {
       "replaced_by": "anycubic_abs_grey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS Grey::ABS::1000::1.75::plastic"
     },
     "anycubic_abs_abswhite_1000_175_p": {
       "replaced_by": "anycubic_abs_white_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::ABS {color_name}::ABS White::ABS::1000::1.75::plastic"
     },
     "anycubic_petg_petgblack_1000_175_p": {
       "replaced_by": "anycubic_petg_black_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petgblue_1000_175_p": {
       "replaced_by": "anycubic_petg_blue_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petgclear_1000_175_p": {
       "replaced_by": "anycubic_petg_clear_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petggreen_1000_175_p": {
       "replaced_by": "anycubic_petg_green_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petggrey_1000_175_p": {
       "replaced_by": "anycubic_petg_grey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petgorange_1000_175_p": {
       "replaced_by": "anycubic_petg_orange_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petgpurple_1000_175_p": {
       "replaced_by": "anycubic_petg_purple_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petgwhite_1000_175_p": {
       "replaced_by": "anycubic_petg_white_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::plastic"
     },
     "anycubic_petg_petgyellow_1000_175_p": {
       "replaced_by": "anycubic_petg_yellow_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicbeige_1000_175_p": {
       "replaced_by": "anycubic_pla_basicbeige_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicblack_1000_175_p": {
       "replaced_by": "anycubic_pla_basicblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicbronze_1000_175_p": {
       "replaced_by": "anycubic_pla_basicbronze_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bronze::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bronze::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicbrown_1000_175_p": {
       "replaced_by": "anycubic_pla_basicbrown_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicclear_1000_175_p": {
       "replaced_by": "anycubic_pla_basicclear_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasiccyan_1000_175_p": {
       "replaced_by": "anycubic_pla_basiccyan_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicdarkbrown_1000_175_p": {
       "replaced_by": "anycubic_pla_basicdarkbrown_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Dark Brown::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Dark Brown::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicgreenflash_1000_175_p": {
       "replaced_by": "anycubic_pla_basicgreenflash_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green Flash::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green Flash::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicmagenta_1000_175_p": {
       "replaced_by": "anycubic_pla_basicmagenta_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicorange_1000_175_p": {
       "replaced_by": "anycubic_pla_basicorange_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicpink_1000_175_p": {
       "replaced_by": "anycubic_pla_basicpink_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicpurple_1000_175_p": {
       "replaced_by": "anycubic_pla_basicpurple_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasictexturegrey_1000_175_p": {
       "replaced_by": "anycubic_pla_basictexturegrey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicwhite_1000_175_p": {
       "replaced_by": "anycubic_pla_basicwhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::plastic"
     },
     "anycubic_pla_plabasicyellow_1000_175_p": {
       "replaced_by": "anycubic_pla_basicyellow_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::plastic"
     },
     "anycubic_tpu_tpublack_1000_175_p": {
       "replaced_by": "anycubic_tpu_black_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Black::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpublue_1000_175_p": {
       "replaced_by": "anycubic_tpu_blue_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Blue::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpuclear_1000_175_p": {
       "replaced_by": "anycubic_tpu_clear_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Clear::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Clear::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpugreen_1000_175_p": {
       "replaced_by": "anycubic_tpu_green_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Green::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpugrey_1000_175_p": {
       "replaced_by": "anycubic_tpu_grey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Grey::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Grey::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpumilkywhite_1000_175_p": {
       "replaced_by": "anycubic_tpu_milkywhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Milky White::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Milky White::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpuorange_1000_175_p": {
       "replaced_by": "anycubic_tpu_orange_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Orange::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpupurple_1000_175_p": {
       "replaced_by": "anycubic_tpu_purple_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Purple::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Purple::TPU::1000::1.75::plastic"
     },
     "anycubic_tpu_tpured_1000_175_p": {
       "replaced_by": "anycubic_tpu_red_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-03-anycubic-duplicate-review.json",
       "source": "a4d9aed6ef055e4c351fe052cf9f850af0daa9a4",
-      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic::False"
+      "retired_key": "anycubic.json::ANYCUBIC::TPU {color_name}::TPU Red::TPU::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],
@@ -6800,8 +6728,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "is_refill": true
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -6909,8 +6836,7 @@
       "density": 1.23,
       "weights": [
         {
-          "weight": 1000,
-          "is_refill": true
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -6978,8 +6904,7 @@
       "density": 1.21,
       "weights": [
         {
-          "weight": 1000,
-          "is_refill": true
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -7048,7 +6973,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -7069,7 +6993,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Black::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Black::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 1,
       "weight_index": 0,
@@ -7113,7 +7037,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F3E500",
         "color_hexes": null,
@@ -7134,7 +7057,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Glow {color_name}::Glow Yellow::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Glow {color_name}::Glow Yellow::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 2,
       "weight_index": 0,
@@ -7179,7 +7102,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -7200,7 +7122,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Glow {color_name}::Glow Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Glow {color_name}::Glow Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 2,
       "weight_index": 0,
@@ -7245,7 +7167,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0762C8",
         "color_hexes": null,
@@ -7266,7 +7187,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Glow {color_name}::Glow Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Glow {color_name}::Glow Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 2,
       "weight_index": 0,
@@ -7311,7 +7232,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E8E8E8",
         "color_hexes": null,
@@ -7332,7 +7252,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Grey::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Grey::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7377,7 +7297,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "000000",
         "color_hexes": null,
@@ -7398,7 +7317,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Black::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Black::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7443,7 +7362,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FFFFFF",
         "color_hexes": null,
@@ -7464,7 +7382,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte White::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte White::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7509,7 +7427,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F3E500",
         "color_hexes": null,
@@ -7530,7 +7447,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Yellow::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Yellow::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7575,7 +7492,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0047BB",
         "color_hexes": null,
@@ -7596,7 +7512,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Blue::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Blue::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7641,7 +7557,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": null,
         "color_hexes": [
@@ -7665,7 +7580,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Green-Brown::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Green-Brown::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7714,7 +7629,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -7735,7 +7649,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Green::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Green::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7780,7 +7694,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8AD8ED",
         "color_hexes": null,
@@ -7801,7 +7714,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Ice Blue::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Ice Blue::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7846,7 +7759,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF7F32",
         "color_hexes": null,
@@ -7867,7 +7779,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Orange::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Orange::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7912,7 +7824,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "6558B1",
         "color_hexes": null,
@@ -7933,7 +7844,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Purple::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Purple::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -7978,7 +7889,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": null,
         "color_hexes": [
@@ -8002,7 +7912,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Red-Blue::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Red-Blue::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -8051,7 +7961,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "C8102E",
         "color_hexes": null,
@@ -8072,7 +7981,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Red::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Red::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -8117,7 +8026,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F4C1E1",
         "color_hexes": null,
@@ -8138,7 +8046,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Sakura Pink::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::Matte {color_name}::Matte Sakura Pink::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 3,
       "weight_index": 0,
@@ -8183,7 +8091,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "B1B3B3",
         "color_hexes": null,
@@ -8204,7 +8111,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Grey::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Grey::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 4,
       "weight_index": 0,
@@ -8248,7 +8155,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "C8102E",
         "color_hexes": null,
@@ -8269,7 +8175,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 4,
       "weight_index": 0,
@@ -8313,7 +8219,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -8334,7 +8239,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Blue (Navy Blue)::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Blue (Navy Blue)::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 4,
       "weight_index": 0,
@@ -8378,7 +8283,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -8399,7 +8303,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 4,
       "weight_index": 0,
@@ -8443,7 +8347,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8A8D8F",
         "color_hexes": null,
@@ -8464,7 +8367,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Texture Silver::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Basic {color_name}::Basic Texture Silver::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 4,
       "weight_index": 0,
@@ -8508,7 +8411,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -8529,7 +8431,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Black::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Black::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8573,7 +8475,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F1F0ED",
         "color_hexes": null,
@@ -8594,7 +8495,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Grey::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8638,7 +8539,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FFFFFF",
         "color_hexes": null,
@@ -8659,7 +8559,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::White::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::White::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8703,7 +8603,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E10600",
         "color_hexes": null,
@@ -8724,7 +8623,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Red::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Red::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8768,7 +8667,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF7338",
         "color_hexes": null,
@@ -8789,7 +8687,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Orange::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Orange::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8833,7 +8731,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "695FA2",
         "color_hexes": null,
@@ -8854,7 +8751,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Purple::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Purple::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8898,7 +8795,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0762C8",
         "color_hexes": null,
@@ -8919,7 +8815,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Blue::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Blue::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -8963,7 +8859,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "2DC84D",
         "color_hexes": null,
@@ -8984,7 +8879,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Green::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Green::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -9028,7 +8923,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FDDB27",
         "color_hexes": null,
@@ -9049,7 +8943,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Yellow::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Yellow::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -9093,7 +8987,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8A8D8F",
         "color_hexes": null,
@@ -9114,7 +9007,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Silver::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Silver::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -9158,7 +9051,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "74D1EA",
         "color_hexes": null,
@@ -9179,7 +9071,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::Light Blue::PLA+::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::Light Blue::PLA+::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 5,
       "weight_index": 0,
@@ -9223,7 +9115,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -9244,7 +9135,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Black::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Black::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9288,7 +9179,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "53565A",
         "color_hexes": null,
@@ -9309,7 +9199,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Grey::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Grey::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9353,7 +9243,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F3F4F5",
         "color_hexes": null,
@@ -9374,7 +9263,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed White::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed White::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9418,7 +9307,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "BA0C2F",
         "color_hexes": null,
@@ -9439,7 +9327,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Red::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Red::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9483,7 +9371,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF7338",
         "color_hexes": null,
@@ -9504,7 +9391,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Orange::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Orange::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9548,7 +9435,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0762C8",
         "color_hexes": null,
@@ -9569,7 +9455,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Blue::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Blue::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9613,7 +9499,6 @@
         "weight": 1000,
         "spool_weight": 125,
         "spool_type": "cardboard",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "2DC84D",
         "color_hexes": null,
@@ -9634,7 +9519,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Green::PLA::1000::1.75::cardboard::False",
+      "key": "anycubic.json::ANYCUBIC::High Speed {color_name}::High Speed Green::PLA::1000::1.75::cardboard",
       "filename": "anycubic.json",
       "definition_index": 6,
       "weight_index": 0,
@@ -9678,7 +9563,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "43403D",
         "color_hexes": null,
@@ -9699,7 +9583,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Black::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Black::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 7,
       "weight_index": 0,
@@ -9744,7 +9628,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "3177A3",
         "color_hexes": null,
@@ -9765,7 +9648,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 7,
       "weight_index": 0,
@@ -9810,7 +9693,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "956C58",
         "color_hexes": null,
@@ -9831,7 +9713,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Copper::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Copper::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 7,
       "weight_index": 0,
@@ -9876,7 +9758,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "B59C7D",
         "color_hexes": null,
@@ -9897,7 +9778,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Champagne::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Metal {color_name}::Metal Champagne::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 7,
       "weight_index": 0,
@@ -9942,7 +9823,6 @@
         "weight": 1000,
         "spool_weight": 127,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FFFFFF",
         "color_hexes": null,
@@ -9963,7 +9843,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::{color_name}::White::TPU::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::{color_name}::White::TPU::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 8,
       "weight_index": 0,
@@ -10007,7 +9887,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "4E5E28",
         "color_hexes": null,
@@ -10028,7 +9907,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Army Green::ASA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Army Green::ASA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 11,
       "weight_index": 0,
@@ -10071,7 +9950,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -10092,7 +9970,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Black::ASA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Black::ASA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 11,
       "weight_index": 0,
@@ -10135,7 +10013,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0047BB",
         "color_hexes": null,
@@ -10156,7 +10033,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Blue::ASA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Blue::ASA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 11,
       "weight_index": 0,
@@ -10199,7 +10076,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -10220,7 +10096,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Grey::ASA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Grey::ASA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 11,
       "weight_index": 0,
@@ -10263,7 +10139,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "BA0C2F",
         "color_hexes": null,
@@ -10284,7 +10159,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Red::ASA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA Red::ASA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 11,
       "weight_index": 0,
@@ -10327,7 +10202,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F1F0ED",
         "color_hexes": null,
@@ -10348,7 +10222,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA White::ASA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::ASA {color_name}::ASA White::ASA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 11,
       "weight_index": 0,
@@ -10391,7 +10265,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "D4B996",
         "color_hexes": null,
@@ -10412,7 +10285,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Beige::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Beige::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10455,7 +10328,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "927968",
         "color_hexes": null,
@@ -10476,7 +10348,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Brown::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Brown::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10519,7 +10391,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F9DFB9",
         "color_hexes": null,
@@ -10540,7 +10411,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Cream::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Cream::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10583,7 +10454,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "7E868A",
         "color_hexes": null,
@@ -10604,7 +10474,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Dark Grey::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Dark Grey::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10647,7 +10517,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "43523B",
         "color_hexes": null,
@@ -10668,7 +10537,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Forest Green::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Forest Green::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10711,7 +10580,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0084D4",
         "color_hexes": null,
@@ -10732,7 +10600,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Lake Blue::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Lake Blue::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10775,7 +10643,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "78D64B",
         "color_hexes": null,
@@ -10796,7 +10663,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Lime Green::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Lime Green::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10839,7 +10706,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "A9754F",
         "color_hexes": null,
@@ -10860,7 +10726,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Peanut Brown::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Peanut Brown::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10903,7 +10769,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FB637E",
         "color_hexes": null,
@@ -10924,7 +10789,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Pink::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Pink::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -10967,7 +10832,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "C8102E",
         "color_hexes": null,
@@ -10988,7 +10852,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -11031,7 +10895,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -11052,7 +10915,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Texture Grey::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Texture Grey::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -11095,7 +10958,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8A8D8F",
         "color_hexes": null,
@@ -11116,7 +10978,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Texture Silver::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Texture Silver::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 12,
       "weight_index": 0,
@@ -11159,7 +11021,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "69B3E7",
         "color_hexes": null,
@@ -11180,7 +11041,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Blue::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Blue::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11224,7 +11085,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "CDA077",
         "color_hexes": null,
@@ -11245,7 +11105,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Brown::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Brown::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11289,7 +11149,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FFFFFF",
         "color_hexes": null,
@@ -11310,7 +11169,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Clear::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Clear::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11354,7 +11213,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "7CE0D3",
         "color_hexes": null,
@@ -11375,7 +11233,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Green::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Green::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11419,7 +11277,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "6A6C6E",
         "color_hexes": null,
@@ -11440,7 +11297,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Grey::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Grey::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11484,7 +11341,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "78874D",
         "color_hexes": null,
@@ -11505,7 +11361,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Olive::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Olive::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11549,7 +11405,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF8F1C",
         "color_hexes": null,
@@ -11570,7 +11425,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Orange::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Orange::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11614,7 +11469,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F8C1B8",
         "color_hexes": null,
@@ -11635,7 +11489,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Pink::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Pink::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11679,7 +11533,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "D7A9E3",
         "color_hexes": null,
@@ -11700,7 +11553,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Purple::PETG::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::Translucent PETG {color_name}::Translucent PETG Purple::PETG::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 13,
       "weight_index": 0,
@@ -11744,7 +11597,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -11765,7 +11617,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Black::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Black::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -11808,7 +11660,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "3E55AB",
         "color_hexes": null,
@@ -11829,7 +11680,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -11872,7 +11723,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "3DB24E",
         "color_hexes": null,
@@ -11893,7 +11743,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -11936,7 +11786,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -11957,7 +11806,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Grey::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Grey::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12000,7 +11849,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF7338",
         "color_hexes": null,
@@ -12021,7 +11869,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Orange::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Orange::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12064,7 +11912,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F88192",
         "color_hexes": null,
@@ -12085,7 +11932,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Pink::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Pink::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12128,7 +11975,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "695FA2",
         "color_hexes": null,
@@ -12149,7 +11995,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Purple::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Purple::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12192,7 +12038,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E10600",
         "color_hexes": null,
@@ -12213,7 +12058,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12256,7 +12101,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F1F0ED",
         "color_hexes": null,
@@ -12277,7 +12121,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA White::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA White::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12320,7 +12164,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FDDB27",
         "color_hexes": null,
@@ -12341,7 +12184,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Yellow::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::High-Speed PLA {color_name}::High-Speed PLA Yellow::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 14,
       "weight_index": 0,
@@ -12384,7 +12227,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -12405,7 +12247,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 15,
       "weight_index": 0,
@@ -12448,7 +12290,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "C8102E",
         "color_hexes": null,
@@ -12469,7 +12310,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bright Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Bright Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 15,
       "weight_index": 0,
@@ -12512,7 +12353,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -12533,7 +12373,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Classic Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Classic Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 15,
       "weight_index": 0,
@@ -12576,7 +12416,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8A8D8F",
         "color_hexes": null,
@@ -12597,7 +12436,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Silver::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Silver::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 15,
       "weight_index": 0,
@@ -12640,7 +12479,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "1F2A44",
         "color_hexes": null,
@@ -12661,7 +12499,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 16,
       "weight_index": 0,
@@ -12704,7 +12542,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "5E4241",
         "color_hexes": null,
@@ -12725,7 +12562,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Brown::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Brown::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 16,
       "weight_index": 0,
@@ -12768,7 +12605,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "4E5B31",
         "color_hexes": null,
@@ -12789,7 +12625,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 16,
       "weight_index": 0,
@@ -12832,7 +12668,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "491D70",
         "color_hexes": null,
@@ -12853,7 +12688,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Purple::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Galaxy {color_name}::PLA Galaxy Purple::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 16,
       "weight_index": 0,
@@ -12896,7 +12731,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "9D4815",
         "color_hexes": null,
@@ -12917,7 +12751,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Marble {color_name}::PLA Marble Brick Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Marble {color_name}::PLA Marble Brick Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 17,
       "weight_index": 0,
@@ -12960,7 +12794,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "EFF0F1",
         "color_hexes": null,
@@ -12981,7 +12814,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Marble {color_name}::PLA Marble Marble White::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Marble {color_name}::PLA Marble Marble White::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 17,
       "weight_index": 0,
@@ -13024,7 +12857,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "484A49",
         "color_hexes": null,
@@ -13045,7 +12877,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte Black::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte Black::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 18,
       "weight_index": 0,
@@ -13089,7 +12921,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF0000",
         "color_hexes": null,
@@ -13110,7 +12941,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 18,
       "weight_index": 0,
@@ -13154,7 +12985,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "633B45",
         "color_hexes": null,
@@ -13175,7 +13005,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte Red Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte Red Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 18,
       "weight_index": 0,
@@ -13219,7 +13049,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F1F0ED",
         "color_hexes": null,
@@ -13240,7 +13069,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte White::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Matte {color_name}::PLA Matte White::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 18,
       "weight_index": 0,
@@ -13284,7 +13113,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "3177A3",
         "color_hexes": null,
@@ -13305,7 +13133,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Metal {color_name}::PLA Metal Metallic Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Metal {color_name}::PLA Metal Metallic Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 19,
       "weight_index": 0,
@@ -13348,7 +13176,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "D4B996",
         "color_hexes": null,
@@ -13369,7 +13196,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Beige::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Beige::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13412,7 +13239,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -13433,7 +13259,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Black::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Black::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13476,7 +13302,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -13497,7 +13322,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13540,7 +13365,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "927968",
         "color_hexes": null,
@@ -13561,7 +13385,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Brown::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Brown::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13604,7 +13428,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -13625,7 +13448,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13668,7 +13491,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "B1B3B3",
         "color_hexes": null,
@@ -13689,7 +13511,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Grey::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Grey::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13732,7 +13554,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "5B618F",
         "color_hexes": null,
@@ -13753,7 +13574,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Interstellar Violet::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Interstellar Violet::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13796,7 +13617,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "ADD8E6",
         "color_hexes": null,
@@ -13817,7 +13637,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Light Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Light Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13860,7 +13680,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF7F32",
         "color_hexes": null,
@@ -13881,7 +13700,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Orange::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Orange::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13924,7 +13743,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FFC196",
         "color_hexes": null,
@@ -13945,7 +13763,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Peach Pink::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Peach Pink::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -13988,7 +13806,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "6A6DCD",
         "color_hexes": null,
@@ -14009,7 +13826,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Purple::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Purple::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14052,7 +13869,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E10600",
         "color_hexes": null,
@@ -14073,7 +13889,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14116,7 +13932,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8A8D8F",
         "color_hexes": null,
@@ -14137,7 +13952,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Silver::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Silver::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14180,7 +13995,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "89A84F",
         "color_hexes": null,
@@ -14201,7 +14015,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Spring Leaf::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Spring Leaf::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14244,7 +14058,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -14265,7 +14078,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Texture Grey::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Texture Grey::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14308,7 +14121,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009CBD",
         "color_hexes": null,
@@ -14329,7 +14141,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Tropical Turquoise::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Tropical Turquoise::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14372,7 +14184,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F3E500",
         "color_hexes": null,
@@ -14393,7 +14204,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Vibrant Yellow::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Vibrant Yellow::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14436,7 +14247,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "EFF0F1",
         "color_hexes": null,
@@ -14457,7 +14267,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus White::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus White::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 20,
       "weight_index": 0,
@@ -14500,7 +14310,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "0067B9",
         "color_hexes": null,
@@ -14521,7 +14330,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14564,7 +14373,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "008755",
         "color_hexes": null,
@@ -14585,7 +14393,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Christmas Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Christmas Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14628,7 +14436,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "D22630",
         "color_hexes": null,
@@ -14649,7 +14456,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Christmas Red::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Christmas Red::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14692,7 +14499,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "AF5C37",
         "color_hexes": null,
@@ -14713,7 +14519,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14756,7 +14562,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "52D2BC",
         "color_hexes": null,
@@ -14777,7 +14582,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14820,7 +14625,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "D19000",
         "color_hexes": null,
@@ -14841,7 +14645,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Light Gold::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Light Gold::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14884,7 +14688,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FCAFC0",
         "color_hexes": null,
@@ -14905,7 +14708,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Pink::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Pink::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -14948,7 +14751,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8B84D7",
         "color_hexes": null,
@@ -14969,7 +14771,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Purple::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Purple::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -15012,7 +14814,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FF41B8",
         "color_hexes": null,
@@ -15033,7 +14834,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Rainbow::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Rainbow::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -15076,7 +14877,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F2A900",
         "color_hexes": null,
@@ -15097,7 +14897,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Shiny Gold::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Shiny Gold::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -15141,7 +14941,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "8D9093",
         "color_hexes": null,
@@ -15162,7 +14961,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Silver::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk Silver::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -15205,7 +15004,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E9E9E7",
         "color_hexes": null,
@@ -15226,7 +15024,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk White::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk {color_name}::PLA Silk White::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 21,
       "weight_index": 0,
@@ -15269,7 +15067,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -15290,7 +15087,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15333,7 +15130,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -15354,7 +15150,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Gold::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Gold::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15397,7 +15193,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -15418,7 +15213,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15461,7 +15256,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -15482,7 +15276,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Purple::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Black-Purple::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15525,7 +15319,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -15546,7 +15339,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Blue-Green-Purple::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Blue-Green-Purple::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15589,7 +15382,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "F67599",
         "color_hexes": null,
@@ -15610,7 +15402,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Pink-Gold::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Pink-Gold::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15653,7 +15445,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E63888",
         "color_hexes": null,
@@ -15674,7 +15465,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Red-Blue::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Red-Blue::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15717,7 +15508,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "E10600",
         "color_hexes": null,
@@ -15738,7 +15528,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Red-Gold::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Red-Gold::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15781,7 +15571,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FDDB27",
         "color_hexes": null,
@@ -15802,7 +15591,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Yellow-Green::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Silk Dual-Tricolor {color_name}::PLA Silk Dual-Tricolor Yellow-Green::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 22,
       "weight_index": 0,
@@ -15845,7 +15634,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "5B618F",
         "color_hexes": null,
@@ -15866,7 +15654,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Intersellar Violet::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Intersellar Violet::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 23,
       "weight_index": 0,
@@ -15909,7 +15697,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "FFC196",
         "color_hexes": null,
@@ -15930,7 +15717,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Peach Pink::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Peach Pink::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 23,
       "weight_index": 0,
@@ -15973,7 +15760,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "89A84F",
         "color_hexes": null,
@@ -15994,7 +15780,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Spring Leaf::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Spring Leaf::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 23,
       "weight_index": 0,
@@ -16037,7 +15823,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": "plastic",
-        "is_refill": false,
         "diameter": 1.75,
         "color_hex": "009CBD",
         "color_hexes": null,
@@ -16058,7 +15843,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Tropical Turquoise::PLA::1000::1.75::plastic::False",
+      "key": "anycubic.json::ANYCUBIC::PLA Special {color_name}::PLA Special Tropical Turquoise::PLA::1000::1.75::plastic",
       "filename": "anycubic.json",
       "definition_index": 23,
       "weight_index": 0,
@@ -16101,7 +15886,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -16128,7 +15912,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Black::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16143,8 +15927,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16176,7 +15959,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "EFF0F1",
         "color_hexes": null,
@@ -16203,7 +15985,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic White::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16218,8 +16000,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16251,7 +16032,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -16278,7 +16058,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Grey::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16293,8 +16073,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16326,7 +16105,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "CE3845",
         "color_hexes": null,
@@ -16353,7 +16131,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Red::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Red::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16368,8 +16146,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16401,7 +16178,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -16428,7 +16204,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Blue::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Blue::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16443,8 +16219,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16476,7 +16251,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "F3E500",
         "color_hexes": null,
@@ -16503,7 +16277,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Yellow::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16518,8 +16292,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16551,7 +16324,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -16578,7 +16350,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Green::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16593,8 +16365,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16626,7 +16397,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FF7F32",
         "color_hexes": null,
@@ -16653,7 +16423,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Orange::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16668,8 +16438,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16701,7 +16470,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "6A6DCD",
         "color_hexes": null,
@@ -16728,7 +16496,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Purple::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16743,8 +16511,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16776,7 +16543,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "D4B996",
         "color_hexes": null,
@@ -16803,7 +16569,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Beige::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16818,8 +16584,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16851,7 +16616,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "8A8D8F",
         "color_hexes": null,
@@ -16878,7 +16642,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Silver::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Texture Silver::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16893,8 +16657,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -16926,7 +16689,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FF8DA1",
         "color_hexes": null,
@@ -16953,7 +16715,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Pink::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -16968,8 +16730,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17001,7 +16762,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FFC196",
         "color_hexes": null,
@@ -17028,7 +16788,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Peach Pink::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Peach Pink::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17043,8 +16803,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17076,7 +16835,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "89A84F",
         "color_hexes": null,
@@ -17103,7 +16861,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Spring Leaf::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Spring Leaf::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17118,8 +16876,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17151,7 +16908,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "927968",
         "color_hexes": null,
@@ -17178,7 +16934,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Brown::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17193,8 +16949,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17226,7 +16981,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "CF4F80",
         "color_hexes": null,
@@ -17253,7 +17007,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Magenta::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17268,8 +17022,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17301,7 +17054,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "009CBD",
         "color_hexes": null,
@@ -17328,7 +17080,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Tropical Turquoise::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Tropical Turquoise::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17343,8 +17095,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17376,7 +17127,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FFFFFF",
         "color_hexes": null,
@@ -17403,7 +17153,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Clear::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17418,8 +17168,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17452,7 +17201,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "23A3C7",
         "color_hexes": null,
@@ -17479,7 +17227,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Cyan::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17494,8 +17242,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17527,7 +17274,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "5B618F",
         "color_hexes": null,
@@ -17554,7 +17300,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Interstellar Violet::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Interstellar Violet::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17569,8 +17315,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17602,7 +17347,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "B1B3B3",
         "color_hexes": null,
@@ -17629,7 +17373,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Basic {color_name}::PLA Basic Grey::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 25,
       "weight_index": 0,
@@ -17644,8 +17388,7 @@
         "density": 1.24,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17677,7 +17420,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FFFFFF",
         "color_hexes": null,
@@ -17704,7 +17446,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Clear::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -17719,8 +17461,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17753,7 +17494,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "EFF0F1",
         "color_hexes": null,
@@ -17780,7 +17520,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG White::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -17795,8 +17535,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17828,7 +17567,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "97999B",
         "color_hexes": null,
@@ -17855,7 +17593,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Grey::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -17870,8 +17608,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17903,7 +17640,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -17930,7 +17666,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Texture Grey::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Texture Grey::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -17945,8 +17681,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -17978,7 +17713,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "F3E500",
         "color_hexes": null,
@@ -18005,7 +17739,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Yellow::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18020,8 +17754,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18053,7 +17786,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FF7F32",
         "color_hexes": null,
@@ -18080,7 +17812,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Orange::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18095,8 +17827,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18128,7 +17859,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "C8102E",
         "color_hexes": null,
@@ -18155,7 +17885,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Red::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Red::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18170,8 +17900,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18203,7 +17932,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -18230,7 +17958,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Green::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18245,8 +17973,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18278,7 +18005,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "6A6DCD",
         "color_hexes": null,
@@ -18305,7 +18031,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Purple::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18320,8 +18046,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18353,7 +18078,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -18380,7 +18104,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Blue::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18395,8 +18119,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18428,7 +18151,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -18455,7 +18177,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PETG {color_name}::PETG Black::PETG::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 26,
       "weight_index": 0,
@@ -18470,8 +18192,7 @@
         "density": 1.23,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18503,7 +18224,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "212721",
         "color_hexes": null,
@@ -18530,7 +18250,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Black::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Black::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18545,8 +18265,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18578,7 +18297,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "EFF0F1",
         "color_hexes": null,
@@ -18605,7 +18323,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus White::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus White::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18620,8 +18338,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18653,7 +18370,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "75787B",
         "color_hexes": null,
@@ -18680,7 +18396,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Texture Grey::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Texture Grey::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18695,8 +18411,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18728,7 +18443,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "C8102E",
         "color_hexes": null,
@@ -18755,7 +18469,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Red::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Red::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18770,8 +18484,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18803,7 +18516,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "003594",
         "color_hexes": null,
@@ -18830,7 +18542,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Blue::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Blue::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18845,8 +18557,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18878,7 +18589,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "F3E500",
         "color_hexes": null,
@@ -18905,7 +18615,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Yellow::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Yellow::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18920,8 +18630,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -18953,7 +18662,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "009639",
         "color_hexes": null,
@@ -18980,7 +18688,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Green::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Green::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -18995,8 +18703,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -19028,7 +18735,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FF7F32",
         "color_hexes": null,
@@ -19055,7 +18761,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Orange::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Orange::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -19070,8 +18776,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -19103,7 +18808,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "FF8DA1",
         "color_hexes": null,
@@ -19130,7 +18834,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Pink::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Pink::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -19145,8 +18849,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [
@@ -19178,7 +18881,6 @@
         "weight": 1000,
         "spool_weight": null,
         "spool_type": null,
-        "is_refill": true,
         "diameter": 1.75,
         "color_hex": "6A6DCD",
         "color_hexes": null,
@@ -19205,7 +18907,7 @@
         "sds_url": null,
         "tds_url": null
       },
-      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Purple::PLA::1000::1.75::None::True",
+      "key": "anycubic.json::ANYCUBIC::PLA Plus {color_name}::PLA Plus Purple::PLA::1000::1.75::refill",
       "filename": "anycubic.json",
       "definition_index": 27,
       "weight_index": 0,
@@ -19220,8 +18922,7 @@
         "density": 1.21,
         "weights": [
           {
-            "weight": 1000,
-            "is_refill": true
+            "weight": 1000
           }
         ],
         "diameters": [

@@ -20,13 +20,13 @@
   },
   "bindings": {
     "l3d_petg_petggray_3000_175_c": {
-      "key": "l3d.json::L3D::PETG {color_name}::PETG Gray::PETG::3000::1.75::cardboard::False",
+      "key": "l3d.json::L3D::PETG {color_name}::PETG Gray::PETG::3000::1.75::cardboard",
       "source_color": "Gray",
       "line": "PETG",
       "color": "gray"
     },
     "l3d_petg_petggrey_3000_175_c": {
-      "key": "l3d.json::L3D::PETG {color_name}::PETG Grey::PETG::3000::1.75::cardboard::False",
+      "key": "l3d.json::L3D::PETG {color_name}::PETG Grey::PETG::3000::1.75::cardboard",
       "source_color": "Grey",
       "line": "PETG",
       "color": "gray"
@@ -65,7 +65,6 @@
           "weight": 3000,
           "spool_weight": null,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -95,7 +94,7 @@
           "country_of_origin": "DK",
           "sds_url": null,
           "tds_url": null,
-          "key": "l3d.json::L3D::PETG {color_name}::PETG Gray::PETG::3000::1.75::cardboard::False",
+          "key": "l3d.json::L3D::PETG {color_name}::PETG Gray::PETG::3000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Gray",
           "source_line": "PETG",
@@ -119,7 +118,6 @@
           "weight": 3000,
           "spool_weight": null,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A3A3A3",
           "color_hexes": null,
@@ -145,7 +143,7 @@
           "country_of_origin": "DK",
           "sds_url": null,
           "tds_url": null,
-          "key": "l3d.json::L3D::PETG {color_name}::PETG Grey::PETG::3000::1.75::cardboard::False",
+          "key": "l3d.json::L3D::PETG {color_name}::PETG Grey::PETG::3000::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Grey",
           "source_line": "PETG",
@@ -224,7 +222,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-l3d-owner-closure.json",
       "source": "7e1c086794edf4dcb67ea2e4909c6a82ad9fedc0",
-      "retired_key": "l3d.json::L3D::PETG {color_name}::PETG Grey::PETG::3000::1.75::cardboard::False"
+      "retired_key": "l3d.json::L3D::PETG {color_name}::PETG Grey::PETG::3000::1.75::cardboard"
     }
   },
   "identifier_transfers": [],

@@ -20,13 +20,13 @@
   },
   "bindings": {
     "filamentworld_pla_plabasic-darkgreen_1000_175_p": {
-      "key": "filamentworld.json::Filamentworld::PLA {color_name}::PLA Basic- Dark Green::PLA::1000::1.75::plastic::False",
+      "key": "filamentworld.json::Filamentworld::PLA {color_name}::PLA Basic- Dark Green::PLA::1000::1.75::plastic",
       "source_color": "Basic- Dark Green",
       "line": "basic",
       "color": "dark green"
     },
     "filamentworld_pla_plabasicdarkgreen_1000_175_p": {
-      "key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic::False",
+      "key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic",
       "source_color": "Dark Green",
       "line": "basic",
       "color": "dark green"
@@ -81,7 +81,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "04A584",
           "color_hexes": null,
@@ -107,7 +106,7 @@
           "country_of_origin": "DE",
           "sds_url": null,
           "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf",
-          "key": "filamentworld.json::Filamentworld::PLA {color_name}::PLA Basic- Dark Green::PLA::1000::1.75::plastic::False",
+          "key": "filamentworld.json::Filamentworld::PLA {color_name}::PLA Basic- Dark Green::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Basic- Dark Green",
           "source_line": "PLA",
@@ -131,7 +130,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "006400",
           "color_hexes": null,
@@ -159,7 +157,7 @@
           "country_of_origin": "DE",
           "sds_url": null,
           "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf",
-          "key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic::False",
+          "key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic",
           "template": "PLA Basic {color_name}",
           "source_color": "Dark Green",
           "source_line": "PLA Basic",
@@ -242,7 +240,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-filamentworld-owner-closure.json",
       "source": "a36eaf0cbeb2efa20cc6e84e4790652c708d8219",
-      "retired_key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic::False"
+      "retired_key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [

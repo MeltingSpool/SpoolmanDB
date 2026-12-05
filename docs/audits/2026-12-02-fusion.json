@@ -12,9 +12,9 @@
   },
   "mappings": {
     "fusionfilaments_abs_20carbonrodblack_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Carbon Rod Black::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glosscarbonrodblack_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Carbon Rod Black::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -22,9 +22,9 @@
       "note": "abs20"
     },
     "fusionfilaments_abs_20interstellaremerald_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Interstellar Emerald::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Interstellar Emerald::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -32,9 +32,9 @@
       "note": "abs20"
     },
     "fusionfilaments_abs_20ionizedcobaltblack_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Ionized Cobalt Black::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glossionizedcobaltblack_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Ionized Cobalt Black::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -42,9 +42,9 @@
       "note": "abs20"
     },
     "fusionfilaments_abs_20plutonicpurple_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Plutonic Purple::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Plutonic Purple::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glossplutonicpurple_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Plutonic Purple::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Plutonic Purple::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -52,9 +52,9 @@
       "note": "abs20"
     },
     "fusionfilaments_abs_20seismicred_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Seismic Red::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::2 0 {color_name}::2 0 Seismic Red::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glossseismicred_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Seismic Red::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Seismic Red::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -62,9 +62,9 @@
       "note": "abs20"
     },
     "fusionfilaments_abs_coldfusionblue_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Cold Fusion Blue::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Cold Fusion Blue::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glosscoldfusionblue_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Cold Fusion Blue::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Cold Fusion Blue::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -72,9 +72,9 @@
       "note": "absplain"
     },
     "fusionfilaments_abs_highglossalphaparticleorange_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::High Gloss {color_name}::High Gloss Alpha Particle Orange::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::High Gloss {color_name}::High Gloss Alpha Particle Orange::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glossalphaparticleorange_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Alpha Particle Orange::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Alpha Particle Orange::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -82,9 +82,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_interstellaremerald_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Interstellar Emerald::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_glossinterstellaremerald_1000_175_p",
-      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Gloss {color_name}::Gloss Interstellar Emerald::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -92,9 +92,9 @@
       "note": "absplain"
     },
     "fusionfilaments_abs_mattecarbonrodblack_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_mattecarbonrodblack_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Carbon Rod Black::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -102,9 +102,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_mattecosmicrayblue_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_mattecosmicrayblue_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Cosmic Ray Blue::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -112,9 +112,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_matteelectrolyticdeuterium_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_matteelectrolyticdeuterium_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Electrolytic Deuterium::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -122,9 +122,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_matteinterstellaremerald_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_matteinterstellaremerald_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Interstellar Emerald::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -132,9 +132,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_matteionizedcobaltblack_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_matteionizedcobaltblack_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Ionized Cobalt Black::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -142,9 +142,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_mattenanotubegrey_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_mattenanotubegrey_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Nano Tube Grey::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -152,9 +152,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_mattereddwarf_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_mattereddwarf_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Red Dwarf::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -162,9 +162,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_matteseismicred_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_matteseismicred_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Seismic Red::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -172,9 +172,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_mattethoriumthilver_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_mattethoriumthilver_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Thorium Thilver::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -182,9 +182,9 @@
       "note": "dup"
     },
     "fusionfilaments_abs_mattetritiumgreen_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic",
       "replaced_by": "fusion_abs_mattetritiumgreen_1000_175_p",
-      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::Matte {color_name}::Matte Tritium Green::ABS::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -192,9 +192,9 @@
       "note": "dup"
     },
     "fusionfilaments_ht+pla_htplutonicpurple_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Plutonic Purple::HT+PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Plutonic Purple::HT+PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_htpla+plutonicpurple_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Plutonic Purple::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Plutonic Purple::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer",
@@ -203,9 +203,9 @@
       "note": "dup"
     },
     "fusionfilaments_ht+pla_htradioactiveorange_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::HT+PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::HT+PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_htpla+radioactiveorange_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radioactive Orange::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radioactive Orange::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer",
@@ -214,9 +214,9 @@
       "note": "dup"
     },
     "fusionfilaments_pet_htcarbonrodblack_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Carbon Rod Black::PET::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Carbon Rod Black::PET::1000::1.75::plastic",
       "replaced_by": "fusion_pet_htpet+carbonrodblack_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Carbon Rod Black::PET::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Carbon Rod Black::PET::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -224,9 +224,9 @@
       "note": "dup"
     },
     "fusionfilaments_pet_htnatural_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Natural::PET::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Natural::PET::1000::1.75::plastic",
       "replaced_by": "fusion_pet_htpet+natural_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Natural::PET::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPET+ {color_name}::HTPET+ Natural::PET::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -234,9 +234,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_breakfastblue_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_breakfastblue_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::{color_name}::Breakfast Blue::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -244,9 +244,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_bubblegum_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Bubblegum::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Bubblegum::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_bubblegum_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Bubblegum::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::{color_name}::Bubblegum::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -254,9 +254,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_green_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Green::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Green::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_green_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Green::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::{color_name}::Green::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -264,9 +264,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_htradioactiveorange_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radioactive Orange::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_htpla+radioactiveorange_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radioactive Orange::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Radioactive Orange::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -274,9 +274,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_moondust_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Moondust::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Moondust::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_moondust_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Moondust::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::{color_name}::Moondust::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -284,9 +284,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_red_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Red::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Red::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_red_1000_175_p",
-      "new_key": "fusion.json::Fusion::{color_name}::Red::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::{color_name}::Red::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -294,9 +294,9 @@
       "note": "dup"
     },
     "fusionfilaments_pla_sparkletritiumgreen_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Sparkle {color_name}::Sparkle Tritium Green::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Sparkle {color_name}::Sparkle Tritium Green::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_htpla+tritiumgreen_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Tritium Green::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Tritium Green::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -304,9 +304,9 @@
       "note": "htpla"
     },
     "fusionfilaments_pla_translucentplutonicpurple_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Translucent {color_name}::Translucent Plutonic Purple::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Translucent {color_name}::Translucent Plutonic Purple::PLA::1000::1.75::plastic",
       "replaced_by": "fusion_pla_htpla+plutonicpurple_1000_175_p",
-      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Plutonic Purple::PLA::1000::1.75::plastic::False",
+      "new_key": "fusion.json::Fusion::HTPLA+ {color_name}::HTPLA+ Plutonic Purple::PLA::1000::1.75::plastic",
       "changes": [
         "file",
         "manufacturer"
@@ -316,47 +316,47 @@
   },
   "removals": {
     "fusionfilaments_pctg_geomagneticmauve_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Geomagnetic Mauve::PCTG::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Geomagnetic Mauve::PCTG::1000::1.75::plastic",
       "note": "pctg"
     },
     "fusionfilaments_pctg_heavywaterblue_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Heavy Water Blue::PCTG::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Heavy Water Blue::PCTG::1000::1.75::plastic",
       "note": "pctg"
     },
     "fusionfilaments_pctg_natural_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Natural::PCTG::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Natural::PCTG::1000::1.75::plastic",
       "note": "pctg"
     },
     "fusionfilaments_pet_htradiatedfog_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radiated Fog::PET::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla+_htradiumgreen_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::Ht {color_name}::Ht Radium Green::PLA+::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla_black(freedom)_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Black (Freedom)::PLA::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla_chocolate_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Chocolate::PLA::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla_desertsand_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Desert Sand::PLA::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla_odgreen_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::OD Green::PLA::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla_purple(freedom)_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::Purple (Freedom)::PLA::1000::1.75::plastic",
       "note": "nosource"
     },
     "fusionfilaments_pla_white(freedom)_1000_175_p": {
-      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic::False",
+      "key": "fusionfilaments.json::Fusion Filaments::{color_name}::White (Freedom)::PLA::1000::1.75::plastic",
       "note": "nosource"
     }
   },

@@ -19,18 +19,18 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                   | Survivor                             | Original baseline key                                                                                        |
 | -------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `tecbears_petg_tecbearspetgblack_1000_175_p` | `tecbears_petg_petgblack_1000_175_p` | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Black::PETG::1000::1.75::plastic::False` |
-| `tecbears_petg_tecbearspetgblue_1000_175_p`  | `tecbears_petg_petgblue_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Blue::PETG::1000::1.75::plastic::False`  |
-| `tecbears_petg_tecbearspetgwhite_1000_175_p` | `tecbears_petg_petgwhite_1000_175_p` | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG White::PETG::1000::1.75::plastic::False` |
-| `tecbears_pla_tecbearsplablack_1000_175_p`   | `tecbears_pla_plablack_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Black::PLA::1000::1.75::plastic::False`    |
-| `tecbears_pla_tecbearsplablue_1000_175_p`    | `tecbears_pla_plablue_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Blue::PLA::1000::1.75::plastic::False`     |
-| `tecbears_pla_tecbearsplagreen_1000_175_p`   | `tecbears_pla_plagreen_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Green::PLA::1000::1.75::plastic::False`    |
-| `tecbears_pla_tecbearsplagrey_1000_175_p`    | `tecbears_pla_plagrey_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Grey::PLA::1000::1.75::plastic::False`     |
-| `tecbears_pla_tecbearsplaorange_1000_175_p`  | `tecbears_pla_plaorange_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Orange::PLA::1000::1.75::plastic::False`   |
-| `tecbears_pla_tecbearsplapink_1000_175_p`    | `tecbears_pla_plapink_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Pink::PLA::1000::1.75::plastic::False`     |
-| `tecbears_pla_tecbearsplapurple_1000_175_p`  | `tecbears_pla_plapurple_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Purple::PLA::1000::1.75::plastic::False`   |
-| `tecbears_pla_tecbearsplared_1000_175_p`     | `tecbears_pla_plared_1000_175_p`     | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Red::PLA::1000::1.75::plastic::False`      |
-| `tecbears_pla_tecbearsplawhite_1000_175_p`   | `tecbears_pla_plawhite_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA White::PLA::1000::1.75::plastic::False`    |
+| `tecbears_petg_tecbearspetgblack_1000_175_p` | `tecbears_petg_petgblack_1000_175_p` | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Black::PETG::1000::1.75::plastic` |
+| `tecbears_petg_tecbearspetgblue_1000_175_p`  | `tecbears_petg_petgblue_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG Blue::PETG::1000::1.75::plastic`  |
+| `tecbears_petg_tecbearspetgwhite_1000_175_p` | `tecbears_petg_petgwhite_1000_175_p` | `tecbears.json::Tecbears::Tecbears PETG {color_name}::Tecbears PETG White::PETG::1000::1.75::plastic` |
+| `tecbears_pla_tecbearsplablack_1000_175_p`   | `tecbears_pla_plablack_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Black::PLA::1000::1.75::plastic`    |
+| `tecbears_pla_tecbearsplablue_1000_175_p`    | `tecbears_pla_plablue_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Blue::PLA::1000::1.75::plastic`     |
+| `tecbears_pla_tecbearsplagreen_1000_175_p`   | `tecbears_pla_plagreen_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Green::PLA::1000::1.75::plastic`    |
+| `tecbears_pla_tecbearsplagrey_1000_175_p`    | `tecbears_pla_plagrey_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Grey::PLA::1000::1.75::plastic`     |
+| `tecbears_pla_tecbearsplaorange_1000_175_p`  | `tecbears_pla_plaorange_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Orange::PLA::1000::1.75::plastic`   |
+| `tecbears_pla_tecbearsplapink_1000_175_p`    | `tecbears_pla_plapink_1000_175_p`    | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Pink::PLA::1000::1.75::plastic`     |
+| `tecbears_pla_tecbearsplapurple_1000_175_p`  | `tecbears_pla_plapurple_1000_175_p`  | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Purple::PLA::1000::1.75::plastic`   |
+| `tecbears_pla_tecbearsplared_1000_175_p`     | `tecbears_pla_plared_1000_175_p`     | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA Red::PLA::1000::1.75::plastic`      |
+| `tecbears_pla_tecbearsplawhite_1000_175_p`   | `tecbears_pla_plawhite_1000_175_p`   | `tecbears.json::Tecbears::Tecbears PLA {color_name}::Tecbears PLA White::PLA::1000::1.75::plastic`    |
 
 ## Per-group decisions and unresolved metadata
 

@@ -27,7 +27,7 @@ MIGRATION_REASONS = {"rename", "reclassification"}
 REVIEWED_REASONS = {"cleanup", "removed"}
 CLEANUP_FIELDS = {"version", "kind", "approved", "notes", "mappings", "removals", "additions", "rekeys", "changes"}
 # Key parts a cleanup mapping may change, if it declares them. Weight and diameter never change.
-CLEANUP_CHANGES = {"file", "manufacturer", "material", "color", "spool_type", "is_refill"}
+CLEANUP_CHANGES = {"file", "manufacturer", "material", "color", "spool_type"}
 
 
 def prior_hop_matches(previous, intermediate, target, key):
@@ -132,11 +132,11 @@ def cleanup_changes(old_key, new_key):
     the review has to declare it.
     """
     old, new = old_key.split("::"), new_key.split("::")
-    if len(old) != 9 or len(new) != 9:
-        raise ValueError("identity key must contain exactly nine components")
+    if len(old) != 8 or len(new) != 8:
+        raise ValueError("identity key must contain exactly eight components")
     if [float(part) for part in old[5:7]] != [float(part) for part in new[5:7]]:
         raise ValueError("a cleanup cannot change weight or diameter")
-    parts = {"file": 0, "manufacturer": 1, "material": 4, "spool_type": 7, "is_refill": 8}
+    parts = {"file": 0, "manufacturer": 1, "material": 4, "spool_type": 7}
     changes = {part for part, index in parts.items() if old[index] != new[index]}
     colors = _color(old_key), _color(new_key)
     if None in colors or colors[0] != colors[1]:
@@ -243,8 +243,8 @@ def registry_structure(payload):
             errors.append(f"registry {old_id}: invalid source (expected commit SHA or URL)")
         try:
             # Decomposition is separately checked with reviewed bindings.
-            if len(entry["retired_key"].split("::")) != 9:
-                raise ValueError("expected nine components")
+            if len(entry["retired_key"].split("::")) != 8:
+                raise ValueError("expected eight components")
         except ValueError as exc:
             errors.append(f"registry {old_id}: invalid retired_key: {exc}")
     return errors

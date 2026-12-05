@@ -164,7 +164,7 @@
   },
   "bindings": {
     "verbatim_petg_petggreentransparent_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Green Transparent::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Green Transparent::PETG::1000::1.75::plastic",
       "source_color": "Green Transparent",
       "line": "PETG",
       "color": "green transparent",
@@ -178,11 +178,11 @@
           "token": "transparent"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic",
       "anchor_source_color": "Green Transparent"
     },
     "verbatim_petg_verbatimpetggreentransparent_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic",
       "source_color": "Green Transparent",
       "line": "PETG",
       "color": "green transparent",
@@ -196,11 +196,11 @@
           "token": "transparent"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Green Transparent::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Green Transparent::PETG::1000::1.75::plastic",
       "anchor_source_color": "Green Transparent"
     },
     "verbatim_abs_absnatural/milky_1000_175_p": {
-      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Natural/Milky::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Natural/Milky::ABS::1000::1.75::plastic",
       "source_color": "Natural/Milky",
       "line": "ABS",
       "color": "natural milky",
@@ -214,11 +214,11 @@
           "token": "milky"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic",
       "anchor_source_color": "Natural Milky"
     },
     "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic",
       "source_color": "Natural Milky",
       "line": "ABS",
       "color": "natural milky",
@@ -232,11 +232,11 @@
           "token": "milky"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS Natural/Milky::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS Natural/Milky::ABS::1000::1.75::plastic",
       "anchor_source_color": "Natural/Milky"
     },
     "verbatim_pla_plablue_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic",
       "source_color": "Blue",
       "line": "PLA",
       "color": "blue",
@@ -246,11 +246,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic",
       "anchor_source_color": "Blue"
     },
     "verbatim_pla_verbatimplablue_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic",
       "source_color": "Blue",
       "line": "PLA",
       "color": "blue",
@@ -260,11 +260,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic",
       "anchor_source_color": "Blue"
     },
     "verbatim_petg_petgblue_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic",
       "source_color": "Blue",
       "line": "PETG",
       "color": "blue",
@@ -274,11 +274,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic",
       "anchor_source_color": "Blue"
     },
     "verbatim_petg_verbatimpetgblue_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic",
       "source_color": "Blue",
       "line": "PETG",
       "color": "blue",
@@ -288,11 +288,11 @@
           "token": "blue"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic",
       "anchor_source_color": "Blue"
     },
     "verbatim_petg_petgred_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic",
       "source_color": "Red",
       "line": "PETG",
       "color": "red",
@@ -302,11 +302,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic",
       "anchor_source_color": "Red"
     },
     "verbatim_petg_verbatimpetgred_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic",
       "source_color": "Red",
       "line": "PETG",
       "color": "red",
@@ -316,11 +316,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic",
       "anchor_source_color": "Red"
     },
     "verbatim_pla_plablack_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic",
       "source_color": "Black",
       "line": "PLA",
       "color": "black",
@@ -330,11 +330,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "verbatim_pla_verbatimplablack_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic",
       "source_color": "Black",
       "line": "PLA",
       "color": "black",
@@ -344,11 +344,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "verbatim_petg_petgwhite_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG White::PETG::1000::1.75::plastic",
       "source_color": "White",
       "line": "PETG",
       "color": "white",
@@ -358,11 +358,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "verbatim_petg_verbatimpetgwhite_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic",
       "source_color": "White",
       "line": "PETG",
       "color": "white",
@@ -372,11 +372,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG White::PETG::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "verbatim_pla_plawhite_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA White::PLA::1000::1.75::plastic",
       "source_color": "White",
       "line": "PLA",
       "color": "white",
@@ -386,11 +386,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "verbatim_pla_verbatimplawhite_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic",
       "source_color": "White",
       "line": "PLA",
       "color": "white",
@@ -400,11 +400,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA White::PLA::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "verbatim_petg_petgblack_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic",
       "source_color": "Black",
       "line": "PETG",
       "color": "black",
@@ -414,11 +414,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "verbatim_petg_verbatimpetgblack_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic",
       "source_color": "Black",
       "line": "PETG",
       "color": "black",
@@ -428,11 +428,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "verbatim_abs_abswhite_1000_175_p": {
-      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS White::ABS::1000::1.75::plastic",
       "source_color": "White",
       "line": "ABS",
       "color": "white",
@@ -442,11 +442,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "verbatim_abs_verbatimabswhite_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic",
       "source_color": "White",
       "line": "ABS",
       "color": "white",
@@ -456,11 +456,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS White::ABS::1000::1.75::plastic",
       "anchor_source_color": "White"
     },
     "verbatim_pla_plagreen_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic",
       "source_color": "Green",
       "line": "PLA",
       "color": "green",
@@ -470,11 +470,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic",
       "anchor_source_color": "Green"
     },
     "verbatim_pla_verbatimplagreen_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic",
       "source_color": "Green",
       "line": "PLA",
       "color": "green",
@@ -484,11 +484,11 @@
           "token": "green"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic",
       "anchor_source_color": "Green"
     },
     "verbatim_pla_plared_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic",
       "source_color": "Red",
       "line": "PLA",
       "color": "red",
@@ -498,11 +498,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic",
       "anchor_source_color": "Red"
     },
     "verbatim_pla_verbatimplared_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic",
       "source_color": "Red",
       "line": "PLA",
       "color": "red",
@@ -512,11 +512,11 @@
           "token": "red"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic",
       "anchor_source_color": "Red"
     },
     "verbatim_pla_plaaluminiumgrey_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Aluminium Grey::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Aluminium Grey::PLA::1000::1.75::plastic",
       "source_color": "Aluminium Grey",
       "line": "PLA",
       "color": "aluminium gray",
@@ -530,11 +530,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic",
       "anchor_source_color": "Aluminium Grey"
     },
     "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic",
       "source_color": "Aluminium Grey",
       "line": "PLA",
       "color": "aluminium gray",
@@ -548,11 +548,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Aluminium Grey::PLA::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PLA {color_name}::PLA Aluminium Grey::PLA::1000::1.75::plastic",
       "anchor_source_color": "Aluminium Grey"
     },
     "verbatim_abs_absblack_1000_175_p": {
-      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic",
       "source_color": "Black",
       "line": "ABS",
       "color": "black",
@@ -562,11 +562,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "verbatim_abs_verbatimabsblack_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic",
       "source_color": "Black",
       "line": "ABS",
       "color": "black",
@@ -576,11 +576,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic",
       "anchor_source_color": "Black"
     },
     "verbatim_petg_petgclear_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic",
       "source_color": "Clear",
       "line": "PETG",
       "color": "clear",
@@ -590,11 +590,11 @@
           "token": "clear"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic",
       "anchor_source_color": "Clear"
     },
     "verbatim_petg_verbatimpetgclear_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic",
       "source_color": "Clear",
       "line": "PETG",
       "color": "clear",
@@ -604,11 +604,11 @@
           "token": "clear"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic",
       "anchor_source_color": "Clear"
     },
     "verbatim_abs_absaluminiumgrey_1000_175_p": {
-      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Aluminium Grey::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Aluminium Grey::ABS::1000::1.75::plastic",
       "source_color": "Aluminium Grey",
       "line": "ABS",
       "color": "aluminium gray",
@@ -622,11 +622,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic",
       "anchor_source_color": "Aluminium Grey"
     },
     "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic",
       "source_color": "Aluminium Grey",
       "line": "ABS",
       "color": "aluminium gray",
@@ -640,11 +640,11 @@
           "token": "gray"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS Aluminium Grey::ABS::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::ABS {color_name}::ABS Aluminium Grey::ABS::1000::1.75::plastic",
       "anchor_source_color": "Aluminium Grey"
     },
     "verbatim_petg_petgredtransparent_1000_175_p": {
-      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red Transparent::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red Transparent::PETG::1000::1.75::plastic",
       "source_color": "Red Transparent",
       "line": "PETG",
       "color": "red transparent",
@@ -658,11 +658,11 @@
           "token": "transparent"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic",
       "anchor_source_color": "Red Transparent"
     },
     "verbatim_petg_verbatimpetgredtransparent_1000_175_p": {
-      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic::False",
+      "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic",
       "source_color": "Red Transparent",
       "line": "PETG",
       "color": "red transparent",
@@ -676,7 +676,7 @@
           "token": "transparent"
         }
       ],
-      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red Transparent::PETG::1000::1.75::plastic::False",
+      "anchor_key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red Transparent::PETG::1000::1.75::plastic",
       "anchor_source_color": "Red Transparent"
     }
   },
@@ -977,7 +977,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "58C91B",
           "color_hexes": null,
@@ -1005,7 +1004,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Green Transparent::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Green Transparent::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Green Transparent",
           "source_line": "PETG",
@@ -1029,7 +1028,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "094709",
           "color_hexes": null,
@@ -1058,7 +1056,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "Green Transparent",
           "source_line": "Verbatim PETG",
@@ -1144,7 +1142,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DFDFD3",
           "color_hexes": null,
@@ -1172,7 +1169,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Natural/Milky::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Natural/Milky::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Natural/Milky",
           "source_line": "ABS",
@@ -1196,7 +1193,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "fff0ba",
           "color_hexes": null,
@@ -1225,7 +1221,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic",
           "template": "Verbatim ABS {color_name}",
           "source_color": "Natural Milky",
           "source_line": "Verbatim ABS",
@@ -1315,7 +1311,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2C3294",
           "color_hexes": null,
@@ -1343,7 +1338,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Blue::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Blue",
           "source_line": "PLA",
@@ -1367,7 +1362,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "1900ff",
           "color_hexes": null,
@@ -1393,7 +1387,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic",
           "template": "Verbatim PLA {color_name}",
           "source_color": "Blue",
           "source_line": "Verbatim PLA",
@@ -1480,7 +1474,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2C3294",
           "color_hexes": null,
@@ -1508,7 +1501,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Blue::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Blue",
           "source_line": "PETG",
@@ -1532,7 +1525,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "1900ff",
           "color_hexes": null,
@@ -1561,7 +1553,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "Blue",
           "source_line": "Verbatim PETG",
@@ -1647,7 +1639,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E60000",
           "color_hexes": null,
@@ -1675,7 +1666,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Red",
           "source_line": "PETG",
@@ -1699,7 +1690,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff0000",
           "color_hexes": null,
@@ -1728,7 +1718,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "Red",
           "source_line": "Verbatim PETG",
@@ -1814,7 +1804,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -1842,7 +1831,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Black",
           "source_line": "PLA",
@@ -1866,7 +1855,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "050505",
           "color_hexes": null,
@@ -1892,7 +1880,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic",
           "template": "Verbatim PLA {color_name}",
           "source_color": "Black",
           "source_line": "Verbatim PLA",
@@ -1979,7 +1967,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2007,7 +1994,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG White::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG White::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "White",
           "source_line": "PETG",
@@ -2031,7 +2018,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffffff",
           "color_hexes": null,
@@ -2060,7 +2046,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "White",
           "source_line": "Verbatim PETG",
@@ -2146,7 +2132,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2174,7 +2159,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA White::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA White::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "White",
           "source_line": "PLA",
@@ -2198,7 +2183,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffffff",
           "color_hexes": null,
@@ -2224,7 +2208,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic",
           "template": "Verbatim PLA {color_name}",
           "source_color": "White",
           "source_line": "Verbatim PLA",
@@ -2311,7 +2295,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -2339,7 +2322,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Black::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Black",
           "source_line": "PETG",
@@ -2363,7 +2346,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "050505",
           "color_hexes": null,
@@ -2392,7 +2374,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "Black",
           "source_line": "Verbatim PETG",
@@ -2478,7 +2460,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -2506,7 +2487,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS White::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "White",
           "source_line": "ABS",
@@ -2530,7 +2511,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ffffff",
           "color_hexes": null,
@@ -2559,7 +2539,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic",
           "template": "Verbatim ABS {color_name}",
           "source_color": "White",
           "source_line": "Verbatim ABS",
@@ -2645,7 +2625,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "739549",
           "color_hexes": null,
@@ -2673,7 +2652,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Green::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Green",
           "source_line": "PLA",
@@ -2697,7 +2676,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "005900",
           "color_hexes": null,
@@ -2723,7 +2701,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic",
           "template": "Verbatim PLA {color_name}",
           "source_color": "Green",
           "source_line": "Verbatim PLA",
@@ -2810,7 +2788,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E60000",
           "color_hexes": null,
@@ -2838,7 +2815,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Red::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Red",
           "source_line": "PLA",
@@ -2862,7 +2839,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ff0000",
           "color_hexes": null,
@@ -2888,7 +2864,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic",
           "template": "Verbatim PLA {color_name}",
           "source_color": "Red",
           "source_line": "Verbatim PLA",
@@ -2975,7 +2951,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -3003,7 +2978,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Aluminium Grey::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PLA {color_name}::PLA Aluminium Grey::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Aluminium Grey",
           "source_line": "PLA",
@@ -3027,7 +3002,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "666666",
           "color_hexes": null,
@@ -3053,7 +3027,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic",
           "template": "Verbatim PLA {color_name}",
           "source_color": "Aluminium Grey",
           "source_line": "Verbatim PLA",
@@ -3140,7 +3114,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -3168,7 +3141,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Black::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Black",
           "source_line": "ABS",
@@ -3192,7 +3165,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "050505",
           "color_hexes": null,
@@ -3221,7 +3193,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic",
           "template": "Verbatim ABS {color_name}",
           "source_color": "Black",
           "source_line": "Verbatim ABS",
@@ -3307,7 +3279,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DFDFD3",
           "color_hexes": null,
@@ -3335,7 +3306,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Clear::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Clear",
           "source_line": "PETG",
@@ -3359,7 +3330,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "d9fff8",
           "color_hexes": null,
@@ -3388,7 +3358,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "Clear",
           "source_line": "Verbatim PETG",
@@ -3474,7 +3444,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -3502,7 +3471,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Aluminium Grey::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::ABS {color_name}::ABS Aluminium Grey::ABS::1000::1.75::plastic",
           "template": "ABS {color_name}",
           "source_color": "Aluminium Grey",
           "source_line": "ABS",
@@ -3526,7 +3495,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "666666",
           "color_hexes": null,
@@ -3555,7 +3523,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic",
           "template": "Verbatim ABS {color_name}",
           "source_color": "Aluminium Grey",
           "source_line": "Verbatim ABS",
@@ -3641,7 +3609,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E60000",
           "color_hexes": null,
@@ -3669,7 +3636,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red Transparent::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::PETG {color_name}::PETG Red Transparent::PETG::1000::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Red Transparent",
           "source_line": "PETG",
@@ -3693,7 +3660,6 @@
           "weight": 1000,
           "spool_weight": null,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "a80000",
           "color_hexes": null,
@@ -3722,7 +3688,7 @@
           "country_of_origin": "JP",
           "sds_url": null,
           "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
-          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic::False",
+          "key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic",
           "template": "Verbatim PETG {color_name}",
           "source_color": "Red Transparent",
           "source_line": "Verbatim PETG",
@@ -3794,119 +3760,119 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Green Transparent::PETG::1000::1.75::plastic"
     },
     "verbatim_abs_verbatimabsnaturalmilky_1000_175_p": {
       "replaced_by": "verbatim_abs_absnatural/milky_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Natural Milky::ABS::1000::1.75::plastic"
     },
     "verbatim_pla_verbatimplablue_1000_175_p": {
       "replaced_by": "verbatim_pla_plablue_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Blue::PLA::1000::1.75::plastic"
     },
     "verbatim_petg_verbatimpetgblue_1000_175_p": {
       "replaced_by": "verbatim_petg_petgblue_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue::PETG::1000::1.75::plastic"
     },
     "verbatim_petg_verbatimpetgred_1000_175_p": {
       "replaced_by": "verbatim_petg_petgred_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red::PETG::1000::1.75::plastic"
     },
     "verbatim_pla_verbatimplablack_1000_175_p": {
       "replaced_by": "verbatim_pla_plablack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Black::PLA::1000::1.75::plastic"
     },
     "verbatim_petg_verbatimpetgwhite_1000_175_p": {
       "replaced_by": "verbatim_petg_petgwhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG White::PETG::1000::1.75::plastic"
     },
     "verbatim_pla_verbatimplawhite_1000_175_p": {
       "replaced_by": "verbatim_pla_plawhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA White::PLA::1000::1.75::plastic"
     },
     "verbatim_petg_verbatimpetgblack_1000_175_p": {
       "replaced_by": "verbatim_petg_petgblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Black::PETG::1000::1.75::plastic"
     },
     "verbatim_abs_verbatimabswhite_1000_175_p": {
       "replaced_by": "verbatim_abs_abswhite_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS White::ABS::1000::1.75::plastic"
     },
     "verbatim_pla_verbatimplagreen_1000_175_p": {
       "replaced_by": "verbatim_pla_plagreen_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Green::PLA::1000::1.75::plastic"
     },
     "verbatim_pla_verbatimplared_1000_175_p": {
       "replaced_by": "verbatim_pla_plared_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Red::PLA::1000::1.75::plastic"
     },
     "verbatim_pla_verbatimplaaluminiumgrey_1000_175_p": {
       "replaced_by": "verbatim_pla_plaaluminiumgrey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Aluminium Grey::PLA::1000::1.75::plastic"
     },
     "verbatim_abs_verbatimabsblack_1000_175_p": {
       "replaced_by": "verbatim_abs_absblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Black::ABS::1000::1.75::plastic"
     },
     "verbatim_petg_verbatimpetgclear_1000_175_p": {
       "replaced_by": "verbatim_petg_petgclear_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Clear::PETG::1000::1.75::plastic"
     },
     "verbatim_abs_verbatimabsaluminiumgrey_1000_175_p": {
       "replaced_by": "verbatim_abs_absaluminiumgrey_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Aluminium Grey::ABS::1000::1.75::plastic"
     },
     "verbatim_petg_verbatimpetgredtransparent_1000_175_p": {
       "replaced_by": "verbatim_petg_petgredtransparent_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-verbatim-full-repo-review.json",
       "source": "4766cda3caae70b3a1a7a3140b392b2776c1c738",
-      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic::False"
+      "retired_key": "verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Red Transparent::PETG::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

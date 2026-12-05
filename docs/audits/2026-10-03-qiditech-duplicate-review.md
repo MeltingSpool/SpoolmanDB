@@ -19,14 +19,14 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                          | Survivor                         | Original baseline key                                                                     |
 | ----------------------------------- | -------------------------------- | ----------------------------------------------------------------------------------------- |
-| `qiditech_asa_asablack_1000_175_p`  | `qiditech_asa_black_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Black::ASA::1000::1.75::plastic::False`  |
-| `qiditech_asa_asablue_1000_175_p`   | `qiditech_asa_blue_1000_175_p`   | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Blue::ASA::1000::1.75::plastic::False`   |
-| `qiditech_asa_asabrown_1000_175_p`  | `qiditech_asa_brown_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Brown::ASA::1000::1.75::plastic::False`  |
-| `qiditech_asa_asagray_1000_175_p`   | `qiditech_asa_gray_1000_175_p`   | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Gray::ASA::1000::1.75::plastic::False`   |
-| `qiditech_asa_asagreen_1000_175_p`  | `qiditech_asa_green_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Green::ASA::1000::1.75::plastic::False`  |
-| `qiditech_asa_asared_1000_175_p`    | `qiditech_asa_red_1000_175_p`    | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Red::ASA::1000::1.75::plastic::False`    |
-| `qiditech_asa_asawhite_1000_175_p`  | `qiditech_asa_white_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA White::ASA::1000::1.75::plastic::False`  |
-| `qiditech_asa_asayellow_1000_175_p` | `qiditech_asa_yellow_1000_175_p` | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Yellow::ASA::1000::1.75::plastic::False` |
+| `qiditech_asa_asablack_1000_175_p`  | `qiditech_asa_black_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Black::ASA::1000::1.75::plastic`  |
+| `qiditech_asa_asablue_1000_175_p`   | `qiditech_asa_blue_1000_175_p`   | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Blue::ASA::1000::1.75::plastic`   |
+| `qiditech_asa_asabrown_1000_175_p`  | `qiditech_asa_brown_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Brown::ASA::1000::1.75::plastic`  |
+| `qiditech_asa_asagray_1000_175_p`   | `qiditech_asa_gray_1000_175_p`   | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Gray::ASA::1000::1.75::plastic`   |
+| `qiditech_asa_asagreen_1000_175_p`  | `qiditech_asa_green_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Green::ASA::1000::1.75::plastic`  |
+| `qiditech_asa_asared_1000_175_p`    | `qiditech_asa_red_1000_175_p`    | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Red::ASA::1000::1.75::plastic`    |
+| `qiditech_asa_asawhite_1000_175_p`  | `qiditech_asa_white_1000_175_p`  | `qiditech.json::QIDI Tech::ASA {color_name}::ASA White::ASA::1000::1.75::plastic`  |
+| `qiditech_asa_asayellow_1000_175_p` | `qiditech_asa_yellow_1000_175_p` | `qiditech.json::QIDI Tech::ASA {color_name}::ASA Yellow::ASA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

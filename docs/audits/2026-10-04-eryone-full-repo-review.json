@@ -56,7 +56,7 @@
   },
   "bindings": {
     "eryone_pla_plasilkgold_1000_175_c": {
-      "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard",
       "source_color": "Gold",
       "line": "silk",
       "color": "gold",
@@ -70,11 +70,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::Silk {color_name}::Silk Gold::PLA::1000.0::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::Silk {color_name}::Silk Gold::PLA::1000.0::1.75::cardboard",
       "anchor_source_color": "Gold"
     },
     "eryone_pla_silkgold_1000_175_c": {
-      "key": "eryone.json::Eryone::Silk {color_name}::Silk Gold::PLA::1000.0::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::Silk {color_name}::Silk Gold::PLA::1000.0::1.75::cardboard",
       "source_color": "Gold",
       "line": "silk",
       "color": "gold",
@@ -88,11 +88,11 @@
           "token": "gold"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Gold"
     },
     "eryone_pla_black_1000_175_c": {
-      "key": "eryone.json::Eryone::{color_name}::Black::PLA::1000.0::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::{color_name}::Black::PLA::1000.0::1.75::cardboard",
       "source_color": "Black",
       "line": "PLA",
       "color": "black",
@@ -102,11 +102,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "eryone_pla_plablack_1000_175_c": {
-      "key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard",
       "source_color": "Black",
       "line": "PLA",
       "color": "black",
@@ -116,11 +116,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::{color_name}::Black::PLA::1000.0::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::{color_name}::Black::PLA::1000.0::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "eryone_tpu_black_500_175_c": {
-      "key": "eryone.json::Eryone::{color_name}::Black::TPU::500.0::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::{color_name}::Black::TPU::500.0::1.75::cardboard",
       "source_color": "Black",
       "line": "TPU",
       "color": "black",
@@ -130,11 +130,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "eryone_tpu_tpublack_500_175_c": {
-      "key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard",
       "source_color": "Black",
       "line": "TPU",
       "color": "black",
@@ -144,11 +144,11 @@
           "token": "black"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::{color_name}::Black::TPU::500.0::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::{color_name}::Black::TPU::500.0::1.75::cardboard",
       "anchor_source_color": "Black"
     },
     "eryone_pla_plasilkcopper_1000_175_c": {
-      "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard",
       "source_color": "Copper",
       "line": "silk",
       "color": "copper",
@@ -162,11 +162,11 @@
           "token": "copper"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::Silk {color_name}::Silk Copper::PLA::1000.0::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::Silk {color_name}::Silk Copper::PLA::1000.0::1.75::cardboard",
       "anchor_source_color": "Copper"
     },
     "eryone_pla_silkcopper_1000_175_c": {
-      "key": "eryone.json::Eryone::Silk {color_name}::Silk Copper::PLA::1000.0::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::Silk {color_name}::Silk Copper::PLA::1000.0::1.75::cardboard",
       "source_color": "Copper",
       "line": "silk",
       "color": "copper",
@@ -180,11 +180,11 @@
           "token": "copper"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard",
       "anchor_source_color": "Copper"
     },
     "eryone_pla_plawhite_1000_175_c": {
-      "key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard",
       "source_color": "White",
       "line": "PLA",
       "color": "white",
@@ -194,11 +194,11 @@
           "token": "white"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::{color_name}::White::PLA::1000.0::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::{color_name}::White::PLA::1000.0::1.75::cardboard",
       "anchor_source_color": "White"
     },
     "eryone_pla_white_1000_175_c": {
-      "key": "eryone.json::Eryone::{color_name}::White::PLA::1000.0::1.75::cardboard::False",
+      "key": "eryone.json::Eryone::{color_name}::White::PLA::1000.0::1.75::cardboard",
       "source_color": "White",
       "line": "PLA",
       "color": "white",
@@ -208,7 +208,7 @@
           "token": "white"
         }
       ],
-      "anchor_key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False",
+      "anchor_key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard",
       "anchor_source_color": "White"
     }
   },
@@ -313,7 +313,6 @@
           "weight": 1000,
           "spool_weight": 267,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "F29F43",
           "color_hexes": null,
@@ -335,7 +334,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard",
           "template": "PLA Silk {color_name}",
           "source_color": "Gold",
           "source_line": "PLA Silk",
@@ -359,7 +358,6 @@
           "weight": 1000.0,
           "spool_weight": 187.0,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D5983E",
           "color_hexes": null,
@@ -379,7 +377,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::Silk {color_name}::Silk Gold::PLA::1000.0::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::Silk {color_name}::Silk Gold::PLA::1000.0::1.75::cardboard",
           "template": "Silk {color_name}",
           "source_color": "Gold",
           "source_line": "Silk",
@@ -454,7 +452,6 @@
           "weight": 1000.0,
           "spool_weight": 187,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -474,7 +471,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::{color_name}::Black::PLA::1000.0::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::{color_name}::Black::PLA::1000.0::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "Black",
           "source_line": "",
@@ -498,7 +495,6 @@
           "weight": 1000,
           "spool_weight": 267,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "141414",
           "color_hexes": null,
@@ -526,7 +522,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "Black",
           "source_line": "PLA",
@@ -615,7 +611,6 @@
           "weight": 500.0,
           "spool_weight": 130.0,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -635,7 +630,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::{color_name}::Black::TPU::500.0::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::{color_name}::Black::TPU::500.0::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "Black",
           "source_line": "",
@@ -659,7 +654,6 @@
           "weight": 500,
           "spool_weight": 120,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "414141",
           "color_hexes": null,
@@ -682,7 +676,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard",
           "template": "TPU {color_name}",
           "source_color": "Black",
           "source_line": "TPU",
@@ -762,7 +756,6 @@
           "weight": 1000,
           "spool_weight": 267,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "DA7A6F",
           "color_hexes": null,
@@ -784,7 +777,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard",
           "template": "PLA Silk {color_name}",
           "source_color": "Copper",
           "source_line": "PLA Silk",
@@ -808,7 +801,6 @@
           "weight": 1000.0,
           "spool_weight": 187.0,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "B36A51",
           "color_hexes": null,
@@ -828,7 +820,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::Silk {color_name}::Silk Copper::PLA::1000.0::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::Silk {color_name}::Silk Copper::PLA::1000.0::1.75::cardboard",
           "template": "Silk {color_name}",
           "source_color": "Copper",
           "source_line": "Silk",
@@ -903,7 +895,6 @@
           "weight": 1000,
           "spool_weight": 267,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E9E9E9",
           "color_hexes": null,
@@ -931,7 +922,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard",
           "template": "PLA {color_name}",
           "source_color": "White",
           "source_line": "PLA",
@@ -955,7 +946,6 @@
           "weight": 1000.0,
           "spool_weight": 187,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -975,7 +965,7 @@
           "country_of_origin": "CN",
           "sds_url": null,
           "tds_url": null,
-          "key": "eryone.json::Eryone::{color_name}::White::PLA::1000.0::1.75::cardboard::False",
+          "key": "eryone.json::Eryone::{color_name}::White::PLA::1000.0::1.75::cardboard",
           "template": "{color_name}",
           "source_color": "White",
           "source_line": "",
@@ -1050,35 +1040,35 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-eryone-full-repo-review.json",
       "source": "950478081e612cc4dcc9b8f2706cde1b67ba243d",
-      "retired_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard::False"
+      "retired_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Gold::PLA::1000::1.75::cardboard"
     },
     "eryone_pla_plablack_1000_175_c": {
       "replaced_by": "eryone_pla_black_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-eryone-full-repo-review.json",
       "source": "950478081e612cc4dcc9b8f2706cde1b67ba243d",
-      "retired_key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard::False"
+      "retired_key": "eryone.json::Eryone::PLA {color_name}::PLA Black::PLA::1000::1.75::cardboard"
     },
     "eryone_tpu_tpublack_500_175_c": {
       "replaced_by": "eryone_tpu_black_500_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-eryone-full-repo-review.json",
       "source": "950478081e612cc4dcc9b8f2706cde1b67ba243d",
-      "retired_key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard::False"
+      "retired_key": "eryone.json::Eryone::TPU {color_name}::TPU Black::TPU::500::1.75::cardboard"
     },
     "eryone_pla_plasilkcopper_1000_175_c": {
       "replaced_by": "eryone_pla_silkcopper_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-eryone-full-repo-review.json",
       "source": "950478081e612cc4dcc9b8f2706cde1b67ba243d",
-      "retired_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard::False"
+      "retired_key": "eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Copper::PLA::1000::1.75::cardboard"
     },
     "eryone_pla_plawhite_1000_175_c": {
       "replaced_by": "eryone_pla_white_1000_175_c",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-eryone-full-repo-review.json",
       "source": "950478081e612cc4dcc9b8f2706cde1b67ba243d",
-      "retired_key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard::False"
+      "retired_key": "eryone.json::Eryone::PLA {color_name}::PLA White::PLA::1000::1.75::cardboard"
     }
   },
   "identifier_transfers": [

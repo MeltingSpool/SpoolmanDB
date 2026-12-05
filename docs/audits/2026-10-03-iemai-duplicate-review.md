@@ -21,9 +21,9 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                           | Survivor                        | Original baseline key                                                                         |
 | ------------------------------------ | ------------------------------- | --------------------------------------------------------------------------------------------- |
-| `iemai_pc_iemaipcblack_1000_175_p`   | `iemai_pc_pcblack_1000_175_p`   | `iemai.json::IEMAI::IEMAI PC {color_name}::IEMAI PC Black::PC::1000::1.75::plastic::False`    |
-| `iemai_pla_iemaiplablack_1000_175_p` | `iemai_pla_plablack_1000_175_p` | `iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA Black::PLA::1000::1.75::plastic::False` |
-| `iemai_pla_iemaiplawhite_1000_175_p` | `iemai_pla_plawhite_1000_175_p` | `iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA White::PLA::1000::1.75::plastic::False` |
+| `iemai_pc_iemaipcblack_1000_175_p`   | `iemai_pc_pcblack_1000_175_p`   | `iemai.json::IEMAI::IEMAI PC {color_name}::IEMAI PC Black::PC::1000::1.75::plastic`    |
+| `iemai_pla_iemaiplablack_1000_175_p` | `iemai_pla_plablack_1000_175_p` | `iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA Black::PLA::1000::1.75::plastic` |
+| `iemai_pla_iemaiplawhite_1000_175_p` | `iemai_pla_plawhite_1000_175_p` | `iemai.json::IEMAI::IEMAI PLA {color_name}::IEMAI PLA White::PLA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

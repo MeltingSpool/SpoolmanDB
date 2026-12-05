@@ -20,13 +20,13 @@
   },
   "bindings": {
     "professionallab_pla_plagray_1000_175_p": {
-      "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False",
+      "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic",
       "source_color": "Gray",
       "line": "PLA",
       "color": "gray"
     },
     "professionallab_pla_plagrey_1000_175_p": {
-      "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False",
+      "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic",
       "source_color": "Grey",
       "line": "PLA",
       "color": "gray"
@@ -65,7 +65,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "AAAAAA",
           "color_hexes": null,
@@ -91,7 +90,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False",
+          "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Gray",
           "source_line": "PLA",
@@ -115,7 +114,6 @@
           "weight": 1000,
           "spool_weight": 220,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -141,7 +139,7 @@
           "country_of_origin": "PL",
           "sds_url": null,
           "tds_url": null,
-          "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False",
+          "key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic",
           "template": "PLA {color_name}",
           "source_color": "Grey",
           "source_line": "PLA",
@@ -208,7 +206,7 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-professionallab-owner-closure.json",
       "source": "844843455c67c0933f2dc51391dc5dd1140e6eb9",
-      "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic::False"
+      "retired_key": "professionallab.json::Professional LAB::PLA {color_name}::PLA Gray::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

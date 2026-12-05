@@ -165,7 +165,7 @@ def test_rename_cannot_share_its_target_with_a_merge(repo, capsys):
 
 
 def test_weight_or_diameter_is_never_a_cleanup():
-    old = "acme.json::Acme::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic::False"
+    old = "acme.json::Acme::PLA {color_name}::PLA Black::PLA::1000::1.75::plastic"
     assert cleanup_changes(old, old.replace("::1000::", "::1000.0::").replace("plastic", "cardboard")) == ["spool_type"]
     for new in (old.replace("::1000::", "::500::"), old.replace("::1.75::", "::2.85::")):
         with pytest.raises(ValueError, match="weight or diameter"):
@@ -173,7 +173,7 @@ def test_weight_or_diameter_is_never_a_cleanup():
 
 
 def test_unreadable_color_must_be_declared():
-    old = "acme.json::Acme::PLA::PLA Black::PLA::1000::1.75::plastic::False"
+    old = "acme.json::Acme::PLA::PLA Black::PLA::1000::1.75::plastic"
     assert "color" in cleanup_changes(old, old)
 
 
@@ -273,7 +273,7 @@ def test_ci_entry_point_runs_the_cleanup_check(repo, capsys, monkeypatch):
 
 def existing(target, old_template, old_name, reason="duplicate"):
     return {"replaced_by": target, "reason": reason, "ref": "#66", "source": "a" * 40,
-            "retired_key": f"acme.json::Acme::{old_template}::{old_name}::PLA::1000::1.75::plastic::False"}
+            "retired_key": f"acme.json::Acme::{old_template}::{old_name}::PLA::1000::1.75::plastic"}
 
 
 @pytest.fixture
@@ -382,7 +382,7 @@ def test_duplicate_source_ids_fail_cleanly(repo, capsys):
 # --- Each layer alone: the registry rules ---
 
 def k(template, color, material="PLA"):
-    return f"acme.json::Acme::{template}::{template.replace('{color_name}', color)}::{material}::1000::1.75::plastic::False"
+    return f"acme.json::Acme::{template}::{template.replace('{color_name}', color)}::{material}::1000::1.75::plastic"
 
 
 def e(target, reason, key, ref=AUDIT):
@@ -639,7 +639,7 @@ def test_automatic_reason(old, new, historical, expected):
 # --- Reinstatement: a survivor renamed back to the name of its retired twin ---
 
 TWIN = "acme_pla_flexgray_1000_175_p"
-TWIN_KEY = "acme.json::Acme::Flex {color_name}::Flex Gray::PLA::1000::1.75::plastic::False"
+TWIN_KEY = "acme.json::Acme::Flex {color_name}::Flex Gray::PLA::1000::1.75::plastic"
 
 
 @pytest.fixture

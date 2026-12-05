@@ -7,74 +7,74 @@
   },
   "mappings": {
     "kingroon_petg_basicblack_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Black::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Black::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_black_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Black::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Black::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicdarkblue_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Dark Blue::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Dark Blue::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_blue_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Blue::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Blue::PETG::1000::1.75::None",
       "changes": [
         "color"
       ],
       "note": "basic"
     },
     "kingroon_petg_basicgreen_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Green::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Green::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_green_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Green::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Green::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicgrey_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Grey::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Grey::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_gray_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Gray::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Gray::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicorange_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Orange::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Orange::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_orange_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Orange::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Orange::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicred_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Red::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Red::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_red_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Red::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Red::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicsilver_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Silver::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Silver::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_silver_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Silver::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Silver::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basictransparent_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Transparent::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Transparent::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_transparent_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Transparent::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Transparent::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicwhite_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic White::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic White::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_white_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::White::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::White::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     },
     "kingroon_petg_basicyellow_1000_175_n": {
-      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Yellow::PETG::1000::1.75::None::False",
+      "key": "kingroon.json::Kingroon::Basic {color_name}::Basic Yellow::PETG::1000::1.75::None",
       "replaced_by": "kingroon_petg_yellow_1000_175_n",
-      "new_key": "kingroon.json::Kingroon::{color_name}::Yellow::PETG::1000::1.75::None::False",
+      "new_key": "kingroon.json::Kingroon::{color_name}::Yellow::PETG::1000::1.75::None",
       "changes": [],
       "note": "basic"
     }

@@ -29,25 +29,25 @@
   },
   "bindings": {
     "r3d_petg_petggray_1000_175_c": {
-      "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::cardboard::False",
+      "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::cardboard",
       "source_color": "Gray",
       "line": "PETG",
       "color": "gray"
     },
     "r3d_petg_petggrey_1000_175_c": {
-      "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::cardboard::False",
+      "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::cardboard",
       "source_color": "Grey",
       "line": "PETG",
       "color": "gray"
     },
     "r3d_petg_petggray_1000_175_p": {
-      "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::plastic::False",
+      "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::plastic",
       "source_color": "Gray",
       "line": "PETG",
       "color": "gray"
     },
     "r3d_petg_petggrey_1000_175_p": {
-      "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::plastic::False",
+      "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::plastic",
       "source_color": "Grey",
       "line": "PETG",
       "color": "gray"
@@ -75,7 +75,6 @@
           "weight": 1000.0,
           "spool_weight": 140.0,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E7EAF2",
           "color_hexes": null,
@@ -95,7 +94,7 @@
           "country_of_origin": "UA",
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025",
-          "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::cardboard::False",
+          "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Gray",
           "source_line": "PETG",
@@ -119,7 +118,6 @@
           "weight": 1000.0,
           "spool_weight": 140.0,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -139,7 +137,7 @@
           "country_of_origin": "UA",
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025",
-          "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::cardboard::False",
+          "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::cardboard",
           "template": "PETG {color_name}",
           "source_color": "Grey",
           "source_line": "PETG",
@@ -219,7 +217,6 @@
           "weight": 1000.0,
           "spool_weight": 127.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E7EAF2",
           "color_hexes": null,
@@ -239,7 +236,7 @@
           "country_of_origin": "UA",
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025",
-          "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::plastic::False",
+          "key": "r3d.json::R3D::PETG {color_name}::PETG Gray::PETG::1000.0::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Gray",
           "source_line": "PETG",
@@ -263,7 +260,6 @@
           "weight": 1000.0,
           "spool_weight": 127.0,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "808080",
           "color_hexes": null,
@@ -283,7 +279,7 @@
           "country_of_origin": "UA",
           "sds_url": null,
           "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG.pdf?v=1782966025",
-          "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::plastic::False",
+          "key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::plastic",
           "template": "PETG {color_name}",
           "source_color": "Grey",
           "source_line": "PETG",
@@ -350,14 +346,14 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-r3d-owner-closure.json",
       "source": "eb445d6626b59b914537ea5e92f39fa7703a29f1",
-      "retired_key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::cardboard::False"
+      "retired_key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::cardboard"
     },
     "r3d_petg_petggrey_1000_175_p": {
       "replaced_by": "r3d_petg_petggray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-r3d-owner-closure.json",
       "source": "eb445d6626b59b914537ea5e92f39fa7703a29f1",
-      "retired_key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::plastic::False"
+      "retired_key": "r3d.json::R3D::PETG {color_name}::PETG Grey::PETG::1000.0::1.75::plastic"
     }
   },
   "identifier_transfers": [],

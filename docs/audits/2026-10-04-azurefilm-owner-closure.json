@@ -92,109 +92,109 @@
   },
   "bindings": {
     "azurefilm_pla_mattehsplawhite_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA White::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA White::PLA::1000::1.75::plastic",
       "source_color": "White",
       "line": "matte hs",
       "color": "white"
     },
     "azurefilm_pla_mattehswhite_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS WHITE::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS WHITE::PLA::1000.0::1.75::plastic",
       "source_color": "HS WHITE",
       "line": "matte hs",
       "color": "white"
     },
     "azurefilm_pla_mattehsblue_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLUE::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLUE::PLA::1000.0::1.75::plastic",
       "source_color": "HS BLUE",
       "line": "matte hs",
       "color": "blue"
     },
     "azurefilm_pla_mattehsplablue_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Blue::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Blue::PLA::1000::1.75::plastic",
       "source_color": "Blue",
       "line": "matte hs",
       "color": "blue"
     },
     "azurefilm_pla_mattehslime_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS LIME::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS LIME::PLA::1000.0::1.75::plastic",
       "source_color": "HS LIME",
       "line": "matte hs",
       "color": "lime"
     },
     "azurefilm_pla_mattehsplalime_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Lime::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Lime::PLA::1000::1.75::plastic",
       "source_color": "Lime",
       "line": "matte hs",
       "color": "lime"
     },
     "azurefilm_pla_mattehsplarosy_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Rosy::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Rosy::PLA::1000::1.75::plastic",
       "source_color": "Rosy",
       "line": "matte hs",
       "color": "rosy"
     },
     "azurefilm_pla_mattehsrosy_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS ROSY::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS ROSY::PLA::1000.0::1.75::plastic",
       "source_color": "HS ROSY",
       "line": "matte hs",
       "color": "rosy"
     },
     "azurefilm_pla_mattehsplasage_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Sage::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Sage::PLA::1000::1.75::plastic",
       "source_color": "Sage",
       "line": "matte hs",
       "color": "sage"
     },
     "azurefilm_pla_mattehssage_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS SAGE::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS SAGE::PLA::1000.0::1.75::plastic",
       "source_color": "HS SAGE",
       "line": "matte hs",
       "color": "sage"
     },
     "azurefilm_pla_mattehsmint_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS MINT::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS MINT::PLA::1000.0::1.75::plastic",
       "source_color": "HS MINT",
       "line": "matte hs",
       "color": "mint"
     },
     "azurefilm_pla_mattehsplamint_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Mint::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Mint::PLA::1000::1.75::plastic",
       "source_color": "Mint",
       "line": "matte hs",
       "color": "mint"
     },
     "azurefilm_pla_mattehsblack_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLACK::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLACK::PLA::1000.0::1.75::plastic",
       "source_color": "HS BLACK",
       "line": "matte hs",
       "color": "black"
     },
     "azurefilm_pla_mattehsplablack_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Black::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Black::PLA::1000::1.75::plastic",
       "source_color": "Black",
       "line": "matte hs",
       "color": "black"
     },
     "azurefilm_pla_mattehsbordeaux_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BORDEAUX::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BORDEAUX::PLA::1000.0::1.75::plastic",
       "source_color": "HS BORDEAUX",
       "line": "matte hs",
       "color": "bordeaux"
     },
     "azurefilm_pla_mattehsplabordeaux_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Bordeaux::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Bordeaux::PLA::1000::1.75::plastic",
       "source_color": "Bordeaux",
       "line": "matte hs",
       "color": "bordeaux"
     },
     "azurefilm_pla_mattehsoff-white_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS OFF-WHITE::PLA::1000.0::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS OFF-WHITE::PLA::1000.0::1.75::plastic",
       "source_color": "HS OFF-WHITE",
       "line": "matte hs",
       "color": "off white"
     },
     "azurefilm_pla_mattehsplaoff-white_1000_175_p": {
-      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Off-White::PLA::1000::1.75::plastic::False",
+      "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Off-White::PLA::1000::1.75::plastic",
       "source_color": "Off-White",
       "line": "matte hs",
       "color": "off white"
@@ -224,7 +224,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "FFFFFF",
           "color_hexes": null,
@@ -244,7 +243,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA White::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA White::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "White",
           "source_line": "Matte HS PLA",
@@ -268,7 +267,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E7E7E7",
           "color_hexes": null,
@@ -288,7 +286,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS WHITE::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS WHITE::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS WHITE",
           "source_line": "Matte",
@@ -374,7 +372,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "5FB0C7",
           "color_hexes": null,
@@ -394,7 +391,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLUE::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLUE::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS BLUE",
           "source_line": "Matte",
@@ -418,7 +415,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "2B8DA7",
           "color_hexes": null,
@@ -438,7 +434,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Blue::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Blue::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Blue",
           "source_line": "Matte HS PLA",
@@ -524,7 +520,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "BFE368",
           "color_hexes": null,
@@ -544,7 +539,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS LIME::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS LIME::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS LIME",
           "source_line": "Matte",
@@ -568,7 +563,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "8CB712",
           "color_hexes": null,
@@ -588,7 +582,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Lime::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Lime::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Lime",
           "source_line": "Matte HS PLA",
@@ -674,7 +668,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D9BEC0",
           "color_hexes": null,
@@ -694,7 +687,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Rosy::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Rosy::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Rosy",
           "source_line": "Matte HS PLA",
@@ -718,7 +711,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "D3C1C0",
           "color_hexes": null,
@@ -738,7 +730,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS ROSY::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS ROSY::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS ROSY",
           "source_line": "Matte",
@@ -824,7 +816,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "A1A397",
           "color_hexes": null,
@@ -844,7 +835,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Sage::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Sage::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Sage",
           "source_line": "Matte HS PLA",
@@ -868,7 +859,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "ADAFA4",
           "color_hexes": null,
@@ -888,7 +878,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS SAGE::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS SAGE::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS SAGE",
           "source_line": "Matte",
@@ -974,7 +964,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "BAC4C7",
           "color_hexes": null,
@@ -994,7 +983,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS MINT::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS MINT::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS MINT",
           "source_line": "Matte",
@@ -1018,7 +1007,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "B0C0C4",
           "color_hexes": null,
@@ -1038,7 +1026,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Mint::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Mint::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Mint",
           "source_line": "Matte HS PLA",
@@ -1124,7 +1112,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "292B2D",
           "color_hexes": null,
@@ -1144,7 +1131,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLACK::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BLACK::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS BLACK",
           "source_line": "Matte",
@@ -1168,7 +1155,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "000000",
           "color_hexes": null,
@@ -1188,7 +1174,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Black::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Black::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Black",
           "source_line": "Matte HS PLA",
@@ -1274,7 +1260,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "7F5053",
           "color_hexes": null,
@@ -1294,7 +1279,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BORDEAUX::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS BORDEAUX::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS BORDEAUX",
           "source_line": "Matte",
@@ -1318,7 +1303,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "844C54",
           "color_hexes": null,
@@ -1338,7 +1322,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Bordeaux::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Bordeaux::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Bordeaux",
           "source_line": "Matte HS PLA",
@@ -1424,7 +1408,6 @@
           "weight": 1000.0,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "C9C2BC",
           "color_hexes": null,
@@ -1444,7 +1427,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS OFF-WHITE::PLA::1000.0::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte {color_name}::Matte HS OFF-WHITE::PLA::1000.0::1.75::plastic",
           "template": "Matte {color_name}",
           "source_color": "HS OFF-WHITE",
           "source_line": "Matte",
@@ -1468,7 +1451,6 @@
           "weight": 1000,
           "spool_weight": 164,
           "spool_type": "plastic",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "CFC6BB",
           "color_hexes": null,
@@ -1488,7 +1470,7 @@
           "country_of_origin": "SI",
           "sds_url": null,
           "tds_url": null,
-          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Off-White::PLA::1000::1.75::plastic::False",
+          "key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Off-White::PLA::1000::1.75::plastic",
           "template": "Matte HS PLA {color_name}",
           "source_color": "Off-White",
           "source_line": "Matte HS PLA",
@@ -1559,63 +1541,63 @@
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA White::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA White::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplablue_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehsblue_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Blue::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Blue::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplalime_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehslime_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Lime::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Lime::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplarosy_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehsrosy_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Rosy::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Rosy::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplasage_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehssage_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Sage::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Sage::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplamint_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehsmint_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Mint::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Mint::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplablack_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehsblack_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Black::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Black::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplabordeaux_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehsbordeaux_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Bordeaux::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Bordeaux::PLA::1000::1.75::plastic"
     },
     "azurefilm_pla_mattehsplaoff-white_1000_175_p": {
       "replaced_by": "azurefilm_pla_mattehsoff-white_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-azurefilm-owner-closure.json",
       "source": "1971ba3114c0f3659faeb153cabb8d5b47128109",
-      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Off-White::PLA::1000::1.75::plastic::False"
+      "retired_key": "AzureFilm.json::AzureFilm::Matte HS PLA {color_name}::Matte HS PLA Off-White::PLA::1000::1.75::plastic"
     }
   },
   "identifier_transfers": [],

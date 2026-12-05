@@ -21,8 +21,8 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                       | Survivor                                      | Original baseline key                                                                                       |
 | ------------------------------------------------ | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `eryone_petg_petggray_1000_175_c`                | `eryone_petg_gray_1000_175_c`                 | `eryone.json::Eryone::PETG {color_name}::PETG Gray::PETG::1000::1.75::cardboard::False`                     |
-| `eryone_pla_plasilkblack&gold&purple_1000_175_c` | `eryone_pla_silkblack&gold&purple_1000_175_c` | `eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Black&Gold&Purple::PLA::1000::1.75::cardboard::False` |
+| `eryone_petg_petggray_1000_175_c`                | `eryone_petg_gray_1000_175_c`                 | `eryone.json::Eryone::PETG {color_name}::PETG Gray::PETG::1000::1.75::cardboard`                     |
+| `eryone_pla_plasilkblack&gold&purple_1000_175_c` | `eryone_pla_silkblack&gold&purple_1000_175_c` | `eryone.json::Eryone::PLA Silk {color_name}::PLA Silk Black&Gold&Purple::PLA::1000::1.75::cardboard` |
 
 ## Per-group decisions and unresolved metadata
 

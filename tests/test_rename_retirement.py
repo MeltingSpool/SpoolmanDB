@@ -8,9 +8,9 @@ from scripts.rename_migration import rename_source
 
 
 def key(template, color, *, material="PETG", manufacturer="Acme", filename="acme.json",
-        weight=1000, diameter=1.75, spool="plastic", refill=False):
+        weight=1000, diameter=1.75, spool="plastic"):
     return make_canonical_identity_key(filename, manufacturer, template, template.replace("{color_name}", color),
-                                       material, weight, diameter, spool, refill)
+                                       material, weight, diameter, spool)
 
 
 OLD_KEY = key("PETG - {color_name}", "Black")
@@ -98,7 +98,7 @@ def test_non_rename_changes_fail(old, new, material):
 def test_rename_identity_requires_single_placeholder():
     with pytest.raises(ValueError):
         rename_identity(make_canonical_identity_key("a.json", "Acme", "Fixed Name", "Fixed Name", "PLA",
-                                                    1000, 1.75, None, False))
+                                                    1000, 1.75, None))
 
 
 def test_reviewed_manufacturer_correction_matches_physical_identity():
@@ -235,7 +235,7 @@ def test_reviewed_manufacturer_correction_requires_one_color_placeholder(templat
     {"weight": 500},
     {"diameter": 3.0},
     {"spool": "cardboard"},
-    {"refill": True},
+    {"spool": "refill"},
     {"color": "White"},
 ])
 def test_reviewed_manufacturer_correction_rejects_physical_identity_changes(change):
@@ -350,7 +350,7 @@ def test_scope_rejects_many_to_one_and_wrong_retired_key():
 
 def test_scope_requires_chains_to_be_repointed_with_evidence_unchanged():
     prior = {"replaced_by": OLD, "reason": "duplicate", "ref": "docs/audits/x.json", "source": "c" * 40,
-             "retired_key": "acme.json::Acme::Acme PETG - {color_name}::Acme PETG - Black::PETG::1000::1.75::plastic::False"}
+             "retired_key": "acme.json::Acme::Acme PETG - {color_name}::Acme PETG - Black::PETG::1000::1.75::plastic"}
     base_registry = {"version": 1, "retired": {"older": prior}}
     errors, _ = scope(base_registry=base_registry,
                       head_registry={"version": 1, "retired": {"older": prior, OLD: entry()}})
@@ -913,7 +913,7 @@ def test_apply_repoints_existing_retirement_and_passes_checks(repo):
     retired = json.loads((root / "contracts" / "retired_ids.json").read_text())["retired"]
     assert retired[dup_id] == {"replaced_by": "acme_petg_gray_1000_175_p", "reason": "duplicate", "ref": "#66",
                                "source": "a" * 40,
-                               "retired_key": "acme.json::Acme::Acme PETG - {color_name}::Acme PETG - Grey::PETG::1000::1.75::plastic::False"}
+                               "retired_key": "acme.json::Acme::Acme PETG - {color_name}::Acme PETG - Grey::PETG::1000::1.75::plastic"}
     assert retired["acme_petg_petg-gray_1000_175_p"]["replaced_by"] == "acme_petg_gray_1000_175_p"
     assert retired["acme_petg_petg-black_1000_175_p"]["replaced_by"] == "acme_petg_black_1000_175_p"
     from scripts.lib.retired_ids import load_contract

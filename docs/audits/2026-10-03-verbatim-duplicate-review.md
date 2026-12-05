@@ -21,11 +21,11 @@ This is an intentional breaking catalog migration. Existing Spoolman spools reta
 
 | Retired ID                                              | Survivor                                         | Original baseline key                                                                                                   |
 | ------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| `verbatim_abs_verbatimabsblue_1000_175_p`               | `verbatim_abs_absblue_1000_175_p`                | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Blue::ABS::1000::1.75::plastic::False`                |
-| `verbatim_abs_verbatimabsgreen_1000_175_p`              | `verbatim_abs_absgreen_1000_175_p`               | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Green::ABS::1000::1.75::plastic::False`               |
-| `verbatim_abs_verbatimabsred_1000_175_p`                | `verbatim_abs_absred_1000_175_p`                 | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Red::ABS::1000::1.75::plastic::False`                 |
-| `verbatim_petg_verbatimpetgbluetransparent_1000_175_p`  | `verbatim_petg_petgbluetransparent_1000_175_p`   | `verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue Transparent::PETG::1000::1.75::plastic::False` |
-| `verbatim_pla_verbatimplanaturaltransparent_1000_175_p` | `verbatim_pla_planatural/transparent_1000_175_p` | `verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Natural Transparent::PLA::1000::1.75::plastic::False` |
+| `verbatim_abs_verbatimabsblue_1000_175_p`               | `verbatim_abs_absblue_1000_175_p`                | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Blue::ABS::1000::1.75::plastic`                |
+| `verbatim_abs_verbatimabsgreen_1000_175_p`              | `verbatim_abs_absgreen_1000_175_p`               | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Green::ABS::1000::1.75::plastic`               |
+| `verbatim_abs_verbatimabsred_1000_175_p`                | `verbatim_abs_absred_1000_175_p`                 | `verbatim.json::Verbatim::Verbatim ABS {color_name}::Verbatim ABS Red::ABS::1000::1.75::plastic`                 |
+| `verbatim_petg_verbatimpetgbluetransparent_1000_175_p`  | `verbatim_petg_petgbluetransparent_1000_175_p`   | `verbatim.json::Verbatim::Verbatim PETG {color_name}::Verbatim PETG Blue Transparent::PETG::1000::1.75::plastic` |
+| `verbatim_pla_verbatimplanaturaltransparent_1000_175_p` | `verbatim_pla_planatural/transparent_1000_175_p` | `verbatim.json::Verbatim::Verbatim PLA {color_name}::Verbatim PLA Natural Transparent::PLA::1000::1.75::plastic` |
 
 ## Per-group decisions and unresolved metadata
 

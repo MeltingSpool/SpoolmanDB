@@ -57,7 +57,7 @@ DECISION_FIELDS = {"approved", "notes", "pairs", "cleanup", "removed"}
 OWN_FIELDS = {
     "rename": {"id", "name"},
     "reclassification": {"id", "name", "material"},
-    "cleanup": {"id", "name", "material", "manufacturer", "spool_type", "is_refill"},
+    "cleanup": {"id", "name", "material", "manufacturer", "spool_type"},
 }
 
 
