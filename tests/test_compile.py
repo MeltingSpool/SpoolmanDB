@@ -168,29 +168,30 @@ def test_spool_type_normalization_and_id_stability():
     results = list(expand_filament_data("TestBrand", filament_data))
     assert len(results) == 5
 
-    # 1. refill remains explicit in the published data and keeps the _r suffix.
-    assert results[0]["spool_type"] == "refill"
-    assert "is_refill" not in results[0]
+    # 1. refill is published as spool_type null plus is_refill (Spoolman rejects
+    # "refill"), and keeps the _r suffix.
+    assert results[0]["spool_type"] is None
+    assert results[0]["is_refill"] is True
     assert results[0]["id"] == "testbrand_pla_redpla_1000_175_r"
 
     # 2. An omitted spool type uses the _n suffix.
     assert results[1]["spool_type"] is None
-    assert "is_refill" not in results[1]
+    assert results[1]["is_refill"] is False
     assert results[1]["id"] == "testbrand_pla_redpla_900_175_n"
 
     # 3. metal -> kept as metal, ID suffix is _m
     assert results[2]["spool_type"] == "metal"
-    assert "is_refill" not in results[2]
+    assert results[2]["is_refill"] is False
     assert results[2]["id"] == "testbrand_pla_redpla_1000_175_m"
 
     # 4. plastic -> kept as plastic, ID suffix is _p
     assert results[3]["spool_type"] == "plastic"
-    assert "is_refill" not in results[3]
+    assert results[3]["is_refill"] is False
     assert results[3]["id"] == "testbrand_pla_redpla_1000_175_p"
 
     # 5. cardboard -> kept as cardboard, ID suffix is _c
     assert results[4]["spool_type"] == "cardboard"
-    assert "is_refill" not in results[4]
+    assert results[4]["is_refill"] is False
     assert results[4]["id"] == "testbrand_pla_redpla_1000_175_c"
 
     # 6. unexpected invalid spool type -> raises KeyError

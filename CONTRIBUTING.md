@@ -118,6 +118,8 @@ The `weights` property takes a list of objects, each containing the following op
 - **weight**, number: The _gross_ weight of a spool
 - **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
 
+Use `refill` for refills sold without a spool. Spoolman only accepts `plastic`, `cardboard` and `metal`, so the build publishes refills with `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
+
 #### Weights, diameters and colors multiply
 
 The build generates every combination of `weights` × `diameters` × `colors`. Two

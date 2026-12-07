@@ -23,7 +23,7 @@ if str(ROOT) not in sys.path:
 from scripts.check_spoolman_compat import (
     load_spoolman_contract,
     load_upstream_config,
-    matches_compiled_field,
+    matches_annotation,
     SpoolmanContract,
 )
 
@@ -63,16 +63,16 @@ def project_single_record(
                     raise ValueError(
                         f"Record '{rec_id}' missing required native field '{field_name}' (value is None)"
                     )
-                if not matches_compiled_field(
-                    field_name, val, field_contract.annotation, contract
+                if not matches_annotation(
+                    val, field_contract.annotation, contract
                 ):
                     raise ValueError(
                         f"Record '{rec_id}' field '{field_name}' is None but annotation '{ast.unparse(field_contract.annotation)}' does not accept None"
                     )
                 projected[field_name] = None
             else:
-                if not matches_compiled_field(
-                    field_name, val, field_contract.annotation, contract
+                if not matches_annotation(
+                    val, field_contract.annotation, contract
                 ):
                     annot_str = ast.unparse(field_contract.annotation)
                     raise ValueError(

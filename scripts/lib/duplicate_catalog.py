@@ -403,7 +403,7 @@ def catalog_records(root, ref=None, source_data=None):
                     for ci, color in enumerate(definition["colors"]):
                         cell = {**definition, "weights": [weight], "diameters": [diameter], "colors": [color]}
                         rec = next(expand_filament_data(source["manufacturer"], cell))
-                        key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], rec["name"], rec["material"], rec["weight"], rec["diameter"], rec["spool_type"])
+                        key = make_canonical_identity_key(filename, source["manufacturer"], definition["name"], rec["name"], rec["material"], rec["weight"], rec["diameter"], source_spool_type(rec))
                         if rec["id"] in seen_ids or key in seen_keys:
                             raise ValueError(f"duplicate compiled public ID/key: {rec['id']}")
                         seen_ids.add(rec["id"])
@@ -414,6 +414,11 @@ def catalog_records(root, ref=None, source_data=None):
     return result
 
 
+def source_spool_type(rec):
+    """Spool type as written in the source files: refills compile to null + is_refill."""
+    return "refill" if rec.get("is_refill") else rec["spool_type"]
+
+
 def group_id(ids):
     return "dup-" + hashlib.sha256(json.dumps(sorted(ids), ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
 
@@ -422,7 +427,7 @@ def candidate_groups(records):
     buckets = {}
     for row in records:
         rec = row["record"]
-        identity = tuple(rec[field] for field in ("manufacturer", "material", "weight", "diameter", "spool_type")) + (normalize_name(rec["name"], rec["manufacturer"], rec["material"]),)
+        identity = tuple(rec[field] for field in ("manufacturer", "material", "weight", "diameter")) + (source_spool_type(rec), normalize_name(rec["name"], rec["manufacturer"], rec["material"]),)
         buckets.setdefault(identity, []).append(row)
     return {group_id(row["record"]["id"] for row in rows): sorted(rows, key=lambda row: row["record"]["id"])
             for rows in buckets.values() if len(rows) > 1}

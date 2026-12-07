@@ -82,7 +82,8 @@ def compiled_record(**overrides):
         "density": 1.24,
         "weight": 1000,
         "spool_weight": None,
-        "spool_type": "refill",
+        "spool_type": None,
+        "is_refill": True,
         "diameter": 1.75,
         "color_hex": "000000",
         "color_hexes": None,
@@ -104,10 +105,12 @@ def test_upstream_model_accepts_community_metadata_and_rejects_bad_spool_type():
 
     validate_compiled_data([compiled_record()], contract)
 
-    validate_compiled_data(
-        [compiled_record(spool_type="refill")],
-        contract,
-    )
+    # Spoolman's SpoolType enum has no "refill"; one such record rejects the whole file.
+    with pytest.raises(RuntimeError, match="incompatible spool_type"):
+        validate_compiled_data(
+            [compiled_record(spool_type="refill")],
+            contract,
+        )
 
     with pytest.raises(RuntimeError, match="incompatible spool_type"):
         validate_compiled_data(
@@ -169,7 +172,8 @@ def test_compiled_schema_spool_values_must_be_upstream_compatible():
 
     refill_allowed = copy.deepcopy(schema)
     refill_allowed["items"]["properties"]["spool_type"]["enum"].append("refill")
-    validate_schema_spool_types(refill_allowed, contract)
+    with pytest.raises(RuntimeError, match="rejected by Spoolman"):
+        validate_schema_spool_types(refill_allowed, contract)
 
     incompatible = copy.deepcopy(schema)
     incompatible["items"]["properties"]["spool_type"]["enum"].append("wood")
