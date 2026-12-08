@@ -56,7 +56,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "91999F",
           "sku": [
             "[S]5.11.19156A01"
           ],
@@ -143,7 +143,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "8C959E",
           "sku": [
             "[S]5.11.19105A01"
           ]
@@ -300,7 +300,7 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080",
+          "hex": "B5AFB2",
           "translucent": true,
           "sku": [
             "[S]5.11.19134A01"
@@ -442,31 +442,54 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "1a1a1a"
+          "hex": "1a1a1a",
+          "sku": [
+            "[S]5.11.19131A01",
+            "[S]5.11.19254A01"
+          ]
         },
         {
           "name": "Blue",
-          "hex": "0066cc"
+          "hex": "0066cc",
+          "sku": [
+            "[S]5.11.19127A01"
+          ]
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "91999F",
+          "sku": [
+            "[S]5.11.19125A01"
+          ]
         },
         {
           "name": "Orange",
-          "hex": "ff6600"
+          "hex": "ff6600",
+          "sku": [
+            "[S]5.11.19129A01"
+          ]
         },
         {
           "name": "Red",
-          "hex": "c41e3a"
+          "hex": "c41e3a",
+          "sku": [
+            "[S]5.11.19126A01"
+          ]
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "sku": [
+            "[S]5.11.19130A01",
+            "[S]5.11.19117A01"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "ffd700"
+          "hex": "ffd700",
+          "sku": [
+            "[S]5.11.19128A01"
+          ]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/12/Raise3D_Hyper-Speed-PLA-Filament_TDS-V4.0_EN.pdf",
@@ -501,15 +524,26 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "1a1a1a"
+          "hex": "1a1a1a",
+          "sku": [
+            "[S]5.11.19114A01",
+            "[S]5.11.19112A01"
+          ]
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "BCBEC4",
+          "sku": [
+            "[S]5.11.19116A01",
+            "[S]5.11.19113A01"
+          ]
         },
         {
           "name": "Natural",
-          "hex": "f5f0e1"
+          "hex": "f5f0e1",
+          "sku": [
+            "[S]5.11.19115A01"
+          ]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2023/10/Raise3D_Hyper-Speed-ABS-V2-Filament_TDS_V1.0.pdf",
@@ -560,7 +594,7 @@
         },
         {
           "name": "Dark Blue",
-          "hex": "808080",
+          "hex": "375171",
           "sku": [
             "[S]5.11.19219A01"
           ],
@@ -570,7 +604,7 @@
         },
         {
           "name": "Dark Green",
-          "hex": "808080",
+          "hex": "4A6C6E",
           "sku": [
             "[S]5.11.19221A01"
           ],
@@ -783,7 +817,10 @@
       "colors": [
         {
           "name": "Pink",
-          "hex": "808080"
+          "hex": "F9E4E2",
+          "sku": [
+            "[S]5.11.19132A01"
+          ]
         }
       ],
       "fill": "carbon fiber",
@@ -939,7 +976,7 @@
       "colors": [
         {
           "name": "Purple",
-          "hex": "808080",
+          "hex": "C5B5E3",
           "sku": [
             "[S]5.11.19160A01"
           ],
@@ -1012,7 +1049,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "808080",
+          "hex": "3F4442",
           "sku": [
             "[S]5.11.19142A01",
             "[S]5.11.19037A01"
@@ -1024,7 +1061,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "A1AAAC",
           "sku": [
             "[S]5.11.19140A01",
             "[S]5.11.19035A01"
@@ -1036,7 +1073,7 @@
         },
         {
           "name": "Orange",
-          "hex": "808080",
+          "hex": "FF8200",
           "sku": [
             "[S]5.11.19141A01",
             "[S]5.11.19036A01"
@@ -1048,7 +1085,7 @@
         },
         {
           "name": "Red",
-          "hex": "808080",
+          "hex": "CC001A",
           "sku": [
             "[S]5.11.19139A01",
             "[S]5.11.19034A01"
