@@ -1679,7 +1679,7 @@
         },
         {
           "name": "GRAY",
-          "hex": "808080"
+          "hex": "878886"
         },
         {
           "name": "LIGHT GRAY",
@@ -7872,36 +7872,6 @@
       ],
       "colors": [
         {
-          "name": "SILVER - OLD",
-          "hex": "808080"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "PL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "tds_url": "https://devildesign.com/download/PLA_-_product_card.pdf",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 330,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
           "name": "SUPER BLUE",
           "hex": "0066D9"
         }
@@ -8178,37 +8148,6 @@
         {
           "name": "SANDSTONE",
           "hex": "E2C077"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "PL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "tds_url": "https://devildesign.com/download/PLA_-_product_card.pdf",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "SILVER - OLD",
-          "hex": "808080"
         }
       ],
       "extruder_temp_range": [
@@ -9635,37 +9574,6 @@
         {
           "name": "SILVER",
           "hex": "999AA0"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "PL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "tds_url": "https://devildesign.com/download/PLA_-_product_card.pdf",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 2000,
-          "spool_type": "plastic",
-          "spool_weight": 480
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "SILVER - OLD",
-          "hex": "808080"
         }
       ],
       "extruder_temp_range": [
@@ -11202,36 +11110,6 @@
         {
           "name": "SILVER",
           "hex": "999AA0"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "PL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "tds_url": "https://devildesign.com/download/PLA_-_product_card.pdf",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "SILVER - OLD",
-          "hex": "808080"
         }
       ],
       "extruder_temp_range": [
