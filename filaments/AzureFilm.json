@@ -4536,56 +4536,435 @@
     },
     {
       "name": "{color_name}",
-      "material": "TPU-98A",
-      "density": 1.16,
+      "material": "TPU-85A",
+      "density": 1.12,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 164,
+          "weight": 300,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 60,
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp": 80,
+      "country_of_origin": "SI",
       "colors": [
         {
-          "name": "Transparent",
           "hex": "EBEEEF",
-          "translucent": true
+          "translucent": true,
+          "name": "Transparent",
+          "sku": [
+            "FT853-0000"
+          ]
         },
         {
+          "hex": "EDF6F2",
           "name": "White",
-          "hex": "EDF6F2"
+          "sku": [
+            "FT853-9010"
+          ]
         },
         {
+          "hex": "D1DD5E",
           "name": "Neon Yellow",
-          "hex": "D1DD5E"
+          "sku": [
+            "FT853-1026FL"
+          ]
         },
         {
+          "hex": "EAA150",
           "name": "Neon Orange",
-          "hex": "EAA150"
+          "sku": [
+            "FT853-2007FL"
+          ]
         },
         {
+          "hex": "BC3635",
           "name": "Red",
-          "hex": "BC3635"
+          "sku": [
+            "FT853-3020"
+          ]
         },
         {
+          "hex": "7CBA56",
           "name": "Neon Green",
-          "hex": "7CBA56"
+          "sku": [
+            "FT853-6018FL"
+          ]
+        },
+        {
+          "hex": "4059A6",
+          "name": "Blue",
+          "sku": [
+            "FT853-5015"
+          ]
+        },
+        {
+          "hex": "101313",
+          "name": "Black",
+          "sku": [
+            "FT853-9005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-85A",
+      "density": 1.12,
+      "weights": [
+        {
+          "weight": 650,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp": 80,
+      "country_of_origin": "SI",
+      "colors": [
+        {
+          "hex": "EBEEEF",
+          "translucent": true,
+          "name": "Transparent",
+          "sku": [
+            "FT856-0000"
+          ]
+        },
+        {
+          "hex": "EDF6F2",
+          "name": "White",
+          "sku": [
+            "FT856-9010"
+          ]
+        },
+        {
+          "hex": "D1DD5E",
+          "name": "Neon Yellow",
+          "sku": [
+            "FT856-1026FL"
+          ]
+        },
+        {
+          "hex": "EAA150",
+          "name": "Neon Orange",
+          "sku": [
+            "FT856-2007FL"
+          ]
+        },
+        {
+          "hex": "BC3635",
+          "name": "Red",
+          "sku": [
+            "FT856-3020"
+          ]
+        },
+        {
+          "hex": "7CBA56",
+          "name": "Neon Green",
+          "sku": [
+            "FT856-6018FL"
+          ]
+        },
+        {
+          "hex": "4059A6",
+          "name": "Blue",
+          "sku": [
+            "FT856-5015"
+          ]
+        },
+        {
+          "hex": "101313",
+          "name": "Black",
+          "sku": [
+            "FT856-9005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-98A",
+      "density": 1.16,
+      "weights": [
+        {
+          "weight": 300,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp": 80,
+      "country_of_origin": "SI",
+      "colors": [
+        {
+          "hex": "EBEEEF",
+          "translucent": true,
+          "name": "Transparent",
+          "sku": [
+            "FT983-0000"
+          ]
+        },
+        {
+          "hex": "EDF6F2",
+          "name": "White",
+          "sku": [
+            "FT983-9010"
+          ]
+        },
+        {
+          "hex": "D1DD5E",
+          "name": "Neon Yellow",
+          "sku": [
+            "FT983-1026FL"
+          ]
+        },
+        {
+          "hex": "EAA150",
+          "name": "Neon Orange",
+          "sku": [
+            "FT983-2007FL"
+          ]
+        },
+        {
+          "hex": "BC3635",
+          "name": "Red",
+          "sku": [
+            "FT983-3020"
+          ]
+        },
+        {
+          "hex": "7CBA56",
+          "name": "Neon Green",
+          "sku": [
+            "FT983-6018FL"
+          ]
+        },
+        {
+          "hex": "4059A6",
+          "name": "Blue",
+          "sku": [
+            "FT983-5015"
+          ]
+        },
+        {
+          "hex": "101313",
+          "name": "Black",
+          "sku": [
+            "FT983-9005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-98A",
+      "density": 1.16,
+      "weights": [
+        {
+          "weight": 650,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp": 80,
+      "country_of_origin": "SI",
+      "colors": [
+        {
+          "hex": "EBEEEF",
+          "translucent": true,
+          "name": "Transparent",
+          "sku": [
+            "FT986-0000"
+          ]
+        },
+        {
+          "hex": "EDF6F2",
+          "name": "White",
+          "sku": [
+            "FT986-9010"
+          ]
+        },
+        {
+          "hex": "D1DD5E",
+          "name": "Neon Yellow",
+          "sku": [
+            "FT986-1026FL"
+          ]
+        },
+        {
+          "hex": "EAA150",
+          "name": "Neon Orange",
+          "sku": [
+            "FT986-2007FL"
+          ]
+        },
+        {
+          "hex": "BC3635",
+          "name": "Red",
+          "sku": [
+            "FT986-3020"
+          ]
+        },
+        {
+          "hex": "7CBA56",
+          "name": "Neon Green",
+          "sku": [
+            "FT986-6018FL"
+          ]
+        },
+        {
+          "hex": "4059A6",
+          "name": "Blue",
+          "sku": [
+            "FT986-5015"
+          ]
+        },
+        {
+          "hex": "101313",
+          "name": "Black",
+          "sku": [
+            "FT986-9005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-98A",
+      "density": 1.16,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 164
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp": 80,
+      "country_of_origin": "SI",
+      "colors": [
+        {
+          "hex": "EDF6F2",
+          "name": "White",
+          "sku": [
+            "FT981-9010"
+          ]
+        },
+        {
+          "hex": "101313",
+          "name": "Black",
+          "sku": [
+            "FT981-9005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-98A",
+      "density": 1.16,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 164
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp": 80,
+      "country_of_origin": "SI",
+      "colors": [
+        {
+          "hex": "101313",
+          "name": "Black",
+          "sku": [
+            "FT2981-9005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "SI",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "323336",
+          "sku": [
+            "FT951-9005"
+          ]
         },
         {
           "name": "Blue",
-          "hex": "4059A6"
+          "hex": "509DD9",
+          "sku": [
+            "FT951-5015"
+          ]
         },
         {
-          "name": "Black",
-          "hex": "101313"
+          "name": "Red",
+          "hex": "F72917",
+          "sku": [
+            "FT951-3020"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FDFFF7",
+          "sku": [
+            "FT951-9010"
+          ]
         }
-      ],
-      "country_of_origin": "SI"
+      ]
     },
     {
       "name": "{color_name}",
@@ -8571,145 +8950,6 @@
       "country_of_origin": "SI",
       "extruder_temp": 210,
       "bed_temp": 60
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-85A",
-      "density": 1.12,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 164
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "101313"
-        },
-        {
-          "name": "Blue",
-          "hex": "4059A6"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "7CBA56"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "EAA150"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "D1DD5E"
-        },
-        {
-          "name": "Red",
-          "hex": "BC3635"
-        },
-        {
-          "name": "Transparent",
-          "hex": "EBEEEF",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "EDF6F2"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        230
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
-      "country_of_origin": "SI"
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-85A",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 300,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Transparent",
-          "hex": "FCFDE7",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "country_of_origin": "SI",
-      "extruder_temp": 220,
-      "bed_temp": 45
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU-98A",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 300,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "0E62D4"
-        },
-        {
-          "name": "Neon orange",
-          "hex": "FF9800"
-        },
-        {
-          "name": "Neon yellow",
-          "hex": "CDDC39"
-        },
-        {
-          "name": "Red",
-          "hex": "D50000"
-        },
-        {
-          "name": "Transparent",
-          "hex": "FCFDE7",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "country_of_origin": "SI",
-      "extruder_temp": 220,
-      "bed_temp": 45
     },
     {
       "name": "Hyper Speed {color_name}",
