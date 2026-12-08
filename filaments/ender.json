@@ -73,35 +73,6 @@
     },
     {
       "name": "{color_name}",
-      "material": "PETG",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Green",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "{color_name}",
       "material": "PLA",
       "density": 1.25,
       "weights": [
@@ -129,7 +100,10 @@
         },
         {
           "name": "Light blue",
-          "hex": "808080"
+          "hex": "4291E7",
+          "sku": [
+            "3301010431"
+          ]
         },
         {
           "name": "Blue",
@@ -242,36 +216,6 @@
         {
           "name": "Rainbow",
           "hex": "e03c31"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Translucent {color_name}",
-      "material": "PLA+",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Rainbow",
-          "hex": "808080",
-          "translucent": true
         }
       ],
       "country_of_origin": "CN"
