@@ -110,9 +110,10 @@ along the spool.
 
 ### Spool weight and type
 
-The `weights` property takes a list of objects, each containing the following optional properties:
+The `weights` property takes a list of objects, each containing the following properties:
 
-- **weight**, number: The _net_ weight of a spool
+- **weight**, number, required: The _net_ weight of the filament, without the spool
+- **spool_weight**, number: The weight of the empty spool (see below)
 - **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
     - _(Extension)_ Use `refill` for refills sold without a spool. Spoolman only accepts `plastic`, `cardboard` and `metal`, so the build publishes refills with `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
 
@@ -128,9 +129,10 @@ filament objects, not one object with two weights.
 Same for spool types. A filament sold on both cardboard and plastic gets a second
 entry under `weights`, but only if every color is available on both.
 
-`weight` is the filament's net weight and `spool_weight` is the empty spool,
-measured. Both are required. Don't use the shipping weight from a store listing
-for either.
+`weight` is the filament's net weight and is required. `spool_weight` is the
+weight of the empty spool and is optional: only set it from a manufacturer value
+or your own measurement, and leave it out otherwise. Don't use the shipping
+weight from a store listing for either.
 
 ### Temperatures
 
@@ -169,7 +171,7 @@ There are certain fields that have been asked to be added, both upstream and her
   `"finish": "glossy"`.
 - **Scraping scripts:** Commit the data they produce, not the script. When they're committed to the repository, the maintenance burden is passed onto the repository owners.
 
-_(Extension)_ Upstream decided not to add diameter tolerance as it is not consistenly published; however, we may add that data at a later time.
+_(Extension)_ Upstream decided not to add diameter tolerance as it is not consistently published; however, we may add that data at a later time.
 
 ## Testing
 

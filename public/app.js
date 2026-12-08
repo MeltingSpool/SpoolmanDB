@@ -1510,7 +1510,7 @@
                 addQualityIssue(item, "missing-temp", "Extruder or bed temperature data is missing.");
             }
             if (!hasProductIds(item)) {
-                addQualityIssue(item, "missing-product-id", "No product code, platform variant ID, EAN, or refill EAN is published for this variant.");
+                addQualityIssue(item, "missing-product-id", "No product code (SKU) or EAN is published for this variant.");
             }
             if (Array.isArray(item.color_hexes) && item.color_hexes.length > 0) {
                 addQualityIssue(item, "multicolor", "Multi-color row. Verify color order and direction from source evidence.");
