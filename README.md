@@ -83,7 +83,7 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 | Source filaments with country of origin | 8,174 |
 | Source filaments with TDS/product links | 5,296 |
 | Source filaments with SDS links | 1,735 |
-| Manufacturer SKU/identifier entries | 13,644 |
+| Manufacturer SKU/identifier entries | 13,646 |
 | EAN/GTIN entries | 3,547 |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
