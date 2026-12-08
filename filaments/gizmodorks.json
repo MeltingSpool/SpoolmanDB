@@ -45,7 +45,7 @@
         {
           "name": "Color Change Grey to White (Heat Activated)",
           "hexes": [
-            "808080",
+            "3D4E58",
             "ffffff"
           ],
           "multi_color_direction": "longitudinal"
@@ -150,7 +150,7 @@
         {
           "name": "Color Change Grey to White (Heat Activated)",
           "hexes": [
-            "808080",
+            "3D4E58",
             "ffffff"
           ],
           "multi_color_direction": "longitudinal"
@@ -219,7 +219,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "979C98",
+          "sku": [
+            "887503123937"
+          ]
         },
         {
           "name": "Orange",
@@ -392,7 +395,7 @@
         {
           "name": "Color Change Grey to White (Heat Activated)",
           "hexes": [
-            "808080",
+            "3D4E58",
             "ffffff"
           ],
           "multi_color_direction": "longitudinal"
@@ -475,7 +478,7 @@
         {
           "name": "Color Change Grey to White (Heat Activated)",
           "hexes": [
-            "808080",
+            "3D4E58",
             "ffffff"
           ],
           "multi_color_direction": "longitudinal"
@@ -535,7 +538,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "979C98",
+          "sku": [
+            "887503123685"
+          ]
         },
         {
           "name": "Grass Green",
@@ -846,7 +852,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "7A7A7A",
+          "sku": [
+            "887503182163"
+          ]
         },
         {
           "name": "Orange",
