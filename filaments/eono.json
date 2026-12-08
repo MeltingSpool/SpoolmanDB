@@ -3,36 +3,6 @@
   "filaments": [
     {
       "name": "{color_name}",
-      "material": "TPU-85A",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 192
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "{color_name}",
       "material": "TPU-95A",
       "density": 1.24,
       "weights": [
@@ -57,10 +27,6 @@
         {
           "name": "Black",
           "hex": "000000"
-        },
-        {
-          "name": "White",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"
@@ -91,36 +57,6 @@
         {
           "name": "Black Colorshift",
           "hex": "000040"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Color Change Temp {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 192
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        225
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Purple to Pink",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"
