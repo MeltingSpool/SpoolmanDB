@@ -142,7 +142,7 @@
         },
         {
           "name": "Gris",
-          "hex": "808080",
+          "hex": "474654",
           "sku": [
             "RO1.75AB1KGB13"
           ]
@@ -814,20 +814,6 @@
           ]
         },
         {
-          "name": "Gris aluminium",
-          "hex": "808080",
-          "sku": [
-            "RO1.75PL1KGB21"
-          ]
-        },
-        {
-          "name": "Gris argent",
-          "hex": "808080",
-          "sku": [
-            "RO1.75PL1KGB28"
-          ]
-        },
-        {
           "name": "Jaune",
           "hex": "FFFF00",
           "sku": [
@@ -966,16 +952,9 @@
         },
         {
           "name": "Gris aluminium",
-          "hex": "808080",
+          "hex": "858585",
           "sku": [
             "RO1.75PL2KGB21"
-          ]
-        },
-        {
-          "name": "Gris argent",
-          "hex": "808080",
-          "sku": [
-            "RO1.75PL2KGB28"
           ]
         },
         {
@@ -1120,20 +1099,6 @@
           "hex": "CD7F32",
           "sku": [
             "RO1.75PL0.5KGB23"
-          ]
-        },
-        {
-          "name": "Gris aluminium",
-          "hex": "808080",
-          "sku": [
-            "RO1.75PL0.5KGB21"
-          ]
-        },
-        {
-          "name": "Gris argent",
-          "hex": "808080",
-          "sku": [
-            "RO1.75PL0.5KGB28"
           ]
         },
         {
