@@ -58,7 +58,10 @@
         },
         {
           "name": "Light Gray",
-          "hex": "808080"
+          "hex": "BDBDBD",
+          "sku": [
+            "FFS-PETG-LTGREY-1.75"
+          ]
         }
       ],
       "country_of_origin": "GB"
@@ -116,19 +119,21 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "808080"
+          "hex": "2A2929",
+          "sku": [
+            "FFS-PLA-V3-BLACK-1.75"
+          ]
         },
         {
           "name": "Blue",
           "hex": "0042aa"
         },
         {
-          "name": "Clear",
-          "hex": "808080"
-        },
-        {
           "name": "Dark Grey",
-          "hex": "808080"
+          "hex": "8F8F8F",
+          "sku": [
+            "FFS-PLA-V3-DKGREY-1.75"
+          ]
         },
         {
           "name": "Green",
@@ -156,7 +161,10 @@
         },
         {
           "name": "White",
-          "hex": "808080"
+          "hex": "EBEBEB",
+          "sku": [
+            "FFS-PLA-V3-WHITE-1.75"
+          ]
         }
       ],
       "country_of_origin": "GB"
@@ -185,7 +193,14 @@
       "colors": [
         {
           "name": "Blue & Fuchsia",
-          "hex": "808080"
+          "hexes": [
+            "0B50DC",
+            "A427C1"
+          ],
+          "multi_color_direction": "coaxial",
+          "sku": [
+            "FFS-PLA-DSILK-BLUFUS-1.75"
+          ]
         }
       ],
       "country_of_origin": "GB"

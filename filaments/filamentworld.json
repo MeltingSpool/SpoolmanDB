@@ -61,9 +61,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7D7F76",
           "sku": [
-            "ABS175XGRY"
+            "ABS175XGRY",
+            "4251849600357"
           ]
         },
         {
@@ -197,9 +198,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "8C8C83",
           "sku": [
-            "PLAMTT175XGRY"
+            "PLAMTT175XGRY",
+            "4251849601446"
           ]
         },
         {
@@ -274,9 +276,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "B3B2A9",
           "sku": [
-            "PETG175XGRY"
+            "PETG175XGRY",
+            "4251849600715"
           ]
         },
         {
@@ -570,10 +573,9 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7D7F76",
           "sku": [
-            "PLA175XGRY",
-            "PLA175XLGRY"
+            "PLA175XGRY"
           ]
         }
       ],
@@ -1655,10 +1657,9 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7D7F76",
           "sku": [
-            "PLA175XGRY",
-            "PLA175XLGRY"
+            "PLA175XGRY"
           ]
         }
       ],
@@ -2150,7 +2151,10 @@
       "colors": [
         {
           "name": "​​Light Gray",
-          "hex": "F5F5F5"
+          "hex": "F5F5F5",
+          "sku": [
+            "PLA175XLGRY"
+          ]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2785,7 +2789,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "969CA1",
           "sku": [
             "PLAPLU175XGRY"
           ]
