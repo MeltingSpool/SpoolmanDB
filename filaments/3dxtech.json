@@ -2216,7 +2216,10 @@
         },
         {
           "name": "ECOMAX® R- Dark Grey",
-          "hex": "808080"
+          "hex": "5B5960",
+          "sku": [
+            "PTG11UN101000GY02"
+          ]
         },
         {
           "name": "MAX-G Black",
@@ -2344,7 +2347,10 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "808080"
+          "hex": "4E4E4E",
+          "sku": [
+            "PLA06UN101000GY02"
+          ]
         },
         {
           "name": "Natural",
