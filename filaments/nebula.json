@@ -27,7 +27,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "E4DDB1",
           "sku": [
             "art-abs-glowing-glowing-blue-1-75mm-0-5kg"
           ],
@@ -35,7 +35,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E5E1BE",
           "sku": [
             "art-abs-glowing-glowing-green-1-75mm-0-5kg"
           ],
@@ -72,7 +72,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "E4DDB1",
           "sku": [
             "art-abs-glowing-glowing-blue-1-75mm-1kg"
           ],
@@ -80,7 +80,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E5E1BE",
           "sku": [
             "art-abs-glowing-glowing-green-1-75mm-1kg"
           ],
@@ -116,7 +116,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "E4DDB1",
           "sku": [
             "art-abs-glowing-glowing-blue-1-75mm-2-5kg"
           ],
@@ -124,7 +124,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E5E1BE",
           "sku": [
             "art-abs-glowing-glowing-green-1-75mm-2-5kg"
           ],
@@ -160,7 +160,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "E4DDB1",
           "sku": [
             "art-abs-glowing-glowing-blue-1-75mm-4kg"
           ],
@@ -168,7 +168,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E5E1BE",
           "sku": [
             "art-abs-glowing-glowing-green-1-75mm-4kg"
           ],
@@ -204,7 +204,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "E4DDB1",
           "sku": [
             "art-abs-glowing-glowing-blue-1-75mm-8kg"
           ],
@@ -212,7 +212,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E5E1BE",
           "sku": [
             "art-abs-glowing-glowing-green-1-75mm-8kg"
           ],
@@ -426,14 +426,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "87A3BF",
           "sku": [
             "art-abs-thermo-thermo-blue-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-abs-thermo-thermo-red-1-75mm-0-5kg"
           ]
@@ -468,14 +468,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "87A3BF",
           "sku": [
             "art-abs-thermo-thermo-blue-1-75mm-1kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-abs-thermo-thermo-red-1-75mm-1kg"
           ]
@@ -509,14 +509,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "87A3BF",
           "sku": [
             "art-abs-thermo-thermo-blue-1-75mm-2-5kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-abs-thermo-thermo-red-1-75mm-2-5kg"
           ]
@@ -550,14 +550,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "87A3BF",
           "sku": [
             "art-abs-thermo-thermo-blue-1-75mm-4kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-abs-thermo-thermo-red-1-75mm-4kg"
           ]
@@ -591,14 +591,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "87A3BF",
           "sku": [
             "art-abs-thermo-thermo-blue-1-75mm-8kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-abs-thermo-thermo-red-1-75mm-8kg"
           ]
@@ -633,7 +633,7 @@
       "colors": [
         {
           "name": "Aquamarine Blue",
-          "hex": "808080",
+          "hex": "002A98",
           "sku": [
             "tech-abs-702-aquamarine-blue-1-75mm-0-5kg"
           ]
@@ -654,28 +654,28 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7A837E",
           "sku": [
             "tech-abs-702-gray-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Hay Yellow",
-          "hex": "808080",
+          "hex": "F4EC00",
           "sku": [
             "tech-abs-702-hay-yellow-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Metalic Gold",
-          "hex": "808080",
+          "hex": "AB7C36",
           "sku": [
             "tech-abs-702-metalic-gold-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Military Green",
-          "hex": "808080",
+          "hex": "596C4E",
           "sku": [
             "tech-abs-702-military-green-1-75mm-0-5kg"
           ]
@@ -689,7 +689,7 @@
         },
         {
           "name": "Orange Fluo",
-          "hex": "808080",
+          "hex": "FC9B00",
           "sku": [
             "tech-abs-702-orange-fluo-1-75mm-0-5kg"
           ]
@@ -703,14 +703,14 @@
         },
         {
           "name": "Spring Green",
-          "hex": "808080",
+          "hex": "0BA627",
           "sku": [
             "tech-abs-702-spring-green-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Traffic Red",
-          "hex": "808080",
+          "hex": "DD3333",
           "sku": [
             "tech-abs-702-traffic-red-1-75mm-0-5kg"
           ]
@@ -724,7 +724,7 @@
         },
         {
           "name": "Yellow Fluo",
-          "hex": "808080",
+          "hex": "EEEE22",
           "sku": [
             "tech-abs-702-yellow-fluo-1-75mm-0-5kg"
           ]
@@ -759,7 +759,7 @@
       "colors": [
         {
           "name": "Aquamarine Blue",
-          "hex": "808080",
+          "hex": "002A98",
           "sku": [
             "tech-abs-702-aquamarine-blue-1-75mm-1kg"
           ]
@@ -780,28 +780,28 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7A837E",
           "sku": [
             "tech-abs-702-gray-1-75mm-1kg"
           ]
         },
         {
           "name": "Hay Yellow",
-          "hex": "808080",
+          "hex": "F4EC00",
           "sku": [
             "tech-abs-702-hay-yellow-1-75mm-1kg"
           ]
         },
         {
           "name": "Metalic Gold",
-          "hex": "808080",
+          "hex": "AB7C36",
           "sku": [
             "tech-abs-702-metalic-gold-1-75mm-1kg"
           ]
         },
         {
           "name": "Military Green",
-          "hex": "808080",
+          "hex": "596C4E",
           "sku": [
             "tech-abs-702-military-green-1-75mm-1kg"
           ]
@@ -815,7 +815,7 @@
         },
         {
           "name": "Orange Fluo",
-          "hex": "808080",
+          "hex": "FC9B00",
           "sku": [
             "tech-abs-702-orange-fluo-1-75mm-1kg"
           ]
@@ -836,14 +836,14 @@
         },
         {
           "name": "Spring Green",
-          "hex": "808080",
+          "hex": "0BA627",
           "sku": [
             "tech-abs-702-spring-green-1-75mm-1kg"
           ]
         },
         {
           "name": "Traffic Red",
-          "hex": "808080",
+          "hex": "DD3333",
           "sku": [
             "tech-abs-702-traffic-red-1-75mm-1kg"
           ]
@@ -857,7 +857,7 @@
         },
         {
           "name": "Yellow Fluo",
-          "hex": "808080",
+          "hex": "EEEE22",
           "sku": [
             "tech-abs-702-yellow-fluo-1-75mm-1kg"
           ]
@@ -891,7 +891,7 @@
       "colors": [
         {
           "name": "Aquamarine Blue",
-          "hex": "808080",
+          "hex": "002A98",
           "sku": [
             "tech-abs-702-aquamarine-blue-1-75mm-2-5kg"
           ]
@@ -912,28 +912,28 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7A837E",
           "sku": [
             "tech-abs-702-gray-1-75mm-2-5kg"
           ]
         },
         {
           "name": "Hay Yellow",
-          "hex": "808080",
+          "hex": "F4EC00",
           "sku": [
             "tech-abs-702-hay-yellow-1-75mm-2-5kg"
           ]
         },
         {
           "name": "Metalic Gold",
-          "hex": "808080",
+          "hex": "AB7C36",
           "sku": [
             "tech-abs-702-metalic-gold-1-75mm-2-5kg"
           ]
         },
         {
           "name": "Military Green",
-          "hex": "808080",
+          "hex": "596C4E",
           "sku": [
             "tech-abs-702-military-green-1-75mm-2-5kg"
           ]
@@ -947,7 +947,7 @@
         },
         {
           "name": "Orange Fluo",
-          "hex": "808080",
+          "hex": "FC9B00",
           "sku": [
             "tech-abs-702-orange-fluo-1-75mm-2-5kg"
           ]
@@ -961,14 +961,14 @@
         },
         {
           "name": "Spring Green",
-          "hex": "808080",
+          "hex": "0BA627",
           "sku": [
             "tech-abs-702-spring-green-1-75mm-2-5kg"
           ]
         },
         {
           "name": "Traffic Red",
-          "hex": "808080",
+          "hex": "DD3333",
           "sku": [
             "tech-abs-702-traffic-red-1-75mm-2-5kg"
           ]
@@ -982,7 +982,7 @@
         },
         {
           "name": "Yellow Fluo",
-          "hex": "808080",
+          "hex": "EEEE22",
           "sku": [
             "tech-abs-702-yellow-fluo-1-75mm-2-5kg"
           ]
@@ -1016,7 +1016,7 @@
       "colors": [
         {
           "name": "Aquamarine Blue",
-          "hex": "808080",
+          "hex": "002A98",
           "sku": [
             "tech-abs-702-aquamarine-blue-1-75mm-4kg"
           ]
@@ -1030,35 +1030,35 @@
         },
         {
           "name": "Cooper",
-          "hex": "808080",
+          "hex": "EA8945",
           "sku": [
             "tech-abs-702-cooper-1-75mm-4kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7A837E",
           "sku": [
             "tech-abs-702-gray-1-75mm-4kg"
           ]
         },
         {
           "name": "Hay Yellow",
-          "hex": "808080",
+          "hex": "F4EC00",
           "sku": [
             "tech-abs-702-hay-yellow-1-75mm-4kg"
           ]
         },
         {
           "name": "Metalic Gold",
-          "hex": "808080",
+          "hex": "AB7C36",
           "sku": [
             "tech-abs-702-metalic-gold-1-75mm-4kg"
           ]
         },
         {
           "name": "Military Green",
-          "hex": "808080",
+          "hex": "596C4E",
           "sku": [
             "tech-abs-702-military-green-1-75mm-4kg"
           ]
@@ -1072,7 +1072,7 @@
         },
         {
           "name": "Orange Fluo",
-          "hex": "808080",
+          "hex": "FC9B00",
           "sku": [
             "tech-abs-702-orange-fluo-1-75mm-4kg"
           ]
@@ -1086,14 +1086,14 @@
         },
         {
           "name": "Spring Green",
-          "hex": "808080",
+          "hex": "0BA627",
           "sku": [
             "tech-abs-702-spring-green-1-75mm-4kg"
           ]
         },
         {
           "name": "Traffic Red",
-          "hex": "808080",
+          "hex": "DD3333",
           "sku": [
             "tech-abs-702-traffic-red-1-75mm-4kg"
           ]
@@ -1107,7 +1107,7 @@
         },
         {
           "name": "Yellow Fluo",
-          "hex": "808080",
+          "hex": "EEEE22",
           "sku": [
             "tech-abs-702-yellow-fluo-1-75mm-4kg"
           ]
@@ -1141,7 +1141,7 @@
       "colors": [
         {
           "name": "Aquamarine Blue",
-          "hex": "808080",
+          "hex": "002A98",
           "sku": [
             "tech-abs-702-aquamarine-blue-1-75mm-8kg"
           ]
@@ -1155,35 +1155,35 @@
         },
         {
           "name": "Cooper",
-          "hex": "808080",
+          "hex": "EA8945",
           "sku": [
             "tech-abs-702-cooper-1-75mm-8kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "7A837E",
           "sku": [
             "tech-abs-702-gray-1-75mm-8kg"
           ]
         },
         {
           "name": "Hay Yellow",
-          "hex": "808080",
+          "hex": "F4EC00",
           "sku": [
             "tech-abs-702-hay-yellow-1-75mm-8kg"
           ]
         },
         {
           "name": "Metalic Gold",
-          "hex": "808080",
+          "hex": "AB7C36",
           "sku": [
             "tech-abs-702-metalic-gold-1-75mm-8kg"
           ]
         },
         {
           "name": "Military Green",
-          "hex": "808080",
+          "hex": "596C4E",
           "sku": [
             "tech-abs-702-military-green-1-75mm-8kg"
           ]
@@ -1197,7 +1197,7 @@
         },
         {
           "name": "Orange Fluo",
-          "hex": "808080",
+          "hex": "FC9B00",
           "sku": [
             "tech-abs-702-orange-fluo-1-75mm-8kg"
           ]
@@ -1211,14 +1211,14 @@
         },
         {
           "name": "Spring Green",
-          "hex": "808080",
+          "hex": "0BA627",
           "sku": [
             "tech-abs-702-spring-green-1-75mm-8kg"
           ]
         },
         {
           "name": "Traffic Red",
-          "hex": "808080",
+          "hex": "DD3333",
           "sku": [
             "tech-abs-702-traffic-red-1-75mm-8kg"
           ]
@@ -1232,7 +1232,7 @@
         },
         {
           "name": "Yellow Fluo",
-          "hex": "808080",
+          "hex": "EEEE22",
           "sku": [
             "tech-abs-702-yellow-fluo-1-75mm-8kg"
           ]
@@ -1330,7 +1330,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A0A0A0",
           "sku": [
             "tech-asa-301-gray-1-75mm-0-5kg"
           ]
@@ -1414,7 +1414,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A0A0A0",
           "sku": [
             "tech-asa-301-gray-1-75mm-1kg"
           ]
@@ -1497,7 +1497,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A0A0A0",
           "sku": [
             "tech-asa-301-gray-1-75mm-2-5kg"
           ]
@@ -1580,7 +1580,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A0A0A0",
           "sku": [
             "tech-asa-301-gray-1-75mm-4kg"
           ]
@@ -1663,7 +1663,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A0A0A0",
           "sku": [
             "tech-asa-301-gray-1-75mm-8kg"
           ]
@@ -2239,42 +2239,42 @@
       "colors": [
         {
           "name": "Galaxy Cobalt",
-          "hex": "808080",
+          "hex": "2C2E61",
           "sku": [
             "art-pla-glitter-galaxy-cobalt-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Glamour Rose",
-          "hex": "808080",
+          "hex": "BB4158",
           "sku": [
             "art-pla-glitter-glamour-rose-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Glorious Anthracite",
-          "hex": "808080",
+          "hex": "5E6766",
           "sku": [
             "art-pla-glitter-glorious-anthracite-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Latte Beige",
-          "hex": "808080",
+          "hex": "E7CDB2",
           "sku": [
             "art-pla-glitter-latte-beige-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Nautical Blue",
-          "hex": "808080",
+          "hex": "15758B",
           "sku": [
             "art-pla-glitter-nautical-blue-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Starlight Black",
-          "hex": "808080",
+          "hex": "323325",
           "sku": [
             "art-pla-glitter-starlight-black-1-75mm-0-5kg"
           ]
@@ -2310,42 +2310,42 @@
       "colors": [
         {
           "name": "Galaxy Cobalt",
-          "hex": "808080",
+          "hex": "2C2E61",
           "sku": [
             "art-pla-glitter-galaxy-cobalt-1-75mm-1kg"
           ]
         },
         {
           "name": "Glamour Rose",
-          "hex": "808080",
+          "hex": "BB4158",
           "sku": [
             "art-pla-glitter-glamour-rose-1-75mm-1kg"
           ]
         },
         {
           "name": "Glorious Anthracite",
-          "hex": "808080",
+          "hex": "5E6766",
           "sku": [
             "art-pla-glitter-glorious-anthracite-1-75mm-1kg"
           ]
         },
         {
           "name": "Latte Beige",
-          "hex": "808080",
+          "hex": "E7CDB2",
           "sku": [
             "art-pla-glitter-latte-beige-1-75mm-1kg"
           ]
         },
         {
           "name": "Nautical Blue",
-          "hex": "808080",
+          "hex": "15758B",
           "sku": [
             "art-pla-glitter-nautical-blue-1-75mm-1kg"
           ]
         },
         {
           "name": "Starlight Black",
-          "hex": "808080",
+          "hex": "323325",
           "sku": [
             "art-pla-glitter-starlight-black-1-75mm-1kg"
           ]
@@ -2381,42 +2381,42 @@
       "colors": [
         {
           "name": "Galaxy Cobalt",
-          "hex": "808080",
+          "hex": "2C2E61",
           "sku": [
             "art-pla-glitter-galaxy-cobalt-1-75mm-3kg"
           ]
         },
         {
           "name": "Glamour Rose",
-          "hex": "808080",
+          "hex": "BB4158",
           "sku": [
             "art-pla-glitter-glamour-rose-1-75mm-3kg"
           ]
         },
         {
           "name": "Glorious Anthracite",
-          "hex": "808080",
+          "hex": "5E6766",
           "sku": [
             "art-pla-glitter-glorious-anthracite-1-75mm-3kg"
           ]
         },
         {
           "name": "Latte Beige",
-          "hex": "808080",
+          "hex": "E7CDB2",
           "sku": [
             "art-pla-glitter-latte-beige-1-75mm-3kg"
           ]
         },
         {
           "name": "Nautical Blue",
-          "hex": "808080",
+          "hex": "15758B",
           "sku": [
             "art-pla-glitter-nautical-blue-1-75mm-3kg"
           ]
         },
         {
           "name": "Starlight Black",
-          "hex": "808080",
+          "hex": "323325",
           "sku": [
             "art-pla-glitter-starlight-black-1-75mm-3kg"
           ]
@@ -2452,42 +2452,42 @@
       "colors": [
         {
           "name": "Galaxy Cobalt",
-          "hex": "808080",
+          "hex": "2C2E61",
           "sku": [
             "art-pla-glitter-galaxy-cobalt-1-75mm-5kg"
           ]
         },
         {
           "name": "Glamour Rose",
-          "hex": "808080",
+          "hex": "BB4158",
           "sku": [
             "art-pla-glitter-glamour-rose-1-75mm-5kg"
           ]
         },
         {
           "name": "Glorious Anthracite",
-          "hex": "808080",
+          "hex": "5E6766",
           "sku": [
             "art-pla-glitter-glorious-anthracite-1-75mm-5kg"
           ]
         },
         {
           "name": "Latte Beige",
-          "hex": "808080",
+          "hex": "E7CDB2",
           "sku": [
             "art-pla-glitter-latte-beige-1-75mm-5kg"
           ]
         },
         {
           "name": "Nautical Blue",
-          "hex": "808080",
+          "hex": "15758B",
           "sku": [
             "art-pla-glitter-nautical-blue-1-75mm-5kg"
           ]
         },
         {
           "name": "Starlight Black",
-          "hex": "808080",
+          "hex": "323325",
           "sku": [
             "art-pla-glitter-starlight-black-1-75mm-5kg"
           ]
@@ -2523,42 +2523,42 @@
       "colors": [
         {
           "name": "Galaxy Cobalt",
-          "hex": "808080",
+          "hex": "2C2E61",
           "sku": [
             "art-pla-glitter-galaxy-cobalt-1-75mm-9kg"
           ]
         },
         {
           "name": "Glamour Rose",
-          "hex": "808080",
+          "hex": "BB4158",
           "sku": [
             "art-pla-glitter-glamour-rose-1-75mm-9kg"
           ]
         },
         {
           "name": "Glorious Anthracite",
-          "hex": "808080",
+          "hex": "5E6766",
           "sku": [
             "art-pla-glitter-glorious-anthracite-1-75mm-9kg"
           ]
         },
         {
           "name": "Latte Beige",
-          "hex": "808080",
+          "hex": "E7CDB2",
           "sku": [
             "art-pla-glitter-latte-beige-1-75mm-9kg"
           ]
         },
         {
           "name": "Nautical Blue",
-          "hex": "808080",
+          "hex": "15758B",
           "sku": [
             "art-pla-glitter-nautical-blue-1-75mm-9kg"
           ]
         },
         {
           "name": "Starlight Black",
-          "hex": "808080",
+          "hex": "323325",
           "sku": [
             "art-pla-glitter-starlight-black-1-75mm-9kg"
           ]
@@ -2594,7 +2594,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "F4E9C9",
           "sku": [
             "art-pla-glowing-glowing-blue-1-75mm-0-5kg"
           ],
@@ -2602,7 +2602,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E7D7A3",
           "sku": [
             "art-pla-glowing-glowing-green-1-75mm-0-5kg"
           ],
@@ -2639,7 +2639,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "F4E9C9",
           "sku": [
             "art-pla-glowing-glowing-blue-1-75mm-1kg"
           ],
@@ -2647,7 +2647,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E7D7A3",
           "sku": [
             "art-pla-glowing-glowing-green-1-75mm-1kg"
           ],
@@ -2684,7 +2684,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "F4E9C9",
           "sku": [
             "art-pla-glowing-glowing-blue-1-75mm-3kg"
           ],
@@ -2692,7 +2692,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E7D7A3",
           "sku": [
             "art-pla-glowing-glowing-green-1-75mm-3kg"
           ],
@@ -2729,7 +2729,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "F4E9C9",
           "sku": [
             "art-pla-glowing-glowing-blue-1-75mm-5kg"
           ],
@@ -2737,7 +2737,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E7D7A3",
           "sku": [
             "art-pla-glowing-glowing-green-1-75mm-5kg"
           ],
@@ -2774,7 +2774,7 @@
       "colors": [
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "F4E9C9",
           "sku": [
             "art-pla-glowing-glowing-blue-1-75mm-9kg"
           ],
@@ -2782,7 +2782,7 @@
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "E7D7A3",
           "sku": [
             "art-pla-glowing-glowing-green-1-75mm-9kg"
           ],
@@ -3174,14 +3174,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "367588",
           "sku": [
             "art-pla-thermo-thermo-blue-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-pla-thermo-thermo-red-1-75mm-0-5kg"
           ]
@@ -3216,14 +3216,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "367588",
           "sku": [
             "art-pla-thermo-thermo-blue-1-75mm-1kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-pla-thermo-thermo-red-1-75mm-1kg"
           ]
@@ -3258,14 +3258,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "367588",
           "sku": [
             "art-pla-thermo-thermo-blue-1-75mm-3kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-pla-thermo-thermo-red-1-75mm-3kg"
           ]
@@ -3300,14 +3300,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "367588",
           "sku": [
             "art-pla-thermo-thermo-blue-1-75mm-5kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-pla-thermo-thermo-red-1-75mm-5kg"
           ]
@@ -3342,14 +3342,14 @@
       "colors": [
         {
           "name": "Thermo Blue",
-          "hex": "808080",
+          "hex": "367588",
           "sku": [
             "art-pla-thermo-thermo-blue-1-75mm-9kg"
           ]
         },
         {
           "name": "Thermo Red",
-          "hex": "808080",
+          "hex": "F63C2D",
           "sku": [
             "art-pla-thermo-thermo-red-1-75mm-9kg"
           ]
@@ -3398,14 +3398,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "6A261B",
           "sku": [
             "tech-pla-607-brown-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "95A5A5",
           "sku": [
             "tech-pla-607-gray-1-75mm-0-5kg"
           ]
@@ -3503,14 +3503,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "6A261B",
           "sku": [
             "tech-pla-607-brown-1-75mm-1kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "95A5A5",
           "sku": [
             "tech-pla-607-gray-1-75mm-1kg"
           ]
@@ -3608,14 +3608,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "6A261B",
           "sku": [
             "tech-pla-607-brown-1-75mm-3kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "95A5A5",
           "sku": [
             "tech-pla-607-gray-1-75mm-3kg"
           ]
@@ -3713,14 +3713,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "6A261B",
           "sku": [
             "tech-pla-607-brown-1-75mm-5kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "95A5A5",
           "sku": [
             "tech-pla-607-gray-1-75mm-5kg"
           ]
@@ -3818,14 +3818,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "6A261B",
           "sku": [
             "tech-pla-607-brown-1-75mm-9kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "95A5A5",
           "sku": [
             "tech-pla-607-gray-1-75mm-9kg"
           ]
@@ -3923,14 +3923,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "3C2110",
           "sku": [
             "tech-pla-609-hd-brown-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A8A8A8",
           "sku": [
             "tech-pla-609-hd-gray-1-75mm-0-5kg"
           ]
@@ -4028,14 +4028,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "3C2110",
           "sku": [
             "tech-pla-609-hd-brown-1-75mm-1kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A8A8A8",
           "sku": [
             "tech-pla-609-hd-gray-1-75mm-1kg"
           ]
@@ -4133,14 +4133,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "3C2110",
           "sku": [
             "tech-pla-609-hd-brown-1-75mm-3kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A8A8A8",
           "sku": [
             "tech-pla-609-hd-gray-1-75mm-3kg"
           ]
@@ -4238,14 +4238,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "3C2110",
           "sku": [
             "tech-pla-609-hd-brown-1-75mm-5kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A8A8A8",
           "sku": [
             "tech-pla-609-hd-gray-1-75mm-5kg"
           ]
@@ -4343,14 +4343,14 @@
         },
         {
           "name": "Brown",
-          "hex": "808080",
+          "hex": "3C2110",
           "sku": [
             "tech-pla-609-hd-brown-1-75mm-9kg"
           ]
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "A8A8A8",
           "sku": [
             "tech-pla-609-hd-gray-1-75mm-9kg"
           ]
@@ -4588,7 +4588,7 @@
         },
         {
           "name": "Rubin Red",
-          "hex": "808080",
+          "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-0-5kg"
           ]
@@ -4609,7 +4609,7 @@
         },
         {
           "name": "Vanilia",
-          "hex": "808080",
+          "hex": "F4D822",
           "sku": [
             "premium-pet-g-vanilia-1-75mm-0-5kg"
           ]
@@ -4826,7 +4826,7 @@
         },
         {
           "name": "Rubin Red",
-          "hex": "808080",
+          "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-1kg"
           ]
@@ -4861,21 +4861,21 @@
         },
         {
           "name": "V0 Fr Black",
-          "hex": "808080",
+          "hex": "000000",
           "sku": [
             "pet-g-v0-fr-black-1-75mm-1kg"
           ]
         },
         {
           "name": "V0 Fr Natural",
-          "hex": "808080",
+          "hex": "EAE0C8",
           "sku": [
             "pet-g-v0-fr-natural-1-75mm-1kg"
           ]
         },
         {
           "name": "Vanilia",
-          "hex": "808080",
+          "hex": "F4D822",
           "sku": [
             "premium-pet-g-vanilia-1-75mm-1kg"
           ]
@@ -5092,7 +5092,7 @@
         },
         {
           "name": "Rubin Red",
-          "hex": "808080",
+          "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-3kg"
           ]
@@ -5113,7 +5113,7 @@
         },
         {
           "name": "Vanilia",
-          "hex": "808080",
+          "hex": "F4D822",
           "sku": [
             "premium-pet-g-vanilia-1-75mm-3kg"
           ]
@@ -5330,7 +5330,7 @@
         },
         {
           "name": "Rubin Red",
-          "hex": "808080",
+          "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-5kg"
           ]
@@ -5351,7 +5351,7 @@
         },
         {
           "name": "Vanilia",
-          "hex": "808080",
+          "hex": "F4D822",
           "sku": [
             "premium-pet-g-vanilia-1-75mm-5kg"
           ]
@@ -5568,7 +5568,7 @@
         },
         {
           "name": "Rubin Red",
-          "hex": "808080",
+          "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-9kg"
           ]
@@ -5589,7 +5589,7 @@
         },
         {
           "name": "Vanilia",
-          "hex": "808080",
+          "hex": "F4D822",
           "sku": [
             "premium-pet-g-vanilia-1-75mm-9kg"
           ]
@@ -5821,7 +5821,7 @@
         },
         {
           "name": "Metalic Black",
-          "hex": "808080",
+          "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-0-5kg"
           ]
@@ -5954,7 +5954,7 @@
         },
         {
           "name": "Teal",
-          "hex": "808080",
+          "hex": "28A99E",
           "sku": [
             "pla-teal-1-75mm-0-5kg"
           ]
@@ -6108,7 +6108,7 @@
         },
         {
           "name": "Hs Black",
-          "hex": "808080",
+          "hex": "000000",
           "sku": [
             "pla-hs-black-1-75mm-1kg"
           ]
@@ -6122,7 +6122,7 @@
         },
         {
           "name": "Hs White2",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "sku": [
             "pla-hs-white2-1-75mm-1kg"
           ]
@@ -6185,7 +6185,7 @@
         },
         {
           "name": "Metalic Black",
-          "hex": "808080",
+          "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-1kg"
           ]
@@ -6325,7 +6325,7 @@
         },
         {
           "name": "Teal",
-          "hex": "808080",
+          "hex": "28A99E",
           "sku": [
             "pla-teal-1-75mm-1kg"
           ]
@@ -6543,7 +6543,7 @@
         },
         {
           "name": "Metalic Black",
-          "hex": "808080",
+          "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-3kg"
           ]
@@ -6676,7 +6676,7 @@
         },
         {
           "name": "Teal",
-          "hex": "808080",
+          "hex": "28A99E",
           "sku": [
             "pla-teal-1-75mm-3kg"
           ]
@@ -6887,7 +6887,7 @@
         },
         {
           "name": "Metalic Black",
-          "hex": "808080",
+          "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-5kg"
           ]
@@ -7020,7 +7020,7 @@
         },
         {
           "name": "Teal",
-          "hex": "808080",
+          "hex": "28A99E",
           "sku": [
             "pla-teal-1-75mm-5kg"
           ]
@@ -7231,7 +7231,7 @@
         },
         {
           "name": "Metalic Black",
-          "hex": "808080",
+          "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-9kg"
           ]
@@ -7364,7 +7364,7 @@
         },
         {
           "name": "Teal",
-          "hex": "808080",
+          "hex": "28A99E",
           "sku": [
             "pla-teal-1-75mm-9kg"
           ]
@@ -7406,84 +7406,84 @@
       "colors": [
         {
           "name": "Baby Blue",
-          "hex": "808080",
+          "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Blue Crystal",
-          "hex": "808080",
+          "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Bottle Green",
-          "hex": "808080",
+          "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Brilliant Purple",
-          "hex": "808080",
+          "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Bubblegum Pink",
-          "hex": "808080",
+          "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Citron Yellow",
-          "hex": "808080",
+          "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Lemon Lime",
-          "hex": "808080",
+          "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Peach Pink",
-          "hex": "808080",
+          "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Royal Gold",
-          "hex": "808080",
+          "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Sharp Blue",
-          "hex": "808080",
+          "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Titanium Silver",
-          "hex": "808080",
+          "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-0-5kg"
           ]
         },
         {
           "name": "Watermelon",
-          "hex": "808080",
+          "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-0-5kg"
           ]
@@ -7519,63 +7519,63 @@
       "colors": [
         {
           "name": "Baby Blue",
-          "hex": "808080",
+          "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-1kg"
           ]
         },
         {
           "name": "Blue Crystal",
-          "hex": "808080",
+          "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-1kg"
           ]
         },
         {
           "name": "Bottle Green",
-          "hex": "808080",
+          "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-1kg"
           ]
         },
         {
           "name": "Brilliant Purple",
-          "hex": "808080",
+          "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-1kg"
           ]
         },
         {
           "name": "Bubblegum Pink",
-          "hex": "808080",
+          "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-1kg"
           ]
         },
         {
           "name": "Citron Yellow",
-          "hex": "808080",
+          "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-1kg"
           ]
         },
         {
           "name": "Lemon Lime",
-          "hex": "808080",
+          "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-1kg"
           ]
         },
         {
           "name": "Peach Pink",
-          "hex": "808080",
+          "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-1kg"
           ]
         },
         {
           "name": "Royal Gold",
-          "hex": "808080",
+          "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-1kg"
           ]
@@ -7589,21 +7589,21 @@
         },
         {
           "name": "Sharp Blue",
-          "hex": "808080",
+          "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-1kg"
           ]
         },
         {
           "name": "Titanium Silver",
-          "hex": "808080",
+          "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-1kg"
           ]
         },
         {
           "name": "Watermelon",
-          "hex": "808080",
+          "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-1kg"
           ]
@@ -7639,84 +7639,84 @@
       "colors": [
         {
           "name": "Baby Blue",
-          "hex": "808080",
+          "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-3kg"
           ]
         },
         {
           "name": "Blue Crystal",
-          "hex": "808080",
+          "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-3kg"
           ]
         },
         {
           "name": "Bottle Green",
-          "hex": "808080",
+          "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-3kg"
           ]
         },
         {
           "name": "Brilliant Purple",
-          "hex": "808080",
+          "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-3kg"
           ]
         },
         {
           "name": "Bubblegum Pink",
-          "hex": "808080",
+          "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-3kg"
           ]
         },
         {
           "name": "Citron Yellow",
-          "hex": "808080",
+          "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-3kg"
           ]
         },
         {
           "name": "Lemon Lime",
-          "hex": "808080",
+          "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-3kg"
           ]
         },
         {
           "name": "Peach Pink",
-          "hex": "808080",
+          "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-3kg"
           ]
         },
         {
           "name": "Royal Gold",
-          "hex": "808080",
+          "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-3kg"
           ]
         },
         {
           "name": "Sharp Blue",
-          "hex": "808080",
+          "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-3kg"
           ]
         },
         {
           "name": "Titanium Silver",
-          "hex": "808080",
+          "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-3kg"
           ]
         },
         {
           "name": "Watermelon",
-          "hex": "808080",
+          "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-3kg"
           ]
@@ -7752,84 +7752,84 @@
       "colors": [
         {
           "name": "Baby Blue",
-          "hex": "808080",
+          "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-5kg"
           ]
         },
         {
           "name": "Blue Crystal",
-          "hex": "808080",
+          "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-5kg"
           ]
         },
         {
           "name": "Bottle Green",
-          "hex": "808080",
+          "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-5kg"
           ]
         },
         {
           "name": "Brilliant Purple",
-          "hex": "808080",
+          "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-5kg"
           ]
         },
         {
           "name": "Bubblegum Pink",
-          "hex": "808080",
+          "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-5kg"
           ]
         },
         {
           "name": "Citron Yellow",
-          "hex": "808080",
+          "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-5kg"
           ]
         },
         {
           "name": "Lemon Lime",
-          "hex": "808080",
+          "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-5kg"
           ]
         },
         {
           "name": "Peach Pink",
-          "hex": "808080",
+          "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-5kg"
           ]
         },
         {
           "name": "Royal Gold",
-          "hex": "808080",
+          "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-5kg"
           ]
         },
         {
           "name": "Sharp Blue",
-          "hex": "808080",
+          "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-5kg"
           ]
         },
         {
           "name": "Titanium Silver",
-          "hex": "808080",
+          "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-5kg"
           ]
         },
         {
           "name": "Watermelon",
-          "hex": "808080",
+          "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-5kg"
           ]
@@ -7865,84 +7865,84 @@
       "colors": [
         {
           "name": "Baby Blue",
-          "hex": "808080",
+          "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-9kg"
           ]
         },
         {
           "name": "Blue Crystal",
-          "hex": "808080",
+          "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-9kg"
           ]
         },
         {
           "name": "Bottle Green",
-          "hex": "808080",
+          "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-9kg"
           ]
         },
         {
           "name": "Brilliant Purple",
-          "hex": "808080",
+          "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-9kg"
           ]
         },
         {
           "name": "Bubblegum Pink",
-          "hex": "808080",
+          "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-9kg"
           ]
         },
         {
           "name": "Citron Yellow",
-          "hex": "808080",
+          "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-9kg"
           ]
         },
         {
           "name": "Lemon Lime",
-          "hex": "808080",
+          "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-9kg"
           ]
         },
         {
           "name": "Peach Pink",
-          "hex": "808080",
+          "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-9kg"
           ]
         },
         {
           "name": "Royal Gold",
-          "hex": "808080",
+          "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-9kg"
           ]
         },
         {
           "name": "Sharp Blue",
-          "hex": "808080",
+          "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-9kg"
           ]
         },
         {
           "name": "Titanium Silver",
-          "hex": "808080",
+          "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-9kg"
           ]
         },
         {
           "name": "Watermelon",
-          "hex": "808080",
+          "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-9kg"
           ]
