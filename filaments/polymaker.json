@@ -2087,24 +2087,14 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Panchroma™ Regular {color_name}",
+      "name": "Panchroma™ Basic {color_name}",
       "material": "PLA",
-      "density": 1.19,
+      "density": 1.32,
       "weights": [
         {
           "weight": 1000.0,
           "spool_weight": 140.0,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 3000.0,
-          "spool_weight": 425.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 819.0,
-          "spool_type": "plastic"
         }
       ],
       "diameters": [
@@ -2121,128 +2111,292 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "080A0D"
+          "hex": "080A0D",
+          "sku": [
+            "CA19006"
+          ],
+          "eans": [
+            "6938936716839"
+          ]
         },
         {
           "name": "White",
-          "hex": "E2DEDB"
-        },
-        {
-          "name": "Steel Grey",
-          "hex": "616469"
-        },
-        {
-          "name": "Grey",
-          "hex": "8C9099"
-        },
-        {
-          "name": "Purple",
-          "hex": "6C47B2"
-        },
-        {
-          "name": "Red",
-          "hex": "E72F1D"
-        },
-        {
-          "name": "Brown",
-          "hex": "55331A"
-        },
-        {
-          "name": "Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Yellow",
-          "hex": "F3B400"
-        },
-        {
-          "name": "Green",
-          "hex": "06924D"
-        },
-        {
-          "name": "Polymaker Teal",
-          "hex": "4CC0C7"
-        },
-        {
-          "name": "Blue",
-          "hex": "003776"
+          "hex": "E2DEDB",
+          "sku": [
+            "CA19001"
+          ],
+          "eans": [
+            "6938936716785"
+          ]
         },
         {
           "name": "Cold White",
-          "hex": "EAECF5"
+          "hex": "EAECF5",
+          "sku": [
+            "CA19027"
+          ],
+          "eans": [
+            "6938936717041"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "E72F1D",
+          "sku": [
+            "CA19004"
+          ],
+          "eans": [
+            "6938936716815"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F67405",
+          "sku": [
+            "CA19008"
+          ],
+          "eans": [
+            "6938936716853"
+          ]
         },
         {
           "name": "Magenta",
-          "hex": "F2306E"
+          "hex": "F2306E",
+          "sku": [
+            "CA19023"
+          ],
+          "eans": [
+            "6938936717003"
+          ]
         },
         {
           "name": "Pink",
-          "hex": "EE9BB5"
+          "hex": "EE9BB5",
+          "sku": [
+            "CA19009"
+          ],
+          "eans": [
+            "6938936716860"
+          ]
         },
         {
           "name": "Wine Red",
-          "hex": "E0191E"
-        },
-        {
-          "name": "Cream",
-          "hex": "E5C8A2"
-        },
-        {
-          "name": "Beige",
-          "hex": "C6AD74"
+          "hex": "E0191E",
+          "sku": [
+            "CA19012"
+          ],
+          "eans": [
+            "6938936716891"
+          ]
         },
         {
           "name": "Lemon Yellow",
-          "hex": "F1D335"
+          "hex": "F1D335",
+          "sku": [
+            "CA19019"
+          ],
+          "eans": [
+            "6938936716969"
+          ]
         },
         {
-          "name": "Natural",
-          "hex": "E8E6D0"
+          "name": "Yellow",
+          "hex": "F3B400",
+          "sku": [
+            "CA19011"
+          ],
+          "eans": [
+            "6938936716884"
+          ]
         },
         {
-          "name": "Olive Green",
-          "hex": "857C00"
+          "name": "Cream",
+          "hex": "E5C8A2",
+          "sku": [
+            "CA19021"
+          ],
+          "eans": [
+            "6938936716983"
+          ]
+        },
+        {
+          "name": "Beige",
+          "hex": "C6AD74",
+          "sku": [
+            "CA19015"
+          ],
+          "eans": [
+            "6938936716921"
+          ]
+        },
+        {
+          "name": "Tan",
+          "hex": "A79E82",
+          "sku": [
+            "CA19025"
+          ],
+          "eans": [
+            "6938936717027"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "55331A",
+          "sku": [
+            "CA19018"
+          ],
+          "eans": [
+            "6938936716952"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "06924D",
+          "sku": [
+            "CA19007"
+          ],
+          "eans": [
+            "6938936716846"
+          ]
         },
         {
           "name": "Lime Green",
-          "hex": "DEDE00"
+          "hex": "DEDE00",
+          "sku": [
+            "CA19022"
+          ],
+          "eans": [
+            "6938936716990"
+          ]
         },
         {
           "name": "Jungle Green",
-          "hex": "446B20"
+          "hex": "446B20",
+          "sku": [
+            "CA19013"
+          ],
+          "eans": [
+            "6938936716907"
+          ]
         },
         {
-          "name": "Aqua Blue",
-          "hex": "39B9DB"
+          "name": "Olive Green",
+          "hex": "857C00",
+          "sku": [
+            "CA19014"
+          ],
+          "eans": [
+            "6938936716914"
+          ]
         },
         {
-          "name": "Stone Blue",
-          "hex": "40719A"
+          "name": "Dark Olive Drab",
+          "hex": "575B54",
+          "sku": [
+            "CA19026"
+          ],
+          "eans": [
+            "6938936717034"
+          ]
         },
         {
           "name": "Azure Blue",
-          "hex": "0066D9"
+          "hex": "0066D9",
+          "sku": [
+            "CA19024"
+          ],
+          "eans": [
+            "6938936717010"
+          ]
         },
         {
-          "name": "Dark Blue",
-          "hex": "041B3D"
+          "name": "Blue",
+          "hex": "003776",
+          "sku": [
+            "CA19005"
+          ],
+          "eans": [
+            "6938936716822"
+          ]
         },
         {
-          "name": "Olive Brown",
-          "hex": "A79565"
+          "name": "Aqua Blue",
+          "hex": "39B9DB",
+          "sku": [
+            "CA19016"
+          ],
+          "eans": [
+            "6938936716938"
+          ]
         },
         {
-          "name": "Dark Grey Green",
-          "hex": "4C5F46"
+          "name": "Stone Blue",
+          "hex": "40719A",
+          "sku": [
+            "CA19017"
+          ],
+          "eans": [
+            "6938936716945"
+          ]
+        },
+        {
+          "name": "Polymaker Teal",
+          "hex": "4CC0C7",
+          "sku": [
+            "CA19020"
+          ],
+          "eans": [
+            "6938936716976"
+          ]
+        },
+        {
+          "name": "Steel Grey",
+          "hex": "616469",
+          "sku": [
+            "CA19003"
+          ],
+          "eans": [
+            "6938936716808"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "8C9099",
+          "sku": [
+            "CA19002"
+          ],
+          "eans": [
+            "6938936716792"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "485259",
+          "sku": [
+            "CA19028"
+          ],
+          "eans": [
+            "6938936717058"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "6C47B2",
+          "sku": [
+            "CA19010"
+          ],
+          "eans": [
+            "6938936716877"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md"
     },
     {
-      "name": "Panchroma™ Regular {color_name}",
+      "name": "Panchroma™ Basic {color_name}",
       "material": "PLA",
-      "density": 1.19,
+      "density": 1.32,
       "weights": [
         {
           "weight": 1000,
@@ -2261,7 +2415,7 @@
         60
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pla/panchroma-tm-pla.md",
       "colors": [
         {
           "name": "Black",
