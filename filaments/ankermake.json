@@ -34,7 +34,13 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "AFAFAF",
+          "sku": [
+            "V61103A1"
+          ],
+          "eans": [
+            "194644139124"
+          ]
         },
         {
           "name": "Red",
@@ -81,10 +87,6 @@
         {
           "name": "White",
           "hex": "F2F2F2"
-        },
-        {
-          "name": "Gray",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"
