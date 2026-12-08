@@ -25,7 +25,10 @@
       "colors": [
         {
           "name": "Blue Green",
-          "hex": "808080"
+          "hex": "D8D9CF",
+          "sku": [
+            "AM-029008A-10-01-US"
+          ]
         },
         {
           "name": "Violet Phosphorescent",
@@ -58,7 +61,15 @@
       "colors": [
         {
           "name": "Marine Canopy",
-          "hex": "808080"
+          "hexes": [
+            "33A15A",
+            "168263",
+            "048185"
+          ],
+          "multi_color_direction": "longitudinal",
+          "sku": [
+            "AM-039002A-10-01-US"
+          ]
         },
         {
           "name": "Mystic haze",
@@ -219,35 +230,6 @@
         {
           "name": "Gold",
           "hex": "ffbf00"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Silk Triple {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Blue-Rose-Red",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"

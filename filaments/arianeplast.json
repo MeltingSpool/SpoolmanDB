@@ -8409,10 +8409,6 @@
           "hex": "ffffff"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Blue",
           "hex": "0047ab"
         },
@@ -8460,7 +8456,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "BBBDB0"
         },
         {
           "name": "Red",
@@ -8498,10 +8494,6 @@
         {
           "name": "White",
           "hex": "ffffff"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "FR"
