@@ -104,7 +104,7 @@ Counts are generated from repository source data.
 
 ## Data Coverage
 
-The data available in this repository is a superet of SpoolmanDB's available data. It includes all the fields that SpoolmanDB exposes and some more.
+The data available in this repository is a superset of SpoolmanDB's available data. It includes all the fields that SpoolmanDB exposes and some more.
 
 ## Contribute
 
@@ -113,7 +113,7 @@ We happily welcome contributions! Depending on your coding knowledge and how inv
 - Open an issue and [report missing or incorrect data](https://github.com/MeltingSpool/SpoolmanDB/issues/new/choose)
 - Send a pull request to correct the data
 
-Please read <CONTRIBUTING.md> to learn more about the policies and procedures.
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn more about the policies and procedures.
 
 ## Thanks to upstream
 
