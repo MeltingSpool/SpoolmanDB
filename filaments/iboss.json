@@ -437,44 +437,13 @@
         },
         {
           "name": "Gold",
-          "hex": "808080"
+          "hex": "C89936"
         },
         {
           "name": "Tri Color Gold Green Blue",
           "hex": "c4bc00"
         }
       ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Matte {color_name}",
-      "material": "PLA+",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Matte Dark Blue",
-          "hex": "808080"
-        }
-      ],
-      "finish": "matte",
       "country_of_origin": "CN"
     },
     {
@@ -625,16 +594,8 @@
           "hex": "ff8647"
         },
         {
-          "name": "Purple",
-          "hex": "808080"
-        },
-        {
           "name": "Cyan",
           "hex": "00ffff"
-        },
-        {
-          "name": "Ebony Wood",
-          "hex": "808080"
         },
         {
           "name": "Light Blue",
