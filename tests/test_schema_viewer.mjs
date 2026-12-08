@@ -81,7 +81,7 @@ async function testSchemaViewer() {
         nodes["#schema-choice"].value = "compiledFilament";
         api.renderSchemaViewer();
         assert.match(nodes["#schema-fields-body"].textContent, /\[\]\.spool_type/);
-        assert.doesNotMatch(nodes["#schema-fields-body"].textContent, /\[\]\.is_refill/);
+        assert.match(nodes["#schema-fields-body"].textContent, /\[\]\.is_refill/);
         assert.match(nodes["#schema-fields-body"].textContent, /\[\]\.tds_url/);
         assert.ok(requests.every(request => request.options.cache === "no-store"));
     }

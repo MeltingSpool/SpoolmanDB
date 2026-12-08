@@ -105,12 +105,24 @@ COMPILED_SPOOL_TYPES = {
 def normalize_spool_type(
     spool_type: SpoolType | str | None,
 ) -> str | None:
-    """Normalize source metadata to the published spool_type representation."""
+    """Validate a source spool_type and return it as a plain string (or None)."""
     if spool_type is None:
         return None
     if spool_type in COMPILED_SPOOL_TYPES:
         return str(spool_type)
     raise ValueError(f"Unsupported source spool_type: {spool_type!r}")
+
+
+def publish_spool_type(spool_type: str | None) -> str | None:
+    """Return the spool_type value Spoolman accepts in the published catalog.
+
+    Spoolman only accepts plastic, cardboard and metal (or null), and rejects the
+    whole file if any record has another value. Refills are published as null and
+    marked with is_refill instead.
+    """
+    if spool_type == SpoolType.REFILL:
+        return None
+    return spool_type
 
 
 def generate_id(
@@ -235,7 +247,8 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "density": density,
                     "weight": weight,
                     "spool_weight": spool_weight,
-                    "spool_type": spool_type,
+                    "spool_type": publish_spool_type(spool_type),
+                    "is_refill": spool_type == SpoolType.REFILL,
                     "diameter": diameter,
                     "color_hex": color_hex,
                     "color_hexes": color_hexes,
