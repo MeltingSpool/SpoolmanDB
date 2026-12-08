@@ -226,7 +226,10 @@
       "colors": [
         {
           "name": "Hot Pink",
-          "hex": "808080"
+          "hex": "EC6589",
+          "sku": [
+            "STU26758"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -408,7 +411,7 @@
       "colors": [
         {
           "name": "Gold",
-          "hex": "808080"
+          "hex": "C8A32E"
         }
       ],
       "country_of_origin": "CN"
