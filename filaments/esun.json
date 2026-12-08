@@ -254,8 +254,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "extruder_temp": 220,
       "bed_temp": 60,
@@ -561,12 +560,18 @@
           ]
         },
         {
-          "name": "BABY BLUE",
-          "hex": "75c2ca"
+          "name": "Soft Blue",
+          "hex": "75c2ca",
+          "sku": [
+            "PLA+175O-BU1P1"
+          ]
         },
         {
-          "name": "BABY PINK",
-          "hex": "cd8e89"
+          "name": "Soft Pink",
+          "hex": "cd8e89",
+          "sku": [
+            "PLA+175O-BP1P1"
+          ]
         },
         {
           "name": "CORAL ORANGE",
@@ -630,27 +635,7 @@
           "sku": [
             "PLA+175P-G1P1"
           ]
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA+",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 170,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
+        },
         {
           "name": "Aqua",
           "hex": "6bbfe3",
@@ -1027,6 +1012,20 @@
           "sku": [
             "PLA+175O-CH1R1"
           ]
+        },
+        {
+          "name": "Soft Pink",
+          "hex": "cd8e89",
+          "sku": [
+            "PLA+175O-BP1R1"
+          ]
+        },
+        {
+          "name": "Soft Blue",
+          "hex": "75c2ca",
+          "sku": [
+            "PLA+175O-BU1R1"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -1267,8 +1266,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "extruder_temp": 220,
       "bed_temp": 60,
@@ -1457,27 +1455,7 @@
             "PLA+HS175Y1P1",
             "ePLA+HS-P175Y1A"
           ]
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "HS {color_name}",
-      "material": "PLA+",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_weight": 170,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
+        },
         {
           "name": "Grass Green",
           "hex": "2b6439",
@@ -1609,6 +1587,20 @@
           "hex": "b7b7b5",
           "sku": [
             "PLA+HS175O-CH1P1"
+          ]
+        },
+        {
+          "name": "Soft Pink",
+          "hex": "f89f93",
+          "sku": [
+            "PLA+HS175O-BP1P1"
+          ]
+        },
+        {
+          "name": "Soft Blue",
+          "hex": "71d6e8",
+          "sku": [
+            "PLA+HS175O-BU1P1"
           ]
         }
       ],
@@ -2740,8 +2732,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "extruder_temp": 240,
       "bed_temp": 80,
@@ -2891,6 +2882,156 @@
         {
           "name": "Purple",
           "hex": "3e1750"
+        },
+        {
+          "name": "Clear",
+          "hex": "dedbcc",
+          "sku": [
+            "PETG175T1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "a8e6cf",
+          "sku": [
+            "PETG175T-G1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "01458e",
+          "sku": [
+            "PETG175T-U1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Orange",
+          "hex": "d65400",
+          "sku": [
+            "PETG175T-O1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Light Pink",
+          "hex": "e298b3",
+          "sku": [
+            "PETG175T-QP1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Light Green",
+          "hex": "05a59b",
+          "sku": [
+            "PETG175T-QG1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Light Blue",
+          "hex": "0053b0",
+          "sku": [
+            "PETG175T-QU1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Light Purple",
+          "hex": "463c9d",
+          "sku": [
+            "PETG175T-QZ1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Light Orange",
+          "hex": "ffbd3a",
+          "sku": [
+            "PETG175T-QO1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Translucent Red",
+          "hex": "7c1317",
+          "sku": [
+            "PETG175T-R1S1"
+          ],
+          "translucent": true
+        },
+        {
+          "name": "Pink",
+          "hex": "ff7f6f",
+          "sku": [
+            "PETG175P1S1"
+          ]
+        },
+        {
+          "name": "Oak",
+          "hex": "c3a48a",
+          "sku": [
+            "PETG175O-OK1S1"
+          ]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "1b1f11",
+          "sku": [
+            "PETG175O-OG1S1"
+          ]
+        },
+        {
+          "name": "Soft Pink",
+          "hex": "f89f93",
+          "sku": [
+            "PETG175O-BP1S1"
+          ]
+        },
+        {
+          "name": "RGB Green",
+          "hex": "9aee74",
+          "sku": [
+            "PETG175P-G1S1"
+          ]
+        },
+        {
+          "name": "Bone White",
+          "hex": "c7b494",
+          "sku": [
+            "PETG175O-BW1S1"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "664033",
+          "sku": [
+            "PETG175C1S1"
+          ]
+        },
+        {
+          "name": "Light Beige",
+          "hex": "e5c0a3",
+          "sku": [
+            "PETG175Q-BG1S1"
+          ]
+        },
+        {
+          "name": "Light Green",
+          "hex": "90ee90",
+          "sku": [
+            "PETG175Q-G1S1"
+          ]
+        },
+        {
+          "name": "Cold White",
+          "hex": "dbd6dc",
+          "sku": [
+            "PETG175C-W1S1"
+          ]
         }
       ],
       "country_of_origin": "CN"
@@ -3131,11 +3272,13 @@
           ]
         },
         {
-          "name": "Natural",
+          "name": "Clear",
           "hex": "cdc1b1",
           "sku": [
+            "TPU-95A175T1P1",
             "ETPU-95A175N1A"
-          ]
+          ],
+          "translucent": true
         },
         {
           "name": "Transparent Red",
@@ -3192,17 +3335,19 @@
           ]
         },
         {
-          "name": "Transparent Purple",
+          "name": "Translucent Light Purple",
           "hex": "851d4e",
           "translucent": true,
           "sku": [
+            "TPU-95A175T-QZ1P1",
             "ETPU-95A175GZ1A"
           ]
         },
         {
-          "name": "Rainbow",
+          "name": "Rainbow C",
           "hex": "889874",
           "sku": [
+            "TPU-95-RB175RB-C1P1",
             "ETPU-95A175RBBA"
           ]
         },
