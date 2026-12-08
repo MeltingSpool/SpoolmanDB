@@ -5675,6 +5675,68 @@
       "tds_url": "https://wiki.bambulab.com/en/filament-guides/pla-basic-tds"
     },
     {
+      "name": "Palette {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp": 50,
+      "bed_temp_range": [
+        35,
+        65
+      ],
+      "tds_url": "https://store.bblcdn.com/s7/default/151751b0ed7c4b4e963b2b30fbf6e698/TDS.pdf",
+      "colors": [
+        {
+          "name": "Cyan",
+          "hex": "0090DA",
+          "sku": [
+            "18600"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "E24585",
+          "sku": [
+            "18200"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FCE300",
+          "sku": [
+            "18400"
+          ]
+        },
+        {
+          "name": "Key",
+          "hex": "000000",
+          "translucent": true,
+          "sku": [
+            "18101"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "18100"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Galaxy {color_name}",
       "material": "PLA",
       "density": 1.19,
