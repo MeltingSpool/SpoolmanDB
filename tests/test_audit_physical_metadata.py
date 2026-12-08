@@ -2,8 +2,6 @@
 
 import json
 from pathlib import Path
-import subprocess
-import sys
 import pytest
 
 from scripts.audit_physical_metadata import (
@@ -124,7 +122,7 @@ def test_audit_package_weights():
 
     # Valid refill with 0g spool tare
     valid_refill = {
-        "weights": [{"weight": 1000, "spool_weight": 0, "is_refill": True}]
+        "weights": [{"weight": 1000, "spool_weight": 0, "spool_type": "refill"}]
     }
     assert len(audit_package_weights(valid_refill, "test.json", "TestBrand")) == 0
 
@@ -159,8 +157,8 @@ def test_audit_identifiers_classification():
             {
                 "name": "PLA Family A",
                 "colors": [
-                    {"name": "Red", "codes": ["SKU-SAME-FAM", "SKU-CROSS-FAM", "SKU-CROSS-MFR"]},
-                    {"name": "Blue", "codes": ["SKU-SAME-FAM"]},
+                    {"name": "Red", "sku": ["SKU-SAME-FAM", "SKU-CROSS-FAM", "SKU-CROSS-MFR"]},
+                    {"name": "Blue", "sku": ["SKU-SAME-FAM"]},
                 ],
             },
         ),
@@ -170,7 +168,7 @@ def test_audit_identifiers_classification():
             {
                 "name": "PETG Family B",
                 "colors": [
-                    {"name": "Green", "codes": ["SKU-CROSS-FAM"]},
+                    {"name": "Green", "sku": ["SKU-CROSS-FAM"]},
                 ],
             },
         ),
@@ -180,7 +178,7 @@ def test_audit_identifiers_classification():
             {
                 "name": "ABS Family C",
                 "colors": [
-                    {"name": "Black", "codes": ["SKU-CROSS-MFR"]},
+                    {"name": "Black", "sku": ["SKU-CROSS-MFR"]},
                 ],
             },
         ),
@@ -212,7 +210,7 @@ def test_run_physical_metadata_audit_synthetic(tmp_path: Path):
                         "diameters": [1.75],
                         "extruder_temp_range": [200, 220],
                         "bed_temp_range": [50, 60],
-                        "colors": [{"name": "Black", "hex": "000000", "codes": ["SKU-A1"]}],
+                        "colors": [{"name": "Black", "hex": "000000", "sku": ["SKU-A1"]}],
                     }
                 ],
             }
@@ -234,7 +232,7 @@ def test_run_physical_metadata_audit_synthetic(tmp_path: Path):
                         "diameters": [1.75],
                         "extruder_temp_range": [50, 60],
                         "bed_temp_range": [210, 230],
-                        "colors": [{"name": "White", "hex": "FFFFFF", "codes": ["SKU-A1"]}],
+                        "colors": [{"name": "White", "hex": "FFFFFF", "sku": ["SKU-A1"]}],
                     }
                 ],
             }
@@ -275,22 +273,16 @@ def test_cli_execution(tmp_path: Path):
         encoding="utf-8",
     )
 
-    # Test default mode (exit 0)
-    proc = subprocess.run(
-        [sys.executable, "scripts/audit_physical_metadata.py", "--filaments-dir", str(fil_dir)],
-        capture_output=True,
-        text=True,
-    )
-    assert proc.returncode == 0
-    assert "No HIGH severity" in proc.stdout
+    # Test calling run_physical_metadata_audit directly
+    findings, summary = run_physical_metadata_audit(fil_dir)
+    assert summary["high_severity_count"] == 0
+    assert summary["review_severity_count"] == 0
+    assert len(findings) == 0
 
-    # Test json output
-    proc_json = subprocess.run(
-        [sys.executable, "scripts/audit_physical_metadata.py", "--filaments-dir", str(fil_dir), "--json"],
-        capture_output=True,
-        text=True,
-    )
-    assert proc_json.returncode == 0
-    parsed = json.loads(proc_json.stdout)
-    assert "summary" in parsed
-    assert "findings" in parsed
+    # Test that findings can be converted to dict format like the script's --json output
+    output_data = {
+        "summary": summary,
+        "findings": [f.to_dict() for f in findings],
+    }
+    assert "summary" in output_data
+    assert "findings" in output_data

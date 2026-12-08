@@ -7,8 +7,7 @@
       "density": 1.23,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -43,8 +42,7 @@
       "density": 1.04,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -107,8 +105,7 @@
       "density": 1.27,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -195,7 +192,6 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic",
           "spool_weight": 142
         }
       ],
@@ -206,35 +202,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "NPETG087"
           ]
         },
         {
           "name": "Blue",
           "hex": "0353BA",
-          "codes": [
+          "sku": [
             "NPETG019"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "NPETG006"
           ]
         },
         {
           "name": "Green",
           "hex": "62E480",
-          "codes": [
+          "sku": [
             "NPETG018"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFB031",
-          "codes": [
+          "sku": [
             "NPETG017"
           ]
         },
@@ -249,14 +245,14 @@
         {
           "name": "Red",
           "hex": "EC0000",
-          "codes": [
+          "sku": [
             "NPETG001"
           ]
         },
         {
           "name": "Silver",
           "hex": "949597",
-          "codes": [
+          "sku": [
             "NPETG016"
           ]
         },
@@ -264,21 +260,21 @@
           "name": "Transparent",
           "hex": "D9D8DE",
           "translucent": true,
-          "codes": [
+          "sku": [
             "NPETG007"
           ]
         },
         {
           "name": "White",
           "hex": "F5F5F5",
-          "codes": [
+          "sku": [
             "NPETG088"
           ]
         },
         {
           "name": "Yellow",
           "hex": "F8CC00",
-          "codes": [
+          "sku": [
             "NPETG003"
           ]
         },
@@ -383,8 +379,7 @@
       "density": 1.23,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -516,8 +511,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -545,8 +539,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -574,8 +567,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -610,8 +602,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -683,8 +674,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         },
         {
           "weight": 1000,
@@ -747,8 +737,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [
@@ -851,8 +840,7 @@
       "density": 1.21,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [

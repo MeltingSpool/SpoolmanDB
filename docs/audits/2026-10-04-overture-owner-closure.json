@@ -31,7 +31,6 @@
           "weight": 1000,
           "spool_weight": 173,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "9F9F9F",
           "color_hexes": null,
@@ -57,7 +56,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": null,
-          "key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard::False",
+          "key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard",
           "template": "TPU {color_name}",
           "source_color": "Gray",
           "source_line": "TPU",
@@ -81,7 +80,6 @@
           "weight": 1000,
           "spool_weight": 173,
           "spool_type": "cardboard",
-          "is_refill": false,
           "diameter": 1.75,
           "color_hex": "E2E7E9",
           "color_hexes": null,
@@ -107,7 +105,7 @@
           "country_of_origin": null,
           "sds_url": null,
           "tds_url": null,
-          "key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard::False",
+          "key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard",
           "template": "TPU {color_name}",
           "source_color": "Grey",
           "source_line": "TPU",
@@ -135,7 +133,7 @@
       "binding_status": "PASS",
       "bindings": {
         "overture_tpu_tpugray_1000_175_c": {
-          "key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard::False",
+          "key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard",
           "source_color": "Gray",
           "line": "TPU",
           "color": "gray",
@@ -145,11 +143,11 @@
               "token": "gray"
             }
           ],
-          "anchor_key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard::False",
+          "anchor_key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard",
           "anchor_source_color": "Grey"
         },
         "overture_tpu_tpugrey_1000_175_c": {
-          "key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard::False",
+          "key": "overture.json::Overture::TPU {color_name}::TPU Grey::TPU::1000::1.75::cardboard",
           "source_color": "Grey",
           "line": "TPU",
           "color": "gray",
@@ -159,7 +157,7 @@
               "token": "gray"
             }
           ],
-          "anchor_key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard::False",
+          "anchor_key": "overture.json::Overture::TPU {color_name}::TPU Gray::TPU::1000::1.75::cardboard",
           "anchor_source_color": "Gray"
         }
       },

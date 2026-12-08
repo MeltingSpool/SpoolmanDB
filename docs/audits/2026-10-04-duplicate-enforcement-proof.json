@@ -70,7 +70,6 @@
     "records": 51592,
     "candidates": 180,
     "not_duplicates": 0,
-    "owner_pending": 180,
     "unresolved": 0
   },
   "local_gates": [
@@ -229,7 +228,7 @@
         "Projecting 51592 compiled filament records...",
         "✓ Projection successful (51592 records).",
         "  Native fields retained (18): ['bed_temp', 'color_hex', 'color_hexes', 'density', 'diameter', 'extruder_temp', 'finish', 'glow', 'id', 'manufacturer', 'material', 'multi_color_direction', 'name', 'pattern', 'spool_type', 'spool_weight', 'translucent', 'weight']",
-        "  Extension fields stripped (10): ['bed_temp_range', 'codes', 'country_of_origin', 'eans', 'eans_refill', 'extruder_temp_range', 'fill', 'is_refill', 'sds_url', 'tds_url']"
+        "  Extension fields stripped (9): ['bed_temp_range', 'codes', 'country_of_origin', 'eans', 'eans_refill', 'extruder_temp_range', 'fill', 'sds_url', 'tds_url']"
       ]
     },
     {

@@ -40,105 +40,105 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "PLA175-1KG-BLK"
           ]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "PLA175-1KG-WHT"
           ]
         },
         {
           "name": "Red",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "PLA175-1KG-RED"
           ]
         },
         {
           "name": "Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "PLA175-1KG-GRN"
           ]
         },
         {
           "name": "Yellow",
           "hex": "fdd835",
-          "codes": [
+          "sku": [
             "PLA175-1KG-YLW"
           ]
         },
         {
           "name": "Orange",
           "hex": "f57c00",
-          "codes": [
+          "sku": [
             "PLA175-1KG-ORG"
           ]
         },
         {
           "name": "Purple",
           "hex": "6a1b9a",
-          "codes": [
+          "sku": [
             "PLA175-1KG-PRP"
           ]
         },
         {
           "name": "Pink",
           "hex": "e873a5",
-          "codes": [
+          "sku": [
             "PLA175-1KG-PNK"
           ]
         },
         {
           "name": "Natural",
           "hex": "e8e0d0",
-          "codes": [
+          "sku": [
             "PLA175-1KG-NAT"
           ]
         },
         {
           "name": "Beige",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "PLA175-1KG-BGE"
           ]
         },
         {
           "name": "Light Grey",
           "hex": "a0a0a0",
-          "codes": [
+          "sku": [
             "PLA175-1KG-LGY"
           ]
         },
         {
           "name": "Dark Grey",
           "hex": "4a4a4a",
-          "codes": [
+          "sku": [
             "PLA175-1KG-DGY"
           ]
         },
         {
           "name": "Navy Blue",
           "hex": "1a2a5e",
-          "codes": [
+          "sku": [
             "PLA175-1KG-NVY"
           ]
         },
         {
           "name": "Ultra Blue",
           "hex": "005fe8",
-          "codes": [
+          "sku": [
             "PLA175-1KG-UBL"
           ]
         },
         {
           "name": "Ocean Blue",
           "hex": "1b6b8a",
-          "codes": [
+          "sku": [
             "PLA175-1KG-OBL"
           ]
         }

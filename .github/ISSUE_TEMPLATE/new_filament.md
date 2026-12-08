@@ -1,6 +1,6 @@
 ---
 name: "➕ Add New Filament / Manufacturer"
-about: Suggest adding a new filament manufacturer, material type, or specific filament colors.
+about: Suggest a filament, manufacturer, or missing variant.
 title: "[New Filament] "
 labels: ["new-data"]
 assignees: []
@@ -20,7 +20,7 @@ assignees: []
   - **Bed Temperature**: 
 
 ## Verification Sources
-Please provide official links to manufacturer specs, store listings, or datasheets showing these specifications:
+Provide official links to manufacturer specifications, store listings, or datasheets:
 - [Link 1](url)
 - [Link 2](url)
 

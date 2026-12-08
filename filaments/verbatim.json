@@ -24,7 +24,7 @@
         {
           "name": "Black",
           "hex": "050505",
-          "codes": [
+          "sku": [
             "55318",
             "55327"
           ]
@@ -55,7 +55,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "55315",
             "55328"
           ]
@@ -87,7 +87,7 @@
           "name": "Natural Transparent",
           "hex": "dbfbff",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55317"
           ]
         }
@@ -117,7 +117,7 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "55320",
             "55330"
           ]
@@ -148,7 +148,7 @@
         {
           "name": "Green",
           "hex": "005900",
-          "codes": [
+          "sku": [
             "55324",
             "55334"
           ]
@@ -179,7 +179,7 @@
         {
           "name": "Aluminium Grey",
           "hex": "666666",
-          "codes": [
+          "sku": [
             "55319",
             "55329"
           ]
@@ -210,7 +210,7 @@
         {
           "name": "Blue",
           "hex": "1900ff",
-          "codes": [
+          "sku": [
             "55322",
             "55332"
           ]
@@ -244,7 +244,7 @@
         {
           "name": "Black",
           "hex": "050505",
-          "codes": [
+          "sku": [
             "55052",
             "55060"
           ]
@@ -278,7 +278,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "55050",
             "55058"
           ]
@@ -312,7 +312,7 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "55053",
             "55061"
           ]
@@ -346,7 +346,7 @@
         {
           "name": "Blue",
           "hex": "1900ff",
-          "codes": [
+          "sku": [
             "55055",
             "55063"
           ]
@@ -381,7 +381,7 @@
           "name": "Clear",
           "hex": "d9fff8",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55051",
             "55059"
           ]
@@ -416,7 +416,7 @@
           "name": "Red Transparent",
           "hex": "a80000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55054",
             "55062"
           ]
@@ -451,7 +451,7 @@
           "name": "Blue Transparent",
           "hex": "1e16e0",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55056"
           ]
         }
@@ -485,7 +485,7 @@
           "name": "Green Transparent",
           "hex": "094709",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55057",
             "55065"
           ]
@@ -519,7 +519,7 @@
         {
           "name": "Black",
           "hex": "050505",
-          "codes": [
+          "sku": [
             "55026",
             "55033"
           ]
@@ -553,7 +553,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "55027",
             "55034"
           ]
@@ -588,7 +588,7 @@
           "name": "Natural Milky",
           "hex": "fff0ba",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55028",
             "55035"
           ]
@@ -622,7 +622,7 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "55030"
           ]
         }
@@ -655,7 +655,7 @@
         {
           "name": "Green",
           "hex": "005900",
-          "codes": [
+          "sku": [
             "55031"
           ]
         }
@@ -688,7 +688,7 @@
         {
           "name": "Aluminium Grey",
           "hex": "666666",
-          "codes": [
+          "sku": [
             "55032",
             "55036"
           ]
@@ -722,7 +722,7 @@
         {
           "name": "Blue",
           "hex": "1900ff",
-          "codes": [
+          "sku": [
             "55029"
           ]
         }
@@ -746,7 +746,7 @@
         {
           "name": "Aluminium Grey",
           "hex": "9F9F9F",
-          "codes": [
+          "sku": [
             "55032"
           ]
         }
@@ -777,7 +777,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "55026"
           ]
         }
@@ -808,7 +808,7 @@
         {
           "name": "Blue",
           "hex": "2C3294",
-          "codes": [
+          "sku": [
             "55029"
           ]
         }
@@ -838,7 +838,7 @@
         {
           "name": "Green",
           "hex": "739549",
-          "codes": [
+          "sku": [
             "55031"
           ]
         }
@@ -868,7 +868,7 @@
         {
           "name": "Natural/Milky",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "55028"
           ]
         }
@@ -899,7 +899,7 @@
         {
           "name": "Red",
           "hex": "E60000",
-          "codes": [
+          "sku": [
             "55030"
           ]
         }
@@ -929,7 +929,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "55027"
           ]
         }
@@ -989,7 +989,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "55052"
           ]
         }
@@ -1020,7 +1020,7 @@
         {
           "name": "Blue",
           "hex": "2C3294",
-          "codes": [
+          "sku": [
             "55055"
           ]
         }
@@ -1052,7 +1052,7 @@
           "name": "Blue Transparent",
           "hex": "0099E6",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55056"
           ]
         }
@@ -1083,7 +1083,7 @@
           "name": "Clear",
           "hex": "DFDFD3",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55051"
           ]
         }
@@ -1115,7 +1115,7 @@
           "name": "Green Transparent",
           "hex": "58C91B",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55057"
           ]
         }
@@ -1146,7 +1146,7 @@
         {
           "name": "Red",
           "hex": "E60000",
-          "codes": [
+          "sku": [
             "55053"
           ]
         }
@@ -1178,7 +1178,7 @@
           "name": "Red Transparent",
           "hex": "E60000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55054"
           ]
         }
@@ -1209,7 +1209,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "55050"
           ]
         }
@@ -1240,7 +1240,7 @@
         {
           "name": "Aluminium Grey",
           "hex": "9F9F9F",
-          "codes": [
+          "sku": [
             "55319"
           ]
         }
@@ -1271,7 +1271,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "55318"
           ]
         }
@@ -1302,7 +1302,7 @@
         {
           "name": "Blue",
           "hex": "2C3294",
-          "codes": [
+          "sku": [
             "55322"
           ]
         }
@@ -1333,7 +1333,7 @@
         {
           "name": "Green",
           "hex": "739549",
-          "codes": [
+          "sku": [
             "55324"
           ]
         }
@@ -1365,7 +1365,7 @@
           "name": "Natural/Transparent",
           "hex": "DFDFD3",
           "translucent": true,
-          "codes": [
+          "sku": [
             "55317"
           ]
         }
@@ -1395,7 +1395,7 @@
         {
           "name": "Red",
           "hex": "E60000",
-          "codes": [
+          "sku": [
             "55320"
           ]
         }
@@ -1426,7 +1426,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "55315"
           ]
         }

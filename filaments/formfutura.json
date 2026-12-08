@@ -58,7 +58,7 @@
         {
           "name": "Black",
           "hex": "0f0f0f",
-          "codes": [
+          "sku": [
             "EPLA-175BLCK-00750"
           ],
           "eans": [
@@ -227,7 +227,7 @@
         {
           "name": "Traffic Black",
           "hex": "0f0f0f",
-          "codes": [
+          "sku": [
             "PLAE-175TBLK-01000"
           ],
           "eans": [
@@ -524,7 +524,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "APRO-175BLCK-00500"
           ],
           "eans": [
@@ -567,7 +567,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EABS-175BLCK-00750"
           ],
           "eans": [
@@ -666,7 +666,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "APFR-175BLCK-00500"
           ],
           "eans": [
@@ -725,7 +725,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RTIT-175BLCK-01000"
           ],
           "eans": [
@@ -780,7 +780,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "TITX-175BLCK-00750"
           ],
           "eans": [
@@ -892,7 +892,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "AXFO-175BLCK-B0500"
           ],
           "eans": [
@@ -946,7 +946,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "AXKV-175BLCK-00500"
           ],
           "eans": [
@@ -1005,7 +1005,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "APOX-175BLCK-00750"
           ],
           "eans": [
@@ -1108,7 +1108,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "AXCF-175BLCK-00500"
           ],
           "eans": [
@@ -1160,7 +1160,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RAPO-175BLCK-01000"
           ],
           "eans": [
@@ -1214,7 +1214,7 @@
         {
           "name": "Natural",
           "hex": "EADAC2",
-          "codes": [
+          "sku": [
             "BVOH-175NTRL-00300"
           ],
           "eans": [
@@ -1257,7 +1257,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EHPS-175BLCK-00750"
           ],
           "eans": [
@@ -1347,7 +1347,7 @@
         {
           "name": "Natural",
           "hex": "FFFBE5",
-          "codes": [
+          "sku": [
             "PH98-175NTRL-00500"
           ],
           "eans": [
@@ -1391,7 +1391,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PH99-175BLCK-00500"
           ],
           "eans": [
@@ -1433,7 +1433,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PHC9-175BLCK-00500"
           ],
           "eans": [
@@ -1487,7 +1487,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PHCF-175BLCK-00500"
           ],
           "eans": [
@@ -1530,7 +1530,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PHKK-175BLCK-00500"
           ],
           "eans": [
@@ -1601,7 +1601,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SX06-175TBLK-00500"
           ],
           "eans": [
@@ -1706,7 +1706,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SX65-175BLCK-00500"
           ],
           "eans": [
@@ -1757,7 +1757,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SX63-175BLCK-00500"
           ],
           "eans": [
@@ -1835,7 +1835,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "KTPC-175TBLK-00750"
           ],
           "eans": [
@@ -1902,7 +1902,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "KPC1-175BLCK-00500"
           ],
           "eans": [
@@ -1950,7 +1950,7 @@
         {
           "name": "Black Washed",
           "hex": "404040",
-          "codes": [
+          "sku": [
             "BFWD-175BLKW-00500"
           ],
           "eans": [
@@ -2003,7 +2003,7 @@
         {
           "name": "Natural",
           "hex": "D9D8DE",
-          "codes": [
+          "sku": [
             "BPCL-175NTRL-00500"
           ],
           "eans": [
@@ -2103,7 +2103,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ATAX-175TBLK-01000"
           ],
           "eans": [
@@ -2222,7 +2222,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PKCF-175CRBK-00500"
           ],
           "eans": [
@@ -2261,7 +2261,7 @@
         {
           "name": "Natural",
           "hex": "DFDFD3",
-          "codes": [
+          "sku": [
             "PEEK-175NTRL-00500"
           ],
           "eans": [
@@ -2299,7 +2299,7 @@
         {
           "name": "Grey",
           "hex": "5E5E5E",
-          "codes": [
+          "sku": [
             "PI50-175GREY-00500"
           ],
           "eans": [
@@ -2337,7 +2337,7 @@
         {
           "name": "Natural",
           "hex": "DBDABD",
-          "codes": [
+          "sku": [
             "PEI9-175NTRL-00500"
           ],
           "eans": [
@@ -2376,7 +2376,7 @@
         {
           "name": "Natural",
           "hex": "EA9E3F",
-          "codes": [
+          "sku": [
             "PEI1-175NTRL-00500"
           ],
           "eans": [
@@ -2421,7 +2421,7 @@
         {
           "name": "Natural",
           "hex": "5D4A2D",
-          "codes": [
+          "sku": [
             "PEKK-175NTRL-00200"
           ],
           "eans": [
@@ -2478,7 +2478,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HPPE-175TBLK-00250"
           ],
           "eans": [
@@ -2649,7 +2649,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "BPTG-175BLCK-01000"
           ],
           "eans": [
@@ -2731,7 +2731,7 @@
         {
           "name": "Black",
           "hex": "2B2B2B",
-          "codes": [
+          "sku": [
             "CFC3-175BLCK-00500"
           ],
           "eans": [
@@ -2777,7 +2777,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "CRBF-175BLCK-00250"
           ],
           "eans": [
@@ -2836,7 +2836,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PTGE-175TBLK-01000"
           ],
           "eans": [
@@ -2964,7 +2964,7 @@
         {
           "name": "Blinded Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HDGL-175BBLK-00750"
           ],
           "eans": [
@@ -3114,7 +3114,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PGFR-175TBLK-B0500"
           ],
           "eans": [
@@ -3184,7 +3184,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RFPE-175TBLK-00750"
           ],
           "eans": [
@@ -3250,7 +3250,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "BPLA-175BLCK-01000"
           ],
           "eans": [
@@ -3390,7 +3390,7 @@
           "name": "Green",
           "hex": "00C26B",
           "glow": true,
-          "codes": [
+          "sku": [
             "EPLG-175GREN-00750"
           ],
           "eans": [
@@ -3439,7 +3439,7 @@
         {
           "name": "Birch",
           "hex": "C9C6A7",
-          "codes": [
+          "sku": [
             "EWOD-175BRCH-00500"
           ],
           "eans": [
@@ -3506,7 +3506,7 @@
         {
           "name": "Andromeda Purple",
           "hex": "9F6979",
-          "codes": [
+          "sku": [
             "GPLA-175APUR-00750"
           ],
           "eans": [
@@ -3610,7 +3610,7 @@
         {
           "name": "ColorMorph Blue & Green",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "HPLC-175BUGN-00750"
           ],
           "eans": [
@@ -3680,7 +3680,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "HPLA-175WHTE-00750"
           ],
           "eans": [
@@ -3743,7 +3743,7 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HPPL-175TBLK-00750"
           ],
           "eans": [
@@ -3844,7 +3844,7 @@
         {
           "name": "Matt Stealth Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "MPLA-175SHBK-00250"
           ],
           "eans": [
@@ -3893,7 +3893,7 @@
         {
           "name": "Ancient Bronze",
           "hex": "8C7354",
-          "codes": [
+          "sku": [
             "MFBZ-175NTRL-00250"
           ],
           "eans": [
@@ -3903,7 +3903,7 @@
         {
           "name": "Brass",
           "hex": "998D58",
-          "codes": [
+          "sku": [
             "MFBS-175NTRL-00250"
           ],
           "eans": [
@@ -4042,7 +4042,7 @@
         {
           "name": "Strong Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PPLA-175SBLK-01000"
           ],
           "eans": [
@@ -4084,7 +4084,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "RPLA-175BLCK-01000"
           ],
           "eans": [
@@ -4150,7 +4150,7 @@
         {
           "name": "Concrete",
           "hex": "B6B9BD",
-          "codes": [
+          "sku": [
             "STNF-175CNCT-00500"
           ],
           "eans": [
@@ -4265,7 +4265,7 @@
         {
           "name": "LUVOCOM 3F CF 9928 Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PPCF-175BLCK-00500"
           ],
           "eans": [
@@ -4302,7 +4302,7 @@
         {
           "name": "LUVOCOM 3F CF 9938 Black",
           "hex": "373737",
-          "codes": [
+          "sku": [
             "PSCF-175BLCK-00500"
           ],
           "eans": [
@@ -4335,7 +4335,7 @@
         {
           "name": "Natural",
           "hex": "EADAC2",
-          "codes": [
+          "sku": [
             "PPSU-175NTRL-00500"
           ],
           "eans": [
@@ -4366,7 +4366,7 @@
         {
           "name": "AquaSolve – Natural",
           "hex": "F2EFE9",
-          "codes": [
+          "sku": [
             "AQSV-175NTRL-00300"
           ],
           "eans": [
@@ -4408,7 +4408,7 @@
         {
           "name": "30D Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "FX30-175BLCK-00500"
           ],
           "eans": [
@@ -4426,7 +4426,7 @@
         {
           "name": "40D Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "FX40-175BLCK-00500"
           ],
           "eans": [
@@ -4460,7 +4460,7 @@
         {
           "name": "90A Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PF90-175BLCK-00500"
           ],
           "eans": [
@@ -4498,7 +4498,7 @@
         {
           "name": "98A Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PF98-175BLCK-00500"
           ],
           "eans": [
@@ -4563,7 +4563,7 @@
           "name": "Green",
           "hex": "A8C9A6",
           "glow": true,
-          "codes": [
+          "sku": [
             "EABG-175GREN-00750"
           ],
           "eans": [

@@ -21,7 +21,7 @@
         {
           "name": "Natural",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "ASA-NATURAL-175-075"
           ],
           "eans": [
@@ -31,7 +31,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "ASA-WHITE-175-075"
           ],
           "eans": [
@@ -41,7 +41,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "ASA-GRAY-175-075"
           ],
           "eans": [
@@ -51,7 +51,7 @@
         {
           "name": "Graphite",
           "hex": "474A51",
-          "codes": [
+          "sku": [
             "ASA-GRAPHITE-175-075"
           ],
           "eans": [
@@ -61,7 +61,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "ASA-YELLOW-175-075"
           ],
           "eans": [
@@ -71,7 +71,7 @@
         {
           "name": "Orange",
           "hex": "FFB200",
-          "codes": [
+          "sku": [
             "ASA-ORANGE-175-075"
           ],
           "eans": [
@@ -81,7 +81,7 @@
         {
           "name": "Red",
           "hex": "C41E3A",
-          "codes": [
+          "sku": [
             "ASA-RED-175-075"
           ],
           "eans": [
@@ -91,7 +91,7 @@
         {
           "name": "Blue",
           "hex": "0072BB",
-          "codes": [
+          "sku": [
             "ASA-BLUE-175-075"
           ],
           "eans": [
@@ -101,7 +101,7 @@
         {
           "name": "Light Green",
           "hex": "90EE90",
-          "codes": [
+          "sku": [
             "ASA-LGREEN-175-075"
           ],
           "eans": [
@@ -111,7 +111,7 @@
         {
           "name": "Olive Green",
           "hex": "808000",
-          "codes": [
+          "sku": [
             "ASA-OLIVEGREEN-175-075"
           ],
           "eans": [
@@ -121,7 +121,7 @@
         {
           "name": "Inox",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "ASA-INOX-175-075"
           ],
           "eans": [
@@ -131,7 +131,7 @@
         {
           "name": "Vertigo",
           "hex": "708090",
-          "codes": [
+          "sku": [
             "ASA-VERTIGO-175-075"
           ],
           "eans": [
@@ -141,7 +141,7 @@
         {
           "name": "Onyx",
           "hex": "353839",
-          "codes": [
+          "sku": [
             "ASA-ONYX-175-075"
           ],
           "eans": [
@@ -151,7 +151,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ASA-BLACK-175-075"
           ],
           "eans": [
@@ -181,7 +181,7 @@
         {
           "name": "Beige",
           "hex": "EADAC2",
-          "codes": [
+          "sku": [
             "ABS-BEIGE-175-085"
           ],
           "eans": [
@@ -191,7 +191,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ABS-BLACK-175-085"
           ],
           "eans": [
@@ -201,7 +201,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "ABS-BLUE-175-085"
           ],
           "eans": [
@@ -211,7 +211,7 @@
         {
           "name": "Burgundy",
           "hex": "AD0028",
-          "codes": [
+          "sku": [
             "ABS-BURGUNDY-175-085"
           ],
           "eans": [
@@ -221,7 +221,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "ABS-GRAPHITE-175-085"
           ],
           "eans": [
@@ -231,7 +231,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "ABS-GRAY-175-085"
           ],
           "eans": [
@@ -241,7 +241,7 @@
         {
           "name": "Green",
           "hex": "58C91B",
-          "codes": [
+          "sku": [
             "ABS-GREEN-175-085"
           ],
           "eans": [
@@ -251,7 +251,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "ABS-INOX-175-085"
           ],
           "eans": [
@@ -265,7 +265,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "ABS-LGREEN-175-085"
           ],
           "eans": [
@@ -275,7 +275,7 @@
         {
           "name": "Navy Blue",
           "hex": "0E21AE",
-          "codes": [
+          "sku": [
             "ABS-NBLUE-175-085"
           ],
           "eans": [
@@ -285,7 +285,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "ABS-ONYX-175-085"
           ],
           "eans": [
@@ -295,7 +295,7 @@
         {
           "name": "Orange",
           "hex": "F67405",
-          "codes": [
+          "sku": [
             "ABS-ORANGE-175-085"
           ],
           "eans": [
@@ -305,7 +305,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "ABS-RED-175-085"
           ],
           "eans": [
@@ -315,7 +315,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "ABS-VERTIGO-175-085"
           ],
           "eans": [
@@ -325,7 +325,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "ABS-WHITE-175-085"
           ],
           "eans": [
@@ -335,7 +335,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "ABS-YELLOW-175-085"
           ],
           "eans": [
@@ -373,7 +373,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ABS-ESD-175-050"
           ],
           "eans": [
@@ -405,7 +405,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ABS-PLUS-BLACK-175-085"
           ],
           "eans": [
@@ -415,7 +415,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "ABS-PLUS-BLUE-175-085"
           ],
           "eans": [
@@ -425,7 +425,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "ABS-PLUS-GRAPHITE-175-085"
           ],
           "eans": [
@@ -435,7 +435,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "ABS-PLUS-GRAY-175-085"
           ],
           "eans": [
@@ -445,7 +445,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "ABS-PLUS-RED-175-085"
           ],
           "eans": [
@@ -455,7 +455,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "ABS-PLUS-WHITE-175-085"
           ],
           "eans": [
@@ -465,7 +465,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "ABS-PLUS-YELLOW-175-085"
           ],
           "eans": [
@@ -502,7 +502,7 @@
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EABS-BURGUNDYTR-175-075"
           ],
           "eans": [
@@ -513,7 +513,7 @@
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EABS-LGREENTR-175-075"
           ],
           "eans": [
@@ -524,7 +524,7 @@
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EABS-NBLUETR-175-075"
           ],
           "eans": [
@@ -535,7 +535,7 @@
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EABS-ORANGETR-175-075"
           ],
           "eans": [
@@ -546,7 +546,7 @@
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EABS-PURETR-175-075"
           ],
           "eans": [
@@ -577,7 +577,7 @@
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "codes": [
+          "sku": [
             "RABS-ANTHRACITE-175-075"
           ],
           "eans": [
@@ -607,7 +607,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ASA-BLACK-175-075"
           ],
           "eans": [
@@ -645,7 +645,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "ASA-BLUE-175-075"
           ],
           "eans": [
@@ -683,7 +683,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "ASA-GRAPHITE-175-075"
           ],
           "eans": [
@@ -721,7 +721,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "ASA-GRAY-175-075"
           ],
           "eans": [
@@ -759,7 +759,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "ASA-INOX-175-075"
           ],
           "eans": [
@@ -797,7 +797,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "ASA-LGREEN-175-075"
           ],
           "eans": [
@@ -835,7 +835,7 @@
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "ASA-NATURAL-175-075"
           ],
           "eans": [
@@ -873,7 +873,7 @@
         {
           "name": "Olive Green",
           "hex": "33401C",
-          "codes": [
+          "sku": [
             "ASA-OLIVEGREEN-175-075"
           ],
           "eans": [
@@ -911,7 +911,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "ASA-ONYX-175-075"
           ],
           "eans": [
@@ -949,7 +949,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "ASA-ORANGE-175-075"
           ],
           "eans": [
@@ -987,7 +987,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "ASA-RED-175-075"
           ],
           "eans": [
@@ -1025,7 +1025,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "ASA-VERTIGO-175-075"
           ],
           "eans": [
@@ -1063,7 +1063,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "ASA-WHITE-175-075"
           ],
           "eans": [
@@ -1101,7 +1101,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "ASA-YELLOW-175-075"
           ],
           "eans": [
@@ -1188,7 +1188,7 @@
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "BVOH-175-050"
           ],
           "eans": [
@@ -1260,7 +1260,7 @@
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "CPE-HT-PURETR-175-075"
           ],
           "eans": [
@@ -1292,7 +1292,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "HIPS-BLACK-175-085"
           ],
           "eans": [
@@ -1302,7 +1302,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "HIPS-GRAPHITE-175-085"
           ],
           "eans": [
@@ -1312,7 +1312,7 @@
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "HIPS-NATUR-175-085"
           ],
           "eans": [
@@ -1322,7 +1322,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "HIPS-WHITE-175-085"
           ],
           "eans": [
@@ -1472,7 +1472,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PA12-BLACK-175-075"
           ],
           "eans": [
@@ -1482,7 +1482,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "PA12-BLUE-175-075"
           ],
           "eans": [
@@ -1492,7 +1492,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "PA12-INOX-175-075"
           ],
           "eans": [
@@ -1502,7 +1502,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "PA12-LGREEN-175-075"
           ],
           "eans": [
@@ -1512,7 +1512,7 @@
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "PA12-NATURAL-175-075"
           ],
           "eans": [
@@ -1522,7 +1522,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "PA12-ORANGE-175-075"
           ],
           "eans": [
@@ -1532,7 +1532,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PA12-RED-175-075"
           ],
           "eans": [
@@ -1542,7 +1542,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PA12-WHITE-175-075"
           ],
           "eans": [
@@ -1552,7 +1552,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "PA12-YELLOW-175-075"
           ],
           "eans": [
@@ -1584,7 +1584,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PA12-15CF-175-050"
           ],
           "eans": [
@@ -1642,7 +1642,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PA12-15GF-BLACK-175-050"
           ],
           "eans": [
@@ -1838,7 +1838,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PCTG-BLACK-175-075"
           ],
           "eans": [
@@ -1875,7 +1875,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "PCTG-BLUE-175-075"
           ],
           "eans": [
@@ -1913,7 +1913,7 @@
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-BURGUNDYTR-175-075"
           ],
           "eans": [
@@ -1950,7 +1950,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "PCTG-GRAPHITE-175-075"
           ],
           "eans": [
@@ -1987,7 +1987,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "PCTG-GRAY-175-075"
           ],
           "eans": [
@@ -2024,7 +2024,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "PCTG-INOX-175-075"
           ],
           "eans": [
@@ -2062,7 +2062,7 @@
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-LGREENTR-175-075"
           ],
           "eans": [
@@ -2100,7 +2100,7 @@
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-NBLUETR-175-075"
           ],
           "eans": [
@@ -2137,7 +2137,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "PCTG-ONYX-175-075"
           ],
           "eans": [
@@ -2174,7 +2174,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "PCTG-ORANGE-175-075"
           ],
           "eans": [
@@ -2212,7 +2212,7 @@
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-ORANGETR-175-075"
           ],
           "eans": [
@@ -2250,7 +2250,7 @@
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-PURETR-175-075"
           ],
           "eans": [
@@ -2287,7 +2287,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PCTG-RED-175-075"
           ],
           "eans": [
@@ -2324,7 +2324,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "PCTG-VERTIGO-175-075"
           ],
           "eans": [
@@ -2361,7 +2361,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PCTG-WHITE-175-075"
           ],
           "eans": [
@@ -2399,7 +2399,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PCTG-BLACK-175-075"
           ],
           "eans": [
@@ -2437,7 +2437,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "PCTG-BLUE-175-075"
           ],
           "eans": [
@@ -2476,7 +2476,7 @@
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-BURGUNDYTR-175-075"
           ],
           "eans": [
@@ -2514,7 +2514,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "PCTG-GRAPHITE-175-075"
           ],
           "eans": [
@@ -2552,7 +2552,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "PCTG-GRAY-175-075"
           ],
           "eans": [
@@ -2590,7 +2590,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "PCTG-INOX-175-075"
           ],
           "eans": [
@@ -2629,7 +2629,7 @@
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-LGREENTR-175-075"
           ],
           "eans": [
@@ -2668,7 +2668,7 @@
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-NBLUETR-175-075"
           ],
           "eans": [
@@ -2706,7 +2706,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "PCTG-ONYX-175-075"
           ],
           "eans": [
@@ -2744,7 +2744,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "PCTG-ORANGE-175-075"
           ],
           "eans": [
@@ -2783,7 +2783,7 @@
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-ORANGETR-175-075"
           ],
           "eans": [
@@ -2822,7 +2822,7 @@
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "PCTG-PURETR-175-075"
           ],
           "eans": [
@@ -2860,7 +2860,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PCTG-RED-175-075"
           ],
           "eans": [
@@ -2898,7 +2898,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "PCTG-VERTIGO-175-075"
           ],
           "eans": [
@@ -2936,7 +2936,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PCTG-WHITE-175-075"
           ],
           "eans": [
@@ -3081,7 +3081,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EPET-BLACK-175-085"
           ],
           "eans": [
@@ -3091,7 +3091,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "EPET-BLUE-175-085"
           ],
           "eans": [
@@ -3102,7 +3102,7 @@
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EPET-BURGUNDYTR-175-085"
           ],
           "eans": [
@@ -3112,7 +3112,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "EPET-GRAPHITE-175-085"
           ],
           "eans": [
@@ -3122,7 +3122,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "EPET-GRAY-175-085"
           ],
           "eans": [
@@ -3133,7 +3133,7 @@
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EPET-LGREENTR-175-085"
           ],
           "eans": [
@@ -3144,7 +3144,7 @@
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EPET-NBLUETR-175-085"
           ],
           "eans": [
@@ -3154,7 +3154,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "EPET-ONYX-175-085"
           ],
           "eans": [
@@ -3164,7 +3164,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "EPET-ORANGE-175-085"
           ],
           "eans": [
@@ -3175,7 +3175,7 @@
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EPET-ORANGETR-175-085"
           ],
           "eans": [
@@ -3186,7 +3186,7 @@
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "EPET-PURETR-175-085"
           ],
           "eans": [
@@ -3196,7 +3196,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "EPET-RED-175-085"
           ],
           "eans": [
@@ -3206,7 +3206,7 @@
         {
           "name": "Silver",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "EPET-SILVER-175-085"
           ],
           "eans": [
@@ -3216,7 +3216,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "EPET-VERTIGO-175-085"
           ],
           "eans": [
@@ -3226,7 +3226,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "EPET-WHITE-175-085"
           ],
           "eans": [
@@ -3236,7 +3236,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "EPET-YELLOW-175-085"
           ],
           "eans": [
@@ -3528,7 +3528,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PET-ESD-175-050"
           ],
           "eans": [
@@ -3600,7 +3600,7 @@
         {
           "name": "Alien Green",
           "hex": "1A564B",
-          "codes": [
+          "sku": [
             "EASY-ALIENGREEN-175-085"
           ],
           "eans": [
@@ -3632,7 +3632,7 @@
         {
           "name": "Aurora",
           "hex": "004149",
-          "codes": [
+          "sku": [
             "EASY-AURORA-175-085"
           ],
           "eans": [
@@ -3664,7 +3664,7 @@
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "codes": [
+          "sku": [
             "EASY-BEIGE-175-085"
           ],
           "eans": [
@@ -3696,7 +3696,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EASY-BLACK-175-085"
           ],
           "eans": [
@@ -3728,7 +3728,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "EASY-BLUE-175-085"
           ],
           "eans": [
@@ -3760,7 +3760,7 @@
         {
           "name": "Brick",
           "hex": "BF4427",
-          "codes": [
+          "sku": [
             "EASY-BRICK-175-085"
           ],
           "eans": [
@@ -3792,7 +3792,7 @@
         {
           "name": "Brown",
           "hex": "915905",
-          "codes": [
+          "sku": [
             "EASY-BROWN-175-085"
           ],
           "eans": [
@@ -3824,7 +3824,7 @@
         {
           "name": "Burgundy",
           "hex": "971B2F",
-          "codes": [
+          "sku": [
             "EASY-BURGUNDY-175-085"
           ],
           "eans": [
@@ -3856,7 +3856,7 @@
         {
           "name": "Candy",
           "hex": "ED1536",
-          "codes": [
+          "sku": [
             "EASY-CANDY-175-085"
           ],
           "eans": [
@@ -3888,7 +3888,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "EASY-GRAPHITE-175-085"
           ],
           "eans": [
@@ -3920,7 +3920,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "EASY-GRAY-175-085"
           ],
           "eans": [
@@ -3952,7 +3952,7 @@
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "codes": [
+          "sku": [
             "EASY-GREEN-175-085"
           ],
           "eans": [
@@ -3984,7 +3984,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "EASY-INOX-175-085"
           ],
           "eans": [
@@ -4042,7 +4042,7 @@
         {
           "name": "Irish Green",
           "hex": "0B6A2F",
-          "codes": [
+          "sku": [
             "EASY-IRISHGREEN-175-085"
           ],
           "eans": [
@@ -4074,7 +4074,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "EASY-LGREEN-175-085"
           ],
           "eans": [
@@ -4106,7 +4106,7 @@
         {
           "name": "Midnight Sky",
           "hex": "212C78",
-          "codes": [
+          "sku": [
             "EASY-MIDNIGHTSKY-175-085"
           ],
           "eans": [
@@ -4138,7 +4138,7 @@
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "codes": [
+          "sku": [
             "EASY-NBLUE-175-085"
           ],
           "eans": [
@@ -4170,7 +4170,7 @@
         {
           "name": "Neon Green",
           "hex": "7CEF83",
-          "codes": [
+          "sku": [
             "EASY-NNGREEN-175-085"
           ],
           "eans": [
@@ -4202,7 +4202,7 @@
         {
           "name": "Neon Orange",
           "hex": "F67405",
-          "codes": [
+          "sku": [
             "EASY-NNORANGE-175-085"
           ],
           "eans": [
@@ -4234,7 +4234,7 @@
         {
           "name": "Neon Yellow",
           "hex": "EBFF57",
-          "codes": [
+          "sku": [
             "EASY-NNYELLOW-175-085"
           ],
           "eans": [
@@ -4292,7 +4292,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "EASY-ONYX-175-085"
           ],
           "eans": [
@@ -4324,7 +4324,7 @@
         {
           "name": "Onyx Gold",
           "hex": "6E5E2F",
-          "codes": [
+          "sku": [
             "EASY-ONYXGOLD-175-085"
           ],
           "eans": [
@@ -4356,7 +4356,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "EASY-ORANGE-175-085"
           ],
           "eans": [
@@ -4388,7 +4388,7 @@
         {
           "name": "Pastel Blue",
           "hex": "BED9EB",
-          "codes": [
+          "sku": [
             "EASY-PLBLUE-175-085"
           ],
           "eans": [
@@ -4420,7 +4420,7 @@
         {
           "name": "Pastel Lilac",
           "hex": "D6ABFF",
-          "codes": [
+          "sku": [
             "EASY-PLLILAC-175-085"
           ],
           "eans": [
@@ -4452,7 +4452,7 @@
         {
           "name": "Pastel Mint",
           "hex": "ADEBB3",
-          "codes": [
+          "sku": [
             "EASY-PLMINT-175-085"
           ],
           "eans": [
@@ -4484,7 +4484,7 @@
         {
           "name": "Pastel Pink",
           "hex": "FFCCCD",
-          "codes": [
+          "sku": [
             "EASY-PLPINK-175-085"
           ],
           "eans": [
@@ -4516,7 +4516,7 @@
         {
           "name": "Pastel Yellow",
           "hex": "FCE575",
-          "codes": [
+          "sku": [
             "EASY-PLYELLOW-175-085"
           ],
           "eans": [
@@ -4548,7 +4548,7 @@
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "codes": [
+          "sku": [
             "EASY-PINK-175-085"
           ],
           "eans": [
@@ -4606,7 +4606,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "EASY-RED-175-085"
           ],
           "eans": [
@@ -4638,7 +4638,7 @@
         {
           "name": "Red Orange",
           "hex": "F83F28",
-          "codes": [
+          "sku": [
             "EASY-REDORANGE-175-085"
           ],
           "eans": [
@@ -4670,7 +4670,7 @@
         {
           "name": "Ruby Red",
           "hex": "950B27",
-          "codes": [
+          "sku": [
             "EASY-RUBYRED-175-085"
           ],
           "eans": [
@@ -4702,7 +4702,7 @@
         {
           "name": "Sandstone",
           "hex": "E2C077",
-          "codes": [
+          "sku": [
             "EASY-SANDSTONE-175-085"
           ],
           "eans": [
@@ -4734,7 +4734,7 @@
         {
           "name": "Skin",
           "hex": "E5C7BB",
-          "codes": [
+          "sku": [
             "EASY-SKIN1-175-085"
           ],
           "eans": [
@@ -4766,7 +4766,7 @@
         {
           "name": "Skin 2",
           "hex": "E6BA83",
-          "codes": [
+          "sku": [
             "EASY-SKIN2-175-085"
           ],
           "eans": [
@@ -4798,7 +4798,7 @@
         {
           "name": "Skin 3",
           "hex": "B58971",
-          "codes": [
+          "sku": [
             "EASY-SKIN3-175-085"
           ],
           "eans": [
@@ -4830,7 +4830,7 @@
         {
           "name": "Spectra Blue",
           "hex": "2C4F66",
-          "codes": [
+          "sku": [
             "EASY-SPECTRABLUE-175-085"
           ],
           "eans": [
@@ -4862,7 +4862,7 @@
         {
           "name": "True Blue",
           "hex": "016AAF",
-          "codes": [
+          "sku": [
             "EASY-TRUEBLUE-175-085"
           ],
           "eans": [
@@ -4894,7 +4894,7 @@
         {
           "name": "True Gold",
           "hex": "E5C100",
-          "codes": [
+          "sku": [
             "EASY-TRUEGOLD-175-085"
           ],
           "eans": [
@@ -4926,7 +4926,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "EASY-VERTIGO-175-085"
           ],
           "eans": [
@@ -4958,7 +4958,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "EASY-WHITE-175-085"
           ],
           "eans": [
@@ -4990,7 +4990,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "EASY-YELLOW-175-085"
           ],
           "eans": [
@@ -5022,7 +5022,7 @@
         {
           "name": "Alien Green",
           "hex": "1A564B",
-          "codes": [
+          "sku": [
             "EASY-ALIENGREEN-175-085"
           ],
           "eans": [
@@ -5054,7 +5054,7 @@
         {
           "name": "Aurora",
           "hex": "004149",
-          "codes": [
+          "sku": [
             "EASY-AURORA-175-085"
           ],
           "eans": [
@@ -5086,7 +5086,7 @@
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "codes": [
+          "sku": [
             "EASY-BEIGE-175-085"
           ],
           "eans": [
@@ -5118,7 +5118,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "EASY-BLACK-175-085"
           ],
           "eans": [
@@ -5150,7 +5150,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "EASY-BLUE-175-085"
           ],
           "eans": [
@@ -5182,7 +5182,7 @@
         {
           "name": "Brick",
           "hex": "BF4427",
-          "codes": [
+          "sku": [
             "EASY-BRICK-175-085"
           ],
           "eans": [
@@ -5214,7 +5214,7 @@
         {
           "name": "Brown",
           "hex": "915905",
-          "codes": [
+          "sku": [
             "EASY-BROWN-175-085"
           ],
           "eans": [
@@ -5246,7 +5246,7 @@
         {
           "name": "Burgundy",
           "hex": "971B2F",
-          "codes": [
+          "sku": [
             "EASY-BURGUNDY-175-085"
           ],
           "eans": [
@@ -5278,7 +5278,7 @@
         {
           "name": "Candy",
           "hex": "ED1536",
-          "codes": [
+          "sku": [
             "EASY-CANDY-175-085"
           ],
           "eans": [
@@ -5310,7 +5310,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "EASY-GRAPHITE-175-085"
           ],
           "eans": [
@@ -5342,7 +5342,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "EASY-GRAY-175-085"
           ],
           "eans": [
@@ -5374,7 +5374,7 @@
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "codes": [
+          "sku": [
             "EASY-GREEN-175-085"
           ],
           "eans": [
@@ -5406,7 +5406,7 @@
         {
           "name": "Inox",
           "hex": "969AA3",
-          "codes": [
+          "sku": [
             "EASY-INOX-175-085"
           ],
           "eans": [
@@ -5464,7 +5464,7 @@
         {
           "name": "Irish Green",
           "hex": "0B6A2F",
-          "codes": [
+          "sku": [
             "EASY-IRISHGREEN-175-085"
           ],
           "eans": [
@@ -5496,7 +5496,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "EASY-LGREEN-175-085"
           ],
           "eans": [
@@ -5528,7 +5528,7 @@
         {
           "name": "Midnight Sky",
           "hex": "212C78",
-          "codes": [
+          "sku": [
             "EASY-MIDNIGHTSKY-175-085"
           ],
           "eans": [
@@ -5560,7 +5560,7 @@
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "codes": [
+          "sku": [
             "EASY-NBLUE-175-085"
           ],
           "eans": [
@@ -5592,7 +5592,7 @@
         {
           "name": "Neon Green",
           "hex": "7CEF83",
-          "codes": [
+          "sku": [
             "EASY-NNGREEN-175-085"
           ],
           "eans": [
@@ -5624,7 +5624,7 @@
         {
           "name": "Neon Orange",
           "hex": "F67405",
-          "codes": [
+          "sku": [
             "EASY-NNORANGE-175-085"
           ],
           "eans": [
@@ -5656,7 +5656,7 @@
         {
           "name": "Neon Yellow",
           "hex": "EBFF57",
-          "codes": [
+          "sku": [
             "EASY-NNYELLOW-175-085"
           ],
           "eans": [
@@ -5714,7 +5714,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "EASY-ONYX-175-085"
           ],
           "eans": [
@@ -5746,7 +5746,7 @@
         {
           "name": "Onyx Gold",
           "hex": "6E5E2F",
-          "codes": [
+          "sku": [
             "EASY-ONYXGOLD-175-085"
           ],
           "eans": [
@@ -5778,7 +5778,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "EASY-ORANGE-175-085"
           ],
           "eans": [
@@ -5810,7 +5810,7 @@
         {
           "name": "Pastel Blue",
           "hex": "BED9EB",
-          "codes": [
+          "sku": [
             "EASY-PLBLUE-175-085"
           ],
           "eans": [
@@ -5842,7 +5842,7 @@
         {
           "name": "Pastel Lilac",
           "hex": "D6ABFF",
-          "codes": [
+          "sku": [
             "EASY-PLLILAC-175-085"
           ],
           "eans": [
@@ -5874,7 +5874,7 @@
         {
           "name": "Pastel Mint",
           "hex": "ADEBB3",
-          "codes": [
+          "sku": [
             "EASY-PLMINT-175-085"
           ],
           "eans": [
@@ -5906,7 +5906,7 @@
         {
           "name": "Pastel Pink",
           "hex": "FFCCCD",
-          "codes": [
+          "sku": [
             "EASY-PLPINK-175-085"
           ],
           "eans": [
@@ -5938,7 +5938,7 @@
         {
           "name": "Pastel Yellow",
           "hex": "FCE575",
-          "codes": [
+          "sku": [
             "EASY-PLYELLOW-175-085"
           ],
           "eans": [
@@ -5970,7 +5970,7 @@
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "codes": [
+          "sku": [
             "EASY-PINK-175-085"
           ],
           "eans": [
@@ -6028,7 +6028,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "EASY-RED-175-085"
           ],
           "eans": [
@@ -6060,7 +6060,7 @@
         {
           "name": "Red Orange",
           "hex": "F83F28",
-          "codes": [
+          "sku": [
             "EASY-REDORANGE-175-085"
           ],
           "eans": [
@@ -6092,7 +6092,7 @@
         {
           "name": "Ruby Red",
           "hex": "950B27",
-          "codes": [
+          "sku": [
             "EASY-RUBYRED-175-085"
           ],
           "eans": [
@@ -6124,7 +6124,7 @@
         {
           "name": "Sandstone",
           "hex": "E2C077",
-          "codes": [
+          "sku": [
             "EASY-SANDSTONE-175-085"
           ],
           "eans": [
@@ -6156,7 +6156,7 @@
         {
           "name": "Skin",
           "hex": "E5C7BB",
-          "codes": [
+          "sku": [
             "EASY-SKIN1-175-085"
           ],
           "eans": [
@@ -6188,7 +6188,7 @@
         {
           "name": "Skin 2",
           "hex": "E6BA83",
-          "codes": [
+          "sku": [
             "EASY-SKIN2-175-085"
           ],
           "eans": [
@@ -6220,7 +6220,7 @@
         {
           "name": "Skin 3",
           "hex": "B58971",
-          "codes": [
+          "sku": [
             "EASY-SKIN3-175-085"
           ],
           "eans": [
@@ -6252,7 +6252,7 @@
         {
           "name": "Spectra Blue",
           "hex": "2C4F66",
-          "codes": [
+          "sku": [
             "EASY-SPECTRABLUE-175-085"
           ],
           "eans": [
@@ -6284,7 +6284,7 @@
         {
           "name": "True Blue",
           "hex": "016AAF",
-          "codes": [
+          "sku": [
             "EASY-TRUEBLUE-175-085"
           ],
           "eans": [
@@ -6316,7 +6316,7 @@
         {
           "name": "True Gold",
           "hex": "E5C100",
-          "codes": [
+          "sku": [
             "EASY-TRUEGOLD-175-085"
           ],
           "eans": [
@@ -6348,7 +6348,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "EASY-VERTIGO-175-085"
           ],
           "eans": [
@@ -6380,7 +6380,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "EASY-WHITE-175-085"
           ],
           "eans": [
@@ -6412,7 +6412,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "EASY-YELLOW-175-085"
           ],
           "eans": [
@@ -6449,7 +6449,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "SATIN-BLACK-175-085"
           ],
           "eans": [
@@ -6459,7 +6459,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "SATIN-BLUE-175-085"
           ],
           "eans": [
@@ -6469,7 +6469,7 @@
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "codes": [
+          "sku": [
             "SATIN-GREEN-175-085"
           ],
           "eans": [
@@ -6479,7 +6479,7 @@
         {
           "name": "Pearl",
           "hex": "E6E0CA",
-          "codes": [
+          "sku": [
             "SATIN-PEARL-175-085"
           ],
           "eans": [
@@ -6489,7 +6489,7 @@
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "codes": [
+          "sku": [
             "SATIN-PINK-175-085"
           ],
           "eans": [
@@ -6530,7 +6530,7 @@
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "codes": [
+          "sku": [
             "MSILK-ANTHRACITE-175-085"
           ],
           "eans": [
@@ -6540,7 +6540,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "MSILK-BLUE-175-085"
           ],
           "eans": [
@@ -6550,7 +6550,7 @@
         {
           "name": "Brass",
           "hex": "B5A642",
-          "codes": [
+          "sku": [
             "MSILK-BRASS-175-085"
           ],
           "eans": [
@@ -6560,7 +6560,7 @@
         {
           "name": "Bronze",
           "hex": "CA7E47",
-          "codes": [
+          "sku": [
             "MSILK-BRONZE-175-085"
           ],
           "eans": [
@@ -6574,7 +6574,7 @@
         {
           "name": "Copper",
           "hex": "8A4730",
-          "codes": [
+          "sku": [
             "MSILK-COPPER-175-085"
           ],
           "eans": [
@@ -6584,7 +6584,7 @@
         {
           "name": "Gold",
           "hex": "E5C100",
-          "codes": [
+          "sku": [
             "MSILK-GOLD-175-085"
           ],
           "eans": [
@@ -6594,7 +6594,7 @@
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "codes": [
+          "sku": [
             "MSILK-GREEN-175-085"
           ],
           "eans": [
@@ -6608,7 +6608,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "MSILK-LGREEN-175-085"
           ],
           "eans": [
@@ -6618,7 +6618,7 @@
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "codes": [
+          "sku": [
             "MSILK-NBLUE-175-085"
           ],
           "eans": [
@@ -6628,7 +6628,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "MSILK-ORANGE-175-085"
           ],
           "eans": [
@@ -6638,7 +6638,7 @@
         {
           "name": "Pearl",
           "hex": "E6E0CA",
-          "codes": [
+          "sku": [
             "MSILK-PEARL-175-085"
           ],
           "eans": [
@@ -6652,7 +6652,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "MSILK-RED-175-085"
           ],
           "eans": [
@@ -6662,7 +6662,7 @@
         {
           "name": "Silver",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "MSILK-SILVER-175-085"
           ],
           "eans": [
@@ -6767,7 +6767,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "WOOD-BLACK-175-075"
           ],
           "eans": [
@@ -6777,7 +6777,7 @@
         {
           "name": "Brown",
           "hex": "915905",
-          "codes": [
+          "sku": [
             "WOOD-BROWN-175-075"
           ],
           "eans": [
@@ -6787,7 +6787,7 @@
         {
           "name": "Carmine",
           "hex": "960018",
-          "codes": [
+          "sku": [
             "WOOD-CARMINE-175-075"
           ],
           "eans": [
@@ -6797,7 +6797,7 @@
         {
           "name": "Natur",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "WOOD-NATUR-175-075"
           ],
           "eans": [
@@ -6807,7 +6807,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "WOOD-WHITE-175-075"
           ],
           "eans": [
@@ -7015,7 +7015,7 @@
         {
           "name": "Army Green",
           "hex": "404720",
-          "codes": [
+          "sku": [
             "PLA-IM-ARMYGREEN-175-085"
           ],
           "eans": [
@@ -7025,7 +7025,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA-IM-BLACK-175-085"
           ],
           "eans": [
@@ -7035,7 +7035,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "PLA-IM-BLUE-175-085"
           ],
           "eans": [
@@ -7045,7 +7045,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "PLA-IM-GRAPHITE-175-085"
           ],
           "eans": [
@@ -7055,7 +7055,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "PLA-IM-GRAY-175-085"
           ],
           "eans": [
@@ -7065,7 +7065,7 @@
         {
           "name": "Khaki",
           "hex": "6F673A",
-          "codes": [
+          "sku": [
             "PLA-IM-KHAKI-175-085"
           ],
           "eans": [
@@ -7075,7 +7075,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "PLA-IM-LGREEN-175-085"
           ],
           "eans": [
@@ -7085,7 +7085,7 @@
         {
           "name": "Olive Green",
           "hex": "606935",
-          "codes": [
+          "sku": [
             "PLA-IM-OLIVEGREEN-175-085"
           ],
           "eans": [
@@ -7095,7 +7095,7 @@
         {
           "name": "Onyx",
           "hex": "262626",
-          "codes": [
+          "sku": [
             "PLA-IM-ONYX-175-085"
           ],
           "eans": [
@@ -7105,7 +7105,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "PLA-IM-ORANGE-175-085"
           ],
           "eans": [
@@ -7115,7 +7115,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PLA-IM-RED-175-085"
           ],
           "eans": [
@@ -7125,7 +7125,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "PLA-IM-VERTIGO-175-085"
           ],
           "eans": [
@@ -7135,7 +7135,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PLA-IM-WHITE-175-085"
           ],
           "eans": [
@@ -7145,7 +7145,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "PLA-IM-YELLOW-175-085"
           ],
           "eans": [
@@ -7216,7 +7216,7 @@
         {
           "name": "Marble",
           "hex": "E0E0DC",
-          "codes": [
+          "sku": [
             "PLA-MIN-MARBLE-175-085"
           ],
           "eans": [
@@ -7226,7 +7226,7 @@
         {
           "name": "Natur",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "PLA-MIN-NATUR-175-085"
           ],
           "eans": [
@@ -7236,7 +7236,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PLA-MIN-WHITE-175-085"
           ],
           "eans": [
@@ -7274,7 +7274,7 @@
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "codes": [
+          "sku": [
             "RPLA-ANTHRACITE-175-085"
           ],
           "eans": [
@@ -7303,7 +7303,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PP-BLACK-175-075"
           ],
           "eans": [
@@ -7340,7 +7340,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "PP-BLUE-175-075"
           ],
           "eans": [
@@ -7377,7 +7377,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "PP-GRAPHITE-175-075"
           ],
           "eans": [
@@ -7414,7 +7414,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "PP-GRAY-175-075"
           ],
           "eans": [
@@ -7451,7 +7451,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "PP-LGREEN-175-075"
           ],
           "eans": [
@@ -7488,7 +7488,7 @@
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "PP-NATURAL-175-075"
           ],
           "eans": [
@@ -7525,7 +7525,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "PP-ORANGE-175-075"
           ],
           "eans": [
@@ -7593,7 +7593,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PP-RED-175-075"
           ],
           "eans": [
@@ -7630,7 +7630,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PP-WHITE-175-075"
           ],
           "eans": [
@@ -7667,7 +7667,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "PP-YELLOW-175-075"
           ],
           "eans": [
@@ -7705,7 +7705,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PP-BLACK-175-075"
           ],
           "eans": [
@@ -7743,7 +7743,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "PP-BLUE-175-075"
           ],
           "eans": [
@@ -7781,7 +7781,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "PP-GRAPHITE-175-075"
           ],
           "eans": [
@@ -7819,7 +7819,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "PP-GRAY-175-075"
           ],
           "eans": [
@@ -7857,7 +7857,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "PP-LGREEN-175-075"
           ],
           "eans": [
@@ -7895,7 +7895,7 @@
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "codes": [
+          "sku": [
             "PP-NATURAL-175-075"
           ],
           "eans": [
@@ -7933,7 +7933,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "PP-ORANGE-175-075"
           ],
           "eans": [
@@ -8003,7 +8003,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PP-RED-175-075"
           ],
           "eans": [
@@ -8041,7 +8041,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PP-WHITE-175-075"
           ],
           "eans": [
@@ -8079,7 +8079,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "PP-YELLOW-175-075"
           ],
           "eans": [
@@ -8202,7 +8202,7 @@
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "codes": [
+          "sku": [
             "F30-BEIGE-175-085"
           ],
           "eans": [
@@ -8212,7 +8212,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "F30-BLACK-175-085"
           ],
           "eans": [
@@ -8222,7 +8222,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "F30-BLUE-175-085"
           ],
           "eans": [
@@ -8232,7 +8232,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "F30-GRAPHITE-175-085"
           ],
           "eans": [
@@ -8242,7 +8242,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "F30-GRAY-175-085"
           ],
           "eans": [
@@ -8252,7 +8252,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "F30-LGREEN-175-085"
           ],
           "eans": [
@@ -8262,7 +8262,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "F30-ORANGE-175-085"
           ],
           "eans": [
@@ -8272,7 +8272,7 @@
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "codes": [
+          "sku": [
             "F30-PINK-175-085"
           ],
           "eans": [
@@ -8282,7 +8282,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "F30-RED-175-085"
           ],
           "eans": [
@@ -8292,7 +8292,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "F30-WHITE-175-085"
           ],
           "eans": [
@@ -8302,7 +8302,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "F30-YELLOW-175-085"
           ],
           "eans": [
@@ -8345,7 +8345,7 @@
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "codes": [
+          "sku": [
             "F40-BEIGE-175-085"
           ],
           "eans": [
@@ -8355,7 +8355,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "F40-BLACK-175-085"
           ],
           "eans": [
@@ -8365,7 +8365,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "F40-BLUE-175-085"
           ],
           "eans": [
@@ -8375,7 +8375,7 @@
         {
           "name": "Brown",
           "hex": "915905",
-          "codes": [
+          "sku": [
             "F40-BROWN-175-085"
           ],
           "eans": [
@@ -8385,7 +8385,7 @@
         {
           "name": "Burgundy",
           "hex": "971B2F",
-          "codes": [
+          "sku": [
             "F40-BURGUNDY-175-085"
           ],
           "eans": [
@@ -8395,7 +8395,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "F40-GRAPHITE-175-085"
           ],
           "eans": [
@@ -8405,7 +8405,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "F40-GRAY-175-085"
           ],
           "eans": [
@@ -8415,7 +8415,7 @@
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "codes": [
+          "sku": [
             "F40-GREEN-175-085"
           ],
           "eans": [
@@ -8425,7 +8425,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "F40-LGREEN-175-085"
           ],
           "eans": [
@@ -8435,7 +8435,7 @@
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "codes": [
+          "sku": [
             "F40-NBLUE-175-085"
           ],
           "eans": [
@@ -8445,7 +8445,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "F40-ORANGE-175-085"
           ],
           "eans": [
@@ -8455,7 +8455,7 @@
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "codes": [
+          "sku": [
             "F40-PINK-175-085"
           ],
           "eans": [
@@ -8465,7 +8465,7 @@
         {
           "name": "Purple",
           "hex": "6F1AAF",
-          "codes": [
+          "sku": [
             "F40-PURPLE-175-085"
           ],
           "eans": [
@@ -8475,7 +8475,7 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "F40-RED-175-085"
           ],
           "eans": [
@@ -8485,7 +8485,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "F40-VERTIGO-175-085"
           ],
           "eans": [
@@ -8495,7 +8495,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "F40-WHITE-175-085"
           ],
           "eans": [
@@ -8505,7 +8505,7 @@
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "F40-YELLOW-175-085"
           ],
           "eans": [
@@ -8543,7 +8543,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "MF40-BLACK-175-085"
           ],
           "eans": [
@@ -8724,7 +8724,7 @@
       "weights": [
         {
           "weight": 850,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -8734,7 +8734,7 @@
         {
           "name": "Graphite",
           "hex": "53565A",
-          "codes": [
+          "sku": [
             "REF-ABS-GRAPHITE"
           ],
           "eans": [
@@ -8744,7 +8744,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "REF-ABS-WHITE"
           ],
           "eans": [
@@ -8765,7 +8765,7 @@
       "weights": [
         {
           "weight": 850,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -8776,7 +8776,7 @@
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "REF-EPET-LGREENTR"
           ],
           "eans": [
@@ -8797,7 +8797,7 @@
       "weights": [
         {
           "weight": 850,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -8807,7 +8807,7 @@
         {
           "name": "Blue",
           "hex": "0092BC",
-          "codes": [
+          "sku": [
             "REF-EASY-BLUE"
           ],
           "eans": [
@@ -8817,7 +8817,7 @@
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "codes": [
+          "sku": [
             "REF-EASY-GRAY"
           ],
           "eans": [
@@ -8827,7 +8827,7 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "codes": [
+          "sku": [
             "REF-EASY-LGREEN"
           ],
           "eans": [
@@ -8837,7 +8837,7 @@
         {
           "name": "Orange",
           "hex": "FF6900",
-          "codes": [
+          "sku": [
             "REF-EASY-ORANGE"
           ],
           "eans": [
@@ -8847,7 +8847,7 @@
         {
           "name": "Vertigo",
           "hex": "282828",
-          "codes": [
+          "sku": [
             "REF-EASY-VERTIGO"
           ],
           "eans": [
@@ -8857,7 +8857,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "REF-EASY-WHITE"
           ],
           "eans": [
@@ -8878,7 +8878,7 @@
       "weights": [
         {
           "weight": 750,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -8888,7 +8888,7 @@
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "codes": [
+          "sku": [
             "REF-RABS-ANTHRACITE"
           ],
           "eans": [
@@ -8907,7 +8907,7 @@
       "weights": [
         {
           "weight": 850,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -8917,7 +8917,7 @@
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "codes": [
+          "sku": [
             "REF-RPLA-ANTHRACITE"
           ],
           "eans": [

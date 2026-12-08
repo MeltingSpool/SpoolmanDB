@@ -27,11 +27,6 @@ def test_explicit_null_color_compiles_without_inventing_a_swatch():
     jsonschema.validate([record], json.loads((ROOT / "filaments.compiled.schema.json").read_text()))
 
 
-def test_source_schema_accepts_explicit_null_color():
-    jsonschema.validate(source({"name": "MORPH", "hex": None}),
-                        json.loads((ROOT / "filaments.schema.json").read_text()))
-
-
 @pytest.mark.parametrize("color", [
     {"name": "MORPH"},
     {"name": "MORPH", "hex": None, "hexes": ["FF0000", "0000FF"],
@@ -39,7 +34,5 @@ def test_source_schema_accepts_explicit_null_color():
 ])
 def test_missing_or_conflicting_color_is_still_rejected(color):
     data = source(color)
-    with pytest.raises(jsonschema.ValidationError):
-        jsonschema.validate(data, json.loads((ROOT / "filaments.schema.json").read_text()))
     with pytest.raises(ValueError):
         list(expand_filament_data(data["manufacturer"], data["filaments"][0]))

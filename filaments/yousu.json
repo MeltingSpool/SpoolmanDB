@@ -7,8 +7,7 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "weight": 1000
         }
       ],
       "diameters": [

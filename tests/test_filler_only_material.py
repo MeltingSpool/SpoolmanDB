@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from scripts.data_semantics import check_source_data_semantics
+from scripts.lib.data_semantics import check_source_data_semantics
 
 
 def check(tmp_path, material, materials):

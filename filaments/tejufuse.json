@@ -26,42 +26,42 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "B0FLXDCNHM"
           ]
         },
         {
           "name": "Blue",
           "hex": "1748d8",
-          "codes": [
+          "sku": [
             "B0G2GWQTN7"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "B0G2GZX4Z1"
           ]
         },
         {
           "name": "Green",
           "hex": "00b84f",
-          "codes": [
+          "sku": [
             "B0G2GX8577"
           ]
         },
         {
           "name": "Red",
           "hex": "d92d2d",
-          "codes": [
+          "sku": [
             "B0G2GWD2NV"
           ]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "B0G2GVS5BM"
           ]
         }

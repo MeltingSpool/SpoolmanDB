@@ -36,6 +36,7 @@ is invented from "heated bed not required". No tare is inferred from gross weigh
 Country DE is established by https://dasfilament.de/ (all filament made in Germany).
 
 Cross-checks:
+
 - https://dasfilament.de/produkt/tpu-v2-filament-flexibel-175-mm-schwarz-1-kg/
 - https://dasfilament.de/produkt/tpu-v2-filament-flexibel-175-mm-natur-1-kg/
 - https://dasfilament.de/produkt-kategorie/tpu/tpu-175-mm/tpu-175-mm-spule/

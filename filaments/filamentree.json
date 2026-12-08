@@ -32,7 +32,7 @@
         {
           "name": "Anthracite Grey",
           "hex": "383838",
-          "codes": [
+          "sku": [
             "30410451",
             "30410541"
           ]
@@ -40,14 +40,14 @@
         {
           "name": "Blue Lagoon",
           "hex": "00bfff",
-          "codes": [
+          "sku": [
             "30410251"
           ]
         },
         {
           "name": "Bright Red",
           "hex": "ff0000",
-          "codes": [
+          "sku": [
             "30410361"
           ]
         },
@@ -55,21 +55,21 @@
           "name": "Flame Red T",
           "hex": "ff4500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "30410261"
           ]
         },
         {
           "name": "Heather Violet",
           "hex": "9b59b6",
-          "codes": [
+          "sku": [
             "30410411"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30410021",
             "30450021"
           ]
@@ -77,7 +77,7 @@
         {
           "name": "Light Green",
           "hex": "90ee90",
-          "codes": [
+          "sku": [
             "30410231"
           ]
         },
@@ -85,7 +85,7 @@
           "name": "Luminous Green",
           "hex": "39ff14",
           "glow": true,
-          "codes": [
+          "sku": [
             "30410311"
           ]
         },
@@ -93,7 +93,7 @@
           "name": "Luminous Red",
           "hex": "ff1744",
           "glow": true,
-          "codes": [
+          "sku": [
             "30410281"
           ]
         },
@@ -101,42 +101,42 @@
           "name": "Luminous Yellow",
           "hex": "ffff33",
           "glow": true,
-          "codes": [
+          "sku": [
             "30410391"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98ff98",
-          "codes": [
+          "sku": [
             "30410321"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "30410101"
           ]
         },
         {
           "name": "Orange",
           "hex": "ffa500",
-          "codes": [
+          "sku": [
             "30410111"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "30410031"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "codes": [
+          "sku": [
             "30410271"
           ]
         },
@@ -144,7 +144,7 @@
           "name": "Sky Blue T",
           "hex": "87cefa",
           "translucent": true,
-          "codes": [
+          "sku": [
             "30410331"
           ]
         },
@@ -152,7 +152,7 @@
           "name": "Turquoise Green Transparent",
           "hex": "40e0d0",
           "translucent": true,
-          "codes": [
+          "sku": [
             "30410291"
           ]
         },
@@ -160,35 +160,35 @@
           "name": "Violet Glass",
           "hex": "8a2be2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "30410091"
           ]
         },
         {
           "name": "Water Blue",
           "hex": "0077be",
-          "codes": [
+          "sku": [
             "30410341"
           ]
         },
         {
           "name": "Window Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "30410011"
           ]
         },
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "codes": [
+          "sku": [
             "30410241"
           ]
         },
         {
           "name": "Zinc Yellow",
           "hex": "f4c430",
-          "codes": [
+          "sku": [
             "30410401"
           ]
         }
@@ -221,14 +221,14 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30410551"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "30410581"
           ]
         }
@@ -262,21 +262,21 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30410571"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "30410591"
           ]
         },
         {
           "name": "Signal Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "30410561"
           ]
         }
@@ -302,7 +302,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30610461"
           ]
         }
@@ -353,21 +353,21 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30310021"
           ]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "codes": [
+          "sku": [
             "30310101"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "30310031",
             "30350031"
           ]
@@ -375,7 +375,7 @@
         {
           "name": "Window Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "30307011",
             "30310011"
           ]
@@ -413,63 +413,63 @@
         {
           "name": "Baby Blue",
           "hex": "89cff0",
-          "codes": [
+          "sku": [
             "30110131"
           ]
         },
         {
           "name": "Broom Yellow",
           "hex": "e3a857",
-          "codes": [
+          "sku": [
             "30110521"
           ]
         },
         {
           "name": "Candy Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "30110611"
           ]
         },
         {
           "name": "Grey Beige",
           "hex": "c5b9a8",
-          "codes": [
+          "sku": [
             "30110171"
           ]
         },
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30110021"
           ]
         },
         {
           "name": "Lemonade",
           "hex": "fffacd",
-          "codes": [
+          "sku": [
             "30110621"
           ]
         },
         {
           "name": "Light Pink",
           "hex": "ffb6c1",
-          "codes": [
+          "sku": [
             "30110181"
           ]
         },
         {
           "name": "Lilac Snow",
           "hex": "e6e6fa",
-          "codes": [
+          "sku": [
             "30110631"
           ]
         },
         {
           "name": "Lime Cream",
           "hex": "dfff00",
-          "codes": [
+          "sku": [
             "30110641"
           ]
         },
@@ -477,42 +477,42 @@
           "name": "Luminous Green",
           "hex": "39ff14",
           "glow": true,
-          "codes": [
+          "sku": [
             "30110311"
           ]
         },
         {
           "name": "Military Green",
           "hex": "4b5320",
-          "codes": [
+          "sku": [
             "30110121"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98ff98",
-          "codes": [
+          "sku": [
             "30110321"
           ]
         },
         {
           "name": "Mint Turquoise",
           "hex": "7fffd4",
-          "codes": [
+          "sku": [
             "30110421"
           ]
         },
         {
           "name": "Moss Green",
           "hex": "556b2f",
-          "codes": [
+          "sku": [
             "30110161"
           ]
         },
         {
           "name": "Moss Grey",
           "hex": "8a9a5b",
-          "codes": [
+          "sku": [
             "30110481"
           ]
         },
@@ -520,49 +520,49 @@
           "name": "Neon Yellow",
           "hex": "ffff00",
           "glow": true,
-          "codes": [
+          "sku": [
             "30110431"
           ]
         },
         {
           "name": "Nut Brown",
           "hex": "5c4033",
-          "codes": [
+          "sku": [
             "30110661"
           ]
         },
         {
           "name": "Pale Peach",
           "hex": "ffdab9",
-          "codes": [
+          "sku": [
             "30110651"
           ]
         },
         {
           "name": "Pastel Orange",
           "hex": "ffb347",
-          "codes": [
+          "sku": [
             "30110041"
           ]
         },
         {
           "name": "Pearl Orange",
           "hex": "ff8c42",
-          "codes": [
+          "sku": [
             "30110531"
           ]
         },
         {
           "name": "Pool Blue",
           "hex": "00bfff",
-          "codes": [
+          "sku": [
             "30110201"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "30110031",
             "30150031"
           ]
@@ -570,42 +570,42 @@
         {
           "name": "Purple Violet",
           "hex": "8b00ff",
-          "codes": [
+          "sku": [
             "30110511"
           ]
         },
         {
           "name": "Traffic Red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "30110061"
           ]
         },
         {
           "name": "Traffic Yellow",
           "hex": "ffcc00",
-          "codes": [
+          "sku": [
             "30110211"
           ]
         },
         {
           "name": "Ultramarine Blue",
           "hex": "120a8f",
-          "codes": [
+          "sku": [
             "30110071"
           ]
         },
         {
           "name": "White Aluminum",
           "hex": "d3d3d3",
-          "codes": [
+          "sku": [
             "30110141"
           ]
         },
         {
           "name": "Window Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "30110011",
             "30150011"
           ]
@@ -643,7 +643,7 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30210021",
             "30250021"
           ]
@@ -651,21 +651,21 @@
         {
           "name": "Pastel Orange",
           "hex": "ffb347",
-          "codes": [
+          "sku": [
             "30210041"
           ]
         },
         {
           "name": "Pure White",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "30210031"
           ]
         },
         {
           "name": "Window Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "30210011"
           ]
         }
@@ -698,7 +698,7 @@
         {
           "name": "Shimmering White",
           "hex": "f8f8ff",
-          "codes": [
+          "sku": [
             "30110010"
           ]
         }
@@ -724,7 +724,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "30710471"
           ]
         }

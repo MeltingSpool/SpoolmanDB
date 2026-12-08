@@ -27,105 +27,105 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560009"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560023"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560047"
           ]
         },
         {
           "name": "Cool White",
           "hex": "F8F8FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560085"
           ]
         },
         {
           "name": "Florescent Green",
           "hex": "39FF14",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560108"
           ]
         },
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560122"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560160"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560146"
           ]
         },
         {
           "name": "Ice Blue",
           "hex": "99FFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560184"
           ]
         },
         {
           "name": "Lavender",
           "hex": "E6E6FA",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560207"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560221"
           ]
         },
         {
           "name": "Light Gray",
           "hex": "D3D3D3",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560245"
           ]
         },
         {
           "name": "Light Pink",
           "hex": "FFB6C1",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560443"
           ]
         },
         {
           "name": "Light Yellow",
           "hex": "FFFFE0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560467"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560368"
           ]
         },
@@ -133,84 +133,84 @@
           "name": "Natural/Translucent",
           "hex": "F5F5DC",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560382"
           ]
         },
         {
           "name": "Olive Green",
           "hex": "808000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560405"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560429"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560481"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560504"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560528"
           ]
         },
         {
           "name": "Rose",
           "hex": "FF66CC",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560566"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560580"
           ]
         },
         {
           "name": "Skin",
           "hex": "F1C27D",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560603"
           ]
         },
         {
           "name": "Traffic Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560627"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560764"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560788"
           ]
         }
@@ -234,35 +234,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560269"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560283"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560320"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560306"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560344"
           ]
         }
@@ -287,7 +287,7 @@
           "name": "Blue",
           "hex": "0000FF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560665"
           ]
         },
@@ -295,7 +295,7 @@
           "name": "Green",
           "hex": "00FF00",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560689"
           ]
         },
@@ -303,7 +303,7 @@
           "name": "Orange",
           "hex": "FFA500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560702"
           ]
         },
@@ -311,7 +311,7 @@
           "name": "Red",
           "hex": "FF0000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560726"
           ]
         },
@@ -319,7 +319,7 @@
           "name": "Yellow",
           "hex": "FFFF00",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560740"
           ]
         }
@@ -332,8 +332,7 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard",
-          "legacy_id_spool_type": null
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -351,161 +350,161 @@
         {
           "name": "Asap Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565509"
           ]
         },
         {
           "name": "Askar Green",
           "hex": "4B5320",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565523"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565547"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565561"
           ]
         },
         {
           "name": "Coklat Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565585"
           ]
         },
         {
           "name": "Gincu Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565608"
           ]
         },
         {
           "name": "Habibi Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565622"
           ]
         },
         {
           "name": "Jambu Pink",
           "hex": "FF69B4",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565646"
           ]
         },
         {
           "name": "Langgit Blue",
           "hex": "87CEEB",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565660"
           ]
         },
         {
           "name": "Lavendula Purple",
           "hex": "B57EDC",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565684"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565707"
           ]
         },
         {
           "name": "Limau Green",
           "hex": "32CD32",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565721"
           ]
         },
         {
           "name": "Merak Blue",
           "hex": "005F69",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565745"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565769"
           ]
         },
         {
           "name": "Natural",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565783"
           ]
         },
         {
           "name": "Pirus Turquise",
           "hex": "40E0D0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565806"
           ]
         },
         {
           "name": "Pishang Green",
           "hex": "9ACD32",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565820"
           ]
         },
         {
           "name": "Pishang Yellow",
           "hex": "FFE135",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565844"
           ]
         },
         {
           "name": "Rumput Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565868"
           ]
         },
         {
           "name": "Skin",
           "hex": "F1C27D",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565882"
           ]
         },
         {
           "name": "Susu White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565905"
           ]
         },
         {
           "name": "Tangerin Orange",
           "hex": "F28500",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565929"
           ]
         },
         {
           "name": "Timah Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565943"
           ]
         },
@@ -513,7 +512,7 @@
           "name": "Translucent Blue",
           "hex": "0000FF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565981"
           ]
         },
@@ -521,7 +520,7 @@
           "name": "Translucent Gray",
           "hex": "808080",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566001"
           ]
         },
@@ -529,7 +528,7 @@
           "name": "Translucent Orange",
           "hex": "FFA500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566025"
           ]
         },
@@ -537,7 +536,7 @@
           "name": "Translucent Purple",
           "hex": "800080",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566049"
           ]
         },
@@ -545,7 +544,7 @@
           "name": "Translucent Red",
           "hex": "FF0000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008565967"
           ]
         },
@@ -553,7 +552,7 @@
           "name": "Translucent Yellow",
           "hex": "FFFF00",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566063"
           ]
         },
@@ -561,14 +560,14 @@
           "name": "Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566100"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566087"
           ]
         }
@@ -600,105 +599,105 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008561945"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008561969"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008561983"
           ]
         },
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562003"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562041"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562027"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562065"
           ]
         },
         {
           "name": "Natural",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562089"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562102"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562140"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562164"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562188"
           ]
         },
         {
           "name": "Rose",
           "hex": "FF66CC",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562201"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562225"
           ]
         },
         {
           "name": "Traffic Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562249"
           ]
         },
@@ -706,7 +705,7 @@
           "name": "Transparent Blue",
           "hex": "0000FF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562263"
           ]
         },
@@ -714,7 +713,7 @@
           "name": "Transparent Green",
           "hex": "00FF00",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562287"
           ]
         },
@@ -722,7 +721,7 @@
           "name": "Transparent Orange",
           "hex": "FFA500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562300"
           ]
         },
@@ -730,21 +729,21 @@
           "name": "Transparent Purple",
           "hex": "800080",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562324"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562348"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562362"
           ]
         }
@@ -757,8 +756,7 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard",
-          "legacy_id_spool_type": null
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -776,91 +774,91 @@
         {
           "name": "Asap Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008567961"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008567985"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568005"
           ]
         },
         {
           "name": "Coklat Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568029"
           ]
         },
         {
           "name": "Gincu Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568043"
           ]
         },
         {
           "name": "Habibi Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568067"
           ]
         },
         {
           "name": "Jambu Pink",
           "hex": "FF69B4",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568081"
           ]
         },
         {
           "name": "Langit Blue",
           "hex": "87CEEB",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568104"
           ]
         },
         {
           "name": "Lavendula Purple",
           "hex": "B57EDC",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568128"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568142"
           ]
         },
         {
           "name": "Limau Green",
           "hex": "32CD32",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568166"
           ]
         },
         {
           "name": "Merak Blue",
           "hex": "005F69",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568180"
           ]
         },
         {
           "name": "Mutiara White",
           "hex": "F8F6F0",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568203"
           ]
         },
@@ -868,49 +866,49 @@
           "name": "Permata Translucent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568227"
           ]
         },
         {
           "name": "Pirus Turquoise",
           "hex": "40E0D0",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568241"
           ]
         },
         {
           "name": "Pishang Green",
           "hex": "9ACD32",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568265"
           ]
         },
         {
           "name": "Pishang Yellow",
           "hex": "FFE135",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568289"
           ]
         },
         {
           "name": "Pudina Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568302"
           ]
         },
         {
           "name": "Tangerine Orange",
           "hex": "F28500",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568326"
           ]
         },
         {
           "name": "Timah Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008568340"
           ]
         }
@@ -933,14 +931,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008561952"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPE-9551008562355"
           ]
         }
@@ -972,98 +970,98 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561549"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561587"
           ]
         },
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561600"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561648"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561624"
           ]
         },
         {
           "name": "Natural",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561662"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561686"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561709"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561723"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561747"
           ]
         },
         {
           "name": "Rose",
           "hex": "FF66CC",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561761"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561785"
           ]
         },
         {
           "name": "Traffic Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561846"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561808"
           ]
         }
@@ -1077,8 +1075,7 @@
         {
           "weight": 1000,
           "spool_weight": 130,
-          "spool_type": "cardboard",
-          "legacy_id_spool_type": null
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1096,35 +1093,35 @@
         {
           "name": "Asap Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568524"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568548"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568562"
           ]
         },
         {
           "name": "Coklat Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568586"
           ]
         },
         {
           "name": "Gincu Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568609"
           ]
         },
@@ -1135,21 +1132,21 @@
         {
           "name": "Jambu Pink",
           "hex": "FF69B4",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568647"
           ]
         },
         {
           "name": "Langit Blue",
           "hex": "87CEEB",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568661"
           ]
         },
         {
           "name": "Lavendula Purple",
           "hex": "B57EDC",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568685"
           ]
         },
@@ -1168,7 +1165,7 @@
         {
           "name": "Mutiara White",
           "hex": "F8F6F0",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568760"
           ]
         },
@@ -1188,28 +1185,28 @@
         {
           "name": "Pishang Yellow",
           "hex": "FFE135",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568845"
           ]
         },
         {
           "name": "Pudina Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568869"
           ]
         },
         {
           "name": "Tangerin Orange",
           "hex": "F28500",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568883"
           ]
         },
         {
           "name": "Timah Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008568906"
           ]
         }
@@ -1232,14 +1229,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561556"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXAB-9551008561815"
           ]
         }
@@ -1272,49 +1269,49 @@
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561082"
           ]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561105"
           ]
         },
         {
           "name": "Coffee",
           "hex": "6F4E37",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561129"
           ]
         },
         {
           "name": "Copper",
           "hex": "B87333",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561143"
           ]
         },
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561167"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561181"
           ]
         },
         {
           "name": "Light Green",
           "hex": "90EE90",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561204"
           ]
         },
@@ -1329,21 +1326,21 @@
             "800080"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561464"
           ]
         },
         {
           "name": "Metallic Gray",
           "hex": "8A8A8A",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561228"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561242"
           ]
         },
@@ -1358,49 +1355,49 @@
             "800080"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561488"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561266"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561280"
           ]
         },
         {
           "name": "Skin",
           "hex": "F1C27D",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561303"
           ]
         },
         {
           "name": "Violet",
           "hex": "8F00FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561327"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561341"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008561365"
           ]
         }
@@ -1423,14 +1420,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560016"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008560771"
           ]
         }
@@ -1463,147 +1460,147 @@
         {
           "name": "24K Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566544"
           ]
         },
         {
           "name": "Asap Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566407"
           ]
         },
         {
           "name": "Askar Green",
           "hex": "4B5320",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566421"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566445"
           ]
         },
         {
           "name": "Coklat Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566469"
           ]
         },
         {
           "name": "Copper",
           "hex": "B87333",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566483"
           ]
         },
         {
           "name": "Gincu Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566506"
           ]
         },
         {
           "name": "Habibi Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566568"
           ]
         },
         {
           "name": "Highlighter Green",
           "hex": "39FF14",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566582"
           ]
         },
         {
           "name": "Jambu Pink",
           "hex": "FF69B4",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566605"
           ]
         },
         {
           "name": "Langit Blue",
           "hex": "87CEEB",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566629"
           ]
         },
         {
           "name": "Lavendula Purple",
           "hex": "B57EDC",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566643"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566667"
           ]
         },
         {
           "name": "Light Green",
           "hex": "90EE90",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566681"
           ]
         },
         {
           "name": "Merak Blue",
           "hex": "005F69",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566704"
           ]
         },
         {
           "name": "Petai Green",
           "hex": "6B8E23",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566728"
           ]
         },
         {
           "name": "Pishang Yellow",
           "hex": "FFE135",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566742"
           ]
         },
         {
           "name": "Rose Gold",
           "hex": "B76E79",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566766"
           ]
         },
         {
           "name": "Tangerin Orange",
           "hex": "F28500",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566803"
           ]
         },
         {
           "name": "Timah Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566780"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008566827"
           ]
         }
@@ -1640,7 +1637,7 @@
             "0000FF",
             "008000"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563147"
           ]
         },
@@ -1650,7 +1647,7 @@
             "0000FF",
             "FF66CC"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563208"
           ]
         },
@@ -1660,7 +1657,7 @@
             "D4AF37",
             "FF66CC"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563161"
           ]
         },
@@ -1670,7 +1667,7 @@
             "FFFF00",
             "FFC0CB"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563185"
           ]
         }
@@ -1708,7 +1705,7 @@
             "008000",
             "800080"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563383"
           ]
         },
@@ -1719,7 +1716,7 @@
             "008000",
             "FF0000"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563369"
           ]
         },
@@ -1730,7 +1727,7 @@
             "FFFF00",
             "800080"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563406"
           ]
         },
@@ -1741,7 +1738,7 @@
             "008000",
             "800080"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563420"
           ]
         },
@@ -1752,7 +1749,7 @@
             "D4AF37",
             "008000"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563468"
           ]
         },
@@ -1763,7 +1760,7 @@
             "800080",
             "008000"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563444"
           ]
         },
@@ -1774,7 +1771,7 @@
             "008000",
             "800080"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563505"
           ]
         },
@@ -1785,7 +1782,7 @@
             "008000",
             "FF0000"
           ],
-          "codes": [
+          "sku": [
             "3DEXPL-9551008563482"
           ]
         }
@@ -1816,28 +1813,28 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXAS-9551008564762"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXAS-9551008564786"
           ]
         },
         {
           "name": "Natural",
           "hex": "F5F5DC",
-          "codes": [
+          "sku": [
             "3DEXAS-9551008564809"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXAS-9551008564823"
           ]
         }
@@ -1868,112 +1865,112 @@
         {
           "name": "Asap Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567060"
           ]
         },
         {
           "name": "Askar Green",
           "hex": "4B5320",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567084"
           ]
         },
         {
           "name": "Baby Blue",
           "hex": "89CFF0",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567381"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567107"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567121"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567145"
           ]
         },
         {
           "name": "Flamingo Pink",
           "hex": "FC8EAC",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567169"
           ]
         },
         {
           "name": "Gincu Red",
           "hex": "C1121C",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567183"
           ]
         },
         {
           "name": "Lavendula Purple",
           "hex": "B57EDC",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567206"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567220"
           ]
         },
         {
           "name": "Pishang Yellow",
           "hex": "FFE135",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567244"
           ]
         },
         {
           "name": "Pudina Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567268"
           ]
         },
         {
           "name": "Tangerin Orange",
           "hex": "F28500",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567305"
           ]
         },
         {
           "name": "Tasik Green",
           "hex": "008080",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567404"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567329"
           ]
         },
         {
           "name": "Zamrud Green",
           "hex": "50C878",
-          "codes": [
+          "sku": [
             "3DEXPL-9551008567367"
           ]
         }

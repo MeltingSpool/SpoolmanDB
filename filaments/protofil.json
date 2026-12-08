@@ -23,112 +23,112 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-BK"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-BU"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-BN"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-LBU"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-GY"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-PR"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-RD"
           ]
         },
         {
           "name": "Skin",
           "hex": "F1C27D",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-SK"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-WH"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-YW"
           ]
         },
         {
           "name": "Ice Blue",
           "hex": "AFEEEE",
-          "codes": [
+          "sku": [
             "PTF-FPLA1-IBU"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-GN"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-OR"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-PK"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-AG"
           ]
         },
         {
           "name": "Rose",
           "hex": "FF007F",
-          "codes": [
+          "sku": [
             "PTF-FPLAP1-RO"
           ]
         }
@@ -157,91 +157,91 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-BK"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-WH"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-PK"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-LBU"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-YW"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-GN"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-BU"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-OR"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-RD"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-BN"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-PR"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-GY"
           ]
         },
         {
           "name": "Rose",
           "hex": "FF007F",
-          "codes": [
+          "sku": [
             "PTF-FPETG1-RO"
           ]
         }
@@ -273,49 +273,49 @@
         {
           "name": "Metallic Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MBU"
           ]
         },
         {
           "name": "Metallic Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MAU"
           ]
         },
         {
           "name": "Metallic Bright Gold",
           "hex": "FFD700",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MBAU"
           ]
         },
         {
           "name": "Metallic Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MRD"
           ]
         },
         {
           "name": "Metallic Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MPR"
           ]
         },
         {
           "name": "Metallic Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MAG"
           ]
         },
         {
           "name": "Metallic Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "PTF-FPETGHS1-MGN"
           ]
         }
@@ -344,7 +344,7 @@
         {
           "name": "Light Gold",
           "hex": "E6C56E",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-LAU"
           ],
           "finish": "glossy"
@@ -352,7 +352,7 @@
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-AU"
           ],
           "finish": "glossy"
@@ -360,7 +360,7 @@
         {
           "name": "Violet",
           "hex": "8F00FF",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-VI"
           ],
           "finish": "glossy"
@@ -368,7 +368,7 @@
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-GN"
           ],
           "finish": "glossy"
@@ -376,7 +376,7 @@
         {
           "name": "Light Green",
           "hex": "90EE90",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-LGN"
           ],
           "finish": "glossy"
@@ -384,7 +384,7 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-AG"
           ],
           "finish": "glossy"
@@ -392,7 +392,7 @@
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-BZ"
           ],
           "finish": "glossy"
@@ -400,7 +400,7 @@
         {
           "name": "Skin",
           "hex": "F1C27D",
-          "codes": [
+          "sku": [
             "PTF-FPLAS1-SK"
           ],
           "finish": "glossy"
@@ -430,7 +430,7 @@
         {
           "name": "Abyssal Red",
           "hex": "7B1E2B",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-ARD"
           ],
           "pattern": "sparkle"
@@ -438,7 +438,7 @@
         {
           "name": "Burnt Titanium",
           "hex": "8A6F64",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-BTI"
           ],
           "pattern": "sparkle"
@@ -446,7 +446,7 @@
         {
           "name": "Electric Light Purple",
           "hex": "B56CFF",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-ELPR"
           ],
           "pattern": "sparkle"
@@ -454,7 +454,7 @@
         {
           "name": "Marsala",
           "hex": "955251",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-MAR"
           ],
           "pattern": "sparkle"
@@ -462,7 +462,7 @@
         {
           "name": "Nebula Purple",
           "hex": "4B0082",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-NPR"
           ],
           "pattern": "sparkle"
@@ -470,7 +470,7 @@
         {
           "name": "Skydiver",
           "hex": "00A3E0",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-SDV"
           ],
           "pattern": "sparkle"
@@ -478,7 +478,7 @@
         {
           "name": "Rose Quartz",
           "hex": "F7CAC9",
-          "codes": [
+          "sku": [
             "PTF-FPLAC1-RQ"
           ],
           "pattern": "sparkle"
@@ -515,7 +515,7 @@
             "0000FF",
             "FF007F"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DBURO"
           ],
           "multi_color_direction": "coaxial"
@@ -526,7 +526,7 @@
             "0000FF",
             "008000"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DBUGN"
           ],
           "multi_color_direction": "coaxial"
@@ -537,7 +537,7 @@
             "000000",
             "0000FF"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DBKBU"
           ],
           "multi_color_direction": "coaxial"
@@ -548,7 +548,7 @@
             "0000FF",
             "C0C0C0"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DBUAG"
           ],
           "multi_color_direction": "coaxial"
@@ -559,7 +559,7 @@
             "FFFF00",
             "FFC0CB"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DYWPK"
           ],
           "multi_color_direction": "coaxial"
@@ -570,7 +570,7 @@
             "000000",
             "FF0000"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DBKRD"
           ],
           "multi_color_direction": "coaxial"
@@ -581,7 +581,7 @@
             "D4AF37",
             "FF007F"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DAURO"
           ],
           "multi_color_direction": "coaxial"
@@ -592,7 +592,7 @@
             "000000",
             "008000"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-DBKGN"
           ],
           "multi_color_direction": "coaxial"
@@ -630,7 +630,7 @@
             "0000FF",
             "008000"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-TRBG"
           ],
           "multi_color_direction": "coaxial"
@@ -642,7 +642,7 @@
             "FFFF00",
             "0000FF"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-TRYB"
           ],
           "multi_color_direction": "coaxial"
@@ -654,7 +654,7 @@
             "D4AF37",
             "000000"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-TPGB"
           ],
           "multi_color_direction": "coaxial"
@@ -666,7 +666,7 @@
             "D4AF37",
             "800080"
           ],
-          "codes": [
+          "sku": [
             "PTF-FPLA1-TRGP"
           ],
           "multi_color_direction": "coaxial"
@@ -698,14 +698,14 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PTF-FPLAF1-BK"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "PTF-FPLAF1-WH"
           ]
         }
@@ -733,7 +733,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PTF-FTPU95A1-BK"
           ]
         }
@@ -765,7 +765,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PTF-FPA1-BK"
           ]
         }

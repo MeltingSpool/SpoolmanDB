@@ -143,7 +143,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -300,7 +300,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "000028517046"
           ]
         }
@@ -314,7 +314,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -516,7 +516,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -760,7 +760,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -780,9 +780,7 @@
           "name": "Anthracite grey RAL 7016",
           "hex": "383e42",
           "eans": [
-            "3830067446414"
-          ],
-          "eans_refill": [
+            "3830067446414",
             "3830067447244"
           ]
         },
@@ -790,9 +788,7 @@
           "name": "Black",
           "hex": "000000",
           "eans": [
-            "3830067446377"
-          ],
-          "eans_refill": [
+            "3830067446377",
             "3830067447237"
           ]
         },
@@ -814,9 +810,7 @@
           "name": "Grey",
           "hex": "9a9a9a",
           "eans": [
-            "3830067446407"
-          ],
-          "eans_refill": [
+            "3830067446407",
             "3830067447534"
           ]
         },
@@ -832,9 +826,7 @@
           "hex": "ffffff",
           "translucent": true,
           "eans": [
-            "3830067446391"
-          ],
-          "eans_refill": [
+            "3830067446391",
             "3830067447527"
           ]
         },
@@ -842,9 +834,7 @@
           "name": "White",
           "hex": "ffffff",
           "eans": [
-            "3830067446384"
-          ],
-          "eans_refill": [
+            "3830067446384",
             "3830067447510"
           ]
         }
@@ -891,7 +881,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -1069,7 +1059,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -1523,7 +1513,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -2169,7 +2159,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "codes": [
+          "sku": [
             "3830067446452"
           ]
         }

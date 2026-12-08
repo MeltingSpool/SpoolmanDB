@@ -29,42 +29,42 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "273"
           ]
         },
         {
           "name": "Ceramic White",
           "hex": "F8F6F0",
-          "codes": [
+          "sku": [
             "623"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "348"
           ]
         },
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "384"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "339"
           ]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "codes": [
+          "sku": [
             "349"
           ]
         },
@@ -72,182 +72,182 @@
           "name": "Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "355"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "341"
           ]
         },
         {
           "name": "Watermelon Red",
           "hex": "FC6C85",
-          "codes": [
+          "sku": [
             "676"
           ]
         },
         {
           "name": "Rose Red",
           "hex": "C21E56",
-          "codes": [
+          "sku": [
             "410"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "356"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "357"
           ]
         },
         {
           "name": "Cream Yellow",
           "hex": "FFFDD0",
-          "codes": [
+          "sku": [
             "385"
           ]
         },
         {
           "name": "Skin",
           "hex": "F5CBA7",
-          "codes": [
+          "sku": [
             "340"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "358"
           ]
         },
         {
           "name": "Military Green",
           "hex": "4B5320",
-          "codes": [
+          "sku": [
             "387"
           ]
         },
         {
           "name": "Fluoro Green",
           "hex": "39FF14",
-          "codes": [
+          "sku": [
             "261"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "352"
           ]
         },
         {
           "name": "Cyan",
           "hex": "00FFFF",
-          "codes": [
+          "sku": [
             "412"
           ]
         },
         {
           "name": "Deep Blue",
           "hex": "00008B",
-          "codes": [
+          "sku": [
             "411"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "388"
           ]
         },
         {
           "name": "Sky Blue",
           "hex": "87CEEB",
-          "codes": [
+          "sku": [
             "359"
           ]
         },
         {
           "name": "Lite Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "254"
           ]
         },
         {
           "name": "Peach",
           "hex": "FFE5B4",
-          "codes": [
+          "sku": [
             "351"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "386"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "389"
           ]
         },
         {
           "name": "Taro Purple",
           "hex": "B19CD9",
-          "codes": [
+          "sku": [
             "350"
           ]
         },
         {
           "name": "Imitated Wood",
           "hex": "C19A6B",
-          "codes": [
+          "sku": [
             "353"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "616"
           ]
         },
         {
           "name": "Coffee",
           "hex": "6F4E37",
-          "codes": [
+          "sku": [
             "390"
           ]
         },
         {
           "name": "Khaki Green",
           "hex": "8A865D",
-          "codes": [
+          "sku": [
             "413"
           ]
         },
         {
           "name": "Khaki Grey",
           "hex": "8C8A7A",
-          "codes": [
+          "sku": [
             "414"
           ]
         },
@@ -294,35 +294,35 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "224"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "225"
           ]
         },
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "284"
           ]
         },
         {
           "name": "Light Grey",
           "hex": "D3D3D3",
-          "codes": [
+          "sku": [
             "582"
           ]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "266"
           ]
         },
@@ -330,140 +330,140 @@
           "name": "Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "271"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "285"
           ]
         },
         {
           "name": "Rose Red",
           "hex": "C21E56",
-          "codes": [
+          "sku": [
             "645"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "286"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "268"
           ]
         },
         {
           "name": "Cream Yellow",
           "hex": "FFFDD0",
-          "codes": [
+          "sku": [
             "504"
           ]
         },
         {
           "name": "Skin",
           "hex": "F5CBA7",
-          "codes": [
+          "sku": [
             "583"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "342"
           ]
         },
         {
           "name": "Military Green",
           "hex": "4B5320",
-          "codes": [
+          "sku": [
             "433"
           ]
         },
         {
           "name": "Mint Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "383"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "267"
           ]
         },
         {
           "name": "Light Blue",
           "hex": "ADD8E6",
-          "codes": [
+          "sku": [
             "581"
           ]
         },
         {
           "name": "Fluo Rose",
           "hex": "FF007F",
-          "codes": [
+          "sku": [
             "646"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "346"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "345"
           ]
         },
         {
           "name": "Taro Purple",
           "hex": "B19CD9",
-          "codes": [
+          "sku": [
             "391"
           ]
         },
         {
           "name": "Imitated Wood",
           "hex": "C19A6B",
-          "codes": [
+          "sku": [
             "503"
           ]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "652"
           ]
         },
         {
           "name": "Coffee",
           "hex": "6F4E37",
-          "codes": [
+          "sku": [
             "347"
           ]
         },
         {
           "name": "Khaki Grey",
           "hex": "8C8A7A",
-          "codes": [
+          "sku": [
             "580"
           ]
         },
@@ -471,7 +471,7 @@
           "name": "Transparent Red",
           "hex": "FF0000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "588"
           ]
         },
@@ -479,7 +479,7 @@
           "name": "Transparent Orange",
           "hex": "FFA500",
           "translucent": true,
-          "codes": [
+          "sku": [
             "586"
           ]
         },
@@ -487,7 +487,7 @@
           "name": "Transparent Yellow",
           "hex": "FFFF00",
           "translucent": true,
-          "codes": [
+          "sku": [
             "589"
           ]
         },
@@ -495,7 +495,7 @@
           "name": "Transparent Green",
           "hex": "008000",
           "translucent": true,
-          "codes": [
+          "sku": [
             "585"
           ]
         },
@@ -503,7 +503,7 @@
           "name": "Transparent Blue",
           "hex": "0000FF",
           "translucent": true,
-          "codes": [
+          "sku": [
             "584"
           ]
         },
@@ -511,7 +511,7 @@
           "name": "Transparent Purple",
           "hex": "800080",
           "translucent": true,
-          "codes": [
+          "sku": [
             "587"
           ]
         }
@@ -552,7 +552,7 @@
             "800080"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "577"
           ]
         }
@@ -592,7 +592,7 @@
             "98FF98"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "682"
           ]
         }
@@ -621,21 +621,21 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "686"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "688"
           ]
         },
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "687"
           ]
         }
@@ -669,14 +669,14 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "251"
           ]
         },
         {
           "name": "Grey",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "354"
           ]
         },
@@ -684,14 +684,14 @@
           "name": "Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "codes": [
+          "sku": [
             "592"
           ]
         },
         {
           "name": "Gold",
           "hex": "D4AF37",
-          "codes": [
+          "sku": [
             "590"
           ]
         },
@@ -702,56 +702,56 @@
         {
           "name": "Skin",
           "hex": "F5CBA7",
-          "codes": [
+          "sku": [
             "591"
           ]
         },
         {
           "name": "Imitated Wood",
           "hex": "C19A6B",
-          "codes": [
+          "sku": [
             "478"
           ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "codes": [
+          "sku": [
             "609"
           ]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "codes": [
+          "sku": [
             "477"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "593"
           ]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "codes": [
+          "sku": [
             "476"
           ]
         },
         {
           "name": "Deep Blue",
           "hex": "00008B",
-          "codes": [
+          "sku": [
             "685"
           ]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "475"
           ]
         },
@@ -793,21 +793,21 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "442"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "443"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "654"
           ]
         }
@@ -838,21 +838,21 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "445"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "446"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "447"
           ]
         }
@@ -930,28 +930,28 @@
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "579"
           ]
         },
         {
           "name": "Lite Silver",
           "hex": "D9D9D9",
-          "codes": [
+          "sku": [
             "647"
           ]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "codes": [
+          "sku": [
             "612"
           ]
         },
         {
           "name": "Copper",
           "hex": "B87333",
-          "codes": [
+          "sku": [
             "610"
           ]
         },
@@ -962,7 +962,7 @@
             "FF0000"
           ],
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "451"
           ]
         },
@@ -973,7 +973,7 @@
             "008000"
           ],
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "452"
           ]
         },
@@ -984,7 +984,7 @@
             "FFC0CB"
           ],
           "multi_color_direction": "coaxial",
-          "codes": [
+          "sku": [
             "617"
           ]
         },
@@ -1043,7 +1043,7 @@
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "693"
           ]
         },
@@ -1054,7 +1054,7 @@
         {
           "name": "Mint Green",
           "hex": "98FF98",
-          "codes": [
+          "sku": [
             "694"
           ]
         },
@@ -1065,21 +1065,21 @@
         {
           "name": "Water Blue",
           "hex": "5DADEC",
-          "codes": [
+          "sku": [
             "695"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "codes": [
+          "sku": [
             "696"
           ]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "codes": [
+          "sku": [
             "697"
           ]
         }
@@ -1141,7 +1141,7 @@
           "name": "Green",
           "hex": "A8FF60",
           "glow": true,
-          "codes": [
+          "sku": [
             "618"
           ]
         },
@@ -1149,7 +1149,7 @@
           "name": "Blue",
           "hex": "7DF9FF",
           "glow": true,
-          "codes": [
+          "sku": [
             "578"
           ]
         }

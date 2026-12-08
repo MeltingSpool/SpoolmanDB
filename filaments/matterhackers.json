@@ -99,21 +99,21 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "M-NCJ-PEK5"
           ]
         },
         {
           "name": "Gray",
           "hex": "808080",
-          "codes": [
+          "sku": [
             "M-YMK-G0ZU"
           ]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "codes": [
+          "sku": [
             "M-J3Y-ZPRY"
           ]
         }
@@ -126,7 +126,7 @@
       "weights": [
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -144,7 +144,7 @@
         {
           "name": "Silver",
           "hex": "ABACB0",
-          "codes": [
+          "sku": [
             "M-K0P-DTFA"
           ]
         }

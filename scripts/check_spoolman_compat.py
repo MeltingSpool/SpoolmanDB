@@ -1,6 +1,6 @@
 """Validate compiled data against Spoolman's external DB contract.
 
-Upstream refs are configured only in contracts/spoolman_upstream.json:
+Upstream refs are configured in contracts/upstream_status.json:
 
 - stable  (required): pinned Spoolman release / commit; blocks merge
 - canary  (advisory): current master; reports ExternalFilament drift
@@ -23,7 +23,7 @@ from typing import Any
 
 
 ROOT = Path(__file__).parent.parent
-UPSTREAM_CONFIG_PATH = ROOT / "contracts" / "spoolman_upstream.json"
+UPSTREAM_CONFIG_PATH = ROOT / "contracts" / "upstream_status.json"
 ENUM_CLASS_NAMES = {
     "SpoolType",
     "Finish",
@@ -103,20 +103,21 @@ class FieldChange:
 
 
 def load_upstream_config(path: Path = UPSTREAM_CONFIG_PATH) -> UpstreamConfig:
-    """Load the single upstream pin / canary configuration file."""
+    """Load Spoolman's pin / canary configuration from the upstream tracker."""
     if not path.is_file():
-        raise RuntimeError(f"Missing Spoolman upstream config: {path}")
+        raise RuntimeError(f"Missing upstream status file: {path}")
 
     with path.open(encoding="utf-8") as file:
         raw = json.load(file)
 
     try:
-        stable = raw["stable"]
-        canary = raw["canary"]
+        spoolman = raw["upstreams"]["spoolman"]
+        stable = spoolman["stable"]
+        canary = spoolman["canary"]
         return UpstreamConfig(
-            repository=raw["repository"],
-            contract_path=raw["contract_path"],
-            local_snapshot=(ROOT / raw["local_snapshot"]).resolve(),
+            repository=spoolman["repository"],
+            contract_path=spoolman["contract_path"],
+            local_snapshot=(ROOT / spoolman["local_snapshot"]).resolve(),
             stable_version=stable["version"],
             stable_commit=stable["commit"],
             canary_ref=canary["ref"],
@@ -625,7 +626,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "Check compiled filaments against Spoolman's external DB contract. "
-            "Stable pin and canary ref live in contracts/spoolman_upstream.json."
+            "Stable pin and canary ref live in contracts/upstream_status.json."
         )
     )
     parser.add_argument(
@@ -633,7 +634,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         choices=("stable", "canary", "verify-pin"),
         default="stable",
         help=(
-            "stable: required pin from contracts/spoolman_upstream.json "
+            "stable: required pin from contracts/upstream_status.json "
             "(default, offline snapshot). "
             "canary: advisory check against Donkie/Spoolman master plus "
             "ExternalFilament field/type drift report vs stable. "
@@ -657,7 +658,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--config",
         type=Path,
         default=UPSTREAM_CONFIG_PATH,
-        help="Path to the Spoolman upstream pin config JSON.",
+        help="Path to the upstream status JSON.",
     )
     source_group = parser.add_mutually_exclusive_group()
     source_group.add_argument(

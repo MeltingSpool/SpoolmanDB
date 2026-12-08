@@ -116,7 +116,7 @@
           "name": "Translucent",
           "hex": "d8dfbb",
           "translucent": true,
-          "codes": [
+          "sku": [
             "80335"
           ],
           "eans": [
@@ -126,7 +126,7 @@
         {
           "name": "Natural",
           "hex": "f1dfb9",
-          "codes": [
+          "sku": [
             "80010"
           ],
           "eans": [
@@ -136,7 +136,7 @@
         {
           "name": "Polar White",
           "hex": "F4F4F4",
-          "codes": [
+          "sku": [
             "80012"
           ],
           "eans": [
@@ -146,7 +146,7 @@
         {
           "name": "Arctic White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "80042"
           ],
           "eans": [
@@ -156,7 +156,7 @@
         {
           "name": "Light Grey",
           "hex": "D7D7D7",
-          "codes": [
+          "sku": [
             "80115"
           ],
           "eans": [
@@ -166,7 +166,7 @@
         {
           "name": "Ivory Beige",
           "hex": "E6D2B5",
-          "codes": [
+          "sku": [
             "80006"
           ],
           "eans": [
@@ -176,7 +176,7 @@
         {
           "name": "Bahama Yellow",
           "hex": "F6D32D",
-          "codes": [
+          "sku": [
             "80020"
           ],
           "eans": [
@@ -186,7 +186,7 @@
         {
           "name": "Dahlia Yellow",
           "hex": "F39C12",
-          "codes": [
+          "sku": [
             "80841"
           ],
           "eans": [
@@ -196,7 +196,7 @@
         {
           "name": "Lion Orange",
           "hex": "FFF610",
-          "codes": [
+          "sku": [
             "80008"
           ],
           "eans": [
@@ -206,7 +206,7 @@
         {
           "name": "Carrot Orange",
           "hex": "E35B0E",
-          "codes": [
+          "sku": [
             "80040"
           ],
           "eans": [
@@ -220,7 +220,7 @@
         {
           "name": "Fox Orange",
           "hex": "E66100",
-          "codes": [
+          "sku": [
             "80842"
           ],
           "eans": [
@@ -230,7 +230,7 @@
         {
           "name": "True Red",
           "hex": "c74038",
-          "codes": [
+          "sku": [
             "80843"
           ],
           "eans": [
@@ -240,7 +240,7 @@
         {
           "name": "Bloody Red",
           "hex": "CC0000",
-          "codes": [
+          "sku": [
             "80114"
           ],
           "eans": [
@@ -250,7 +250,7 @@
         {
           "name": "Dragon Red",
           "hex": "B50000",
-          "codes": [
+          "sku": [
             "80003"
           ],
           "eans": [
@@ -260,7 +260,7 @@
         {
           "name": "Cherry Red",
           "hex": "A00020",
-          "codes": [
+          "sku": [
             "80844"
           ],
           "eans": [
@@ -270,7 +270,7 @@
         {
           "name": "Magenta",
           "hex": "C71585",
-          "codes": [
+          "sku": [
             "80009"
           ],
           "eans": [
@@ -280,7 +280,7 @@
         {
           "name": "Pink Panther",
           "hex": "FA3E90",
-          "codes": [
+          "sku": [
             "80039"
           ],
           "eans": [
@@ -290,7 +290,7 @@
         {
           "name": "Signal Violet",
           "hex": "A349A4",
-          "codes": [
+          "sku": [
             "80849"
           ],
           "eans": [
@@ -304,7 +304,7 @@
         {
           "name": "Royal Blue",
           "hex": "8B008B",
-          "codes": [
+          "sku": [
             "80848"
           ],
           "eans": [
@@ -314,7 +314,7 @@
         {
           "name": "Navy Blue",
           "hex": "4B0082",
-          "codes": [
+          "sku": [
             "80043"
           ],
           "eans": [
@@ -324,7 +324,7 @@
         {
           "name": "Pigeon Blue",
           "hex": "003366",
-          "codes": [
+          "sku": [
             "80837"
           ],
           "eans": [
@@ -334,7 +334,7 @@
         {
           "name": "Pacific Blue",
           "hex": "6A7BA2",
-          "codes": [
+          "sku": [
             "80016"
           ],
           "eans": [
@@ -344,7 +344,7 @@
         {
           "name": "Baby Blue",
           "hex": "3C89DD",
-          "codes": [
+          "sku": [
             "80847"
           ],
           "eans": [
@@ -354,7 +354,7 @@
         {
           "name": "Blue Lagoon",
           "hex": "008080",
-          "codes": [
+          "sku": [
             "80048"
           ],
           "eans": [
@@ -364,7 +364,7 @@
         {
           "name": "Pastel Turquoise",
           "hex": "40E0D0",
-          "codes": [
+          "sku": [
             "80047"
           ],
           "eans": [
@@ -374,7 +374,7 @@
         {
           "name": "Caribbean Blue",
           "hex": "375667",
-          "codes": [
+          "sku": [
             "80275"
           ],
           "eans": [
@@ -384,7 +384,7 @@
         {
           "name": "Chrysocolla Green",
           "hex": "008B8B",
-          "codes": [
+          "sku": [
             "80846"
           ],
           "eans": [
@@ -394,7 +394,7 @@
         {
           "name": "Flipflop Green",
           "hex": "228B22",
-          "codes": [
+          "sku": [
             "80896"
           ],
           "eans": [
@@ -404,7 +404,7 @@
         {
           "name": "Forest Green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "80004"
           ],
           "eans": [
@@ -414,7 +414,7 @@
         {
           "name": "Oregano Green",
           "hex": "006400",
-          "codes": [
+          "sku": [
             "80845"
           ],
           "eans": [
@@ -428,7 +428,7 @@
         {
           "name": "Lime Green",
           "hex": "94DE13",
-          "codes": [
+          "sku": [
             "80014"
           ],
           "eans": [
@@ -442,7 +442,7 @@
         {
           "name": "Military Khaki",
           "hex": "6B4F3F",
-          "codes": [
+          "sku": [
             "80046"
           ],
           "eans": [
@@ -452,7 +452,7 @@
         {
           "name": "Pearl Gold",
           "hex": "d7a655",
-          "codes": [
+          "sku": [
             "80044"
           ],
           "eans": [
@@ -462,7 +462,7 @@
         {
           "name": "Golden Line",
           "hex": "C49E4B",
-          "codes": [
+          "sku": [
             "80005"
           ],
           "eans": [
@@ -472,7 +472,7 @@
         {
           "name": "Rust Copper",
           "hex": "8B4513",
-          "codes": [
+          "sku": [
             "80013"
           ],
           "eans": [
@@ -482,7 +482,7 @@
         {
           "name": "Pearl Bronze",
           "hex": "674c30",
-          "codes": [
+          "sku": [
             "80041"
           ],
           "eans": [
@@ -492,7 +492,7 @@
         {
           "name": "Old Gold",
           "hex": "988856",
-          "codes": [
+          "sku": [
             "80850"
           ],
           "eans": [
@@ -502,7 +502,7 @@
         {
           "name": "Chocolate Brown",
           "hex": "4B2E2E",
-          "codes": [
+          "sku": [
             "80001"
           ],
           "eans": [
@@ -512,7 +512,7 @@
         {
           "name": "Wizard Charcoal",
           "hex": "443f44",
-          "codes": [
+          "sku": [
             "80580"
           ],
           "eans": [
@@ -522,7 +522,7 @@
         {
           "name": "Wizard Green",
           "hex": "464335",
-          "codes": [
+          "sku": [
             "80579"
           ],
           "eans": [
@@ -532,7 +532,7 @@
         {
           "name": "Wizard Indigo",
           "hex": "30302f",
-          "codes": [
+          "sku": [
             "80581"
           ],
           "eans": [
@@ -542,7 +542,7 @@
         {
           "name": "Silver Star",
           "hex": "8D8F91",
-          "codes": [
+          "sku": [
             "80015"
           ],
           "eans": [
@@ -552,7 +552,7 @@
         {
           "name": "Dark Grey",
           "hex": "555D61",
-          "codes": [
+          "sku": [
             "80045"
           ],
           "eans": [
@@ -562,7 +562,7 @@
         {
           "name": "Anthracite Grey",
           "hex": "45494c",
-          "codes": [
+          "sku": [
             "80690"
           ],
           "eans": [
@@ -572,7 +572,7 @@
         {
           "name": "Pearl Grey",
           "hex": "7D7F7D",
-          "codes": [
+          "sku": [
             "80851"
           ],
           "eans": [
@@ -582,7 +582,7 @@
         {
           "name": "Deep Black",
           "hex": "1C1C1C",
-          "codes": [
+          "sku": [
             "80002"
           ],
           "eans": [
@@ -681,7 +681,7 @@
         {
           "name": "arctic white",
           "hex": "f6f6f6",
-          "codes": [
+          "sku": [
             "80113"
           ],
           "eans": [
@@ -691,7 +691,7 @@
         {
           "name": "polar white",
           "hex": "f4f4f4",
-          "codes": [
+          "sku": [
             "80102"
           ],
           "eans": [
@@ -701,7 +701,7 @@
         {
           "name": "light grey",
           "hex": "d7d7d7",
-          "codes": [
+          "sku": [
             "80834"
           ],
           "eans": [
@@ -711,7 +711,7 @@
         {
           "name": "ivory beige",
           "hex": "e6d2b5",
-          "codes": [
+          "sku": [
             "80421"
           ],
           "eans": [
@@ -721,7 +721,7 @@
         {
           "name": "coral",
           "hex": "e1d2b9",
-          "codes": [
+          "sku": [
             "80099"
           ],
           "eans": [
@@ -731,7 +731,7 @@
         {
           "name": "bahama yellow",
           "hex": "f6d32d",
-          "codes": [
+          "sku": [
             "80107"
           ],
           "eans": [
@@ -741,7 +741,7 @@
         {
           "name": "lion orange",
           "hex": "fff610",
-          "codes": [
+          "sku": [
             "80101"
           ],
           "eans": [
@@ -751,7 +751,7 @@
         {
           "name": "carrot orange",
           "hex": "e35b0e",
-          "codes": [
+          "sku": [
             "80130"
           ],
           "eans": [
@@ -761,7 +761,7 @@
         {
           "name": "bloody red",
           "hex": "cc0000",
-          "codes": [
+          "sku": [
             "80112"
           ],
           "eans": [
@@ -771,7 +771,7 @@
         {
           "name": "dragon red",
           "hex": "b50000",
-          "codes": [
+          "sku": [
             "80133"
           ],
           "eans": [
@@ -781,7 +781,7 @@
         {
           "name": "magenta",
           "hex": "c71585",
-          "codes": [
+          "sku": [
             "80134"
           ],
           "eans": [
@@ -791,7 +791,7 @@
         {
           "name": "pink panther",
           "hex": "fa3e90",
-          "codes": [
+          "sku": [
             "80422"
           ],
           "eans": [
@@ -801,7 +801,7 @@
         {
           "name": "lavender violet",
           "hex": "9677a4",
-          "codes": [
+          "sku": [
             "80135"
           ],
           "eans": [
@@ -811,7 +811,7 @@
         {
           "name": "navy blue",
           "hex": "8b008b",
-          "codes": [
+          "sku": [
             "80108"
           ],
           "eans": [
@@ -821,7 +821,7 @@
         {
           "name": "pacific blue",
           "hex": "003366",
-          "codes": [
+          "sku": [
             "80106"
           ],
           "eans": [
@@ -831,7 +831,7 @@
         {
           "name": "blue lagoon",
           "hex": "0072b2",
-          "codes": [
+          "sku": [
             "80137"
           ],
           "eans": [
@@ -841,7 +841,7 @@
         {
           "name": "pastel turquoise",
           "hex": "40e0d0",
-          "codes": [
+          "sku": [
             "80136"
           ],
           "eans": [
@@ -851,7 +851,7 @@
         {
           "name": "forest green",
           "hex": "228b22",
-          "codes": [
+          "sku": [
             "80100"
           ],
           "eans": [
@@ -861,7 +861,7 @@
         {
           "name": "lime green",
           "hex": "94de33",
-          "codes": [
+          "sku": [
             "80104"
           ],
           "eans": [
@@ -871,7 +871,7 @@
         {
           "name": "military khaki",
           "hex": "6b4f3f",
-          "codes": [
+          "sku": [
             "80138"
           ],
           "eans": [
@@ -881,7 +881,7 @@
         {
           "name": "pearl bronze",
           "hex": "674c30",
-          "codes": [
+          "sku": [
             "80111"
           ],
           "eans": [
@@ -891,7 +891,7 @@
         {
           "name": "chocolate brown",
           "hex": "4b2e2e",
-          "codes": [
+          "sku": [
             "80420"
           ],
           "eans": [
@@ -901,7 +901,7 @@
         {
           "name": "rust copper",
           "hex": "8b4513",
-          "codes": [
+          "sku": [
             "80103"
           ],
           "eans": [
@@ -911,7 +911,7 @@
         {
           "name": "pearl gold",
           "hex": "d7a655",
-          "codes": [
+          "sku": [
             "80110"
           ],
           "eans": [
@@ -921,7 +921,7 @@
         {
           "name": "silver star",
           "hex": "656968",
-          "codes": [
+          "sku": [
             "80105"
           ],
           "eans": [
@@ -931,7 +931,7 @@
         {
           "name": "dark grey",
           "hex": "555d61",
-          "codes": [
+          "sku": [
             "80109"
           ],
           "eans": [
@@ -941,7 +941,7 @@
         {
           "name": "deep black",
           "hex": "1c1c1c",
-          "codes": [
+          "sku": [
             "80098"
           ],
           "eans": [
@@ -1049,7 +1049,7 @@
         {
           "name": "Dark Blue",
           "hex": "3E4F7D",
-          "codes": [
+          "sku": [
             "80347"
           ],
           "eans": [
@@ -1059,7 +1059,7 @@
         {
           "name": "Natural",
           "hex": "F1E9D4",
-          "codes": [
+          "sku": [
             "80346"
           ],
           "eans": [
@@ -1069,7 +1069,7 @@
         {
           "name": "Obsidian Black",
           "hex": "111419",
-          "codes": [
+          "sku": [
             "80348"
           ],
           "eans": [
@@ -1079,7 +1079,7 @@
         {
           "name": "Pure Green",
           "hex": "6AB012",
-          "codes": [
+          "sku": [
             "80352"
           ],
           "eans": [
@@ -1089,7 +1089,7 @@
         {
           "name": "Pure White",
           "hex": "DCD9D4",
-          "codes": [
+          "sku": [
             "80349"
           ],
           "eans": [
@@ -1099,7 +1099,7 @@
         {
           "name": "Silver",
           "hex": "A7A3A0",
-          "codes": [
+          "sku": [
             "80350"
           ],
           "eans": [
@@ -1109,7 +1109,7 @@
         {
           "name": "Traffic Red",
           "hex": "E23235",
-          "codes": [
+          "sku": [
             "80351"
           ],
           "eans": [
@@ -1401,7 +1401,7 @@
         {
           "name": "Bloody Red",
           "hex": "F41029",
-          "codes": [
+          "sku": [
             "80300"
           ],
           "eans": [
@@ -1411,7 +1411,7 @@
         {
           "name": "Brown Red",
           "hex": "550A0E",
-          "codes": [
+          "sku": [
             "80852"
           ],
           "eans": [
@@ -1421,7 +1421,7 @@
         {
           "name": "Dark Grey",
           "hex": "3F494B",
-          "codes": [
+          "sku": [
             "80301"
           ],
           "eans": [
@@ -1431,7 +1431,7 @@
         {
           "name": "Deep Black",
           "hex": "2C2D2F",
-          "codes": [
+          "sku": [
             "80302"
           ],
           "eans": [
@@ -1441,7 +1441,7 @@
         {
           "name": "Forest Green",
           "hex": "008E59",
-          "codes": [
+          "sku": [
             "80532"
           ],
           "eans": [
@@ -1451,7 +1451,7 @@
         {
           "name": "Lime Green",
           "hex": "90DF62",
-          "codes": [
+          "sku": [
             "80303"
           ],
           "eans": [
@@ -1461,7 +1461,7 @@
         {
           "name": "Lion Orange",
           "hex": "E04A15",
-          "codes": [
+          "sku": [
             "80304"
           ],
           "eans": [
@@ -1471,7 +1471,7 @@
         {
           "name": "Natural",
           "hex": "F5EDDA",
-          "codes": [
+          "sku": [
             "80305"
           ],
           "eans": [
@@ -1481,7 +1481,7 @@
         {
           "name": "Navy Blue",
           "hex": "003A85",
-          "codes": [
+          "sku": [
             "80306"
           ],
           "eans": [
@@ -1491,7 +1491,7 @@
         {
           "name": "Pacific Blue",
           "hex": "0080BE",
-          "codes": [
+          "sku": [
             "80533"
           ],
           "eans": [
@@ -1501,7 +1501,7 @@
         {
           "name": "Polar White",
           "hex": "F6F6F6",
-          "codes": [
+          "sku": [
             "80307"
           ],
           "eans": [
@@ -1511,7 +1511,7 @@
         {
           "name": "Silver Star",
           "hex": "A9AFAB",
-          "codes": [
+          "sku": [
             "80308"
           ],
           "eans": [
@@ -1521,7 +1521,7 @@
         {
           "name": "Traffic Yellow",
           "hex": "FBDB28",
-          "codes": [
+          "sku": [
             "80509"
           ],
           "eans": [
@@ -2564,7 +2564,7 @@
         {
           "name": "Chocolate Brown",
           "hex": "611A1F",
-          "codes": [
+          "sku": [
             "80598"
           ],
           "eans": [
@@ -2574,7 +2574,7 @@
         {
           "name": "Mint Green",
           "hex": "06924D",
-          "codes": [
+          "sku": [
             "80597"
           ],
           "eans": [
@@ -2585,7 +2585,7 @@
           "name": "Transparent Blue",
           "hex": "0066D9",
           "translucent": true,
-          "codes": [
+          "sku": [
             "80052"
           ],
           "eans": [
@@ -2596,7 +2596,7 @@
           "name": "Transparent Orange",
           "hex": "FF7A33",
           "translucent": true,
-          "codes": [
+          "sku": [
             "80051"
           ],
           "eans": [
@@ -2607,7 +2607,7 @@
           "name": "Transparent Yellow",
           "hex": "FADB24",
           "translucent": true,
-          "codes": [
+          "sku": [
             "80049"
           ],
           "eans": [
@@ -2617,7 +2617,7 @@
         {
           "name": "Turquoise Blue",
           "hex": "40E0D0",
-          "codes": [
+          "sku": [
             "80601"
           ],
           "eans": [
@@ -3276,7 +3276,7 @@
         {
           "name": "Arctic White",
           "hex": "E1EBED",
-          "codes": [
+          "sku": [
             "80057"
           ],
           "eans": [
@@ -3286,7 +3286,7 @@
         {
           "name": "Beige",
           "hex": "EAC993",
-          "codes": [
+          "sku": [
             "80599"
           ],
           "eans": [
@@ -3296,7 +3296,7 @@
         {
           "name": "Bloody Red",
           "hex": "B8040D",
-          "codes": [
+          "sku": [
             "80059"
           ],
           "eans": [
@@ -3306,7 +3306,7 @@
         {
           "name": "Dark Grey",
           "hex": "97A29E",
-          "codes": [
+          "sku": [
             "80310"
           ],
           "eans": [
@@ -3316,7 +3316,7 @@
         {
           "name": "Deep Black",
           "hex": "232426",
-          "codes": [
+          "sku": [
             "80056"
           ],
           "eans": [
@@ -3326,7 +3326,7 @@
         {
           "name": "Glassy",
           "hex": "C8D1D6",
-          "codes": [
+          "sku": [
             "80054"
           ],
           "eans": [
@@ -3336,7 +3336,7 @@
         {
           "name": "Iceland Blue",
           "hex": "BFDFEA",
-          "codes": [
+          "sku": [
             "80733"
           ],
           "eans": [
@@ -3346,7 +3346,7 @@
         {
           "name": "Light Grey",
           "hex": "CED0CB",
-          "codes": [
+          "sku": [
             "80600"
           ],
           "eans": [
@@ -3356,7 +3356,7 @@
         {
           "name": "Lime Green",
           "hex": "B3F205",
-          "codes": [
+          "sku": [
             "80131"
           ],
           "eans": [
@@ -3366,7 +3366,7 @@
         {
           "name": "Lion Orange",
           "hex": "FFA010",
-          "codes": [
+          "sku": [
             "80058"
           ],
           "eans": [
@@ -3376,7 +3376,7 @@
         {
           "name": "Navy Blue",
           "hex": "063682",
-          "codes": [
+          "sku": [
             "80309"
           ],
           "eans": [
@@ -3386,7 +3386,7 @@
         {
           "name": "Olive Green",
           "hex": "4C543F",
-          "codes": [
+          "sku": [
             "80603"
           ],
           "eans": [
@@ -3396,7 +3396,7 @@
         {
           "name": "Pacific Blue",
           "hex": "0085CE",
-          "codes": [
+          "sku": [
             "80061"
           ],
           "eans": [
@@ -3406,7 +3406,7 @@
         {
           "name": "Pearl Gold",
           "hex": "775B36",
-          "codes": [
+          "sku": [
             "80602"
           ],
           "eans": [
@@ -3416,7 +3416,7 @@
         {
           "name": "Pink",
           "hex": "D10576",
-          "codes": [
+          "sku": [
             "80539"
           ],
           "eans": [
@@ -3426,7 +3426,7 @@
         {
           "name": "Signal Yellow",
           "hex": "FAB704",
-          "codes": [
+          "sku": [
             "80604"
           ],
           "eans": [
@@ -3436,7 +3436,7 @@
         {
           "name": "Silver Star",
           "hex": "B8B6B7",
-          "codes": [
+          "sku": [
             "80062"
           ],
           "eans": [
@@ -3447,7 +3447,7 @@
           "name": "Transparent Black",
           "hex": "000002",
           "translucent": true,
-          "codes": [
+          "sku": [
             "80473"
           ],
           "eans": [
@@ -3458,7 +3458,7 @@
           "name": "Transparent Red",
           "hex": "460104",
           "translucent": true,
-          "codes": [
+          "sku": [
             "80050"
           ],
           "eans": [

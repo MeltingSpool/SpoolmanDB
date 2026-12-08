@@ -27,7 +27,7 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "B0DWMZWY52"
           ]
         },
@@ -104,28 +104,28 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "B0CZRYHW7M"
           ]
         },
         {
           "name": "Dark Green Bronze",
           "hex": "4a5d23",
-          "codes": [
+          "sku": [
             "B0CZRZ3B98"
           ]
         },
         {
           "name": "Pink",
           "hex": "ff69b4",
-          "codes": [
+          "sku": [
             "B0CZRZ58V3"
           ]
         },
         {
           "name": "Royal Blue",
           "hex": "4169e1",
-          "codes": [
+          "sku": [
             "B0CZRXG6JV"
           ]
         },
@@ -210,7 +210,7 @@
             "8b00ff"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "B0FRXFTGW9"
           ]
         }
@@ -247,7 +247,7 @@
             "000000"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "B0DWMJPP6Z"
           ]
         },
@@ -259,7 +259,7 @@
             "008000"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "B0DWMKFQ32"
           ]
         },
@@ -271,7 +271,7 @@
             "800080"
           ],
           "multi_color_direction": "longitudinal",
-          "codes": [
+          "sku": [
             "B0DWMLM9SH"
           ]
         },
@@ -307,35 +307,35 @@
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "codes": [
+          "sku": [
             "B0CZRY989T"
           ]
         },
         {
           "name": "Clear",
           "hex": "ffffff",
-          "codes": [
+          "sku": [
             "B0CZRXVFMN"
           ]
         },
         {
           "name": "Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "B0DWN6QD18"
           ]
         },
         {
           "name": "Red",
           "hex": "c41e2a",
-          "codes": [
+          "sku": [
             "B0DWN8M7YC"
           ]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "codes": [
+          "sku": [
             "B0CZRY2B8F"
           ]
         },

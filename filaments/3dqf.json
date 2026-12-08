@@ -45,7 +45,7 @@
         {
           "name": "Jet Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA-009",
             "PLA-009-R",
             "PLA-009-2",
@@ -83,7 +83,7 @@
         {
           "name": "Deep Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PLA-Plus-009"
           ]
         }
@@ -128,7 +128,7 @@
         {
           "name": "Shadow Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "PETG-009",
             "PETG-009-R",
             "PETG-009-2.6",
@@ -148,7 +148,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -168,7 +168,7 @@
         {
           "name": "Stirling Silver",
           "hex": "C0C0C0",
-          "codes": [
+          "sku": [
             "PETG-051",
             "PETG-051-R"
           ]
@@ -176,7 +176,7 @@
         {
           "name": "Nikita Power Tool Blue",
           "hex": "0000FF",
-          "codes": [
+          "sku": [
             "PETG-050",
             "PETG-050-R"
           ]
@@ -194,7 +194,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         },
         {
           "weight": 2600,
@@ -218,7 +218,7 @@
         {
           "name": "DeFAULT Power Tool Yellow",
           "hex": "FFFF00",
-          "codes": [
+          "sku": [
             "PETG-049",
             "PETG-049-R",
             "PETG-049-2.6"
@@ -253,7 +253,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "ABS-009",
             "ABS-009-41"
           ]
@@ -672,7 +672,7 @@
         },
         {
           "weight": 1000,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [

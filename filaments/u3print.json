@@ -25,42 +25,42 @@
         {
           "name": "Green",
           "hex": "2e7d32",
-          "codes": [
+          "sku": [
             "2148-03"
           ]
         },
         {
           "name": "Yellow",
           "hex": "f2c037",
-          "codes": [
+          "sku": [
             "2160-03"
           ]
         },
         {
           "name": "Gold",
           "hex": "d5a82e",
-          "codes": [
+          "sku": [
             "2159-03"
           ]
         },
         {
           "name": "Red",
           "hex": "c62828",
-          "codes": [
+          "sku": [
             "2161-03"
           ]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "codes": [
+          "sku": [
             "2162-03"
           ]
         },
         {
           "name": "Dark Green",
           "hex": "1f5d32",
-          "codes": [
+          "sku": [
             "2158-03"
           ]
         }

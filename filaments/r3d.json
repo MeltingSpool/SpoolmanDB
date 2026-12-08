@@ -1761,8 +1761,7 @@
       "density": 1.28,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_type": "unknow"
+          "weight": 1000.0
         }
       ],
       "diameters": [

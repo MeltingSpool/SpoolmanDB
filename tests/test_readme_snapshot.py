@@ -10,7 +10,6 @@ from scripts.readme_snapshot import (
     collect_snapshot,
     expected_readme,
     render_snapshot,
-    replace_published_records,
     replace_snapshot_block,
     snapshot_is_current,
 )
@@ -42,7 +41,7 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
                         {"weight": 1000, "spool_type": "plastic"},
                         {"weight": 500},
                         {"weight": 250, "spool_type": None},
-                        {"weight": 100, "is_refill": True},
+                        {"weight": 100, "spool_type": "refill"},
                         {"weight": 750, "spool_type": "refill"},
                     ],
                     "diameters": [1.75, 2.85],
@@ -50,14 +49,13 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
                         {
                             "name": "Black",
                             "hex": "000000",
-                            "codes": ["CODE-1", "PLATFORM-2"],
-                            "eans": ["12345678"],
-                            "eans_refill": ["1234567890123"],
+                            "sku": ["CODE-1", "PLATFORM-2"],
+                            "eans": ["12345678", "1234567890123"],
                         },
                         {
                             "name": "White",
                             "hex": "FFFFFF",
-                            "codes": ["CODE-3"],
+                            "sku": ["CODE-3"],
                         },
                     ],
                     "country_of_origin": "CN",
@@ -97,17 +95,14 @@ def test_collect_snapshot_counts_source_and_compiled_metrics(tmp_path):
     assert snapshot.country_of_origin == 2
     assert snapshot.tds_links == 1
     assert snapshot.sds_links == 1
-    assert snapshot.product_codes == 3
+    assert snapshot.sku_entries == 3
     assert snapshot.ean_gtins == 2
-    assert snapshot.effective_refills == 2
     assert snapshot.spool_counts == {
         "plastic": 1,
         "cardboard": 1,
         "metal": 0,
-        "refill": 1,
-        "unknow": 0,
-        "null": 1,
-        "omitted": 2,
+        "refill": 2,
+        "null": 2,
     }
 
 
@@ -126,6 +121,7 @@ def test_replace_snapshot_block_preserves_crlf(tmp_path):
     updated = replace_snapshot_block(readme, render_snapshot(snapshot))
 
     assert "stale" not in updated
+    assert "- **Published records**: 0" in updated
     assert "| Manufacturer source files | 1 |" in updated
     assert "\n" not in updated.replace("\r\n", "")
 
@@ -143,26 +139,6 @@ def test_replace_snapshot_block_uses_marker_line_ending(tmp_path):
 
     generated = updated.split(SNAPSHOT_END, maxsplit=1)[0]
     assert "\r" not in generated
-
-
-def test_replace_published_records_preserves_line_ending():
-    readme = "# Test\r\n\r\n* **Published records**: 12\r\n"
-
-    updated = replace_published_records(readme, 12345)
-
-    assert updated == "# Test\r\n\r\n* **Published records**: 12,345\r\n"
-
-
-@pytest.mark.parametrize(
-    "readme",
-    (
-        "# no published count\n",
-        "* **Published records**: 1\n* **Published records**: 2\n",
-    ),
-)
-def test_replace_published_records_requires_exactly_one_line(readme):
-    with pytest.raises(SnapshotError, match="exactly one"):
-        replace_published_records(readme, 1)
 
 
 @pytest.mark.parametrize(

@@ -8,7 +8,7 @@
       "weights": [
         {
           "weight": 700,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -20,14 +20,14 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DP200PWH-RQ"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "3DP200PBK-RQ"
           ]
         },
@@ -70,7 +70,7 @@
       "weights": [
         {
           "weight": 600,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -82,7 +82,7 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "3DP200AWH-RQ"
           ]
         },
@@ -121,7 +121,7 @@
       "weights": [
         {
           "weight": 1500,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -149,7 +149,7 @@
       "weights": [
         {
           "weight": 500,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
@@ -161,14 +161,14 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "codes": [
+          "sku": [
             "REF3DPFWH-R"
           ]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "codes": [
+          "sku": [
             "REF3DPFBK-R"
           ]
         },
@@ -198,7 +198,7 @@
       "weights": [
         {
           "weight": 500,
-          "is_refill": true
+          "spool_type": "refill"
         }
       ],
       "diameters": [
