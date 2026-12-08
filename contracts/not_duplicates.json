@@ -9,15 +9,6 @@
       "reason": "Owner decision OV083: TPU Gray/Grey are NOT duplicate; distinct HEX values {\"overture_tpu-95a_gray_1000_175_c\": \"9F9F9F\", \"overture_tpu-95a_grey_1000_175_c\": \"E2E7E9\"}. Exact owner-reviewed swatch evidence; no general HEX identity rule. IDs updated after the name cleanup and the TPU-95A reclassification.",
       "ref": "docs/audits/2026-10-04-overture-owner-closure.json",
       "source": "8925b25a53388b569033b97ad10e74ceb648cd2b"
-    },
-    "dup-e0f2b5bb70a55cde2808aa8d306aebc41ce73fcbf0dc7fe9b51813f39bb056a5": {
-      "ids": [
-        "inland_pla_blue_1000_175_p",
-        "inland_pla_inlandblue_1000_175_p"
-      ],
-      "reason": "Donkie/SpoolmanDB lists Blue (0000FF) and Inland Blue (0AC0F5) as separate PLA colours.",
-      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/inland.json",
-      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550"
     }
   }
 }
