@@ -7,13 +7,7 @@
       "density": 1.04,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
+          "weight": 800.0
         }
       ],
       "diameters": [
@@ -23,8 +17,14 @@
       "bed_temp": 100,
       "colors": [
         {
-          "name": "Grey",
-          "hex": "BFBFC0"
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DB3E102NLS"
+          ],
+          "eans": [
+            "6974868562755"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -37,63 +37,6 @@
         95,
         110
       ]
-    },
-    {
-      "name": "High Speed {color_name}",
-      "material": "ABS",
-      "density": 1.04,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 250,
-      "bed_temp": 100,
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "country_of_origin": "UA"
-    },
-    {
-      "name": "{color_name}",
-      "material": "ABS-CF",
-      "density": 1.04,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 250,
-      "bed_temp": 100,
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "country_of_origin": "UA",
-      "fill": "carbon fiber"
     },
     {
       "name": "{color_name}",
@@ -115,8 +58,133 @@
       ],
       "colors": [
         {
+          "name": "White",
+          "hex": "FFFFFF",
+          "eans": [
+            "6974868567422"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "eans": [
+            "6974868567415"
+          ]
+        },
+        {
           "name": "Ash Gray",
-          "hex": "303030"
+          "hex": "303030",
+          "eans": [
+            "6974868567446"
+          ]
+        },
+        {
+          "name": "Gray",
+          "hex": "808080",
+          "eans": [
+            "6974868567453"
+          ]
+        },
+        {
+          "name": "Army Green",
+          "hex": "05AA3D",
+          "eans": [
+            "6974868567439"
+          ]
+        },
+        {
+          "name": "Latte",
+          "hex": "B2A080",
+          "eans": [
+            "6974868567521"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "005BD3",
+          "eans": [
+            "6974868567507"
+          ]
+        },
+        {
+          "name": "Fluorescent Blue",
+          "hex": "005BD3",
+          "eans": [
+            "6974868567590"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "005BD3",
+          "sku": [
+            "R3DS1F103NMS"
+          ],
+          "eans": [
+            "6974868567491"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "A54DCF",
+          "eans": [
+            "6974868567484"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "F61F1F",
+          "eans": [
+            "6974868567477"
+          ]
+        },
+        {
+          "name": "Fluorescent Red",
+          "hex": "F61F1F",
+          "eans": [
+            "6974868567576"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF8A00",
+          "eans": [
+            "6974868567514"
+          ]
+        },
+        {
+          "name": "Fluorescent Orange",
+          "hex": "FF8A00",
+          "eans": [
+            "6974868567583"
+          ]
+        },
+        {
+          "name": "Fluorescent Yellow",
+          "hex": "FFE500",
+          "eans": [
+            "6974868567569"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFE500",
+          "eans": [
+            "6974868567460"
+          ]
+        },
+        {
+          "name": "Mint Green",
+          "hex": "05AA3D",
+          "eans": [
+            "6974868567545"
+          ]
+        },
+        {
+          "name": "Fluorescent Green",
+          "hex": "05AA3D",
+          "eans": [
+            "6974868567552"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -132,45 +200,11 @@
     },
     {
       "name": "{color_name}",
-      "material": "PA",
-      "density": 1.52,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 260,
-      "bed_temp": 80,
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "country_of_origin": "UA"
-    },
-    {
-      "name": "{color_name}",
       "material": "PEBA",
       "density": 1.2,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
+          "weight": 800.0
         }
       ],
       "diameters": [
@@ -179,12 +213,25 @@
       "extruder_temp": 240,
       "colors": [
         {
-          "name": "Lemon green",
-          "hex": "96D35F"
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DT1F141NMS"
+          ],
+          "eans": [
+            "6931677312179"
+          ]
         },
         {
-          "name": "Matcha brown",
-          "hex": "7A4A00"
+          "name": "Translucent Fluorescent Orange",
+          "hex": "FF8A00",
+          "translucent": true,
+          "sku": [
+            "R3DT1F150NMS"
+          ],
+          "eans": [
+            "6931677312490"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -197,34 +244,6 @@
         35,
         65
       ]
-    },
-    {
-      "name": "Fluorescent {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 80,
-      "colors": [
-        {
-          "name": "Fluorescent Green",
-          "hex": "00B473"
-        }
-      ],
-      "country_of_origin": "UA"
     },
     {
       "name": "High Speed {color_name}",
@@ -249,15 +268,23 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "RED",
-          "hex": "FF0000"
+          "hex": "000000",
+          "sku": [
+            "R3DC1A102NHS"
+          ],
+          "eans": [
+            "6974868565923"
+          ]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DC1A101NHS"
+          ],
+          "eans": [
+            "6974868565916"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -295,23 +322,44 @@
       "colors": [
         {
           "name": "Granite",
-          "hex": "F2F2F2"
+          "hex": "F2F2F2",
+          "sku": [
+            "R3DC1F106MBL"
+          ],
+          "eans": [
+            "6931677303122"
+          ]
         },
         {
-          "name": "Light Blue",
-          "hex": "A8FFFF"
+          "name": "Cement Ash",
+          "hex": "ACA5A5",
+          "sku": [
+            "R3DC1F101MBL"
+          ],
+          "eans": [
+            "6931677303078"
+          ]
         },
         {
-          "name": "Light Green",
-          "hex": "A8FFC8"
+          "name": "Brick Red",
+          "hex": "B63507",
+          "sku": [
+            "R3DC1F102MBL"
+          ],
+          "eans": [
+            "6931677303085"
+          ]
         },
         {
-          "name": "Light Purple",
-          "hex": "E0BFFF"
-        },
-        {
-          "name": "Milk Coffee",
-          "hex": "F9F2FF"
+          "name": "Marble",
+          "display_name": "Marble",
+          "hex": "E9ECEC",
+          "sku": [
+            "R3DC1F134NLS"
+          ],
+          "eans": [
+            "6974868567118"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -347,116 +395,64 @@
       "finish": "matte",
       "colors": [
         {
-          "name": "Apricot Pollen",
-          "hex": "F8D7E4"
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DC1F110MLS"
+          ],
+          "eans": [
+            "6931677306765"
+          ]
         },
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Bronze Gold",
-          "hex": "9B693C"
-        },
-        {
-          "name": "Brown",
-          "hex": "7A493E"
-        },
-        {
-          "name": "Chinese Red",
-          "hex": "E53C34"
-        },
-        {
-          "name": "Dark Navy Blue",
-          "hex": "00204D"
-        },
-        {
-          "name": "Fresh Green",
-          "hex": "91B87E"
-        },
-        {
-          "name": "Glacier Blue",
-          "hex": "AFE3EB"
-        },
-        {
-          "name": "Gun Gray",
-          "hex": "383F41"
-        },
-        {
-          "name": "Haze Blue",
-          "hex": "7F939F"
+          "name": "Gunmetal Gray",
+          "hex": "383F41",
+          "sku": [
+            "R3DC1F111MLS"
+          ],
+          "eans": [
+            "6931677309704"
+          ]
         },
         {
           "name": "Khaki",
-          "hex": "AC946A"
-        },
-        {
-          "name": "Light Gray",
-          "hex": "969392"
-        },
-        {
-          "name": "Light Purple",
-          "hex": "D3B7D7"
-        },
-        {
-          "name": "Light Sky Blue",
-          "hex": "D1DDEE"
-        },
-        {
-          "name": "Military Green",
-          "hex": "44543A"
-        },
-        {
-          "name": "Milky Apricot Yellow",
-          "hex": "DCBB93"
-        },
-        {
-          "name": "Oatmeal White",
-          "hex": "B2A19C"
-        },
-        {
-          "name": "Olive Green",
-          "hex": "355627"
-        },
-        {
-          "name": "Red Wine",
-          "hex": "5B2E2F"
-        },
-        {
-          "name": "Sky Blue",
-          "hex": "5DAAD8"
-        },
-        {
-          "name": "Snow Waxy Skin",
-          "hex": "D8BDAA"
-        },
-        {
-          "name": "Soft Skin",
-          "hex": "E5D2BF"
-        },
-        {
-          "name": "Warm Gray",
-          "hex": "B7ADA5"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "White Green",
-          "hex": "CDECE8"
+          "hex": "AC946A",
+          "sku": [
+            "R3DC1F114MLS"
+          ],
+          "eans": [
+            "6931677309735"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "F8EF45"
+          "hex": "F8EF45",
+          "sku": [
+            "R3DC1F106MLS"
+          ],
+          "eans": [
+            "6931677306727"
+          ]
         },
         {
-          "name": "Yellow Orange",
-          "hex": "DF7E4B"
+          "name": "Dark Navy Blue",
+          "hex": "00204D",
+          "sku": [
+            "R3DC1F123MLS"
+          ],
+          "eans": [
+            "6931677309827"
+          ]
         },
         {
-          "name": "Zinc Yellow",
-          "hex": "E1C739"
+          "name": "Glacier Blue",
+          "hex": "AFE3EB",
+          "sku": [
+            "R3DC1F101MLS"
+          ],
+          "eans": [
+            "6931677305119"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -492,100 +488,208 @@
       "bed_temp": 80,
       "colors": [
         {
-          "name": "Bambu Green",
-          "hex": "7BB661"
-        },
-        {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "R3DC1F101NLS"
+          ],
+          "eans": [
+            "6974868564452"
+          ]
         },
         {
-          "name": "China Red",
-          "hex": "BE3130"
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DC1F102NLS"
+          ],
+          "eans": [
+            "6974868564469"
+          ]
         },
         {
-          "name": "Chinese Red",
-          "hex": "BE3130"
+          "name": "Warm Gray",
+          "hex": "B7B8B8",
+          "sku": [
+            "R3DC1F131NLS"
+          ],
+          "eans": [
+            "6974868567088"
+          ]
         },
         {
-          "name": "Coffee Brown",
-          "hex": "4E2C2B"
+          "name": "Off White",
+          "hex": "FCF9EE",
+          "sku": [
+            "R3DC1F129NLS"
+          ],
+          "eans": [
+            "6974868567071"
+          ]
         },
         {
-          "name": "Dark Green",
-          "hex": "38571A"
+          "name": "Tangerine",
+          "hex": "F28500",
+          "sku": [
+            "R3DC1F136NLS"
+          ],
+          "eans": [
+            "6974868567125"
+          ]
         },
         {
-          "name": "DarkBlue",
-          "hex": "00008B"
+          "name": "Coffee",
+          "hex": "4E2C2B",
+          "sku": [
+            "R3DC1F113NLS"
+          ],
+          "eans": [
+            "6974868564575"
+          ]
         },
         {
-          "name": "Emerald",
-          "hex": "156B53"
+          "name": "Bambu Green",
+          "hex": "7BB661",
+          "sku": [
+            "R3DC1F127NLS"
+          ],
+          "eans": [
+            "6974868567057"
+          ]
         },
         {
-          "name": "Fish Belly White",
-          "hex": "FBFDFB"
+          "name": "Yellow",
+          "hex": "FFFF00",
+          "sku": [
+            "R3DC1F104NLS"
+          ],
+          "eans": [
+            "6974868564483"
+          ]
         },
         {
-          "name": "Gilded Gold",
-          "hex": "A78F61"
+          "name": "Purple",
+          "hex": "800080",
+          "sku": [
+            "R3DC1F106NLS"
+          ],
+          "eans": [
+            "6974868564506"
+          ]
+        },
+        {
+          "name": "Faux Wood",
+          "hex": "DABEAB",
+          "sku": [
+            "R3DC1F183NLS"
+          ],
+          "eans": [
+            "6931677302231"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "ADD8E6",
+          "sku": [
+            "R3DC1F107NLS"
+          ],
+          "eans": [
+            "6974868564513"
+          ]
+        },
+        {
+          "name": "Cream Pink",
+          "hex": "F9E1EC",
+          "sku": [
+            "R3DC1F171NLS"
+          ],
+          "eans": [
+            "6931677301975"
+          ]
+        },
+        {
+          "name": "Snowy Glow",
+          "hex": "F9F3D8",
+          "sku": [
+            "R3DC1F207NLS"
+          ],
+          "eans": [
+            "6931677307670"
+          ]
+        },
+        {
+          "name": "Latte",
+          "hex": "CDA14B",
+          "sku": [
+            "R3DC1F111NLS"
+          ],
+          "eans": [
+            "6974868564551"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "CA71BB",
+          "sku": [
+            "R3DC1F109NLS"
+          ],
+          "eans": [
+            "6974868564537"
+          ]
+        },
+        {
+          "name": "Lead Ash",
+          "hex": "AEB0B2",
+          "sku": [
+            "R3DC1F102SLS"
+          ],
+          "eans": [
+            "6974868568283"
+          ]
+        },
+        {
+          "name": "White Oak",
+          "hex": "FDF9E7",
+          "sku": [
+            "R3DC1F202NLS"
+          ],
+          "eans": [
+            "6931677303351"
+          ]
+        },
+        {
+          "name": "Blackish Green",
+          "hex": "10461F",
+          "sku": [
+            "R3DC1F139NLS"
+          ],
+          "eans": [
+            "6931677300640"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "00008B",
+          "sku": [
+            "R3DC1F108NLS"
+          ],
+          "eans": [
+            "6974868564520"
+          ]
+        },
+        {
+          "name": "Klein Blue",
+          "hex": "0250F7",
+          "sku": [
+            "R3DC1F154NLS"
+          ],
+          "eans": [
+            "6931677300497"
+          ]
         },
         {
           "name": "Gray",
           "hex": "E7EAF2"
-        },
-        {
-          "name": "Iris",
-          "hex": "4D00FF"
-        },
-        {
-          "name": "Just Purple",
-          "hex": "966CD3"
-        },
-        {
-          "name": "Latte",
-          "hex": "CDA14B"
-        },
-        {
-          "name": "Light Blue",
-          "hex": "ADD8E6"
-        },
-        {
-          "name": "Light Purple",
-          "hex": "D8BFD8"
-        },
-        {
-          "name": "Mibao White",
-          "hex": "EFEBDB"
-        },
-        {
-          "name": "Mint Green",
-          "hex": "6ED5C4"
-        },
-        {
-          "name": "Ocher",
-          "hex": "9E6443"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF7427"
-        },
-        {
-          "name": "Pastel Violet",
-          "hex": "EE82EE"
-        },
-        {
-          "name": "Peach",
-          "hex": "FEA9DB"
-        },
-        {
-          "name": "Pink",
-          "hex": "CA71BB"
-        },
-        {
-          "name": "Purple",
-          "hex": "800080"
         },
         {
           "name": "Red",
@@ -602,26 +706,6 @@
         {
           "name": "Skin",
           "hex": "FFDBAC"
-        },
-        {
-          "name": "Snow White Skin",
-          "hex": "FFF1E6"
-        },
-        {
-          "name": "Tangerine",
-          "hex": "F28500"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Wood",
-          "hex": "DABEAB"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFFF00"
         }
       ],
       "country_of_origin": "UA",
@@ -634,36 +718,6 @@
         70,
         90
       ]
-    },
-    {
-      "name": "Sparkle {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 240,
-      "bed_temp": 80,
-      "pattern": "sparkle",
-      "colors": [
-        {
-          "name": "Pink",
-          "hex": "E6649B",
-          "pattern": "sparkle"
-        }
-      ],
-      "country_of_origin": "UA"
     },
     {
       "name": "Translucent {color_name}",
@@ -688,18 +742,63 @@
       "translucent": true,
       "colors": [
         {
-          "name": "Blue",
-          "hex": "5EB4F6",
-          "translucent": true
-        },
-        {
           "name": "Clear",
           "hex": "FFFFFF",
-          "translucent": true
+          "translucent": true,
+          "sku": [
+            "R3DC1F116NLS"
+          ],
+          "eans": [
+            "6974868564605"
+          ]
         },
         {
-          "name": "Clear Grey",
-          "hex": "919191",
+          "name": "Light Powder",
+          "hex": "FDE7E7",
+          "translucent": true,
+          "sku": [
+            "R3DC1F187NLS"
+          ],
+          "eans": [
+            "6931677302279"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF8A00",
+          "translucent": true,
+          "sku": [
+            "R3DC1F119NLS"
+          ],
+          "eans": [
+            "6974868564636"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "D4EAF7",
+          "translucent": true,
+          "sku": [
+            "R3DC1F186NLS"
+          ],
+          "eans": [
+            "6931677302262"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "15843A",
+          "translucent": true,
+          "sku": [
+            "R3DC1F193NLS"
+          ],
+          "eans": [
+            "6931677303177"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "5EB4F6",
           "translucent": true
         }
       ],
@@ -715,36 +814,91 @@
       ]
     },
     {
-      "name": "Fluorescent {color_name}",
-      "material": "PLA",
-      "density": 1.24,
+      "name": "{color_name}",
+      "material": "PETG-GF",
+      "density": 1.28,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
+          "weight": 1000.0
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
+      "fill": "glass fiber",
+      "extruder_temp_range": [
+        250,
+        270
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "country_of_origin": "CN",
       "colors": [
         {
-          "name": "Green",
-          "hex": "0DC923"
+          "name": "Transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": [
+            "R3DC1F124GFS"
+          ],
+          "eans": [
+            "6931677312940"
+          ]
         },
         {
-          "name": "Yellow",
-          "hex": "FFBA4F"
+          "name": "Dark Gray",
+          "hex": "504E4E",
+          "sku": [
+            "R3DC1F123GFS"
+          ],
+          "eans": [
+            "6931677312827"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "R3DC1F110GFS"
+          ],
+          "eans": [
+            "6931677312698"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "61A6EA",
+          "sku": [
+            "R3DC1F118GFS"
+          ],
+          "eans": [
+            "6931677312773"
+          ]
+        },
+        {
+          "name": "Ivory",
+          "hex": "F0EEE6",
+          "sku": [
+            "R3DC1F112GFS"
+          ],
+          "eans": [
+            "6931677312711"
+          ]
+        },
+        {
+          "name": "Rock Gray",
+          "hex": "9CA4A5",
+          "sku": [
+            "R3DC1F122GFS"
+          ],
+          "eans": [
+            "6931677312810"
+          ]
         }
       ],
-      "country_of_origin": "UA"
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG-GF.pdf?v=1782732630"
     },
     {
       "name": "Glow {color_name}",
@@ -768,18 +922,15 @@
       "glow": true,
       "colors": [
         {
-          "name": "Neon Green",
-          "hex": "39FF14",
-          "glow": true
-        },
-        {
-          "name": "Turquoise",
-          "hexes": [
-            "A2FBF1",
-            "E5FCFF"
+          "name": "Firefly Blue",
+          "hex": "9EEAF5",
+          "glow": true,
+          "sku": [
+            "R3DA1F108YLS"
           ],
-          "multi_color_direction": "coaxial",
-          "glow": true
+          "eans": [
+            "6931677305232"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -792,109 +943,6 @@
         55,
         65
       ]
-    },
-    {
-      "name": "High Speed Marble {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 215,
-      "bed_temp": 60,
-      "pattern": "marble",
-      "colors": [
-        {
-          "name": "Marble White",
-          "hex": "BFBFC0",
-          "pattern": "marble"
-        }
-      ],
-      "country_of_origin": "UA"
-    },
-    {
-      "name": "High Speed Matte {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 215,
-      "bed_temp": 60,
-      "finish": "matte",
-      "colors": [
-        {
-          "name": "Dark blue",
-          "hex": "2826A1"
-        },
-        {
-          "name": "MAtte Navy Blue",
-          "hex": "384571"
-        }
-      ],
-      "country_of_origin": "UA"
-    },
-    {
-      "name": "Magic {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
-      "colors": [
-        {
-          "name": "Black-Red",
-          "hexes": [
-            "000000",
-            "FF0000"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Silver Lavender",
-          "hexes": [
-            "9EB5F6",
-            "3556BE"
-          ],
-          "multi_color_direction": "coaxial"
-        }
-      ],
-      "country_of_origin": "UA"
     },
     {
       "name": "Marble {color_name}",
@@ -918,8 +966,25 @@
       "pattern": "marble",
       "colors": [
         {
-          "name": "Blue-grey",
-          "hex": "3FABA9"
+          "name": "Marble",
+          "display_name": "Marble",
+          "hex": "E9ECEC",
+          "sku": [
+            "R3DA1F101MBS"
+          ],
+          "eans": [
+            "6931677317655"
+          ]
+        },
+        {
+          "name": "Brick Red",
+          "hex": "B63507",
+          "sku": [
+            "R3DA1F102MBL"
+          ],
+          "eans": [
+            "6931677303009"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -955,104 +1020,403 @@
       "finish": "matte",
       "colors": [
         {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "R3DA1F116MLS"
+          ],
+          "eans": [
+            "6974868564100"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1F122MLS"
+          ],
+          "eans": [
+            "6974868564117"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "BEC2C6",
+          "sku": [
+            "R3DA1F123MLS"
+          ],
+          "eans": [
+            "6974868564124"
+          ]
+        },
+        {
+          "name": "Carbon Black",
+          "hex": "000000",
+          "sku": [
+            "R3DA1F176MLS"
+          ],
+          "eans": [
+            "6931677306680"
+          ]
+        },
+        {
+          "name": "Porcelain",
+          "hex": "FCF8EE",
+          "sku": [
+            "R3DA1F134MLS"
+          ],
+          "eans": [
+            "6974868567620"
+          ]
+        },
+        {
+          "name": "Barbie Pink",
+          "hex": "FFC0CB",
+          "sku": [
+            "R3DA1F129MLS"
+          ],
+          "eans": [
+            "6974868564186"
+          ]
+        },
+        {
+          "name": "Cobalt Blue",
+          "hex": "093DD7",
+          "sku": [
+            "R3DA1F128MLS"
+          ],
+          "eans": [
+            "6974868564179"
+          ]
+        },
+        {
+          "name": "Aurora Skin",
+          "hex": "FFEFDB",
+          "sku": [
+            "R3DA1F183MLS"
+          ],
+          "eans": [
+            "6931677307779"
+          ]
+        },
+        {
+          "name": "Skin",
+          "hex": "FCD5B1",
+          "sku": [
+            "R3DA1F132MLS"
+          ],
+          "eans": [
+            "6974868564216"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "D10505",
+          "sku": [
+            "R3DA1F120MLS"
+          ],
+          "eans": [
+            "6931677300886"
+          ]
+        },
+        {
+          "name": "Wine",
+          "hex": "500101",
+          "sku": [
+            "R3DA1F145MLS"
+          ],
+          "eans": [
+            "6931677301784"
+          ]
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "005BD3",
+          "sku": [
+            "R3DA1F121MLS"
+          ],
+          "eans": [
+            "6931677300893"
+          ]
+        },
+        {
+          "name": "Light Sky Blue",
+          "hex": "DEE9FC",
+          "sku": [
+            "R3DA1F127MLS"
+          ],
+          "eans": [
+            "6974868564162"
+          ]
+        },
+        {
+          "name": "Dark Green",
+          "hex": "2E411F",
+          "sku": [
+            "R3DA1F106MLS"
+          ],
+          "eans": [
+            "6974868564339"
+          ]
+        },
+        {
+          "name": "Ivory",
+          "hex": "FCF9EE",
+          "sku": [
+            "R3DA1F136MLS"
+          ],
+          "eans": [
+            "6974868568177"
+          ]
+        },
+        {
+          "name": "Glacier Blue",
+          "hex": "94E3FE",
+          "sku": [
+            "R3DA1F161MLS"
+          ],
+          "eans": [
+            "6931677302934"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "783712",
+          "sku": [
+            "R3DA1F133MLS"
+          ],
+          "eans": [
+            "6974868564223"
+          ]
+        },
+        {
+          "name": "Fishbelly White",
+          "hex": "FAFFFA",
+          "sku": [
+            "R3DA1F138MLS"
+          ],
+          "eans": [
+            "6931677301845"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFE500",
+          "sku": [
+            "R3DA1F124MLS"
+          ],
+          "eans": [
+            "6974868564131"
+          ]
+        },
+        {
+          "name": "Turquoise Blue",
+          "hex": "58DEF9",
+          "sku": [
+            "R3DA1F154MLS"
+          ],
+          "eans": [
+            "6931677302323"
+          ]
+        },
+        {
+          "name": "White Oak",
+          "hex": "FAF7E5",
+          "sku": [
+            "R3DA1F166MLS"
+          ],
+          "eans": [
+            "6931677303207"
+          ]
+        }
+      ],
+      "country_of_origin": "UA",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Matte_Youth_fc0f5dc9-5d27-42f7-b89d-fe23518fd967.pdf?v=1782980982",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.33,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "finish": "matte",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1R102MLS"
+          ],
+          "eans": [
+            "6931677308592"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "BEC2C6",
+          "sku": [
+            "R3DA1R103MLS"
+          ],
+          "eans": [
+            "6931677308608"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFE500",
+          "sku": [
+            "R3DA1R107MLS"
+          ],
+          "eans": [
+            "6931677308646"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF6A00",
+          "sku": [
+            "R3DA1R106MLS"
+          ],
+          "eans": [
+            "6931677308639"
+          ]
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "005BD3",
+          "sku": [
+            "R3DA1R104MLS"
+          ],
+          "eans": [
+            "6931677308615"
+          ]
+        },
+        {
+          "name": "Apricot Pollen",
+          "hex": "FFCCE3"
+        },
+        {
           "name": "Army Green",
           "hex": "4C5637"
-        },
-        {
-          "name": "Ash Grey",
-          "hex": "3D3D3D"
-        },
-        {
-          "name": "Avocado Green",
-          "hex": "01E91C"
         },
         {
           "name": "Black",
           "hex": "000000"
         },
         {
-          "name": "Black (Refill)",
-          "hex": "000000"
+          "name": "Brown",
+          "hex": "783712"
         },
         {
-          "name": "Cream Yellow",
-          "hex": "FCF7B9"
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "4F4F4F"
-        },
-        {
-          "name": "Glacier Blue",
-          "hex": "94E3FE"
-        },
-        {
-          "name": "Grey",
-          "hex": "BEC2C6"
-        },
-        {
-          "name": "Ice Blue",
-          "hex": "39E7EA"
-        },
-        {
-          "name": "Lemon Yellow",
-          "hex": "FFFC79"
-        },
-        {
-          "name": "Light Pink",
-          "hex": "FEA9DB"
-        },
-        {
-          "name": "Lotus Pink",
-          "hex": "FA92E0"
-        },
-        {
-          "name": "Matte White",
-          "hex": "FFFFFF"
+          "name": "Chinese Red",
+          "hex": "F61F1F"
         },
         {
           "name": "Oats",
           "hex": "CDAB8F"
         },
         {
-          "name": "Olive Green (A1EA21H)",
-          "hex": "646A5C"
+          "name": "Purple",
+          "hex": "B283CE"
         },
         {
-          "name": "Orange",
-          "hex": "FF6A00"
-        },
+          "name": "Skin",
+          "hex": "FCD5B1"
+        }
+      ],
+      "country_of_origin": "UA",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Matte_Youth_fc0f5dc9-5d27-42f7-b89d-fe23518fd967.pdf?v=1782980982",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.33,
+      "weights": [
         {
-          "name": "Pine Green",
-          "hex": "009966"
-        },
+          "weight": 3000.0,
+          "spool_weight": 195.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 210,
+      "finish": "matte",
+      "colors": [
         {
-          "name": "Red",
-          "hex": "FF0000"
-        },
-        {
-          "name": "Sage Blue",
-          "hex": "DBE8DE"
-        },
-        {
-          "name": "Scallion Green",
-          "hex": "16C158"
-        },
-        {
-          "name": "Sea Green",
-          "hex": "4D536D"
-        },
-        {
-          "name": "Terra Cotta",
-          "hex": "B87561"
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "R3DA6B102MMS"
+          ],
+          "eans": [
+            "6931677302125"
+          ]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA6B101MMS"
+          ],
+          "eans": [
+            "6931677302118"
+          ]
         },
         {
-          "name": "White (Refill)",
-          "hex": "FFFFFF"
+          "name": "Grey",
+          "hex": "BEC2C6",
+          "sku": [
+            "R3DA6B106MMS"
+          ],
+          "eans": [
+            "6931677306291"
+          ]
+        },
+        {
+          "name": "Wine",
+          "hex": "500101",
+          "sku": [
+            "R3DA6B103MMS"
+          ],
+          "eans": [
+            "6931677303399"
+          ]
+        },
+        {
+          "name": "Oats",
+          "hex": "CDAB8F",
+          "sku": [
+            "R3DA6B109MMS"
+          ],
+          "eans": [
+            "6931677306604"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -1091,50 +1455,22 @@
           "hex": "000000"
         },
         {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1F148NMS"
+          ],
+          "eans": [
+            "6974868560010"
+          ]
+        },
+        {
           "name": "Brown",
           "hex": "865E3C"
         },
         {
-          "name": "Dark Skin",
-          "hex": "E0A184"
-        },
-        {
-          "name": "Dark Yellow",
-          "hex": "F6D32D"
-        },
-        {
-          "name": "Grey",
-          "hex": "919191"
-        },
-        {
-          "name": "Lime Green",
-          "hex": "DCFF5E"
-        },
-        {
-          "name": "Marble",
-          "hex": "E7E9EA",
-          "pattern": "marble"
-        },
-        {
-          "name": "Mint Green",
-          "hex": "73F2D2"
-        },
-        {
-          "name": "Nightglow Blue",
-          "hex": "FFFFFF",
-          "glow": true
-        },
-        {
-          "name": "Oats",
-          "hex": "CDAB8F"
-        },
-        {
           "name": "Orange",
           "hex": "FF2600"
-        },
-        {
-          "name": "Persimmon Yellow",
-          "hex": "F5C211"
         },
         {
           "name": "Purple",
@@ -1143,15 +1479,6 @@
         {
           "name": "Red",
           "hex": "F31212"
-        },
-        {
-          "name": "Transparent",
-          "hex": "FFFFFF",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
         }
       ],
       "country_of_origin": "UA",
@@ -1164,135 +1491,6 @@
         55,
         65
       ]
-    },
-    {
-      "name": "Rainbow {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
-      "colors": [
-        {
-          "name": "Rainbow one",
-          "hexes": [
-            "FF0000",
-            "FFFF00",
-            "0000FF"
-          ],
-          "multi_color_direction": "longitudinal"
-        }
-      ],
-      "country_of_origin": "UA"
-    },
-    {
-      "name": "Silk Dual-Color {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
-      "colors": [
-        {
-          "name": "Autumn",
-          "hexes": [
-            "D35400",
-            "F39C12"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Black-Blue",
-          "hexes": [
-            "000000",
-            "0B6ED0"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Black-red",
-          "hexes": [
-            "000000",
-            "C90303"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue Orange",
-          "hexes": [
-            "1293E2",
-            "D7711D"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Blue-green",
-          "hexes": [
-            "0061FF",
-            "77BB41"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Green-Orange",
-          "hexes": [
-            "00FF00",
-            "FFA500"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Orange-Bronze",
-          "hexes": [
-            "FF9500",
-            "A49F1E"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Rose Red-Gold",
-          "hexes": [
-            "FF0095",
-            "F0F425"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Silk Black-Green",
-          "hex": "2B5029"
-        },
-        {
-          "name": "Silk Black-Purple",
-          "hex": "3E3E4B"
-        }
-      ],
-      "country_of_origin": "UA"
     },
     {
       "name": "Silk {color_name}",
@@ -1314,56 +1512,72 @@
       ],
       "colors": [
         {
-          "name": "Cherry Blossoms",
-          "hex": "FFB7C5"
-        },
-        {
-          "name": "Copper",
-          "hex": "F07D43"
-        },
-        {
           "name": "Gold",
-          "hex": "DA9100"
+          "hex": "DA9100",
+          "sku": [
+            "R3DA1F101SLS"
+          ],
+          "eans": [
+            "6974868560324"
+          ]
         },
         {
-          "name": "Green",
-          "hex": "00B200"
+          "name": "Auratus",
+          "hex": "FCEA88",
+          "sku": [
+            "R3DA1F108SLS"
+          ]
         },
         {
-          "name": "Lemon Yellow",
-          "hex": "FFF44F"
+          "name": "Champagne",
+          "hex": "E1CB75",
+          "sku": [
+            "R3DA1F107SLS"
+          ]
         },
         {
-          "name": "Orange",
-          "hex": "FB7228"
+          "name": "Red",
+          "hex": "F20006",
+          "sku": [
+            "R3DA1F114SLS"
+          ],
+          "eans": [
+            "6974868560256"
+          ]
         },
         {
-          "name": "Pink",
-          "hex": "F8A49B"
+          "name": "Sakura Pink",
+          "hex": "E9AFD5",
+          "sku": [
+            "R3DA1F110SLS"
+          ]
         },
         {
-          "name": "Rainbow Two",
-          "hex": "6903A0"
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "R3DA1F112SMS"
+          ],
+          "eans": [
+            "6974868564032"
+          ]
         },
         {
-          "name": "Silk Blue",
-          "hex": "00C7FC"
-        },
-        {
-          "name": "Silk Bronze",
-          "hex": "7BC71F"
-        },
-        {
-          "name": "Silk Red",
-          "hex": "F20006"
-        },
-        {
-          "name": "Silk Silver",
-          "hex": "D6D6D6"
+          "name": "White Silver",
+          "hex": "D7DCE0",
+          "sku": [
+            "R3DA1F109SLS"
+          ],
+          "eans": [
+            "6974868560270"
+          ]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1F102SLS"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -1378,94 +1592,38 @@
       ]
     },
     {
-      "name": "Silk Tri-Color {color_name}",
+      "name": "Temperature Change {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.25,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
+          "weight": 1000.0
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_temp-Change.pdf?v=1782813565",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ],
       "colors": [
         {
-          "name": "Blue-Purple-Black",
-          "hexes": [
-            "000000",
-            "0074C7",
-            "591EC8"
+          "name": "Purple to Pink",
+          "hex": "92249E",
+          "sku": [
+            "R3DA1A102TMS"
           ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Green Purple Copper",
-          "hexes": [
-            "82D3BB",
-            "BE9FE5",
-            "F0927A"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Red-gold-black",
-          "hexes": [
-            "B51A00",
-            "D29D00",
-            "000000"
-          ],
-          "multi_color_direction": "coaxial"
-        },
-        {
-          "name": "Rose Red-Purple-Silver",
-          "hexes": [
-            "591EC8",
-            "818C9F",
-            "C239F3"
-          ],
-          "multi_color_direction": "coaxial"
+          "eans": [
+            "6974868560249"
+          ]
         }
-      ],
-      "country_of_origin": "UA"
-    },
-    {
-      "name": "Sparkle {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 210,
-      "bed_temp": 50,
-      "pattern": "sparkle",
-      "colors": [
-        {
-          "name": "Twinkling Red",
-          "hex": "FF0000",
-          "pattern": "sparkle"
-        }
-      ],
-      "country_of_origin": "UA"
+      ]
     },
     {
       "name": "Translucent {color_name}",
@@ -1489,13 +1647,23 @@
       "translucent": true,
       "colors": [
         {
-          "name": "Blue",
-          "hex": "251DCD",
-          "translucent": true
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1F165NLS"
+          ],
+          "eans": [
+            "6931677303467"
+          ]
         },
         {
           "name": "Red",
           "hex": "FF0000",
+          "translucent": true
+        },
+        {
+          "name": "Blue",
+          "hex": "251DCD",
           "translucent": true
         }
       ],
@@ -1531,8 +1699,11 @@
       "extruder_temp": 210,
       "colors": [
         {
-          "name": "Blue to Pink",
-          "hex": "FF80C0"
+          "name": "White-Blue",
+          "hex": "83A6EC",
+          "sku": [
+            "R3DA1A102LMS"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -1569,16 +1740,14 @@
       "finish": "matte",
       "colors": [
         {
-          "name": "Avacado Green",
-          "hex": "6EE79D"
-        },
-        {
-          "name": "Beige",
-          "hex": "FCE5C1"
-        },
-        {
           "name": "Terracotta",
-          "hex": "BD6735"
+          "hex": "BD6735",
+          "sku": [
+            "R3DA1A107MHS"
+          ],
+          "eans": [
+            "6974868563134"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -1590,6 +1759,86 @@
       "bed_temp_range": [
         55,
         65
+      ]
+    },
+    {
+      "name": "Pro High Speed Silk {color_name}",
+      "material": "PLA+",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/HS_PLA_PRO_SILK.pdf?v=1782976814",
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        55,
+        65
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1F102SHS"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "R3DA1F103SHS"
+          ]
+        },
+        {
+          "name": "Copper",
+          "hex": "9F5F23",
+          "sku": [
+            "R3DA1F108SHS"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF8A00",
+          "sku": [
+            "R3DA1F106SHS"
+          ]
+        },
+        {
+          "name": "Bronze",
+          "hex": "447209",
+          "sku": [
+            "R3DA1F109SHS"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "01A237",
+          "sku": [
+            "R3DA1F113SHS"
+          ]
+        },
+        {
+          "name": "Pink Purple",
+          "hex": "E9AFD1",
+          "sku": [
+            "R3DA1F116SHS"
+          ]
+        },
+        {
+          "name": "Light Pink",
+          "hex": "FDD3DA",
+          "sku": [
+            "R3DA1F118SHS"
+          ]
+        }
       ]
     },
     {
@@ -1615,31 +1864,23 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Coffee",
-          "hex": "280300"
-        },
-        {
-          "name": "Emerald",
-          "hex": "006624"
-        },
-        {
-          "name": "Navy",
-          "hex": "384571"
-        },
-        {
-          "name": "Red",
-          "hex": "E02531"
-        },
-        {
-          "name": "Skin",
-          "hex": "FFDBAC"
+          "hex": "000000",
+          "sku": [
+            "R3DA1A102NHS"
+          ],
+          "eans": [
+            "6974868562670"
+          ]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DA1A101NHS"
+          ],
+          "eans": [
+            "6974868562632"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -1652,35 +1893,6 @@
         55,
         65
       ]
-    },
-    {
-      "name": "Pro Matte {color_name}",
-      "material": "PLA+",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 127.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 1000.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "finish": "matte",
-      "colors": [
-        {
-          "name": "Ash Grey",
-          "hex": "474747"
-        }
-      ],
-      "country_of_origin": "UA"
     },
     {
       "name": "Pro {color_name}",
@@ -1704,12 +1916,95 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "Latte",
-          "hex": "BDAB98"
+          "name": "Jade White",
+          "hex": "FDF9EC",
+          "sku": [
+            "R3DALF101NFS"
+          ]
+        },
+        {
+          "name": "Light Apricot",
+          "hex": "F3ECD8",
+          "sku": [
+            "R3DALF102NFS"
+          ]
+        },
+        {
+          "name": "Gray",
+          "hex": "BFBFBB",
+          "sku": [
+            "R3DALF115NFS"
+          ]
+        },
+        {
+          "name": "Light Gray",
+          "hex": "D9D9D9",
+          "sku": [
+            "R3DALF110NFS"
+          ]
         },
         {
           "name": "Red",
-          "hex": "EB4D3D"
+          "hex": "EB4D3D",
+          "sku": [
+            "R3DALF126NFS"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFE500",
+          "sku": [
+            "R3DALF104NFS"
+          ]
+        },
+        {
+          "name": "Turquoise Green",
+          "hex": "05D6C8",
+          "sku": [
+            "R3DALF107NFS"
+          ]
+        },
+        {
+          "name": "Cobalt Blue",
+          "hex": "095FC8",
+          "sku": [
+            "R3DALF113NFS"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0E00D1",
+          "sku": [
+            "R3DALF123NFS"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "7D4DD5",
+          "sku": [
+            "R3DALF122NFS"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "DD69C6",
+          "sku": [
+            "R3DALF125NFS"
+          ]
+        },
+        {
+          "name": "Cocoa Brown",
+          "hex": "624332",
+          "sku": [
+            "R3DALF118NFS"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "9A5630",
+          "sku": [
+            "R3DALF116NFS"
+          ]
         }
       ],
       "country_of_origin": "UA",
@@ -1726,7 +2021,7 @@
     {
       "name": "{color_name}",
       "material": "TPU",
-      "density": 1.21,
+      "density": 1.2,
       "weights": [
         {
           "weight": 1000.0,
@@ -1745,45 +2040,141 @@
       "bed_temp": 50,
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000"
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "R3DT1F109NMS"
+          ],
+          "eans": [
+            "6931677302415"
+          ]
         },
         {
-          "name": "White",
-          "hex": "FFFFFF"
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "R3DT1F118NMS"
+          ],
+          "eans": [
+            "6931677302507"
+          ]
+        },
+        {
+          "name": "Black (Limited)",
+          "hex": "000000",
+          "sku": [
+            "R3DT1F163NMS"
+          ],
+          "eans": [
+            "6974868560683"
+          ]
         }
       ],
-      "country_of_origin": "UA"
+      "country_of_origin": "UA",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/TPU_Flexible_95A.pdf?v=1782730911",
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        35,
+        65
+      ]
     },
     {
-      "name": "{color_name}",
-      "material": "PETG-GF",
-      "density": 1.28,
+      "name": "Matte {color_name}",
+      "material": "TPU-90A",
+      "density": 1.19,
       "weights": [
         {
-          "weight": 1000.0
+          "weight": 800.0
         }
       ],
       "diameters": [
         1.75
       ],
-      "fill": "glass fiber",
+      "finish": "matte",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/TPU_Matte.pdf?v=1782728891",
       "extruder_temp_range": [
-        250,
-        270
+        220,
+        240
       ],
       "bed_temp_range": [
-        70,
-        90
+        35,
+        65
       ],
-      "country_of_origin": "CN",
       "colors": [
         {
-          "name": "Assorted Colors (Shopee listing)",
-          "hex": "808080"
+          "name": "Light Green",
+          "hex": "B0F2B7",
+          "sku": [
+            "R3DT3F108MMS"
+          ],
+          "eans": [
+            "6931677315996"
+          ]
+        },
+        {
+          "name": "Light Purple",
+          "hex": "F1E2F9",
+          "sku": [
+            "R3DT3F110MMS"
+          ],
+          "eans": [
+            "6931677316016"
+          ]
+        },
+        {
+          "name": "Soft Glow Skin",
+          "hex": "DAC6A0",
+          "sku": [
+            "R3DT3F117MMS"
+          ],
+          "eans": [
+            "6931677316085"
+          ]
+        },
+        {
+          "name": "Light Pink",
+          "hex": "FFC0CB",
+          "sku": [
+            "R3DT3F115MMS"
+          ],
+          "eans": [
+            "6931677316061"
+          ]
+        },
+        {
+          "name": "Light Nude",
+          "hex": "FCE9E9",
+          "sku": [
+            "R3DT3F114MMS"
+          ],
+          "eans": [
+            "6931677316054"
+          ]
+        },
+        {
+          "name": "Warm Off-White",
+          "hex": "FFF8CC",
+          "sku": [
+            "R3DT3F109MMS"
+          ],
+          "eans": [
+            "6931677316009"
+          ]
+        },
+        {
+          "name": "Cool Gray",
+          "hex": "D8D9D9",
+          "sku": [
+            "R3DT3F111MMS"
+          ],
+          "eans": [
+            "6931677316023"
+          ]
         }
-      ],
-      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG-GF.pdf?v=1782732630"
+      ]
     }
   ]
 }
