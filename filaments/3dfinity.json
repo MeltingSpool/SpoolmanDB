@@ -46,10 +46,6 @@
           "hex": "00a95b"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Pink",
           "hex": "ffc0cb"
         },
@@ -244,7 +240,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "8C94A0"
         },
         {
           "name": "Orange",
@@ -302,7 +298,7 @@
         },
         {
           "name": "Cork",
-          "hex": "808080"
+          "hex": "6D4E3E"
         },
         {
           "name": "Natural",
@@ -515,10 +511,6 @@
         {
           "name": "Green",
           "hex": "008000"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "Pink",
