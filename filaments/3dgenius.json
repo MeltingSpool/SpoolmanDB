@@ -2,35 +2,6 @@
   "manufacturer": "3Dgenius",
   "filaments": [
     {
-      "name": "Gradient {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
-      "colors": [
-        {
-          "name": "Silk Silver Blue",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
       "name": "Matte Rainbow {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -162,7 +133,11 @@
         },
         {
           "name": "Rose Red / Sky Blue",
-          "hex": "808080"
+          "hexes": [
+            "EE2CC1",
+            "00D4F9"
+          ],
+          "multi_color_direction": "coaxial"
         }
       ],
       "country_of_origin": "CN"
@@ -200,10 +175,6 @@
         {
           "name": "Gold Red Orange",
           "hex": "ff4b33"
-        },
-        {
-          "name": "Purple Sky Blue",
-          "hex": "808080"
         },
         {
           "name": "Red + Black",
@@ -286,10 +257,6 @@
         {
           "name": "Gradient Candy",
           "hex": "4cdee6"
-        },
-        {
-          "name": "Gradient Macaron",
-          "hex": "808080"
         },
         {
           "name": "Universe",
