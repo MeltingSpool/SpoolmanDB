@@ -71,15 +71,15 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 49,129
+- **Published records**: 49,125
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 467 |
 | Material definitions | 196 |
 | Source filament objects | 10,793 |
-| Color entries | 34,272 |
-| Compiled filament variants | 49,129 |
+| Color entries | 34,270 |
+| Compiled filament variants | 49,125 |
 | Source filaments with country of origin | 8,069 |
 | Source filaments with TDS/product links | 5,272 |
 | Source filaments with SDS links | 1,735 |
