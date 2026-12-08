@@ -7,65 +7,179 @@
       "density": 1.25,
       "weights": [
         {
-          "weight": 800.0,
-          "spool_weight": 260.0,
+          "weight": 800,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 60,
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf",
       "colors": [
         {
           "name": "Arctic White",
-          "hex": "F4F4F4"
-        },
-        {
-          "name": "Jet Black",
-          "hex": "282828"
-        },
-        {
-          "name": "Metallic Grey",
-          "hex": "828282"
-        },
-        {
-          "name": "Quicksilver",
-          "hex": "828282"
-        },
-        {
-          "name": "Reptile Green",
-          "hex": "1C542D"
-        },
-        {
-          "name": "Venom Green",
-          "hex": "C0DF16"
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241466016"
+          ]
         },
         {
           "name": "Blue Fire",
-          "hex": "102C54"
-        },
-        {
-          "name": "Epic Purple",
-          "hex": "4A192C"
+          "hex": "102C54",
+          "eans": [
+            "9010241466146"
+          ]
         },
         {
           "name": "Cherry Red",
-          "hex": "D53032"
+          "hex": "D53032",
+          "eans": [
+            "9010241466153"
+          ]
         },
         {
-          "name": "Steampunk Copper",
-          "hex": "763C28"
+          "name": "Epic Purple",
+          "hex": "4A192C",
+          "eans": [
+            "9010241466214"
+          ]
         },
         {
           "name": "Inca Gold",
-          "hex": "F5D033"
+          "hex": "F5D033",
+          "eans": [
+            "9010241466092"
+          ]
+        },
+        {
+          "name": "Jet Black",
+          "hex": "282828",
+          "eans": [
+            "9010241466023"
+          ]
+        },
+        {
+          "name": "Metallic Grey",
+          "hex": "828282",
+          "eans": [
+            "9010241466054"
+          ]
+        },
+        {
+          "name": "Quicksilver",
+          "hex": "828282",
+          "eans": [
+            "9010241466085"
+          ]
+        },
+        {
+          "name": "Reptile Green",
+          "hex": "1C542D",
+          "eans": [
+            "9010241466191"
+          ]
+        },
+        {
+          "name": "Steampunk Copper",
+          "hex": "763C28",
+          "eans": [
+            "9010241466078"
+          ]
+        },
+        {
+          "name": "Venom Green",
+          "hex": "C0DF16",
+          "eans": [
+            "9010241466184"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "BIOFUSION",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 800,
+          "spool_weight": 260,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Arctic White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241476015"
+          ]
+        },
+        {
+          "name": "Blue Fire",
+          "hex": "102C54",
+          "eans": [
+            "9010241476145"
+          ]
+        },
+        {
+          "name": "Cherry Red",
+          "hex": "D53032",
+          "eans": [
+            "9010241476152"
+          ]
+        },
+        {
+          "name": "Metallic Grey",
+          "hex": "828282",
+          "eans": [
+            "9010241476053"
+          ]
+        },
+        {
+          "name": "Quicksilver",
+          "hex": "828282",
+          "eans": [
+            "9010241476084"
+          ]
+        },
+        {
+          "name": "Reptile Green",
+          "hex": "1C542D",
+          "eans": [
+            "9010241476190"
+          ]
+        },
+        {
+          "name": "Venom Green",
+          "hex": "C0DF16",
+          "eans": [
+            "9010241476183"
+          ]
+        }
+      ]
     },
     {
       "name": "DuraPro {color_name}",
@@ -144,99 +258,469 @@
       "density": 1.05,
       "weights": [
         {
-          "weight": 750.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 600.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 820.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 10000.0,
-          "spool_weight": 1020.0,
+          "weight": 750,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 250,
-      "bed_temp": 110,
+      "extruder_temp_range": [
+        220,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf",
       "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241202065"
+          ]
+        },
         {
           "name": "Black",
           "hex": "1E1E1E",
-          "sku": [
+          "eans": [
             "9010241202027"
           ]
         },
         {
-          "name": "Anthracite",
-          "hex": "293133"
-        },
-        {
-          "name": "Metallic",
-          "hex": "828282"
-        },
-        {
-          "name": "Dark Silver",
-          "hex": "D0D0D0"
-        },
-        {
-          "name": "Grey",
-          "hex": "CAC4B0"
+          "name": "Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241202140"
+          ]
         },
         {
           "name": "Emerald Green",
-          "hex": "287233"
+          "hex": "287233",
+          "eans": [
+            "9010241202195"
+          ]
         },
         {
-          "name": "Neon Green",
-          "hex": "00BB2D"
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241202041"
+          ]
         },
         {
-          "name": "Blue",
-          "hex": "1D1E33"
-        },
-        {
-          "name": "Red",
-          "hex": "A52019"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "FF2301"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FAD201"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "FFFF00"
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241202058"
+          ]
         },
         {
           "name": "Nature",
-          "hex": "EAE6CA"
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241202034"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241202270"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241202287"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241202300"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241202157"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "eans": [
+            "9010241202089"
+          ]
         },
         {
           "name": "White",
-          "hex": "F4F4F4"
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241202010"
+          ]
         },
         {
-          "name": "Orange",
-          "hex": "F54021"
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241202164"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DuraPro {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_weight": 600,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-cf-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241201068"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241201020"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241201044"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241201037"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241201280"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241201303"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241201150"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "eans": [
+            "9010241201082"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241201013"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241201167"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DuraPro {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241207022"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241207145"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DuraPro {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241205028"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241205042"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241205165"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DuraPro {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        220,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241212026"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241212149"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241212040"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241212057"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241212286"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241212309"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241212156"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "eans": [
+            "9010241212088"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241212019"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DuraPro {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        220,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241211067"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241211029"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241211142"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241211036"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241211159"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241211012"
+          ]
+        }
+      ]
     },
     {
       "name": "DuraPro {color_name}",
@@ -437,61 +921,203 @@
     {
       "name": "{color_name}",
       "material": "PCTG",
-      "density": 1.21,
+      "density": 1.23,
       "weights": [
         {
-          "weight": 800.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
+          "weight": 800,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 270,
-      "bed_temp": 110,
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
       "colors": [
         {
-          "name": "Transparent",
-          "hex": "FFFFFF",
-          "translucent": true
-        },
-        {
           "name": "Anthracite",
-          "hex": "293133"
-        },
-        {
-          "name": "Metallic",
-          "hex": "828282"
-        },
-        {
-          "name": "Silver",
-          "hex": "A5A5A5"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "1D1E33"
-        },
-        {
-          "name": "White",
-          "hex": "F4F4F4"
+          "hex": "293133",
+          "eans": [
+            "9010241526062"
+          ]
         },
         {
           "name": "Black",
-          "hex": "1E1E1E"
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241526024"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "CE5D4C",
+          "eans": [
+            "9010241526260"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241526055"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241526147"
+          ]
         },
         {
           "name": "Red",
-          "hex": "A52019"
+          "hex": "A52019",
+          "eans": [
+            "9010241526154"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241526086"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241526000"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241526017"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PCTG",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241524068"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241524020"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241524051"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241524143"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241524150"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241524006"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241524013"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PCTG",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 10000
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241525003"
+          ]
+        }
+      ]
     },
     {
       "name": "{color_name}",
@@ -600,64 +1226,502 @@
       "density": 1.35,
       "weights": [
         {
-          "weight": 800.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 820.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 10000.0,
-          "spool_weight": 1020.0,
+          "weight": 800,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 90,
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
       "colors": [
         {
-          "name": "Black",
-          "hex": "1E1E1E"
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241426065"
+          ]
         },
         {
-          "name": "Anthracite",
-          "hex": "293133"
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241426027"
+          ]
         },
         {
           "name": "Hellfire Red",
-          "hex": "F80000"
-        },
-        {
-          "name": "White",
-          "hex": "F4F4F4"
+          "hex": "F80000",
+          "eans": [
+            "9010241426263"
+          ]
         },
         {
           "name": "Nature",
-          "hex": "EAE6CA"
-        },
-        {
-          "name": "Silver",
-          "hex": "A5A5A5"
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241426034"
+          ]
         },
         {
           "name": "Navy Blue",
-          "hex": "1D1E33"
+          "hex": "1D1E33",
+          "eans": [
+            "9010241426140"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241426089"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241426010"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241424061"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241424023"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241424269"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241424030"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241424146"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241424085"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241424016"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241427024"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241427154"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241427031"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241427017"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241425068"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241425020"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241425266"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241425037"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241425143"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241425082"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241425013"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 800,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241436064"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241436026"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241436033"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241436088"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241436019"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241434060"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241434022"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241434268"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241434039"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241434145"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241434015"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241437023"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241435029"
+          ]
+        },
+        {
+          "name": "Nature",
+          "hex": "EAE6CA",
+          "eans": [
+            "9010241435036"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241435081"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241435012"
+          ]
+        }
+      ]
     },
     {
       "name": "Pro {color_name}",
@@ -665,41 +1729,271 @@
       "density": 1.2,
       "weights": [
         {
-          "weight": 800.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 820.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 10000.0,
-          "spool_weight": 1020.0,
+          "weight": 800,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 250,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "1E1E1E"
-        }
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
       ],
       "country_of_origin": "AT",
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
-      "fill": "carbon fiber"
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241426973"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241424979"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241427970"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241425976"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 800,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241436972"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241434978"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241437979"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "GREENTEC-CF",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        225,
+        250
+      ],
+      "bed_temp_range": [
+        20,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-pro-cf-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241435975"
+          ]
+        }
+      ]
     },
     {
       "name": "{color_name}",
@@ -3567,166 +4861,34 @@
       "density": 1.29,
       "weights": [
         {
-          "weight": 1100.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 820.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 10000.0,
-          "spool_weight": 1020.0,
+          "weight": 800,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 90,
-      "colors": [
-        {
-          "name": "Transparent",
-          "hex": "FFFFFF",
-          "translucent": true
-        },
-        {
-          "name": "Black",
-          "hex": "1E1E1E"
-        },
-        {
-          "name": "Anthracite",
-          "hex": "293133"
-        },
-        {
-          "name": "Metallic",
-          "hex": "828282"
-        },
-        {
-          "name": "Silver",
-          "hex": "A5A5A5"
-        },
-        {
-          "name": "Grey",
-          "hex": "CAC4B0"
-        },
-        {
-          "name": "Military Green",
-          "hex": "424632"
-        },
-        {
-          "name": "Transparent Green",
-          "hex": "57A639",
-          "translucent": true
-        },
-        {
-          "name": "Emerald Green",
-          "hex": "287233"
-        },
-        {
-          "name": "Signal Green",
-          "hex": "008F39"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "00BB2D"
-        },
-        {
-          "name": "White",
-          "hex": "F4F4F4"
-        },
-        {
-          "name": "Turquoise",
-          "hex": "3F888F"
-        },
-        {
-          "name": "Transparent Blue",
-          "hex": "2A6478",
-          "translucent": true
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "1D1E33"
-        },
-        {
-          "name": "Light Blue",
-          "hex": "3B83BD"
-        },
-        {
-          "name": "Purple",
-          "hex": "924E7D"
-        },
-        {
-          "name": "Magenta",
-          "hex": "CF3476"
-        },
-        {
-          "name": "Transparent Red",
-          "hex": "9B111E",
-          "translucent": true
-        },
-        {
-          "name": "Red",
-          "hex": "A52019"
-        },
-        {
-          "name": "Neon Red",
-          "hex": "F80000"
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "F80000"
-        },
-        {
-          "name": "Copper",
-          "hex": "8E402A"
-        },
-        {
-          "name": "Bronze",
-          "hex": "F80000"
-        },
-        {
-          "name": "Transparent Orange",
-          "hex": "D84B20",
-          "translucent": true
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "FF2301"
-        },
-        {
-          "name": "Orange",
-          "hex": "F54021"
-        },
-        {
-          "name": "Transparent Yellow",
-          "hex": "E5BE01",
-          "translucent": true
-        },
-        {
-          "name": "Gold",
-          "hex": "705335"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FAD201"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "FFFF00"
-        }
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
       ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "glowEx",
+          "hex": "00BB2D",
+          "glow": true,
+          "eans": [
+            "9010241026104"
+          ]
+        }
+      ]
     },
     {
       "name": "{color_name}",
@@ -3734,31 +4896,1331 @@
       "density": 1.29,
       "weights": [
         {
-          "weight": 800.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
+          "weight": 1100,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241023066"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241023028"
+          ]
+        },
+        {
+          "name": "Bronze",
+          "hex": "F80000",
+          "eans": [
+            "9010241023400"
+          ]
+        },
+        {
+          "name": "Copper",
+          "hex": "8E402A",
+          "eans": [
+            "9010241023073"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "287233",
+          "eans": [
+            "9010241023196"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "705335",
+          "eans": [
+            "9010241023097"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241023042"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241023264"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "3B83BD",
+          "eans": [
+            "9010241023233"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "CF3476",
+          "eans": [
+            "9010241023240"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241023059"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "eans": [
+            "9010241023257"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241023141"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241023271"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241023288"
+          ]
+        },
+        {
+          "name": "Neon Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241023295"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241023301"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F54021",
+          "eans": [
+            "9010241023172"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "924E7D",
+          "eans": [
+            "9010241023219"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241023158"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "008F39",
+          "eans": [
+            "9010241023189"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241023080"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241023004"
+          ]
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "2A6478",
+          "translucent": true,
+          "eans": [
+            "9010241023318"
+          ]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "57A639",
+          "translucent": true,
+          "eans": [
+            "9010241023325"
+          ]
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "D84B20",
+          "translucent": true,
+          "eans": [
+            "9010241023332"
+          ]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "9B111E",
+          "translucent": true,
+          "eans": [
+            "9010241023349"
+          ]
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "E5BE01",
+          "translucent": true,
+          "eans": [
+            "9010241023356"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "3F888F",
+          "eans": [
+            "9010241023202"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241023011"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241023165"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241024063"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241024025"
+          ]
+        },
+        {
+          "name": "Bronze",
+          "hex": "F80000",
+          "eans": [
+            "9010241024407"
+          ]
+        },
+        {
+          "name": "Copper",
+          "hex": "8E402A",
+          "eans": [
+            "9010241024070"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "287233",
+          "eans": [
+            "9010241024193"
+          ]
+        },
+        {
+          "name": "glowEx",
+          "hex": "00BB2D",
+          "glow": true,
+          "eans": [
+            "9010241024100"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "705335",
+          "eans": [
+            "9010241024094"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241024049"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241024261"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "3B83BD",
+          "eans": [
+            "9010241024230"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "CF3476",
+          "eans": [
+            "9010241024247"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241024056"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "eans": [
+            "9010241024254"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241024148"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241024278"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241024285"
+          ]
+        },
+        {
+          "name": "Neon Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241024292"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241024308"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F54021",
+          "eans": [
+            "9010241024179"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "924E7D",
+          "eans": [
+            "9010241024216"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241024155"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "008F39",
+          "eans": [
+            "9010241024186"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241024087"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241024001"
+          ]
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "2A6478",
+          "translucent": true,
+          "eans": [
+            "9010241024315"
+          ]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "57A639",
+          "translucent": true,
+          "eans": [
+            "9010241024322"
+          ]
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "D84B20",
+          "translucent": true,
+          "eans": [
+            "9010241024339"
+          ]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "9B111E",
+          "translucent": true,
+          "eans": [
+            "9010241024346"
+          ]
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "E5BE01",
+          "translucent": true,
+          "eans": [
+            "9010241024353"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "3F888F",
+          "eans": [
+            "9010241024209"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241024018"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241024162"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241027026"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241601516"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241027019"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241025060"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241025022"
+          ]
+        },
+        {
+          "name": "Copper",
+          "hex": "8E402A",
+          "eans": [
+            "9010241025077"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "287233",
+          "eans": [
+            "9010241025190"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "705335",
+          "eans": [
+            "9010241025091"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241025046"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241025268"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "3B83BD",
+          "eans": [
+            "9010241025237"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "CF3476",
+          "eans": [
+            "9010241025244"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241025053"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "eans": [
+            "9010241025251"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241025145"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241025275"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241025282"
+          ]
+        },
+        {
+          "name": "Neon Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241025299"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241025305"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F54021",
+          "eans": [
+            "9010241025176"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "924E7D",
+          "eans": [
+            "9010241025213"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241025152"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "008F39",
+          "eans": [
+            "9010241025183"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "A5A5A5",
+          "eans": [
+            "9010241025084"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241025008"
+          ]
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "2A6478",
+          "translucent": true,
+          "eans": [
+            "9010241025312"
+          ]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "57A639",
+          "translucent": true,
+          "eans": [
+            "9010241025329"
+          ]
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "D84B20",
+          "translucent": true,
+          "eans": [
+            "9010241025336"
+          ]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "9B111E",
+          "translucent": true,
+          "eans": [
+            "9010241025343"
+          ]
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "E5BE01",
+          "translucent": true,
+          "eans": [
+            "9010241025350"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "3F888F",
+          "eans": [
+            "9010241025206"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241025015"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241025169"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 800,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
         2.85
       ],
-      "extruder_temp": 230,
-      "bed_temp": 70,
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
       "colors": [
         {
           "name": "glowEx",
           "hex": "00BB2D",
-          "glow": true
+          "glow": true,
+          "eans": [
+            "9010241036103"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 1100,
+          "spool_weight": 260,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241033065"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241033027"
+          ]
+        },
+        {
+          "name": "Bronze",
+          "hex": "F80000",
+          "eans": [
+            "9010241033409"
+          ]
+        },
+        {
+          "name": "Copper",
+          "hex": "8E402A",
+          "eans": [
+            "9010241033072"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "705335",
+          "eans": [
+            "9010241033096"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241033041"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241033263"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "3B83BD",
+          "eans": [
+            "9010241033232"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "CF3476",
+          "eans": [
+            "9010241033249"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241033058"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "eans": [
+            "9010241033256"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241033140"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241033270"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241033287"
+          ]
+        },
+        {
+          "name": "Neon Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241033294"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241033300"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F54021",
+          "eans": [
+            "9010241033171"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "924E7D",
+          "eans": [
+            "9010241033218"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "008F39",
+          "eans": [
+            "9010241033188"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241033003"
+          ]
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "2A6478",
+          "translucent": true,
+          "eans": [
+            "9010241033317"
+          ]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "57A639",
+          "translucent": true,
+          "eans": [
+            "9010241033324"
+          ]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "9B111E",
+          "translucent": true,
+          "eans": [
+            "9010241033348"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "3F888F",
+          "eans": [
+            "9010241033201"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241033010"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241033164"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241034024"
+          ]
+        },
+        {
+          "name": "Copper",
+          "hex": "8E402A",
+          "eans": [
+            "9010241034079"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "287233",
+          "eans": [
+            "9010241034192"
+          ]
+        },
+        {
+          "name": "glowEx",
+          "hex": "00BB2D",
+          "glow": true,
+          "eans": [
+            "9010241034109"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "705335",
+          "eans": [
+            "9010241034093"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "CAC4B0",
+          "eans": [
+            "9010241034048"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241034260"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "3B83BD",
+          "eans": [
+            "9010241034239"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "828282",
+          "eans": [
+            "9010241034055"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "eans": [
+            "9010241034253"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241034147"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241034277"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241034284"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241034307"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F54021",
+          "eans": [
+            "9010241034178"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "eans": [
+            "9010241034154"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241034000"
+          ]
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "2A6478",
+          "translucent": true,
+          "eans": [
+            "9010241034314"
+          ]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "57A639",
+          "translucent": true,
+          "eans": [
+            "9010241034321"
+          ]
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "D84B20",
+          "translucent": true,
+          "eans": [
+            "9010241034338"
+          ]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "9B111E",
+          "translucent": true,
+          "eans": [
+            "9010241034345"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "3F888F",
+          "eans": [
+            "9010241034208"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241034017"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FAD201",
+          "eans": [
+            "9010241034161"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241037025"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241035021"
+          ]
+        },
+        {
+          "name": "transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241035007"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241035014"
+          ]
+        }
+      ]
     },
     {
       "name": "X - {color_name}",
@@ -3808,56 +6270,248 @@
       "density": 1.41,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
+          "weight": 1000,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 240,
-      "bed_temp": 90,
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/xpetg-matt-TDS-en.pdf",
       "colors": [
-        {
-          "name": "Black",
-          "hex": "1E1E1E",
-          "finish": "matte"
-        },
         {
           "name": "Anthracite",
           "hex": "293133",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241412068"
+          ]
         },
         {
-          "name": "Military Green",
-          "hex": "424632",
-          "finish": "matte"
+          "name": "Black",
+          "hex": "1E1E1E",
+          "finish": "matte",
+          "eans": [
+            "9010241480029"
+          ]
         },
         {
           "name": "Blue",
           "hex": "1D1E33",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241412143"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "eans": [
+            "9010241412051"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "finish": "matte",
+          "eans": [
+            "9010241412259"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F6A351",
+          "eans": [
+            "9010241480173"
+          ]
         },
         {
           "name": "Red",
           "hex": "A52019",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241412150"
+          ]
         },
         {
-          "name": "Transparent",
+          "name": "White",
           "hex": "FFFFFF",
-          "translucent": true
+          "eans": [
+            "9010241480012"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MATT - {color_name}",
+      "material": "PETG",
+      "density": 1.41,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/xpetg-matt-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/xpetg-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "finish": "matte",
+          "eans": [
+            "9010241484065"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "finish": "matte",
+          "eans": [
+            "9010241484027"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1D1E33",
+          "finish": "matte",
+          "eans": [
+            "9010241484140"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "eans": [
+            "9010241484058"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "finish": "matte",
+          "eans": [
+            "9010241484256"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F6A351",
+          "eans": [
+            "9010241484171"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "finish": "matte",
+          "eans": [
+            "9010241444151"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "eans": [
+            "9010241484010"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MATT - {color_name}",
+      "material": "PETG",
+      "density": 1.41,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/xpetg-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "finish": "matte",
+          "eans": [
+            "9010241490028"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1D1E33",
+          "finish": "matte",
+          "eans": [
+            "9010241490141"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "eans": [
+            "9010241490059"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "424632",
+          "finish": "matte",
+          "eans": [
+            "9010241490257"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "A52019",
+          "finish": "matte",
+          "eans": [
+            "9010241490158"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "eans": [
+            "9010241490011"
+          ]
+        }
+      ]
     },
     {
       "name": "X - {color_name} REC",
@@ -3971,75 +6625,344 @@
     {
       "name": "FLEX - {color_name} - Medium",
       "material": "TPU",
-      "density": 1.2,
+      "density": 1.19,
       "weights": [
         {
-          "weight": 750.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 600.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 820.0,
+          "weight": 750,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
-      "extruder_temp": 250,
-      "bed_temp": 90,
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        50,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
       "colors": [
         {
-          "name": "Transparent",
-          "hex": "FFFFFF",
-          "translucent": true
-        },
-        {
-          "name": "Neon Green",
-          "hex": "00BB2D"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "1D1E33"
-        },
-        {
-          "name": "White",
-          "hex": "F4F4F4"
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241142064"
+          ]
         },
         {
           "name": "Black",
-          "hex": "1E1E1E"
-        },
-        {
-          "name": "Anthracite",
-          "hex": "293133"
-        },
-        {
-          "name": "Neon Red",
-          "hex": "F80000"
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241142026"
+          ]
         },
         {
           "name": "Hellfire Red",
-          "hex": "F80000"
+          "hex": "F80000",
+          "eans": [
+            "9010241142262"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241142149"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241142279"
+          ]
         },
         {
           "name": "Neon Orange",
-          "hex": "FF2301"
+          "hex": "FF2301",
+          "eans": [
+            "9010241142286"
+          ]
+        },
+        {
+          "name": "Neon Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241142293"
+          ]
         },
         {
           "name": "Neon Yellow",
-          "hex": "FFFF00"
+          "hex": "FFFF00",
+          "eans": [
+            "9010241142309"
+          ]
+        },
+        {
+          "name": "Transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241142002"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241142019"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLEX - {color_name} - Medium",
+      "material": "TPU",
+      "density": 1.19,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_weight": 600,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        50,
+        90
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241141029"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241141289"
+          ]
+        },
+        {
+          "name": "Transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241141005"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241141012"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLEX - {color_name} - Medium",
+      "material": "TPU",
+      "density": 1.19,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        50,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "293133",
+          "eans": [
+            "9010241152063"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241152025"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241152261"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "1D1E33",
+          "eans": [
+            "9010241152148"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "00BB2D",
+          "eans": [
+            "9010241152278"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF2301",
+          "eans": [
+            "9010241152285"
+          ]
+        },
+        {
+          "name": "Neon Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241152292"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "FFFF00",
+          "eans": [
+            "9010241152308"
+          ]
+        },
+        {
+          "name": "Transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241152001"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241152018"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLEX - {color_name} - Medium",
+      "material": "TPU",
+      "density": 1.19,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        50,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241151028"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "F80000",
+          "eans": [
+            "9010241151264"
+          ]
+        },
+        {
+          "name": "Transparent",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "eans": [
+            "9010241151004"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F4",
+          "eans": [
+            "9010241151011"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLEX - {color_name} - Medium",
+      "material": "TPU",
+      "density": 1.19,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        50,
+        90
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1E1E1E",
+          "eans": [
+            "9010241157020"
+          ]
+        }
+      ]
     },
     {
       "name": "FLEX - {color_name} - Medium-ESD",
@@ -4112,1029 +7035,6 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-semisoft-TDS-en.pdf"
     },
     {
-      "name": "DuraPro {color_name}",
-      "material": "ABS",
-      "density": 1.04,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "55555E"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "0353BA"
-        },
-        {
-          "name": "Grey",
-          "hex": "C5C5BF"
-        },
-        {
-          "name": "Metallic",
-          "hex": "63646B"
-        },
-        {
-          "name": "Nature",
-          "hex": "EFE8D8"
-        },
-        {
-          "name": "Red",
-          "hex": "E03F26"
-        },
-        {
-          "name": "Silver",
-          "hex": "C9D0D4"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-abs-TDS-en.pdf"
-    },
-    {
-      "name": "DuraPro {color_name}",
-      "material": "ASA",
-      "density": 1.07,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "26272B"
-        },
-        {
-          "name": "Blue",
-          "hex": "0353BA"
-        },
-        {
-          "name": "Dark Silver",
-          "hex": "C9D0D4"
-        },
-        {
-          "name": "Emerald Green",
-          "hex": "317C2E"
-        },
-        {
-          "name": "Metallic",
-          "hex": "45444A"
-        },
-        {
-          "name": "Nature",
-          "hex": "EFE8D8"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "69EE00"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "FFFB00"
-        },
-        {
-          "name": "Red",
-          "hex": "D33D3D"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FADB24"
-        }
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf"
-    },
-    {
-      "name": "DuraPro Matte {color_name}",
-      "material": "ASA",
-      "density": 1.07,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Grey",
-          "hex": "C5C5BF"
-        }
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "country_of_origin": "AT",
-      "finish": "matte",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-asa-TDS-en.pdf"
-    },
-    {
-      "name": "DuraPro {color_name}",
-      "material": "PA12-CF",
-      "density": 1.01,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "DuraPro {color_name}",
-      "material": "PA12",
-      "density": 1.01,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Transparent",
-          "hex": "E4E7E5",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-TDS-en.pdf"
-    },
-    {
-      "name": "DuraPro {color_name}",
-      "material": "PC+PBT",
-      "density": 1.2,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PCTG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "697272"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "CE5D4C"
-        },
-        {
-          "name": "Metallic",
-          "hex": "6A6C6E"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "0353BA"
-        },
-        {
-          "name": "Red",
-          "hex": "E72F1D"
-        },
-        {
-          "name": "Silver",
-          "hex": "818184"
-        },
-        {
-          "name": "transparent",
-          "hex": "E4E7E5",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf"
-    },
-    {
-      "name": "Glow {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Glowex",
-          "hex": "06B100",
-          "glow": true
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "AT"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PETG",
-      "density": 1.29,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "2C2C2C"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Bronze",
-          "hex": "A98C4B"
-        },
-        {
-          "name": "Copper",
-          "hex": "845239"
-        },
-        {
-          "name": "Emerald Green",
-          "hex": "0B6A2F"
-        },
-        {
-          "name": "Gold",
-          "hex": "E3B145"
-        },
-        {
-          "name": "Grey",
-          "hex": "A49D8E"
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "E72F1D"
-        },
-        {
-          "name": "Light Blue",
-          "hex": "2E56F1"
-        },
-        {
-          "name": "Magenta",
-          "hex": "C80181"
-        },
-        {
-          "name": "Metallic",
-          "hex": "45444A"
-        },
-        {
-          "name": "Military Green",
-          "hex": "515234"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "2C3294"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "9FEC41"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Neon Red",
-          "hex": "E03F26"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "FFFB00"
-        },
-        {
-          "name": "Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Purple",
-          "hex": "963877"
-        },
-        {
-          "name": "Red",
-          "hex": "98282F"
-        },
-        {
-          "name": "Signal Green",
-          "hex": "41A840"
-        },
-        {
-          "name": "Silver",
-          "hex": "A8B0BD"
-        },
-        {
-          "name": "transparent",
-          "hex": "E4E7E5",
-          "translucent": true
-        },
-        {
-          "name": "Transparent Blue",
-          "hex": "003287",
-          "translucent": true
-        },
-        {
-          "name": "Transparent Green",
-          "hex": "41A840",
-          "translucent": true
-        },
-        {
-          "name": "Transparent Orange",
-          "hex": "FF5F2E",
-          "translucent": true
-        },
-        {
-          "name": "Transparent Red",
-          "hex": "98282F",
-          "translucent": true
-        },
-        {
-          "name": "Transparent Yellow",
-          "hex": "FFD342",
-          "translucent": true
-        },
-        {
-          "name": "Turquoise",
-          "hex": "3292B2"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFD342"
-        }
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf"
-    },
-    {
-      "name": "BioFusion {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Blue Fire",
-          "hex": "0353BA"
-        },
-        {
-          "name": "Cherry Red",
-          "hex": "000000"
-        },
-        {
-          "name": "Jet Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Metallic Grey",
-          "hex": "959FA1"
-        },
-        {
-          "name": "Reptile Green",
-          "hex": "06B100"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf"
-    },
-    {
-      "name": "BioFusion Silk {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Arctic White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Epic Purple",
-          "hex": "6000B0"
-        },
-        {
-          "name": "Inca Gold",
-          "hex": "F6C500"
-        },
-        {
-          "name": "Quicksilver",
-          "hex": "A8B0BD"
-        },
-        {
-          "name": "Steampunk Copper",
-          "hex": "E87A27"
-        },
-        {
-          "name": "Venom Green",
-          "hex": "91C500"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf"
-    },
-    {
-      "name": "Flax {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Nature",
-          "hex": "EADAC2"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf"
-    },
-    {
-      "name": "GreenTEC Matte {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "55555E"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Nature",
-          "hex": "E0DABB"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "0E21AE"
-        },
-        {
-          "name": "Red",
-          "hex": "000000"
-        },
-        {
-          "name": "Silver",
-          "hex": "949597"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "finish": "matte",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-TDS-en.pdf"
-    },
-    {
-      "name": "GreenTEC {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "55555E"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "000000"
-        },
-        {
-          "name": "Nature",
-          "hex": "F1E6B2"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "0353BA"
-        },
-        {
-          "name": "Silver",
-          "hex": "999AA0"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-TDS-en.pdf"
-    },
-    {
-      "name": "Pearl {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Nature",
-          "hex": "EFE8D8"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pearl-TDS-en.pdf"
-    },
-    {
-      "name": "Wood {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Dark Wood",
-          "hex": "6E4325"
-        },
-        {
-          "name": "Nature",
-          "hex": "CAAC78"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/wood-TDS-en.pdf"
-    },
-    {
-      "name": "FLEX Hard {color_name}",
-      "material": "TPU-CF",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-hard-cf-TDS-en.pdf",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "FLEX Hard {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Transparent",
-          "hex": "EFE8D8",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-hard-TDS-en.pdf"
-    },
-    {
-      "name": "FLEX Medium {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Anthracite",
-          "hex": "55555E"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "ESD Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "CE5D4C"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "005DA4"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "69EE00"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "F67405"
-        },
-        {
-          "name": "Neon Red",
-          "hex": "E72F1D"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "FFFB00"
-        },
-        {
-          "name": "Transparent",
-          "hex": "EFE8D8",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf"
-    },
-    {
-      "name": "FLEX Semisoft {color_name}",
-      "material": "TPU",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Transparent",
-          "hex": "EFE8D8",
-          "translucent": true
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-semisoft-TDS-en.pdf"
-    },
-    {
       "name": "HS {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -5148,28 +7048,104 @@
       "diameters": [
         1.75
       ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-hs-TDS-en.pdf",
       "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "383E42",
+          "finish": "glossy",
+          "eans": [
+            "9010241400065"
+          ]
+        },
         {
           "name": "Black",
           "hex": "000000",
           "finish": "glossy",
-          "sku": [
+          "eans": [
             "9010241400027"
           ]
         },
         {
-          "name": "White",
-          "hex": "FFFFFF",
+          "name": "Brown",
+          "hex": "85654D",
           "finish": "glossy",
-          "sku": [
-            "9010241400010"
+          "eans": [
+            "9010241400225"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "glossy",
+          "eans": [
+            "9010241400041"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "C05447",
+          "finish": "glossy",
+          "eans": [
+            "9010241400263"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "008FDF",
+          "finish": "glossy",
+          "eans": [
+            "9010241400232"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "eans": [
+            "9010241400058"
+          ]
+        },
+        {
+          "name": "Military Beige",
+          "hex": "C4B09E",
+          "finish": "glossy",
+          "eans": [
+            "9010241400430"
+          ]
+        },
+        {
+          "name": "Military Dark Green",
+          "hex": "2A372C",
+          "eans": [
+            "9010241400447"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "5F7059",
+          "finish": "glossy",
+          "eans": [
+            "9010241400256"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "4B4EA2",
+          "finish": "glossy",
+          "eans": [
+            "9010241400140"
           ]
         },
         {
           "name": "Neon Green",
           "hex": "98FA42",
           "finish": "glossy",
-          "sku": [
+          "eans": [
             "9010241400270"
           ]
         },
@@ -5177,7 +7153,7 @@
           "name": "Neon Orange",
           "hex": "FF871A",
           "finish": "glossy",
-          "sku": [
+          "eans": [
             "9010241400287"
           ]
         },
@@ -5185,151 +7161,75 @@
           "name": "Neon Yellow",
           "hex": "F1F02D",
           "finish": "glossy",
-          "sku": [
+          "eans": [
             "9010241400300"
-          ]
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "C05447",
-          "finish": "glossy",
-          "sku": [
-            "9010241400263"
-          ]
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "4B4EA2",
-          "finish": "glossy",
-          "sku": [
-            "9010241400140"
-          ]
-        },
-        {
-          "name": "Anthracite",
-          "hex": "383E42",
-          "finish": "glossy",
-          "sku": [
-            "9010241400065"
-          ]
-        },
-        {
-          "name": "Metallic",
-          "hex": "4D4C50",
-          "sku": [
-            "9010241400058"
-          ]
-        },
-        {
-          "name": "Silver",
-          "hex": "C4C5C6",
-          "finish": "glossy",
-          "sku": [
-            "9010241400089"
-          ]
-        },
-        {
-          "name": "Grey",
-          "hex": "C6C5BA",
-          "finish": "glossy",
-          "sku": [
-            "9010241400041"
-          ]
-        },
-        {
-          "name": "Military Beige",
-          "hex": "C4B09E",
-          "finish": "glossy",
-          "sku": [
-            "9010241400430"
-          ]
-        },
-        {
-          "name": "Yellow",
-          "hex": "F4D719",
-          "finish": "glossy",
-          "sku": [
-            "9010241400164"
           ]
         },
         {
           "name": "Orange",
           "hex": "F6A351",
           "finish": "glossy",
-          "sku": [
+          "eans": [
             "9010241400171"
-          ]
-        },
-        {
-          "name": "Red",
-          "hex": "B9333B",
-          "finish": "glossy",
-          "sku": [
-            "9010241400157"
-          ]
-        },
-        {
-          "name": "Light Blue",
-          "hex": "008FDF",
-          "finish": "glossy",
-          "sku": [
-            "9010241400232"
-          ]
-        },
-        {
-          "name": "Turquoise",
-          "hex": "40B2BE",
-          "finish": "glossy",
-          "sku": [
-            "9010241400201"
-          ]
-        },
-        {
-          "name": "Military Green",
-          "hex": "5F7059",
-          "finish": "glossy",
-          "sku": [
-            "9010241400256"
-          ]
-        },
-        {
-          "name": "Military Dark Green",
-          "hex": "2A372C",
-          "sku": [
-            "9010241400447"
-          ]
-        },
-        {
-          "name": "Brown",
-          "hex": "85654D",
-          "finish": "glossy",
-          "sku": [
-            "9010241400225"
-          ]
-        },
-        {
-          "name": "Pastel Green",
-          "hex": "A5D0B7",
-          "finish": "glossy",
-          "sku": [
-            "9010241400454"
           ]
         },
         {
           "name": "Pastel Blue",
           "hex": "A7C9E5",
           "finish": "glossy",
-          "sku": [
+          "eans": [
             "9010241400461"
           ]
+        },
+        {
+          "name": "Pastel Green",
+          "hex": "A5D0B7",
+          "finish": "glossy",
+          "eans": [
+            "9010241400454"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "B9333B",
+          "finish": "glossy",
+          "eans": [
+            "9010241400157"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "finish": "glossy",
+          "eans": [
+            "9010241400089"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40B2BE",
+          "finish": "glossy",
+          "eans": [
+            "9010241400201"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "glossy",
+          "eans": [
+            "9010241400010"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F4D719",
+          "finish": "glossy",
+          "eans": [
+            "9010241400164"
+          ]
         }
-      ],
-      "bed_temp_range": [
-        20,
-        60
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-hs-TDS-en.pdf"
+      ]
     }
   ]
 }
