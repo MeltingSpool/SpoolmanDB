@@ -2240,6 +2240,228 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
+      "name": "Panchroma™ Regular {color_name}",
+      "material": "PLA",
+      "density": 1.19,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "080A0D",
+          "sku": [
+            "CA19029"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "E2DEDB",
+          "sku": [
+            "CA19030"
+          ]
+        },
+        {
+          "name": "Cold White",
+          "hex": "EAECF5",
+          "sku": [
+            "CA19040"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "E72F1D",
+          "sku": [
+            "CA19032"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F67405",
+          "sku": [
+            "CA19035"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "F2306E",
+          "sku": [
+            "PC1001033"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "EE9BB5",
+          "sku": [
+            "PC1001022"
+          ]
+        },
+        {
+          "name": "Wine Red",
+          "hex": "E0191E",
+          "sku": [
+            "PC1001024"
+          ]
+        },
+        {
+          "name": "Lemon Yellow",
+          "hex": "F1D335",
+          "sku": [
+            "PC1001030"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F3B400",
+          "sku": [
+            "CA19036"
+          ]
+        },
+        {
+          "name": "Cream",
+          "hex": "E5C8A2",
+          "sku": [
+            "PC1001031"
+          ]
+        },
+        {
+          "name": "Beige",
+          "hex": "C6AD74",
+          "sku": [
+            "PC1001027"
+          ]
+        },
+        {
+          "name": "Tan",
+          "hex": "A79E82",
+          "sku": [
+            "PC1001035"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "55331A",
+          "sku": [
+            "CA19038"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "06924D",
+          "sku": [
+            "CA19034"
+          ]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "DEDE00",
+          "sku": [
+            "PC1001032"
+          ]
+        },
+        {
+          "name": "Jungle Green",
+          "hex": "446B20",
+          "sku": [
+            "PC1001025"
+          ]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "857C00",
+          "sku": [
+            "PC1001026"
+          ]
+        },
+        {
+          "name": "Dark Olive Drab",
+          "hex": "575B54",
+          "sku": [
+            "PC1001036"
+          ]
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "0066D9",
+          "sku": [
+            "PC1001034"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "003776",
+          "sku": [
+            "CA19033"
+          ]
+        },
+        {
+          "name": "Aqua Blue",
+          "hex": "39B9DB",
+          "sku": [
+            "PC1001028"
+          ]
+        },
+        {
+          "name": "Stone Blue",
+          "hex": "40719A",
+          "sku": [
+            "PC1001029"
+          ]
+        },
+        {
+          "name": "Polymaker Teal",
+          "hex": "4CC0C7",
+          "sku": [
+            "CA19039"
+          ]
+        },
+        {
+          "name": "Steel Grey",
+          "hex": "616469",
+          "sku": [
+            "CA19037"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "8C9099",
+          "sku": [
+            "CA19031"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "485259",
+          "sku": [
+            "PC1001037"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "6C47B2",
+          "sku": [
+            "PC1001023"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Panchroma™ Dual Matte {color_name}",
       "material": "PLA",
       "density": 1.37,
@@ -3718,8 +3940,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "extruder_temp_range": [
         190,
@@ -3734,141 +3955,125 @@
           "name": "Black",
           "hex": "101820",
           "sku": [
-            "PJ01001",
-            "PJ01013"
+            "PJ01001"
           ],
           "eans": [
-            "6938936710745",
-            "6938936711957"
+            "6938936710745"
           ]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
           "sku": [
-            "PJ01002",
-            "PJ01014"
+            "PJ01002"
           ],
           "eans": [
-            "6938936710752",
-            "6938936711964"
+            "6938936710752"
           ]
         },
         {
           "name": "Slate Grey",
           "hex": "7A99AC",
           "sku": [
-            "PJ01003",
-            "PJ01015"
+            "PJ01003"
           ],
           "eans": [
-            "6938936710769",
-            "6938936711971"
+            "6938936710769"
           ]
         },
         {
-          "name": "Blue",
-          "hex": "0076CF"
+          "name": "Electric Blue",
+          "hex": "0076CF",
+          "sku": [
+            "PJ01005"
+          ],
+          "eans": [
+            "6938936710783"
+          ]
         },
         {
           "name": "Coral Red",
           "hex": "E10600",
           "sku": [
-            "PJ01004",
-            "PJ01016"
+            "PJ01004"
           ],
           "eans": [
-            "6938936710776",
-            "6938936711988"
+            "6938936710776"
           ]
         },
         {
           "name": "Green",
           "hex": "37AD68",
           "sku": [
-            "PJ01006",
-            "PJ01018"
+            "PJ01006"
           ],
           "eans": [
-            "6938936710790",
-            "6938936712008"
+            "6938936710790"
           ]
         },
         {
           "name": "Yellow",
           "hex": "FFC72C",
           "sku": [
-            "PJ01007",
-            "PJ01019"
+            "PJ01007"
           ],
           "eans": [
-            "6938936710806",
-            "6938936712015"
+            "6938936710806"
           ]
         },
         {
           "name": "Orange",
           "hex": "FF671F",
           "sku": [
-            "PJ01008",
-            "PJ01020"
+            "PJ01008"
           ],
           "eans": [
-            "6938936710813",
-            "6938936712022"
+            "6938936710813"
           ]
         },
         {
           "name": "Polymaker Teal",
           "hex": "3CCBDA",
           "sku": [
-            "PJ01010",
-            "PJ01022"
+            "PJ01010"
           ],
           "eans": [
-            "6938936710837",
-            "6938936712046"
+            "6938936710837"
           ]
         },
         {
           "name": "Pink",
           "hex": "FFB1BB",
           "sku": [
-            "PJ01009",
-            "PJ01021"
+            "PJ01009"
           ],
           "eans": [
-            "6938936710820",
-            "6938936712039"
+            "6938936710820"
           ]
         },
         {
           "name": "Beige",
           "hex": "E9DF97",
           "sku": [
-            "PJ01012",
-            "PJ01024"
+            "PJ01012"
           ],
           "eans": [
-            "6938936710851",
-            "6938936712060"
+            "6938936710851"
           ]
         },
         {
-          "name": "Clear",
+          "name": "Transparent",
           "hex": "F4FAFC",
           "sku": [
-            "PJ01011",
-            "PJ01023"
+            "PJ01011"
           ],
           "eans": [
-            "6938936710844",
-            "6938936712053"
+            "6938936710844"
           ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/specialty-and-support-materials/polysmooth-tm.md"
     },
     {
       "name": "PolySonic™ {color_name}",
@@ -4644,6 +4849,16 @@
           ]
         },
         {
+          "name": "Pastel Coral",
+          "hex": "F09A7E",
+          "sku": [
+            "CA04099"
+          ],
+          "eans": [
+            "6938936718338"
+          ]
+        },
+        {
           "name": "Pastel Ice",
           "hex": "A4D0DF",
           "sku": [
@@ -5176,6 +5391,13 @@
           "hex": "F0D6D9",
           "sku": [
             "PC1002015"
+          ]
+        },
+        {
+          "name": "Pastel Coral",
+          "hex": "F09A7E",
+          "sku": [
+            "PC1002032"
           ]
         },
         {
@@ -7919,73 +8141,6 @@
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
     },
     {
-      "name": "Panchroma {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        },
-        {
-          "weight": 1000,
-          "spool_type": "refill"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Dual Special Yin Yang",
-          "hex": "000000"
-        },
-        {
-          "name": "Satin",
-          "hex": "FFC946"
-        },
-        {
-          "name": "Uv Shift Natural To Orange",
-          "hex": "F6A25C"
-        },
-        {
-          "name": "Gold",
-          "hex": "b8813c"
-        },
-        {
-          "name": "Matte Pastel Coral",
-          "hex": "F09A7E",
-          "finish": "matte",
-          "sku": [
-            "CA04099",
-            "PC1002032"
-          ],
-          "eans": [
-            "6938936718338"
-          ]
-        },
-        {
-          "name": "Scarlet Red",
-          "hex": "e72f1d"
-        },
-        {
-          "name": "Teal",
-          "hex": "4cc0c7"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
       "name": "Panchroma Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -8261,72 +8416,6 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "PolySmooth {color_name}",
-      "material": "PLA",
-      "density": 1.1,
-      "weights": [
-        {
-          "weight": 750,
-          "spool_type": "cardboard",
-          "spool_weight": 125
-        }
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "E9DF97"
-        },
-        {
-          "name": "Black",
-          "hex": "101820"
-        },
-        {
-          "name": "Blue",
-          "hex": "0076CF"
-        },
-        {
-          "name": "Clear",
-          "hex": "DBD5D6"
-        },
-        {
-          "name": "Coral Red",
-          "hex": "E10600"
-        },
-        {
-          "name": "Orange",
-          "hex": "FF671F"
-        },
-        {
-          "name": "Pink",
-          "hex": "FFB1BB"
-        },
-        {
-          "name": "Polymaker Teal",
-          "hex": "3CCBDA"
-        },
-        {
-          "name": "Slate Grey",
-          "hex": "7A99AC"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFC72C"
-        }
-      ],
-      "country_of_origin": "CN",
-      "extruder_temp": 200,
-      "bed_temp": 60,
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
       "name": "Satin Panchroma {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -8591,49 +8680,6 @@
       "bed_temp_range": [
         50,
         60
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Polysmooth {color_name}",
-      "material": "PVB",
-      "density": 1.08,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 140
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Beige",
-          "hex": "D8CF8C"
-        },
-        {
-          "name": "Clear",
-          "hex": "EFE8D8"
-        },
-        {
-          "name": "Coral Red",
-          "hex": "DF3303"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFC946"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        75
       ],
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"

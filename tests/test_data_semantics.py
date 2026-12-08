@@ -262,4 +262,3 @@ def test_country_of_origin_requires_iso_alpha2(tmp_path):
     errors, _ = check_source_data_semantics(filaments_dir, materials_file)
     assert any("invalid country_of_origin 'China'" in e for e in errors)
     assert any("ISO 3166-1 alpha-2" in e for e in errors)
-

@@ -884,20 +884,7 @@
       ],
       "colors": [
         {
-          "name": "Magnetite 40% Grey",
-          "hex": "272E29"
-        },
-        {
-          "name": "Neon Green",
-          "hex": "A6EC5E",
-          "translucent": true
-        },
-        {
-          "name": "Orange for PPE",
-          "hex": "FF6600"
-        },
-        {
-          "name": "Prusa Green",
+          "name": "Prusa Pro Green",
           "hex": "00FA9A"
         },
         {
