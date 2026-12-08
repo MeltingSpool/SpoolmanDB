@@ -593,14 +593,14 @@
       "colors": [
         {
           "name": "Anthracite grey matte",
-          "hex": "808080",
+          "hex": "464949",
           "eans": [
             "3830067445936"
           ]
         },
         {
           "name": "Beige matte",
-          "hex": "808080",
+          "hex": "A99377",
           "eans": [
             "3830067445882"
           ]
@@ -636,7 +636,7 @@
         },
         {
           "name": "Grey matte",
-          "hex": "808080",
+          "hex": "B0B2AE",
           "eans": [
             "3830067445851",
             "3830067445967"
@@ -899,7 +899,7 @@
       "colors": [
         {
           "name": "Anthracite grey matte",
-          "hex": "808080",
+          "hex": "464949",
           "eans": [
             "3830067447503"
           ]
@@ -951,7 +951,7 @@
       "colors": [
         {
           "name": "Anthracite grey matte",
-          "hex": "808080",
+          "hex": "464949",
           "eans": [
             "3830067444052"
           ]
@@ -994,21 +994,21 @@
         },
         {
           "name": "Grey matte",
-          "hex": "808080",
+          "hex": "B0B2AE",
           "eans": [
             "3830067444083"
           ]
         },
         {
           "name": "Light Ivory Matte",
-          "hex": "808080",
+          "hex": "EAD3B6",
           "eans": [
             "3830067447206"
           ]
         },
         {
           "name": "Light grey matte",
-          "hex": "808080",
+          "hex": "B9B7B1",
           "eans": [
             "3830067444113"
           ]
@@ -1425,14 +1425,14 @@
       "colors": [
         {
           "name": "Anthracite grey matte",
-          "hex": "808080",
+          "hex": "464949",
           "eans": [
             "3830067443987"
           ]
         },
         {
           "name": "Beige matte",
-          "hex": "808080",
+          "hex": "A99377",
           "eans": [
             "3830067445424"
           ]
@@ -1461,7 +1461,7 @@
         },
         {
           "name": "Grey matte",
-          "hex": "808080",
+          "hex": "B0B2AE",
           "eans": [
             "3830067441044",
             "3830067444342"
@@ -1469,7 +1469,7 @@
         },
         {
           "name": "Light grey matte",
-          "hex": "808080",
+          "hex": "B9B7B1",
           "eans": [
             "3830067447701"
           ]
@@ -1739,7 +1739,7 @@
         },
         {
           "name": "Grey glitter",
-          "hex": "808080",
+          "hex": "6A6B67",
           "pattern": "sparkle",
           "eans": [
             "3830067440320"
@@ -2076,14 +2076,14 @@
       "colors": [
         {
           "name": "Antique bronze",
-          "hex": "808080",
+          "hex": "645938",
           "eans": [
             "3830067445172"
           ]
         },
         {
           "name": "Copper",
-          "hex": "808080",
+          "hex": "84412C",
           "eans": [
             "3830067445165"
           ]
@@ -2308,7 +2308,7 @@
         },
         {
           "name": "Cork",
-          "hex": "808080",
+          "hex": "715340",
           "eans": [
             "3830067441105"
           ]
