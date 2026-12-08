@@ -12,7 +12,7 @@ name: Catalog preview
 # already-open PRs get their first comment.
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
     paths:
       - "filaments/**"
