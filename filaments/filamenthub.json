@@ -2,145 +2,6 @@
   "manufacturer": "Filament Hub",
   "filaments": [
     {
-      "name": "Chameleon {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Burgundy Red",
-          "hex": "808080"
-        },
-        {
-          "name": "Carnation",
-          "hex": "808080"
-        },
-        {
-          "name": "Chameleon - Black",
-          "hex": "022640"
-        },
-        {
-          "name": "Klein Blue",
-          "hex": "808080"
-        },
-        {
-          "name": "Leaf Green",
-          "hex": "808080"
-        },
-        {
-          "name": "Nebula Purple",
-          "hex": "808080"
-        },
-        {
-          "name": "Polar Star Green",
-          "hex": "808080"
-        },
-        {
-          "name": "Red Rose",
-          "hex": "808080"
-        },
-        {
-          "name": "Tiffany Blue",
-          "hex": "808080"
-        },
-        {
-          "name": "Tulip Yellow",
-          "hex": "808080"
-        },
-        {
-          "name": "Violets Purple",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "AU"
-    },
-    {
-      "name": "Economy {color_name}",
-      "material": "PETG",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
-      "colors": [
-        {
-          "name": "black",
-          "hex": "808080"
-        },
-        {
-          "name": "Red",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "AU"
-    },
-    {
-      "name": "Glow {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Luminous Blue",
-          "hex": "808080"
-        },
-        {
-          "name": "Luminous Green",
-          "hex": "808080"
-        },
-        {
-          "name": "Luminous White",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "AU"
-    },
-    {
       "name": "Gradient {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -331,7 +192,10 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "808080"
+          "hex": "0D0E0F",
+          "sku": [
+            "STPETGM02B"
+          ]
         }
       ],
       "finish": "matte",
@@ -405,8 +269,11 @@
           "hex": "792c34"
         },
         {
-          "name": "Galaxy Purple",
-          "hex": "808080"
+          "name": "Dark Galaxy Purple",
+          "hex": "2E1A47",
+          "sku": [
+            "FH-Pantone-2627C"
+          ]
         },
         {
           "name": "Grey",
