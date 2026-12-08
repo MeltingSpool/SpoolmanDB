@@ -40,116 +40,174 @@
       "country_of_origin": "HU",
       "colors": [
         {
-          "name": "White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "0000FF"
-        },
-        {
-          "name": "Green",
-          "hex": "008000"
-        },
-        {
-          "name": "Yellow",
-          "hex": "FFFF00"
-        },
-        {
-          "name": "Red",
-          "hex": "FF0000"
-        },
-        {
           "name": "Sand",
-          "hex": "C2B280"
-        },
-        {
-          "name": "Pink",
-          "hex": "FFC0CB"
+          "hex": "AB8D65",
+          "sku": [
+            "Ri04BC175SU0020-1"
+          ],
+          "eans": [
+            "5999137702473"
+          ]
         },
         {
           "name": "Ice blue",
-          "hex": "95C8D8"
+          "hex": "9EB9D7",
+          "sku": [
+            "Ri04BC175SU0112-1"
+          ],
+          "eans": [
+            "5999137702497"
+          ]
         },
         {
           "name": "Gold",
-          "hex": "FFD700"
+          "hex": "AF8516",
+          "sku": [
+            "Ri04GC1755417-1"
+          ],
+          "eans": [
+            "5999137702275"
+          ]
         },
         {
           "name": "Aluminium",
-          "hex": "A9ACB6"
-        },
-        {
-          "name": "Brown",
-          "hex": "A52A2A"
+          "hex": "9D9E9C",
+          "sku": [
+            "Ri04GC1755557-1"
+          ],
+          "eans": [
+            "5999137702244"
+          ]
         },
         {
           "name": "Amethyst",
-          "hex": "9966CC"
+          "hex": "090356",
+          "sku": [
+            "Ri04BC175SU0120-1"
+          ],
+          "eans": [
+            "5999137702251"
+          ]
         },
         {
           "name": "Pearl",
-          "hex": "FDEEF4"
+          "hex": "C6BC9C",
+          "sku": [
+            "Ri04BC175SU0010-1"
+          ],
+          "eans": [
+            "5999137702466"
+          ]
         },
         {
           "name": "Fluorescent green",
-          "hex": "39FF14"
+          "hex": "ABDF5C",
+          "sku": [
+            "Ri04BC175SU0136-1"
+          ],
+          "eans": [
+            "5999137702374"
+          ]
         },
         {
           "name": "Bright yellow",
-          "hex": "FFAE42"
+          "hex": "D8C101",
+          "sku": [
+            "Ri04BC175SU0027-1"
+          ],
+          "eans": [
+            "5999137702336"
+          ]
         },
         {
           "name": "Lime",
-          "hex": "00FF00"
+          "hex": "34A21A",
+          "sku": [
+            "Ri04BC175SU0049-1"
+          ],
+          "eans": [
+            "5999137702510"
+          ]
         },
         {
           "name": "Natural",
-          "hex": "EEEEEE"
+          "hex": "EEEEEE",
+          "sku": [
+            "Ri121750000-1"
+          ],
+          "eans": [
+            "5999137702534"
+          ]
         },
         {
           "name": "Fluorescent pink",
-          "hex": "FF1493"
+          "hex": "F63457",
+          "sku": [
+            "Ri04BC175SU0067-1"
+          ],
+          "eans": [
+            "5999137702367"
+          ]
         },
         {
           "name": "Stone",
-          "hex": "8B8589"
+          "hex": "B8B497",
+          "sku": [
+            "Ri04BC175SU0008-1"
+          ],
+          "eans": [
+            "5999137702503"
+          ]
         },
         {
           "name": "Bronze",
-          "hex": "CD7F32"
-        },
-        {
-          "name": "Pale grey",
-          "hex": "E5E5E5"
-        },
-        {
-          "name": "Rainbow",
-          "hexes": [
-            "FF0000",
-            "FFA500",
-            "FFFF00",
-            "008000",
-            "0000FF",
-            "800080"
+          "hex": "8D6756",
+          "sku": [
+            "Ri04BC175SU0018-1"
           ],
-          "multi_color_direction": "longitudinal"
+          "eans": [
+            "5999137702305"
+          ]
+        },
+        {
+          "name": "Slate grey",
+          "hex": "606572",
+          "sku": [
+            "RI04BC175SU0175-1"
+          ],
+          "eans": [
+            "5999137702565"
+          ]
         },
         {
           "name": "Neon yellow",
-          "hex": "E0FE00"
+          "hex": "FAFF70",
+          "sku": [
+            "Ri04BC175SU0053-1"
+          ],
+          "eans": [
+            "5999137702541"
+          ]
         },
         {
           "name": "Antique gold",
-          "hex": "BBA14F"
+          "hex": "C7B377",
+          "sku": [
+            "Ri04BC175SU0016-1"
+          ],
+          "eans": [
+            "5999137702558"
+          ]
         },
         {
           "name": "Medium orange",
-          "hex": "F37021"
+          "hex": "FFE05F",
+          "sku": [
+            "Ri04BC175SU0060-1"
+          ],
+          "eans": [
+            "5999137702343"
+          ]
         },
         {
           "name": "Mixed colors",
@@ -159,14 +217,6 @@
             "FF0000"
           ],
           "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Peach",
-          "hex": "FFDAB9"
-        },
-        {
-          "name": "Orange",
-          "hex": "FFA500"
         }
       ]
     },
@@ -188,19 +238,43 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "FFFF00"
+          "hex": "FFE20E",
+          "sku": [
+            "Ri04G1751023-1"
+          ],
+          "eans": [
+            "5999137700448"
+          ]
         },
         {
           "name": "Red",
-          "hex": "FF0000"
+          "hex": "FD4736",
+          "sku": [
+            "Ri04G1753020-1"
+          ],
+          "eans": [
+            "5999137700424"
+          ]
         },
         {
           "name": "Blue",
-          "hex": "0000FF"
+          "hex": "4479EA",
+          "sku": [
+            "Ri04G1755017-1"
+          ],
+          "eans": [
+            "5999137700400"
+          ]
         },
         {
           "name": "Green",
-          "hex": "008000"
+          "hex": "6AB248",
+          "sku": [
+            "Ri04G1756010-1"
+          ],
+          "eans": [
+            "5999137700479"
+          ]
         },
         {
           "name": "Grey",
@@ -214,15 +288,33 @@
         },
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "21201E",
+          "sku": [
+            "Ri04G1759017-1"
+          ],
+          "eans": [
+            "5999137700387"
+          ]
         },
         {
           "name": "Chocolate brown",
-          "hex": "4A2F13"
+          "hex": "2A1D17",
+          "sku": [
+            "Ri04GC1754787-1"
+          ],
+          "eans": [
+            "5999137700363"
+          ]
         },
         {
           "name": "Cool white",
-          "hex": "F4F6F7"
+          "hex": "CFEFE2",
+          "sku": [
+            "Ri12G1751223-1"
+          ],
+          "eans": [
+            "5999137700394"
+          ]
         }
       ],
       "extruder_temp": 210,
@@ -354,35 +446,6 @@
       "bed_temp": 60
     },
     {
-      "name": "Filacorn Silk {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 225
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "finish": "glossy",
-      "country_of_origin": "HU",
-      "colors": [
-        {
-          "name": "Antique gold",
-          "hex": "BBA14F"
-        },
-        {
-          "name": "Bronze",
-          "hex": "CD7F32"
-        }
-      ],
-      "extruder_temp": 210,
-      "bed_temp": 60
-    },
-    {
       "name": "Filatech {color_name}",
       "material": "PETG",
       "density": 1.27,
@@ -409,15 +472,33 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "1A171A",
+          "sku": [
+            "Ri31G1759017-1"
+          ],
+          "eans": [
+            "5999137704606"
+          ]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FCFCFA",
+          "sku": [
+            "Ri31G1759010-1"
+          ],
+          "eans": [
+            "5999137704590"
+          ]
         },
         {
           "name": "Green",
-          "hex": "008000"
+          "hex": "3C802F",
+          "sku": [
+            "Ri31G1756010-1"
+          ],
+          "eans": [
+            "5999137704675"
+          ]
         },
         {
           "name": "Grey",
@@ -431,27 +512,53 @@
         },
         {
           "name": "Red",
-          "hex": "FF0000"
+          "hex": "CD211C",
+          "sku": [
+            "Ri31G1753020-1"
+          ],
+          "eans": [
+            "5999137704644"
+          ]
         },
         {
           "name": "Blue",
-          "hex": "0000FF"
+          "hex": "1F5EC3",
+          "sku": [
+            "Ri31G1755017-1"
+          ],
+          "eans": [
+            "5999137704613"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "FFFF00"
-        },
-        {
-          "name": "Bone white",
-          "hex": "E2DCCC"
+          "hex": "FCD924",
+          "sku": [
+            "Ri31G1751023-1"
+          ],
+          "eans": [
+            "5999137704651"
+          ]
         },
         {
           "name": "Brown",
-          "hex": "A52A2A"
+          "hex": "2F2019",
+          "sku": [
+            "Ri31GC1754787-1"
+          ],
+          "eans": [
+            "5999137706716"
+          ]
         },
         {
           "name": "Natural",
-          "hex": "EEEEEE"
+          "hex": "EEEEEE",
+          "sku": [
+            "Ri311750000-1"
+          ],
+          "eans": [
+            "5999137704620"
+          ]
         },
         {
           "name": "Marble blue",
@@ -549,22 +656,43 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "D0C7B5",
+          "sku": [
+            "Ri61BC175SU0001-1"
+          ],
+          "eans": [
+            "5999137705696"
+          ]
         },
         {
           "name": "Black",
-          "hex": "000000",
+          "hex": "21211F",
           "eans": [
             "5999137705702"
+          ],
+          "sku": [
+            "Ri61BC175SU0002-1"
           ]
         },
         {
           "name": "Yellow",
-          "hex": "FFFF00"
+          "hex": "D4A303",
+          "sku": [
+            "Ri61G1751023-1"
+          ],
+          "eans": [
+            "5999137705740"
+          ]
         },
         {
           "name": "Green",
-          "hex": "008000"
+          "hex": "356027",
+          "sku": [
+            "Ri61G1756010-1"
+          ],
+          "eans": [
+            "5999137705733"
+          ]
         },
         {
           "name": "Grey",
@@ -578,11 +706,23 @@
         },
         {
           "name": "Red",
-          "hex": "FF0000"
+          "hex": "C3362A",
+          "sku": [
+            "Ri61G1753020-1"
+          ],
+          "eans": [
+            "5999137705726"
+          ]
         },
         {
           "name": "Blue",
-          "hex": "0000FF"
+          "hex": "183571",
+          "sku": [
+            "Ri61G1755017-1"
+          ],
+          "eans": [
+            "5999137705719"
+          ]
         }
       ]
     },
