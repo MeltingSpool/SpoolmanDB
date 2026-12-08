@@ -47,7 +47,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "707D8C",
           "sku": [
             "67bbc6e88ee45"
           ],
@@ -148,7 +148,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "668084",
           "sku": [
             "67bbc6e88ee44"
           ],
@@ -319,7 +319,7 @@
         },
         {
           "name": "Medium Grey",
-          "hex": "808080",
+          "hex": "8B9AA3",
           "sku": [
             "68fe986a6c038"
           ]
@@ -416,7 +416,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "777E83",
           "sku": [
             "6983c5fc60dcc"
           ],
@@ -879,8 +879,9 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "465057",
           "sku": [
+            "STDPLAGRY1K",
             "STDPLAGRY10K"
           ]
         },
@@ -910,7 +911,7 @@
         },
         {
           "name": "Matte Grey",
-          "hex": "808080",
+          "hex": "7A8384",
           "finish": "matte",
           "sku": [
             "67bbc6e24e7d8"
@@ -1132,9 +1133,11 @@
         },
         {
           "name": "Fuchsia",
-          "hex": "808080",
+          "hex": "8A1849",
           "sku": [
-            "2020Fuchsia"
+            "2020Fuchsia",
+            "2020Fuchsia-1",
+            "2020Fuchsia-2"
           ]
         },
         {
@@ -1146,17 +1149,18 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9AA4AA",
           "sku": [
             "6983c5d8e1c6d"
           ]
         },
         {
           "name": "Gun Metal Grey",
-          "hex": "808080",
+          "hex": "242928",
           "finish": "matte",
           "sku": [
-            "2027GUNGREY"
+            "2027GUNGREY",
+            "67bbc4d7c8d8a"
           ]
         },
         {
@@ -1168,10 +1172,11 @@
         },
         {
           "name": "Medium Grey",
-          "hex": "808080",
+          "hex": "A6AEAA",
           "finish": "matte",
           "sku": [
-            "2027MEDGREY"
+            "2027MEDGREY",
+            "67bbc4d8bda63"
           ]
         },
         {
@@ -1302,7 +1307,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "3E4D4E",
           "sku": [
             "67bbc80ed63f7"
           ],
@@ -1415,14 +1420,14 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "A6AEAA",
           "sku": [
             "6a31e03d2da8d"
           ]
         },
         {
           "name": "Gun Metal Grey",
-          "hex": "808080",
+          "hex": "292E33",
           "sku": [
             "2032GREY"
           ]
@@ -1524,7 +1529,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "666D6D",
           "sku": [
             "6983c5fa709fe"
           ],
@@ -1612,9 +1617,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "4F5A5C",
           "sku": [
-            "68fe8db376a05"
+            "STDPETGGRY1K",
+            "STDPETGGRY10K"
           ],
           "eans": [
             "8770620000866"
@@ -1675,9 +1681,9 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "627071",
           "sku": [
-            "68fe8dbc9f773"
+            "STDABSGRY1K"
           ],
           "eans": [
             "8770620000897"
@@ -1742,7 +1748,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "89979E",
           "sku": [
             "68fe986ee38f9"
           ]
