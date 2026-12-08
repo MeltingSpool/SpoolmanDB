@@ -1668,8 +1668,8 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 5000,
-          "spool_type": "cardboard"
+          "weight": 1000,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [
@@ -1678,24 +1678,12 @@
       "country_of_origin": "IT",
       "colors": [
         {
-          "name": "Batch production",
-          "hex": "808080"
+          "name": "Black",
+          "hex": "282821"
         },
         {
-          "name": "Rapid prototyping",
-          "hex": "808080"
-        },
-        {
-          "name": "Schools and labs",
-          "hex": "808080"
-        },
-        {
-          "name": "Print farms",
-          "hex": "808080"
-        },
-        {
-          "name": "Everyday printing",
-          "hex": "808080"
+          "name": "White",
+          "hex": "ffffff"
         }
       ],
       "extruder_temp_range": [
