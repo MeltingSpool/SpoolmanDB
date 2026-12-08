@@ -216,35 +216,6 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Silk Plus {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
-      "colors": [
-        {
-          "name": "Silver",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
       "name": "Silk Rainbow {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -373,11 +344,6 @@
         {
           "name": "Clear",
           "hex": "ffffff",
-          "translucent": true
-        },
-        {
-          "name": "Orange",
-          "hex": "808080",
           "translucent": true
         }
       ],

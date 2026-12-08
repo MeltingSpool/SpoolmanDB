@@ -40,7 +40,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "8C9094"
         },
         {
           "name": "Red",
@@ -89,10 +89,6 @@
         {
           "name": "White",
           "hex": "F2F2F2"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "Blue",
