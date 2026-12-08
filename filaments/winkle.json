@@ -191,7 +191,7 @@
       "colors": [
         {
           "name": "Amber",
-          "hex": "808080",
+          "hex": "942310",
           "sku": [
             "winkle-crystal-petg-filament-175-mm-0300-kg-amber"
           ]
@@ -254,7 +254,7 @@
         },
         {
           "name": "Lime",
-          "hex": "808080",
+          "hex": "6E972A",
           "sku": [
             "winkle-crystal-petg-filament-175-mm-0300-kg-lime"
           ]
@@ -395,7 +395,7 @@
         },
         {
           "name": "BRICK",
-          "hex": "808080",
+          "hex": "985226",
           "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-brick"
           ]
@@ -430,7 +430,7 @@
         },
         {
           "name": "CONCRETE",
-          "hex": "808080",
+          "hex": "6D7671",
           "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-concrete"
           ]
@@ -458,7 +458,7 @@
         },
         {
           "name": "Coral",
-          "hex": "808080",
+          "hex": "A41E1E",
           "sku": [
             "pla-hd-glitter-particles-winkle-pla-hd-glitter-filament-175-mm-0300-kg-coral"
           ]
@@ -472,7 +472,7 @@
         },
         {
           "name": "Dark Bronze",
-          "hex": "808080",
+          "hex": "312A26",
           "sku": [
             "winkle-interference-hd-pla-filament-175-mm-0300-kg-dark-bronze"
           ]
@@ -640,7 +640,7 @@
         },
         {
           "name": "QUARTZ",
-          "hex": "808080",
+          "hex": "735955",
           "sku": [
             "texture-winkle-hd-pla-filament-175-mm-0300-kg-quartz"
           ]
@@ -675,7 +675,7 @@
         },
         {
           "name": "Soft Lilac",
-          "hex": "808080",
+          "hex": "B19DA3",
           "sku": [
             "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-soft-lilac"
           ]
@@ -704,7 +704,7 @@
         },
         {
           "name": "Violet Agate",
-          "hex": "808080",
+          "hex": "433A49",
           "sku": [
             "winkle-interference-hd-pla-filament-175-mm-0300-kg-violet-agate"
           ]
@@ -903,52 +903,6 @@
       "finish": "glossy"
     },
     {
-      "name": "UL94 {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 750,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "ES",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "1a1a1a",
-          "sku": [
-            "pla-ul94-v0-winkle-filament-175-mm-0750-kg-black"
-          ]
-        },
-        {
-          "name": "Gray",
-          "hex": "808080",
-          "sku": [
-            "pla-ul94-v0-winkle-filament-175-mm-0750-kg-gray"
-          ]
-        },
-        {
-          "name": "White",
-          "hex": "f5f5f5",
-          "sku": [
-            "pla-ul94-v0-winkle-filament-175-mm-0750-kg-white"
-          ]
-        }
-      ]
-    },
-    {
       "name": "{color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -1049,7 +1003,7 @@
         },
         {
           "name": "Iron Gray",
-          "hex": "808080",
+          "hex": "242423",
           "sku": [
             "tough-winkle-pla-filament-175-mm-0300-kg-iron-gray"
           ]
@@ -1063,7 +1017,7 @@
         },
         {
           "name": "Maple",
-          "hex": "808080",
+          "hex": "9C928B",
           "sku": [
             "wood-winkle-pla-filament-175-mm-0300-kg-maple"
           ]
