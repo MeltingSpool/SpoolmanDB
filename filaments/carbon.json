@@ -2,36 +2,6 @@
   "manufacturer": "Carbon",
   "filaments": [
     {
-      "name": "High Speed Cf {color_name}",
-      "material": "PETG",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "US",
-      "fill": "carbon fiber"
-    },
-    {
       "name": "High Speed {color_name}",
       "material": "PETG",
       "density": 1.24,
@@ -67,7 +37,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -117,7 +88,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -142,7 +114,7 @@
         },
         {
           "name": "Semi-Transparent Food Grade",
-          "hex": "808080",
+          "hex": "D3C4B5",
           "translucent": true
         }
       ],
@@ -155,7 +127,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -176,7 +149,10 @@
         },
         {
           "name": "Food Grade - Blue",
-          "hex": "808080"
+          "hex": "3897F3",
+          "sku": [
+            "A7-V2LZ-PP8D"
+          ]
         },
         {
           "name": "Green",
@@ -192,7 +168,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -221,7 +198,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
