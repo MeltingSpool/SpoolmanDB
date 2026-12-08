@@ -321,7 +321,7 @@
         },
         {
           "name": "Dark Blue",
-          "hex": "808080",
+          "hex": "163A8E",
           "sku": [
             "IIID-HS-PETG-DARK-BLUE"
           ]
@@ -342,7 +342,7 @@
         },
         {
           "name": "Purple",
-          "hex": "808080",
+          "hex": "A54DCF",
           "sku": [
             "IIID-HS-PETG-PURPLE"
           ]
@@ -423,21 +423,21 @@
         },
         {
           "name": "Burgundy",
-          "hex": "808080",
+          "hex": "992929",
           "sku": [
             "IIID-HS-PLA-BURGUNDY"
           ]
         },
         {
           "name": "Chocolate",
-          "hex": "808080",
+          "hex": "6B4444",
           "sku": [
             "IIID-HS-PLA-CHOCOLATE"
           ]
         },
         {
           "name": "Cream Pink",
-          "hex": "808080",
+          "hex": "FFEBFB",
           "sku": [
             "IIID-HS-PLA-CREAM-PINK"
           ]
@@ -452,35 +452,35 @@
         },
         {
           "name": "Dark Green",
-          "hex": "808080",
+          "hex": "426049",
           "sku": [
             "IIID-HS-PLA-DARKGREEN"
           ]
         },
         {
           "name": "Deep Cyan",
-          "hex": "808080",
+          "hex": "34458F",
           "sku": [
             "IIID-HS-PLA-DEEPCYAN"
           ]
         },
         {
           "name": "Dove Grey",
-          "hex": "808080",
+          "hex": "E7E4CE",
           "sku": [
             "IIID-HS-PLA-DOVE-GREY"
           ]
         },
         {
           "name": "Duvet Yellow",
-          "hex": "808080",
+          "hex": "D0A30A",
           "sku": [
             "IIID-HS-PLA-DUVETYELLOW"
           ]
         },
         {
           "name": "Ebony Color",
-          "hex": "808080",
+          "hex": "846B6B",
           "sku": [
             "IIID-HS-PLA-EBONY"
           ]
@@ -494,14 +494,14 @@
         },
         {
           "name": "Faux Wood",
-          "hex": "808080",
+          "hex": "EDC99E",
           "sku": [
             "IIID-HS-PLA-FAUX-WOOD"
           ]
         },
         {
           "name": "Fluo Blue",
-          "hex": "808080",
+          "hex": "005FFF",
           "glow": true,
           "sku": [
             "IIID-HS-PLA-FLUOBLUE"
@@ -509,7 +509,7 @@
         },
         {
           "name": "Fluo Green",
-          "hex": "808080",
+          "hex": "54FF27",
           "glow": true,
           "sku": [
             "IIID-HS-PLA-FLUOGREEN"
@@ -517,7 +517,7 @@
         },
         {
           "name": "Fluo Orange",
-          "hex": "808080",
+          "hex": "FF5B00",
           "glow": true,
           "sku": [
             "IIID-HS-PLA-FLUOORANGE"
@@ -525,7 +525,7 @@
         },
         {
           "name": "Fluo Red",
-          "hex": "808080",
+          "hex": "F61F1F",
           "glow": true,
           "sku": [
             "IIID-HS-PLA-FLUORED"
@@ -533,21 +533,21 @@
         },
         {
           "name": "Frosty Desert Yellow",
-          "hex": "808080",
+          "hex": "E5B138",
           "sku": [
             "IIID-HS-PLA-FROSTYYELLOW"
           ]
         },
         {
           "name": "Grayish Green",
-          "hex": "808080",
+          "hex": "628B8C",
           "sku": [
             "IIID-HS-PLA-GRAYISHGREEN"
           ]
         },
         {
           "name": "Lavender",
-          "hex": "808080",
+          "hex": "EFB7EB",
           "sku": [
             "IIID-HS-PLA-LAVENDER"
           ]
@@ -568,21 +568,21 @@
         },
         {
           "name": "Lotus Pink",
-          "hex": "808080",
+          "hex": "FFBAE5",
           "sku": [
             "IIID-HS-PLA-LOTUSSPINK"
           ]
         },
         {
           "name": "Mahogany",
-          "hex": "808080",
+          "hex": "D99885",
           "sku": [
             "IIID-HS-PLA-MAHOGANY"
           ]
         },
         {
           "name": "Matte Black",
-          "hex": "808080",
+          "hex": "292929",
           "sku": [
             "IIID-HS-PLA-MATTE-BLACK"
           ],
@@ -590,7 +590,7 @@
         },
         {
           "name": "Matte Cold Grey",
-          "hex": "808080",
+          "hex": "E2E2E4",
           "sku": [
             "IIID-HS-PLA-MATTE-COLDGREY"
           ],
@@ -598,7 +598,7 @@
         },
         {
           "name": "Matte Glacier Blue",
-          "hex": "808080",
+          "hex": "C6F1F7",
           "sku": [
             "IIID-HS-PLA-MATTE-GLACIERBLUE"
           ],
@@ -606,7 +606,7 @@
         },
         {
           "name": "Matte Graphite",
-          "hex": "808080",
+          "hex": "333333",
           "sku": [
             "IIID-HS-MATTE-GRAPHITE"
           ],
@@ -614,7 +614,7 @@
         },
         {
           "name": "Matte Green Plum",
-          "hex": "808080",
+          "hex": "BEF46C",
           "sku": [
             "IIID-HS-PLA-MATTE-GREENPLUM"
           ],
@@ -622,7 +622,7 @@
         },
         {
           "name": "Matte Lavender",
-          "hex": "808080",
+          "hex": "E5B2EC",
           "sku": [
             "IIID-HS-PLA-MATTE-LAVENDER"
           ],
@@ -630,7 +630,7 @@
         },
         {
           "name": "Matte Mystic Purple",
-          "hex": "808080",
+          "hex": "654E9C",
           "sku": [
             "IIID-HS-PLA-MATTE-MYSTIC"
           ],
@@ -638,7 +638,7 @@
         },
         {
           "name": "Matte Oats",
-          "hex": "808080",
+          "hex": "F2E2B7",
           "sku": [
             "IIID-HS-PLA-MATTE-OATS"
           ],
@@ -646,7 +646,7 @@
         },
         {
           "name": "Matte Pumpkin",
-          "hex": "808080",
+          "hex": "FDC329",
           "sku": [
             "IIID-HS-PLA-MATTE-PUMPKIN"
           ],
@@ -654,7 +654,7 @@
         },
         {
           "name": "Matte Red",
-          "hex": "808080",
+          "hex": "E63D3D",
           "sku": [
             "IIID-HS-PLA-MATTE-RED"
           ],
@@ -662,7 +662,7 @@
         },
         {
           "name": "Matte White",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "sku": [
             "IIID-HS-PLA-MATTE-WHITE"
           ],
@@ -670,7 +670,7 @@
         },
         {
           "name": "Ochre",
-          "hex": "808080",
+          "hex": "9B5B3E",
           "sku": [
             "IIID-HS-PLA-OCHRE"
           ]
@@ -684,14 +684,14 @@
         },
         {
           "name": "Peach",
-          "hex": "808080",
+          "hex": "ED8058",
           "sku": [
             "IIID-HS-PLA-PEACH"
           ]
         },
         {
           "name": "Pine Green",
-          "hex": "808080",
+          "hex": "039E6B",
           "sku": [
             "IIID-HS-PLA-PINEGREEN"
           ]
@@ -705,7 +705,7 @@
         },
         {
           "name": "Purplish Red",
-          "hex": "808080",
+          "hex": "D95A70",
           "sku": [
             "IIID-HS-PLA-PURPLISHRED"
           ]
@@ -719,14 +719,14 @@
         },
         {
           "name": "Scallion Green",
-          "hex": "808080",
+          "hex": "8BD42B",
           "sku": [
             "IIID-HS-PLA-SCALGREEN"
           ]
         },
         {
           "name": "Skin",
-          "hex": "808080",
+          "hex": "FFDAAF",
           "sku": [
             "IIID-HS-PLA-SKIN"
           ]
@@ -740,21 +740,21 @@
         },
         {
           "name": "Turquoise",
-          "hex": "808080",
+          "hex": "32D1AD",
           "sku": [
             "IIID-HS-PLA-TURQUOISE"
           ]
         },
         {
           "name": "Vanilla",
-          "hex": "808080",
+          "hex": "E7D7A2",
           "sku": [
             "IIID-HS-PLA-VANILLA"
           ]
         },
         {
           "name": "Vintage Brass",
-          "hex": "808080",
+          "hex": "786A33",
           "sku": [
             "IIID-HS-PLA-VINTAGE-BRASS"
           ]
@@ -775,7 +775,7 @@
         },
         {
           "name": "White Oak",
-          "hex": "808080",
+          "hex": "FFFBD5",
           "sku": [
             "IIID-HS-PLA-WHITE-OAK"
           ]
@@ -906,7 +906,7 @@
         },
         {
           "name": "Silk Bronze",
-          "hex": "808080",
+          "hex": "6A6A4A",
           "finish": "glossy",
           "sku": [
             "IIID-HS-SILK-PLA-BRONZE"
@@ -922,7 +922,7 @@
         },
         {
           "name": "Silk Copper",
-          "hex": "808080",
+          "hex": "9C5A3E",
           "finish": "glossy",
           "sku": [
             "IIID-HS-SILK-PLA-COPPER"
@@ -930,7 +930,7 @@
         },
         {
           "name": "Silk Gold",
-          "hex": "808080",
+          "hex": "AC7E32",
           "finish": "glossy",
           "sku": [
             "IIID-HS-SILK-PLA-GOLD"
@@ -946,7 +946,7 @@
         },
         {
           "name": "Silk Orange",
-          "hex": "808080",
+          "hex": "FC8F37",
           "finish": "glossy",
           "sku": [
             "IIID-HS-SILK-ORANGE"
@@ -954,7 +954,7 @@
         },
         {
           "name": "Silk Pink",
-          "hex": "808080",
+          "hex": "FEC7D4",
           "finish": "glossy",
           "sku": [
             "IIID-HS-SILK-PINK"
@@ -1026,7 +1026,7 @@
         },
         {
           "name": "Silk Yellow",
-          "hex": "808080",
+          "hex": "FDE458",
           "finish": "glossy",
           "sku": [
             "IIID-HS-SILK-YELLOW"
@@ -1074,7 +1074,7 @@
         },
         {
           "name": "Gemstone Blue",
-          "hex": "808080",
+          "hex": "0050BA",
           "sku": [
             "IIID-HS-TPU-GEMSTONE-BLUE"
           ]
