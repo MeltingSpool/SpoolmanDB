@@ -4511,7 +4511,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "E4E6E5",
           "sku": [
             "premium-pet-g-natural-1-75mm-0-5kg"
           ]
@@ -4532,7 +4532,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "FDAA02",
           "sku": [
             "premium-pet-g-orange-1-75mm-0-5kg"
           ]
@@ -4560,7 +4560,7 @@
         },
         {
           "name": "Pink",
-          "hex": "ff69b4",
+          "hex": "FFC0CB",
           "sku": [
             "premium-pet-g-pink-1-75mm-0-5kg"
           ]
@@ -4581,13 +4581,13 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E61005",
           "sku": [
             "premium-pet-g-red-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Rubin Red",
+          "name": "Ruby Red",
           "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-0-5kg"
@@ -4749,7 +4749,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "E4E6E5",
           "sku": [
             "premium-pet-g-natural-1-75mm-1kg"
           ]
@@ -4770,7 +4770,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "FDAA02",
           "sku": [
             "premium-pet-g-orange-1-75mm-1kg"
           ]
@@ -4798,7 +4798,7 @@
         },
         {
           "name": "Pink",
-          "hex": "ff69b4",
+          "hex": "FFC0CB",
           "sku": [
             "premium-pet-g-pink-1-75mm-1kg"
           ]
@@ -4819,13 +4819,13 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E61005",
           "sku": [
             "premium-pet-g-red-1-75mm-1kg"
           ]
         },
         {
-          "name": "Rubin Red",
+          "name": "Ruby Red",
           "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-1kg"
@@ -5015,7 +5015,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "E4E6E5",
           "sku": [
             "premium-pet-g-natural-1-75mm-3kg"
           ]
@@ -5036,7 +5036,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "FDAA02",
           "sku": [
             "premium-pet-g-orange-1-75mm-3kg"
           ]
@@ -5064,7 +5064,7 @@
         },
         {
           "name": "Pink",
-          "hex": "ff69b4",
+          "hex": "FFC0CB",
           "sku": [
             "premium-pet-g-pink-1-75mm-3kg"
           ]
@@ -5085,13 +5085,13 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E61005",
           "sku": [
             "premium-pet-g-red-1-75mm-3kg"
           ]
         },
         {
-          "name": "Rubin Red",
+          "name": "Ruby Red",
           "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-3kg"
@@ -5153,7 +5153,7 @@
     {
       "name": "Premium {color_name}",
       "material": "PETG",
-      "density": 1.27,
+      "density": 1.23,
       "weights": [
         {
           "weight": 5000,
@@ -5165,11 +5165,11 @@
         1.75
       ],
       "extruder_temp_range": [
-        230,
-        250
+        220,
+        230
       ],
       "bed_temp_range": [
-        70,
+        60,
         90
       ],
       "country_of_origin": "PL",
@@ -5253,7 +5253,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "E4E6E5",
           "sku": [
             "premium-pet-g-natural-1-75mm-5kg"
           ]
@@ -5274,7 +5274,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "FDAA02",
           "sku": [
             "premium-pet-g-orange-1-75mm-5kg"
           ]
@@ -5302,7 +5302,7 @@
         },
         {
           "name": "Pink",
-          "hex": "ff69b4",
+          "hex": "FFC0CB",
           "sku": [
             "premium-pet-g-pink-1-75mm-5kg"
           ]
@@ -5323,13 +5323,13 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E61005",
           "sku": [
             "premium-pet-g-red-1-75mm-5kg"
           ]
         },
         {
-          "name": "Rubin Red",
+          "name": "Ruby Red",
           "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-5kg"
@@ -5491,7 +5491,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "E4E6E5",
           "sku": [
             "premium-pet-g-natural-1-75mm-9kg"
           ]
@@ -5512,7 +5512,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "FDAA02",
           "sku": [
             "premium-pet-g-orange-1-75mm-9kg"
           ]
@@ -5540,7 +5540,7 @@
         },
         {
           "name": "Pink",
-          "hex": "ff69b4",
+          "hex": "FFC0CB",
           "sku": [
             "premium-pet-g-pink-1-75mm-9kg"
           ]
@@ -5561,13 +5561,13 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E61005",
           "sku": [
             "premium-pet-g-red-1-75mm-9kg"
           ]
         },
         {
-          "name": "Rubin Red",
+          "name": "Ruby Red",
           "hex": "D00000",
           "sku": [
             "premium-pet-g-rubin-red-1-75mm-9kg"
@@ -5694,7 +5694,7 @@
         },
         {
           "name": "Copper",
-          "hex": "b87333",
+          "hex": "D58234",
           "sku": [
             "premium-pla-copper-1-75mm-0-5kg"
           ]
@@ -5729,7 +5729,7 @@
         },
         {
           "name": "Gold",
-          "hex": "daa520",
+          "hex": "FCCE06",
           "sku": [
             "premium-pla-gold-1-75mm-0-5kg"
           ]
@@ -5807,7 +5807,7 @@
         },
         {
           "name": "Majestic Gold",
-          "hex": "daa520",
+          "hex": "E3C200",
           "sku": [
             "premium-pla-majestic-gold-1-75mm-0-5kg"
           ]
@@ -5820,15 +5820,15 @@
           ]
         },
         {
-          "name": "Metalic Black",
+          "name": "Metallic Black",
           "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Metalic Silver",
-          "hex": "c0c0c0",
+          "name": "Metallic Silver",
+          "hex": "A0ACAC",
           "sku": [
             "premium-pla-metalic-silver-1-75mm-0-5kg"
           ]
@@ -5849,7 +5849,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "FCEFCC",
           "sku": [
             "premium-pla-natural-1-75mm-0-5kg"
           ]
@@ -5863,7 +5863,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "F69802",
           "sku": [
             "premium-pla-orange-1-75mm-0-5kg"
           ]
@@ -5905,7 +5905,7 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E72A02",
           "sku": [
             "premium-pla-red-1-75mm-0-5kg"
           ]
@@ -5933,7 +5933,7 @@
         },
         {
           "name": "Silver",
-          "hex": "c0c0c0",
+          "hex": "E5E8E1",
           "sku": [
             "premium-pla-silver-1-75mm-0-5kg"
           ]
@@ -6038,7 +6038,7 @@
         },
         {
           "name": "Copper",
-          "hex": "b87333",
+          "hex": "D58234",
           "sku": [
             "premium-pla-copper-1-75mm-1kg"
           ]
@@ -6073,7 +6073,7 @@
         },
         {
           "name": "Gold",
-          "hex": "daa520",
+          "hex": "FCCE06",
           "sku": [
             "premium-pla-gold-1-75mm-1kg"
           ]
@@ -6171,7 +6171,7 @@
         },
         {
           "name": "Majestic Gold",
-          "hex": "daa520",
+          "hex": "E3C200",
           "sku": [
             "premium-pla-majestic-gold-1-75mm-1kg"
           ]
@@ -6184,15 +6184,15 @@
           ]
         },
         {
-          "name": "Metalic Black",
+          "name": "Metallic Black",
           "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-1kg"
           ]
         },
         {
-          "name": "Metalic Silver",
-          "hex": "c0c0c0",
+          "name": "Metallic Silver",
+          "hex": "A0ACAC",
           "sku": [
             "premium-pla-metalic-silver-1-75mm-1kg"
           ]
@@ -6213,7 +6213,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "FCEFCC",
           "sku": [
             "premium-pla-natural-1-75mm-1kg"
           ]
@@ -6227,7 +6227,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "F69802",
           "sku": [
             "premium-pla-orange-1-75mm-1kg"
           ]
@@ -6269,7 +6269,7 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E72A02",
           "sku": [
             "premium-pla-red-1-75mm-1kg"
           ]
@@ -6304,7 +6304,7 @@
         },
         {
           "name": "Silver",
-          "hex": "c0c0c0",
+          "hex": "E5E8E1",
           "sku": [
             "premium-pla-silver-1-75mm-1kg"
           ]
@@ -6416,7 +6416,7 @@
         },
         {
           "name": "Copper",
-          "hex": "b87333",
+          "hex": "D58234",
           "sku": [
             "premium-pla-copper-1-75mm-3kg"
           ]
@@ -6451,7 +6451,7 @@
         },
         {
           "name": "Gold",
-          "hex": "daa520",
+          "hex": "FCCE06",
           "sku": [
             "premium-pla-gold-1-75mm-3kg"
           ]
@@ -6529,7 +6529,7 @@
         },
         {
           "name": "Majestic Gold",
-          "hex": "daa520",
+          "hex": "E3C200",
           "sku": [
             "premium-pla-majestic-gold-1-75mm-3kg"
           ]
@@ -6542,15 +6542,15 @@
           ]
         },
         {
-          "name": "Metalic Black",
+          "name": "Metallic Black",
           "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-3kg"
           ]
         },
         {
-          "name": "Metalic Silver",
-          "hex": "c0c0c0",
+          "name": "Metallic Silver",
+          "hex": "A0ACAC",
           "sku": [
             "premium-pla-metalic-silver-1-75mm-3kg"
           ]
@@ -6571,7 +6571,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "FCEFCC",
           "sku": [
             "premium-pla-natural-1-75mm-3kg"
           ]
@@ -6585,7 +6585,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "F69802",
           "sku": [
             "premium-pla-orange-1-75mm-3kg"
           ]
@@ -6627,7 +6627,7 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E72A02",
           "sku": [
             "premium-pla-red-1-75mm-3kg"
           ]
@@ -6655,7 +6655,7 @@
         },
         {
           "name": "Silver",
-          "hex": "c0c0c0",
+          "hex": "E5E8E1",
           "sku": [
             "premium-pla-silver-1-75mm-3kg"
           ]
@@ -6760,7 +6760,7 @@
         },
         {
           "name": "Copper",
-          "hex": "b87333",
+          "hex": "D58234",
           "sku": [
             "premium-pla-copper-1-75mm-5kg"
           ]
@@ -6795,7 +6795,7 @@
         },
         {
           "name": "Gold",
-          "hex": "daa520",
+          "hex": "FCCE06",
           "sku": [
             "premium-pla-gold-1-75mm-5kg"
           ]
@@ -6873,7 +6873,7 @@
         },
         {
           "name": "Majestic Gold",
-          "hex": "daa520",
+          "hex": "E3C200",
           "sku": [
             "premium-pla-majestic-gold-1-75mm-5kg"
           ]
@@ -6886,15 +6886,15 @@
           ]
         },
         {
-          "name": "Metalic Black",
+          "name": "Metallic Black",
           "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-5kg"
           ]
         },
         {
-          "name": "Metalic Silver",
-          "hex": "c0c0c0",
+          "name": "Metallic Silver",
+          "hex": "A0ACAC",
           "sku": [
             "premium-pla-metalic-silver-1-75mm-5kg"
           ]
@@ -6915,7 +6915,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "FCEFCC",
           "sku": [
             "premium-pla-natural-1-75mm-5kg"
           ]
@@ -6929,7 +6929,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "F69802",
           "sku": [
             "premium-pla-orange-1-75mm-5kg"
           ]
@@ -6971,7 +6971,7 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E72A02",
           "sku": [
             "premium-pla-red-1-75mm-5kg"
           ]
@@ -6999,7 +6999,7 @@
         },
         {
           "name": "Silver",
-          "hex": "c0c0c0",
+          "hex": "E5E8E1",
           "sku": [
             "premium-pla-silver-1-75mm-5kg"
           ]
@@ -7104,7 +7104,7 @@
         },
         {
           "name": "Copper",
-          "hex": "b87333",
+          "hex": "D58234",
           "sku": [
             "premium-pla-copper-1-75mm-9kg"
           ]
@@ -7139,7 +7139,7 @@
         },
         {
           "name": "Gold",
-          "hex": "daa520",
+          "hex": "FCCE06",
           "sku": [
             "premium-pla-gold-1-75mm-9kg"
           ]
@@ -7217,7 +7217,7 @@
         },
         {
           "name": "Majestic Gold",
-          "hex": "daa520",
+          "hex": "E3C200",
           "sku": [
             "premium-pla-majestic-gold-1-75mm-9kg"
           ]
@@ -7230,15 +7230,15 @@
           ]
         },
         {
-          "name": "Metalic Black",
+          "name": "Metallic Black",
           "hex": "2C3031",
           "sku": [
             "premium-pla-metalic-black-1-75mm-9kg"
           ]
         },
         {
-          "name": "Metalic Silver",
-          "hex": "c0c0c0",
+          "name": "Metallic Silver",
+          "hex": "A0ACAC",
           "sku": [
             "premium-pla-metalic-silver-1-75mm-9kg"
           ]
@@ -7259,7 +7259,7 @@
         },
         {
           "name": "Natural",
-          "hex": "f5deb3",
+          "hex": "FCEFCC",
           "sku": [
             "premium-pla-natural-1-75mm-9kg"
           ]
@@ -7273,7 +7273,7 @@
         },
         {
           "name": "Orange",
-          "hex": "ff8c00",
+          "hex": "F69802",
           "sku": [
             "premium-pla-orange-1-75mm-9kg"
           ]
@@ -7315,7 +7315,7 @@
         },
         {
           "name": "Red",
-          "hex": "cc0000",
+          "hex": "E72A02",
           "sku": [
             "premium-pla-red-1-75mm-9kg"
           ]
@@ -7343,7 +7343,7 @@
         },
         {
           "name": "Silver",
-          "hex": "c0c0c0",
+          "hex": "E5E8E1",
           "sku": [
             "premium-pla-silver-1-75mm-9kg"
           ]
@@ -7381,9 +7381,9 @@
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
     },
     {
-      "name": "Premium Silk {color_name}",
+      "name": "Premium {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.22,
       "weights": [
         {
           "weight": 500,
@@ -7395,94 +7395,94 @@
         1.75
       ],
       "extruder_temp_range": [
-        190,
+        200,
         240
       ],
       "bed_temp_range": [
-        0,
+        40,
         60
       ],
       "country_of_origin": "PL",
       "colors": [
         {
-          "name": "Baby Blue",
+          "name": "Silk Baby Blue",
           "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Blue Crystal",
+          "name": "Silk Blue Crystal",
           "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Bottle Green",
+          "name": "Silk Bottle Green",
           "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Brilliant Purple",
+          "name": "Silk Brilliant Purple",
           "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Bubblegum Pink",
+          "name": "Silk Bubblegum Pink",
           "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Citron Yellow",
+          "name": "Silk Citron Yellow",
           "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Lemon Lime",
+          "name": "Silk Lemon Lime",
           "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Peach Pink",
+          "name": "Silk Peach Pink",
           "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Royal Gold",
+          "name": "Silk Royal Gold",
           "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Sharp Blue",
+          "name": "Silk Sharp Blue",
           "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Titanium Silver",
+          "name": "Silk Titanium Silver",
           "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-0-5kg"
           ]
         },
         {
-          "name": "Watermelon",
+          "name": "Silk Watermelon",
           "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-0-5kg"
@@ -7494,9 +7494,9 @@
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/Karta-charakterystyki-msds-PLA-SILK-Nebula.pdf"
     },
     {
-      "name": "Premium Silk {color_name}",
+      "name": "Premium {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.22,
       "weights": [
         {
           "weight": 1000,
@@ -7508,101 +7508,101 @@
         1.75
       ],
       "extruder_temp_range": [
-        190,
+        200,
         240
       ],
       "bed_temp_range": [
-        0,
+        40,
         60
       ],
       "country_of_origin": "PL",
       "colors": [
         {
-          "name": "Baby Blue",
+          "name": "Silk Baby Blue",
           "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-1kg"
           ]
         },
         {
-          "name": "Blue Crystal",
+          "name": "Silk Blue Crystal",
           "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-1kg"
           ]
         },
         {
-          "name": "Bottle Green",
+          "name": "Silk Bottle Green",
           "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-1kg"
           ]
         },
         {
-          "name": "Brilliant Purple",
+          "name": "Silk Brilliant Purple",
           "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-1kg"
           ]
         },
         {
-          "name": "Bubblegum Pink",
+          "name": "Silk Bubblegum Pink",
           "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-1kg"
           ]
         },
         {
-          "name": "Citron Yellow",
+          "name": "Silk Citron Yellow",
           "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-1kg"
           ]
         },
         {
-          "name": "Lemon Lime",
+          "name": "Silk Lemon Lime",
           "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-1kg"
           ]
         },
         {
-          "name": "Peach Pink",
+          "name": "Silk Peach Pink",
           "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-1kg"
           ]
         },
         {
-          "name": "Royal Gold",
+          "name": "Silk Royal Gold",
           "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-1kg"
           ]
         },
         {
-          "name": "Sample Pack",
+          "name": "Silk Sample Pack",
           "hex": "808080",
           "sku": [
             "premium-pla-silk-sample-pack"
           ]
         },
         {
-          "name": "Sharp Blue",
+          "name": "Silk Sharp Blue",
           "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-1kg"
           ]
         },
         {
-          "name": "Titanium Silver",
+          "name": "Silk Titanium Silver",
           "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-1kg"
           ]
         },
         {
-          "name": "Watermelon",
+          "name": "Silk Watermelon",
           "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-1kg"
@@ -7614,9 +7614,9 @@
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/Karta-charakterystyki-msds-PLA-SILK-Nebula.pdf"
     },
     {
-      "name": "Premium Silk {color_name}",
+      "name": "Premium {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.22,
       "weights": [
         {
           "weight": 3000,
@@ -7628,94 +7628,94 @@
         1.75
       ],
       "extruder_temp_range": [
-        190,
+        200,
         240
       ],
       "bed_temp_range": [
-        0,
+        40,
         60
       ],
       "country_of_origin": "PL",
       "colors": [
         {
-          "name": "Baby Blue",
+          "name": "Silk Baby Blue",
           "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-3kg"
           ]
         },
         {
-          "name": "Blue Crystal",
+          "name": "Silk Blue Crystal",
           "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-3kg"
           ]
         },
         {
-          "name": "Bottle Green",
+          "name": "Silk Bottle Green",
           "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-3kg"
           ]
         },
         {
-          "name": "Brilliant Purple",
+          "name": "Silk Brilliant Purple",
           "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-3kg"
           ]
         },
         {
-          "name": "Bubblegum Pink",
+          "name": "Silk Bubblegum Pink",
           "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-3kg"
           ]
         },
         {
-          "name": "Citron Yellow",
+          "name": "Silk Citron Yellow",
           "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-3kg"
           ]
         },
         {
-          "name": "Lemon Lime",
+          "name": "Silk Lemon Lime",
           "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-3kg"
           ]
         },
         {
-          "name": "Peach Pink",
+          "name": "Silk Peach Pink",
           "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-3kg"
           ]
         },
         {
-          "name": "Royal Gold",
+          "name": "Silk Royal Gold",
           "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-3kg"
           ]
         },
         {
-          "name": "Sharp Blue",
+          "name": "Silk Sharp Blue",
           "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-3kg"
           ]
         },
         {
-          "name": "Titanium Silver",
+          "name": "Silk Titanium Silver",
           "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-3kg"
           ]
         },
         {
-          "name": "Watermelon",
+          "name": "Silk Watermelon",
           "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-3kg"
@@ -7727,9 +7727,9 @@
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/Karta-charakterystyki-msds-PLA-SILK-Nebula.pdf"
     },
     {
-      "name": "Premium Silk {color_name}",
+      "name": "Premium {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.22,
       "weights": [
         {
           "weight": 5000,
@@ -7741,94 +7741,94 @@
         1.75
       ],
       "extruder_temp_range": [
-        190,
+        200,
         240
       ],
       "bed_temp_range": [
-        0,
+        40,
         60
       ],
       "country_of_origin": "PL",
       "colors": [
         {
-          "name": "Baby Blue",
+          "name": "Silk Baby Blue",
           "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-5kg"
           ]
         },
         {
-          "name": "Blue Crystal",
+          "name": "Silk Blue Crystal",
           "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-5kg"
           ]
         },
         {
-          "name": "Bottle Green",
+          "name": "Silk Bottle Green",
           "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-5kg"
           ]
         },
         {
-          "name": "Brilliant Purple",
+          "name": "Silk Brilliant Purple",
           "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-5kg"
           ]
         },
         {
-          "name": "Bubblegum Pink",
+          "name": "Silk Bubblegum Pink",
           "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-5kg"
           ]
         },
         {
-          "name": "Citron Yellow",
+          "name": "Silk Citron Yellow",
           "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-5kg"
           ]
         },
         {
-          "name": "Lemon Lime",
+          "name": "Silk Lemon Lime",
           "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-5kg"
           ]
         },
         {
-          "name": "Peach Pink",
+          "name": "Silk Peach Pink",
           "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-5kg"
           ]
         },
         {
-          "name": "Royal Gold",
+          "name": "Silk Royal Gold",
           "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-5kg"
           ]
         },
         {
-          "name": "Sharp Blue",
+          "name": "Silk Sharp Blue",
           "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-5kg"
           ]
         },
         {
-          "name": "Titanium Silver",
+          "name": "Silk Titanium Silver",
           "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-5kg"
           ]
         },
         {
-          "name": "Watermelon",
+          "name": "Silk Watermelon",
           "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-5kg"
@@ -7840,9 +7840,9 @@
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/Karta-charakterystyki-msds-PLA-SILK-Nebula.pdf"
     },
     {
-      "name": "Premium Silk {color_name}",
+      "name": "Premium {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.22,
       "weights": [
         {
           "weight": 9000,
@@ -7854,94 +7854,94 @@
         1.75
       ],
       "extruder_temp_range": [
-        190,
+        200,
         240
       ],
       "bed_temp_range": [
-        0,
+        40,
         60
       ],
       "country_of_origin": "PL",
       "colors": [
         {
-          "name": "Baby Blue",
+          "name": "Silk Baby Blue",
           "hex": "0282E5",
           "sku": [
             "premium-pla-silk-baby-blue-1-75mm-9kg"
           ]
         },
         {
-          "name": "Blue Crystal",
+          "name": "Silk Blue Crystal",
           "hex": "4AD4EF",
           "sku": [
             "premium-pla-silk-blue-crystal-1-75mm-9kg"
           ]
         },
         {
-          "name": "Bottle Green",
+          "name": "Silk Bottle Green",
           "hex": "00CD84",
           "sku": [
             "premium-pla-silk-bottle-green-1-75mm-9kg"
           ]
         },
         {
-          "name": "Brilliant Purple",
+          "name": "Silk Brilliant Purple",
           "hex": "814DBC",
           "sku": [
             "premium-pla-silk-brilliant-purple-1-75mm-9kg"
           ]
         },
         {
-          "name": "Bubblegum Pink",
+          "name": "Silk Bubblegum Pink",
           "hex": "C52B83",
           "sku": [
             "premium-pla-silk-bubblegum-pink-1-75mm-9kg"
           ]
         },
         {
-          "name": "Citron Yellow",
+          "name": "Silk Citron Yellow",
           "hex": "E2E733",
           "sku": [
             "premium-pla-silk-citron-yellow-1-75mm-9kg"
           ]
         },
         {
-          "name": "Lemon Lime",
+          "name": "Silk Lemon Lime",
           "hex": "62DE66",
           "sku": [
             "premium-pla-silk-lemon-lime-1-75mm-9kg"
           ]
         },
         {
-          "name": "Peach Pink",
+          "name": "Silk Peach Pink",
           "hex": "E27F2A",
           "sku": [
             "premium-pla-silk-peach-pink-1-75mm-9kg"
           ]
         },
         {
-          "name": "Royal Gold",
+          "name": "Silk Royal Gold",
           "hex": "E8BE35",
           "sku": [
             "premium-pla-silk-royal-gold-1-75mm-9kg"
           ]
         },
         {
-          "name": "Sharp Blue",
+          "name": "Silk Sharp Blue",
           "hex": "1E73BE",
           "sku": [
             "premium-pla-silk-sharp-blue-1-75mm-9kg"
           ]
         },
         {
-          "name": "Titanium Silver",
+          "name": "Silk Titanium Silver",
           "hex": "97ABBF",
           "sku": [
             "premium-pla-silk-titanium-silver-1-75mm-9kg"
           ]
         },
         {
-          "name": "Watermelon",
+          "name": "Silk Watermelon",
           "hex": "F03B2A",
           "sku": [
             "premium-pla-silk-watermelon-1-75mm-9kg"
@@ -7964,58 +7964,6 @@
         }
       ],
       "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Ruby Red",
-          "hex": "D00000"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Vanilla",
-          "hex": "F4D822"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
         2.85
       ],
       "colors": [
@@ -8670,7 +8618,7 @@
       ],
       "colors": [
         {
-          "name": "Vanilla",
+          "name": "Vanilia",
           "hex": "F4D822"
         }
       ],
@@ -8750,58 +8698,6 @@
         {
           "name": "Yellow Lemon",
           "hex": "E8D00C"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 240
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Ruby Red",
-          "hex": "D00000"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 240
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Vanilla",
-          "hex": "F4D822"
         }
       ],
       "country_of_origin": "PL",
@@ -9476,7 +9372,7 @@
       ],
       "colors": [
         {
-          "name": "Vanilla",
+          "name": "Vanilia",
           "hex": "F4D822"
         }
       ],
@@ -9556,58 +9452,6 @@
         {
           "name": "Yellow Lemon",
           "hex": "E8D00C"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 3000,
-          "spool_type": "plastic",
-          "spool_weight": 600
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Ruby Red",
-          "hex": "D00000"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 3000,
-          "spool_type": "plastic",
-          "spool_weight": 600
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Vanilla",
-          "hex": "F4D822"
         }
       ],
       "country_of_origin": "PL",
@@ -10282,7 +10126,7 @@
       ],
       "colors": [
         {
-          "name": "Vanilla",
+          "name": "Vanilia",
           "hex": "F4D822"
         }
       ],
@@ -10362,58 +10206,6 @@
         {
           "name": "Yellow Lemon",
           "hex": "E8D00C"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "plastic",
-          "spool_weight": 900
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Ruby Red",
-          "hex": "D00000"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "plastic",
-          "spool_weight": 900
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Vanilla",
-          "hex": "F4D822"
         }
       ],
       "country_of_origin": "PL",
@@ -11088,7 +10880,7 @@
       ],
       "colors": [
         {
-          "name": "Vanilla",
+          "name": "Vanilia",
           "hex": "F4D822"
         }
       ],
@@ -11168,58 +10960,6 @@
         {
           "name": "Yellow Lemon",
           "hex": "E8D00C"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 9000,
-          "spool_type": "plastic",
-          "spool_weight": 1500
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Ruby Red",
-          "hex": "D00000"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 240,
-      "bed_temp": 75,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PETG",
-      "density": 1.23,
-      "weights": [
-        {
-          "weight": 9000,
-          "spool_type": "plastic",
-          "spool_weight": 1500
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Vanilla",
-          "hex": "F4D822"
         }
       ],
       "country_of_origin": "PL",
@@ -11894,7 +11634,7 @@
       ],
       "colors": [
         {
-          "name": "Vanilla",
+          "name": "Vanilia",
           "hex": "F4D822"
         }
       ],
@@ -11981,58 +11721,6 @@
       "bed_temp": 75,
       "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PETG.pdf",
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PET-G-Nebula.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Black",
-          "hex": "2C3031"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "plastic",
-          "spool_weight": 180
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Silver",
-          "hex": "A0ACAC"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
     },
     {
       "name": "Premium {color_name}",
@@ -13170,58 +12858,6 @@
         {
           "name": "Yellow Fluo",
           "hex": "FEF600"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 240
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Black",
-          "hex": "2C3031"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 240
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Silver",
-          "hex": "A0ACAC"
         }
       ],
       "country_of_origin": "PL",
@@ -14386,58 +14022,6 @@
         }
       ],
       "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Black",
-          "hex": "2C3031"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 3000,
-          "spool_type": "plastic",
-          "spool_weight": 600
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Silver",
-          "hex": "A0ACAC"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 3000,
-          "spool_type": "plastic",
-          "spool_weight": 600
-        }
-      ],
-      "diameters": [
         2.85
       ],
       "colors": [
@@ -15562,58 +15146,6 @@
         {
           "name": "Yellow Fluo",
           "hex": "FEF600"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "plastic",
-          "spool_weight": 900
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Black",
-          "hex": "2C3031"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "plastic",
-          "spool_weight": 900
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Silver",
-          "hex": "A0ACAC"
         }
       ],
       "country_of_origin": "PL",
@@ -16778,58 +16310,6 @@
         }
       ],
       "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Black",
-          "hex": "2C3031"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 9000,
-          "spool_type": "plastic",
-          "spool_weight": 1500
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Metallic Silver",
-          "hex": "A0ACAC"
-        }
-      ],
-      "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
-      "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/TDS-PLA.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
-    },
-    {
-      "name": "Premium {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 9000,
-          "spool_type": "plastic",
-          "spool_weight": 1500
-        }
-      ],
-      "diameters": [
         2.85
       ],
       "colors": [
@@ -17963,7 +17443,7 @@
       "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2024/12/Karta-charakterystyki-msds-PLA-Nebula-1.pdf"
     },
     {
-      "name": "Premium Silk {color_name}",
+      "name": "Premium {color_name}",
       "material": "PLA",
       "density": 1.22,
       "weights": [
@@ -17994,7 +17474,6 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "colors": [
@@ -18048,10 +17527,16 @@
         }
       ],
       "country_of_origin": "PL",
-      "extruder_temp": 210,
-      "bed_temp": 60,
       "tds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/TDS-PLA-SILK-POL.pdf",
-      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/Karta-charakterystyki-msds-PLA-SILK-Nebula.pdf"
+      "sds_url": "https://api.nebulafilaments.com/wp-content/uploads/2025/07/Karta-charakterystyki-msds-PLA-SILK-Nebula.pdf",
+      "extruder_temp_range": [
+        200,
+        240
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ]
     }
   ]
 }
