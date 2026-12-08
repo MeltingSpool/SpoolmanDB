@@ -140,7 +140,7 @@ def markdown_report(report):
         if group["rule4_cartesian_warning"]:
             lines += ["WARNING: " + group["rule4_cartesian_warning"]["message"],
                       "```json", json.dumps(group["rule4_cartesian_warning"]["definitions"], indent=2), "```", ""]
-        lines += [f"- `{record['id']}` — {record['name']} / {record['weight']} g / {record['diameter']} mm / {record['spool_type']} / refill={record.get('is_refill', False)} / upstream={record['upstream']}" for record in group["records"]]
+        lines += [f"- `{record['id']}` — {record['name']} / {record['weight']} g / {record['diameter']} mm / {"refill" if record.get('is_refill') else record['spool_type']} / upstream={record['upstream']}" for record in group["records"]]
         lines += ["", "Proposed retirements: `" + json.dumps(group["proposed_retirements"], ensure_ascii=False) + "`", "",
                   "Metadata conflicts (older values/evidence retained here; unresolved by default):", "```json", json.dumps(group["metadata_conflicts"], ensure_ascii=False, indent=2), "```", "", group["notes"], ""]
     return "\n".join(lines) + "\n"
