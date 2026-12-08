@@ -29,7 +29,10 @@
         },
         {
           "name": "Milk White",
-          "hex": "808080"
+          "hex": "D5D9D8",
+          "sku": [
+            "D-H3-HSPLA-MW"
+          ]
         }
       ],
       "country_of_origin": "AU"
@@ -58,35 +61,59 @@
       "colors": [
         {
           "name": "Army Green",
-          "hex": "808080"
+          "hex": "837E58",
+          "sku": [
+            "D-H3-PLA-MAGRN"
+          ]
         },
         {
           "name": "Blue",
-          "hex": "808080"
+          "hex": "1E5093",
+          "sku": [
+            "D-H3-PLA-MBLUE"
+          ]
         },
         {
           "name": "Cheese Yellow",
-          "hex": "808080"
+          "hex": "E5BD47",
+          "sku": [
+            "D-H3-PLA-MCY"
+          ]
         },
         {
           "name": "Graphite",
-          "hex": "808080"
+          "hex": "2E2E39",
+          "sku": [
+            "D-H3-PLA-MGRT"
+          ]
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "474747",
+          "sku": [
+            "D-H3-PLA-MGRY"
+          ]
         },
         {
           "name": "Matte Black",
-          "hex": "808080"
+          "hex": "2F2F30",
+          "sku": [
+            "D-H3-PLA-MBLK"
+          ]
         },
         {
           "name": "Purple",
-          "hex": "808080"
+          "hex": "2D175B",
+          "sku": [
+            "D-H3-PLA-MPUR"
+          ]
         },
         {
           "name": "White",
-          "hex": "808080"
+          "hex": "EDEDEA",
+          "sku": [
+            "D-H3-PLA-MWHT"
+          ]
         }
       ],
       "finish": "matte",
@@ -149,79 +176,136 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "808080"
+          "hex": "2C2E34",
+          "sku": [
+            "D-H3-PLA-SL-BLK"
+          ]
         },
         {
           "name": "Blue Purple",
-          "hex": "808080"
+          "hex": "35287B",
+          "sku": [
+            "D-H3-PLA-SL-BP"
+          ]
         },
         {
           "name": "Brick Red",
-          "hex": "808080"
+          "hex": "A43045",
+          "sku": [
+            "D-H3-PLA-SL-BR"
+          ]
         },
         {
           "name": "Copper",
-          "hex": "808080"
+          "hex": "824920",
+          "sku": [
+            "D-H3-PLA-SL-COP"
+          ]
         },
         {
           "name": "Dark Blue",
-          "hex": "808080"
+          "hex": "14258C",
+          "sku": [
+            "D-H3-PLA-SL-DBL"
+          ]
         },
         {
           "name": "Deep Teal",
-          "hex": "808080"
+          "hex": "1B4F87",
+          "sku": [
+            "D-H3-PLA-SL-DT"
+          ]
         },
         {
           "name": "Fog Blue",
-          "hex": "808080"
+          "hex": "4B4090",
+          "sku": [
+            "D-H3-PLA-SL-FB"
+          ]
         },
         {
           "name": "Gold",
-          "hex": "808080"
+          "hex": "E8B615",
+          "sku": [
+            "D-H3-PLA-SL-GLD"
+          ]
         },
         {
           "name": "Green",
-          "hex": "808080"
+          "hex": "2AA40D",
+          "sku": [
+            "D-H3-PLA-SL-GRN"
+          ]
         },
         {
           "name": "Lavender",
-          "hex": "808080"
+          "hex": "8861A9",
+          "sku": [
+            "D-H3-PLA-SL-LAV"
+          ]
         },
         {
           "name": "Lemonade",
-          "hex": "808080"
+          "hex": "D69D22",
+          "sku": [
+            "D-H3-PLA-SL-LEM"
+          ]
         },
         {
           "name": "Off White",
-          "hex": "808080"
+          "hex": "D5D5D5",
+          "sku": [
+            "D-H3-PLA-SL-OW"
+          ]
         },
         {
           "name": "Orange",
-          "hex": "808080"
+          "hex": "D67A4F",
+          "sku": [
+            "D-H3-PLA-SL-ORG"
+          ]
         },
         {
           "name": "Pink",
-          "hex": "808080"
+          "hex": "CA5A78",
+          "sku": [
+            "D-H3-PLA-SL-PNK"
+          ]
         },
         {
           "name": "Raging Red",
-          "hex": "808080"
+          "hex": "CC2A31",
+          "sku": [
+            "D-H3-PLA-SL-RR"
+          ]
         },
         {
           "name": "Red",
-          "hex": "808080"
+          "hex": "D12135",
+          "sku": [
+            "D-H3-PLA-SL-RED"
+          ]
         },
         {
           "name": "Silver",
-          "hex": "808080"
+          "hex": "605F62",
+          "sku": [
+            "D-H3-PLA-SL-SIL"
+          ]
         },
         {
           "name": "Silver Grey",
-          "hex": "808080"
+          "hex": "454350",
+          "sku": [
+            "D-H3-PLA-SL-SG"
+          ]
         },
         {
           "name": "Sky Blue",
-          "hex": "808080"
+          "hex": "2681C5",
+          "sku": [
+            "D-H3-PLA-SL-SBL"
+          ]
         },
         {
           "name": "Tri-Colour: Gold Red and Black",
@@ -229,19 +313,31 @@
         },
         {
           "name": "White",
-          "hex": "808080"
+          "hex": "D7D9CF",
+          "sku": [
+            "D-H3-PLA-SL-WHT"
+          ]
         },
         {
           "name": "Wine Red",
-          "hex": "808080"
+          "hex": "934052",
+          "sku": [
+            "D-H3-PLA-SL-WR"
+          ]
         },
         {
           "name": "Yellow",
-          "hex": "808080"
+          "hex": "D0D819",
+          "sku": [
+            "D-H3-PLA-SL-YEL"
+          ]
         },
         {
           "name": "Youth Red",
-          "hex": "808080"
+          "hex": "DF2060",
+          "sku": [
+            "D-H3-PLA-SL-YRE"
+          ]
         }
       ],
       "country_of_origin": "AU"
