@@ -31,9 +31,6 @@ pip install -r requirements.txt
 
 ## Make a data change
 
-- [Read the maintenance rules](docs/maintenance.md)
-- [Read the source field reference](docs/data-reference.md)
-
 1. Edit or add `filaments/<manufacturer_slug>.json`. Prefer one manufacturer or one related correction set per pull request.
 2. Match names, colors, weights, diameters, and temperatures to manufacturer evidence.
 3. Add source links and/or evidence to the pull request.
@@ -115,10 +112,9 @@ along the spool.
 
 The `weights` property takes a list of objects, each containing the following optional properties:
 
-- **weight**, number: The _gross_ weight of a spool
+- **weight**, number: The _net_ weight of a spool
 - **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
-
-Use `refill` for refills sold without a spool. Spoolman only accepts `plastic`, `cardboard` and `metal`, so the build publishes refills with `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
+    - _(Extension)_ Use `refill` for refills sold without a spool. Spoolman only accepts `plastic`, `cardboard` and `metal`, so the build publishes refills with `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
 
 #### Weights, diameters and colors multiply
 
