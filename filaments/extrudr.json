@@ -2434,267 +2434,1132 @@
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-basic-TDS-en.pdf"
     },
     {
-      "name": "NX2-MATT - {color_name}",
+      "name": "NX2 Matt {color_name}",
       "material": "PLA",
       "density": 1.3,
       "weights": [
         {
-          "weight": 1000.0,
-          "spool_weight": 260.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 2500.0,
-          "spool_weight": 600.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 820.0,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 10000.0,
-          "spool_weight": 1020.0,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp": 230,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "finish": "matte"
-        },
-        {
-          "name": "Anthracite",
-          "hex": "383E42",
-          "finish": "matte"
-        },
-        {
-          "name": "Metallic",
-          "hex": "4D4C50",
-          "finish": "matte"
-        },
-        {
-          "name": "Silver",
-          "hex": "C4C5C6",
-          "finish": "matte"
-        },
-        {
-          "name": "Grey",
-          "hex": "C6C5BA",
-          "finish": "matte"
-        },
-        {
-          "name": "Military Green",
-          "hex": "5F7059",
-          "finish": "matte"
-        },
-        {
-          "name": "Emerald Green",
-          "hex": "289438",
-          "finish": "matte"
-        },
-        {
-          "name": "Signal Green",
-          "hex": "47DF92",
-          "finish": "matte"
-        },
-        {
-          "name": "Turquoise",
-          "hex": "40B2BE",
-          "finish": "matte"
-        },
-        {
-          "name": "Blue Steel",
-          "hex": "14487C",
-          "finish": "matte"
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "4B4EA2",
-          "finish": "matte"
-        },
-        {
-          "name": "Light Blue",
-          "hex": "008FDF",
-          "finish": "matte"
-        },
-        {
-          "name": "Epic Purple",
-          "hex": "6633CC",
-          "finish": "matte"
-        },
-        {
-          "name": "Purple",
-          "hex": "BC50A6",
-          "finish": "matte"
-        },
-        {
-          "name": "Hellfire Red",
-          "hex": "C05447",
-          "finish": "matte"
-        },
-        {
-          "name": "Neon Orange",
-          "hex": "FF871A",
-          "finish": "matte"
-        },
-        {
-          "name": "Orange",
-          "hex": "F6A351",
-          "finish": "matte"
-        },
-        {
-          "name": "Yellow",
-          "hex": "F4D719",
-          "finish": "matte"
-        },
-        {
-          "name": "Neon Yellow",
-          "hex": "F1F02D",
-          "finish": "matte"
-        },
-        {
-          "name": "Brown",
-          "hex": "85654D",
-          "finish": "matte"
-        },
-        {
-          "name": "Military Beige",
-          "hex": "C4B09E",
-          "finish": "matte"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF",
-          "finish": "matte"
-        }
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf"
-    },
-    {
-      "name": "NX2-MATT - {color_name}",
-      "material": "PLA",
-      "density": 1.3,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 260.0,
+          "weight": 1000,
+          "spool_weight": 260,
           "spool_type": "plastic"
         }
       ],
       "diameters": [
         1.75
       ],
-      "extruder_temp": 230,
-      "bed_temp": 60,
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
       "colors": [
         {
-          "name": "Japanese White",
-          "hex": "ECE6D9",
-          "finish": "matte"
+          "name": "Active Green",
+          "hex": "47A185",
+          "finish": "matte",
+          "eans": [
+            "9010241602186"
+          ]
         },
         {
-          "name": "Light Corn",
-          "hex": "EEE3D0",
-          "finish": "matte"
-        },
-        {
-          "name": "Pebble Grey",
-          "hex": "B1B1A1",
-          "finish": "matte"
-        },
-        {
-          "name": "Northern Light Grey",
-          "hex": "A6ABB3",
-          "finish": "matte"
-        },
-        {
-          "name": "Tiger Yellow",
-          "hex": "F5E485",
-          "finish": "matte"
+          "name": "Anthracite",
+          "hex": "383E42",
+          "finish": "matte",
+          "eans": [
+            "9010241043064"
+          ]
         },
         {
           "name": "Autumn Yellow",
           "hex": "D6A209",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241602070"
+          ]
         },
         {
-          "name": "Indian Yellow",
-          "hex": "E17C30",
-          "finish": "matte"
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241043026"
+          ]
         },
         {
-          "name": "Light Pink",
-          "hex": "CC9EA4",
-          "finish": "matte"
+          "name": "Blue Steel",
+          "hex": "14487C",
+          "finish": "matte",
+          "eans": [
+            "9010241043422"
+          ]
         },
         {
-          "name": "Vibrant Red",
-          "hex": "B54867",
-          "finish": "matte"
+          "name": "Brown",
+          "hex": "85654D",
+          "finish": "matte",
+          "eans": [
+            "9010241043224"
+          ]
+        },
+        {
+          "name": "Camouflage Grey",
+          "hex": "A9AC99",
+          "finish": "matte",
+          "eans": [
+            "9010241602445"
+          ]
         },
         {
           "name": "Carmine Red",
           "hex": "8D1F24",
-          "finish": "matte"
-        },
-        {
-          "name": "Active Green",
-          "hex": "47A185",
-          "finish": "matte"
-        },
-        {
-          "name": "Dream Green",
-          "hex": "4C816E",
-          "finish": "matte"
-        },
-        {
-          "name": "Military Dark Green",
-          "hex": "2A372C",
-          "finish": "matte"
-        },
-        {
-          "name": "Pastel Blue",
-          "hex": "6C8DAA",
-          "finish": "matte"
-        },
-        {
-          "name": "Kingfisher Blue",
-          "hex": "0E457A",
-          "finish": "matte"
-        },
-        {
-          "name": "Halite Blue",
-          "hex": "1E314B",
-          "finish": "matte"
-        },
-        {
-          "name": "Date Fruit Brown",
-          "hex": "A06932",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241602469"
+          ]
         },
         {
           "name": "Chestnut Red",
           "hex": "633640",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241602001"
+          ]
+        },
+        {
+          "name": "Date Fruit Brown",
+          "hex": "A06932",
+          "finish": "matte",
+          "eans": [
+            "9010241601967"
+          ]
+        },
+        {
+          "name": "Dream Green",
+          "hex": "4C816E",
+          "finish": "matte",
+          "eans": [
+            "9010241602179"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "289438",
+          "finish": "matte",
+          "eans": [
+            "9010241043194"
+          ]
+        },
+        {
+          "name": "Epic Purple",
+          "hex": "6633CC",
+          "finish": "matte",
+          "eans": [
+            "9010241043415"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "matte",
+          "eans": [
+            "9010241043040"
+          ]
+        },
+        {
+          "name": "Halite Blue",
+          "hex": "1E314B",
+          "finish": "matte",
+          "eans": [
+            "9010241602407"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "C05447",
+          "finish": "matte",
+          "eans": [
+            "9010241043262"
+          ]
+        },
+        {
+          "name": "Indian Yellow",
+          "hex": "E17C30",
+          "finish": "matte",
+          "eans": [
+            "9010241602339"
+          ]
+        },
+        {
+          "name": "Japanese White",
+          "hex": "ECE6D9",
+          "finish": "matte",
+          "eans": [
+            "9010241602360"
+          ]
+        },
+        {
+          "name": "Kingfisher Blue",
+          "hex": "0E457A",
+          "finish": "matte",
+          "eans": [
+            "9010241602414"
+          ]
+        },
+        {
+          "name": "Leather Brown",
+          "hex": "716C60",
+          "finish": "matte",
+          "eans": [
+            "9010241602438"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "008FDF",
+          "finish": "matte",
+          "eans": [
+            "9010241043231"
+          ]
+        },
+        {
+          "name": "Light Corn",
+          "hex": "EEE3D0",
+          "finish": "matte",
+          "eans": [
+            "9010241602353"
+          ]
+        },
+        {
+          "name": "Light Pink",
+          "hex": "CC9EA4",
+          "finish": "matte",
+          "eans": [
+            "9010241602490"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "finish": "matte",
+          "eans": [
+            "9010241043057"
+          ]
+        },
+        {
+          "name": "Military Beige",
+          "hex": "C4B09E",
+          "finish": "matte",
+          "eans": [
+            "9010241043439"
+          ]
+        },
+        {
+          "name": "Military Dark Green",
+          "hex": "2A372C",
+          "finish": "matte",
+          "eans": [
+            "9010241041442"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "5F7059",
+          "finish": "matte",
+          "eans": [
+            "9010241043255"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "4B4EA2",
+          "finish": "matte",
+          "eans": [
+            "9010241043149"
+          ]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "98FA42",
+          "finish": "matte",
+          "eans": [
+            "9010241043279"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF871A",
+          "finish": "matte",
+          "eans": [
+            "9010241043286"
+          ]
         },
         {
           "name": "Neon Pink",
           "hex": "FF1493",
-          "finish": "matte"
+          "finish": "matte",
+          "eans": [
+            "9010241602483"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "F1F02D",
+          "finish": "matte",
+          "eans": [
+            "9010241043309"
+          ]
+        },
+        {
+          "name": "Northern Light Grey",
+          "hex": "A6ABB3",
+          "finish": "matte",
+          "eans": [
+            "9010241602056"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F6A351",
+          "finish": "matte",
+          "eans": [
+            "9010241043170"
+          ]
+        },
+        {
+          "name": "Pastel Blue",
+          "hex": "6C8DAA",
+          "finish": "matte",
+          "eans": [
+            "9010241602506"
+          ]
+        },
+        {
+          "name": "Pebble Grey",
+          "hex": "B1B1A1",
+          "finish": "matte",
+          "eans": [
+            "9010241601608"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "BC50A6",
+          "finish": "matte",
+          "eans": [
+            "9010241043217"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "47DF92",
+          "finish": "matte",
+          "eans": [
+            "9010241043187"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "finish": "matte",
+          "eans": [
+            "9010241043088"
+          ]
+        },
+        {
+          "name": "Tiger Yellow",
+          "hex": "F5E485",
+          "finish": "matte",
+          "eans": [
+            "9010241602322"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40B2BE",
+          "finish": "matte",
+          "eans": [
+            "9010241043200"
+          ]
+        },
+        {
+          "name": "Vibrant Red",
+          "hex": "B54867",
+          "finish": "matte",
+          "eans": [
+            "9010241602278"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241043019"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F4D719",
+          "finish": "matte",
+          "eans": [
+            "9010241043163"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
         }
       ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
       "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf"
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "383E42",
+          "finish": "matte",
+          "eans": [
+            "9010241044061"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241044023"
+          ]
+        },
+        {
+          "name": "Blue Steel",
+          "hex": "14487C",
+          "finish": "matte",
+          "eans": [
+            "9010241044429"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "85654D",
+          "finish": "matte",
+          "eans": [
+            "9010241044221"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "289438",
+          "finish": "matte",
+          "eans": [
+            "9010241044191"
+          ]
+        },
+        {
+          "name": "Epic Purple",
+          "hex": "6633CC",
+          "finish": "matte",
+          "eans": [
+            "9010241044412"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "matte",
+          "eans": [
+            "9010241044047"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "C05447",
+          "finish": "matte",
+          "eans": [
+            "9010241044269"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "008FDF",
+          "finish": "matte",
+          "eans": [
+            "9010241044238"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "finish": "matte",
+          "eans": [
+            "9010241044054"
+          ]
+        },
+        {
+          "name": "Military Beige",
+          "hex": "C4B09E",
+          "finish": "matte",
+          "eans": [
+            "9010241044436"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "5F7059",
+          "finish": "matte",
+          "eans": [
+            "9010241044252"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "4B4EA2",
+          "finish": "matte",
+          "eans": [
+            "9010241044146"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF871A",
+          "finish": "matte",
+          "eans": [
+            "9010241044283"
+          ]
+        },
+        {
+          "name": "Neon Yellow",
+          "hex": "F1F02D",
+          "finish": "matte",
+          "eans": [
+            "9010241044306"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F6A351",
+          "finish": "matte",
+          "eans": [
+            "9010241044177"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "BC50A6",
+          "finish": "matte",
+          "eans": [
+            "9010241044214"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "47DF92",
+          "finish": "matte",
+          "eans": [
+            "9010241044184"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "finish": "matte",
+          "eans": [
+            "9010241044085"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40B2BE",
+          "finish": "matte",
+          "eans": [
+            "9010241044207"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241044016"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F4D719",
+          "finish": "matte",
+          "eans": [
+            "9010241044160"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241047024"
+          ]
+        },
+        {
+          "name": "Blue Steel",
+          "hex": "14487C",
+          "finish": "matte",
+          "eans": [
+            "9010241047420"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "matte",
+          "eans": [
+            "9010241047048"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "finish": "matte",
+          "eans": [
+            "9010241601509"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241047017"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "383E42",
+          "finish": "matte",
+          "eans": [
+            "9010241045068"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241045020"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "289438",
+          "finish": "matte",
+          "eans": [
+            "9010241045198"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "matte",
+          "eans": [
+            "9010241045044"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "C05447",
+          "finish": "matte",
+          "eans": [
+            "9010241045266"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "4B4EA2",
+          "finish": "matte",
+          "eans": [
+            "9010241045143"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F6A351",
+          "finish": "matte",
+          "eans": [
+            "9010241045174"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "BC50A6",
+          "finish": "matte",
+          "eans": [
+            "9010241045211"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "47DF92",
+          "finish": "matte",
+          "eans": [
+            "9010241045181"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "finish": "matte",
+          "eans": [
+            "9010241045082"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40B2BE",
+          "finish": "matte",
+          "eans": [
+            "9010241045204"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241045013"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F4D719",
+          "finish": "matte",
+          "eans": [
+            "9010241045167"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 260,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Anthracite",
+          "hex": "383E42",
+          "finish": "matte",
+          "eans": [
+            "9010241053063"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241053025"
+          ]
+        },
+        {
+          "name": "Blue Steel",
+          "hex": "14487C",
+          "finish": "matte",
+          "eans": [
+            "9010241073429"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "289438",
+          "finish": "matte",
+          "eans": [
+            "9010241053193"
+          ]
+        },
+        {
+          "name": "Epic Purple",
+          "hex": "6633CC",
+          "finish": "matte",
+          "eans": [
+            "9010241053414"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "matte",
+          "eans": [
+            "9010241053049"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "C05447",
+          "finish": "matte",
+          "eans": [
+            "9010241053261"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "008FDF",
+          "finish": "matte",
+          "eans": [
+            "9010241053230"
+          ]
+        },
+        {
+          "name": "Metallic",
+          "hex": "4D4C50",
+          "finish": "matte",
+          "eans": [
+            "9010241053056"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "5F7059",
+          "finish": "matte",
+          "eans": [
+            "9010241053254"
+          ]
+        },
+        {
+          "name": "Neon Orange",
+          "hex": "FF871A",
+          "finish": "matte",
+          "eans": [
+            "9010241053285"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F6A351",
+          "finish": "matte",
+          "eans": [
+            "9010241053179"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "47DF92",
+          "finish": "matte",
+          "eans": [
+            "9010241053186"
+          ]
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40B2BE",
+          "finish": "matte",
+          "eans": [
+            "9010241053209"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241053018"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F4D719",
+          "finish": "matte",
+          "eans": [
+            "9010241053162"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 600,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241054022"
+          ]
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "289438",
+          "finish": "matte",
+          "eans": [
+            "9010241054190"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "C6C5BA",
+          "finish": "matte",
+          "eans": [
+            "9010241054046"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "008FDF",
+          "finish": "matte",
+          "eans": [
+            "9010241054237"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "4B4EA2",
+          "finish": "matte",
+          "eans": [
+            "9010241054145"
+          ]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "47DF92",
+          "finish": "matte",
+          "eans": [
+            "9010241054183"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "C4C5C6",
+          "finish": "matte",
+          "eans": [
+            "9010241054084"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241054015"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F4D719",
+          "finish": "matte",
+          "eans": [
+            "9010241054169"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 820,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241057023"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241057016"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NX2 Matt {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_weight": 1020,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "eans": [
+            "9010241055029"
+          ]
+        },
+        {
+          "name": "Hellfire Red",
+          "hex": "C05447",
+          "finish": "matte",
+          "eans": [
+            "9010241055265"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "finish": "matte",
+          "eans": [
+            "9010241055012"
+          ]
+        }
+      ]
     },
     {
       "name": "{color_name}",
@@ -4018,37 +4883,6 @@
       ],
       "country_of_origin": "AT",
       "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/greentec-TDS-en.pdf"
-    },
-    {
-      "name": "NX2 Matt {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 250
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Traffic Yellow",
-          "hex": "FBE200"
-        }
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "country_of_origin": "AT",
-      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf"
     },
     {
       "name": "Pearl {color_name}",
