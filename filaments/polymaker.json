@@ -7,8 +7,8 @@
       "density": 1.06,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -28,15 +28,55 @@
           "name": "Black",
           "hex": "000000",
           "sku": [
+            "FG04001",
             "PG04001"
           ],
           "eans": [
+            "6938936714637",
             "6938936711599"
           ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa12-cf10.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PA12-CF10",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        260,
+        300
+      ],
+      "bed_temp_range": [
+        25,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FG04002"
+          ],
+          "eans": [
+            "6938936716174"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa12-cf10.md",
       "fill": "carbon fiber"
     },
     {
@@ -45,13 +85,8 @@
       "density": 1.17,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -71,17 +106,17 @@
           "name": "Black",
           "hex": "000000",
           "sku": [
-            "PG03001",
-            "PG03003"
+            "FG03001",
+            "PG03001"
           ],
           "eans": [
-            "6938936711551",
-            "6938936712800"
+            "6938936714613",
+            "6938936711551"
           ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa6-cf20.md",
       "fill": "carbon fiber"
     },
     {
@@ -109,11 +144,93 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FG03003"
+          ],
+          "eans": [
+            "6938936718369"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa6-cf20.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PA6-CF20",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_weight": 370,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        300
+      ],
+      "bed_temp_range": [
+        25,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "PG03003"
+          ],
+          "eans": [
+            "6938936712800"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa6-cf20.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PA6-CF20",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        300
+      ],
+      "bed_temp_range": [
+        25,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FG03002"
+          ],
+          "eans": [
+            "6938936716150"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa6-cf20.md",
       "fill": "carbon fiber"
     },
     {
@@ -122,13 +239,8 @@
       "density": 1.2,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -148,17 +260,55 @@
           "name": "Grey",
           "hex": "9b9b9b",
           "sku": [
-            "PG02001",
-            "PG02003"
+            "FG02001",
+            "PG02001"
           ],
           "eans": [
-            "6938936711575",
-            "6938936712824"
+            "6938936714620",
+            "6938936711575"
           ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa6-gf25.md",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PA6-GF25",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        300
+      ],
+      "bed_temp_range": [
+        25,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "9b9b9b",
+          "sku": [
+            "FG02002"
+          ],
+          "eans": [
+            "6938936716167"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa6-gf25.md",
       "fill": "glass fiber"
     },
     {
@@ -167,13 +317,8 @@
       "density": 1.03,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -193,15 +338,91 @@
           "name": "Black",
           "hex": "000000",
           "sku": [
+            "FG07001",
             "PG07001"
           ],
           "eans": [
+            "6938936714644",
             "6938936707837"
           ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa612-cf15.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PA612-CF15",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 1000
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        300
+      ],
+      "bed_temp_range": [
+        40,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FG07003"
+          ],
+          "eans": [
+            "6938936718376"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa612-cf15.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PA612-CF15",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        300
+      ],
+      "bed_temp_range": [
+        40,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FG07002"
+          ],
+          "eans": [
+            "6938936716181"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa612-cf15.md",
       "fill": "carbon fiber"
     },
     {
@@ -210,13 +431,8 @@
       "density": 1.1,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 3000.0,
-          "spool_weight": 425.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -234,11 +450,54 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FG08001"
+          ],
+          "eans": [
+            "6938936716211"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa612-esd.md"
+    },
+    {
+      "name": "Fiberon™ ESD {color_name}",
+      "material": "PA612",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        300
+      ],
+      "bed_temp_range": [
+        40,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FG08002"
+          ],
+          "eans": [
+            "6938936716228"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/nylon/fiberon-tm-pa612-esd.md"
     },
     {
       "name": "Fiberon™ {color_name}",
@@ -246,13 +505,8 @@
       "density": 1.34,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -270,11 +524,17 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FL01001"
+          ],
+          "eans": [
+            "6938936714590"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-pet-cf17.md",
       "fill": "carbon fiber"
     },
     {
@@ -302,11 +562,55 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FL01003"
+          ],
+          "eans": [
+            "6938936718352"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-pet-cf17.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PET-CF17",
+      "density": 1.34,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        270,
+        300
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FL01002"
+          ],
+          "eans": [
+            "6938936716136"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-pet-cf17.md",
       "fill": "carbon fiber"
     },
     {
@@ -315,13 +619,8 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -341,17 +640,17 @@
           "name": "Black",
           "hex": "000000",
           "sku": [
-            "PB03001",
-            "PB03004"
+            "FB03001",
+            "PB03001"
           ],
           "eans": [
-            "6938936702023",
-            "6938936713722"
+            "6938936714651",
+            "6938936702023"
           ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-petg-esd.md"
     },
     {
       "name": "Fiberon™ ESD {color_name}",
@@ -362,7 +661,39 @@
           "weight": 1000,
           "spool_weight": 140,
           "spool_type": "cardboard"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        290
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FB03003"
+          ],
+          "eans": [
+            "6938936718383"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-petg-esd.md"
+    },
+    {
+      "name": "Fiberon™ ESD {color_name}",
+      "material": "PETG",
+      "density": 1.24,
+      "weights": [
         {
           "weight": 3000,
           "spool_weight": 425,
@@ -383,11 +714,17 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FB03002"
+          ],
+          "eans": [
+            "6938936716198"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-petg-esd.md"
     },
     {
       "name": "Fiberon™ {color_name}",
@@ -395,13 +732,8 @@
       "density": 1.3,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -419,11 +751,54 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FB04001"
+          ],
+          "eans": [
+            "6938936714606"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-petg-rcf08.md"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PETG-rCF08",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        240,
+        270
+      ],
+      "bed_temp_range": [
+        60,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FB04002"
+          ],
+          "eans": [
+            "6938936716143"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-petg-rcf08.md"
     },
     {
       "name": "Fiberon™ {color_name}",
@@ -431,13 +806,8 @@
       "density": 1.29,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -455,11 +825,55 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "000000",
+          "sku": [
+            "FM01001"
+          ],
+          "eans": [
+            "6938936714583"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pps/fiberon-tm-pps-cf10.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PPS-CF10",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        310,
+        350
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FM01002"
+          ],
+          "eans": [
+            "6938936716129"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pps/fiberon-tm-pps-cf10.md",
       "fill": "carbon fiber"
     },
     {
@@ -468,13 +882,8 @@
       "density": 1.36,
       "weights": [
         {
-          "weight": 500.0,
-          "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 3000.0,
-          "spool_weight": 425.0,
+          "weight": 500,
+          "spool_weight": 190,
           "spool_type": "cardboard"
         }
       ],
@@ -491,13 +900,303 @@
       ],
       "colors": [
         {
-          "name": "Black",
-          "hex": "000000"
+          "name": "Grey",
+          "hex": "75787B",
+          "sku": [
+            "FM02001"
+          ],
+          "eans": [
+            "6938936716471"
+          ]
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pps/fiberon-tm-pps-gf20.md",
       "fill": "glass fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PPS-GF20",
+      "density": 1.36,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        310,
+        350
+      ],
+      "bed_temp_range": [
+        90,
+        90
+      ],
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "75787B",
+          "sku": [
+            "FM02002"
+          ],
+          "eans": [
+            "6938936716488"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/pps/fiberon-tm-pps-gf20.md",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PET-GF15",
+      "density": 1.43,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        310
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FL02001"
+          ],
+          "eans": [
+            "6938936716716"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "0F191F",
+          "sku": [
+            "FL02005"
+          ],
+          "eans": [
+            "6938936716754"
+          ]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "A9ABAF",
+          "sku": [
+            "FL02004"
+          ],
+          "eans": [
+            "6938936716747"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": [
+            "FL02003"
+          ],
+          "eans": [
+            "6938936716730"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "6E9EFF",
+          "sku": [
+            "FL02006"
+          ],
+          "eans": [
+            "6938936716761"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "CC0033",
+          "sku": [
+            "FL02007"
+          ],
+          "eans": [
+            "6938936716778"
+          ]
+        }
+      ],
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-pet-gf15.md",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "PET-GF15",
+      "density": 1.43,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        310
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FL02002"
+          ],
+          "eans": [
+            "6938936716723"
+          ]
+        }
+      ],
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/fiberon-tm-pet-gf15.md",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "ASA-CF08",
+      "density": 1.09,
+      "weights": [
+        {
+          "weight": 500
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        260,
+        280
+      ],
+      "bed_temp_range": [
+        90,
+        100
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FF02001"
+          ],
+          "eans": [
+            "6938936716594"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "4D5E70",
+          "sku": [
+            "FF02005"
+          ],
+          "eans": [
+            "6938936716686"
+          ]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "ADC4D6",
+          "sku": [
+            "FF02004"
+          ],
+          "eans": [
+            "6938936716679"
+          ]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "30548E",
+          "sku": [
+            "FF02003"
+          ],
+          "eans": [
+            "6938936716617"
+          ]
+        },
+        {
+          "name": "Dark Red",
+          "hex": "855261",
+          "sku": [
+            "FF02007"
+          ],
+          "eans": [
+            "6938936716709"
+          ]
+        },
+        {
+          "name": "Desert Sand",
+          "hex": "CEB69C",
+          "sku": [
+            "FF02006"
+          ],
+          "eans": [
+            "6938936716693"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/abs-asa/fiberon-tm-asa-cf08.md",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ {color_name}",
+      "material": "ASA-CF08",
+      "density": 1.09,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_weight": 425,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        260,
+        280
+      ],
+      "bed_temp_range": [
+        90,
+        100
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": [
+            "FF02002"
+          ],
+          "eans": [
+            "6938936716600"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/abs-asa/fiberon-tm-asa-cf08.md",
+      "fill": "carbon fiber"
     },
     {
       "name": "PolyCast™ {color_name}",
@@ -535,13 +1234,15 @@
             "PJ03003",
             "PJ03004",
             "PJ03001",
-            "PJ03002"
+            "PJ03002",
+            "PM70815"
           ],
           "eans": [
             "6938936712848",
             "6938936712855",
             "6938936710936",
-            "6938936712077"
+            "6938936712077",
+            "6938936708155"
           ]
         }
       ],
@@ -1777,7 +2478,7 @@
       ],
       "extruder_temp_range": [
         230,
-        240
+        260
       ],
       "bed_temp_range": [
         70,
@@ -2084,7 +2785,324 @@
         }
       ],
       "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/polylite-tm-petg.md"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 1000
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        60,
+        70
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/polymaker-products/more-about-our-products/documents/technical-data-sheets/petg-pet/polymaker-tm-petg-new.md",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "070908",
+          "sku": [
+            "PB05001"
+          ],
+          "eans": [
+            "6938936717065"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "363D40",
+          "sku": [
+            "PB05008"
+          ],
+          "eans": [
+            "6938936717133"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "707478",
+          "sku": [
+            "PB05010"
+          ],
+          "eans": [
+            "6938936717157"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "A7AEB2",
+          "sku": [
+            "PB05003"
+          ],
+          "eans": [
+            "6938936717089"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "F8FAF8",
+          "sku": [
+            "PB05002"
+          ],
+          "eans": [
+            "6938936717072"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "F5BEE9",
+          "sku": [
+            "PB05018"
+          ],
+          "eans": [
+            "6938936717232"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "DC5D8C",
+          "sku": [
+            "PB05017"
+          ],
+          "eans": [
+            "6938936717225"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "C23320",
+          "sku": [
+            "PB05004"
+          ],
+          "eans": [
+            "6938936717096"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "DC7C40",
+          "sku": [
+            "PB05005"
+          ],
+          "eans": [
+            "6938936717102"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "38B837",
+          "sku": [
+            "PB05011"
+          ],
+          "eans": [
+            "6938936717164"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FBE95C",
+          "sku": [
+            "PB05007"
+          ],
+          "eans": [
+            "6938936717126"
+          ]
+        },
+        {
+          "name": "Lime",
+          "hex": "F8FF6B",
+          "sku": [
+            "PB05015"
+          ],
+          "eans": [
+            "6938936717201"
+          ]
+        },
+        {
+          "name": "Dark Green",
+          "hex": "223622",
+          "sku": [
+            "PB05016"
+          ],
+          "eans": [
+            "6938936717218"
+          ]
+        },
+        {
+          "name": "Teal",
+          "hex": "74CABF",
+          "sku": [
+            "PB05009"
+          ],
+          "eans": [
+            "6938936717140"
+          ]
+        },
+        {
+          "name": "Electric Blue",
+          "hex": "3E8CE4",
+          "sku": [
+            "PB05012"
+          ],
+          "eans": [
+            "6938936717171"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1B3B99",
+          "sku": [
+            "PB05006"
+          ],
+          "eans": [
+            "6938936717119"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "081B36",
+          "sku": [
+            "PB05014"
+          ],
+          "eans": [
+            "6938936717195"
+          ]
+        },
+        {
+          "name": "Purple",
+          "hex": "6947B8",
+          "sku": [
+            "PB05013"
+          ],
+          "eans": [
+            "6938936717188"
+          ]
+        },
+        {
+          "name": "Dark Purple",
+          "hex": "352A3B",
+          "sku": [
+            "PB05019"
+          ],
+          "eans": [
+            "6938936717249"
+          ]
+        },
+        {
+          "name": "Army Brown",
+          "hex": "1F1813",
+          "sku": [
+            "PB05020"
+          ],
+          "eans": [
+            "6938936717959"
+          ]
+        },
+        {
+          "name": "Galaxy Black",
+          "hex": "070908",
+          "sku": [
+            "PB05021"
+          ],
+          "eans": [
+            "6938936717966"
+          ],
+          "pattern": "sparkle"
+        },
+        {
+          "name": "Galaxy Dark Grey",
+          "hex": "474648",
+          "sku": [
+            "PB05022"
+          ],
+          "eans": [
+            "6938936717928"
+          ],
+          "pattern": "sparkle"
+        },
+        {
+          "name": "Galaxy Blue",
+          "hex": "012C61",
+          "sku": [
+            "PB05023"
+          ],
+          "eans": [
+            "6938936717935"
+          ],
+          "pattern": "sparkle"
+        },
+        {
+          "name": "Galaxy Red",
+          "hex": "BF1A11",
+          "sku": [
+            "PB05024"
+          ],
+          "eans": [
+            "6938936717942"
+          ],
+          "pattern": "sparkle"
+        },
+        {
+          "name": "Clear",
+          "hex": "DBD5D6",
+          "translucent": true,
+          "sku": [
+            "PM1022001"
+          ]
+        },
+        {
+          "name": "Translucent Red",
+          "hex": "B60000",
+          "translucent": true,
+          "sku": [
+            "PM1022002"
+          ]
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "0000B6",
+          "translucent": true,
+          "sku": [
+            "PM1022003"
+          ]
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "009F00",
+          "translucent": true,
+          "sku": [
+            "PM1022004"
+          ]
+        },
+        {
+          "name": "Translucent Grey",
+          "hex": "A5A4A3",
+          "translucent": true,
+          "sku": [
+            "PM1022005"
+          ]
+        },
+        {
+          "name": "Translucent Golden Amber",
+          "hex": "C5A937",
+          "translucent": true,
+          "sku": [
+            "PM1022006"
+          ]
+        }
+      ]
     },
     {
       "name": "Panchroma™ Basic {color_name}",
@@ -6425,6 +7443,16 @@
             "6938936715559",
             "6938936713906"
           ]
+        },
+        {
+          "name": "Pink",
+          "hex": "FFA7C4",
+          "sku": [
+            "PA03014"
+          ],
+          "eans": [
+            "6938936707486"
+          ]
         }
       ],
       "country_of_origin": "CN",
@@ -8408,208 +9436,6 @@
       ],
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
-    },
-    {
-      "name": "Fiberon™ {color_name}",
-      "material": "PET-GF15",
-      "density": 1.43,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        310
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "sku": [
-            "FL02001"
-          ]
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "0F191F",
-          "sku": [
-            "FL02005"
-          ]
-        },
-        {
-          "name": "Light Grey",
-          "hex": "A9ABAF",
-          "sku": [
-            "FL02004"
-          ]
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF",
-          "sku": [
-            "FL02003"
-          ]
-        },
-        {
-          "name": "Blue",
-          "hex": "6E9EFF",
-          "sku": [
-            "FL02006"
-          ]
-        },
-        {
-          "name": "Red",
-          "hex": "CC0033",
-          "sku": [
-            "FL02007"
-          ]
-        }
-      ],
-      "tds_url": "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/technical-data-at-a-glance",
-      "fill": "glass fiber"
-    },
-    {
-      "name": "Fiberon™ {color_name}",
-      "material": "PET-GF15",
-      "density": 1.43,
-      "weights": [
-        {
-          "weight": 3000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        310
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "sku": [
-            "FL02002"
-          ]
-        }
-      ],
-      "tds_url": "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/technical-data-at-a-glance",
-      "fill": "glass fiber"
-    },
-    {
-      "name": "Fiberon™ {color_name}",
-      "material": "ASA-CF08",
-      "density": 1.09,
-      "weights": [
-        {
-          "weight": 500
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        100
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "sku": [
-            "FF02001"
-          ]
-        },
-        {
-          "name": "Dark Grey",
-          "hex": "4D5E70",
-          "sku": [
-            "FF02005"
-          ]
-        },
-        {
-          "name": "Light Grey",
-          "hex": "ADC4D6",
-          "sku": [
-            "FF02004"
-          ]
-        },
-        {
-          "name": "Navy Blue",
-          "hex": "30548E",
-          "sku": [
-            "FF02003"
-          ]
-        },
-        {
-          "name": "Dark Red",
-          "hex": "855261",
-          "sku": [
-            "FF02007"
-          ]
-        },
-        {
-          "name": "Desert Sand",
-          "hex": "CEB69C",
-          "sku": [
-            "FF02006"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/fiberon-tm/fiberon-tm-asa-cf08",
-      "fill": "carbon fiber"
-    },
-    {
-      "name": "Fiberon™ {color_name}",
-      "material": "ASA-CF08",
-      "density": 1.09,
-      "weights": [
-        {
-          "weight": 3000
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        100
-      ],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000",
-          "sku": [
-            "FF02002"
-          ]
-        }
-      ],
-      "country_of_origin": "CN",
-      "tds_url": "https://wiki.polymaker.com/polymaker-products/polymaker-filaments/fiberon-tm/fiberon-tm-asa-cf08",
-      "fill": "carbon fiber"
     }
   ]
 }
