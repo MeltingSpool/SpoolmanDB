@@ -32,10 +32,6 @@
           "hex": "ffffff"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Blue",
           "hex": "0000ff"
         },
@@ -125,10 +121,6 @@
           "hex": "ffffff"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Blue",
           "hex": "0000ff"
         },
@@ -173,10 +165,6 @@
         {
           "name": "White",
           "hex": "ffffff"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "Red",
