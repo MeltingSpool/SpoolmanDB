@@ -53,7 +53,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "87829E",
           "sku": [
             "ABS-PRM-1.75M-GRY-900G",
             "ABS-PRM-1.75M-GRY-2.2KG",
@@ -151,7 +151,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9C96AD",
           "sku": [
             "ASA-PRM-1.75M-GRY-900G",
             "ASA-PRM-1.75M-GRY-2.2KG",
@@ -356,7 +356,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9590AA",
           "sku": [
             "PTG-PRM-1.75M-GRY-1KG",
             "PTG-PRM-1.75M-GRY-2.5KG",
@@ -467,7 +467,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9D98AE",
           "sku": [
             "PLA-HSD-1.75M-GRY-1KG"
           ],
@@ -579,7 +579,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9D95AC",
           "sku": [
             "PLA-850-1.75M-GRY-1KG"
           ],
@@ -635,7 +635,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9D95AC",
           "sku": [
             "PLA-870-1.75M-GRY-1KG"
           ],
@@ -1052,7 +1052,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "9A94AA",
           "sku": [
             "PLA-PRM-1.75M-GRY-1KG",
             "PLA-PRM-1.75M-GRY-2.5KG",
@@ -1305,7 +1305,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "7C778C",
           "sku": [
             "TPU-FLX-1.75M-GRY-1KG"
           ],
@@ -1462,7 +1462,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
+          "hex": "7C778C",
           "sku": [
             "TPU-D53-1.75M-GRY-1KG"
           ],
