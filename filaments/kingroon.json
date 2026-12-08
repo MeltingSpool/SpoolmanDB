@@ -16,7 +16,7 @@
       "colors": [
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "888A8A"
         },
         {
           "name": "Red",
@@ -59,7 +59,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "93978A",
+          "sku": [
+            "B0979"
+          ]
         },
         {
           "name": "Green",
@@ -167,7 +170,10 @@
         },
         {
           "name": "Silver",
-          "hex": "808080"
+          "hex": "8C8B8C",
+          "sku": [
+            "HCGS022"
+          ]
         },
         {
           "name": "Yellow",
@@ -215,7 +221,7 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "636668",
           "sku": [
             "NPETG006"
           ]
@@ -691,7 +697,7 @@
         },
         {
           "name": "Plus (+) Grey",
-          "hex": "808080"
+          "hex": "9A9A9A"
         },
         {
           "name": "Plus (+) Red",
