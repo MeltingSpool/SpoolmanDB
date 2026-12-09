@@ -29,7 +29,7 @@
       "colors": [
         {
           "name": "90's Child",
-          "hexes": [
+          "hex": [
             "0000a0",
             "39ff14",
             "800080"
@@ -38,7 +38,7 @@
         },
         {
           "name": "Crayon Box",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ffff00",
             "ff0000"
@@ -47,7 +47,7 @@
         },
         {
           "name": "Full Moon",
-          "hexes": [
+          "hex": [
             "000000",
             "ffffff",
             "0000ff"
@@ -56,7 +56,7 @@
         },
         {
           "name": "Psychedelic Penguin",
-          "hexes": [
+          "hex": [
             "000000",
             "ffffff",
             "800080"

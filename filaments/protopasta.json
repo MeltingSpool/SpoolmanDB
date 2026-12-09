@@ -816,7 +816,7 @@
         },
         {
           "name": "Night Before Blue",
-          "hexes": [
+          "hex": [
             "2a3c5a",
             "272C6F"
           ],
@@ -886,7 +886,7 @@
       "colors": [
         {
           "name": "Citrus Sunrise Orange",
-          "hexes": [
+          "hex": [
             "fba122",
             "F15A25"
           ],
@@ -900,7 +900,7 @@
         },
         {
           "name": "Forest Fantasy Green",
-          "hexes": [
+          "hex": [
             "49af6c",
             "148C8B"
           ],
@@ -914,7 +914,7 @@
         },
         {
           "name": "Marine Dream Blue",
-          "hexes": [
+          "hex": [
             "00afc0",
             "0A8CC0"
           ],
@@ -928,7 +928,7 @@
         },
         {
           "name": "Nebula Cotton Candy Pastel",
-          "hexes": [
+          "hex": [
             "b8aadb",
             "CB7DB4"
           ],
@@ -942,7 +942,7 @@
         },
         {
           "name": "Nebula Gold Dust",
-          "hexes": [
+          "hex": [
             "94808e",
             "95819D"
           ],
@@ -956,7 +956,7 @@
         },
         {
           "name": "Nebula Night Glow Fluorescent",
-          "hexes": [
+          "hex": [
             "5f4d75",
             "726981"
           ],
@@ -970,7 +970,7 @@
         },
         {
           "name": "Nebula Rainbow",
-          "hexes": [
+          "hex": [
             "505178",
             "4D5C7D"
           ],
@@ -984,7 +984,7 @@
         },
         {
           "name": "Nebula Stardust",
-          "hexes": [
+          "hex": [
             "525ba0",
             "8260A1"
           ],
@@ -998,7 +998,7 @@
         },
         {
           "name": "Nebula Silver Silk",
-          "hexes": [
+          "hex": [
             "9d81a2",
             "6978A1"
           ],
@@ -1012,7 +1012,7 @@
         },
         {
           "name": "Midnight",
-          "hexes": [
+          "hex": [
             "005470",
             "005B7C"
           ],
@@ -1026,7 +1026,7 @@
         },
         {
           "name": "Stratocumulus",
-          "hexes": [
+          "hex": [
             "84ced5",
             "A6D8D6"
           ],
@@ -1040,7 +1040,7 @@
         },
         {
           "name": "Amethyst Aria",
-          "hexes": [
+          "hex": [
             "d2629c",
             "EE2679"
           ],
@@ -1054,7 +1054,7 @@
         },
         {
           "name": "Erratic Indigo",
-          "hexes": [
+          "hex": [
             "6473b1",
             "585E95"
           ],
@@ -1067,7 +1067,7 @@
         },
         {
           "name": "Mango Medley",
-          "hexes": [
+          "hex": [
             "ff582c",
             "EF3942"
           ],
@@ -1081,7 +1081,7 @@
         },
         {
           "name": "Kermie Green",
-          "hexes": [
+          "hex": [
             "96cb50",
             "74C26E"
           ],
@@ -1095,7 +1095,7 @@
         },
         {
           "name": "Partly Cloudy Blue",
-          "hexes": [
+          "hex": [
             "02a0e6",
             "4D7DBF"
           ],
@@ -1108,7 +1108,7 @@
         },
         {
           "name": "Partly Sunny Yellow",
-          "hexes": [
+          "hex": [
             "fee25a",
             "FCE487"
           ],
@@ -1132,7 +1132,7 @@
         },
         {
           "name": "Tidal Turquoise",
-          "hexes": [
+          "hex": [
             "02b5cc",
             "33BFC1"
           ],
@@ -1146,7 +1146,7 @@
         },
         {
           "name": "Candy Rainbow",
-          "hexes": [
+          "hex": [
             "c0d0d2",
             "C28EBF",
             "A5DFF7"
@@ -1161,7 +1161,7 @@
         },
         {
           "name": "Fading Rainbow",
-          "hexes": [
+          "hex": [
             "d8d3da",
             "B6E2EB"
           ],
@@ -1170,7 +1170,7 @@
         },
         {
           "name": "Nebula",
-          "hexes": [
+          "hex": [
             "8c78bb",
             "DF88B9"
           ],

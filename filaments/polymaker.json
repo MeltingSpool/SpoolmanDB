@@ -3658,7 +3658,7 @@
       "colors": [
         {
           "name": "Chameleon (Teal-Yellow)",
-          "hexes": [
+          "hex": [
             "61BCC3",
             "F3C432"
           ],
@@ -3675,7 +3675,7 @@
         },
         {
           "name": "Camouflage (Dark Green-Brown)",
-          "hexes": [
+          "hex": [
             "5F6244",
             "795A4D"
           ],
@@ -3692,7 +3692,7 @@
         },
         {
           "name": "Flamingo (Pink-Red)",
-          "hexes": [
+          "hex": [
             "EAADBD",
             "ED2F2E"
           ],
@@ -3709,7 +3709,7 @@
         },
         {
           "name": "Foggy Orange (Grey-Orange)",
-          "hexes": [
+          "hex": [
             "8A8C94",
             "F88B17"
           ],
@@ -3726,7 +3726,7 @@
         },
         {
           "name": "Foggy Purple (Grey-Purple)",
-          "hexes": [
+          "hex": [
             "8A8C94",
             "9572BF"
           ],
@@ -3743,7 +3743,7 @@
         },
         {
           "name": "Glacier Blue (Ice-Blue)",
-          "hexes": [
+          "hex": [
             "A4D0DF",
             "0163A6"
           ],
@@ -3760,7 +3760,7 @@
         },
         {
           "name": "Mixed Berries (Red-Dark Blue)",
-          "hexes": [
+          "hex": [
             "BF312E",
             "2E4462"
           ],
@@ -3777,7 +3777,7 @@
         },
         {
           "name": "Shadow Black (White-Black)",
-          "hexes": [
+          "hex": [
             "F4EFEB",
             "2F2E30"
           ],
@@ -3794,7 +3794,7 @@
         },
         {
           "name": "Shadow Orange (Orange-Black)",
-          "hexes": [
+          "hex": [
             "F88B17",
             "2F2E30"
           ],
@@ -3811,7 +3811,7 @@
         },
         {
           "name": "Shadow Red (Black-Red)",
-          "hexes": [
+          "hex": [
             "2F2E30",
             "ED2F2E"
           ],
@@ -3828,7 +3828,7 @@
         },
         {
           "name": "Sunrise (Red-Yellow)",
-          "hexes": [
+          "hex": [
             "ED2F2E",
             "F3C432"
           ],
@@ -7990,7 +7990,7 @@
       "colors": [
         {
           "name": "Aubergine (Lime-Magenta)",
-          "hexes": [
+          "hex": [
             "C4CF4C",
             "AA538E"
           ],
@@ -8005,7 +8005,7 @@
         },
         {
           "name": "Banquet (Gold-Magenta)",
-          "hexes": [
+          "hex": [
             "C49449",
             "AA538E"
           ],
@@ -8020,7 +8020,7 @@
         },
         {
           "name": "Beluga (Silver-Blue)",
-          "hexes": [
+          "hex": [
             "BCC2C8",
             "4999C9"
           ],
@@ -8035,7 +8035,7 @@
         },
         {
           "name": "Caribbean Sea (Blue-Green)",
-          "hexes": [
+          "hex": [
             "4999C9",
             "55B687"
           ],
@@ -8050,7 +8050,7 @@
         },
         {
           "name": "Chameleon (Yellow-Blue)",
-          "hexes": [
+          "hex": [
             "EEC810",
             "4999C9"
           ],
@@ -8065,7 +8065,7 @@
         },
         {
           "name": "Crown (Gold-Silver)",
-          "hexes": [
+          "hex": [
             "C49449",
             "BCC2C8"
           ],
@@ -8080,7 +8080,7 @@
         },
         {
           "name": "Jadeite (Green-Chrome)",
-          "hexes": [
+          "hex": [
             "55B687",
             "85898B"
           ],
@@ -8095,7 +8095,7 @@
         },
         {
           "name": "Sovereign (Gold-Purple)",
-          "hexes": [
+          "hex": [
             "C49449",
             "786BB0"
           ],
@@ -8110,7 +8110,7 @@
         },
         {
           "name": "Sunset (Gold-Red)",
-          "hexes": [
+          "hex": [
             "C49449",
             "CF6076"
           ],
@@ -8152,7 +8152,7 @@
       "colors": [
         {
           "name": "Yin-Yang",
-          "hexes": [
+          "hex": [
             "020203",
             "CFCCD6"
           ],
@@ -8485,7 +8485,7 @@
       "colors": [
         {
           "name": "Pastel Rainbow",
-          "hexes": [
+          "hex": [
             "F7D475",
             "F0D6D9",
             "A4D0DF",
@@ -8506,7 +8506,7 @@
         },
         {
           "name": "Cappuccino",
-          "hexes": [
+          "hex": [
             "BF9573",
             "7C594A",
             "F4EFEB"
@@ -8524,7 +8524,7 @@
         },
         {
           "name": "Spring",
-          "hexes": [
+          "hex": [
             "D2DEBB",
             "60AD70",
             "F7D475"
@@ -8542,7 +8542,7 @@
         },
         {
           "name": "Summer",
-          "hexes": [
+          "hex": [
             "F3C432",
             "F88B17",
             "ED2F2E"
@@ -8560,7 +8560,7 @@
         },
         {
           "name": "Fall",
-          "hexes": [
+          "hex": [
             "AB7449",
             "F88B17",
             "BF312E"
@@ -8578,7 +8578,7 @@
         },
         {
           "name": "Winter",
-          "hexes": [
+          "hex": [
             "A4D0DF",
             "8A8C94",
             "F4EFEB"
@@ -8636,7 +8636,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "DA1521",
             "FE9217",
             "F4C131",
@@ -8675,7 +8675,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "C1443F",
             "EB6232",
             "EEC810",
@@ -8688,7 +8688,7 @@
         },
         {
           "name": "Fire",
-          "hexes": [
+          "hex": [
             "C1443F",
             "EB6232",
             "EEC810"
@@ -8698,7 +8698,7 @@
         },
         {
           "name": "Water",
-          "hexes": [
+          "hex": [
             "4CC1CB",
             "4999C9",
             "23599A"
@@ -8708,7 +8708,7 @@
         },
         {
           "name": "Air",
-          "hexes": [
+          "hex": [
             "DFE4E4",
             "4CC1CB",
             "768EC7"
@@ -8718,7 +8718,7 @@
         },
         {
           "name": "Earth",
-          "hexes": [
+          "hex": [
             "AF6B4C",
             "55B687",
             "7F865B"
@@ -8756,7 +8756,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "08ABFB",
             "D93B90",
             "F9ED3D"
@@ -8794,7 +8794,7 @@
       "colors": [
         {
           "name": "Black-Grey",
-          "hexes": [
+          "hex": [
             "161617",
             "4E5658"
           ],
@@ -8803,7 +8803,7 @@
         },
         {
           "name": "Blue-Green",
-          "hexes": [
+          "hex": [
             "18192D",
             "13484D"
           ],
@@ -8812,7 +8812,7 @@
         },
         {
           "name": "Black-Blue",
-          "hexes": [
+          "hex": [
             "161617",
             "18192D"
           ],

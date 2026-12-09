@@ -178,7 +178,7 @@
       "colors": [
         {
           "name": "Blue/Purple/Orange",
-          "hexes": [
+          "hex": [
             "0000ff",
             "800080"
           ],

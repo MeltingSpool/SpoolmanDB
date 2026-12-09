@@ -189,7 +189,7 @@
       "colors": [
         {
           "name": "Black/Gold",
-          "hexes": [
+          "hex": [
             "000000",
             "ffd700"
           ],
@@ -197,7 +197,7 @@
         },
         {
           "name": "Black/Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "800080"
           ],
@@ -205,7 +205,7 @@
         },
         {
           "name": "Black/Red",
-          "hexes": [
+          "hex": [
             "000000",
             "ff0000"
           ],
@@ -221,7 +221,7 @@
         },
         {
           "name": "Lime Green/Blue",
-          "hexes": [
+          "hex": [
             "77bb41",
             "0000ff"
           ],
@@ -229,7 +229,7 @@
         },
         {
           "name": "Purple/Blue",
-          "hexes": [
+          "hex": [
             "800080",
             "0000ff"
           ],
@@ -237,7 +237,7 @@
         },
         {
           "name": "Red/Gold",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700"
           ],
@@ -250,7 +250,7 @@
         },
         {
           "name": "Yellow/Pink",
-          "hexes": [
+          "hex": [
             "ffff00",
             "fff76b"
           ],

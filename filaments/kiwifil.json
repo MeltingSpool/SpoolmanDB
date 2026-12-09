@@ -425,7 +425,7 @@
       "colors": [
         {
           "name": "Bubblegum Clouds",
-          "hexes": [
+          "hex": [
             "FFB6C1",
             "FF85C0",
             "E8F4FF"
@@ -434,7 +434,7 @@
         },
         {
           "name": "Rustic Rainbow",
-          "hexes": [
+          "hex": [
             "C06040",
             "8B4513",
             "D4AF37",
@@ -445,7 +445,7 @@
         },
         {
           "name": "Sparkly Green Ocean",
-          "hexes": [
+          "hex": [
             "1E6B5C",
             "2E8B57",
             "4DA6FF"
@@ -455,7 +455,7 @@
         },
         {
           "name": "Sparkly Jungle",
-          "hexes": [
+          "hex": [
             "2D5A27",
             "3D7C3F",
             "556B2F"
@@ -465,7 +465,7 @@
         },
         {
           "name": "Sparkly Purple Galaxy",
-          "hexes": [
+          "hex": [
             "4A2C6A",
             "800080",
             "1A1A2E"
@@ -698,7 +698,7 @@
       "colors": [
         {
           "name": "Dark Green Ocean",
-          "hexes": [
+          "hex": [
             "0F4C3A",
             "1E6B5C",
             "2060C0"
@@ -708,7 +708,7 @@
         },
         {
           "name": "Dark Purple Galaxy",
-          "hexes": [
+          "hex": [
             "2E1A47",
             "4A2C6A",
             "101010"

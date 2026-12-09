@@ -62,7 +62,7 @@
         },
         {
           "name": "Blue/Red",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ff0000"
           ],

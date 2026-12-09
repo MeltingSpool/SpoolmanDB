@@ -165,7 +165,7 @@
       "colors": [
         {
           "name": "Black & Blue",
-          "hexes": [
+          "hex": [
             "000000",
             "0066cc"
           ],
@@ -175,7 +175,7 @@
         },
         {
           "name": "Black & Green",
-          "hexes": [
+          "hex": [
             "000000",
             "228b22"
           ],
@@ -186,7 +186,7 @@
         },
         {
           "name": "Black & Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "800080"
           ],
@@ -197,7 +197,7 @@
         },
         {
           "name": "Blue & Green",
-          "hexes": [
+          "hex": [
             "0066cc",
             "228b22"
           ],
@@ -207,7 +207,7 @@
         },
         {
           "name": "Purple & Sky Blue",
-          "hexes": [
+          "hex": [
             "800080",
             "87ceeb"
           ],
@@ -217,7 +217,7 @@
         },
         {
           "name": "Red & Gold",
-          "hexes": [
+          "hex": [
             "cc0000",
             "daa520"
           ],
@@ -227,7 +227,7 @@
         },
         {
           "name": "Silver & Grey",
-          "hexes": [
+          "hex": [
             "c0c0c0",
             "808080"
           ],
@@ -237,7 +237,7 @@
         },
         {
           "name": "Sky Blue & Rose Red",
-          "hexes": [
+          "hex": [
             "87ceeb",
             "ff007f"
           ],
@@ -274,7 +274,7 @@
       "colors": [
         {
           "name": "Blue-Green-Orange",
-          "hexes": [
+          "hex": [
             "0066cc",
             "228b22",
             "ff8c00"
@@ -285,7 +285,7 @@
         },
         {
           "name": "Blue-Red-Green",
-          "hexes": [
+          "hex": [
             "0066cc",
             "cc0000",
             "228b22"
@@ -296,7 +296,7 @@
         },
         {
           "name": "Red-Yellow-Blue",
-          "hexes": [
+          "hex": [
             "cc0000",
             "ffff00",
             "0066cc"
@@ -307,7 +307,7 @@
         },
         {
           "name": "Sky Blue-Rose Red-Green",
-          "hexes": [
+          "hex": [
             "87ceeb",
             "ff007f",
             "228b22"
@@ -345,7 +345,7 @@
       "colors": [
         {
           "name": "Red-Yellow-Blue",
-          "hexes": [
+          "hex": [
             "cc0000",
             "ffff00",
             "0066cc"
@@ -383,7 +383,7 @@
       "colors": [
         {
           "name": "Red-Yellow-Blue",
-          "hexes": [
+          "hex": [
             "cc0000",
             "ffff00",
             "0066cc"
@@ -420,7 +420,7 @@
       "colors": [
         {
           "name": "Gradient Multi-Color",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -461,7 +461,7 @@
       "colors": [
         {
           "name": "Blue-Purple Gradient",
-          "hexes": [
+          "hex": [
             "0066cc",
             "800080"
           ],
@@ -499,7 +499,7 @@
       "colors": [
         {
           "name": "Stone Brown Gradient",
-          "hexes": [
+          "hex": [
             "8b7355",
             "d2b48c",
             "a0522d"
@@ -537,7 +537,7 @@
       "colors": [
         {
           "name": "Walnut Oak Cherry Teak",
-          "hexes": [
+          "hex": [
             "5c4033",
             "c19a6b",
             "de3163",
@@ -576,7 +576,7 @@
       "colors": [
         {
           "name": "Red Gold Blue Green Sky Blue",
-          "hexes": [
+          "hex": [
             "cc0000",
             "daa520",
             "0066cc",

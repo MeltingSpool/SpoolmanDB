@@ -28,7 +28,7 @@
         },
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "0066cc",
             "ffffff"
           ],
@@ -36,7 +36,7 @@
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hexes": [
+          "hex": [
             "228b22",
             "ffd700"
           ],
@@ -44,7 +44,7 @@
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "3D4E58",
             "ffffff"
           ],
@@ -52,7 +52,7 @@
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hexes": [
+          "hex": [
             "800080",
             "ffc0cb"
           ],
@@ -60,7 +60,7 @@
         },
         {
           "name": "Gradient Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -133,7 +133,7 @@
         },
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "0066cc",
             "ffffff"
           ],
@@ -141,7 +141,7 @@
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hexes": [
+          "hex": [
             "228b22",
             "ffd700"
           ],
@@ -149,7 +149,7 @@
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "3D4E58",
             "ffffff"
           ],
@@ -157,7 +157,7 @@
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hexes": [
+          "hex": [
             "800080",
             "ffc0cb"
           ],
@@ -194,7 +194,7 @@
         },
         {
           "name": "Gradient Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -378,7 +378,7 @@
       "colors": [
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "0066cc",
             "ffffff"
           ],
@@ -386,7 +386,7 @@
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hexes": [
+          "hex": [
             "228b22",
             "ffd700"
           ],
@@ -394,7 +394,7 @@
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "3D4E58",
             "ffffff"
           ],
@@ -402,7 +402,7 @@
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hexes": [
+          "hex": [
             "800080",
             "ffc0cb"
           ],
@@ -461,7 +461,7 @@
         },
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "0066cc",
             "ffffff"
           ],
@@ -469,7 +469,7 @@
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hexes": [
+          "hex": [
             "228b22",
             "ffd700"
           ],
@@ -477,7 +477,7 @@
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hexes": [
+          "hex": [
             "3D4E58",
             "ffffff"
           ],
@@ -485,7 +485,7 @@
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hexes": [
+          "hex": [
             "800080",
             "ffc0cb"
           ],

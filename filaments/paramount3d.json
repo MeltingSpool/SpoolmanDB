@@ -36,7 +36,7 @@
           "sku": [
             "GOCOP2SC"
           ],
-          "hexes": [
+          "hex": [
             "b87333",
             "c5a028"
           ],
@@ -94,7 +94,7 @@
           "sku": [
             "BLUGREN2SC"
           ],
-          "hexes": [
+          "hex": [
             "005eb8",
             "2e8b57"
           ],
@@ -148,7 +148,7 @@
           "sku": [
             "GEOBLACK"
           ],
-          "hexes": [
+          "hex": [
             "1a1a2e",
             "4a4a6a"
           ],
@@ -364,7 +364,7 @@
           "sku": [
             "BLURED2SC"
           ],
-          "hexes": [
+          "hex": [
             "6a0dad",
             "005eb8"
           ],

@@ -106,7 +106,7 @@
         },
         {
           "name": "Red / Yellow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00"
           ],
@@ -562,7 +562,7 @@
       "colors": [
         {
           "name": "Rose Red + Sky Blue + Green",
-          "hexes": [
+          "hex": [
             "00ffff",
             "008000"
           ],

@@ -163,7 +163,7 @@
         },
         {
           "name": "Fuchsia/Magenta",
-          "hexes": [
+          "hex": [
             "ff00ff",
             "c20078"
           ],
@@ -450,7 +450,7 @@
         },
         {
           "name": "Fuchsia / Magenta",
-          "hexes": [
+          "hex": [
             "ff00ff",
             "c20078"
           ],

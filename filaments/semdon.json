@@ -25,7 +25,7 @@
       "colors": [
         {
           "name": "Silk Red Blue Green",
-          "hexes": [
+          "hex": [
             "FF0000",
             "0000FF",
             "008000"
@@ -59,7 +59,7 @@
         },
         {
           "name": "Silk Dual Blue Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000"
           ],
@@ -67,7 +67,7 @@
         },
         {
           "name": "Silk Dual Red Black",
-          "hexes": [
+          "hex": [
             "FF0000",
             "000000"
           ],
@@ -75,7 +75,7 @@
         },
         {
           "name": "Silk Tri-color Blue Green Orange",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000",
             "FFA500"
@@ -84,7 +84,7 @@
         },
         {
           "name": "Rainbow Candy",
-          "hexes": [
+          "hex": [
             "FFC0CB",
             "FFB6C1",
             "FFD700",
@@ -94,7 +94,7 @@
         },
         {
           "name": "Rainbow Universe",
-          "hexes": [
+          "hex": [
             "00008B",
             "4B0082",
             "483D8B",

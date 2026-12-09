@@ -1048,21 +1048,21 @@
       "colors": [
         {
           "name": "Blue/Green",
-          "hexes": [
+          "hex": [
             "004F7C",
             "008351"
           ]
         },
         {
           "name": "Blue/White",
-          "hexes": [
+          "hex": [
             "004F7C",
             "F6F6F6"
           ]
         },
         {
           "name": "Gold/Deep Green/Deep Blue/Blue Purple/Copper/Red",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "27352A",
             "1E3A5F",
@@ -1073,14 +1073,14 @@
         },
         {
           "name": "Red/White",
-          "hexes": [
+          "hex": [
             "CC0605",
             "F6F6F6"
           ]
         },
         {
           "name": "Yellow/Green/Sky Blue/Purple/Rose Red/Kashmir Gold",
-          "hexes": [
+          "hex": [
             "F6B600",
             "57A639",
             "2271B3",

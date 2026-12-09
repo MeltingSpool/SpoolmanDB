@@ -37,7 +37,7 @@
         },
         {
           "name": "Gold Red",
-          "hexes": [
+          "hex": [
             "ffd700",
             "ff0000"
           ],
@@ -45,7 +45,7 @@
         },
         {
           "name": "Candy Silk Rainbow S3",
-          "hexes": [
+          "hex": [
             "ff5e5b",
             "ffc05e",
             "5eae9f",
@@ -56,7 +56,7 @@
         },
         {
           "name": "Silk Rainbow Candy",
-          "hexes": [
+          "hex": [
             "ff6f91",
             "ff9671",
             "ffc75f",
@@ -68,7 +68,7 @@
         },
         {
           "name": "Silk Rainbow Candy S2",
-          "hexes": [
+          "hex": [
             "ff6f91",
             "ff9671",
             "ffc75f",
@@ -79,7 +79,7 @@
         },
         {
           "name": "Silk Silver Forge Black",
-          "hexes": [
+          "hex": [
             "c0c0c0",
             "1f1f1f"
           ],
@@ -87,7 +87,7 @@
         },
         {
           "name": "Rainbow Silk",
-          "hexes": [
+          "hex": [
             "ff0000",
             "00ff00",
             "0000ff",
@@ -98,7 +98,7 @@
         },
         {
           "name": "Gold Forge Red",
-          "hexes": [
+          "hex": [
             "ffd700",
             "8b0000"
           ],
@@ -127,7 +127,7 @@
       "colors": [
         {
           "name": "Matte Palette",
-          "hexes": [
+          "hex": [
             "2f4f4f",
             "483d8b",
             "708090",
@@ -137,7 +137,7 @@
         },
         {
           "name": "Matte Multicolor",
-          "hexes": [
+          "hex": [
             "e6a8d7",
             "a8d8ea",
             "aaecd7",
@@ -147,7 +147,7 @@
         },
         {
           "name": "Matte Rainbow Macaron",
-          "hexes": [
+          "hex": [
             "ffb7b2",
             "ffdac1",
             "e2f0cb",
@@ -243,7 +243,7 @@
       "colors": [
         {
           "name": "Glow Green Blue",
-          "hexes": [
+          "hex": [
             "e0ffe0",
             "e0ffff"
           ],
@@ -285,7 +285,7 @@
         },
         {
           "name": "Black Silver",
-          "hexes": [
+          "hex": [
             "1a1a1a",
             "c0c0c0"
           ],
@@ -293,7 +293,7 @@
         },
         {
           "name": "Golden Fire",
-          "hexes": [
+          "hex": [
             "ffd700",
             "ff4500"
           ],
@@ -301,7 +301,7 @@
         },
         {
           "name": "Chameleon Mirror Chrome",
-          "hexes": [
+          "hex": [
             "00ffff",
             "8a2be2"
           ],
@@ -309,7 +309,7 @@
         },
         {
           "name": "Chameleon Chrome Blue Purple",
-          "hexes": [
+          "hex": [
             "0000ff",
             "800080"
           ],
@@ -317,7 +317,7 @@
         },
         {
           "name": "Silver Blue",
-          "hexes": [
+          "hex": [
             "c0c0c0",
             "0000ff"
           ],
@@ -325,7 +325,7 @@
         },
         {
           "name": "Rainbow Galaxy Starly",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "0000ff",
@@ -336,7 +336,7 @@
         },
         {
           "name": "Winter Blue",
-          "hexes": [
+          "hex": [
             "d4f1f9",
             "a5ddf0",
             "ffffff"
@@ -353,7 +353,7 @@
         },
         {
           "name": "Summer Colors",
-          "hexes": [
+          "hex": [
             "ff8c00",
             "ffd700",
             "ff1493"
@@ -362,7 +362,7 @@
         },
         {
           "name": "Autumn Colors",
-          "hexes": [
+          "hex": [
             "d2691e",
             "8b4513",
             "ff8c00",
@@ -376,7 +376,7 @@
         },
         {
           "name": "Coreshell Shadow Red",
-          "hexes": [
+          "hex": [
             "ff0000",
             "300000"
           ],
@@ -384,7 +384,7 @@
         },
         {
           "name": "Co-Gold Red",
-          "hexes": [
+          "hex": [
             "ffd700",
             "ff0000"
           ],
@@ -392,7 +392,7 @@
         },
         {
           "name": "Quick Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "00ff00",
@@ -403,7 +403,7 @@
         },
         {
           "name": "Fireworks Rainbow",
-          "hexes": [
+          "hex": [
             "ff0055",
             "00ff66",
             "0066ff",
@@ -413,7 +413,7 @@
         },
         {
           "name": "Rainbow Ex31",
-          "hexes": [
+          "hex": [
             "ff7f50",
             "ffd700",
             "98fb98",
@@ -423,7 +423,7 @@
         },
         {
           "name": "Colds Vibrant Gradient",
-          "hexes": [
+          "hex": [
             "40e0d0",
             "48d1cc",
             "00ced1",
@@ -433,7 +433,7 @@
         },
         {
           "name": "Ribbon Red Yellow Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "0000ff"
@@ -442,7 +442,7 @@
         },
         {
           "name": "Rainbow EX51",
-          "hexes": [
+          "hex": [
             "ff4500",
             "ffd700",
             "00ff7f",
@@ -453,7 +453,7 @@
         },
         {
           "name": "Red Black Purple Multi Color",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000",
             "800080"
@@ -462,7 +462,7 @@
         },
         {
           "name": "Dark Red Ruby Red",
-          "hexes": [
+          "hex": [
             "8b0000",
             "e0115f"
           ],
@@ -470,7 +470,7 @@
         },
         {
           "name": "Sunset Red Orange Yellow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8c00",
             "ffd700"
@@ -479,7 +479,7 @@
         },
         {
           "name": "Rainbow Green Blue Purple Pink",
-          "hexes": [
+          "hex": [
             "00ff00",
             "0000ff",
             "800080",
@@ -489,7 +489,7 @@
         },
         {
           "name": "Rainbow Multi Color",
-          "hexes": [
+          "hex": [
             "ff0000",
             "00ff00",
             "0000ff",
@@ -499,7 +499,7 @@
         },
         {
           "name": "Green-Black",
-          "hexes": [
+          "hex": [
             "00ff00",
             "000000"
           ],
@@ -507,7 +507,7 @@
         },
         {
           "name": "Red-Black",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],
@@ -515,7 +515,7 @@
         },
         {
           "name": "Rainbow Chameleon Galaxy",
-          "hexes": [
+          "hex": [
             "00ffff",
             "8a2be2",
             "ff00ff"
@@ -525,7 +525,7 @@
         },
         {
           "name": "Shadow Red",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],
@@ -533,7 +533,7 @@
         },
         {
           "name": "Black Rose",
-          "hexes": [
+          "hex": [
             "1a1a1a",
             "c71585"
           ],
@@ -541,7 +541,7 @@
         },
         {
           "name": "Black-Red-Gold N3",
-          "hexes": [
+          "hex": [
             "000000",
             "ff0000",
             "ffd700"
@@ -550,7 +550,7 @@
         },
         {
           "name": "Red-Black-Purple",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000",
             "800080"
@@ -559,7 +559,7 @@
         },
         {
           "name": "Red-Gold-Green",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700",
             "00ff00"
@@ -568,7 +568,7 @@
         },
         {
           "name": "Red Blue Purple N3",
-          "hexes": [
+          "hex": [
             "ff0000",
             "0000ff",
             "800080"
@@ -577,7 +577,7 @@
         },
         {
           "name": "Silver-Black",
-          "hexes": [
+          "hex": [
             "c0c0c0",
             "000000"
           ],
@@ -585,7 +585,7 @@
         },
         {
           "name": "Soft Pinkish Pastel Yellow",
-          "hexes": [
+          "hex": [
             "ffc0cb",
             "fffaa0"
           ],
@@ -593,7 +593,7 @@
         },
         {
           "name": "Black Blue Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "0000ff",
             "800080"
@@ -602,7 +602,7 @@
         },
         {
           "name": "Blue Green",
-          "hexes": [
+          "hex": [
             "0000ff",
             "00ff00"
           ],
@@ -639,7 +639,7 @@
         },
         {
           "name": "High Speed Silk Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "00ff00",
@@ -659,7 +659,7 @@
         },
         {
           "name": "Chameleon",
-          "hexes": [
+          "hex": [
             "00ff00",
             "ff00ff"
           ],
@@ -672,7 +672,7 @@
         },
         {
           "name": "Crimson Rainbow",
-          "hexes": [
+          "hex": [
             "dc143c",
             "ff4500",
             "ff8c00",
@@ -682,7 +682,7 @@
         },
         {
           "name": "Shadowred",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],
@@ -690,7 +690,7 @@
         },
         {
           "name": "Purple Gradient",
-          "hexes": [
+          "hex": [
             "e6e6fa",
             "da70d6",
             "ba55d3",
@@ -700,7 +700,7 @@
         },
         {
           "name": "Blue Gradient",
-          "hexes": [
+          "hex": [
             "e0ffff",
             "87cefa",
             "1e90ff",
@@ -710,7 +710,7 @@
         },
         {
           "name": "Venom Green",
-          "hexes": [
+          "hex": [
             "00ff00",
             "006400"
           ],
@@ -718,7 +718,7 @@
         },
         {
           "name": "High Speed Green Blue",
-          "hexes": [
+          "hex": [
             "00ff00",
             "0000ff"
           ],
@@ -726,7 +726,7 @@
         },
         {
           "name": "Translucent Rainbow",
-          "hexes": [
+          "hex": [
             "ffc0cb",
             "ffe4b5",
             "e0ffff",
@@ -737,7 +737,7 @@
         },
         {
           "name": "Translucent Rainbow Gem",
-          "hexes": [
+          "hex": [
             "e0b0ff",
             "98ff98",
             "ffd700",
@@ -748,7 +748,7 @@
         },
         {
           "name": "Blue Purple",
-          "hexes": [
+          "hex": [
             "0000ff",
             "800080"
           ],
@@ -761,7 +761,7 @@
         },
         {
           "name": "Purple Blue Multi Color",
-          "hexes": [
+          "hex": [
             "800080",
             "0000ff"
           ],
@@ -769,7 +769,7 @@
         },
         {
           "name": "High Speed Purple Blue Green",
-          "hexes": [
+          "hex": [
             "800080",
             "0000ff",
             "00ff00"
@@ -778,7 +778,7 @@
         },
         {
           "name": "Red Black",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],
@@ -806,7 +806,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "00ff00",

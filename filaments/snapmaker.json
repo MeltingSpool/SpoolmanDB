@@ -1093,7 +1093,7 @@
       "colors": [
         {
           "name": "Sunset Ember",
-          "hexes": [
+          "hex": [
             "D9A63A",
             "CC434F"
           ],
@@ -1106,7 +1106,7 @@
         },
         {
           "name": "Aurora Gold",
-          "hexes": [
+          "hex": [
             "D9A63A",
             "9675CD"
           ],
@@ -1119,7 +1119,7 @@
         },
         {
           "name": "Solar Alloy",
-          "hexes": [
+          "hex": [
             "D9A63A",
             "C4C7D9"
           ],
@@ -1132,7 +1132,7 @@
         },
         {
           "name": "Mint Lemonade",
-          "hexes": [
+          "hex": [
             "ECED17",
             "44ADE5"
           ],
@@ -1145,7 +1145,7 @@
         },
         {
           "name": "Sea Glass",
-          "hexes": [
+          "hex": [
             "44ADE5",
             "18CCAF"
           ],
@@ -1158,7 +1158,7 @@
         },
         {
           "name": "Ice Lake",
-          "hexes": [
+          "hex": [
             "C4C7D9",
             "44ADE5"
           ],
@@ -1171,7 +1171,7 @@
         },
         {
           "name": "City Billboard",
-          "hexes": [
+          "hex": [
             "CBF914",
             "D623AA"
           ],

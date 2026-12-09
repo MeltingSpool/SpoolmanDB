@@ -866,7 +866,7 @@
         {
           "name": "Black Red",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "000000",
             "ED646B"
           ]
@@ -874,7 +874,7 @@
         {
           "name": "Blue Magenta",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "294FBA",
             "A92D6F"
           ]
@@ -882,7 +882,7 @@
         {
           "name": "Green Red",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "E76099",
             "5CBC82"
           ]
@@ -890,7 +890,7 @@
         {
           "name": "Black Purple",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "000000",
             "7433BA"
           ]
@@ -898,7 +898,7 @@
         {
           "name": "Blue Green",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "0565D1",
             "22C36C"
           ]
@@ -906,7 +906,7 @@
         {
           "name": "Blue Purple Black",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "0565D1",
             "7433BA",
             "000000"
@@ -915,7 +915,7 @@
         {
           "name": "Blue Green Orange",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "125CA3",
             "DE6A21",
             "3F9510"

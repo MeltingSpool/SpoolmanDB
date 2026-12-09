@@ -54,7 +54,7 @@
       "colors": [
         {
           "name": "Red/Yellow/Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "0000ff"

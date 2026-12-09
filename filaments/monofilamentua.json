@@ -122,7 +122,7 @@
         },
         {
           "name": "White/Blue",
-          "hexes": [
+          "hex": [
             "52d6fc",
             "0000ff"
           ],
@@ -130,7 +130,7 @@
         },
         {
           "name": "White/Green",
-          "hexes": [
+          "hex": [
             "b1dd8b",
             "008000"
           ],

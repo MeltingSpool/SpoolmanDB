@@ -83,7 +83,7 @@
       "colors": [
         {
           "name": "Blue / Red",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ff0000"
           ],
@@ -91,7 +91,7 @@
         },
         {
           "name": "Dark Blue / Yellow",
-          "hexes": [
+          "hex": [
             "000080",
             "ffff00"
           ],
@@ -99,7 +99,7 @@
         },
         {
           "name": "Dark Purple / Yellow",
-          "hexes": [
+          "hex": [
             "7841c1",
             "ffff00"
           ],
@@ -413,7 +413,7 @@
       "colors": [
         {
           "name": "Tri - Blue / Red / Green",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ff0000",
             "008000"
@@ -422,7 +422,7 @@
         },
         {
           "name": "Tri - Dark Red / Blue / Green",
-          "hexes": [
+          "hex": [
             "8b0000",
             "0000ff",
             "008000"
@@ -431,7 +431,7 @@
         },
         {
           "name": "Tri - Gold / Copper / Purple",
-          "hexes": [
+          "hex": [
             "ffd700",
             "800080"
           ],

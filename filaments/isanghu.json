@@ -219,7 +219,7 @@
         },
         {
           "name": "Blue Purple Gradient",
-          "hexes": [
+          "hex": [
             "4A7FD4",
             "9B7FD4"
           ],
@@ -228,7 +228,7 @@
         },
         {
           "name": "Ocean Sunset Gradient",
-          "hexes": [
+          "hex": [
             "F08040",
             "E85080",
             "8060C0"

@@ -160,7 +160,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175FL1-US"
           ],
-          "hexes": [
+          "hex": [
             "DF6360",
             "F69875"
           ],
@@ -171,7 +171,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175GA1-US"
           ],
-          "hexes": [
+          "hex": [
             "4D9CA1",
             "948149"
           ],
@@ -182,7 +182,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175TBW1-US"
           ],
-          "hexes": [
+          "hex": [
             "32C0E4",
             "C5EDF7"
           ],
@@ -193,7 +193,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175LA1-US"
           ],
-          "hexes": [
+          "hex": [
             "982316",
             "E0861F",
             "302438"
@@ -205,7 +205,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175MF1-US"
           ],
-          "hexes": [
+          "hex": [
             "F1545E",
             "EBA744",
             "37806C"
@@ -217,7 +217,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175TBP1-US"
           ],
-          "hexes": [
+          "hex": [
             "515FF4",
             "571F60"
           ],
@@ -228,7 +228,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175TBG1-US"
           ],
-          "hexes": [
+          "hex": [
             "24D2D3",
             "4BE5A5"
           ],
@@ -239,7 +239,7 @@
           "sku": [
             "HJ-PLA-CrystalRainbow-175WF1-US"
           ],
-          "hexes": [
+          "hex": [
             "F9AD29",
             "73C749"
           ],
@@ -800,7 +800,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175BG1-US"
           ],
-          "hexes": [
+          "hex": [
             "080808",
             "FDAE49"
           ],
@@ -811,7 +811,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175BE1-US"
           ],
-          "hexes": [
+          "hex": [
             "080808",
             "00DFA3"
           ],
@@ -822,7 +822,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175BP1-US"
           ],
-          "hexes": [
+          "hex": [
             "080808",
             "953ECD"
           ],
@@ -833,7 +833,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175BR1-US"
           ],
-          "hexes": [
+          "hex": [
             "FB323A",
             "292927"
           ],
@@ -844,7 +844,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175LG1-US"
           ],
-          "hexes": [
+          "hex": [
             "0038BF",
             "116D48"
           ],
@@ -855,7 +855,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175LP1-US"
           ],
-          "hexes": [
+          "hex": [
             "2B6EF1",
             "9C37D3"
           ],
@@ -866,7 +866,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175LS1-US"
           ],
-          "hexes": [
+          "hex": [
             "0C51C6",
             "E3EAF4"
           ],
@@ -877,7 +877,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175GS1-US"
           ],
-          "hexes": [
+          "hex": [
             "FECC5D",
             "E3EAF4"
           ],
@@ -888,7 +888,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175PD1-US"
           ],
-          "hexes": [
+          "hex": [
             "9C37D3",
             "FCD35D"
           ],
@@ -899,7 +899,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175PG1-US"
           ],
-          "hexes": [
+          "hex": [
             "CB329C",
             "00905C"
           ],
@@ -910,7 +910,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175RL1-US"
           ],
-          "hexes": [
+          "hex": [
             "E135A1",
             "49B8EF"
           ],
@@ -921,7 +921,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175RG1-US"
           ],
-          "hexes": [
+          "hex": [
             "FE2B34",
             "FFC255"
           ],
@@ -932,7 +932,7 @@
           "sku": [
             "HJ-PLA-SilkMagic-175RE1-US"
           ],
-          "hexes": [
+          "hex": [
             "F33267",
             "40CF4F"
           ],
@@ -971,7 +971,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175BRG1-US"
           ],
-          "hexes": [
+          "hex": [
             "313234",
             "EA4857",
             "FECC5D"
@@ -983,7 +983,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175LOG1-US"
           ],
-          "hexes": [
+          "hex": [
             "1A52E7",
             "54FD88",
             "FF8B64"
@@ -995,7 +995,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175LPR1-US"
           ],
-          "hexes": [
+          "hex": [
             "2976D6",
             "983AD8",
             "DA5292"
@@ -1007,7 +1007,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175GSO1-US"
           ],
-          "hexes": [
+          "hex": [
             "FECC5D",
             "E3EAF4",
             "BD5C4C"
@@ -1019,7 +1019,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175RGP1-US"
           ],
-          "hexes": [
+          "hex": [
             "FC5078",
             "FEC957",
             "833DAD"
@@ -1031,7 +1031,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175RGL1-US"
           ],
-          "hexes": [
+          "hex": [
             "DB43A5",
             "138456",
             "2572D0"
@@ -1043,7 +1043,7 @@
           "sku": [
             "HJ-PLA-SilkMystic-175RYB1-US"
           ],
-          "hexes": [
+          "hex": [
             "FC5078",
             "FCF366",
             "2B7DD1"
@@ -1185,7 +1185,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175BN1-US"
           ],
-          "hexes": [
+          "hex": [
             "D64132",
             "FF7939",
             "D2A64D"
@@ -1197,7 +1197,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175CF1-US"
           ],
-          "hexes": [
+          "hex": [
             "EEDA6A",
             "216F73",
             "9D5583"
@@ -1209,7 +1209,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175LS1-US"
           ],
-          "hexes": [
+          "hex": [
             "E21F18",
             "FD6A1A"
           ],
@@ -1220,7 +1220,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175IV1-US"
           ],
-          "hexes": [
+          "hex": [
             "FAD867",
             "85B84F",
             "2A7087"
@@ -1232,7 +1232,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175LD1-US"
           ],
-          "hexes": [
+          "hex": [
             "85B5D9",
             "BF9AD8",
             "C5A165"
@@ -1244,7 +1244,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175RBA1-US"
           ],
-          "hexes": [
+          "hex": [
             "96D7CB",
             "F6A6A6",
             "E3D75F"
@@ -1256,7 +1256,7 @@
           "sku": [
             "HJ-PLA-SilkRainbow-175TU1-US"
           ],
-          "hexes": [
+          "hex": [
             "D33E37",
             "779861",
             "FCC187"

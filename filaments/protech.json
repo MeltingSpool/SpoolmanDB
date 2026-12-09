@@ -26,7 +26,7 @@
       "colors": [
         {
           "name": "Blue Purple Yellow",
-          "hexes": [
+          "hex": [
             "0000FF",
             "800080",
             "FFFF00"
@@ -35,7 +35,7 @@
         },
         {
           "name": "Gold Green Black",
-          "hexes": [
+          "hex": [
             "FFD700",
             "008000",
             "000000"
@@ -44,7 +44,7 @@
         },
         {
           "name": "Dark Blue Fuchsia Dark Green",
-          "hexes": [
+          "hex": [
             "00008B",
             "FF00FF",
             "006400"
@@ -53,7 +53,7 @@
         },
         {
           "name": "Red Copper Purple Dark Green",
-          "hexes": [
+          "hex": [
             "FF0000",
             "B87333",
             "800080",

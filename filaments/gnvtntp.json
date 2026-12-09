@@ -29,7 +29,7 @@
       "colors": [
         {
           "name": "Van Gogh Green",
-          "hexes": [
+          "hex": [
             "0b6b3a",
             "c5a14a"
           ],
@@ -37,7 +37,7 @@
         },
         {
           "name": "Vintage Gold",
-          "hexes": [
+          "hex": [
             "8a5a2b",
             "d4af37"
           ],
@@ -45,7 +45,7 @@
         },
         {
           "name": "Mineral Gold",
-          "hexes": [
+          "hex": [
             "b8860b",
             "f5d76e"
           ],
@@ -53,7 +53,7 @@
         },
         {
           "name": "Cosmic Black",
-          "hexes": [
+          "hex": [
             "000000",
             "4b0082"
           ],
@@ -61,7 +61,7 @@
         },
         {
           "name": "Purple - Burnt Orange - Teal",
-          "hexes": [
+          "hex": [
             "800080",
             "cc5500",
             "008080"
@@ -70,7 +70,7 @@
         },
         {
           "name": "Shiny Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd100",
             "00a651",

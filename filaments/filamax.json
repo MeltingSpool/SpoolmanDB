@@ -219,35 +219,35 @@
       "colors": [
         {
           "name": "Dark Blue-Green",
-          "hexes": [
+          "hex": [
             "00008B",
             "008000"
           ]
         },
         {
           "name": "Blue-Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000"
           ]
         },
         {
           "name": "Blue-Red",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FF0000"
           ]
         },
         {
           "name": "Gold-Red",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "FF0000"
           ]
         },
         {
           "name": "Red-Black",
-          "hexes": [
+          "hex": [
             "FF0000",
             "000000"
           ]

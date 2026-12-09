@@ -25,7 +25,7 @@
       "colors": [
         {
           "name": "Silk Rainbow",
-          "hexes": [
+          "hex": [
             "FF0000",
             "00FF00",
             "0000FF",
@@ -35,7 +35,7 @@
         },
         {
           "name": "Silk Dual-Color Blue Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "00FF00"
           ],

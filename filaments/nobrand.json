@@ -133,7 +133,7 @@
       "colors": [
         {
           "name": "Black+Red+Yellow",
-          "hexes": [
+          "hex": [
             "000000",
             "ff0000",
             "ffff00"

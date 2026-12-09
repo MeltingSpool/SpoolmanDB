@@ -483,7 +483,7 @@
         },
         {
           "name": "Black/Gold/Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "ffd700",
             "800080"
@@ -509,7 +509,7 @@
         },
         {
           "name": "Blue/Green",
-          "hexes": [
+          "hex": [
             "0000ff",
             "008000"
           ],
@@ -523,7 +523,7 @@
         },
         {
           "name": "Gold/Silver/Copper",
-          "hexes": [
+          "hex": [
             "ffd700",
             "c0c0c0",
             "b87333"
@@ -549,7 +549,7 @@
         },
         {
           "name": "Pink/Gold",
-          "hexes": [
+          "hex": [
             "ff69b4",
             "ffd700"
           ],
@@ -563,7 +563,7 @@
         },
         {
           "name": "Purple/Gold",
-          "hexes": [
+          "hex": [
             "800080",
             "ffd700"
           ],
@@ -577,7 +577,7 @@
         },
         {
           "name": "Purple/Green/Gold",
-          "hexes": [
+          "hex": [
             "800080",
             "008000",
             "ffd700"
@@ -592,7 +592,7 @@
         },
         {
           "name": "Purple/Yellow/Blue",
-          "hexes": [
+          "hex": [
             "800080",
             "ffff00",
             "0000ff"
@@ -618,7 +618,7 @@
         },
         {
           "name": "Red/Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "0000ff"
           ],
@@ -632,7 +632,7 @@
         },
         {
           "name": "Red/Blue/Gold",
-          "hexes": [
+          "hex": [
             "ff0000",
             "0000ff",
             "ffd700"
@@ -647,7 +647,7 @@
         },
         {
           "name": "Red/Gold",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700"
           ],
@@ -661,7 +661,7 @@
         },
         {
           "name": "Red/Gold/Purple",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700",
             "800080"
@@ -676,7 +676,7 @@
         },
         {
           "name": "Red/Green/Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000",
             "0000ff"
@@ -691,7 +691,7 @@
         },
         {
           "name": "Red/Green/Gold",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000",
             "ffd700"
@@ -706,7 +706,7 @@
         },
         {
           "name": "Red/Green/Purple",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000",
             "800080"
@@ -721,7 +721,7 @@
         },
         {
           "name": "Red/Yellow/Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "0000ff"
@@ -736,7 +736,7 @@
         },
         {
           "name": "Red/Yellow/Green",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "008000"
@@ -773,7 +773,7 @@
         },
         {
           "name": "Yellow/Green",
-          "hexes": [
+          "hex": [
             "ffff00",
             "008000"
           ],
@@ -836,7 +836,7 @@
         },
         {
           "name": "Blue/White Jelly Gradient",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ffffff"
           ],
@@ -850,7 +850,7 @@
         },
         {
           "name": "Crystal Gradient Cyan",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -919,7 +919,7 @@
         },
         {
           "name": "Matte Rainbow Macarons",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -939,7 +939,7 @@
         },
         {
           "name": "Matte Rainbow Spring Tea",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -990,7 +990,7 @@
         },
         {
           "name": "Rainbow Candy",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -1009,7 +1009,7 @@
         },
         {
           "name": "Rainbow Jade",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",

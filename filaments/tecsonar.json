@@ -178,7 +178,7 @@
         },
         {
           "name": "Yellow/Green",
-          "hexes": [
+          "hex": [
             "ffff00",
             "008000"
           ],
@@ -315,7 +315,7 @@
         },
         {
           "name": "Copper/Purple/Green",
-          "hexes": [
+          "hex": [
             "808080",
             "800080",
             "008000"
@@ -324,7 +324,7 @@
         },
         {
           "name": "Gold/Copper/Black",
-          "hexes": [
+          "hex": [
             "ffd700",
             "808080",
             "000000"
@@ -333,7 +333,7 @@
         },
         {
           "name": "Gold/Copper/Blue",
-          "hexes": [
+          "hex": [
             "ffd700",
             "808080",
             "0000ff"

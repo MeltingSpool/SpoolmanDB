@@ -1506,7 +1506,7 @@
       "colors": [
         {
           "name": "Arctic Whisper",
-          "hexes": [
+          "hex": [
             "9CDBD9",
             "FFFFFF"
           ],
@@ -1518,7 +1518,7 @@
         },
         {
           "name": "Solar Breeze",
-          "hexes": [
+          "hex": [
             "E94B3C",
             "FFFFFF"
           ],
@@ -1530,7 +1530,7 @@
         },
         {
           "name": "Ocean to Meadow",
-          "hexes": [
+          "hex": [
             "307FE2",
             "54FF9B"
           ],
@@ -1542,7 +1542,7 @@
         },
         {
           "name": "Cotton Candy Cloud",
-          "hexes": [
+          "hex": [
             "E7C1D5",
             "8EC9E9"
           ],
@@ -1554,7 +1554,7 @@
         },
         {
           "name": "Blueberry Bubblegum",
-          "hexes": [
+          "hex": [
             "6FCAEF",
             "8573DD"
           ],
@@ -1566,7 +1566,7 @@
         },
         {
           "name": "Mint Lime",
-          "hexes": [
+          "hex": [
             "B6FF43",
             "4EC939"
           ],
@@ -1578,7 +1578,7 @@
         },
         {
           "name": "Pink Citrus",
-          "hexes": [
+          "hex": [
             "F78F77",
             "E4505A"
           ],
@@ -1590,7 +1590,7 @@
         },
         {
           "name": "Dusk Glare",
-          "hexes": [
+          "hex": [
             "ED9558",
             "CE4406"
           ],
@@ -3203,7 +3203,7 @@
       "colors": [
         {
           "name": "Frozen",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "40B6E4"
           ],
@@ -3211,7 +3211,7 @@
         },
         {
           "name": "Blaze",
-          "hexes": [
+          "hex": [
             "F1AAA8",
             "D21B3C"
           ],
@@ -5892,7 +5892,7 @@
       "colors": [
         {
           "name": "Aurora Purple",
-          "hexes": [
+          "hex": [
             "7F3696",
             "006EC9"
           ],
@@ -5905,7 +5905,7 @@
         },
         {
           "name": "Blue Hawaii (Blue-Green)",
-          "hexes": [
+          "hex": [
             "60A4E8",
             "4CE4A0"
           ],
@@ -5918,7 +5918,7 @@
         },
         {
           "name": "Dawn Radiance",
-          "hexes": [
+          "hex": [
             "EC984C",
             "6CD4BC",
             "A66EB9",
@@ -5933,7 +5933,7 @@
         },
         {
           "name": "Gilded Rose (Pink-Gold)",
-          "hexes": [
+          "hex": [
             "FF9425",
             "FCA2BF"
           ],
@@ -5946,7 +5946,7 @@
         },
         {
           "name": "Midnight Blaze (Blue-Red)",
-          "hexes": [
+          "hex": [
             "0047BB",
             "7D1B49"
           ],
@@ -5959,7 +5959,7 @@
         },
         {
           "name": "Mystic Magenta (Green-Purple)",
-          "hexes": [
+          "hex": [
             "720062",
             "3A913F"
           ],
@@ -5972,7 +5972,7 @@
         },
         {
           "name": "Neon City (Blue-Magenta)",
-          "hexes": [
+          "hex": [
             "0047BB",
             "BB22A3"
           ],
@@ -5985,7 +5985,7 @@
         },
         {
           "name": "Phantom Blue (Blue-Black)",
-          "hexes": [
+          "hex": [
             "00629B",
             "000000"
           ],
@@ -5998,7 +5998,7 @@
         },
         {
           "name": "South Beach",
-          "hexes": [
+          "hex": [
             "F772A4",
             "00918B"
           ],
@@ -6011,7 +6011,7 @@
         },
         {
           "name": "Velvet Eclipse (Black-Red)",
-          "hexes": [
+          "hex": [
             "000000",
             "A34342"
           ],

@@ -372,7 +372,7 @@
       "colors": [
         {
           "name": "Red/Black",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],

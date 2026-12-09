@@ -545,7 +545,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFA500",
             "FFFF00",
@@ -587,7 +587,7 @@
       "colors": [
         {
           "name": "Macaron",
-          "hexes": [
+          "hex": [
             "FFC0CB",
             "ADD8E6",
             "FFFDD0",
@@ -959,7 +959,7 @@
         },
         {
           "name": "Blue + Red",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FF0000"
           ],
@@ -970,7 +970,7 @@
         },
         {
           "name": "Blue + Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000"
           ],
@@ -981,7 +981,7 @@
         },
         {
           "name": "Blue + Pink",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FFC0CB"
           ],

@@ -27,7 +27,7 @@
       "colors": [
         {
           "name": "Black & Green",
-          "hexes": [
+          "hex": [
             "000000",
             "228b22"
           ],
@@ -37,7 +37,7 @@
         },
         {
           "name": "Black & Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "800080"
           ],
@@ -47,7 +47,7 @@
         },
         {
           "name": "Black & Red",
-          "hexes": [
+          "hex": [
             "000000",
             "cc0000"
           ],
@@ -57,7 +57,7 @@
         },
         {
           "name": "Green & Blue",
-          "hexes": [
+          "hex": [
             "228b22",
             "0066cc"
           ],
@@ -67,7 +67,7 @@
         },
         {
           "name": "Silver & Blue",
-          "hexes": [
+          "hex": [
             "c0c0c0",
             "0066cc"
           ],
@@ -104,7 +104,7 @@
       "colors": [
         {
           "name": "Black-Purple-Blue",
-          "hexes": [
+          "hex": [
             "000000",
             "800080",
             "0066cc"
@@ -115,7 +115,7 @@
         },
         {
           "name": "Gold-Red-Black",
-          "hexes": [
+          "hex": [
             "daa520",
             "cc0000",
             "000000"
@@ -153,7 +153,7 @@
       "colors": [
         {
           "name": "Rainbow Color Change",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -168,7 +168,7 @@
         },
         {
           "name": "Rainbow Shiny",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -183,7 +183,7 @@
         },
         {
           "name": "Silk Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff7f00",
             "ffff00",
@@ -198,7 +198,7 @@
         },
         {
           "name": "Vintage Metal Rainbow",
-          "hexes": [
+          "hex": [
             "b87333",
             "c0c0c0",
             "daa520",
@@ -238,7 +238,7 @@
       "colors": [
         {
           "name": "Tri-Color Rainbow 4-Pack",
-          "hexes": [
+          "hex": [
             "ff0000",
             "00ff00",
             "0000ff"
@@ -275,7 +275,7 @@
       "colors": [
         {
           "name": "Red Green Blue Purple Orange",
-          "hexes": [
+          "hex": [
             "cc0000",
             "228b22",
             "0066cc",

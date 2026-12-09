@@ -29,7 +29,7 @@
         },
         {
           "name": "Silk Dual Colors Black Blue",
-          "hexes": [
+          "hex": [
             "000000",
             "0000FF"
           ],
@@ -37,7 +37,7 @@
         },
         {
           "name": "Silk Dual Colors Black Red",
-          "hexes": [
+          "hex": [
             "000000",
             "FF0000"
           ],
@@ -45,7 +45,7 @@
         },
         {
           "name": "Silk Dual Colors Blue Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000"
           ],
@@ -53,7 +53,7 @@
         },
         {
           "name": "Silk Dual Colors Gold Black",
-          "hexes": [
+          "hex": [
             "FFD700",
             "000000"
           ],
@@ -61,7 +61,7 @@
         },
         {
           "name": "Silk Tricolor Purple Orange Blue",
-          "hexes": [
+          "hex": [
             "800080",
             "FFA500",
             "0000FF"
@@ -70,7 +70,7 @@
         },
         {
           "name": "Silk Tricolor Red Green Blue",
-          "hexes": [
+          "hex": [
             "FF0000",
             "008000",
             "0000FF"
@@ -79,7 +79,7 @@
         },
         {
           "name": "Silk Tricolor Orange Blue Green",
-          "hexes": [
+          "hex": [
             "FFA500",
             "0000FF",
             "008000"
@@ -88,7 +88,7 @@
         },
         {
           "name": "Silk-like Rainbow Bright",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFA500",
             "FFFF00",
@@ -100,7 +100,7 @@
         },
         {
           "name": "Silk-like Rainbow Kingfisher",
-          "hexes": [
+          "hex": [
             "008080",
             "0087BD",
             "0000FF",
@@ -110,7 +110,7 @@
         },
         {
           "name": "Silk-like Rainbow Metal",
-          "hexes": [
+          "hex": [
             "FFD700",
             "C0C0C0",
             "B87333",

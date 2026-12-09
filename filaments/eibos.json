@@ -128,7 +128,7 @@
       "colors": [
         {
           "name": "Black/Red",
-          "hexes": [
+          "hex": [
             "000000",
             "ff0000"
           ],
@@ -136,7 +136,7 @@
         },
         {
           "name": "Blue & Fuchsia",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ff00ff"
           ],
@@ -174,7 +174,7 @@
       "colors": [
         {
           "name": "Black / Blue / Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "0000ff",
             "800080"
@@ -183,7 +183,7 @@
         },
         {
           "name": "Red+Green+Dark Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000",
             "000080"
@@ -192,7 +192,7 @@
         },
         {
           "name": "Red+Yellow+Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "0000ff"

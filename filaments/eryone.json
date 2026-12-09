@@ -35,7 +35,7 @@
         {
           "name": "Black & Rose Red",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "000000",
             "C21E56"
           ]
@@ -43,7 +43,7 @@
         {
           "name": "Black & Gold & Purple",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "000000",
             "D5983E",
             "5B3378"
@@ -86,7 +86,7 @@
         {
           "name": "Pink & Blue",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "FC0FC0",
             "0000FF"
           ]
@@ -94,7 +94,7 @@
         {
           "name": "Dusty Blue & Mustard Yellow",
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "36454F",
             "E1AD01"
           ]

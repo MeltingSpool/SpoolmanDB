@@ -200,7 +200,7 @@
         },
         {
           "name": "Blue+Orange+White",
-          "hexes": [
+          "hex": [
             "1399F3",
             "F43613",
             "F0F0F0"
@@ -209,7 +209,7 @@
         },
         {
           "name": "Yellow+Orange+White",
-          "hexes": [
+          "hex": [
             "F5B613",
             "F43613",
             "F0F0F0"
@@ -218,7 +218,7 @@
         },
         {
           "name": "Red+Purple+White",
-          "hexes": [
+          "hex": [
             "E05050",
             "B060B0",
             "F0F0F0"
