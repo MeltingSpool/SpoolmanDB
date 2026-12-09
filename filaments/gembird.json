@@ -35,7 +35,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "BABFC7",
+          "sku": [
+            "3DP-ABS1.75-01-GR"
+          ]
         },
         {
           "name": "Red",
