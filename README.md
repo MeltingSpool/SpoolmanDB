@@ -71,16 +71,16 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 48,694
+- **Published records**: 48,682
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 450 |
 | Material definitions | 196 |
-| Source filament objects | 10,654 |
-| Color entries | 33,904 |
-| Compiled filament variants | 48,694 |
-| Source filaments with country of origin | 7,928 |
+| Source filament objects | 10,652 |
+| Color entries | 33,892 |
+| Compiled filament variants | 48,682 |
+| Source filaments with country of origin | 7,926 |
 | Source filaments with TDS/product links | 5,264 |
 | Source filaments with SDS links | 1,735 |
 | Manufacturer SKU/identifier entries | 13,681 |
@@ -92,7 +92,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 8,608 |
+| `spool_type: plastic` | 8,606 |
 | `spool_type: cardboard` | 2,580 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` | 273 |
