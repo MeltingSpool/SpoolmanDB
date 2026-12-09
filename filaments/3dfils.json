@@ -224,7 +224,10 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "808080"
+          "hex": "E8ECEF",
+          "sku": [
+            "F1175SNC11"
+          ]
         },
         {
           "name": "White",
