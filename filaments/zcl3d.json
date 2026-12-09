@@ -55,7 +55,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "464A57",
+          "sku": [
+            "ZCL-PLA-1KG-GREY"
+          ]
         },
         {
           "name": "Pink",
