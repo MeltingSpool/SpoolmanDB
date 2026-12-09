@@ -54,7 +54,10 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "808080"
+          "hex": "161515",
+          "sku": [
+            "SMOOTHBLACKASA"
+          ]
         },
         {
           "name": "Grey",
