@@ -37,7 +37,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "9F9F9F",
+          "sku": [
+            "PLA PLUS-GRAY-US"
+          ]
         },
         {
           "name": "Red",
@@ -94,7 +97,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "A0A0A0",
+          "sku": [
+            "PETG-GREY-US"
+          ]
         },
         {
           "name": "Red",
