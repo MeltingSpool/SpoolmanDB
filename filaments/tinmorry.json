@@ -46,27 +46,59 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "1F1F1F"
         },
         {
-          "name": "Gray",
-          "hex": "808080"
+          "name": "Cold Grey",
+          "hex": "707375"
+        },
+        {
+          "name": "Cold White",
+          "hex": "E2E6EC"
+        },
+        {
+          "name": "Cream White",
+          "hex": "ECE7D9"
+        },
+        {
+          "name": "Cyan",
+          "hex": "60C5AC"
+        },
+        {
+          "name": "Green",
+          "hex": "039F2B"
+        },
+        {
+          "name": "Lake Blue",
+          "hex": "0385BD"
+        },
+        {
+          "name": "Orange",
+          "hex": "F76722"
+        },
+        {
+          "name": "Purple",
+          "hex": "7059BD"
         },
         {
           "name": "Red",
-          "hex": "FF0000"
+          "hex": "A00013"
         },
         {
-          "name": "White",
-          "hex": "FFFFFF"
+          "name": "Warm Grey",
+          "hex": "B1A58B"
+        },
+        {
+          "name": "Yellow",
+          "hex": "EAD015"
         }
       ],
       "extruder_temp_range": [
-        220,
-        260
+        240,
+        270
       ],
       "bed_temp_range": [
-        90,
+        85,
         110
       ],
       "country_of_origin": "CN"
