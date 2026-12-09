@@ -46,7 +46,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "808387"
         },
         {
           "name": "Green",
@@ -104,7 +104,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "7F827E"
         },
         {
           "name": "Transparent",
@@ -155,7 +155,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "737874"
         }
       ],
       "country_of_origin": "CN"
