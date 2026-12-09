@@ -188,12 +188,22 @@
         },
         {
           "name": "Azul",
-          "hex": "0035a0",
+          "hex": "0033ab",
           "sku": [
             "M10IAZ175CJ"
           ],
           "eans": [
             "7798049652856"
+          ]
+        },
+        {
+          "name": "Azul Prusia",
+          "hex": "00629b",
+          "sku": [
+            "M10IAF175CJ-1"
+          ],
+          "eans": [
+            "7798049654706"
           ]
         },
         {
@@ -207,12 +217,58 @@
           ]
         },
         {
-          "name": "Butique Chocolate",
-          "hex": "6d462c"
+          "name": "Bordó",
+          "hex": "9d2235",
+          "sku": [
+            "M10IBO175CJ"
+          ],
+          "eans": [
+            "7798049652948"
+          ]
+        },
+        {
+          "name": "Carpincho",
+          "hex": "7a4a2a",
+          "sku": [
+            "M10ICA175CJ"
+          ],
+          "eans": [
+            "7798049657387"
+          ]
+        },
+        {
+          "name": "Celeste",
+          "hex": "009cde",
+          "sku": [
+            "M10ICE175CJ"
+          ],
+          "eans": [
+            "7798049652900"
+          ]
+        },
+        {
+          "name": "Dorado",
+          "hex": "f2c037",
+          "sku": [
+            "M10IDO175CJ"
+          ],
+          "eans": [
+            "7798049657370"
+          ]
+        },
+        {
+          "name": "Fucsia",
+          "hex": "e93cac",
+          "sku": [
+            "M10IFU175CJ"
+          ],
+          "eans": [
+            "7798049652870"
+          ]
         },
         {
           "name": "Gris Espacial",
-          "hex": "e0e0e0",
+          "hex": "c8c9c7",
           "sku": [
             "M10IGE175CJ"
           ],
@@ -231,8 +287,38 @@
           ]
         },
         {
+          "name": "Magenta",
+          "hex": "d81b60",
+          "sku": [
+            "M10IMF175CJ"
+          ],
+          "eans": [
+            "7798049657363"
+          ]
+        },
+        {
+          "name": "Naranja Flúo",
+          "hex": "fa4616",
+          "sku": [
+            "M10INF175CJ"
+          ],
+          "eans": [
+            "7798049652863"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "e6dfcf",
+          "sku": [
+            "M10INT175CJ"
+          ],
+          "eans": [
+            "7798049652801"
+          ]
+        },
+        {
           "name": "Negro",
-          "hex": "000000",
+          "hex": "2d2926",
           "sku": [
             "M10ING175CJ"
           ],
@@ -251,8 +337,18 @@
           ]
         },
         {
+          "name": "Piel 720",
+          "hex": "e7b78a",
+          "sku": [
+            "M10IPI175CJ-1"
+          ],
+          "eans": [
+            "7798049654560"
+          ]
+        },
+        {
           "name": "Rojo",
-          "hex": "ff0000",
+          "hex": "da291c",
           "sku": [
             "M10IRJ175CJ"
           ],
@@ -262,7 +358,7 @@
         },
         {
           "name": "Rosa",
-          "hex": "ff7aed",
+          "hex": "f57eb6",
           "sku": [
             "M10IRS175CJ"
           ],
@@ -271,8 +367,18 @@
           ]
         },
         {
+          "name": "Turquesa",
+          "hex": "0092bc",
+          "sku": [
+            "M10ITU175CJ"
+          ],
+          "eans": [
+            "7798049652931"
+          ]
+        },
+        {
           "name": "Verde",
-          "hex": "009a49",
+          "hex": "009959",
           "sku": [
             "M10IVR175CJ"
           ],
@@ -281,13 +387,23 @@
           ]
         },
         {
-          "name": "Verde Fluo",
-          "hex": "29f91a",
+          "name": "Verde Manzana",
+          "hex": "97d700",
           "sku": [
-            "M10IVF175CJ"
+            "M10IVM175CJ"
           ],
           "eans": [
-            "7798049652955"
+            "7798049652993"
+          ]
+        },
+        {
+          "name": "Violeta",
+          "hex": "702082",
+          "sku": [
+            "M10IVI175CJ"
+          ],
+          "eans": [
+            "7798049652887"
           ]
         }
       ],
@@ -626,182 +742,6 @@
       "bed_temp_range": [
         65,
         80
-      ]
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "tds_url": "https://www.nth.com.ar/documentos/grilon3_pla.pdf",
-      "density": 1.25,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "colors": [
-        {
-          "name": "Dorado",
-          "hex": "f2c037",
-          "sku": [
-            "M10IDO175CJ"
-          ],
-          "eans": [
-            "7798049657370"
-          ]
-        },
-        {
-          "name": "Magenta",
-          "hex": "d81b60",
-          "sku": [
-            "M10IMF175CJ"
-          ],
-          "eans": [
-            "7798049657363"
-          ]
-        },
-        {
-          "name": "Carpincho &#8211; Serie Limitada",
-          "hex": "7a4a2a",
-          "sku": [
-            "M10ICA175CJ"
-          ],
-          "eans": [
-            "7798049657387"
-          ]
-        },
-        {
-          "name": "Azul Prusia",
-          "hex": "2456a6",
-          "sku": [
-            "M10IAF175CJ-1"
-          ],
-          "eans": [
-            "7798049654706"
-          ]
-        },
-        {
-          "name": "Piel 720",
-          "hex": "d3b48f",
-          "sku": [
-            "M10IPI175CJ-1"
-          ],
-          "eans": [
-            "7798049654560"
-          ]
-        },
-        {
-          "name": "Verde Manzana",
-          "hex": "2e7d32",
-          "sku": [
-            "M10IVM175CJ"
-          ],
-          "eans": [
-            "7798049652993"
-          ]
-        },
-        {
-          "name": "Bordó",
-          "hex": "c62828",
-          "sku": [
-            "M10IBO175CJ"
-          ],
-          "eans": [
-            "7798049652948"
-          ]
-        },
-        {
-          "name": "Turquesa",
-          "hex": "35a9c5",
-          "sku": [
-            "M10ITU175CJ"
-          ],
-          "eans": [
-            "7798049652931"
-          ]
-        },
-        {
-          "name": "Cobre",
-          "hex": "7a4a2a",
-          "sku": [
-            "M10ICO175CJ"
-          ],
-          "eans": [
-            "7798049652924"
-          ]
-        },
-        {
-          "name": "Bronce",
-          "hex": "7a4a2a",
-          "sku": [
-            "M10IBR175CJ"
-          ],
-          "eans": [
-            "7798049652917"
-          ]
-        },
-        {
-          "name": "Celeste",
-          "hex": "35a9c5",
-          "sku": [
-            "M10ICE175CJ"
-          ],
-          "eans": [
-            "7798049652900"
-          ]
-        },
-        {
-          "name": "Violeta",
-          "hex": "7b4aa8",
-          "sku": [
-            "M10IVI175CJ"
-          ],
-          "eans": [
-            "7798049652887"
-          ]
-        },
-        {
-          "name": "Fucsia",
-          "hex": "d81b60",
-          "sku": [
-            "M10IFU175CJ"
-          ],
-          "eans": [
-            "7798049652870"
-          ]
-        },
-        {
-          "name": "Naranja Flúo",
-          "hex": "ef6c00",
-          "sku": [
-            "M10INF175CJ"
-          ],
-          "eans": [
-            "7798049652863"
-          ]
-        },
-        {
-          "name": "Natural",
-          "hex": "e6dfcf",
-          "sku": [
-            "M10INT175CJ"
-          ],
-          "eans": [
-            "7798049652801"
-          ]
-        }
-      ],
-      "country_of_origin": "AR",
-      "bed_temp_range": [
-        40,
-        55
       ]
     },
     {
@@ -2391,10 +2331,67 @@
       ],
       "colors": [
         {
+          "name": "Azul",
+          "hex": "0033ab",
+          "sku": [
+            "M10IAZ175CJ"
+          ],
+          "eans": [
+            "7798049652856"
+          ]
+        },
+        {
           "name": "Blanco",
-          "hex": "ffffff"
+          "hex": "ffffff",
+          "sku": [
+            "M10IBL175CJ"
+          ],
+          "eans": [
+            "7798049652788"
+          ]
+        },
+        {
+          "name": "Gris Plata",
+          "hex": "75787b",
+          "sku": [
+            "M10IGR175CJ"
+          ],
+          "eans": [
+            "7798049652818"
+          ]
+        },
+        {
+          "name": "Negro",
+          "hex": "2d2926",
+          "sku": [
+            "M10ING175CJ"
+          ],
+          "eans": [
+            "7798049652795"
+          ]
+        },
+        {
+          "name": "Rojo",
+          "hex": "da291c",
+          "sku": [
+            "M10IRJ175CJ"
+          ],
+          "eans": [
+            "7798049652825"
+          ]
+        },
+        {
+          "name": "Verde",
+          "hex": "009959",
+          "sku": [
+            "M10IVR175CJ"
+          ],
+          "eans": [
+            "7798049652849"
+          ]
         }
-      ]
+      ],
+      "country_of_origin": "AR"
     }
   ]
 }
