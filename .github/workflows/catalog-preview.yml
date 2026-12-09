@@ -1,7 +1,8 @@
 name: Catalog preview
 
-# Posts a comment listing the filament entries a PR would add, so the author can
-# check them against the manufacturer's catalog before a maintainer does.
+# Posts a comment listing the filament entries a PR would add or remove, so the
+# author can check them against the manufacturer's catalog before a maintainer
+# does (a deleted manufacturer file shows up as all of its entries removed).
 #
 # This uses pull_request_target because a PR from a fork has a read-only token
 # and cannot comment. Nothing from the PR is ever executed: the checkout is of
@@ -91,10 +92,15 @@ jobs:
             fi
 
             # Only data files are taken from the PR, and none of it is executed.
-            # Deleted files need special handling: checkout non-deleted files only
+            # A file the PR deletes has no PR version to check out, so the base
+            # copy must be dropped instead of left in place: the preview script
+            # then sees the file as missing and reports all of its base entries
+            # as removed.
             for f in $files; do
               if git ls-tree -r --name-only pr-head | grep -qxF "$f"; then
                 git checkout -q pr-head -- "$f"
+              else
+                rm -f -- "$f"
               fi
             done
 
