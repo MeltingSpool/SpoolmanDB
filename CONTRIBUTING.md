@@ -98,13 +98,13 @@ invent nicer ones.
 `{color_name}` is a placeholder for the `name` field. Never put it in a color's
 `name`, that field takes the literal color.
 
-`hex` is six hex digits, no leading `#`, optionally two more for alpha on
+`hex` is a string or array of strings with six hex digits, no leading `#`, optionally two more for alpha on
 transparent filaments. Use the manufacturer's code if they publish one, otherwise
 take it off a product photo. Don't default to `FF0000` for "Red".
 
-Multi-color filaments use `hexes` instead of `hex`, plus `multi_color_direction`:
-`coaxial` if the colors run side by side, `longitudinal` if the color changes
-along the spool.
+Multi-color filaments set `hex` to a list of two or more swatches instead of a
+single swatch, plus `multi_color_direction`: `coaxial` if the colors run side by
+side, `multi_color_direction`: `longitudinal` if the color changes along the spool.
 
 `transmission_distance` is a measured positive value in millimeters per color. Never estimate it from a HEX value.
 

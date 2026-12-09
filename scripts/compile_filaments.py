@@ -45,8 +45,7 @@ class Color(TypedDict):
     name: str
     transmission_distance: NotRequired[float]
     display_name: NotRequired[str]
-    hex: NotRequired[str | None]
-    hexes: NotRequired[list[str]]
+    hex: NotRequired[str | list[str]]
     fill: NotRequired[Fill | None]
     finish: NotRequired[Finish | None]
     multi_color_direction: NotRequired[MultiColorDirection | None]
@@ -178,8 +177,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
             for color_obj in colors:
                 color_name = color_obj["name"]
                 color_display_name = color_obj.get("display_name", None)
-                color_hex = color_obj.get("hex", None)
-                color_hexes = color_obj.get("hexes", None)
+                color_hex_source = color_obj.get("hex", None)
                 color_fill = color_obj.get("fill", None)
                 color_finish = color_obj.get("finish", None)
                 color_multi_color_direction = color_obj.get(
@@ -212,24 +210,26 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                 formatted_name = name.format(color_name=color_name)
                 output_name = color_display_name or formatted_name
 
-                if "hex" not in color_obj and color_hexes is None:
+                if "hex" not in color_obj:
                     raise ValueError(
-                        f"Filament {formatted_name} by {manufacturer} has no hex or hexes specified."
+                        f"Filament {formatted_name} by {manufacturer} has no hex specified."
                     )
 
-                if "hex" in color_obj and "hexes" in color_obj:
-                    raise ValueError(
-                        f"Filament {formatted_name} by {manufacturer} has both hex and hexes specified."
-                    )
+                if isinstance(color_hex_source, list):
+                    color_hexes = color_hex_source
+                    color_hex = None
+                else:
+                    color_hex = color_hex_source
+                    color_hexes = None
 
                 if color_multi_color_direction is not None and color_hexes is None:
                     raise ValueError(
-                        f"Filament {formatted_name} by {manufacturer} has no hexes specified but multi_color_direction is set."
+                        f"Filament {formatted_name} by {manufacturer} has multi_color_direction set but hex is not a multi-color array."
                     )
 
                 if color_multi_color_direction is None and color_hexes is not None:
                     raise ValueError(
-                        f"Filament {formatted_name} by {manufacturer} has hexes specified but no multi_color_direction is set."
+                        f"Filament {formatted_name} by {manufacturer} has a multi-color hex array but no multi_color_direction is set."
                     )
 
                 yield {

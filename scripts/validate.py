@@ -149,18 +149,24 @@ def check_colors(
         else:
             seen[key] = i
 
-        # Exactly one of hex/hexes is already enforced by the schema oneOf.
-        if ("hexes" in color) != (
+        # The hex shape (swatch or multi-color array) is enforced by the
+        # schema; tie multi-color arrays to multi_color_direction here.
+        hex_value = color.get("hex")
+        if isinstance(hex_value, list) != (
             "multi_color_direction" in color or "multi_color_direction" in filament
         ):
             errors.append((
-                f"color {name!r}: hexes and multi_color_direction must be set together",
+                f"color {name!r}: multi-color hex and multi_color_direction must be set together",
                 None,
             ))
 
-        for value in [color["hex"]] if "hex" in color else color.get("hexes", []):
-            if value is None:
-                continue
+        if isinstance(hex_value, list):
+            hex_values = hex_value
+        elif hex_value is not None:
+            hex_values = [hex_value]
+        else:
+            hex_values = []
+        for value in hex_values:
             v = value.lower()[:6]
             if v not in PURE_HEX_OK and re.fullmatch(r"(00|ff|80|c0|40){3}", v):
                 warnings.append((
