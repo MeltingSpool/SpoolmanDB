@@ -35,7 +35,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "535762",
+          "sku": [
+            "RPLA-GR"
+          ]
         },
         {
           "name": "Red",
@@ -115,7 +118,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "565862",
+          "sku": [
+            "RPET-GR"
+          ]
         },
         {
           "name": "Clear",
