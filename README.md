@@ -71,19 +71,19 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 47,029
+- **Published records**: 47,028
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 390 |
 | Material definitions | 196 |
 | Source filament objects | 10,282 |
-| Color entries | 32,239 |
-| Compiled filament variants | 47,029 |
+| Color entries | 32,238 |
+| Compiled filament variants | 47,028 |
 | Source filaments with country of origin | 7,572 |
 | Source filaments with TDS/product links | 5,247 |
 | Source filaments with SDS links | 1,732 |
-| Manufacturer SKU/identifier entries | 13,471 |
+| Manufacturer SKU/identifier entries | 13,475 |
 | EAN/GTIN entries | 3,528 |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
