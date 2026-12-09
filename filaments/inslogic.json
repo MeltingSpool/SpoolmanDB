@@ -522,11 +522,11 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "101820"
+          "hex": "323034"
         },
         {
           "name": "Blue",
-          "hex": "0032A0"
+          "hex": "485CC7"
         },
         {
           "name": "Green",
@@ -534,19 +534,51 @@
         },
         {
           "name": "Grey",
-          "hex": "A7A8A9"
+          "hex": "464C50"
         },
         {
           "name": "Red",
-          "hex": "CD001A"
+          "hex": "C64343"
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "F0EFEE"
         },
         {
           "name": "Yellow",
           "hex": "F8E600"
+        },
+        {
+          "name": "Bone White",
+          "hex": "EEE7D4"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "A6D4E8"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "5A6D3D"
+        },
+        {
+          "name": "Pink",
+          "hex": "E684B4"
+        },
+        {
+          "name": "Purple",
+          "hex": "A05EB5"
+        },
+        {
+          "name": "Orange",
+          "hex": "FF7F41"
+        },
+        {
+          "name": "Wood Like",
+          "hex": "C2B29A"
+        },
+        {
+          "name": "Clay",
+          "hex": "978F81"
         }
       ],
       "extruder_temp_range": [
