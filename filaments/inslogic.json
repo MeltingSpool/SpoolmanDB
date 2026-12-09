@@ -34,7 +34,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "696B7B"
         },
         {
           "name": "Red",
@@ -437,10 +437,6 @@
         {
           "name": "Brick",
           "hex": "A0522D"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "White",
