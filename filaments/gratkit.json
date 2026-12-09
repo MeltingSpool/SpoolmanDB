@@ -25,7 +25,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "C5CBCB"
         },
         {
           "name": "Red",
@@ -74,7 +74,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "6A6969"
         }
       ],
       "extruder_temp_range": [
