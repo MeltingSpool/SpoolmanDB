@@ -309,7 +309,15 @@
         },
         {
           "name": "Tri-Colour: Gold Red and Black",
-          "hex": "808080"
+          "hex": [
+            "E1C658",
+            "D12135",
+            "2C2E34"
+          ],
+          "sku": [
+            "D-H3-PLA-ST-GRK"
+          ],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "White",

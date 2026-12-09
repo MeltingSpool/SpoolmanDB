@@ -28,7 +28,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "B4B9C4",
+          "sku": [
+            "Z00003D-GR"
+          ]
         }
       ],
       "country_of_origin": "CN"
