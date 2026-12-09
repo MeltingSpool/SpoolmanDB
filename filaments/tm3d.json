@@ -205,7 +205,10 @@
         },
         {
           "name": "Smokey Black",
-          "hex": "808080"
+          "hex": "242324",
+          "sku": [
+            "A322"
+          ]
         },
         {
           "name": "Traffic Black",
@@ -229,8 +232,11 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080",
-          "translucent": true
+          "hex": "BABDC5",
+          "translucent": true,
+          "sku": [
+            "A231"
+          ]
         },
         {
           "name": "White",
@@ -378,7 +384,10 @@
         },
         {
           "name": "Light Blue",
-          "hex": "808080"
+          "hex": "5DB3D4",
+          "sku": [
+            "C321"
+          ]
         },
         {
           "name": "Mahogany Brown",
