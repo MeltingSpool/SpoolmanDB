@@ -80,7 +80,7 @@
         },
         {
           "name": "Grau (Gray)",
-          "hex": "808080"
+          "hex": "484A48"
         },
         {
           "name": "Rot (Red)",
@@ -319,10 +319,6 @@
         {
           "name": "Shimmering Sword",
           "hex": "6A6C6E"
-        },
-        {
-          "name": "Sleepy Koala (Gray)",
-          "hex": "808080"
         },
         {
           "name": "Smart Mouse (Light Gray)",
