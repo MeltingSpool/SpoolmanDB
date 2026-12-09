@@ -212,14 +212,6 @@
         {
           "name": "Burnt Titanium/Abyssel Red",
           "hex": "1b4665"
-        },
-        {
-          "name": "Yellow/Green Gradient",
-          "hex": [
-            "ffff00",
-            "808080"
-          ],
-          "multi_color_direction": "longitudinal"
         }
       ],
       "country_of_origin": "CN"
