@@ -511,7 +511,7 @@
       "colors": [
         {
           "name": "Blue-Rose",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FF007F"
           ],
@@ -522,7 +522,7 @@
         },
         {
           "name": "Blue-Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000"
           ],
@@ -533,7 +533,7 @@
         },
         {
           "name": "Black-Blue",
-          "hexes": [
+          "hex": [
             "000000",
             "0000FF"
           ],
@@ -544,7 +544,7 @@
         },
         {
           "name": "Blue-Silver",
-          "hexes": [
+          "hex": [
             "0000FF",
             "C0C0C0"
           ],
@@ -555,7 +555,7 @@
         },
         {
           "name": "Yellow-Pink",
-          "hexes": [
+          "hex": [
             "FFFF00",
             "FFC0CB"
           ],
@@ -566,7 +566,7 @@
         },
         {
           "name": "Black-Red",
-          "hexes": [
+          "hex": [
             "000000",
             "FF0000"
           ],
@@ -577,7 +577,7 @@
         },
         {
           "name": "Gold-Rose",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "FF007F"
           ],
@@ -588,7 +588,7 @@
         },
         {
           "name": "Black-Green",
-          "hexes": [
+          "hex": [
             "000000",
             "008000"
           ],
@@ -625,7 +625,7 @@
       "colors": [
         {
           "name": "Red-Blue-Green",
-          "hexes": [
+          "hex": [
             "FF0000",
             "0000FF",
             "008000"
@@ -637,7 +637,7 @@
         },
         {
           "name": "Red-Yellow-Blue",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFFF00",
             "0000FF"
@@ -649,7 +649,7 @@
         },
         {
           "name": "Purple-Gold-Black",
-          "hexes": [
+          "hex": [
             "800080",
             "D4AF37",
             "000000"
@@ -661,7 +661,7 @@
         },
         {
           "name": "Red-Gold-Purple",
-          "hexes": [
+          "hex": [
             "FF0000",
             "D4AF37",
             "800080"

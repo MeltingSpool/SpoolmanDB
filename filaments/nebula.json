@@ -1944,7 +1944,7 @@
             "art-pet-g-chameleon-black-1-75mm-0-5kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -1957,7 +1957,7 @@
             "art-pet-g-chameleon-light-1-75mm-0-5kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -1998,7 +1998,7 @@
             "pet-g-chameleon-light-1-75mm-1kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -2039,7 +2039,7 @@
             "art-pet-g-chameleon-black-1-75mm-3kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -2052,7 +2052,7 @@
             "pet-g-chameleon-light-1-75mm-3kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -2093,7 +2093,7 @@
             "art-pet-g-chameleon-black-1-75mm-5kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -2106,7 +2106,7 @@
             "pet-g-chameleon-light-1-75mm-5kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -2147,7 +2147,7 @@
             "art-pet-g-chameleon-black-1-75mm-9kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",
@@ -2160,7 +2160,7 @@
             "art-pet-g-chameleon-light-1-75mm-9kg"
           ],
           "multi_color_direction": "coaxial",
-          "hexes": [
+          "hex": [
             "008080",
             "40e0d0",
             "9370db",

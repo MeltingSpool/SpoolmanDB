@@ -95,7 +95,7 @@
       "colors": [
         {
           "name": "Red - Blue - Green",
-          "hexes": [
+          "hex": [
             "ff0000",
             "0057b8",
             "00a651"
@@ -104,7 +104,7 @@
         },
         {
           "name": "Red - Gold - Purple",
-          "hexes": [
+          "hex": [
             "ff0000",
             "d4af37",
             "800080"
@@ -113,7 +113,7 @@
         },
         {
           "name": "Red - Yellow - Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd100",
             "0057b8"
@@ -122,7 +122,7 @@
         },
         {
           "name": "Orange - Blue - Green",
-          "hexes": [
+          "hex": [
             "ff8200",
             "0057b8",
             "00a651"
@@ -131,7 +131,7 @@
         },
         {
           "name": "Yellow - Green",
-          "hexes": [
+          "hex": [
             "ffd100",
             "00a651"
           ],
@@ -139,7 +139,7 @@
         },
         {
           "name": "Black - Red",
-          "hexes": [
+          "hex": [
             "000000",
             "ff0000"
           ],

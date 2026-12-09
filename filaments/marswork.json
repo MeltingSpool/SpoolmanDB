@@ -237,7 +237,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "018814",
             "008bda",
             "8671cb",
@@ -247,7 +247,7 @@
         },
         {
           "name": "Dual Black Green",
-          "hexes": [
+          "hex": [
             "000000",
             "018814"
           ],
@@ -255,7 +255,7 @@
         },
         {
           "name": "Dual Black Red",
-          "hexes": [
+          "hex": [
             "000000",
             "d02727"
           ],
@@ -263,7 +263,7 @@
         },
         {
           "name": "Dual Purple Green",
-          "hexes": [
+          "hex": [
             "8671cb",
             "018814"
           ],
@@ -271,7 +271,7 @@
         },
         {
           "name": "Dual Red Blue",
-          "hexes": [
+          "hex": [
             "d02727",
             "008bda"
           ],
@@ -279,7 +279,7 @@
         },
         {
           "name": "Dual Red Gold",
-          "hexes": [
+          "hex": [
             "d02727",
             "f4a925"
           ],
@@ -287,7 +287,7 @@
         },
         {
           "name": "Triple Red Blue Green",
-          "hexes": [
+          "hex": [
             "d02727",
             "008bda",
             "018814"
@@ -296,7 +296,7 @@
         },
         {
           "name": "Triple Red Gold Purple",
-          "hexes": [
+          "hex": [
             "d02727",
             "f4a925",
             "8671cb"

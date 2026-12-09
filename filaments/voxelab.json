@@ -215,7 +215,7 @@
         },
         {
           "name": "Yellow/Green Gradient",
-          "hexes": [
+          "hex": [
             "ffff00",
             "808080"
           ],
@@ -835,7 +835,7 @@
         },
         {
           "name": "Deep Sea Realm",
-          "hexes": [
+          "hex": [
             "612571",
             "FEB9ED"
           ],
@@ -848,7 +848,7 @@
         },
         {
           "name": "Mint Slush",
-          "hexes": [
+          "hex": [
             "09A697",
             "7FE2E4"
           ],
@@ -856,7 +856,7 @@
         },
         {
           "name": "Pink Dolphin",
-          "hexes": [
+          "hex": [
             "E3BBCD",
             "A386C9"
           ],
@@ -864,7 +864,7 @@
         },
         {
           "name": "Luminous Melody",
-          "hexes": [
+          "hex": [
             "FEA8AA",
             "FDD176",
             "A1D7C8",
@@ -885,7 +885,7 @@
         },
         {
           "name": "Oz Wizard Green",
-          "hexes": [
+          "hex": [
             "A0E3DA",
             "FBD351"
           ],
@@ -893,7 +893,7 @@
         },
         {
           "name": "Summer Night Fireflies",
-          "hexes": [
+          "hex": [
             "DBD422",
             "518E55"
           ],

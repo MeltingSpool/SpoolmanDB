@@ -226,7 +226,7 @@
       "colors": [
         {
           "name": "Red/Blue/Green",
-          "hexes": [
+          "hex": [
             "ff0000",
             "0000ff",
             "008000"

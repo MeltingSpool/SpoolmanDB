@@ -951,7 +951,7 @@
       "colors": [
         {
           "name": "Multicolor Basic",
-          "hexes": [
+          "hex": [
             "F6EB61",
             "EF3340",
             "0085CA",
@@ -961,7 +961,7 @@
         },
         {
           "name": "Multicolor Fluorescent",
-          "hexes": [
+          "hex": [
             "E71280",
             "FAE900",
             "FDC600",
@@ -971,7 +971,7 @@
         },
         {
           "name": "Multicolor Modern",
-          "hexes": [
+          "hex": [
             "00BFB3",
             "FFBF3F",
             "CE0058",
@@ -981,7 +981,7 @@
         },
         {
           "name": "Multicolor Neutral",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "888B8D",
@@ -991,7 +991,7 @@
         },
         {
           "name": "Multicolor Pastel",
-          "hexes": [
+          "hex": [
             "F1EB9C",
             "FCAFC0",
             "BBDDE6",

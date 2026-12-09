@@ -680,7 +680,7 @@
       "colors": [
         {
           "name": "Black / Purple",
-          "hexes": [
+          "hex": [
             "000000",
             "800080"
           ],
@@ -714,7 +714,7 @@
       "colors": [
         {
           "name": "Blue / Gold",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ffd700"
           ],
@@ -748,7 +748,7 @@
       "colors": [
         {
           "name": "Blue / Silver",
-          "hexes": [
+          "hex": [
             "0000ff",
             "65b8f5"
           ],
@@ -842,7 +842,7 @@
       "colors": [
         {
           "name": "Pink / Gold",
-          "hexes": [
+          "hex": [
             "dba1c5",
             "ffd700"
           ],
@@ -876,7 +876,7 @@
       "colors": [
         {
           "name": "Red / Black",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],
@@ -910,7 +910,7 @@
       "colors": [
         {
           "name": "Red / Gold",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700"
           ],
@@ -944,7 +944,7 @@
       "colors": [
         {
           "name": "Red / Green",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000"
           ],
@@ -1038,7 +1038,7 @@
       "colors": [
         {
           "name": "Yellow / Green",
-          "hexes": [
+          "hex": [
             "ffff00",
             "008000"
           ],
@@ -1140,7 +1140,7 @@
         },
         {
           "name": "Gold / Green / Purple",
-          "hexes": [
+          "hex": [
             "ffd700",
             "008000",
             "800080"
@@ -1161,7 +1161,7 @@
         },
         {
           "name": "Tri-Color Black/Red/Copper",
-          "hexes": [
+          "hex": [
             "0d0d0d",
             "ff0000"
           ],
@@ -1169,7 +1169,7 @@
         },
         {
           "name": "Yellow/Orange/White",
-          "hexes": [
+          "hex": [
             "ffff00",
             "d7dbb8"
           ],

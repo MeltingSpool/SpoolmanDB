@@ -297,7 +297,7 @@
       "colors": [
         {
           "name": "BLACK/PURPLE",
-          "hexes": [
+          "hex": [
             "000000",
             "800080"
           ],

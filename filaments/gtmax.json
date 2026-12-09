@@ -140,7 +140,7 @@
         },
         {
           "name": "ROXO/PURPLE",
-          "hexes": [
+          "hex": [
             "6f027e",
             "800080"
           ],
@@ -148,7 +148,7 @@
         },
         {
           "name": "VERDE/GREEN",
-          "hexes": [
+          "hex": [
             "0f620e",
             "008000"
           ],

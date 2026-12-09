@@ -65,7 +65,7 @@
         },
         {
           "name": "Matte Fluorite",
-          "hexes": [
+          "hex": [
             "69F793",
             "6DC1FD",
             "E290F9"
@@ -85,7 +85,7 @@
         },
         {
           "name": "Matte Moonstone",
-          "hexes": [
+          "hex": [
             "DC8ADD",
             "99C1F1",
             "F9F06B"
@@ -95,7 +95,7 @@
         },
         {
           "name": "Matte Rose Stone",
-          "hexes": [
+          "hex": [
             "67B9F4",
             "F1A6F7",
             "B861FF"

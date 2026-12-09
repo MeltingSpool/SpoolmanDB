@@ -222,7 +222,7 @@
         },
         {
           "name": "Candy Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",
@@ -237,7 +237,7 @@
         },
         {
           "name": "Luminous Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",
@@ -369,7 +369,7 @@
       "colors": [
         {
           "name": "Mermaid",
-          "hexes": [
+          "hex": [
             "0000ff",
             "800080",
             "32cd32"
@@ -382,7 +382,7 @@
         },
         {
           "name": "Peacock",
-          "hexes": [
+          "hex": [
             "800000",
             "0000ff",
             "008000"
@@ -395,7 +395,7 @@
         },
         {
           "name": "Patina",
-          "hexes": [
+          "hex": [
             "008000",
             "800080",
             "b87333"
@@ -408,7 +408,7 @@
         },
         {
           "name": "Prism",
-          "hexes": [
+          "hex": [
             "ffc0cb",
             "0000ff",
             "ffd700"
@@ -421,7 +421,7 @@
         },
         {
           "name": "Bayou",
-          "hexes": [
+          "hex": [
             "0000ff",
             "008000",
             "b76e79"
@@ -434,7 +434,7 @@
         },
         {
           "name": "Treasure",
-          "hexes": [
+          "hex": [
             "ffd700",
             "c0c0c0",
             "b87333"
@@ -447,7 +447,7 @@
         },
         {
           "name": "Royal Harvest",
-          "hexes": [
+          "hex": [
             "ffd700",
             "b87333",
             "800080"
@@ -457,7 +457,7 @@
         },
         {
           "name": "Mystic Forest",
-          "hexes": [
+          "hex": [
             "0000ff",
             "008000",
             "800080"
@@ -467,7 +467,7 @@
         },
         {
           "name": "Techno",
-          "hexes": [
+          "hex": [
             "ff00ff",
             "0000ff"
           ],
@@ -479,7 +479,7 @@
         },
         {
           "name": "Coral Sunrise",
-          "hexes": [
+          "hex": [
             "f88379",
             "ffd700"
           ],
@@ -488,7 +488,7 @@
         },
         {
           "name": "Blue Lagoon",
-          "hexes": [
+          "hex": [
             "00ffff",
             "008000"
           ],
@@ -497,7 +497,7 @@
         },
         {
           "name": "Tarnished Copper",
-          "hexes": [
+          "hex": [
             "2a3439",
             "b87333"
           ],
@@ -525,7 +525,7 @@
         },
         {
           "name": "Regal Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",
@@ -712,7 +712,7 @@
         },
         {
           "name": "Crystal Candy Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",

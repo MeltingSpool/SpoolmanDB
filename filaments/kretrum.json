@@ -54,7 +54,7 @@
       "colors": [
         {
           "name": "Blue/Green",
-          "hexes": [
+          "hex": [
             "0000ff",
             "008000"
           ],
@@ -62,7 +62,7 @@
         },
         {
           "name": "Red/Gold",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700"
           ],
@@ -70,7 +70,7 @@
         },
         {
           "name": "Rose/Blue",
-          "hexes": [
+          "hex": [
             "d274c1",
             "0000ff"
           ],
@@ -78,7 +78,7 @@
         },
         {
           "name": "Violet/Green",
-          "hexes": [
+          "hex": [
             "45008a",
             "008000"
           ],

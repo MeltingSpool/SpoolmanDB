@@ -414,7 +414,7 @@
       "colors": [
         {
           "name": "Black",
-          "hexes": [
+          "hex": [
             "1B1B24",
             "536D74",
             "382947"
@@ -422,14 +422,14 @@
         },
         {
           "name": "Klein Blue",
-          "hexes": [
+          "hex": [
             "2F55B6",
             "81C6DC"
           ]
         },
         {
           "name": "Polaris",
-          "hexes": [
+          "hex": [
             "0F6970",
             "60DACE",
             "2C88AB",
@@ -438,70 +438,70 @@
         },
         {
           "name": "Red Rose",
-          "hexes": [
+          "hex": [
             "F7A7BC",
             "F2857A"
           ]
         },
         {
           "name": "Violet",
-          "hexes": [
+          "hex": [
             "B07DD7",
             "C9D8ED"
           ]
         },
         {
           "name": "Four-Leaf Clover",
-          "hexes": [
+          "hex": [
             "54B17A",
             "99D581"
           ]
         },
         {
           "name": "Fantasy Blue",
-          "hexes": [
+          "hex": [
             "1C394F",
             "487687"
           ]
         },
         {
           "name": "Fantasy Gold",
-          "hexes": [
+          "hex": [
             "96967E",
             "5A6D5D"
           ]
         },
         {
           "name": "Fantasy Purple",
-          "hexes": [
+          "hex": [
             "685F7A",
             "383943"
           ]
         },
         {
           "name": "Fantasy Green",
-          "hexes": [
+          "hex": [
             "1F2E33",
             "68866B"
           ]
         },
         {
           "name": "Red-Purple",
-          "hexes": [
+          "hex": [
             "18243C",
             "3A315C"
           ]
         },
         {
           "name": "Green-Purple",
-          "hexes": [
+          "hex": [
             "1C4C44",
             "3A315C"
           ]
         },
         {
           "name": "Blue-Purple",
-          "hexes": [
+          "hex": [
             "275081",
             "3A315C"
           ]
@@ -1044,462 +1044,462 @@
       "colors": [
         {
           "name": "Dawn Radiance",
-          "hexes": [
+          "hex": [
             "E99192",
             "957199"
           ]
         },
         {
           "name": "Aurora Purple",
-          "hexes": [
+          "hex": [
             "D0B6AF",
             "6CB4B4"
           ]
         },
         {
           "name": "South Beach",
-          "hexes": [
+          "hex": [
             "D0B9B0",
             "6DACBB"
           ]
         },
         {
           "name": "Phantom Blue",
-          "hexes": [
+          "hex": [
             "91CBE7",
             "388EBA"
           ]
         },
         {
           "name": "Mystic Magenta",
-          "hexes": [
+          "hex": [
             "F09CC6",
             "CE6195"
           ]
         },
         {
           "name": "Neon City",
-          "hexes": [
+          "hex": [
             "90DBC2",
             "2DA890"
           ]
         },
         {
           "name": "Midnight Blaze",
-          "hexes": [
+          "hex": [
             "482B79",
             "BB5CA5"
           ]
         },
         {
           "name": "Gilded Rose",
-          "hexes": [
+          "hex": [
             "E5A5AA",
             "B35E6A"
           ]
         },
         {
           "name": "Blue Hawaii",
-          "hexes": [
+          "hex": [
             "14619A",
             "62BBCB"
           ]
         },
         {
           "name": "Velvet Eclipse",
-          "hexes": [
+          "hex": [
             "BCA4D9",
             "8A70AE"
           ]
         },
         {
           "name": "Red-Gold Dual",
-          "hexes": [
+          "hex": [
             "B73E27",
             "EF8D60"
           ]
         },
         {
           "name": "Yellow-Green Dual",
-          "hexes": [
+          "hex": [
             "5CA346",
             "BED567"
           ]
         },
         {
           "name": "Cloud Yellow",
-          "hexes": [
+          "hex": [
             "D1B321",
             "F1DF68"
           ]
         },
         {
           "name": "Robin Teal",
-          "hexes": [
+          "hex": [
             "2DA4A3",
             "8AD3CA"
           ]
         },
         {
           "name": "Pomelo Orange",
-          "hexes": [
+          "hex": [
             "E5C09D",
             "C99361"
           ]
         },
         {
           "name": "Gold-Rose Red Dual",
-          "hexes": [
+          "hex": [
             "BD3B34",
             "F39B7B"
           ]
         },
         {
           "name": "Purple-Yellow Dual",
-          "hexes": [
+          "hex": [
             "5B546C",
             "B7BA86"
           ]
         },
         {
           "name": "Gold-Green-Fuchsia Tri",
-          "hexes": [
+          "hex": [
             "DEA05E",
             "73711E"
           ]
         },
         {
           "name": "Gold-Purple-Copper Tri",
-          "hexes": [
+          "hex": [
             "733044",
             "CE8E93"
           ]
         },
         {
           "name": "Rainbow Moon Palace",
-          "hexes": [
+          "hex": [
             "B4B9C9",
             "559AAA"
           ]
         },
         {
           "name": "Rainbow Flower Mountain",
-          "hexes": [
+          "hex": [
             "BFB99A",
             "677F68"
           ]
         },
         {
           "name": "Rainbow Dragon Palace",
-          "hexes": [
+          "hex": [
             "D49058",
             "529880"
           ]
         },
         {
           "name": "Rainbow Jade Pool",
-          "hexes": [
+          "hex": [
             "CEB6AA",
             "4A4F5A"
           ]
         },
         {
           "name": "Black-Red Dual",
-          "hexes": [
+          "hex": [
             "5E181F",
             "CC5864"
           ]
         },
         {
           "name": "Black-Gold Dual",
-          "hexes": [
+          "hex": [
             "695023",
             "D9B654"
           ]
         },
         {
           "name": "Black-Rose Red Dual",
-          "hexes": [
+          "hex": [
             "602038",
             "CE658B"
           ]
         },
         {
           "name": "Red-Blue-Green Tri",
-          "hexes": [
+          "hex": [
             "4B4F67",
             "9CA7BC"
           ]
         },
         {
           "name": "Red-Yellow-Blue Tri",
-          "hexes": [
+          "hex": [
             "C07D43",
             "3D7C9D"
           ]
         },
         {
           "name": "Sky Blue-Rose-Light Green Tri",
-          "hexes": [
+          "hex": [
             "C4A9C9",
             "697D9F"
           ]
         },
         {
           "name": "Black-Dark Green Dual",
-          "hexes": [
+          "hex": [
             "145A44",
             "6AC2A2"
           ]
         },
         {
           "name": "Black-Purple Dual",
-          "hexes": [
+          "hex": [
             "432A58",
             "A06EBE"
           ]
         },
         {
           "name": "Gold-Silver Dual",
-          "hexes": [
+          "hex": [
             "84793C",
             "D0C680"
           ]
         },
         {
           "name": "Black-Red-Gold Tri",
-          "hexes": [
+          "hex": [
             "852515",
             "E5995B"
           ]
         },
         {
           "name": "Black-Blue-Purple Tri",
-          "hexes": [
+          "hex": [
             "22327F",
             "7687DD"
           ]
         },
         {
           "name": "Black-Gold-Purple Tri",
-          "hexes": [
+          "hex": [
             "613E40",
             "D0A76A"
           ]
         },
         {
           "name": "Red-Green Dual",
-          "hexes": [
+          "hex": [
             "764C36",
             "CAA28D"
           ]
         },
         {
           "name": "Purple-Green Dual",
-          "hexes": [
+          "hex": [
             "5B6260",
             "A5B2A2"
           ]
         },
         {
           "name": "Blue-Purple-Green Tri",
-          "hexes": [
+          "hex": [
             "265C80",
             "79B6D1"
           ]
         },
         {
           "name": "Orange-Blue-Green Tri",
-          "hexes": [
+          "hex": [
             "2A7177",
             "BBA554"
           ]
         },
         {
           "name": "Gold-Blue-Purple Tri",
-          "hexes": [
+          "hex": [
             "3A648C",
             "BEB07A"
           ]
         },
         {
           "name": "Blue-Silver Dual",
-          "hexes": [
+          "hex": [
             "195697",
             "74A6CC"
           ]
         },
         {
           "name": "Blue-Purple Dual",
-          "hexes": [
+          "hex": [
             "3946B4",
             "8D90EA"
           ]
         },
         {
           "name": "Red-Purple-Green Tri",
-          "hexes": [
+          "hex": [
             "6C3A55",
             "B67EAA"
           ]
         },
         {
           "name": "Gold-Silver-Copper Tri",
-          "hexes": [
+          "hex": [
             "95663A",
             "D2AF80"
           ]
         },
         {
           "name": "Red-Gold-Purple Tri",
-          "hexes": [
+          "hex": [
             "A1354A",
             "E89B87"
           ]
         },
         {
           "name": "Rose Red-Light Blue Dual",
-          "hexes": [
+          "hex": [
             "B393CD",
             "7B3770"
           ]
         },
         {
           "name": "Green-Purple-Copper Tri",
-          "hexes": [
+          "hex": [
             "705148",
             "C1A992"
           ]
         },
         {
           "name": "Dark Green-Purple-Yellow Tri",
-          "hexes": [
+          "hex": [
             "454D52",
             "C09F71"
           ]
         },
         {
           "name": "Emerald-Gold-Orange Red Tri",
-          "hexes": [
+          "hex": [
             "8C5225",
             "E3AD63"
           ]
         },
         {
           "name": "Purple-Gold Dual",
-          "hexes": [
+          "hex": [
             "7F4255",
             "D7A786"
           ]
         },
         {
           "name": "Gold-Blue Dual",
-          "hexes": [
+          "hex": [
             "2A7484",
             "B4BE79"
           ]
         },
         {
           "name": "Gold-Copper Dual",
-          "hexes": [
+          "hex": [
             "C04D24",
             "F1B866"
           ]
         },
         {
           "name": "Purple-Orange-Teal Tri",
-          "hexes": [
+          "hex": [
             "865666",
             "B2A9AB"
           ]
         },
         {
           "name": "Blue-Purple-Orange Tri",
-          "hexes": [
+          "hex": [
             "CC8387",
             "4B55AB"
           ]
         },
         {
           "name": "Teal-Orange Red-Light Yellow Tri",
-          "hexes": [
+          "hex": [
             "CF9052",
             "319B6F"
           ]
         },
         {
           "name": "Deep Purple-Teal Dual",
-          "hexes": [
+          "hex": [
             "25497D",
             "64ADD0"
           ]
         },
         {
           "name": "Teal-Orange Red Dual",
-          "hexes": [
+          "hex": [
             "D4744E",
             "529C92"
           ]
         },
         {
           "name": "Orange Red-Purple Dual",
-          "hexes": [
+          "hex": [
             "B72D2E",
             "D97C8F"
           ]
         },
         {
           "name": "Scarlet-Gold Dual",
-          "hexes": [
+          "hex": [
             "C22B1F",
             "F0A15E"
           ]
         },
         {
           "name": "Rainbow Cosmos",
-          "hexes": [
+          "hex": [
             "3D6897",
             "A699A9"
           ]
         },
         {
           "name": "Rainbow Mini",
-          "hexes": [
+          "hex": [
             "C2C187",
             "54AAAB"
           ]
         },
         {
           "name": "Rainbow Red-Gold",
-          "hexes": [
+          "hex": [
             "D13A1F",
             "F4A869"
           ]
         },
         {
           "name": "Rainbow Peach",
-          "hexes": [
+          "hex": [
             "DEA49D",
             "518179"
           ]
         },
         {
           "name": "Rainbow Light Blue-Yellow",
-          "hexes": [
+          "hex": [
             "51C3AE",
             "B7EBA2"
           ]
         },
         {
           "name": "Rainbow Blue-White",
-          "hexes": [
+          "hex": [
             "22C1D5",
             "90E3E4"
           ]
         },
         {
           "name": "Rainbow Pink-White",
-          "hexes": [
+          "hex": [
             "F7B2CC",
             "DD789A"
           ]
@@ -1534,49 +1534,49 @@
       "colors": [
         {
           "name": "Pink Citrus",
-          "hexes": [
+          "hex": [
             "1FC78A",
             "A0DF63"
           ]
         },
         {
           "name": "Dusk Glare",
-          "hexes": [
+          "hex": [
             "F49B67",
             "C76140"
           ]
         },
         {
           "name": "Arctic Whisper",
-          "hexes": [
+          "hex": [
             "ACB4E3",
             "49A9D6"
           ]
         },
         {
           "name": "Solar Breeze",
-          "hexes": [
+          "hex": [
             "5CBDD2",
             "CFBFCD"
           ]
         },
         {
           "name": "Blueberry Bubblegum",
-          "hexes": [
+          "hex": [
             "E1B79B",
             "AB8385"
           ]
         },
         {
           "name": "Mint Lime",
-          "hexes": [
+          "hex": [
             "DCC592",
             "74C4B2"
           ]
         },
         {
           "name": "Classic Rainbow",
-          "hexes": [
+          "hex": [
             "E2A78B",
             "799CAA"
           ]
@@ -2137,217 +2137,217 @@
       "colors": [
         {
           "name": "Dopamine",
-          "hexes": [
+          "hex": [
             "AEC7E1",
             "8987A4"
           ]
         },
         {
           "name": "Macaron",
-          "hexes": [
+          "hex": [
             "DCCFA5",
             "83CEBD"
           ]
         },
         {
           "name": "Starlit Dream",
-          "hexes": [
+          "hex": [
             "B2D0DF",
             "7E98AF"
           ]
         },
         {
           "name": "Spring Bloom",
-          "hexes": [
+          "hex": [
             "C7DD99",
             "8DAD62"
           ]
         },
         {
           "name": "Peach Cream",
-          "hexes": [
+          "hex": [
             "EDC7B3",
             "B47963"
           ]
         },
         {
           "name": "Dual Green-Magenta",
-          "hexes": [
+          "hex": [
             "AEA8A6",
             "79656E"
           ]
         },
         {
           "name": "Dual Blue-Red",
-          "hexes": [
+          "hex": [
             "3063BD",
             "964052"
           ]
         },
         {
           "name": "Dual Purple-Green",
-          "hexes": [
+          "hex": [
             "7B9D93",
             "4A5E66"
           ]
         },
         {
           "name": "Dual Purple-Yellow",
-          "hexes": [
+          "hex": [
             "795882",
             "DDB76B"
           ]
         },
         {
           "name": "Rainbow Fruit Candy",
-          "hexes": [
+          "hex": [
             "B35798",
             "2856B5"
           ]
         },
         {
           "name": "Rainbow Deep Sea",
-          "hexes": [
+          "hex": [
             "1689B4",
             "6F9ED6"
           ]
         },
         {
           "name": "Rainbow Rice Field",
-          "hexes": [
+          "hex": [
             "5FB761",
             "BDDE6A"
           ]
         },
         {
           "name": "Rainbow Sunrise",
-          "hexes": [
+          "hex": [
             "E39852",
             "779A89"
           ]
         },
         {
           "name": "Rainbow Cotton Candy",
-          "hexes": [
+          "hex": [
             "CCA5A9",
             "4C3A3D"
           ]
         },
         {
           "name": "Rainbow Peach",
-          "hexes": [
+          "hex": [
             "DEB673",
             "4B8B69"
           ]
         },
         {
           "name": "Dual Black-Purple",
-          "hexes": [
+          "hex": [
             "45234C",
             "8E47A2"
           ]
         },
         {
           "name": "Dual Black-Orange",
-          "hexes": [
+          "hex": [
             "D97833",
             "673D26"
           ]
         },
         {
           "name": "Dual Black-Blue",
-          "hexes": [
+          "hex": [
             "1E5CBD",
             "1A315C"
           ]
         },
         {
           "name": "Dual Sky Blue-Pink",
-          "hexes": [
+          "hex": [
             "B2AAD3",
             "49547E"
           ]
         },
         {
           "name": "Dual Black-Red",
-          "hexes": [
+          "hex": [
             "5D2220",
             "C34035"
           ]
         },
         {
           "name": "Dual Black-Green",
-          "hexes": [
+          "hex": [
             "1F4939",
             "478F74"
           ]
         },
         {
           "name": "Dual Sky Blue-Purple",
-          "hexes": [
+          "hex": [
             "A3A7E1",
             "7064A7"
           ]
         },
         {
           "name": "Dual Pink-Yellow",
-          "hexes": [
+          "hex": [
             "F2A494",
             "3E2526"
           ]
         },
         {
           "name": "Tri Red-Yellow-Blue",
-          "hexes": [
+          "hex": [
             "DE733B",
             "355592"
           ]
         },
         {
           "name": "Tri Pink-Yellow-Blue",
-          "hexes": [
+          "hex": [
             "E3BD95",
             "678FA0"
           ]
         },
         {
           "name": "Rainbow Dream",
-          "hexes": [
+          "hex": [
             "8FD5D2",
             "D29CB0"
           ]
         },
         {
           "name": "Rainbow Lollipop",
-          "hexes": [
+          "hex": [
             "CFB6A5",
             "71635A"
           ]
         },
         {
           "name": "Rainbow Apple",
-          "hexes": [
+          "hex": [
             "C2B0A4",
             "524446"
           ]
         },
         {
           "name": "Rainbow Ice Cream",
-          "hexes": [
+          "hex": [
             "B5D1D0",
             "869494"
           ]
         },
         {
           "name": "Rainbow Red-Blue",
-          "hexes": [
+          "hex": [
             "78B3DD",
             "D3A1CE"
           ]
         },
         {
           "name": "Rainbow Yellow-Green",
-          "hexes": [
+          "hex": [
             "C5EE3E",
             "3ABE6C"
           ]
@@ -2981,98 +2981,98 @@
       "colors": [
         {
           "name": "Winter Glow",
-          "hexes": [
+          "hex": [
             "A7B9EF",
             "6886C3"
           ]
         },
         {
           "name": "Summer Breeze",
-          "hexes": [
+          "hex": [
             "A9D3E2",
             "64A8CC"
           ]
         },
         {
           "name": "Spring Bloom",
-          "hexes": [
+          "hex": [
             "B0DC73",
             "38B96C"
           ]
         },
         {
           "name": "Autumn Blaze",
-          "hexes": [
+          "hex": [
             "F69154",
             "CC442B"
           ]
         },
         {
           "name": "Candy Rainbow",
-          "hexes": [
+          "hex": [
             "5BA3BF",
             "E9B777"
           ]
         },
         {
           "name": "Macaron",
-          "hexes": [
+          "hex": [
             "E5CDAE",
             "8FC4BA"
           ]
         },
         {
           "name": "Rainbow Star Sand",
-          "hexes": [
+          "hex": [
             "C3DA7B",
             "50C192"
           ]
         },
         {
           "name": "Rainbow Ice Crystal",
-          "hexes": [
+          "hex": [
             "F19FC2",
             "38242A"
           ]
         },
         {
           "name": "Rainbow Autumn",
-          "hexes": [
+          "hex": [
             "E565AD",
             "782454"
           ]
         },
         {
           "name": "Rainbow Mist",
-          "hexes": [
+          "hex": [
             "7CBBE3",
             "256F92"
           ]
         },
         {
           "name": "Rainbow Summer",
-          "hexes": [
+          "hex": [
             "75D4A9",
             "49B480"
           ]
         },
         {
           "name": "Cosmic Rainbow",
-          "hexes": [
+          "hex": [
             "C8A7AC",
             "7C6C89"
           ]
         },
         {
           "name": "Mini Rainbow",
-          "hexes": [
+          "hex": [
             "CEB0B1",
             "5E848B"
           ]
         },
         {
           "name": "Candy Rainbow Mix",
-          "hexes": [
+          "hex": [
             "DCB7AF",
             "68A19C"
           ]
@@ -4389,7 +4389,7 @@
       "colors": [
         {
           "name": "Aurora",
-          "hexes": [
+          "hex": [
             "0DAC2C",
             "EBCD45",
             "8C2E26"
@@ -4397,7 +4397,7 @@
         },
         {
           "name": "Sea Glass",
-          "hexes": [
+          "hex": [
             "8FE381",
             "40A9BC",
             "8449B2"
@@ -4405,7 +4405,7 @@
         },
         {
           "name": "Candy",
-          "hexes": [
+          "hex": [
             "F260D8",
             "FCD855",
             "45C158"
@@ -4441,7 +4441,7 @@
       "colors": [
         {
           "name": "Blue-Purple",
-          "hexes": [
+          "hex": [
             "71BCEB",
             "ECC2F4"
           ]
@@ -4476,7 +4476,7 @@
       "colors": [
         {
           "name": "Blue-Purple",
-          "hexes": [
+          "hex": [
             "71BCEB",
             "ECC2F4"
           ]
@@ -4531,7 +4531,7 @@
         {
           "name": "Rainbow Blue-Purple",
           "multi_color_direction": "longitudinal",
-          "hexes": [
+          "hex": [
             "3EB5EC",
             "E183C8"
           ]
@@ -4539,7 +4539,7 @@
         {
           "name": "Summer Rainbow",
           "multi_color_direction": "longitudinal",
-          "hexes": [
+          "hex": [
             "D565A0",
             "F7D144",
             "58D472",

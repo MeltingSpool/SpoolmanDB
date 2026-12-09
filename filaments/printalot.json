@@ -178,7 +178,7 @@
         },
         {
           "name": "Azul/Blue",
-          "hexes": [
+          "hex": [
             "1325b4",
             "0000ff"
           ],
@@ -226,7 +226,7 @@
         },
         {
           "name": "Verde/Green",
-          "hexes": [
+          "hex": [
             "0d4f27",
             "008000"
           ],

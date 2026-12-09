@@ -152,19 +152,9 @@
             "items": {
               "type": "object",
               "additionalProperties": false,
-              "oneOf": [
-                {
-                  "required": [
-                    "name",
-                    "hex"
-                  ]
-                },
-                {
-                  "required": [
-                    "name",
-                    "hexes"
-                  ]
-                }
+              "required": [
+                "name",
+                "hex"
               ],
               "properties": {
                 "name": {
@@ -176,24 +166,23 @@
                   "minLength": 1
                 },
                 "hex": {
-                  "$comment": "Single-color swatch, or explicit null when no fixed color can be specified. Document the evidence; do not invent a placeholder HEX.",
-                  "type": "string",
-                  "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
-                },
-                "transmission_distance": {
-                  "$comment": "Per-color light transmission distance in mm; omit when unmeasured.",
-                  "type": "number",
-                  "exclusiveMinimum": 0
-                },
-                "hexes": {
-                  "$comment": "For a multi-color filament.",
-                  "type": "array",
+                  "$comment": "Single-color swatch or multi-color array of swatches. Document the evidence; do not invent a placeholder HEX.",
+                  "type": [
+                    "string",
+                    "array"
+                  ],
+                  "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$",
                   "minItems": 2,
                   "uniqueItems": true,
                   "items": {
                     "type": "string",
                     "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
                   }
+                },
+                "transmission_distance": {
+                  "$comment": "Per-color light transmission distance in mm; omit when unmeasured.",
+                  "type": "number",
+                  "exclusiveMinimum": 0
                 },
                 "fill": {
                   "$comment": "Type of fill material of this color.",

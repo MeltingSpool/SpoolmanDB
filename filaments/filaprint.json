@@ -378,7 +378,7 @@
       "colors": [
         {
           "name": "BLACK/GREEN",
-          "hexes": [
+          "hex": [
             "000000",
             "008000"
           ],

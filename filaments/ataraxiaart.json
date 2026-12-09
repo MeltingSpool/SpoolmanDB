@@ -316,7 +316,7 @@
         },
         {
           "name": "Blue-Green-Red",
-          "hexes": [
+          "hex": [
             "0032A0",
             "009A44",
             "CB333B"
@@ -326,7 +326,7 @@
         },
         {
           "name": "Blue-Yellow-Purple",
-          "hexes": [
+          "hex": [
             "0032A0",
             "FEDB00",
             "4F2683"
@@ -336,7 +336,7 @@
         },
         {
           "name": "Blue-Green-Orange",
-          "hexes": [
+          "hex": [
             "0032A0",
             "009A44",
             "FE5000"
@@ -346,7 +346,7 @@
         },
         {
           "name": "Blue-Yellow-Fuchsia",
-          "hexes": [
+          "hex": [
             "0032A0",
             "FEDB00",
             "FF00FF"
@@ -356,7 +356,7 @@
         },
         {
           "name": "Gold-Copper-Blue",
-          "hexes": [
+          "hex": [
             "BF9B30",
             "B87333",
             "0032A0"
@@ -366,7 +366,7 @@
         },
         {
           "name": "Gold-Copper-Black",
-          "hexes": [
+          "hex": [
             "BF9B30",
             "B87333",
             "101820"
@@ -376,7 +376,7 @@
         },
         {
           "name": "Gold-Green-Fuchsia",
-          "hexes": [
+          "hex": [
             "BF9B30",
             "009A44",
             "FF00FF"
@@ -386,7 +386,7 @@
         },
         {
           "name": "Pink-Green-Purple",
-          "hexes": [
+          "hex": [
             "F8A3BC",
             "009A44",
             "4F2683"
@@ -396,7 +396,7 @@
         },
         {
           "name": "Red-Yellow-Green",
-          "hexes": [
+          "hex": [
             "CB333B",
             "FEDB00",
             "009A44"
@@ -432,7 +432,7 @@
       "colors": [
         {
           "name": "Fast Color Change",
-          "hexes": [
+          "hex": [
             "CB333B",
             "FEDB00",
             "009A44",
@@ -443,7 +443,7 @@
         },
         {
           "name": "Macaron Matte",
-          "hexes": [
+          "hex": [
             "F8A3BC",
             "A2D5C6",
             "FEDB00",
@@ -455,7 +455,7 @@
         },
         {
           "name": "Mini Rainbow",
-          "hexes": [
+          "hex": [
             "F4F9FF",
             "F8A3BC",
             "A8D8EA",
@@ -466,7 +466,7 @@
         },
         {
           "name": "Silk Shiny Multicolor",
-          "hexes": [
+          "hex": [
             "CB333B",
             "FEDB00",
             "009A44",
@@ -478,7 +478,7 @@
         },
         {
           "name": "Glitter Sparkle",
-          "hexes": [
+          "hex": [
             "E4002B",
             "FEDB00",
             "009A44",

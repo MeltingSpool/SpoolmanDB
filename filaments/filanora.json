@@ -211,7 +211,7 @@
         },
         {
           "name": "Mixed colors",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -338,7 +338,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -376,7 +376,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -405,7 +405,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -434,7 +434,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -562,7 +562,7 @@
         },
         {
           "name": "Marble blue",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FFFFFF"
           ],
@@ -570,7 +570,7 @@
         },
         {
           "name": "Marble red",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFFFFF"
           ],
@@ -578,7 +578,7 @@
         },
         {
           "name": "Marble black",
-          "hexes": [
+          "hex": [
             "000000",
             "FFFFFF"
           ],
@@ -606,7 +606,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "EEEEEE",
             "FF0000"
@@ -749,7 +749,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -783,7 +783,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "EEEEEE",
             "000000"
           ],
@@ -816,7 +816,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "EEEEEE",
             "000000"
           ],
@@ -844,7 +844,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000"
           ],
@@ -877,7 +877,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000",
             "FF0000"
@@ -906,7 +906,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "FFFFFF",
             "000000"
           ],

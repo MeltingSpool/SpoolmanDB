@@ -89,7 +89,7 @@
         },
         {
           "name": "Tri-Color (Green/Blue/Red)",
-          "hexes": [
+          "hex": [
             "00ff02",
             "0000ff"
           ],
@@ -97,7 +97,7 @@
         },
         {
           "name": "Tri-Color (Red/Blue/Yellow)",
-          "hexes": [
+          "hex": [
             "ff0000",
             "0000ff"
           ],
@@ -232,7 +232,7 @@
         },
         {
           "name": "Tri-Color (Red/Yellow/Blue)",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00"
           ],

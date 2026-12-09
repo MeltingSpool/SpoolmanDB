@@ -164,7 +164,7 @@
         },
         {
           "name": "Green/Gold/Orange",
-          "hexes": [
+          "hex": [
             "008000",
             "ffd700",
             "32feb5"

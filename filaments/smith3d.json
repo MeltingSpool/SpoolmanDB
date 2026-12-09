@@ -109,7 +109,7 @@
       "colors": [
         {
           "name": "Purple Blue",
-          "hexes": [
+          "hex": [
             "6f2dbd",
             "1f77b4"
           ],
@@ -117,7 +117,7 @@
         },
         {
           "name": "Red Black",
-          "hexes": [
+          "hex": [
             "d71920",
             "111111"
           ],

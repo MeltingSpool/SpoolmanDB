@@ -33,7 +33,7 @@
         },
         {
           "name": "Multicolor",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd100",
             "00a651",
@@ -99,7 +99,7 @@
       "colors": [
         {
           "name": "Gold - Silver - Copper",
-          "hexes": [
+          "hex": [
             "d4af37",
             "c0c0c0",
             "b87333"
@@ -108,7 +108,7 @@
         },
         {
           "name": "Blue - Yellow - Pink",
-          "hexes": [
+          "hex": [
             "0057b8",
             "ffd100",
             "ff69b4"

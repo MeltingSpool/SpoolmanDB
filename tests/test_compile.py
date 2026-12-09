@@ -34,29 +34,20 @@ def test_generate_id_no_spool_type():
     assert result == "generic_petg_standard_750_285_n"
 
 def test_expand_filament_data_invalid_hex():
-    # Neither hex nor hexes specified
+    # No hex specified
     filament_data = {
         "name": "Test PLA",
         "material": "PLA",
         "density": 1.24,
         "weights": [{"weight": 1000}],
         "diameters": [1.75],
-        "colors": [{"name": "Red"}] # missing hex and hexes
+        "colors": [{"name": "Red"}] # missing hex
     }
-    with pytest.raises(ValueError, match="has no hex or hexes specified"):
-        list(expand_filament_data("Test Brand", filament_data))
-
-    # Both hex and hexes specified
-    filament_data["colors"][0] = {
-        "name": "Red",
-        "hex": "FF0000",
-        "hexes": ["FF0000", "00FF00"]
-    }
-    with pytest.raises(ValueError, match="has both hex and hexes specified"):
+    with pytest.raises(ValueError, match="has no hex specified"):
         list(expand_filament_data("Test Brand", filament_data))
 
 def test_expand_filament_data_invalid_multicolor():
-    # hexes specified but no direction
+    # multi-color hex array but no direction
     filament_data = {
         "name": "Test PLA",
         "material": "PLA",
@@ -65,20 +56,39 @@ def test_expand_filament_data_invalid_multicolor():
         "diameters": [1.75],
         "colors": [{
             "name": "Multi",
-            "hexes": ["FF0000", "00FF00"]
+            "hex": ["FF0000", "00FF00"]
         }]
     }
-    with pytest.raises(ValueError, match="has hexes specified but no multi_color_direction is set"):
+    with pytest.raises(ValueError, match="has a multi-color hex array but no multi_color_direction is set"):
         list(expand_filament_data("Test Brand", filament_data))
 
-    # direction specified but no hexes
+    # direction specified but hex is a single swatch
     filament_data["colors"][0] = {
         "name": "Single",
         "hex": "FF0000",
         "multi_color_direction": MultiColorDirection.COAXIAL
     }
-    with pytest.raises(ValueError, match="has no hexes specified but multi_color_direction is set"):
+    with pytest.raises(ValueError, match="has multi_color_direction set but hex is not a multi-color array"):
         list(expand_filament_data("Test Brand", filament_data))
+
+def test_expand_filament_data_multicolor_hex():
+    # A multi-color hex array compiles to color_hexes, with color_hex unset.
+    filament_data = {
+        "name": "Dual {color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000, "spool_type": SpoolType.PLASTIC}],
+        "diameters": [1.75],
+        "colors": [{
+            "name": "Red/Blue",
+            "hex": ["FF0000", "0000FF"],
+            "multi_color_direction": MultiColorDirection.COAXIAL,
+        }],
+    }
+    result = list(expand_filament_data("TestBrand", filament_data))[0]
+    assert result["color_hex"] is None
+    assert result["color_hexes"] == ["FF0000", "0000FF"]
+    assert result["multi_color_direction"] == MultiColorDirection.COAXIAL
 
 def test_expand_filament_data_valid():
     filament_data = {

@@ -22,7 +22,7 @@
         },
         {
           "name": "Arcoiris",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFFF00",
             "0000FF"

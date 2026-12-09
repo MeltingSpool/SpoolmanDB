@@ -562,7 +562,7 @@
         },
         {
           "name": "Blue/Purple/Yellow",
-          "hexes": [
+          "hex": [
             "0000ff",
             "800080",
             "ffff00"
@@ -571,7 +571,7 @@
         },
         {
           "name": "Green/Purple/Copper",
-          "hexes": [
+          "hex": [
             "008000",
             "800080",
             "008e00"
@@ -580,7 +580,7 @@
         },
         {
           "name": "Red/Gold/Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700",
             "0000ff"
@@ -589,7 +589,7 @@
         },
         {
           "name": "Rose Red/Blue/Green",
-          "hexes": [
+          "hex": [
             "941100",
             "0000ff",
             "008000"

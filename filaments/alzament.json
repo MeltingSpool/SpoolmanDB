@@ -428,7 +428,7 @@
       "colors": [
         {
           "name": "Dual Blue-Pink",
-          "hexes": [
+          "hex": [
             "0047ab",
             "ffc0cb"
           ],
@@ -462,7 +462,7 @@
       "colors": [
         {
           "name": "Dual Black-Gold",
-          "hexes": [
+          "hex": [
             "000000",
             "d4af37"
           ],
@@ -496,7 +496,7 @@
       "colors": [
         {
           "name": "Tri Red-Green-Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000",
             "0000ff"
@@ -531,7 +531,7 @@
       "colors": [
         {
           "name": "Tri Gold-Silver-Copper",
-          "hexes": [
+          "hex": [
             "d4af37",
             "c0c0c0",
             "b87333"

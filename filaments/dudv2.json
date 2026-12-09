@@ -93,7 +93,7 @@
       "colors": [
         {
           "name": "Black+Green",
-          "hexes": [
+          "hex": [
             "000000",
             "008000"
           ],

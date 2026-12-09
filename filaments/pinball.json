@@ -255,7 +255,7 @@
         },
         {
           "name": "Blue/Red",
-          "hexes": [
+          "hex": [
             "0000ff",
             "ff0000"
           ],
@@ -288,7 +288,7 @@
       "colors": [
         {
           "name": "Red / Gold / Purple",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffd700",
             "800080"

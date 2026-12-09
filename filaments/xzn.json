@@ -201,7 +201,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",
@@ -241,7 +241,7 @@
       "colors": [
         {
           "name": "Blue Purple Black",
-          "hexes": [
+          "hex": [
             "0000ff",
             "800080",
             "000000"
@@ -253,7 +253,7 @@
         },
         {
           "name": "Red Blue Green",
-          "hexes": [
+          "hex": [
             "cc0000",
             "0000ff",
             "008000"
@@ -265,7 +265,7 @@
         },
         {
           "name": "Red Gold Purple",
-          "hexes": [
+          "hex": [
             "cc0000",
             "daa520",
             "800080"

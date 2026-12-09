@@ -220,7 +220,7 @@
       "colors": [
         {
           "name": "Transition",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",
@@ -900,7 +900,7 @@
       "colors": [
         {
           "name": "Transition",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",
@@ -1559,7 +1559,7 @@
       "colors": [
         {
           "name": "Transition",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "ffff00",

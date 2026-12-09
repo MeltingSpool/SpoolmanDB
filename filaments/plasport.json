@@ -64,7 +64,7 @@
       "colors": [
         {
           "name": "Red Green Blue",
-          "hexes": [
+          "hex": [
             "c8102e",
             "1f9d55",
             "0057b8"
@@ -73,7 +73,7 @@
         },
         {
           "name": "Chameleon Blue Green Purple Glitter",
-          "hexes": [
+          "hex": [
             "0057b8",
             "1f9d55",
             "6f2da8"

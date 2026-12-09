@@ -206,7 +206,7 @@
       "colors": [
         {
           "name": "BLUE/GREEN",
-          "hexes": [
+          "hex": [
             "0000ff",
             "008000"
           ],

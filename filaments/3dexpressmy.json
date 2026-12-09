@@ -1317,7 +1317,7 @@
         },
         {
           "name": "Metal Rainbow",
-          "hexes": [
+          "hex": [
             "C0C0C0",
             "FF0000",
             "FFFF00",
@@ -1346,7 +1346,7 @@
         },
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFA500",
             "FFFF00",
@@ -1633,7 +1633,7 @@
       "colors": [
         {
           "name": "Blue-Green",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000"
           ],
@@ -1643,7 +1643,7 @@
         },
         {
           "name": "Blue-Rose",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FF66CC"
           ],
@@ -1653,7 +1653,7 @@
         },
         {
           "name": "Gold-Rose",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "FF66CC"
           ],
@@ -1663,7 +1663,7 @@
         },
         {
           "name": "Yellow-Pink",
-          "hexes": [
+          "hex": [
             "FFFF00",
             "FFC0CB"
           ],
@@ -1700,7 +1700,7 @@
       "colors": [
         {
           "name": "Blue + Green + Purple",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000",
             "800080"
@@ -1711,7 +1711,7 @@
         },
         {
           "name": "Blue + Green + Red",
-          "hexes": [
+          "hex": [
             "0000FF",
             "008000",
             "FF0000"
@@ -1722,7 +1722,7 @@
         },
         {
           "name": "Blue + Yellow + Purple",
-          "hexes": [
+          "hex": [
             "0000FF",
             "FFFF00",
             "800080"
@@ -1733,7 +1733,7 @@
         },
         {
           "name": "Pink + Green + Purple",
-          "hexes": [
+          "hex": [
             "FFC0CB",
             "008000",
             "800080"
@@ -1744,7 +1744,7 @@
         },
         {
           "name": "Red + Gold + Green",
-          "hexes": [
+          "hex": [
             "FF0000",
             "D4AF37",
             "008000"
@@ -1755,7 +1755,7 @@
         },
         {
           "name": "Red + Purple + Green",
-          "hexes": [
+          "hex": [
             "FF0000",
             "800080",
             "008000"
@@ -1766,7 +1766,7 @@
         },
         {
           "name": "Yellow + Green + Purple",
-          "hexes": [
+          "hex": [
             "FFFF00",
             "008000",
             "800080"
@@ -1777,7 +1777,7 @@
         },
         {
           "name": "Yellow + Green + Red",
-          "hexes": [
+          "hex": [
             "FFFF00",
             "008000",
             "FF0000"

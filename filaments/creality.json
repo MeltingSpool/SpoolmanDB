@@ -251,7 +251,7 @@
         {
           "name": "Raindow",
           "multi_color_direction": "longitudinal",
-          "hexes": [
+          "hex": [
             "37c597",
             "fdff79",
             "e95f2a",

@@ -458,35 +458,35 @@
       "colors": [
         {
           "name": "Red/Green",
-          "hexes": [
+          "hex": [
             "D32F2F",
             "2E7D32"
           ]
         },
         {
           "name": "Red/Blue",
-          "hexes": [
+          "hex": [
             "D32F2F",
             "1565C0"
           ]
         },
         {
           "name": "Red/Gold",
-          "hexes": [
+          "hex": [
             "D32F2F",
             "D4AF37"
           ]
         },
         {
           "name": "Red/Black",
-          "hexes": [
+          "hex": [
             "D32F2F",
             "1A1A1A"
           ]
         },
         {
           "name": "Blue/Green",
-          "hexes": [
+          "hex": [
             "1565C0",
             "2E7D32"
           ]

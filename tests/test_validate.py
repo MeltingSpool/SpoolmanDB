@@ -50,19 +50,28 @@ def test_check_colors_copies_lint_rules():
 
     errors, warnings = check_colors({
         "colors": [
-            {"name": "Stripe", "hexes": ["ff0001", "00ff01"]},
+            {"name": "Stripe", "hex": ["ff0001", "00ff01"]},
         ]
     })
     assert errors
-    assert "hexes and multi_color_direction must be set together" in errors[0][0]
+    assert "multi-color hex and multi_color_direction must be set together" in errors[0][0]
 
     errors, warnings = check_colors({
         "multi_color_direction": "coaxial",
         "colors": [
-            {"name": "Stripe", "hexes": ["ff0001", "00ff01"]},
+            {"name": "Stripe", "hex": ["ff0001", "00ff01"]},
         ]
     })
     assert not errors
+
+    errors, warnings = check_colors({
+        "multi_color_direction": "coaxial",
+        "colors": [
+            {"name": "Solid", "hex": "ff0001"},
+        ]
+    })
+    assert errors
+    assert "multi-color hex and multi_color_direction must be set together" in errors[0][0]
 
     errors, warnings = check_colors({
         "colors": [

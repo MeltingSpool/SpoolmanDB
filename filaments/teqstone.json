@@ -111,7 +111,7 @@
         {
           "name": "Multicolor",
           "multi_color_direction": "longitudinal",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FF7F00",
             "FFFF00",
@@ -123,7 +123,7 @@
         {
           "name": "Multicolor (Pastel)",
           "multi_color_direction": "longitudinal",
-          "hexes": [
+          "hex": [
             "FFB6C1",
             "FFDAB9",
             "FFFACD",
@@ -162,35 +162,35 @@
       "colors": [
         {
           "name": "Black & Red",
-          "hexes": [
+          "hex": [
             "000000",
             "CC0000"
           ]
         },
         {
           "name": "Blue & Green",
-          "hexes": [
+          "hex": [
             "0047AB",
             "228B22"
           ]
         },
         {
           "name": "Gold & Copper",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "B87333"
           ]
         },
         {
           "name": "Gold & Purple",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "7B2D8E"
           ]
         },
         {
           "name": "Green & Red",
-          "hexes": [
+          "hex": [
             "228B22",
             "CC0000"
           ]
@@ -225,7 +225,7 @@
       "colors": [
         {
           "name": "Blue Green Orange",
-          "hexes": [
+          "hex": [
             "0047AB",
             "228B22",
             "FF6600"
@@ -233,7 +233,7 @@
         },
         {
           "name": "Blue Purple Black",
-          "hexes": [
+          "hex": [
             "0047AB",
             "7B2D8E",
             "000000"
@@ -241,7 +241,7 @@
         },
         {
           "name": "Gold Purple Black",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "7B2D8E",
             "000000"
@@ -249,7 +249,7 @@
         },
         {
           "name": "Gold Purple Red",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "7B2D8E",
             "CC0000"
@@ -257,7 +257,7 @@
         },
         {
           "name": "Gold Silver Copper",
-          "hexes": [
+          "hex": [
             "D4AF37",
             "C0C0C0",
             "B87333"
@@ -265,7 +265,7 @@
         },
         {
           "name": "Red Gold Black",
-          "hexes": [
+          "hex": [
             "CC0000",
             "D4AF37",
             "000000"
@@ -273,7 +273,7 @@
         },
         {
           "name": "Red Green Blue",
-          "hexes": [
+          "hex": [
             "CC0000",
             "228B22",
             "0047AB"

@@ -315,7 +315,7 @@
         },
         {
           "name": "Green-Brown",
-          "hexes": [
+          "hex": [
             "744E10",
             "009639"
           ],
@@ -339,7 +339,7 @@
         },
         {
           "name": "Red-Blue",
-          "hexes": [
+          "hex": [
             "C8102E",
             "0047BB"
           ],

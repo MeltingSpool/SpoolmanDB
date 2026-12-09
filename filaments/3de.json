@@ -1722,7 +1722,7 @@
         },
         {
           "name": "Glowing Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -1775,7 +1775,7 @@
         },
         {
           "name": "Multi Glow Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -1874,7 +1874,7 @@
         },
         {
           "name": "Rainbow Macaron",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -1890,7 +1890,7 @@
         },
         {
           "name": "Rainbow Ocean Wave",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -1906,7 +1906,7 @@
         },
         {
           "name": "Rainbow Paddy Fields",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -1922,7 +1922,7 @@
         },
         {
           "name": "Rainbow Purple Rain",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -1938,7 +1938,7 @@
         },
         {
           "name": "Rainbow Sunrise",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -2116,7 +2116,7 @@
         },
         {
           "name": "Army Green Camouflage",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -2201,7 +2201,7 @@
         },
         {
           "name": "Flourish Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -2242,7 +2242,7 @@
         },
         {
           "name": "Kaki Camouflage",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -2374,7 +2374,7 @@
         },
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -2851,7 +2851,7 @@
         },
         {
           "name": "Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -3003,7 +3003,7 @@
         },
         {
           "name": "Sparkly Rainbow",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ff8800",
             "0000ff"
@@ -3016,7 +3016,7 @@
         },
         {
           "name": "Tricolor Gold, Blue and Fuchsia",
-          "hexes": [
+          "hex": [
             "ffd700",
             "0000ff",
             "808080"
@@ -3029,7 +3029,7 @@
         },
         {
           "name": "Tricolor Gold, Blue and Red",
-          "hexes": [
+          "hex": [
             "ffd700",
             "0000ff",
             "ff0000"
@@ -3042,7 +3042,7 @@
         },
         {
           "name": "Tricolor Gold, Fuchsia and Black",
-          "hexes": [
+          "hex": [
             "ffd700",
             "808080",
             "000000"
@@ -3055,7 +3055,7 @@
         },
         {
           "name": "Tricolor Gold, Green and Blue",
-          "hexes": [
+          "hex": [
             "ffd700",
             "008000",
             "0000ff"
@@ -3068,7 +3068,7 @@
         },
         {
           "name": "Tricolor Gold, Green and Fuchsia",
-          "hexes": [
+          "hex": [
             "ffd700",
             "008000",
             "808080"
@@ -3081,7 +3081,7 @@
         },
         {
           "name": "Tricolor Gold, Green and Pinkish",
-          "hexes": [
+          "hex": [
             "ffd700",
             "008000",
             "808080"
@@ -3094,7 +3094,7 @@
         },
         {
           "name": "Tricolor Gold, Green and Purple",
-          "hexes": [
+          "hex": [
             "ffd700",
             "008000",
             "8031a7"
@@ -3107,7 +3107,7 @@
         },
         {
           "name": "Tricolor Gold, Green and Red",
-          "hexes": [
+          "hex": [
             "ffd700",
             "008000",
             "ff0000"
@@ -3120,7 +3120,7 @@
         },
         {
           "name": "Tricolor Gold, Red and Black",
-          "hexes": [
+          "hex": [
             "ffd700",
             "ff0000",
             "000000"
@@ -3133,7 +3133,7 @@
         },
         {
           "name": "Tricolor Gold, Silver and Copper",
-          "hexes": [
+          "hex": [
             "ffd700",
             "c0c0c0",
             "b87333"
@@ -3146,7 +3146,7 @@
         },
         {
           "name": "Tricolor Red, Green and Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "008000",
             "0000ff"

@@ -59,7 +59,7 @@
         },
         {
           "name": "Rose Red + Sky Blue + Green",
-          "hexes": [
+          "hex": [
             "c15add",
             "008000"
           ],
@@ -133,7 +133,7 @@
         },
         {
           "name": "Rose Red / Sky Blue",
-          "hexes": [
+          "hex": [
             "EE2CC1",
             "00D4F9"
           ],
@@ -166,7 +166,7 @@
       "colors": [
         {
           "name": "Dark Blue + Green",
-          "hexes": [
+          "hex": [
             "000080",
             "008000"
           ],
@@ -178,7 +178,7 @@
         },
         {
           "name": "Red + Black",
-          "hexes": [
+          "hex": [
             "ff0000",
             "000000"
           ],
@@ -186,7 +186,7 @@
         },
         {
           "name": "Rose Red + Yellow + Sky Blue",
-          "hexes": [
+          "hex": [
             "aa5046",
             "ffff00"
           ],
@@ -194,7 +194,7 @@
         },
         {
           "name": "Skyblue/Green",
-          "hexes": [
+          "hex": [
             "107ae5",
             "008000"
           ],
@@ -297,7 +297,7 @@
         },
         {
           "name": "Rose Red/Sky Blue/Green",
-          "hexes": [
+          "hex": [
             "3a88fe",
             "008000"
           ],

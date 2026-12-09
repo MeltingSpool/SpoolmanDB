@@ -1040,7 +1040,7 @@
         },
         {
           "name": "Blue/Green Gradient",
-          "hexes": [
+          "hex": [
             "0000ff",
             "53c7a0"
           ],
@@ -1104,7 +1104,7 @@
         },
         {
           "name": "Red/Yellow/Blue",
-          "hexes": [
+          "hex": [
             "ff0000",
             "ffff00",
             "0000ff"
@@ -1543,7 +1543,7 @@
         },
         {
           "name": "Green / Sky Blue / Rose Red",
-          "hexes": [
+          "hex": [
             "008000",
             "00de71"
           ],
@@ -1551,7 +1551,7 @@
         },
         {
           "name": "Purple/Sky Blue/Yellow",
-          "hexes": [
+          "hex": [
             "800080",
             "ffff00"
           ],

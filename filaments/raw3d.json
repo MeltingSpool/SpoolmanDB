@@ -73,7 +73,7 @@
       "colors": [
         {
           "name": "Rainbow 1",
-          "hexes": [
+          "hex": [
             "FF0000",
             "FFFF00",
             "008000"
@@ -82,7 +82,7 @@
         },
         {
           "name": "Rainbow 2",
-          "hexes": [
+          "hex": [
             "FFA500",
             "0000FF",
             "800080"
@@ -166,7 +166,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "000000",
             "FFFFFF",
             "FF0000"
@@ -194,7 +194,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "000000",
             "FFFFFF",
             "FF0000"
@@ -223,7 +223,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "000000",
             "333333"
           ],
@@ -251,7 +251,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "E0FFE0",
             "FFF5E0"
           ],
@@ -280,7 +280,7 @@
       "colors": [
         {
           "name": "Assorted",
-          "hexes": [
+          "hex": [
             "000000",
             "FFFFFF",
             "808080"

@@ -234,7 +234,7 @@
         },
         {
           "name": "Stardust",
-          "hexes": [
+          "hex": [
             "B46BB4",
             "8F69B8",
             "5692C6"
@@ -352,7 +352,7 @@
         },
         {
           "name": "Easter Egg",
-          "hexes": [
+          "hex": [
             "E6B4BB",
             "64CFE0",
             "D4A69C"
@@ -361,7 +361,7 @@
         },
         {
           "name": "Rainbow Rush",
-          "hexes": [
+          "hex": [
             "9D322A",
             "DD6B42",
             "427A8F"
@@ -706,7 +706,7 @@
         },
         {
           "name": "Rainbow Fusion",
-          "hexes": [
+          "hex": [
             "A0B574",
             "57C8B7",
             "657997"
@@ -833,7 +833,7 @@
         },
         {
           "name": "Stardust",
-          "hexes": [
+          "hex": [
             "B46BB4",
             "8F69B8",
             "5692C6"
@@ -956,7 +956,7 @@
         },
         {
           "name": "Easter Egg",
-          "hexes": [
+          "hex": [
             "E6B4BB",
             "64CFE0",
             "D4A69C"
@@ -965,7 +965,7 @@
         },
         {
           "name": "Rainbow Rush",
-          "hexes": [
+          "hex": [
             "9D322A",
             "DD6B42",
             "427A8F"
@@ -974,7 +974,7 @@
         },
         {
           "name": "Glow in the Dark Rainbow",
-          "hexes": [
+          "hex": [
             "EAAC67",
             "93BD84",
             "DE8D91"
@@ -984,7 +984,7 @@
         },
         {
           "name": "Creamsicle",
-          "hexes": [
+          "hex": [
             "FA9C47",
             "FA9C46"
           ],
@@ -1053,7 +1053,7 @@
         },
         {
           "name": "Rainbow Dolos",
-          "hexes": [
+          "hex": [
             "BEFFFF",
             "7A7BFF"
           ],
@@ -1179,7 +1179,7 @@
         },
         {
           "name": "Blue+Green",
-          "hexes": [
+          "hex": [
             "045A84",
             "06666D"
           ],
@@ -1187,7 +1187,7 @@
         },
         {
           "name": "Blue+Purple",
-          "hexes": [
+          "hex": [
             "164Cb2",
             "50237E"
           ],
@@ -1195,7 +1195,7 @@
         },
         {
           "name": "Gold+Red",
-          "hexes": [
+          "hex": [
             "DF3F22",
             "EF1B3B"
           ],
@@ -1203,7 +1203,7 @@
         },
         {
           "name": "Yellow+Green",
-          "hexes": [
+          "hex": [
             "7FBC29",
             "D7D325"
           ],
@@ -1211,7 +1211,7 @@
         },
         {
           "name": "Rainbow Candy",
-          "hexes": [
+          "hex": [
             "8F8AAC",
             "46A593",
             "E56F7F"
@@ -1220,7 +1220,7 @@
         },
         {
           "name": "Rainbow Silk",
-          "hexes": [
+          "hex": [
             "F26C65",
             "8C7C9C",
             "A0B574"

@@ -101,7 +101,7 @@
         },
         {
           "name": "Pastel Rainbow",
-          "hexes": [
+          "hex": [
             "EBA7B5",
             "F0D58C",
             "A8D6C5",
@@ -302,7 +302,7 @@
       "colors": [
         {
           "name": "Silver Black",
-          "hexes": [
+          "hex": [
             "A9ADB2",
             "1A1A1A"
           ],
@@ -311,7 +311,7 @@
         },
         {
           "name": "Gradient Blue",
-          "hexes": [
+          "hex": [
             "173A65",
             "5FA8D3"
           ],
@@ -320,7 +320,7 @@
         },
         {
           "name": "Lunar Bloom",
-          "hexes": [
+          "hex": [
             "6F4BA6",
             "D98CC2",
             "7DB7D8"
@@ -345,7 +345,7 @@
       "colors": [
         {
           "name": "Purple Gold Magenta",
-          "hexes": [
+          "hex": [
             "754C9E",
             "C6A54A",
             "B63B7A"
@@ -355,7 +355,7 @@
         },
         {
           "name": "Rainbow Mist",
-          "hexes": [
+          "hex": [
             "A9CBE8",
             "F2B9C8",
             "C3A6D8"
@@ -365,7 +365,7 @@
         },
         {
           "name": "Sunbeam Forest",
-          "hexes": [
+          "hex": [
             "E1C630",
             "2E8048",
             "B8753C"
@@ -424,7 +424,7 @@
         },
         {
           "name": "Glowing Macarons",
-          "hexes": [
+          "hex": [
             "EFAFC2",
             "F3D58A",
             "A8D8CE",
@@ -661,7 +661,7 @@
       "colors": [
         {
           "name": "Transparent Gradient",
-          "hexes": [
+          "hex": [
             "DCECEF",
             "A8D8CE",
             "A9CBE8"
@@ -671,7 +671,7 @@
         },
         {
           "name": "Dark Black Green Gradient",
-          "hexes": [
+          "hex": [
             "101510",
             "455C38",
             "1A1A1A"
@@ -680,7 +680,7 @@
         },
         {
           "name": "Summer Coolness",
-          "hexes": [
+          "hex": [
             "A8D8CE",
             "F2B9C8",
             "A9CBE8"
@@ -689,7 +689,7 @@
         },
         {
           "name": "Translucent Mint Green White",
-          "hexes": [
+          "hex": [
             "9BD7C5",
             "F2F2F2"
           ],
@@ -698,7 +698,7 @@
         },
         {
           "name": "Translucent Pink White",
-          "hexes": [
+          "hex": [
             "EFAFC2",
             "F2F2F2"
           ],
@@ -707,7 +707,7 @@
         },
         {
           "name": "Translucent Green",
-          "hexes": [
+          "hex": [
             "4FAD79",
             "A8D8CE"
           ],
@@ -716,7 +716,7 @@
         },
         {
           "name": "Translucent Orange Yellow",
-          "hexes": [
+          "hex": [
             "ED702D",
             "E1C630"
           ],
@@ -725,7 +725,7 @@
         },
         {
           "name": "Translucent Pink",
-          "hexes": [
+          "hex": [
             "E88EAD",
             "F2B9C8"
           ],
@@ -734,7 +734,7 @@
         },
         {
           "name": "Translucent Purple Blue Pink",
-          "hexes": [
+          "hex": [
             "754C9E",
             "2457A6",
             "E88EAD"
@@ -744,7 +744,7 @@
         },
         {
           "name": "Translucent Yellow Green",
-          "hexes": [
+          "hex": [
             "E1C630",
             "2E8048"
           ],
@@ -768,7 +768,7 @@
       "colors": [
         {
           "name": "Aurora Rainbow",
-          "hexes": [
+          "hex": [
             "A9CBE8",
             "C3A6D8",
             "F2B9C8",
@@ -779,7 +779,7 @@
         },
         {
           "name": "Translucent Pastel Rainbow",
-          "hexes": [
+          "hex": [
             "F2B9C8",
             "F3D58A",
             "A8D8CE",
@@ -986,7 +986,7 @@
         },
         {
           "name": "Gradient Red Black",
-          "hexes": [
+          "hex": [
             "C43B3B",
             "1A1A1A"
           ],
@@ -1251,7 +1251,7 @@
         },
         {
           "name": "Purple Gradient",
-          "hexes": [
+          "hex": [
             "4D286D",
             "8E5BB0",
             "D184C2"
