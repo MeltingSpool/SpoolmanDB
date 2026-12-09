@@ -271,7 +271,10 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "808080"
+          "hex": "000000",
+          "sku": [
+            "DR-PLAHS-BLK"
+          ]
         }
       ],
       "country_of_origin": "CN"
