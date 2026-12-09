@@ -243,50 +243,6 @@
       "country_of_origin": "AR"
     },
     {
-      "name": "{color_name}",
-      "material": "TPU-93A",
-      "density": 1.21,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 200,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp": 230,
-      "bed_temp": 65,
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Silver",
-          "hex": "808080"
-        },
-        {
-          "name": "Apple Green",
-          "hex": "74B649"
-        },
-        {
-          "name": "Blue",
-          "hex": "2A4498"
-        },
-        {
-          "name": "Red",
-          "hex": "FF0000"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "country_of_origin": "AR"
-    },
-    {
       "name": "Silk {color_name}",
       "material": "PLA",
       "finish": "glossy",
@@ -907,49 +863,6 @@
       "country_of_origin": "ES",
       "extruder_temp": 210,
       "bed_temp": 60
-    },
-    {
-      "name": "{color_name}",
-      "material": "TPU",
-      "density": 1.25,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "colors": [
-        {
-          "name": "Apple green",
-          "hex": "66A947"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "005BD3"
-        },
-        {
-          "name": "Red",
-          "hex": "F61F1F"
-        },
-        {
-          "name": "Silver",
-          "hex": "808080"
-        },
-        {
-          "name": "White",
-          "hex": "FFFFFF"
-        }
-      ],
-      "country_of_origin": "ES",
-      "extruder_temp": 220,
-      "bed_temp": 45
     }
   ]
 }
