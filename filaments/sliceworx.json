@@ -377,7 +377,10 @@
         },
         {
           "name": "Vault Yellow",
-          "hex": "808080"
+          "hex": "C27C03",
+          "sku": [
+            "FIL021007"
+          ]
         }
       ],
       "finish": "matte",
