@@ -149,7 +149,7 @@
         },
         {
           "name": "Blue",
-          "hex": "808080"
+          "hex": "2339CB"
         },
         {
           "name": "Bronze",
@@ -174,10 +174,6 @@
         {
           "name": "Cloudy White",
           "hex": "f2f2ed"
-        },
-        {
-          "name": "Dark Blue",
-          "hex": "808080"
         },
         {
           "name": "Driftwood",
@@ -298,7 +294,7 @@
         },
         {
           "name": "Violet",
-          "hex": "808080"
+          "hex": "3F1F9D"
         },
         {
           "name": "Wheat",
