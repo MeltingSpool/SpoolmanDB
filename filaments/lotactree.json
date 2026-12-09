@@ -286,35 +286,6 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Silk Rainbow {color_name}",
-      "material": "PLA+",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
-      "colors": [
-        {
-          "name": "Candy",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
       "name": "Silk Triple {color_name}",
       "material": "PLA+",
       "density": 1.24,
