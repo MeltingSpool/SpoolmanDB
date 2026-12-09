@@ -61,9 +61,9 @@
         },
         {
           "name": "Gray",
-          "hex": "808080",
+          "hex": "606C7D",
           "sku": [
-            "EPAX-FPLA175GREY1"
+            "EPAX-FPLA175GRAY1"
           ]
         },
         {
@@ -867,7 +867,10 @@
         },
         {
           "name": "Metallic Gray",
-          "hex": "808080"
+          "hex": "989B9B",
+          "sku": [
+            "EPAX-FPETG175METALGRAY1"
+          ]
         },
         {
           "name": "Metallic Green",
