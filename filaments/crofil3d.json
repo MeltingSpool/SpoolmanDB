@@ -148,7 +148,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "777879",
+          "sku": [
+            "CROFIL-PETG-1KG-GRY"
+          ]
         },
         {
           "name": "Orange",
