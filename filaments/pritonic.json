@@ -115,7 +115,10 @@
       "colors": [
         {
           "name": "Gris",
-          "hex": "808080"
+          "hex": "949693",
+          "sku": [
+            "PRAL03"
+          ]
         },
         {
           "name": "Azul",
