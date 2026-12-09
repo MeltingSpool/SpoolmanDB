@@ -24,7 +24,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "797979",
+          "sku": [
+            "HC-PLA-1KG-GRAY"
+          ]
         },
         {
           "name": "Red",
