@@ -3,8 +3,7 @@
 from enum import StrEnum
 import json
 from pathlib import Path
-from typing import Iterator
-from typing import TypedDict, NotRequired
+from typing import Iterator, NotRequired, TypedDict
 
 
 class SpoolType(StrEnum):
@@ -153,43 +152,41 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
     weights = data["weights"]
     diameters = data["diameters"]
     colors = data["colors"]
-    extruder_temp = data.get("extruder_temp", None)
-    extruder_temp_range = data.get("extruder_temp_range", None)
-    bed_temp = data.get("bed_temp", None)
-    bed_temp_range = data.get("bed_temp_range", None)
-    fill = data.get("fill", None)
-    finish = data.get("finish", None)
-    multi_color_direction = data.get("multi_color_direction", None)
-    pattern = data.get("pattern", None)
+    extruder_temp = data.get("extruder_temp")
+    extruder_temp_range = data.get("extruder_temp_range")
+    bed_temp = data.get("bed_temp")
+    bed_temp_range = data.get("bed_temp_range")
+    fill = data.get("fill")
+    finish = data.get("finish")
+    multi_color_direction = data.get("multi_color_direction")
+    pattern = data.get("pattern")
     translucent = data.get("translucent", False)
     glow = data.get("glow", False)
-    country_of_origin = data.get("country_of_origin", None)
-    sds_url = data.get("sds_url", None)
-    tds_url = data.get("tds_url", None)
+    country_of_origin = data.get("country_of_origin")
+    sds_url = data.get("sds_url")
+    tds_url = data.get("tds_url")
 
     for weight_obj in weights:
         weight = weight_obj["weight"]
-        spool_weight = weight_obj.get("spool_weight", None)
+        spool_weight = weight_obj.get("spool_weight")
         if "is_refill" in weight_obj:
             raise ValueError("is_refill is no longer supported; use spool_type 'refill'")
-        spool_type = normalize_spool_type(weight_obj.get("spool_type", None))
+        spool_type = normalize_spool_type(weight_obj.get("spool_type"))
 
         for diameter in diameters:
             for color_obj in colors:
                 color_name = color_obj["name"]
-                color_display_name = color_obj.get("display_name", None)
-                color_hex = color_obj.get("hex", None)
-                color_hexes = color_obj.get("hexes", None)
-                color_fill = color_obj.get("fill", None)
-                color_finish = color_obj.get("finish", None)
-                color_multi_color_direction = color_obj.get(
-                    "multi_color_direction", None
-                )
-                color_pattern = color_obj.get("pattern", None)
-                color_translucent = color_obj.get("translucent", None)
-                color_glow = color_obj.get("glow", None)
-                color_sku = color_obj.get("sku", None)
-                color_eans = color_obj.get("eans", None)
+                color_display_name = color_obj.get("display_name")
+                color_hex = color_obj.get("hex")
+                color_hexes = color_obj.get("hexes")
+                color_fill = color_obj.get("fill")
+                color_finish = color_obj.get("finish")
+                color_multi_color_direction = color_obj.get("multi_color_direction")
+                color_pattern = color_obj.get("pattern")
+                color_translucent = color_obj.get("translucent")
+                color_glow = color_obj.get("glow")
+                color_sku = color_obj.get("sku")
+                color_eans = color_obj.get("eans")
 
                 if color_fill is None:
                     color_fill = fill
@@ -292,9 +289,11 @@ def compile_filaments():
 
     # Validate that all ids are unique. Find the non-unique ones and print them.
     seen_ids = set()
-    duplicates = [
-        f for f in all_filaments if f["id"] in seen_ids or seen_ids.add(f["id"])
-    ]
+    duplicates = []
+    for filament in all_filaments:
+        if filament["id"] in seen_ids:
+            duplicates.append(filament)
+        seen_ids.add(filament["id"])
     if duplicates:
         print("ERROR: Non-unique filament IDs found:")
         for f in duplicates:

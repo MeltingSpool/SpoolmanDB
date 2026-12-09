@@ -1,9 +1,9 @@
 """Full-catalog duplicate enforcement with exact reviewed exemptions only."""
 
+import json
 from pathlib import Path
 
 from scripts.lib.duplicate_catalog import candidate_groups, catalog_records, confirmed_nonduplicates
-import json
 
 
 def duplicate_review_state(root, rows=None, source_data=None):

@@ -273,7 +273,7 @@ def audit_package_weights(fil: Dict[str, Any], fname: str, mfr: str) -> List[Aud
                             reason=f"Spool tare weight cannot be negative (found {sw}g)",
                         )
                     )
-                elif sw == 0 and not w_obj.get("spool_type") == "refill":
+                elif sw == 0 and w_obj.get("spool_type") != "refill":
                     findings.append(
                         AuditFinding(
                             severity="HIGH",
