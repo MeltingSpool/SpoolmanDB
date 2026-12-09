@@ -185,10 +185,13 @@
         {
           "name": "Dual Gold/Black",
           "hex": [
-            "808080",
+            "D1B05D",
             "000000"
           ],
-          "multi_color_direction": "longitudinal"
+          "multi_color_direction": "longitudinal",
+          "sku": [
+            "AM-012004A-10-01-US"
+          ]
         },
         {
           "name": "Gold to Red",
