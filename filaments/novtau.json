@@ -3909,7 +3909,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "6F7273",
+          "sku": [
+            "TPU-72D-03"
+          ]
         },
         {
           "name": "Light Blue",
