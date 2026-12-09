@@ -59,10 +59,6 @@
         {
           "name": "Gray",
           "hex": "b0b0b0"
-        },
-        {
-          "name": "White",
-          "hex": "808080"
         }
       ],
       "fill": "glass fiber",
@@ -261,10 +257,6 @@
         70
       ],
       "colors": [
-        {
-          "name": "Blue",
-          "hex": "808080"
-        },
         {
           "name": "Grey",
           "hex": "606060"
