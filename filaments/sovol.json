@@ -48,10 +48,6 @@
           "hex": "fdd835"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Orange",
           "hex": "f57c00"
         }
@@ -87,10 +83,6 @@
         {
           "name": "White",
           "hex": "f5f5f5"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"
