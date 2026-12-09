@@ -34,22 +34,6 @@ EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
 
 Then, run `sudo systemctl restart Spoolman`.
 
-### Web-Based Explorer
-
-Not using Spoolman? No problem! Access the complete filament database via the web explorer.
-
-[**Open the Explorer**](https://meltingspool.github.io/SpoolmanDB/#explorer)
-
-![Explorer showing Sunlu PETG 2.0 variants](./explorer.png)
-
-- Search and filter products, colors, materials, codes, and EAN/GTIN values.
-- Compare weights, diameters, spool types, and identifiers.
-- Open variant links or share filtered searches.
-- Follow available TDS/SDS links.
-- Review missing metadata and catalog coverage.
-
-_Completeness indicates available fields only. It does not certify a product or printing profile._
-
 ### Other Programs
 
 If you'd like to access the data programmatically, you can fetch the compiled filaments list via the following URL:
@@ -66,6 +50,19 @@ https://meltingspool.github.io/SpoolmanDB/materials.json
 
 > [!NOTE]
 > The published data is not covered under semantic versioning and properties may change at any time. Compatibility with Spoolman is always guaranteed, but we recommend keeping a local copy of these files with regression tests if properties change.
+
+### Web-Based Explorer
+
+Just want to browse the data? No problem! Access the complete filament database via the web explorer.
+
+[**Open the Explorer**](https://meltingspool.github.io/SpoolmanDB/#explorer)
+
+![Explorer showing Sunlu PETG 2.0 variants](./explorer.png)
+
+- Search and filter products, colors, materials, SKUs, and EAN/GTIN values.
+- Compare weights, diameters, spool types, and identifiers.
+- Open variant links or share filtered searches.
+- Follow available TDS/SDS links.
 
 ## Current snapshot
 
