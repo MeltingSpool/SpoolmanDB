@@ -13,7 +13,13 @@ if str(ROOT) not in sys.path:
 
 from scripts.lib.duplicate_catalog import (candidate_groups, catalog_digest, catalog_records,
                                        confirmed_nonduplicates, git_output, normalize_name)
-import json
+
+
+def valid_source(source):
+    """Manufacturer evidence must be a full commit SHA or an http(s) URL."""
+    if not isinstance(source, str):
+        return False
+    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
 
 
 def brand_filename(brand):
@@ -59,22 +65,12 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
             upstream = (rec["manufacturer"], row["template"]) in upstream_families
             exception = upstream_exceptions.get(row["template"])
             if exception:
-                def valid_source(source):
-                    import re
-                    if not isinstance(source, str):
-                        return False
-                    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
                 if not valid_source(exception.get("source")) or not exception.get("reason"):
                     raise ValueError("upstream-name exception requires manufacturer evidence and reason")
             has_prefix = row["template"].casefold().startswith(rec["manufacturer"].casefold() + " ")
             official = official_names.get(row["template"])
             official_match = False
             if official:
-                def valid_source(source):
-                    import re
-                    if not isinstance(source, str):
-                        return False
-                    return bool(re.fullmatch(r"[0-9a-fA-F]{40}", source) or source.startswith(("http://", "https://")))
                 if not isinstance(official, dict) or not valid_source(official.get("source")) or not isinstance(official.get("name"), str):
                     raise ValueError("official name comparison requires manufacturer source")
                 official_match = official_line_tokens(row["line"], rec["manufacturer"], rec["material"]) == official_line_tokens(official["name"], rec["manufacturer"], rec["material"])

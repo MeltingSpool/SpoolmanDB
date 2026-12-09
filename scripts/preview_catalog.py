@@ -27,7 +27,11 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-from compile_filaments import get_filaments_from_data
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.compile_filaments import get_filaments_from_data
 
 COMMENT_LIMIT = 60000
 PLACEHOLDER = "{color_name}"
@@ -314,10 +318,6 @@ def render(new_entries: list[dict], dupes: list[dict], removed_entries: list[dic
     # Build bullets and apply budget limit
     def format_entry(e: dict) -> str:
         return f"- {e['manufacturer']} - {e['material']} {e['name']} · {describe_spool(e)}"
-
-    # Collect all bullets with their type
-    all_entries = new_entries + removed_entries
-    all_bullets = [(e, True) for e in new_entries] + [(e, False) for e in removed_entries]
 
     # Sort each group separately
     new_entries.sort(key=lambda e: (e["manufacturer"], e["material"], e["name"]))
