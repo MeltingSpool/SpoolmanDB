@@ -511,7 +511,10 @@
         },
         {
           "name": "sky blue",
-          "hex": "808080"
+          "hex": "2EC0F8",
+          "sku": [
+            "DHM00013"
+          ]
         },
         {
           "name": "Snow white",
