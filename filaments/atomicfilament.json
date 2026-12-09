@@ -45,10 +45,6 @@
           "hex": "ff6f00"
         },
         {
-          "name": "Steel Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Translucent Clear",
           "hex": "eaeaea",
           "translucent": true
