@@ -69,7 +69,7 @@
         },
         {
           "name": "Ice Blue",
-          "hex": "808080"
+          "hex": "C8EAF4"
         },
         {
           "name": "Lemon Yellow",
@@ -78,10 +78,6 @@
         {
           "name": "Lilac Purple",
           "hex": "ae96d4"
-        },
-        {
-          "name": "Marina Blue",
-          "hex": "808080"
         },
         {
           "name": "Marine Blue",
@@ -403,7 +399,7 @@
         },
         {
           "name": "turquoise",
-          "hex": "808080"
+          "hex": "21C3C7"
         },
         {
           "name": "White",
