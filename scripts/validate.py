@@ -60,7 +60,6 @@ def squash(text: str) -> str:
 
 
 def check_filament_name(
-    where: str,
     name: str,
     material: str,
     manufacturer: str,
@@ -116,7 +115,6 @@ def check_filament_name(
 
 
 def check_colors(
-    where: str,
     filament: dict,
 ) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
     """Copy the source-color checks used by lint_filaments.py."""
@@ -126,7 +124,6 @@ def check_colors(
 
     for i, color in enumerate(filament.get("colors", [])):
         name = color.get("name", "")
-        cwhere = f"{where} color[{i}]"
 
         if PLACEHOLDER in name:
             errors.append((
@@ -179,7 +176,6 @@ def check_colors(
 
 
 def check_numbers(
-    where: str,
     filament: dict,
 ) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
     """Copy the numeric checks used by lint_filaments.py."""
@@ -290,7 +286,6 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                     "name",
                     where,
                     *check_filament_name(
-                        where,
                         filament["name"],
                         filament["material"],
                         manufacturer,
@@ -301,7 +296,7 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                 if print_findings(
                     "colors",
                     where,
-                    *check_colors(where, filament),
+                    *check_colors(filament),
                 ):
                     all_valid = False
                 # density/weights/diameters are schema-required, so present
@@ -309,7 +304,7 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                 if print_findings(
                     "numbers",
                     where,
-                    *check_numbers(where, filament),
+                    *check_numbers(filament),
                 ):
                     all_valid = False
         except Exception as e:
@@ -392,7 +387,7 @@ def main():
         print(f"ERROR duplicates: {error}", file=sys.stderr)
     if duplicate_errors:
         success = False
-        
+
     compiled_data = ROOT / "filaments.json"
     compiled_schema = ROOT / "filaments.compiled.schema.json"
     if compiled_data.exists():
@@ -404,7 +399,7 @@ def main():
             print("✓ Compiled filaments.json is valid.")
         else:
             success = False
-        
+
     if not success:
         sys.exit(1)
 

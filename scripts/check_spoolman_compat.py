@@ -503,9 +503,6 @@ def matches_annotation(
     return False
 
 
-_matches_annotation = matches_annotation
-
-
 def validate_schema_spool_types(
     schema: dict[str, Any],
     contract: SpoolmanContract,

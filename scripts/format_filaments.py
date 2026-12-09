@@ -47,7 +47,7 @@ def main() -> int:
         for path in failed:
             print(f"{path}: not formatted")
         print("Run python3 scripts/format_filaments.py to format these files.")
-    return failed and 1 or 0
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
