@@ -122,7 +122,10 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "818382",
+          "sku": [
+            "W3DPETGGREY1000"
+          ]
         },
         {
           "name": "Yellow",
@@ -169,10 +172,6 @@
         {
           "name": "White",
           "hex": "ffffff"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "Red",
