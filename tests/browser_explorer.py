@@ -56,18 +56,10 @@ def main():
             page.locator('.filament-card summary').first.focus()
             page.keyboard.press('Enter')
             assert page.locator('.filament-card details').first.get_attribute('open') is not None
-            for route in ['home', 'analytics', 'schema', 'contribute']:
+            for route in ['home', 'analytics', 'contribute']:
                 page.locator(f'.nav-link[href="#{route}"]').click()
                 page.locator('#' + route).wait_for(state='visible')
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-            page.locator('.nav-link[href="#schema"]').click()
-            diagram = page.locator('.schema-container-wrapper')
-            diagram.wait_for(state='visible')
-            diagram.focus()
-            assert diagram.evaluate('(element) => document.activeElement === element')
-            if width == 390:
-                page.keyboard.press('ArrowRight')
-                page.wait_for_function("document.querySelector('.schema-container-wrapper').scrollLeft > 0")
             page.locator('.nav-link[href="#contribute"]').click()
             repository_link = page.locator('#contribute .repo-cta a.button')
             repository_link.wait_for(state='visible')

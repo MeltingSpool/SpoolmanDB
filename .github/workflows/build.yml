@@ -56,8 +56,6 @@ jobs:
         run: node tests/test_display_name.mjs
       - name: Check Explorer untrusted data handling
         run: node tests/test_explorer_security.mjs
-      - name: Check schema viewer
-        run: node tests/test_schema_viewer.mjs
       - name: Compile filaments for browser QA
         run: python scripts/compile_filaments.py
       - name: Run browser Explorer QA tests
@@ -165,9 +163,6 @@ jobs:
       - name: Copy remaining data
         run: |
           cp materials.json public/
-          cp filaments.schema.json public/
-          cp filaments.compiled.schema.json public/
-          cp materials.schema.json public/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

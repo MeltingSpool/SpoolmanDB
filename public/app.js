@@ -4,7 +4,6 @@
     const EXTERNAL_DB_URL = "https://meltingspool.github.io/SpoolmanDB/";
     const MAX_RENDERED_ROWS = 24;
     const searchCache = new WeakMap();
-    const MAX_QUALITY_ROWS = 140;
     const GITHUB_REPO = "https://github.com/MeltingSpool/SpoolmanDB";
     const SOURCE_FINDER_LIMIT = 8;
     const SERVED_FROM_PUBLIC_DIR = window.location.pathname.split("/").includes("public");
@@ -24,34 +23,11 @@
         },
     };
 
-    const SCHEMA_CONFIG = {
-        filament: {
-            title: "Filament source schema",
-            file: "filaments.schema.json",
-            paths: [resourcePath("filaments.schema.json")],
-        },
-        compiledFilament: {
-            title: "Compiled filament schema",
-            file: "filaments.compiled.schema.json",
-            paths: [resourcePath("filaments.compiled.schema.json")],
-        },
-        material: {
-            title: "Material defaults schema",
-            file: "materials.schema.json",
-            paths: [resourcePath("materials.schema.json")],
-        },
-    };
-
     const state = {
         filaments: [],
         materials: [],
         matches: [],
         manufacturerCounts: new Map(),
-        qualityIssues: [],
-        qualityMetrics: null,
-        schemas: {},
-        schemaPaths: {},
-        schemaErrors: {},
         homeCharts: [],
         dashboardMetrics: null,
         homeInitialized: false,
@@ -76,26 +52,12 @@
         resultsSummary: document.querySelector("#results-summary"),
         activeFilters: document.querySelector("#active-filters"),
         resultsBody: document.querySelector("#results-body"),
-        qualitySummary: document.querySelector("#quality-summary"),
-        qualityFilter: document.querySelector("#quality-filter"),
-        qualityMeta: document.querySelector("#quality-meta"),
-        qualityIssuesBody: document.querySelector("#quality-issues-body"),
-        schemaChoice: document.querySelector("#schema-choice"),
-        schemaStatus: document.querySelector("#schema-status"),
-        schemaSummary: document.querySelector("#schema-summary"),
-        schemaFieldsBody: document.querySelector("#schema-fields-body"),
-        schemaOpenLink: document.querySelector("#schema-open-link"),
-        schemaCopyUrl: document.querySelector("#schema-copy-url"),
         contributorSourceInput: document.querySelector("#contributor-source-input"),
         contributorSourceResults: document.querySelector("#contributor-source-results"),
         navLinks: document.querySelectorAll(".nav-link"),
-        heroSection: document.querySelector(".hero"),
-        statsGrid: document.querySelector(".stats-grid"),
         homeSection: document.querySelector("#home"),
         analyticsSection: document.querySelector("#analytics"),
         explorerSection: document.querySelector("#explorer"),
-        qualitySection: document.querySelector("#quality"),
-        schemaSection: document.querySelector("#schema"),
         contributeSection: document.querySelector("#contribute"),
         chartKnowledge: document.querySelector("#knowledge-graph-chart"),
         chartMaterial: document.querySelector("#material-composition-chart"),
@@ -103,21 +65,19 @@
         chartSpool: document.querySelector("#spool-type-chart"),
         chartCoverage: document.querySelector("#database-coverage-chart"),
         chartColor: document.querySelector("#color-spectrum-chart"),
-        dbSchemaSection: document.querySelector("#db-schema"),
     };
 
     document.addEventListener("DOMContentLoaded", init);
 
     function handleRouting() {
         const hash = (window.location.hash || "#home").split("?")[0];
-        const validHashes = ["#home", "#analytics", "#explorer", "#schema", "#contribute"];
+        const validHashes = ["#home", "#analytics", "#explorer", "#contribute"];
         const activeHash = validHashes.includes(hash) ? hash : "#home";
 
         const sections = {
             "#home": elements.homeSection,
             "#analytics": elements.analyticsSection,
             "#explorer": elements.explorerSection,
-            "#schema": elements.schemaSection,
             "#contribute": elements.contributeSection
         };
 
@@ -149,8 +109,6 @@
             } else {
                 resizeHomeCharts();
             }
-        } else if (activeHash === "#schema") {
-            window.setTimeout(updateSchemaLines, 50);
         }
 
         window.scrollTo(0, 0);
@@ -172,17 +130,12 @@
             resizeTimeout = setTimeout(function () {
                 if (window.location.hash === "#analytics") {
                     resizeHomeCharts();
-                } else if (window.location.hash === "#schema") {
-                    updateSchemaLines();
                 }
             }, 100);
         });
 
         bindCopyButtons();
-        bindQualityDashboard();
-        bindSchemaViewer();
         bindContributorHelper();
-        bindSchemaInteractions();
         let searchTimer;
         elements.filters.addEventListener("submit", event => event.preventDefault());
         elements.filters.addEventListener("input", function (event) {
@@ -215,8 +168,6 @@
             renderFilteredResults(false);
             buildManufacturerIndex();
             renderContributorSourceFinder();
-            computeAndRenderQuality();
-            loadSchemas();
 
             buildDashboardMetrics();
             handleRouting();
@@ -227,9 +178,7 @@
             elements.resultsBody.replaceChildren(emptyRow("Data failed to load: " + error.message));
             document.querySelector("#catalog-cards").textContent = "The catalog could not load. Check your connection and reload this page.";
             elements.resultsSummary.textContent = "Catalog unavailable";
-            renderQualityError("Data failed to load: " + error.message);
             renderContributorSourceFinder("Data not loaded. Serve this page through GitHub Pages or a local web server.");
-            loadSchemas();
         }
     }
 
@@ -916,16 +865,6 @@
         });
     }
 
-    function disposeHomeCharts() {
-        state.homeCharts.forEach((chart) => {
-            if (chart) {
-                chart.dispose();
-            }
-        });
-        state.homeCharts = [];
-        state.homeInitialized = false;
-    }
-
     async function fetchJson(paths) {
         const errors = [];
 
@@ -936,27 +875,6 @@
                     throw new Error(path + " returned HTTP " + response.status);
                 }
                 return response.json();
-            } catch (error) {
-                errors.push(error.message);
-            }
-        }
-
-        throw new Error(errors.join("; "));
-    }
-
-    async function fetchJsonWithPath(paths) {
-        const errors = [];
-
-        for (const path of paths) {
-            try {
-                const response = await fetch(path, { cache: "no-store" });
-                if (!response.ok) {
-                    throw new Error(path + " returned HTTP " + response.status);
-                }
-                return {
-                    data: await response.json(),
-                    path,
-                };
             } catch (error) {
                 errors.push(error.message);
             }
@@ -1459,560 +1377,6 @@
         return new Intl.NumberFormat("en-US").format(value);
     }
 
-    function bindQualityDashboard() {
-        if (!elements.qualityFilter) {
-            return;
-        }
-
-        elements.qualityFilter.addEventListener("change", renderQualityIssues);
-    }
-
-    function computeAndRenderQuality() {
-        const materialSet = new Set(state.materials.map((item) => item.material).filter(Boolean));
-        const idCounts = new Map();
-        const issueRecords = new Map();
-        const metrics = {
-            total: state.filaments.length,
-            actionable: 0,
-            duplicateIds: 0,
-            unknownMaterials: 0,
-            invalidColors: 0,
-            missingSize: 0,
-            missingTemps: 0,
-            missingProductIds: 0,
-            multicolor: 0,
-            tempCoverage: 0,
-            productIdCoverage: 0,
-        };
-
-        state.filaments.forEach(function (item) {
-            if (!item.id) {
-                return;
-            }
-            idCounts.set(item.id, (idCounts.get(item.id) || 0) + 1);
-        });
-
-        state.qualityIssues = [];
-        state.filaments.forEach(function (item) {
-            if (item.id && idCounts.get(item.id) > 1) {
-                addQualityIssue(item, "duplicate-id", "ID appears " + idCounts.get(item.id) + " times.");
-            }
-            if (item.material && !materialSet.has(item.material)) {
-                addQualityIssue(item, "unknown-material", "No shared material default is published for this material.");
-            }
-            if (!hasValidColor(item)) {
-                addQualityIssue(item, "invalid-color", "Missing or invalid color hex data.");
-            }
-            if (!isPositiveNumber(item.weight) || !isPositiveNumber(item.diameter)) {
-                addQualityIssue(item, "missing-size", "Weight or diameter is missing or not positive.");
-            }
-            if (!hasTemperatureData(item)) {
-                addQualityIssue(item, "missing-temp", "Extruder or bed temperature data is missing.");
-            }
-            if (!hasProductIds(item)) {
-                addQualityIssue(item, "missing-product-id", "No product code (SKU) or EAN is published for this variant.");
-            }
-            if (Array.isArray(item.color_hexes) && item.color_hexes.length > 0) {
-                addQualityIssue(item, "multicolor", "Multi-color row. Verify color order and direction from source evidence.");
-            }
-        });
-
-        state.qualityIssues.forEach(function (issue) {
-            const categoryKey = issue.category + "::" + issue.id;
-            if (!issueRecords.has(categoryKey)) {
-                issueRecords.set(categoryKey, true);
-                if (issue.category === "duplicate-id") {
-                    metrics.duplicateIds += 1;
-                } else if (issue.category === "unknown-material") {
-                    metrics.unknownMaterials += 1;
-                } else if (issue.category === "invalid-color") {
-                    metrics.invalidColors += 1;
-                } else if (issue.category === "missing-size") {
-                    metrics.missingSize += 1;
-                } else if (issue.category === "missing-temp") {
-                    metrics.missingTemps += 1;
-                } else if (issue.category === "missing-product-id") {
-                    metrics.missingProductIds += 1;
-                } else if (issue.category === "multicolor") {
-                    metrics.multicolor += 1;
-                }
-            }
-        });
-
-        metrics.actionable = state.qualityIssues.filter(function (issue) {
-            return issue.severity !== "Info";
-        }).length;
-        metrics.tempCoverage = percentLabel(
-            state.filaments.filter(hasTemperatureData).length,
-            metrics.total
-        );
-        metrics.productIdCoverage = percentLabel(
-            state.filaments.filter(hasProductIds).length,
-            metrics.total
-        );
-
-        state.qualityMetrics = metrics;
-        renderQualitySummary();
-        renderQualityIssues();
-    }
-
-    function addQualityIssue(item, category, detail) {
-        state.qualityIssues.push({
-            category,
-            severity: qualitySeverity(category),
-            id: item.id || "-",
-            manufacturer: item.manufacturer || "-",
-            name: item.name || "Unnamed filament",
-            detail,
-        });
-    }
-
-    function renderQualitySummary() {
-        if (!elements.qualitySummary || !state.qualityMetrics) {
-            return;
-        }
-
-        const metrics = state.qualityMetrics;
-        const status = metrics.actionable === 0 ? "Ready" : formatNumber(metrics.actionable);
-        const statusLabel = metrics.actionable === 0 ? "No actionable issues" : "Actionable issues";
-        const cards = [
-            ["Quality status", status, statusLabel],
-            ["No defaults", formatNumber(metrics.unknownMaterials), "Not in materials.json"],
-            ["Invalid colors", formatNumber(metrics.invalidColors), "Missing or invalid hex"],
-            ["Temp coverage", metrics.tempCoverage, "Extruder and bed data"],
-            ["Rows with product IDs", metrics.productIdCoverage, "Product ID coverage"],
-            ["Multi-color rows", formatNumber(metrics.multicolor), "Informational review signal"],
-        ];
-
-        elements.qualitySummary.replaceChildren(renderMetricCards(cards));
-    }
-
-    function renderQualityIssues() {
-        if (!elements.qualityIssuesBody || !elements.qualityMeta) {
-            return;
-        }
-
-        const filter = elements.qualityFilter ? elements.qualityFilter.value : "actionable";
-        const filtered = filterQualityIssues(filter);
-        const visible = filtered.slice(0, MAX_QUALITY_ROWS);
-        const fragment = document.createDocumentFragment();
-
-        if (visible.length === 0) {
-            fragment.appendChild(emptyQualityRow("No matching quality signals for this filter."));
-        } else {
-            visible.forEach(function (issue) {
-                fragment.appendChild(renderQualityRow(issue));
-            });
-        }
-
-        elements.qualityIssuesBody.replaceChildren(fragment);
-        elements.qualityMeta.textContent =
-            "Showing " + formatNumber(visible.length) + " of " + formatNumber(filtered.length) + " " + qualityFilterLabel(filter) + ".";
-    }
-
-    function filterQualityIssues(filter) {
-        if (filter === "all") {
-            return state.qualityIssues;
-        }
-        if (filter === "actionable") {
-            return state.qualityIssues.filter(function (issue) {
-                return issue.severity !== "Info";
-            });
-        }
-        return state.qualityIssues.filter(function (issue) {
-            return issue.category === filter;
-        });
-    }
-
-    function renderQualityRow(issue) {
-        const row = document.createElement("tr");
-        row.appendChild(cell(severityTag(issue.severity)));
-        row.appendChild(textCell(qualityCategoryLabel(issue.category)));
-
-        const filament = document.createElement("td");
-        const name = document.createElement("div");
-        name.className = "filament-name";
-        name.textContent = issue.manufacturer + " / " + issue.name;
-        const id = document.createElement("div");
-        id.className = "muted";
-        id.textContent = issue.id;
-        filament.append(name, id);
-        row.appendChild(filament);
-
-        row.appendChild(textCell(issue.detail));
-        return row;
-    }
-
-    function severityTag(severity) {
-        const span = document.createElement("span");
-        span.className = "tag severity-" + severity.toLowerCase();
-        span.textContent = severity;
-        return span;
-    }
-
-    function emptyQualityRow(message) {
-        const row = document.createElement("tr");
-        const td = document.createElement("td");
-        td.colSpan = 4;
-        td.textContent = message;
-        row.appendChild(td);
-        return row;
-    }
-
-    function renderQualityError(message) {
-        if (elements.qualitySummary) {
-            elements.qualitySummary.replaceChildren(renderMetricCards([["Quality status", "Error", "Data not available"]]));
-        }
-        if (elements.qualityIssuesBody) {
-            elements.qualityIssuesBody.replaceChildren(emptyQualityRow(message));
-        }
-        if (elements.qualityMeta) {
-            elements.qualityMeta.textContent = "Quality checks could not run.";
-        }
-    }
-
-    function qualitySeverity(category) {
-        if (category === "duplicate-id" || category === "invalid-color") {
-            return "Critical";
-        }
-        if (category === "missing-size") {
-            return "Warning";
-        }
-        return "Info";
-    }
-
-    function qualityCategoryLabel(category) {
-        const labels = {
-            "duplicate-id": "Duplicate ID",
-            "unknown-material": "No material default",
-            "invalid-color": "Invalid color",
-            "missing-size": "Missing size data",
-            "missing-temp": "Missing temperatures",
-            "missing-product-id": "Missing product IDs",
-            multicolor: "Multi-color row",
-        };
-        return labels[category] || category;
-    }
-
-    function qualityFilterLabel(filter) {
-        if (filter === "all") {
-            return "tracked signals";
-        }
-        if (filter === "actionable") {
-            return "actionable issues";
-        }
-        return qualityCategoryLabel(filter).toLowerCase() + " signals";
-    }
-
-    function hasValidColor(item) {
-        if (item.color_hex) {
-            return isHex(item.color_hex);
-        }
-        if (Array.isArray(item.color_hexes) && item.color_hexes.length > 0) {
-            return item.color_hexes.every(isHex);
-        }
-        return false;
-    }
-
-    function hasTemperatureData(item) {
-        return Boolean(item.extruder_temp || validRange(item.extruder_temp_range)) &&
-            Boolean(item.bed_temp || validRange(item.bed_temp_range));
-    }
-
-    function validRange(value) {
-        return Array.isArray(value) && value.length === 2 && value.every(function (item) {
-            return item !== undefined && item !== null && item !== "";
-        });
-    }
-
-    function isPositiveNumber(value) {
-        return typeof value === "number" && value > 0;
-    }
-
-    function percentLabel(count, total) {
-        if (!total) {
-            return "0%";
-        }
-        const rounded = Math.round((count / total) * 100);
-        if (rounded === 0 && count > 0) {
-            return "<1%";
-        }
-        return rounded + "%";
-    }
-
-    async function loadSchemas() {
-        if (!elements.schemaChoice) {
-            return;
-        }
-
-        setSchemaStatus("Loading schemas...");
-        await Promise.all(Object.entries(SCHEMA_CONFIG).map(async function ([kind, config]) {
-            delete state.schemas[kind];
-            delete state.schemaErrors[kind];
-            try {
-                const result = await fetchJsonWithPath(config.paths);
-                state.schemas[kind] = result.data;
-                state.schemaPaths[kind] = result.path;
-            } catch (error) {
-                state.schemaErrors[kind] = "Could not load " + config.file + ": " + error.message;
-            }
-        }));
-        renderSchemaViewer();
-    }
-
-    function bindSchemaViewer() {
-        if (!elements.schemaChoice) {
-            return;
-        }
-
-        elements.schemaChoice.addEventListener("change", renderSchemaViewer);
-        updateSchemaLinks();
-    }
-
-    function renderSchemaViewer() {
-        const kind = elements.schemaChoice ? elements.schemaChoice.value : "filament";
-        const schema = state.schemas[kind];
-        updateSchemaLinks();
-
-        if (!schema) {
-            const error = state.schemaErrors[kind];
-            setSchemaStatus(error || "Loading " + SCHEMA_CONFIG[kind].title + "...", Boolean(error));
-            renderSchemaError(error || "Schema is still loading.", error ? "Unavailable" : "Loading");
-            return;
-        }
-
-        const fields = collectSchemaFields(schema);
-        renderSchemaSummary(schema, fields);
-        renderSchemaFields(fields);
-        setSchemaStatus(SCHEMA_CONFIG[kind].title + " loaded from " + (state.schemaPaths[kind] || SCHEMA_CONFIG[kind].file) + ".");
-    }
-
-    function updateSchemaLinks() {
-        if (!elements.schemaChoice) {
-            return;
-        }
-        const kind = elements.schemaChoice.value;
-        const config = SCHEMA_CONFIG[kind];
-        const path = state.schemaPaths[kind] || config.file;
-        const url = new URL(path, window.location.href).href;
-
-        if (elements.schemaOpenLink) {
-            elements.schemaOpenLink.href = path;
-            elements.schemaOpenLink.textContent = "Open " + config.file;
-        }
-        if (elements.schemaCopyUrl) {
-            elements.schemaCopyUrl.textContent = url;
-        }
-    }
-
-    function renderSchemaSummary(schema, fields) {
-        if (!elements.schemaSummary) {
-            return;
-        }
-
-        const topLevelProperties = topLevelPropertyCount(schema);
-        const requiredFields = fields.filter(function (field) {
-            return field.required;
-        }).length;
-        const cards = [
-            ["Root type", schemaTypeName(schema), "Schema root"],
-            ["Top properties", formatNumber(topLevelProperties), "Immediate fields"],
-            ["Required fields", formatNumber(requiredFields), "Across nested objects"],
-            ["Field rows", formatNumber(fields.length), "Rendered paths"],
-        ];
-        elements.schemaSummary.replaceChildren(renderMetricCards(cards));
-    }
-
-    function renderSchemaFields(fields) {
-        if (!elements.schemaFieldsBody) {
-            return;
-        }
-
-        const visible = fields.slice(0, 120);
-        const fragment = document.createDocumentFragment();
-
-        if (visible.length === 0) {
-            fragment.appendChild(emptySchemaRow("No schema fields found."));
-        } else {
-            visible.forEach(function (field) {
-                const row = document.createElement("tr");
-                row.appendChild(schemaCell(field.path, "schema-path"));
-                row.appendChild(cell(schemaRequiredTag(field.required)));
-                row.appendChild(schemaCell(field.type, "schema-type"));
-                row.appendChild(schemaCell(field.note || "-", "schema-note-cell"));
-                fragment.appendChild(row);
-            });
-        }
-
-        elements.schemaFieldsBody.replaceChildren(fragment);
-    }
-
-    function collectSchemaFields(schema) {
-        const fields = [];
-        walkSchemaNode(schema, "", false, fields, new Set());
-        return fields.filter(function (field) {
-            return field.path;
-        });
-    }
-
-    function walkSchemaNode(node, path, required, fields, seen) {
-        if (!node || typeof node !== "object") {
-            return;
-        }
-
-        const seenKey = path + "::" + schemaTypeName(node);
-        if (seen.has(seenKey)) {
-            return;
-        }
-        seen.add(seenKey);
-
-        if (path && !(path.endsWith("[]") && node.properties)) {
-            fields.push({
-                path,
-                required,
-                type: describeSchemaNode(node),
-                note: node.$comment || "",
-            });
-        }
-
-        if (node.type === "array" && node.items) {
-            walkSchemaNode(node.items, path ? path + "[]" : "[]", false, fields, seen);
-            return;
-        }
-
-        if (!node.properties) {
-            return;
-        }
-
-        const requiredSet = new Set(Array.isArray(node.required) ? node.required : []);
-        Object.keys(node.properties).forEach(function (name) {
-            walkSchemaNode(node.properties[name], path ? path + "." + name : name, requiredSet.has(name), fields, seen);
-        });
-    }
-
-    function describeSchemaNode(node) {
-        const parts = [];
-        parts.push(schemaTypeName(node));
-
-        if (Array.isArray(node.enum)) {
-            parts.push("enum: " + node.enum.map(function (value) {
-                return value === null ? "null" : String(value);
-            }).join(", "));
-        }
-        if (node.oneOf) {
-            parts.push("oneOf " + node.oneOf.length + " variants");
-        }
-        if (node.pattern) {
-            parts.push("pattern " + node.pattern);
-        }
-        if (node.format) {
-            parts.push("format " + node.format);
-        }
-        if (node.minItems !== undefined) {
-            parts.push("minItems " + node.minItems);
-        }
-        if (node.maxItems !== undefined) {
-            parts.push("maxItems " + node.maxItems);
-        }
-        if (node.uniqueItems) {
-            parts.push("unique");
-        }
-        if (node.minimum !== undefined) {
-            parts.push("min " + node.minimum);
-        }
-        if (node.exclusiveMinimum !== undefined) {
-            parts.push("exclusiveMin " + node.exclusiveMinimum);
-        }
-
-        return parts.join(" / ");
-    }
-
-    function schemaTypeName(node) {
-        if (Array.isArray(node.type)) {
-            return node.type.join(" | ");
-        }
-        if (node.type) {
-            if (node.type === "array" && node.items) {
-                return "array of " + schemaTypeName(node.items);
-            }
-            return node.type;
-        }
-        if (node.enum) {
-            return "enum";
-        }
-        if (node.oneOf) {
-            return "oneOf";
-        }
-        return "schema";
-    }
-
-    function topLevelPropertyCount(schema) {
-        if (schema.properties) {
-            return Object.keys(schema.properties).length;
-        }
-        if (schema.items && schema.items.properties) {
-            return Object.keys(schema.items.properties).length;
-        }
-        return 0;
-    }
-
-    function schemaCell(text, className) {
-        const td = document.createElement("td");
-        td.className = className;
-        td.textContent = text || "-";
-        return td;
-    }
-
-    function schemaRequiredTag(required) {
-        const span = document.createElement("span");
-        span.className = required ? "tag tag-orange" : "tag";
-        span.textContent = required ? "Required" : "Optional";
-        return span;
-    }
-
-    function emptySchemaRow(message) {
-        const row = document.createElement("tr");
-        const td = document.createElement("td");
-        td.colSpan = 4;
-        td.textContent = message;
-        row.appendChild(td);
-        return row;
-    }
-
-    function renderSchemaError(message, status = "Unavailable") {
-        if (elements.schemaSummary) {
-            elements.schemaSummary.replaceChildren(renderMetricCards([["Schema status", status, "Selected schema"]]));
-        }
-        if (elements.schemaFieldsBody) {
-            elements.schemaFieldsBody.replaceChildren(emptySchemaRow(message));
-        }
-    }
-
-    function setSchemaStatus(message, isError) {
-        if (!elements.schemaStatus) {
-            return;
-        }
-        elements.schemaStatus.textContent = message;
-        elements.schemaStatus.classList.toggle("status-text-error", Boolean(isError));
-    }
-
-    function renderMetricCards(cards) {
-        const fragment = document.createDocumentFragment();
-        cards.forEach(function (card) {
-            const article = document.createElement("article");
-            article.className = "stat-card";
-            const label = document.createElement("span");
-            label.textContent = card[0];
-            const value = document.createElement("strong");
-            value.textContent = card[1];
-            const detail = document.createElement("small");
-            detail.textContent = card[2];
-            article.append(label, value, detail);
-            fragment.appendChild(article);
-        });
-        return fragment;
-    }
-
     function bindContributorHelper() {
         if (!elements.contributorSourceInput) {
             return;
@@ -2181,151 +1545,5 @@
         if (!copied) {
             throw new Error("Copy command failed");
         }
-    }
-
-    function updateSchemaLines() {
-        const canvas = document.querySelector("#schema-canvas");
-        const svg = document.querySelector("#schema-svg");
-        if (!canvas || !svg) return;
-
-        const rectCanvas = canvas.getBoundingClientRect();
-        if (rectCanvas.width === 0 || rectCanvas.height === 0) return;
-
-        // Clear existing paths (except defs/markers)
-        const paths = svg.querySelectorAll("path:not([id])");
-        paths.forEach(p => p.remove());
-
-        const connections = [
-            { fromId: "row-mfg-pk", toId: "row-fil-mfg-fk", fromDir: "right", toDir: "left" },
-            { fromId: "row-mat-pk", toId: "row-fil-mat-fk", fromDir: "right", toDir: "left" },
-            { fromId: "row-dia-pk", toId: "row-fil-dia-fk", fromDir: "left", toDir: "right" },
-            { fromId: "row-col-pk", toId: "row-fil-col-fk", fromDir: "left", toDir: "right" },
-            { fromId: "row-weight-pk", toId: "row-fil-weight-fk", fromDir: "left", toDir: "right" },
-            { fromId: "row-spool-pk", toId: "row-weight-spool-fk", fromDir: "right", toDir: "left" }
-        ];
-
-        connections.forEach((conn) => {
-            const fromEl = document.getElementById(conn.fromId);
-            const toEl = document.getElementById(conn.toId);
-            if (!fromEl || !toEl) return;
-
-            const rectFrom = fromEl.getBoundingClientRect();
-            const rectTo = toEl.getBoundingClientRect();
-
-            let x1 = 0, y1 = 0, x2 = 0, y2 = 0;
-
-            if (conn.fromDir === "right") {
-                x1 = rectFrom.right - rectCanvas.left;
-            } else {
-                x1 = rectFrom.left - rectCanvas.left;
-            }
-            y1 = (rectFrom.top + rectFrom.bottom) / 2 - rectCanvas.top;
-
-            if (conn.toDir === "right") {
-                x2 = rectTo.right - rectCanvas.left;
-            } else {
-                x2 = rectTo.left - rectCanvas.left;
-            }
-            y2 = (rectTo.top + rectTo.bottom) / 2 - rectCanvas.top;
-
-            const dx = Math.abs(x2 - x1) * 0.4;
-            const cpx1 = conn.fromDir === "right" ? x1 + dx : x1 - dx;
-            const cpx2 = conn.toDir === "right" ? x2 + dx : x2 - dx;
-
-            const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-            path.setAttribute("d", `M ${x1} ${y1} C ${cpx1} ${y1}, ${cpx2} ${y2}, ${x2} ${y2}`);
-            path.setAttribute("fill", "none");
-            path.setAttribute("stroke", "var(--orange-dark)");
-            path.setAttribute("stroke-width", "2");
-            path.setAttribute("marker-end", "url(#arrow)");
-            path.setAttribute("data-from", conn.fromId);
-            path.setAttribute("data-to", conn.toId);
-
-            svg.appendChild(path);
-        });
-    }
-
-    function bindSchemaInteractions() {
-        const rows = document.querySelectorAll(".db-table-row");
-        const cards = document.querySelectorAll(".db-table-card");
-
-        cards.forEach((card) => {
-            card.addEventListener("mouseenter", () => {
-                const tableId = card.id;
-                const svg = document.querySelector("#schema-svg");
-                if (!svg) return;
-                const paths = svg.querySelectorAll("path");
-                paths.forEach((path) => {
-                    const fromId = path.getAttribute("data-from");
-                    const toId = path.getAttribute("data-to");
-                    if (!fromId || !toId) return;
-
-                    const fromRow = document.getElementById(fromId);
-                    const toRow = document.getElementById(toId);
-                    if ((fromRow && fromRow.closest(".db-table-card").id === tableId) ||
-                        (toRow && toRow.closest(".db-table-card").id === tableId)) {
-                        path.setAttribute("stroke", "var(--orange)");
-                        path.setAttribute("stroke-width", "3.5");
-                        path.style.filter = "drop-shadow(0 0 4px rgba(245, 158, 11, 0.6))";
-                    } else {
-                        path.setAttribute("stroke", "rgba(255, 255, 255, 0.06)");
-                    }
-                });
-            });
-
-            card.addEventListener("mouseleave", () => {
-                const svg = document.querySelector("#schema-svg");
-                if (!svg) return;
-                const paths = svg.querySelectorAll("path");
-                paths.forEach((path) => {
-                    path.setAttribute("stroke", "var(--orange-dark)");
-                    path.setAttribute("stroke-width", "2");
-                    path.style.filter = "none";
-                });
-            });
-        });
-
-        rows.forEach((row) => {
-            row.addEventListener("mouseenter", () => {
-                const rowId = row.id;
-                const svg = document.querySelector("#schema-svg");
-                if (!svg) return;
-                const paths = svg.querySelectorAll("path");
-                paths.forEach((path) => {
-                    const fromId = path.getAttribute("data-from");
-                    const toId = path.getAttribute("data-to");
-                    if (fromId === rowId || toId === rowId) {
-                        path.setAttribute("stroke", "var(--orange)");
-                        path.setAttribute("stroke-width", "4");
-                        path.style.filter = "drop-shadow(0 0 6px rgba(245, 158, 11, 0.8))";
-
-                        const fromEl = document.getElementById(fromId);
-                        const toEl = document.getElementById(toId);
-                        if (fromEl) fromEl.classList.add("row-highlight");
-                        if (toEl) toEl.classList.add("row-highlight");
-                    } else {
-                        path.setAttribute("stroke", "rgba(255, 255, 255, 0.04)");
-                    }
-                });
-            });
-
-            row.addEventListener("mouseleave", () => {
-                const svg = document.querySelector("#schema-svg");
-                if (!svg) return;
-                const paths = svg.querySelectorAll("path");
-                paths.forEach((path) => {
-                    path.setAttribute("stroke", "var(--orange-dark)");
-                    path.setAttribute("stroke-width", "2");
-                    path.style.filter = "none";
-
-                    const fromId = path.getAttribute("data-from");
-                    const toId = path.getAttribute("data-to");
-                    const fromEl = document.getElementById(fromId);
-                    const toEl = document.getElementById(toId);
-                    if (fromEl) fromEl.classList.remove("row-highlight");
-                    if (toEl) toEl.classList.remove("row-highlight");
-                });
-            });
-        });
     }
 })();
