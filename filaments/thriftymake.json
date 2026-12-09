@@ -29,7 +29,10 @@
         },
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "8A8A8A",
+          "sku": [
+            "M5ML2378"
+          ]
         },
         {
           "name": "White",
@@ -123,7 +126,10 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "666666",
+          "sku": [
+            "MAQUJD0D"
+          ]
         }
       ],
       "country_of_origin": "US"
