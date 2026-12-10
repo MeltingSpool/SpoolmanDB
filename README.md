@@ -90,9 +90,9 @@ Counts in this block are generated from the current repository state. Run `pytho
 | Source weight metadata | Entries |
 | --- | ---: |
 | `spool_type: plastic` | 7,954 |
-| `spool_type: cardboard` | 2,574 |
+| `spool_type: cardboard` | 2,573 |
 | `spool_type: metal` | 0 |
-| `spool_type: refill` | 284 |
+| `spool_type: refill` | 285 |
 | `spool_type` undefined | 306 |
 <!-- readme-snapshot:end -->
 <!-- prettier-ignore-end -->

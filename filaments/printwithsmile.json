@@ -11334,18 +11334,18 @@
       "fill": "wood"
     },
     {
-      "name": "REFILL {color_name}",
-      "material": "PLA",
-      "density": 1.24,
+      "name": "{color_name}",
+      "material": "ASA",
+      "density": 1.05,
       "weights": [
         {
           "weight": 850,
-          "spool_type": "cardboard"
+          "spool_type": "refill"
         }
       ],
       "diameters": [1.75],
       "extruder_temp_range": [220, 250],
-      "bed_temp_range": [60, 65],
+      "bed_temp_range": [80, 120],
       "country_of_origin": "CZ",
       "colors": [
         {
