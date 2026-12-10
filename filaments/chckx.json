@@ -470,7 +470,7 @@
         },
         {
           "name": "Red/Pink/Purple",
-          "hex": ["ff0000", "808080", "800080"],
+          "hex": ["ff0000", "D062AC", "800080"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -501,7 +501,7 @@
         },
         {
           "name": "Green/Purple/Copper",
-          "hex": ["008000", "800080", "808080"],
+          "hex": ["008000", "800080", "91735A"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -520,7 +520,7 @@
         },
         {
           "name": "White/Blue/Green",
-          "hex": ["808080", "0000ff", "008000"],
+          "hex": ["C4D6CF", "0000ff", "008000"],
           "multi_color_direction": "longitudinal"
         },
         {
