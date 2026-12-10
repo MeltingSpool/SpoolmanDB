@@ -1,372 +1,656 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="Search SpoolmanDB filament and material data for 3D printing."
+        />
+        <title>SpoolmanDB Explorer</title>
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css" />
+        <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+        <script src="display-name.js" defer></script>
+        <script src="app.js" defer></script>
+    </head>
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Search SpoolmanDB filament and material data for 3D printing.">
-    <title>SpoolmanDB Explorer</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
-    <script src="display-name.js" defer></script>
-    <script src="app.js" defer></script>
-</head>
+    <body>
+        <a class="skip-link" href="#main-content">Skip to content</a>
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="#home" aria-label="SpoolmanDB home">
+                    <img alt="" src="favicon.svg" class="logo" />
+                    <span>MeltingSpool's SpoolmanDB</span>
+                </a>
 
-<body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-        <div class="header-inner">
-            <a class="brand" href="#home" aria-label="SpoolmanDB home">
-                <img alt="" src="favicon.svg" class="logo">
-                <span>MeltingSpool's SpoolmanDB</span>
-            </a>
+                <nav class="top-links" aria-label="Primary">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#explorer" class="nav-link">Explorer</a>
+                    <a href="#analytics" class="nav-link">Analytics</a>
+                    <a href="#contribute" class="nav-link">Contribute</a>
+                </nav>
+            </div>
+        </header>
 
-            <nav class="top-links" aria-label="Primary">
-                <a href="#home" class="nav-link">Home</a>
-                <a href="#explorer" class="nav-link">Explorer</a>
-                <a href="#analytics" class="nav-link">Analytics</a>
-                <a href="#contribute" class="nav-link">Contribute</a>
-            </nav>
-        </div>
-    </header>
+        <main id="main-content" tabindex="-1">
+            <section class="page-section home-page" id="home">
+                <header class="home-hero" aria-labelledby="page-title">
+                    <div class="catalog-intro">
+                        <h1 id="page-title">MeltingSpool's SpoolmanDB</h1>
+                        <p>
+                            An independent, community-maintained filament
+                            database for Spoolman. Search by color, material or
+                            product code, or connect your Spoolman server to
+                            this database.
+                        </p>
+                        <div class="hero-actions">
+                            <a
+                                class="button button-primary button-large"
+                                href="#explorer"
+                                >Browse filaments</a
+                            >
+                            <button
+                                class="button button-ghost button-large"
+                                type="button"
+                                data-copy="#external-url"
+                            >
+                                <span
+                                    class="material-symbols-outlined"
+                                    aria-hidden="true"
+                                    >content_copy</span
+                                >
+                                Copy URL for Spoolman
+                            </button>
+                        </div>
+                    </div>
+                    <div class="status-panel" aria-live="polite">
+                        <p id="load-status">
+                            Loading filament and material data...
+                        </p>
+                    </div>
+                    <figure class="sample-book" id="sample-book" hidden>
+                        <figcaption></figcaption>
+                        <ul
+                            id="sample-colors"
+                            aria-label="Sample colors from the catalog"
+                        ></ul>
+                    </figure>
+                    <code id="external-url" class="copy-source"
+                        >https://meltingspool.github.io/SpoolmanDB/</code
+                    >
+                </header>
 
-    <main id="main-content" tabindex="-1">
-        <section class="page-section home-page" id="home">
-            <header class="home-hero" aria-labelledby="page-title">
-                <div class="catalog-intro">
-                <h1 id="page-title">MeltingSpool's SpoolmanDB</h1>
-                <p>
-                    An independent, community-maintained filament database for Spoolman.
-                    Search by color, material or product code, or connect your Spoolman server to this database.
-                </p>
-                <div class="hero-actions">
-                    <a class="button button-primary button-large" href="#explorer">Browse filaments</a>
-                    <button class="button button-ghost button-large" type="button" data-copy="#external-url">
-                        <span class="material-symbols-outlined" aria-hidden="true">content_copy</span>
-                        Copy URL for Spoolman
-                    </button>
-                </div>
-                </div>
-                <div class="status-panel" aria-live="polite">
-                    <p id="load-status">Loading filament and material data...</p>
-                </div>
-                <figure class="sample-book" id="sample-book" hidden>
-                    <figcaption></figcaption>
-                    <ul id="sample-colors" aria-label="Sample colors from the catalog"></ul>
-                </figure>
-                <code id="external-url" class="copy-source">https://meltingspool.github.io/SpoolmanDB/</code>
-            </header>
+                <section class="stats-grid" aria-label="Database snapshot">
+                    <article class="stat-card">
+                        <span>Total variants</span>
+                        <strong id="stat-filaments">-</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Manufacturers</span>
+                        <strong id="stat-manufacturers">-</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Materials used / defined</span>
+                        <strong id="stat-materials">-</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Multi-color rows</span>
+                        <strong id="stat-multicolor">-</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Variants with product IDs</span>
+                        <strong id="stat-product-ids">-</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Variants with TDS or SDS</span>
+                        <strong id="stat-documents">-</strong>
+                    </article>
+                </section>
 
-            <section class="stats-grid" aria-label="Database snapshot">
-                <article class="stat-card">
-                    <span>Total variants</span>
-                    <strong id="stat-filaments">-</strong>
-                </article>
-                <article class="stat-card">
-                    <span>Manufacturers</span>
-                    <strong id="stat-manufacturers">-</strong>
-                </article>
-                <article class="stat-card">
-                    <span>Materials used / defined</span>
-                    <strong id="stat-materials">-</strong>
-                </article>
-                <article class="stat-card">
-                    <span>Multi-color rows</span>
-                    <strong id="stat-multicolor">-</strong>
-                </article>
-                <article class="stat-card">
-                    <span>Variants with product IDs</span>
-                    <strong id="stat-product-ids">-</strong>
-                </article>
-                <article class="stat-card">
-                    <span>Variants with TDS or SDS</span>
-                    <strong id="stat-documents">-</strong>
-                </article>
+                <section
+                    class="resource-section"
+                    aria-labelledby="resources-title"
+                >
+                    <div class="section-title">
+                        <h2 id="resources-title">Quick Resources</h2>
+                    </div>
+
+                    <div class="resource-grid">
+                        <a
+                            class="resource-card resource-card-wide"
+                            href="#explorer"
+                        >
+                            <span
+                                class="resource-icon material-symbols-outlined"
+                                aria-hidden="true"
+                                >explore</span
+                            >
+                            <strong>Open Explorer</strong>
+                            <span
+                                >Browse the full catalog with advanced filters
+                                for diameter, weight, and color variants.</span
+                            >
+                            <em
+                                >Launch Catalog
+                                <span
+                                    class="material-symbols-outlined"
+                                    aria-hidden="true"
+                                    >arrow_forward</span
+                                ></em
+                            >
+                        </a>
+                        <a class="resource-card" href="filaments.json" download>
+                            <span
+                                class="resource-icon material-symbols-outlined"
+                                aria-hidden="true"
+                                >description</span
+                            >
+                            <strong>filaments.json</strong>
+                            <span
+                                >Compiled variants with public IDs, dimensions
+                                and available SKUs/identifiers.</span
+                            >
+                            <em
+                                >Download
+                                <span
+                                    class="material-symbols-outlined"
+                                    aria-hidden="true"
+                                    >download</span
+                                ></em
+                            >
+                        </a>
+                        <a class="resource-card" href="materials.json" download>
+                            <span
+                                class="resource-icon material-symbols-outlined"
+                                aria-hidden="true"
+                                >hub</span
+                            >
+                            <strong>materials.json</strong>
+                            <span
+                                >Standard material properties and density
+                                data.</span
+                            >
+                            <em
+                                >Download
+                                <span
+                                    class="material-symbols-outlined"
+                                    aria-hidden="true"
+                                    >download</span
+                                ></em
+                            >
+                        </a>
+                    </div>
+
+                    <div class="support-strip">
+                        <div>
+                            <h3>Support community efforts</h3>
+                            <p>
+                                Missing a manufacturer? Found an error in a
+                                material density? Learn how to submit a Pull
+                                Request to our GitHub repository.
+                            </p>
+                        </div>
+                        <a class="button button-light" href="#contribute">
+                            <span
+                                class="material-symbols-outlined"
+                                aria-hidden="true"
+                                >volunteer_activism</span
+                            >
+                            How to contribute
+                        </a>
+                    </div>
+                </section>
             </section>
 
-            <section class="resource-section" aria-labelledby="resources-title">
-                <div class="section-title">
-                    <h2 id="resources-title">Quick Resources</h2>
-                </div>
-
-                <div class="resource-grid">
-                    <a class="resource-card resource-card-wide" href="#explorer">
-                        <span class="resource-icon material-symbols-outlined" aria-hidden="true">explore</span>
-                        <strong>Open Explorer</strong>
-                        <span>Browse the full catalog with advanced filters for diameter, weight, and color variants.</span>
-                        <em>Launch Catalog <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></em>
-                    </a>
-                    <a class="resource-card" href="filaments.json" download>
-                        <span class="resource-icon material-symbols-outlined" aria-hidden="true">description</span>
-                        <strong>filaments.json</strong>
-                        <span>Compiled variants with public IDs, dimensions and available SKUs/identifiers.</span>
-                        <em>Download <span class="material-symbols-outlined" aria-hidden="true">download</span></em>
-                    </a>
-                    <a class="resource-card" href="materials.json" download>
-                        <span class="resource-icon material-symbols-outlined" aria-hidden="true">hub</span>
-                        <strong>materials.json</strong>
-                        <span>Standard material properties and density data.</span>
-                        <em>Download <span class="material-symbols-outlined" aria-hidden="true">download</span></em>
-                    </a>
-                </div>
-
-                <div class="support-strip">
+            <section
+                class="page-section analytics-page"
+                id="analytics"
+                aria-labelledby="analytics-title"
+            >
+                <div class="page-heading split-heading">
                     <div>
-                        <h3>Support community efforts</h3>
-                        <p>Missing a manufacturer? Found an error in a material density? Learn how to submit a Pull Request to our GitHub repository.</p>
+                        <h1 id="analytics-title">Analytics</h1>
+                        <p>
+                            View the analytics of the filaments cataloged in the
+                            database.
+                        </p>
                     </div>
-                    <a class="button button-light" href="#contribute">
-                        <span class="material-symbols-outlined" aria-hidden="true">volunteer_activism</span>
-                        How to contribute
-                    </a>
                 </div>
+
+                <div class="analytics-grid">
+                    <article class="chart-card">
+                        <div class="card-heading">
+                            <h2>Database Coverage</h2>
+                            <span>Metadata completeness</span>
+                        </div>
+                        <div
+                            id="database-coverage-chart"
+                            class="echart-panel"
+                        ></div>
+                    </article>
+                    <article class="chart-card">
+                        <div class="card-heading">
+                            <h2>Material Mix</h2>
+                            <span>Catalog composition</span>
+                        </div>
+                        <div
+                            id="material-composition-chart"
+                            class="echart-panel"
+                        ></div>
+                    </article>
+                    <article class="chart-card">
+                        <div class="card-heading">
+                            <h2>Filament Variants Documented</h2>
+                            <span>Highest variant counts</span>
+                        </div>
+                        <div
+                            id="top-manufacturers-chart"
+                            class="echart-panel"
+                        ></div>
+                    </article>
+                    <article class="chart-card chart-card-wide">
+                        <div class="card-heading">
+                            <h2>Color Spectrum Map</h2>
+                            <span>HSL cluster distribution</span>
+                        </div>
+                        <div
+                            id="color-spectrum-chart"
+                            class="echart-panel echart-medium"
+                        ></div>
+                    </article>
+                    <article class="chart-card">
+                        <div class="card-heading">
+                            <h2>Packaging Distribution</h2>
+                            <span>Packaging adoption</span>
+                        </div>
+                        <div id="spool-type-chart" class="echart-panel"></div>
+                    </article>
+                    <article class="chart-card chart-card-wide">
+                        <div class="card-heading">
+                            <h2>Database Knowledge Vault</h2>
+                            <span>Live catalog graph</span>
+                        </div>
+                        <div
+                            id="knowledge-graph-chart"
+                            class="echart-panel echart-large"
+                        ></div>
+                    </article>
+                </div>
+
+                <section class="insight-callout">
+                    <div class="callout-icon">
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >auto_awesome</span
+                        >
+                    </div>
+                    <div>
+                        <h2>Spoolman Static Index</h2>
+                        <p>
+                            Based on the compiled Spoolman-compatible catalog,
+                            these charts summarize real community data from the
+                            published JSON files.
+                        </p>
+                    </div>
+                    <a class="button button-light" href="#explorer"
+                        >Inspect rows</a
+                    >
+                </section>
             </section>
-        </section>
 
-        <section class="page-section analytics-page" id="analytics" aria-labelledby="analytics-title">
-            <div class="page-heading split-heading">
-                <div>
-                    <h1 id="analytics-title">Analytics</h1>
-                    <p>View the analytics of the filaments cataloged in the database.</p>
-                </div>
-            </div>
+            <section
+                class="page-section explorer-page"
+                id="explorer"
+                aria-labelledby="explorer-title"
+            >
+                <div class="page-heading split-heading">
+                    <div>
+                        <span class="eyebrow">THE COMMUNITY CATALOG</span>
+                        <h1 id="explorer-title">Find your next filament.</h1>
+                        <p>
+                            Search a brand, material or color. Check the details
+                            before adding it to your shelf.
+                        </p>
+                    </div>
 
-            <div class="analytics-grid">
-                <article class="chart-card">
-                    <div class="card-heading">
-                        <h2>Database Coverage</h2>
-                        <span>Metadata completeness</span>
-                    </div>
-                    <div id="database-coverage-chart" class="echart-panel"></div>
-                </article>
-                <article class="chart-card">
-                    <div class="card-heading">
-                        <h2>Material Mix</h2>
-                        <span>Catalog composition</span>
-                    </div>
-                    <div id="material-composition-chart" class="echart-panel"></div>
-                </article>
-                <article class="chart-card">
-                    <div class="card-heading">
-                        <h2>Filament Variants Documented</h2>
-                        <span>Highest variant counts</span>
-                    </div>
-                    <div id="top-manufacturers-chart" class="echart-panel"></div>
-                </article>
-                <article class="chart-card chart-card-wide">
-                    <div class="card-heading">
-                        <h2>Color Spectrum Map</h2>
-                        <span>HSL cluster distribution</span>
-                    </div>
-                    <div id="color-spectrum-chart" class="echart-panel echart-medium"></div>
-                </article>
-                <article class="chart-card">
-                    <div class="card-heading">
-                        <h2>Packaging Distribution</h2>
-                        <span>Packaging adoption</span>
-                    </div>
-                    <div id="spool-type-chart" class="echart-panel"></div>
-                </article>
-                <article class="chart-card chart-card-wide">
-                    <div class="card-heading">
-                        <h2>Database Knowledge Vault</h2>
-                        <span>Live catalog graph</span>
-                    </div>
-                    <div id="knowledge-graph-chart" class="echart-panel echart-large"></div>
-                </article>
-            </div>
-
-
-            <section class="insight-callout">
-                <div class="callout-icon">
-                    <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
-                </div>
-                <div>
-                    <h2>Spoolman Static Index</h2>
-                    <p>Based on the compiled Spoolman-compatible catalog, these charts summarize real community data from the published JSON files.</p>
-                </div>
-                <a class="button button-light" href="#explorer">Inspect rows</a>
-            </section>
-        </section>
-
-        <section class="page-section explorer-page" id="explorer" aria-labelledby="explorer-title">
-            <div class="page-heading split-heading">
-                <div>
-                    <span class="eyebrow">THE COMMUNITY CATALOG</span>
-                    <h1 id="explorer-title">Find your next filament.</h1>
-                    <p>Search a brand, material or color. Check the details before adding it to your shelf.</p>
+                    <form class="filter-rail" id="filters">
+                        <label class="search-field">
+                            <span>Search</span>
+                            <input
+                                id="search"
+                                type="search"
+                                placeholder="Try Sunlu, PETG, blue or a product code…"
+                                autocomplete="off"
+                            />
+                        </label>
+                        <label>
+                            <span>Manufacturer</span>
+                            <select id="manufacturer-filter">
+                                <option value="">All Manufacturers</option>
+                            </select>
+                        </label>
+                        <label>
+                            <span>Material</span>
+                            <select id="material-filter">
+                                <option value="">All Materials</option>
+                            </select>
+                        </label>
+                        <label>
+                            <span>Diameter</span>
+                            <select id="diameter-filter">
+                                <option value="">All Diameters</option>
+                            </select>
+                        </label>
+                        <label>
+                            <span>Packaging</span>
+                            <select id="spool-filter">
+                                <option value="">All Packaging</option>
+                            </select>
+                        </label>
+                        <button
+                            class="icon-button"
+                            type="reset"
+                            aria-label="Reset filters"
+                        >
+                            <span
+                                class="material-symbols-outlined"
+                                aria-hidden="true"
+                                >refresh</span
+                            >
+                        </button>
+                    </form>
                 </div>
 
-                <form class="filter-rail" id="filters">
-                    <label class="search-field">
-                        <span>Search</span>
-                        <input id="search" type="search" placeholder="Try Sunlu, PETG, blue or a product code…" autocomplete="off">
-                    </label>
-                    <label>
-                        <span>Manufacturer</span>
-                        <select id="manufacturer-filter">
-                            <option value="">All Manufacturers</option>
-                        </select>
-                    </label>
-                    <label>
-                        <span>Material</span>
-                        <select id="material-filter">
-                            <option value="">All Materials</option>
-                        </select>
-                    </label>
-                    <label>
-                        <span>Diameter</span>
-                        <select id="diameter-filter">
-                            <option value="">All Diameters</option>
-                        </select>
-                    </label>
-                    <label>
-                        <span>Packaging</span>
-                        <select id="spool-filter">
-                            <option value="">All Packaging</option>
-                        </select>
-                    </label>
-                    <button class="icon-button" type="reset" aria-label="Reset filters">
-                        <span class="material-symbols-outlined" aria-hidden="true">refresh</span>
+                <p class="active-filter-line" id="active-filters">
+                    No filters applied.
+                </p>
+                <div class="catalog-toolbar">
+                    <p id="results-summary" role="status" aria-live="polite">
+                        Waiting for data...
+                    </p>
+                    <div class="catalog-actions" aria-label="Catalog view">
+                        <button
+                            type="button"
+                            class="button button-ghost"
+                            id="view-cards"
+                            aria-pressed="true"
+                        >
+                            Cards
+                        </button>
+                        <button
+                            type="button"
+                            class="button button-ghost"
+                            id="view-table"
+                            aria-pressed="false"
+                        >
+                            Table
+                        </button>
+                        <button
+                            type="button"
+                            class="button button-ghost"
+                            id="share-search"
+                        >
+                            Copy search link
+                        </button>
+                    </div>
+                </div>
+                <div
+                    id="catalog-cards"
+                    class="catalog-grid"
+                    aria-label="Filament catalog"
+                ></div>
+
+                <div class="table-card" id="catalog-table" hidden>
+                    <div class="table-wrap" tabindex="0">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Color</th>
+                                    <th scope="col">Manufacturer</th>
+                                    <th scope="col">Filament Name</th>
+                                    <th scope="col">Material</th>
+                                    <th scope="col">Diameter</th>
+                                    <th scope="col">Weight</th>
+                                    <th scope="col">Packaging</th>
+                                    <th scope="col">Temps</th>
+                                    <th scope="col">TDS</th>
+                                </tr>
+                            </thead>
+                            <tbody id="results-body">
+                                <tr>
+                                    <td colspan="9">Loading...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <nav class="catalog-pagination" aria-label="Catalog pages">
+                    <button
+                        class="button button-ghost"
+                        id="previous-page"
+                        type="button"
+                        disabled
+                    >
+                        Previous page
                     </button>
-                </form>
-            </div>
+                    <span id="page-status">Page 1</span>
+                    <button
+                        class="button button-ghost"
+                        id="next-page"
+                        type="button"
+                        disabled
+                    >
+                        Next page
+                    </button>
+                </nav>
 
-            <p class="active-filter-line" id="active-filters">No filters applied.</p>
-            <div class="catalog-toolbar">
-                <p id="results-summary" role="status" aria-live="polite">Waiting for data...</p>
-                <div class="catalog-actions" aria-label="Catalog view">
-                    <button type="button" class="button button-ghost" id="view-cards" aria-pressed="true">Cards</button>
-                    <button type="button" class="button button-ghost" id="view-table" aria-pressed="false">Table</button>
-                    <button type="button" class="button button-ghost" id="share-search">Copy search link</button>
-                </div>
-            </div>
-            <div id="catalog-cards" class="catalog-grid" aria-label="Filament catalog"></div>
-
-            <div class="table-card" id="catalog-table" hidden>
-                <div class="table-wrap" tabindex="0">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th scope="col">Color</th>
-                                <th scope="col">Manufacturer</th>
-                                <th scope="col">Filament Name</th>
-                                <th scope="col">Material</th>
-                                <th scope="col">Diameter</th>
-                                <th scope="col">Weight</th>
-                                <th scope="col">Packaging</th>
-                                <th scope="col">Temps</th>
-                                <th scope="col">TDS</th>
-                            </tr>
-                        </thead>
-                        <tbody id="results-body">
-                            <tr>
-                                <td colspan="9">Loading...</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-            <nav class="catalog-pagination" aria-label="Catalog pages">
-                <button class="button button-ghost" id="previous-page" type="button" disabled>Previous page</button>
-                <span id="page-status">Page 1</span>
-                <button class="button button-ghost" id="next-page" type="button" disabled>Next page</button>
-            </nav>
-
-            <section class="insight-callout">
-                <div class="callout-icon">
-                    <span class="material-symbols-outlined" aria-hidden="true">database</span>
-                </div>
-                <div>
-                    <h2>SpoolmanDB Static Index</h2>
-                    <p>Copy the database URL, set EXTERNAL_DB_URL in your Spoolman server configuration, then restart your service. This website cannot change your server settings.</p>
-                </div>
-                <button class="button button-light" type="button" data-copy="#external-url">Copy setup URL</button>
-            </section>
-        </section>
-
-        <section class="page-section contribute-page" id="contribute" aria-labelledby="contribute-title">
-            <header class="contribute-hero">
-                <span class="hero-badge">Grow the Filament Registry</span>
-                <h1 id="contribute-title">Grow the Filament Registry</h1>
-                <p>SpoolmanDB thrives on technical precision and shared knowledge. Help thousands of makers by contributing accurate data for filament materials and brands.</p>
-            </header>
-
-            <section class="repo-cta">
-                <div class="github-mark" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" role="img">
-                        <path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                    </svg>
-                </div>
-                <div>
-                    <h2>Official Repository</h2>
-                    <p>Access the raw JSON database and start contributing through GitHub.</p>
-                </div>
-                <a class="button button-light" href="https://github.com/MeltingSpool/SpoolmanDB" target="_blank" rel="noopener noreferrer">
-                    Open Repository
-                    <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
-                </a>
+                <section class="insight-callout">
+                    <div class="callout-icon">
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >database</span
+                        >
+                    </div>
+                    <div>
+                        <h2>SpoolmanDB Static Index</h2>
+                        <p>
+                            Copy the database URL, set EXTERNAL_DB_URL in your
+                            Spoolman server configuration, then restart your
+                            service. This website cannot change your server
+                            settings.
+                        </p>
+                    </div>
+                    <button
+                        class="button button-light"
+                        type="button"
+                        data-copy="#external-url"
+                    >
+                        Copy setup URL
+                    </button>
+                </section>
             </section>
 
-            <section class="source-finder-panel" aria-labelledby="contributing-guide-title">
-                <div class="callout-icon">
-                    <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
-                </div>
-                <div>
-                    <h2 id="contributing-guide-title">Contributing guide</h2>
-                    <p>Read the full setup instructions, data rules, validation commands, and pull request checklist in the repository's contribution guide.</p>
-                    <a class="button button-primary" href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">
-                        Read CONTRIBUTING.md
-                        <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
+            <section
+                class="page-section contribute-page"
+                id="contribute"
+                aria-labelledby="contribute-title"
+            >
+                <header class="contribute-hero">
+                    <span class="hero-badge">Grow the Filament Registry</span>
+                    <h1 id="contribute-title">Grow the Filament Registry</h1>
+                    <p>
+                        SpoolmanDB thrives on technical precision and shared
+                        knowledge. Help thousands of makers by contributing
+                        accurate data for filament materials and brands.
+                    </p>
+                </header>
+
+                <section class="repo-cta">
+                    <div class="github-mark" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" role="img">
+                            <path
+                                fill="currentColor"
+                                d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"
+                            />
+                        </svg>
+                    </div>
+                    <div>
+                        <h2>Official Repository</h2>
+                        <p>
+                            Access the raw JSON database and start contributing
+                            through GitHub.
+                        </p>
+                    </div>
+                    <a
+                        class="button button-light"
+                        href="https://github.com/MeltingSpool/SpoolmanDB"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Open Repository
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >open_in_new</span
+                        >
                     </a>
-                </div>
+                </section>
+
+                <section
+                    class="source-finder-panel"
+                    aria-labelledby="contributing-guide-title"
+                >
+                    <div class="callout-icon">
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >menu_book</span
+                        >
+                    </div>
+                    <div>
+                        <h2 id="contributing-guide-title">
+                            Contributing guide
+                        </h2>
+                        <p>
+                            Read the full setup instructions, data rules,
+                            validation commands, and pull request checklist in
+                            the repository's contribution guide.
+                        </p>
+                        <a
+                            class="button button-primary"
+                            href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/CONTRIBUTING.md"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Read CONTRIBUTING.md
+                            <span
+                                class="material-symbols-outlined"
+                                aria-hidden="true"
+                                >open_in_new</span
+                            >
+                        </a>
+                    </div>
+                </section>
+
+                <section class="source-finder-panel">
+                    <div class="callout-icon">
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >manage_search</span
+                        >
+                    </div>
+                    <div>
+                        <h2>Source finder</h2>
+                        <p>
+                            Need to find specific filament details? Search the
+                            loaded catalog by manufacturer and jump into
+                            repository code search.
+                        </p>
+                        <label class="source-search">
+                            <span>Manufacturer</span>
+                            <input
+                                id="contributor-source-input"
+                                type="search"
+                                placeholder="Bambu, Polymaker, eSUN..."
+                                autocomplete="off"
+                            />
+                        </label>
+                        <ul
+                            id="contributor-source-results"
+                            class="source-results"
+                            aria-live="polite"
+                        >
+                            <li class="source-empty">
+                                Type a manufacturer name to see matches.
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="help-actions" aria-label="Help links">
+                    <span>Need Help?</span>
+                    <a
+                        class="button button-ghost"
+                        href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/README.md"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >menu_book</span
+                        >
+                        README
+                    </a>
+                    <a
+                        class="button button-ghost"
+                        href="https://github.com/MeltingSpool/SpoolmanDB/issues/new"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span
+                            class="material-symbols-outlined"
+                            aria-hidden="true"
+                            >forum</span
+                        >
+                        Open issue
+                    </a>
+                </section>
             </section>
+        </main>
 
-            <section class="source-finder-panel">
-                <div class="callout-icon">
-                    <span class="material-symbols-outlined" aria-hidden="true">manage_search</span>
-                </div>
-                <div>
-                    <h2>Source finder</h2>
-                    <p>Need to find specific filament details? Search the loaded catalog by manufacturer and jump into repository code search.</p>
-                    <label class="source-search">
-                        <span>Manufacturer</span>
-                        <input id="contributor-source-input" type="search" placeholder="Bambu, Polymaker, eSUN..." autocomplete="off">
-                    </label>
-                    <ul id="contributor-source-results" class="source-results" aria-live="polite">
-                        <li class="source-empty">Type a manufacturer name to see matches.</li>
-                    </ul>
-                </div>
-            </section>
-
-            <section class="help-actions" aria-label="Help links">
-                <span>Need Help?</span>
-                <a class="button button-ghost" href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/README.md" target="_blank" rel="noopener noreferrer">
-                    <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
-                    README
-                </a>
-                <a class="button button-ghost" href="https://github.com/MeltingSpool/SpoolmanDB/issues/new" target="_blank" rel="noopener noreferrer">
-                    <span class="material-symbols-outlined" aria-hidden="true">forum</span>
-                    Open issue
-                </a>
-            </section>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div>
-            <strong>MeltingSpool's SpoolmanDB</strong>
-            <p>This community-maintained database keeps the public JSON contract stable for Spoolman users.</p>
-        </div>
-        <div>
-            <a href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
-            <a href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
-        </div>
-    </footer>
-</body>
-
+        <footer class="site-footer">
+            <div>
+                <strong>MeltingSpool's SpoolmanDB</strong>
+                <p>
+                    This community-maintained database keeps the public JSON
+                    contract stable for Spoolman users.
+                </p>
+            </div>
+            <div>
+                <a
+                    href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/README.md"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >README</a
+                >
+                <a
+                    href="https://github.com/MeltingSpool/SpoolmanDB/blob/main/LICENSE"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >License</a
+                >
+            </div>
+        </footer>
+    </body>
 </html>

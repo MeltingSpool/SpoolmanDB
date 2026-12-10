@@ -6,9 +6,15 @@
     const searchCache = new WeakMap();
     const GITHUB_REPO = "https://github.com/MeltingSpool/SpoolmanDB";
     const SOURCE_FINDER_LIMIT = 8;
-    const SERVED_FROM_PUBLIC_DIR = window.location.pathname.split("/").includes("public");
-    const resourcePath = (file) => SERVED_FROM_PUBLIC_DIR ? "../" + file : file;
-    const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    const SERVED_FROM_PUBLIC_DIR = window.location.pathname
+        .split("/")
+        .includes("public");
+    const resourcePath = (file) =>
+        SERVED_FROM_PUBLIC_DIR ? "../" + file : file;
+    const cssVar = (name) =>
+        getComputedStyle(document.documentElement)
+            .getPropertyValue(name)
+            .trim();
     const displayNameApi = window.SpoolmanDisplayName || {
         getDisplayName: function (item) {
             return item && item.name ? item.name : "";
@@ -18,8 +24,15 @@
         },
         getSpoolValue: function (item) {
             if (item && item.is_refill === true) return "refill";
-            const spoolType = item && item.spool_type && String(item.spool_type).toLowerCase();
-            if (!spoolType || ["null", "none", "unknow", "unknown"].includes(spoolType)) return "none";
+            const spoolType =
+                item &&
+                item.spool_type &&
+                String(item.spool_type).toLowerCase();
+            if (
+                !spoolType ||
+                ["null", "none", "unknow", "unknown"].includes(spoolType)
+            )
+                return "none";
             return spoolType;
         },
     };
@@ -54,8 +67,12 @@
         resultsSummary: document.querySelector("#results-summary"),
         activeFilters: document.querySelector("#active-filters"),
         resultsBody: document.querySelector("#results-body"),
-        contributorSourceInput: document.querySelector("#contributor-source-input"),
-        contributorSourceResults: document.querySelector("#contributor-source-results"),
+        contributorSourceInput: document.querySelector(
+            "#contributor-source-input",
+        ),
+        contributorSourceResults: document.querySelector(
+            "#contributor-source-results",
+        ),
         navLinks: document.querySelectorAll(".nav-link"),
         homeSection: document.querySelector("#home"),
         analyticsSection: document.querySelector("#analytics"),
@@ -80,7 +97,7 @@
             "#home": elements.homeSection,
             "#analytics": elements.analyticsSection,
             "#explorer": elements.explorerSection,
-            "#contribute": elements.contributeSection
+            "#contribute": elements.contributeSection,
         };
 
         Object.entries(sections).forEach(([id, sectionEl]) => {
@@ -89,7 +106,11 @@
             }
         });
 
-        if (activeHash === "#home" && state.filaments.length && !state.statsAnimated) {
+        if (
+            activeHash === "#home" &&
+            state.filaments.length &&
+            !state.statsAnimated
+        ) {
             playStatsCountUp();
         }
 
@@ -125,7 +146,9 @@
 
     async function init() {
         // Match download links to the same source paths used by the data loader.
-        for (const link of document.querySelectorAll('a[href="filaments.json"], a[href="materials.json"]')) {
+        for (const link of document.querySelectorAll(
+            'a[href="filaments.json"], a[href="materials.json"]',
+        )) {
             link.setAttribute("href", resourcePath(link.getAttribute("href")));
         }
         window.addEventListener("hashchange", handleRouting);
@@ -143,11 +166,14 @@
         bindCopyButtons();
         bindContributorHelper();
         let searchTimer;
-        elements.filters.addEventListener("submit", event => event.preventDefault());
+        elements.filters.addEventListener("submit", (event) =>
+            event.preventDefault(),
+        );
         elements.filters.addEventListener("input", function (event) {
             clearTimeout(searchTimer);
             state.catalogPage = 0;
-            if (event.target === elements.search) searchTimer = setTimeout(renderFilteredResults, 150);
+            if (event.target === elements.search)
+                searchTimer = setTimeout(renderFilteredResults, 150);
             else renderFilteredResults();
         });
         elements.filters.addEventListener("reset", function () {
@@ -178,13 +204,25 @@
             buildDashboardMetrics();
             handleRouting();
 
-            setStatus("Loaded " + formatNumber(state.filaments.length) + " filament variants.");
+            setStatus(
+                "Loaded " +
+                    formatNumber(state.filaments.length) +
+                    " filament variants.",
+            );
         } catch (error) {
-            setStatus("Could not load JSON data. Serve this page through GitHub Pages or a local web server.", true);
-            elements.resultsBody.replaceChildren(emptyRow("Data failed to load: " + error.message));
-            document.querySelector("#catalog-cards").textContent = "The catalog could not load. Check your connection and reload this page.";
+            setStatus(
+                "Could not load JSON data. Serve this page through GitHub Pages or a local web server.",
+                true,
+            );
+            elements.resultsBody.replaceChildren(
+                emptyRow("Data failed to load: " + error.message),
+            );
+            document.querySelector("#catalog-cards").textContent =
+                "The catalog could not load. Check your connection and reload this page.";
             elements.resultsSummary.textContent = "Catalog unavailable";
-            renderContributorSourceFinder("Data not loaded. Serve this page through GitHub Pages or a local web server.");
+            renderContributorSourceFinder(
+                "Data not loaded. Serve this page through GitHub Pages or a local web server.",
+            );
         }
     }
 
@@ -193,24 +231,33 @@
         const r = parseInt(hex.substring(0, 2), 16) / 255;
         const g = parseInt(hex.substring(2, 4), 16) / 255;
         const b = parseInt(hex.substring(4, 6), 16) / 255;
-        const max = Math.max(r, g, b), min = Math.min(r, g, b);
-        let h, s, l = (max + min) / 2;
+        const max = Math.max(r, g, b),
+            min = Math.min(r, g, b);
+        let h,
+            s,
+            l = (max + min) / 2;
         if (max === min) {
             h = s = 0;
         } else {
             const d = max - min;
             s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
             switch (max) {
-                case r: h = (g - b) / d + (g < b ? 6 : 0); break;
-                case g: h = (b - r) / d + 2; break;
-                case b: h = (r - g) / d + 4; break;
+                case r:
+                    h = (g - b) / d + (g < b ? 6 : 0);
+                    break;
+                case g:
+                    h = (b - r) / d + 2;
+                    break;
+                case b:
+                    h = (r - g) / d + 4;
+                    break;
             }
             h /= 6;
         }
         return {
             h: Math.round(h * 360),
             s: Math.round(s * 100),
-            l: Math.round(l * 100)
+            l: Math.round(l * 100),
         };
     }
 
@@ -250,18 +297,27 @@
             documents: 0,
             origin: 0,
             density: 0,
-            multicolor: 0
+            multicolor: 0,
         };
 
         state.filaments.forEach((item) => {
-            if (item.color_hex || (Array.isArray(item.color_hexes) && item.color_hexes.length > 0)) {
+            if (
+                item.color_hex ||
+                (Array.isArray(item.color_hexes) && item.color_hexes.length > 0)
+            ) {
                 coverage.color++;
             }
             if (spoolValue(item) !== "none") {
                 coverage.spoolType++;
             }
-            if (item.extruder_temp || (Array.isArray(item.extruder_temp_range) && item.extruder_temp_range.length > 0) ||
-                item.bed_temp || (Array.isArray(item.bed_temp_range) && item.bed_temp_range.length > 0)) {
+            if (
+                item.extruder_temp ||
+                (Array.isArray(item.extruder_temp_range) &&
+                    item.extruder_temp_range.length > 0) ||
+                item.bed_temp ||
+                (Array.isArray(item.bed_temp_range) &&
+                    item.bed_temp_range.length > 0)
+            ) {
                 coverage.temp++;
             }
             if (hasProductIds(item)) {
@@ -276,7 +332,10 @@
             if (typeof item.density === "number" && item.density > 0) {
                 coverage.density++;
             }
-            if (Array.isArray(item.color_hexes) && item.color_hexes.length > 0) {
+            if (
+                Array.isArray(item.color_hexes) &&
+                item.color_hexes.length > 0
+            ) {
                 coverage.multicolor++;
             }
             const mat = item.material || "Unknown";
@@ -288,7 +347,9 @@
             const spool = normalizeSpoolType(item);
             spoolMap.set(spool, (spoolMap.get(spool) || 0) + 1);
 
-            const hexes = item.color_hex ? [item.color_hex] : (item.color_hexes || []);
+            const hexes = item.color_hex
+                ? [item.color_hex]
+                : item.color_hexes || [];
             hexes.forEach((hex) => {
                 const hexClean = String(hex).toUpperCase();
                 if (!isHex(hexClean)) return;
@@ -303,7 +364,7 @@
                         l: hsl.l,
                         count: 0,
                         brands: new Set(),
-                        materials: new Set()
+                        materials: new Set(),
                     };
                     colorMap.set(hexClean, p);
                 }
@@ -313,7 +374,7 @@
             });
         });
 
-        const colorPoints = Array.from(colorMap.values()).map(p => ({
+        const colorPoints = Array.from(colorMap.values()).map((p) => ({
             hex: p.hex,
             h: p.h,
             s: p.s,
@@ -321,10 +382,12 @@
             count: p.count,
             brandsCount: p.brands.size,
             brands: Array.from(p.brands),
-            materials: Array.from(p.materials)
+            materials: Array.from(p.materials),
         }));
 
-        const sortedMfg = Array.from(mfgMap.entries()).sort((a, b) => b[1] - a[1]);
+        const sortedMfg = Array.from(mfgMap.entries()).sort(
+            (a, b) => b[1] - a[1],
+        );
 
         const nodes = [];
         const edges = new Set();
@@ -338,7 +401,7 @@
                     name,
                     value: val,
                     symbolSize: val,
-                    category
+                    category,
                 });
             } else {
                 nodes[nodeMap.get(id)].value += val;
@@ -354,7 +417,9 @@
             });
         }
 
-        const sortedMat = Array.from(materialMap.entries()).sort((a, b) => b[1] - a[1]);
+        const sortedMat = Array.from(materialMap.entries()).sort(
+            (a, b) => b[1] - a[1],
+        );
         const topMaterials = sortedMat.slice(0, 10);
         if (topMaterials.length > 0) {
             const maxVal = topMaterials[0][1];
@@ -364,17 +429,43 @@
             });
         }
 
-        const colorFamilies = ["Red", "Orange", "Yellow", "Green", "Blue", "Purple", "Pink", "Brown", "Black", "White", "Grey", "Clear"];
+        const colorFamilies = [
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Pink",
+            "Brown",
+            "Black",
+            "White",
+            "Grey",
+            "Clear",
+        ];
         colorFamilies.forEach((name) => {
             addNode("col_" + name, name, 18, 2);
         });
 
-        const spoolTypes = ["Plastic", "Cardboard", "Metal", "Refill", "Unknown", "Other"];
+        const spoolTypes = [
+            "Plastic",
+            "Cardboard",
+            "Metal",
+            "Refill",
+            "Unknown",
+            "Other",
+        ];
         spoolTypes.forEach((name) => {
             addNode("spl_" + name, name, 15, 3);
         });
 
-        const knownSpools = new Set(["Plastic", "Cardboard", "Metal", "Refill", "Unknown"]);
+        const knownSpools = new Set([
+            "Plastic",
+            "Cardboard",
+            "Metal",
+            "Refill",
+            "Unknown",
+        ]);
 
         state.filaments.forEach((item) => {
             const mfg = item.manufacturer || "Unknown";
@@ -382,11 +473,16 @@
             const spool = normalizeSpoolType(item);
             const safeSpool = knownSpools.has(spool) ? spool : "Other";
 
-            if (top25Mfg.some(e => e[0] === mfg) && topMaterials.some(e => e[0] === mat)) {
+            if (
+                top25Mfg.some((e) => e[0] === mfg) &&
+                topMaterials.some((e) => e[0] === mat)
+            ) {
                 edges.add("mfg_" + mfg + "->mat_" + mat);
                 edges.add("mat_" + mat + "->spl_" + safeSpool);
 
-                const hexes = item.color_hex ? [item.color_hex] : (item.color_hexes || []);
+                const hexes = item.color_hex
+                    ? [item.color_hex]
+                    : item.color_hexes || [];
                 hexes.forEach((hex) => {
                     const hexClean = String(hex).toUpperCase();
                     if (!isHex(hexClean)) return;
@@ -411,8 +507,8 @@
             colorPoints,
             graph: {
                 nodes,
-                links: graphLinks
-            }
+                links: graphLinks,
+            },
         };
     }
 
@@ -424,61 +520,81 @@
                 trigger: "item",
                 formatter: function (params) {
                     if (params.dataType === "node") {
-                        const catLabels = ["Manufacturer", "Material", "Color Family", "Packaging"];
+                        const catLabels = [
+                            "Manufacturer",
+                            "Material",
+                            "Color Family",
+                            "Packaging",
+                        ];
                         return `${params.name}\nType: ${catLabels[params.data.category]}`;
                     }
                     return `Connection: ${params.data.source.replace(/^\w+_/, "")} → ${params.data.target.replace(/^\w+_/, "")}`;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" }
+                textStyle: { color: "#f4f4f5" },
             },
-            legend: [{
-                data: ["Manufacturers", "Materials", "Color Families", "Packaging"],
-                textStyle: { color: "#a1a1aa" },
-                bottom: 10
-            }],
-            series: [{
-                type: "graph",
-                layout: "force",
-                data: metrics.graph.nodes,
-                links: metrics.graph.links,
-                categories: [
-                    { name: "Manufacturers", itemStyle: { color: cssVar("--chart-accent") } },
-                    { name: "Materials", itemStyle: { color: "#06b6d4" } },
-                    { name: "Color Families", itemStyle: { color: "#f43f5e" } },
-                    { name: "Packaging", itemStyle: { color: "#10b981" } }
-                ],
-                roam: true,
-                label: {
-                    show: true,
-                    position: "right",
-                    formatter: function(params) {
-                        return params.name.replace(/^\w+_/, "");
+            legend: [
+                {
+                    data: [
+                        "Manufacturers",
+                        "Materials",
+                        "Color Families",
+                        "Packaging",
+                    ],
+                    textStyle: { color: "#a1a1aa" },
+                    bottom: 10,
+                },
+            ],
+            series: [
+                {
+                    type: "graph",
+                    layout: "force",
+                    data: metrics.graph.nodes,
+                    links: metrics.graph.links,
+                    categories: [
+                        {
+                            name: "Manufacturers",
+                            itemStyle: { color: cssVar("--chart-accent") },
+                        },
+                        { name: "Materials", itemStyle: { color: "#06b6d4" } },
+                        {
+                            name: "Color Families",
+                            itemStyle: { color: "#f43f5e" },
+                        },
+                        { name: "Packaging", itemStyle: { color: "#10b981" } },
+                    ],
+                    roam: true,
+                    label: {
+                        show: true,
+                        position: "right",
+                        formatter: function (params) {
+                            return params.name.replace(/^\w+_/, "");
+                        },
+                        color: "#d9d9e3",
+                        fontSize: 10,
+                        minMargin: 5,
                     },
-                    color: "#d9d9e3",
-                    fontSize: 10,
-                    minMargin: 5
-                },
-                force: {
-                    repulsion: 150,
-                    gravity: 0.1,
-                    edgeLength: 70,
-                    layoutAnimation: true
-                },
-                lineStyle: {
-                    color: cssVar("--chart-graph-edge"),
-                    width: 1,
-                    curveness: 0.1
-                },
-                emphasis: {
-                    focus: "adjacency",
+                    force: {
+                        repulsion: 150,
+                        gravity: 0.1,
+                        edgeLength: 70,
+                        layoutAnimation: true,
+                    },
                     lineStyle: {
-                        width: 3,
-                        color: cssVar("--chart-graph-edge-hover")
-                    }
-                }
-            }]
+                        color: cssVar("--chart-graph-edge"),
+                        width: 1,
+                        curveness: 0.1,
+                    },
+                    emphasis: {
+                        focus: "adjacency",
+                        lineStyle: {
+                            width: 3,
+                            color: cssVar("--chart-graph-edge-hover"),
+                        },
+                    },
+                },
+            ],
         };
         chart.setOption(option);
     }
@@ -500,43 +616,54 @@
 
         const option = {
             backgroundColor: "transparent",
-            color: [cssVar("--chart-accent"), cssVar("--chart-accent-alt"), "#06b6d4", "#10b981", "#8b5cf6", "#ec4899", "#3b82f6", "#6b7280"],
+            color: [
+                cssVar("--chart-accent"),
+                cssVar("--chart-accent-alt"),
+                "#06b6d4",
+                "#10b981",
+                "#8b5cf6",
+                "#ec4899",
+                "#3b82f6",
+                "#6b7280",
+            ],
             tooltip: {
                 renderMode: "richText",
                 trigger: "item",
                 formatter: "{b}: {c} ({d}%)",
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" }
+                textStyle: { color: "#f4f4f5" },
             },
-            series: [{
-                name: "Materials",
-                type: "pie",
-                radius: ["40%", "70%"],
-                avoidLabelOverlap: true,
-                itemStyle: {
-                    borderRadius: 8,
-                    borderColor: "#18181b",
-                    borderWidth: 2
+            series: [
+                {
+                    name: "Materials",
+                    type: "pie",
+                    radius: ["40%", "70%"],
+                    avoidLabelOverlap: true,
+                    itemStyle: {
+                        borderRadius: 8,
+                        borderColor: "#18181b",
+                        borderWidth: 2,
+                    },
+                    label: {
+                        show: true,
+                        color: "#d9d9e3",
+                        fontSize: 11,
+                    },
+                    labelLine: {
+                        lineStyle: { color: cssVar("--chart-line") },
+                    },
+                    data: mainData,
                 },
-                label: {
-                    show: true,
-                    color: "#d9d9e3",
-                    fontSize: 11
-                },
-                labelLine: {
-                    lineStyle: { color: cssVar("--chart-line") }
-                },
-                data: mainData
-            }]
+            ],
         };
         chart.setOption(option);
     }
 
     function renderTopManufacturersChart(chart, metrics) {
         const topData = metrics.manufacturers.slice(0, 12).reverse();
-        const yAxisData = topData.map(e => e[0]);
-        const seriesData = topData.map(e => e[1]);
+        const yAxisData = topData.map((e) => e[0]);
+        const seriesData = topData.map((e) => e[1]);
 
         const option = {
             backgroundColor: "transparent",
@@ -546,85 +673,106 @@
                 axisPointer: { type: "shadow" },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" }
+                textStyle: { color: "#f4f4f5" },
             },
             grid: {
                 left: "3%",
                 right: "4%",
                 bottom: "3%",
                 top: "3%",
-                containLabel: true
+                containLabel: true,
             },
             xAxis: {
                 type: "value",
-                splitLine: { lineStyle: { color: cssVar("--chart-grid-line") } },
-                axisLabel: { color: "#a1a1aa" }
+                splitLine: {
+                    lineStyle: { color: cssVar("--chart-grid-line") },
+                },
+                axisLabel: { color: "#a1a1aa" },
             },
             yAxis: {
                 type: "category",
                 data: yAxisData,
-                axisLabel: { color: "#d9d9e3", fontSize: 11 }
+                axisLabel: { color: "#d9d9e3", fontSize: 11 },
             },
-            series: [{
-                name: "Variants",
-                type: "bar",
-                data: seriesData,
-                itemStyle: {
-                    color: {
-                        type: "linear",
-                        x: 0, y: 0, x2: 1, y2: 0,
-                        colorStops: [
-                            { offset: 0, color: cssVar("--chart-bar-start") },
-                            { offset: 1, color: cssVar("--chart-accent") }
-                        ]
+            series: [
+                {
+                    name: "Variants",
+                    type: "bar",
+                    data: seriesData,
+                    itemStyle: {
+                        color: {
+                            type: "linear",
+                            x: 0,
+                            y: 0,
+                            x2: 1,
+                            y2: 0,
+                            colorStops: [
+                                {
+                                    offset: 0,
+                                    color: cssVar("--chart-bar-start"),
+                                },
+                                { offset: 1, color: cssVar("--chart-accent") },
+                            ],
+                        },
+                        borderRadius: [0, 4, 4, 0],
                     },
-                    borderRadius: [0, 4, 4, 0]
-                }
-            }]
+                },
+            ],
         };
         chart.setOption(option);
     }
 
     function renderSpoolTypeChart(chart, metrics) {
-        const data = metrics.spools.map(([name, count]) => ({ name, value: count }));
+        const data = metrics.spools.map(([name, count]) => ({
+            name,
+            value: count,
+        }));
 
         const option = {
             backgroundColor: "transparent",
-            color: [cssVar("--chart-accent"), cssVar("--chart-accent-alt"), "#06b6d4", "#10b981", "#6b7280"],
+            color: [
+                cssVar("--chart-accent"),
+                cssVar("--chart-accent-alt"),
+                "#06b6d4",
+                "#10b981",
+                "#6b7280",
+            ],
             tooltip: {
                 renderMode: "richText",
                 trigger: "item",
                 formatter: "{b}: {c} ({d}%)",
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" }
+                textStyle: { color: "#f4f4f5" },
             },
-            series: [{
-                name: "Spool Material",
-                type: "pie",
-                radius: ["0%", "65%"],
-                avoidLabelOverlap: true,
-                itemStyle: {
-                    borderRadius: 6,
-                    borderColor: "#18181b",
-                    borderWidth: 2
+            series: [
+                {
+                    name: "Spool Material",
+                    type: "pie",
+                    radius: ["0%", "65%"],
+                    avoidLabelOverlap: true,
+                    itemStyle: {
+                        borderRadius: 6,
+                        borderColor: "#18181b",
+                        borderWidth: 2,
+                    },
+                    label: {
+                        show: true,
+                        color: "#d9d9e3",
+                        fontSize: 11,
+                    },
+                    labelLine: {
+                        lineStyle: { color: cssVar("--chart-line") },
+                    },
+                    data: data,
                 },
-                label: {
-                    show: true,
-                    color: "#d9d9e3",
-                    fontSize: 11
-                },
-                labelLine: {
-                    lineStyle: { color: cssVar("--chart-line") }
-                },
-                data: data
-            }]
+            ],
         };
         chart.setOption(option);
     }
 
     function renderColorSpectrumChart(chart, metrics) {
-        const data = metrics.colorPoints.map(p => {
+        const data = metrics.colorPoints.map((p) => {
             const hex = "#" + p.hex;
             return {
                 value: [
@@ -634,11 +782,11 @@
                     p.count,
                     p.brandsCount,
                     p.brands.join(", "),
-                    p.materials.join(", ")
+                    p.materials.join(", "),
                 ],
                 itemStyle: {
-                    color: hex
-                }
+                    color: hex,
+                },
             };
         });
 
@@ -657,16 +805,17 @@
                         `Hex: ${val[2]}`,
                         `Occurrences: ${val[3]}`,
                         `Brands (${val[4]}): ${brandsText}`,
-                        `Materials: ${materialsText}`
+                        `Materials: ${materialsText}`,
                     ].forEach((line, index) => {
-                        if (index > 0) tooltip.appendChild(document.createElement("br"));
+                        if (index > 0)
+                            tooltip.appendChild(document.createElement("br"));
                         tooltip.appendChild(document.createTextNode(line));
                     });
                     return tooltip;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" }
+                textStyle: { color: "#f4f4f5" },
             },
             xAxis: {
                 type: "value",
@@ -685,30 +834,34 @@
                         if (value === 300) return "Magenta";
                         return "";
                     },
-                    color: "#a1a1aa"
-                }
+                    color: "#a1a1aa",
+                },
             },
             yAxis: {
                 type: "value",
                 min: 0,
                 max: 100,
-                splitLine: { lineStyle: { color: cssVar("--chart-grid-line") } },
+                splitLine: {
+                    lineStyle: { color: cssVar("--chart-grid-line") },
+                },
                 name: "Lightness",
                 nameTextStyle: { color: "#a1a1aa" },
-                axisLabel: { color: "#a1a1aa" }
+                axisLabel: { color: "#a1a1aa" },
             },
-            series: [{
-                type: "scatter",
-                data: data,
-                symbolSize: 8,
-                large: false,
-                progressive: 500,
-                progressiveThreshold: 2000,
-                itemStyle: {
-                    borderColor: "rgba(255, 255, 255, 0.2)",
-                    borderWidth: 1
-                }
-            }]
+            series: [
+                {
+                    type: "scatter",
+                    data: data,
+                    symbolSize: 8,
+                    large: false,
+                    progressive: 500,
+                    progressiveThreshold: 2000,
+                    itemStyle: {
+                        borderColor: "rgba(255, 255, 255, 0.2)",
+                        borderWidth: 1,
+                    },
+                },
+            ],
         };
         chart.setOption(option);
     }
@@ -723,7 +876,7 @@
             "TDS / SDS",
             "Country of Origin",
             "Density",
-            "Multi-Color"
+            "Multi-Color",
         ];
         const seriesData = [
             metrics.coverage.color,
@@ -733,8 +886,8 @@
             metrics.coverage.documents,
             metrics.coverage.origin,
             metrics.coverage.density,
-            metrics.coverage.multicolor
-        ].map(count => total ? Math.round((count / total) * 100) : 0);
+            metrics.coverage.multicolor,
+        ].map((count) => (total ? Math.round((count / total) * 100) : 0));
 
         const option = {
             backgroundColor: "transparent",
@@ -753,22 +906,24 @@
                         metrics.coverage.documents,
                         metrics.coverage.origin,
                         metrics.coverage.density,
-                        metrics.coverage.multicolor
+                        metrics.coverage.multicolor,
                     ];
                     const reversedCounts = counts.slice().reverse();
-                    return `${params[0].name}\n` +
-                           `Coverage: ${val}% (${reversedCounts[idx]} / ${total} variants)`;
+                    return (
+                        `${params[0].name}\n` +
+                        `Coverage: ${val}% (${reversedCounts[idx]} / ${total} variants)`
+                    );
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
                 borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" }
+                textStyle: { color: "#f4f4f5" },
             },
             grid: {
                 left: "3%",
                 right: "10%",
                 bottom: "3%",
                 top: "3%",
-                containLabel: true
+                containLabel: true,
             },
             xAxis: {
                 type: "value",
@@ -776,38 +931,51 @@
                 max: 100,
                 axisLabel: {
                     formatter: "{value}%",
-                    color: "#a1a1aa"
+                    color: "#a1a1aa",
                 },
-                splitLine: { lineStyle: { color: cssVar("--chart-grid-line") } }
+                splitLine: {
+                    lineStyle: { color: cssVar("--chart-grid-line") },
+                },
             },
             yAxis: {
                 type: "category",
                 data: categories.slice().reverse(),
-                axisLabel: { color: "#d9d9e3", fontSize: 11 }
+                axisLabel: { color: "#d9d9e3", fontSize: 11 },
             },
-            series: [{
-                name: "Coverage",
-                type: "bar",
-                data: seriesData.slice().reverse(),
-                itemStyle: {
-                    color: {
-                        type: "linear",
-                        x: 0, y: 0, x2: 1, y2: 0,
-                        colorStops: [
-                            { offset: 0, color: cssVar("--chart-bar-start") },
-                            { offset: 1, color: cssVar("--chart-accent-alt") }
-                        ]
+            series: [
+                {
+                    name: "Coverage",
+                    type: "bar",
+                    data: seriesData.slice().reverse(),
+                    itemStyle: {
+                        color: {
+                            type: "linear",
+                            x: 0,
+                            y: 0,
+                            x2: 1,
+                            y2: 0,
+                            colorStops: [
+                                {
+                                    offset: 0,
+                                    color: cssVar("--chart-bar-start"),
+                                },
+                                {
+                                    offset: 1,
+                                    color: cssVar("--chart-accent-alt"),
+                                },
+                            ],
+                        },
+                        borderRadius: [0, 4, 4, 0],
                     },
-                    borderRadius: [0, 4, 4, 0]
+                    label: {
+                        show: true,
+                        position: "right",
+                        formatter: "{c}%",
+                        color: "#d9d9e3",
+                        fontSize: 10,
+                    },
                 },
-                label: {
-                    show: true,
-                    position: "right",
-                    formatter: "{c}%",
-                    color: "#d9d9e3",
-                    fontSize: 10
-                }
-            }]
+            ],
         };
         chart.setOption(option);
     }
@@ -898,7 +1066,8 @@
 
         // Get filaments matching all filters except material
         const filamentsForMaterial = state.filaments.filter(function (item) {
-            if (manufacturer && item.manufacturer !== manufacturer) return false;
+            if (manufacturer && item.manufacturer !== manufacturer)
+                return false;
             if (diameter && String(item.diameter) !== diameter) return false;
             if (spool && spoolValue(item) !== spool) return false;
             if (query && !searchText(item).includes(query)) return false;
@@ -906,18 +1075,22 @@
         });
 
         // Get filaments matching all filters except manufacturer
-        const filamentsForManufacturer = state.filaments.filter(function (item) {
-            if (material && item.material !== material) return false;
-            if (diameter && String(item.diameter) !== diameter) return false;
-            if (spool && spoolValue(item) !== spool) return false;
-            if (query && !searchText(item).includes(query)) return false;
-            return true;
-        });
+        const filamentsForManufacturer = state.filaments.filter(
+            function (item) {
+                if (material && item.material !== material) return false;
+                if (diameter && String(item.diameter) !== diameter)
+                    return false;
+                if (spool && spoolValue(item) !== spool) return false;
+                if (query && !searchText(item).includes(query)) return false;
+                return true;
+            },
+        );
 
         // Get filaments matching all filters except diameter
         const filamentsForDiameter = state.filaments.filter(function (item) {
             if (material && item.material !== material) return false;
-            if (manufacturer && item.manufacturer !== manufacturer) return false;
+            if (manufacturer && item.manufacturer !== manufacturer)
+                return false;
             if (spool && spoolValue(item) !== spool) return false;
             if (query && !searchText(item).includes(query)) return false;
             return true;
@@ -926,7 +1099,8 @@
         // Get filaments matching all filters except spool type
         const filamentsForSpool = state.filaments.filter(function (item) {
             if (material && item.material !== material) return false;
-            if (manufacturer && item.manufacturer !== manufacturer) return false;
+            if (manufacturer && item.manufacturer !== manufacturer)
+                return false;
             if (diameter && String(item.diameter) !== diameter) return false;
             if (query && !searchText(item).includes(query)) return false;
             return true;
@@ -939,16 +1113,30 @@
         const currentSpool = elements.spool.value;
 
         // Repopulate selects
-        populateSelect(elements.material, uniqueSorted(filamentsForMaterial.map((item) => item.material)));
-        populateSelect(elements.manufacturer, uniqueSorted(filamentsForManufacturer.map((item) => item.manufacturer)));
+        populateSelect(
+            elements.material,
+            uniqueSorted(filamentsForMaterial.map((item) => item.material)),
+        );
+        populateSelect(
+            elements.manufacturer,
+            uniqueSorted(
+                filamentsForManufacturer.map((item) => item.manufacturer),
+            ),
+        );
         populateSelect(
             elements.diameter,
-            uniqueSorted(filamentsForDiameter.map((item) => item.diameter)).sort((a, b) => Number(a) - Number(b)),
+            uniqueSorted(
+                filamentsForDiameter.map((item) => item.diameter),
+            ).sort((a, b) => Number(a) - Number(b)),
             function (value) {
                 return value + " mm";
-            }
+            },
         );
-        populateSelect(elements.spool, uniqueSorted(filamentsForSpool.map((item) => spoolValue(item))), labelSpool);
+        populateSelect(
+            elements.spool,
+            uniqueSorted(filamentsForSpool.map((item) => spoolValue(item))),
+            labelSpool,
+        );
 
         // Restore selected values
         elements.material.value = currentMaterial;
@@ -964,7 +1152,8 @@
 
         // Keep an active filter even when the other filters produce no matches.
         // Removing it silently broadens the search and makes empty states misleading.
-        if (selected && !values.map(String).includes(selected)) values = values.concat(selected);
+        if (selected && !values.map(String).includes(selected))
+            values = values.concat(selected);
 
         values.forEach(function (value) {
             if (value === "" || value === undefined || value === null) {
@@ -990,9 +1179,16 @@
     };
 
     function renderStats() {
-        const manufacturers = new Set(state.filaments.map((item) => item.manufacturer).filter(Boolean));
-        const materials = new Set(state.filaments.map((item) => item.material).filter(Boolean));
-        const multicolor = state.filaments.filter((item) => Array.isArray(item.color_hexes) && item.color_hexes.length > 0);
+        const manufacturers = new Set(
+            state.filaments.map((item) => item.manufacturer).filter(Boolean),
+        );
+        const materials = new Set(
+            state.filaments.map((item) => item.material).filter(Boolean),
+        );
+        const multicolor = state.filaments.filter(
+            (item) =>
+                Array.isArray(item.color_hexes) && item.color_hexes.length > 0,
+        );
         const productIds = state.filaments.filter(hasProductIds);
         const documents = state.filaments.filter(hasDocuments);
 
@@ -1011,8 +1207,13 @@
         const scaled = (value) => formatNumber(Math.round(value * progress));
 
         elements.statFilaments.textContent = scaled(statValues.filaments);
-        elements.statManufacturers.textContent = scaled(statValues.manufacturers);
-        elements.statMaterials.textContent = scaled(statValues.materialsUsed) + " / " + scaled(statValues.materialsDefined);
+        elements.statManufacturers.textContent = scaled(
+            statValues.manufacturers,
+        );
+        elements.statMaterials.textContent =
+            scaled(statValues.materialsUsed) +
+            " / " +
+            scaled(statValues.materialsDefined);
         elements.statMulticolor.textContent = scaled(statValues.multicolor);
         elements.statProductIds.textContent = scaled(statValues.productIds);
         elements.statDocuments.textContent = scaled(statValues.documents);
@@ -1024,7 +1225,9 @@
             return;
         }
         state.statsAnimated = true;
-        const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const reducedMotion =
+            window.matchMedia &&
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         if (reducedMotion) {
             return;
         }
@@ -1082,13 +1285,19 @@
                 }
             });
             if (best) {
-                candidates.push({ manufacturer: manufacturer, line: best.line, unique: best.unique });
+                candidates.push({
+                    manufacturer: manufacturer,
+                    line: best.line,
+                    unique: best.unique,
+                });
             }
         });
 
         // Prefer manufacturers that can fill the six-swatch grid, but fall back to
         // any manufacturer with colors so the preview still shows on sparse data.
-        const fullGrid = candidates.filter((candidate) => candidate.unique.size >= 6);
+        const fullGrid = candidates.filter(
+            (candidate) => candidate.unique.size >= 6,
+        );
         const pool = fullGrid.length > 0 ? fullGrid : candidates;
         if (pool.length === 0) {
             sampleBook.hidden = true;
@@ -1108,17 +1317,22 @@
         caption.textContent = picked.manufacturer;
         const detail = document.createElement("span");
         const first = picked.line[0];
-        detail.textContent = [first.material, first.diameter ? first.diameter + " mm" : ""]
+        detail.textContent = [
+            first.material,
+            first.diameter ? first.diameter + " mm" : "",
+        ]
             .filter(Boolean)
             .join(" · ");
         caption.appendChild(detail);
 
-        sampleList.replaceChildren(...samples.map(function (item) {
-            const row = document.createElement("li");
-            row.style.setProperty("--sample", "#" + item.color_hex);
-            row.textContent = item.name;
-            return row;
-        }));
+        sampleList.replaceChildren(
+            ...samples.map(function (item) {
+                const row = document.createElement("li");
+                row.style.setProperty("--sample", "#" + item.color_hex);
+                row.textContent = item.name;
+                return row;
+            }),
+        );
         sampleBook.hidden = false;
     }
 
@@ -1150,14 +1364,19 @@
             return true;
         });
 
-        const pages = Math.max(1, Math.ceil(state.matches.length / MAX_RENDERED_ROWS));
+        const pages = Math.max(
+            1,
+            Math.ceil(state.matches.length / MAX_RENDERED_ROWS),
+        );
         state.catalogPage = Math.min(state.catalogPage, pages - 1);
         const start = state.catalogPage * MAX_RENDERED_ROWS;
         const visible = state.matches.slice(start, start + MAX_RENDERED_ROWS);
         const fragment = document.createDocumentFragment();
 
         if (visible.length === 0) {
-            fragment.appendChild(emptyRow("No filament variants match the current filters."));
+            fragment.appendChild(
+                emptyRow("No filament variants match the current filters."),
+            );
         } else {
             visible.forEach(function (item) {
                 fragment.appendChild(renderRow(item));
@@ -1170,15 +1389,32 @@
         if (!visible.length) {
             const empty = document.createElement("p");
             empty.className = "catalog-empty";
-            empty.textContent = "No filaments match. Try a shorter search or reset the filters.";
+            empty.textContent =
+                "No filaments match. Try a shorter search or reset the filters.";
             cards.appendChild(empty);
         }
         elements.resultsSummary.textContent =
-            (visible.length ? formatNumber(start + 1) + "–" + formatNumber(start + visible.length) + " of " : "") + formatNumber(state.matches.length) + " matches";
-        elements.activeFilters.textContent = describeFilters(query, material, manufacturer, diameter, spool);
-        document.querySelector("#page-status").textContent = "Page " + (state.catalogPage + 1) + " of " + pages;
-        document.querySelector("#previous-page").disabled = state.catalogPage === 0;
-        document.querySelector("#next-page").disabled = state.catalogPage + 1 >= pages;
+            (visible.length
+                ? formatNumber(start + 1) +
+                  "–" +
+                  formatNumber(start + visible.length) +
+                  " of "
+                : "") +
+            formatNumber(state.matches.length) +
+            " matches";
+        elements.activeFilters.textContent = describeFilters(
+            query,
+            material,
+            manufacturer,
+            diameter,
+            spool,
+        );
+        document.querySelector("#page-status").textContent =
+            "Page " + (state.catalogPage + 1) + " of " + pages;
+        document.querySelector("#previous-page").disabled =
+            state.catalogPage === 0;
+        document.querySelector("#next-page").disabled =
+            state.catalogPage + 1 >= pages;
         if (syncUrl && window.location.hash.startsWith("#explorer")) {
             window.history.replaceState(null, "", catalogLink());
         }
@@ -1186,21 +1422,40 @@
 
     function catalogLink(item) {
         const params = new URLSearchParams();
-        const values = item ? { q: item.id } : {
-            q: elements.search.value, manufacturer: elements.manufacturer.value,
-            material: elements.material.value, diameter: elements.diameter.value, spool: elements.spool.value,
-        };
-        Object.entries(values).forEach(([key, value]) => { if (value) params.set(key, value); });
-        return window.location.pathname + window.location.search + "#explorer" + (params.size ? "?" + params : "");
+        const values = item
+            ? { q: item.id }
+            : {
+                  q: elements.search.value,
+                  manufacturer: elements.manufacturer.value,
+                  material: elements.material.value,
+                  diameter: elements.diameter.value,
+                  spool: elements.spool.value,
+              };
+        Object.entries(values).forEach(([key, value]) => {
+            if (value) params.set(key, value);
+        });
+        return (
+            window.location.pathname +
+            window.location.search +
+            "#explorer" +
+            (params.size ? "?" + params : "")
+        );
     }
 
     function restoreCatalogFilters() {
-        const params = new URLSearchParams(window.location.hash.split("?")[1] || "");
+        const params = new URLSearchParams(
+            window.location.hash.split("?")[1] || "",
+        );
         elements.search.value = params.get("q") || "";
         for (const key of ["manufacturer", "material", "diameter", "spool"]) {
             const value = params.get(key) || "";
             const select = elements[key];
-            if (value && !Array.from(select.options).some(option => option.value === value)) {
+            if (
+                value &&
+                !Array.from(select.options).some(
+                    (option) => option.value === value,
+                )
+            ) {
                 const option = document.createElement("option");
                 option.value = value;
                 option.textContent = value;
@@ -1212,35 +1467,56 @@
     }
 
     function bindCatalogControls() {
-        document.querySelector(".skip-link").addEventListener("click", function (event) {
-            event.preventDefault();
-            document.querySelector("#main-content").focus();
-        });
+        document
+            .querySelector(".skip-link")
+            .addEventListener("click", function (event) {
+                event.preventDefault();
+                document.querySelector("#main-content").focus();
+            });
         for (const view of ["cards", "table"]) {
-            document.querySelector("#view-" + view).addEventListener("click", function () {
-                state.catalogView = view;
-                document.querySelector("#catalog-cards").hidden = view !== "cards";
-                document.querySelector("#catalog-table").hidden = view !== "table";
-                document.querySelector("#view-cards").setAttribute("aria-pressed", String(view === "cards"));
-                document.querySelector("#view-table").setAttribute("aria-pressed", String(view === "table"));
-            });
+            document
+                .querySelector("#view-" + view)
+                .addEventListener("click", function () {
+                    state.catalogView = view;
+                    document.querySelector("#catalog-cards").hidden =
+                        view !== "cards";
+                    document.querySelector("#catalog-table").hidden =
+                        view !== "table";
+                    document
+                        .querySelector("#view-cards")
+                        .setAttribute("aria-pressed", String(view === "cards"));
+                    document
+                        .querySelector("#view-table")
+                        .setAttribute("aria-pressed", String(view === "table"));
+                });
         }
-        for (const [id, change] of [["previous-page", -1], ["next-page", 1]]) {
-            document.querySelector("#" + id).addEventListener("click", function () {
-                state.catalogPage = Math.max(0, state.catalogPage + change);
-                renderFilteredResults();
-            });
+        for (const [id, change] of [
+            ["previous-page", -1],
+            ["next-page", 1],
+        ]) {
+            document
+                .querySelector("#" + id)
+                .addEventListener("click", function () {
+                    state.catalogPage = Math.max(0, state.catalogPage + change);
+                    renderFilteredResults();
+                });
         }
-        document.querySelector("#share-search").addEventListener("click", async function (event) {
-            const button = event.currentTarget;
-            try {
-                await copyText(new URL(catalogLink(), window.location.href).href);
-                button.textContent = "Link copied";
-            } catch (error) {
-                button.textContent = "Copy the URL from your address bar";
-            }
-            setTimeout(() => { button.textContent = "Copy search link"; }, 2000);
-        });
+        document
+            .querySelector("#share-search")
+            .addEventListener("click", async function (event) {
+                const button = event.currentTarget;
+                try {
+                    await copyText(
+                        new URL(catalogLink(), window.location.href).href,
+                    );
+                    button.textContent = "Link copied";
+                } catch (error) {
+                    button.textContent = "Copy the URL from your address bar";
+                }
+                setTimeout(() => {
+                    button.textContent = "Copy search link";
+                }, 2000);
+            });
     }
 
     function renderFilamentCard(item) {
@@ -1256,20 +1532,49 @@
         title.textContent = filamentDisplayName(item);
         const specs = document.createElement("p");
         specs.className = "card-specs";
-        specs.textContent = formatNumber(item.weight) + " g · " + formatNumber(item.diameter) + " mm · " + labelSpool(spoolValue(item));
+        specs.textContent =
+            formatNumber(item.weight) +
+            " g · " +
+            formatNumber(item.diameter) +
+            " mm · " +
+            labelSpool(spoolValue(item));
         const quality = document.createElement("p");
         quality.className = "card-quality";
-        quality.textContent = (item.spool_weight == null ? "Spool weight missing" : "Spool weight recorded") + " · " + (hasDocuments(item) ? "Document linked" : "No document linked");
+        quality.textContent =
+            (item.spool_weight == null
+                ? "Spool weight missing"
+                : "Spool weight recorded") +
+            " · " +
+            (hasDocuments(item) ? "Document linked" : "No document linked");
         const details = document.createElement("details");
         const summary = document.createElement("summary");
         summary.textContent = "Product details";
         const list = document.createElement("dl");
         for (const [label, value] of [
-            ["Material", item.material], ["Spool tare", item.spool_weight == null ? "Not recorded" : item.spool_weight + " g"],
-            ["Density", item.density == null ? "Not recorded" : item.density + " g/cm³"],
-            ["Nozzle / bed", formatTemps(item)], ["Manufacturing origin", item.country_of_origin || "Not recorded"],
-            ["Transmission distance", item.transmission_distance == null ? "Not measured" : item.transmission_distance + " mm"],
-            ["Color HEX", colorLabel(item)], ["SKU / identifiers", (item.sku || []).join(", ") || "Not recorded"],
+            ["Material", item.material],
+            [
+                "Spool tare",
+                item.spool_weight == null
+                    ? "Not recorded"
+                    : item.spool_weight + " g",
+            ],
+            [
+                "Density",
+                item.density == null ? "Not recorded" : item.density + " g/cm³",
+            ],
+            ["Nozzle / bed", formatTemps(item)],
+            ["Manufacturing origin", item.country_of_origin || "Not recorded"],
+            [
+                "Transmission distance",
+                item.transmission_distance == null
+                    ? "Not measured"
+                    : item.transmission_distance + " mm",
+            ],
+            ["Color HEX", colorLabel(item)],
+            [
+                "SKU / identifiers",
+                (item.sku || []).join(", ") || "Not recorded",
+            ],
             ["EAN / GTIN", (item.eans || []).join(", ") || "Not recorded"],
             ["Public ID", item.id],
         ]) {
@@ -1281,18 +1586,26 @@
         }
         const links = document.createElement("div");
         links.className = "card-links";
-        if (item.tds_url) links.appendChild(documentLink("TDS / product reference", item.tds_url));
+        if (item.tds_url)
+            links.appendChild(
+                documentLink("TDS / product reference", item.tds_url),
+            );
         if (item.sds_url) links.appendChild(documentLink("SDS", item.sds_url));
         const permalink = document.createElement("a");
         permalink.href = catalogLink(item);
         permalink.textContent = "Link to this variant";
         const source = document.createElement("a");
-        source.href = GITHUB_REPO + "/search?q=" + encodeURIComponent('"' + item.manufacturer + '" path:filaments') + "&type=code";
+        source.href =
+            GITHUB_REPO +
+            "/search?q=" +
+            encodeURIComponent('"' + item.manufacturer + '" path:filaments') +
+            "&type=code";
         source.textContent = "Find source data on GitHub";
         links.append(permalink, source);
         const note = document.createElement("p");
         note.className = "muted";
-        note.textContent = "Field presence is not verification. Check the exact product and package against the linked evidence.";
+        note.textContent =
+            "Field presence is not verification. Check the exact product and package against the linked evidence.";
         details.append(summary, list, links, note);
         content.append(brand, title, specs, quality, details);
         card.append(swatch, content);
@@ -1323,7 +1636,11 @@
         row.appendChild(textCell(formatNumber(item.weight) + " g"));
         row.appendChild(textCell(labelSpool(spoolValue(item))));
         row.appendChild(textCell(formatTemps(item)));
-        row.appendChild(item.tds_url ? cell(documentLink("Open TDS", item.tds_url)) : textCell("-"));
+        row.appendChild(
+            item.tds_url
+                ? cell(documentLink("Open TDS", item.tds_url))
+                : textCell("-"),
+        );
         return row;
     }
 
@@ -1340,7 +1657,8 @@
 
     function documentLink(label, url) {
         try {
-            if (!["http:", "https:"].includes(new URL(url).protocol)) throw new Error("Unsupported URL");
+            if (!["http:", "https:"].includes(new URL(url).protocol))
+                throw new Error("Unsupported URL");
         } catch (error) {
             const unavailable = document.createElement("span");
             unavailable.textContent = label + " unavailable (invalid URL)";
@@ -1384,10 +1702,16 @@
 
     function searchText(item) {
         if (searchCache.has(item)) return searchCache.get(item);
-        const metadata = [
-            item.tds_url ? "tds datasheet document" : ""
-        ].filter(Boolean).join(" ");
-        const text = (displayNameApi.buildFilamentSearchText(item) + " " + metadata + " " + (item.id || "")).toLowerCase();
+        const metadata = [item.tds_url ? "tds datasheet document" : ""]
+            .filter(Boolean)
+            .join(" ");
+        const text = (
+            displayNameApi.buildFilamentSearchText(item) +
+            " " +
+            metadata +
+            " " +
+            (item.id || "")
+        ).toLowerCase();
         searchCache.set(item, text);
         return text;
     }
@@ -1413,8 +1737,12 @@
     }
 
     function formatTemps(item) {
-        const extruder = item.extruder_temp ? item.extruder_temp + " C" : formatRange(item.extruder_temp_range);
-        const bed = item.bed_temp ? item.bed_temp + " C" : formatRange(item.bed_temp_range);
+        const extruder = item.extruder_temp
+            ? item.extruder_temp + " C"
+            : formatRange(item.extruder_temp_range);
+        const bed = item.bed_temp
+            ? item.bed_temp + " C"
+            : formatRange(item.bed_temp_range);
         if (!extruder && !bed) {
             return "-";
         }
@@ -1434,7 +1762,9 @@
         }
 
         if (Array.isArray(item.color_hexes) && item.color_hexes.length > 0) {
-            const safeColors = item.color_hexes.filter(isHex).map((value) => "#" + value);
+            const safeColors = item.color_hexes
+                .filter(isHex)
+                .map((value) => "#" + value);
             if (safeColors.length > 0) {
                 const step = 100 / safeColors.length;
                 const stops = safeColors.map(function (color, index) {
@@ -1474,8 +1804,15 @@
     }
 
     function uniqueSorted(values) {
-        return Array.from(new Set(values.filter((value) => value !== undefined && value !== null))).sort(function (a, b) {
-            return String(a).localeCompare(String(b), undefined, { numeric: true, sensitivity: "base" });
+        return Array.from(
+            new Set(
+                values.filter((value) => value !== undefined && value !== null),
+            ),
+        ).sort(function (a, b) {
+            return String(a).localeCompare(String(b), undefined, {
+                numeric: true,
+                sensitivity: "base",
+            });
         });
     }
 
@@ -1517,7 +1854,10 @@
             }
 
             const name = String(item.manufacturer);
-            state.manufacturerCounts.set(name, (state.manufacturerCounts.get(name) || 0) + 1);
+            state.manufacturerCounts.set(
+                name,
+                (state.manufacturerCounts.get(name) || 0) + 1,
+            );
         });
     }
 
@@ -1527,20 +1867,26 @@
         }
 
         if (forcedMessage) {
-            elements.contributorSourceResults.replaceChildren(sourceFinderMessage(forcedMessage));
+            elements.contributorSourceResults.replaceChildren(
+                sourceFinderMessage(forcedMessage),
+            );
             return;
         }
 
         if (state.manufacturerCounts.size === 0) {
-            elements.contributorSourceResults.replaceChildren(sourceFinderMessage("No manufacturer data loaded yet."));
+            elements.contributorSourceResults.replaceChildren(
+                sourceFinderMessage("No manufacturer data loaded yet."),
+            );
             return;
         }
 
-        const query = elements.contributorSourceInput ? elements.contributorSourceInput.value.trim().toLowerCase() : "";
+        const query = elements.contributorSourceInput
+            ? elements.contributorSourceInput.value.trim().toLowerCase()
+            : "";
 
         if (!query) {
             elements.contributorSourceResults.replaceChildren(
-                sourceFinderMessage("Type a manufacturer name to see matches.")
+                sourceFinderMessage("Type a manufacturer name to see matches."),
             );
             return;
         }
@@ -1550,13 +1896,16 @@
                 return entry[0].toLowerCase().includes(query);
             })
             .sort(function (a, b) {
-                return a[0].localeCompare(b[0], undefined, { numeric: true, sensitivity: "base" });
+                return a[0].localeCompare(b[0], undefined, {
+                    numeric: true,
+                    sensitivity: "base",
+                });
             });
         const matches = allMatches.slice(0, SOURCE_FINDER_LIMIT);
 
         if (matches.length === 0) {
             elements.contributorSourceResults.replaceChildren(
-                sourceFinderMessage('No manufacturers match "' + query + '".')
+                sourceFinderMessage('No manufacturers match "' + query + '".'),
             );
             return;
         }
@@ -1567,7 +1916,11 @@
         });
         if (allMatches.length > SOURCE_FINDER_LIMIT) {
             fragment.appendChild(
-                sourceFinderMessage("Showing first " + SOURCE_FINDER_LIMIT + " matches. Refine the search to narrow it down.")
+                sourceFinderMessage(
+                    "Showing first " +
+                        SOURCE_FINDER_LIMIT +
+                        " matches. Refine the search to narrow it down.",
+                ),
             );
         }
         elements.contributorSourceResults.replaceChildren(fragment);
@@ -1609,12 +1962,20 @@
 
     function githubSearchUrl(manufacturer) {
         const query = manufacturer + " path:filaments";
-        return GITHUB_REPO + "/search?q=" + encodeURIComponent(query) + "&type=code";
+        return (
+            GITHUB_REPO +
+            "/search?q=" +
+            encodeURIComponent(query) +
+            "&type=code"
+        );
     }
 
     function setStatus(message, isError) {
         elements.loadStatus.textContent = message;
-        elements.loadStatus.parentElement.classList.toggle("status-error", Boolean(isError));
+        elements.loadStatus.parentElement.classList.toggle(
+            "status-error",
+            Boolean(isError),
+        );
         if (!isError && message.startsWith("Loaded")) {
             elements.loadStatus.parentElement.style.display = "none";
         } else {
@@ -1625,12 +1986,16 @@
     function bindCopyButtons() {
         document.querySelectorAll("[data-copy]").forEach(function (button) {
             button.addEventListener("click", async function () {
-                const target = document.querySelector(button.getAttribute("data-copy"));
+                const target = document.querySelector(
+                    button.getAttribute("data-copy"),
+                );
                 if (!target) {
                     return;
                 }
                 const text = target.textContent.trim() || EXTERNAL_DB_URL;
-                const previous = Array.from(button.childNodes, node => node.cloneNode(true));
+                const previous = Array.from(button.childNodes, (node) =>
+                    node.cloneNode(true),
+                );
                 try {
                     await copyText(text);
                     button.textContent = "Copied";
