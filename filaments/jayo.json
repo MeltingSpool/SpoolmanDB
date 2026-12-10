@@ -1325,7 +1325,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "63666A"
         }
       ],
       "extruder_temp_range": [190, 230],
@@ -1876,7 +1876,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "808080"
+          "hex": "63666A"
         }
       ],
       "extruder_temp_range": [190, 230],
