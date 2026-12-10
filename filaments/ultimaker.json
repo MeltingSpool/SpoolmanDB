@@ -476,7 +476,8 @@
         },
         {
           "name": "True Black",
-          "hex": "808080"
+          "hex": "0B1411",
+          "sku": ["375-0091A"]
         },
         {
           "name": "True Orange",
@@ -488,7 +489,8 @@
         },
         {
           "name": "True White",
-          "hex": "808080"
+          "hex": "F2F2F2",
+          "sku": ["375-0087A"]
         }
       ],
       "country_of_origin": "NL"
