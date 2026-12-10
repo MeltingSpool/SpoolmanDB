@@ -64,12 +64,12 @@
     {
       "name": "{color_name}",
       "material": "ASA-CF",
-      "density": 1.07,
+      "density": 1.05,
       "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
-          "spool_weight": 170
+          "spool_weight": 174
         }
       ],
       "diameters": [
@@ -81,7 +81,7 @@
       ],
       "bed_temp_range": [
         100,
-        100
+        120
       ],
       "colors": [
         {
@@ -90,7 +90,7 @@
         },
         {
           "name": "Marsala",
-          "hex": "550226"
+          "hex": "4e3b3d"
         },
         {
           "name": "Midnight Blue",
@@ -108,7 +108,7 @@
         {
           "weight": 1000,
           "spool_type": "plastic",
-          "spool_weight": 170
+          "spool_weight": 174
         }
       ],
       "diameters": [
@@ -635,7 +635,7 @@
         {
           "weight": 1000,
           "spool_type": "plastic",
-          "spool_weight": 170
+          "spool_weight": 174
         }
       ],
       "diameters": [
@@ -650,6 +650,14 @@
         60
       ],
       "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Purple",
+          "hex": "61187c"
+        },
         {
           "name": "Baby blue",
           "hex": "0573e1"
