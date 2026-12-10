@@ -126,29 +126,8 @@
       "colors": [
         {
           "name": "Rainbow (Blue Green)",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "Color Change Uv {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 220],
-      "bed_temp_range": [50, 60],
-      "colors": [
-        {
-          "name": "Rainbow Noctilucent",
-          "hex": "808080"
+          "hex": ["437786", "4B8B83"],
+          "multi_color_direction": "longitudinal"
         }
       ],
       "country_of_origin": "CN"
@@ -526,28 +505,6 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Rainbow {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 220],
-      "bed_temp_range": [50, 60],
-      "colors": [
-        {
-          "name": "Rainbow 04",
-          "hex": "808080"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
       "name": "Silk Dual {color_name}",
       "material": "PLA+",
       "density": 1.24,
@@ -564,7 +521,8 @@
       "colors": [
         {
           "name": "Pink Gold",
-          "hex": "808080"
+          "hex": ["EFD271", "DB84AF"],
+          "multi_color_direction": "coaxial"
         }
       ],
       "country_of_origin": "CN"
