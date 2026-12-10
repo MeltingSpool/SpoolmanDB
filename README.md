@@ -68,20 +68,20 @@ Just want to browse the data? No problem! Access the complete filament database 
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 47,124
+- **Published records**: 47,150
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 386 |
 | Material definitions | 196 |
-| Source filament objects | 10,017 |
-| Color entries | 32,356 |
-| Compiled filament variants | 47,124 |
-| Source filaments with country of origin | 7,309 |
+| Source filament objects | 10,019 |
+| Color entries | 32,382 |
+| Compiled filament variants | 47,150 |
+| Source filaments with country of origin | 7,311 |
 | Source filaments with TDS/product links | 5,247 |
 | Source filaments with SDS links | 1,732 |
-| Manufacturer SKU/identifier entries | 14,172 |
-| EAN/GTIN entries | 3,521 |
+| Manufacturer SKU/identifier entries | 14,199 |
+| EAN/GTIN entries | 3,548 |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
 
@@ -92,7 +92,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type: plastic` | 7,954 |
 | `spool_type: cardboard` | 2,573 |
 | `spool_type: metal` | 0 |
-| `spool_type: refill` | 285 |
+| `spool_type: refill` | 287 |
 | `spool_type` undefined | 306 |
 <!-- readme-snapshot:end -->
 <!-- prettier-ignore-end -->

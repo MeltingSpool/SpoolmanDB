@@ -560,6 +560,108 @@
       "name": "{color_name}",
       "material": "PETG",
       "density": 1.27,
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [60, 80],
+      "country_of_origin": "CZ",
+      "finish": "glossy",
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "colors": [
+        {
+          "name": "Blue Lagoon",
+          "sku": ["242"],
+          "eans": ["8594196452429"],
+          "hex": "0066D9"
+        },
+        {
+          "name": "Cobalt BLUE",
+          "sku": ["237"],
+          "eans": ["8594196452375"],
+          "hex": "0353BA"
+        },
+        {
+          "name": "CYAN Blue",
+          "sku": ["238"],
+          "eans": ["8594196452382"],
+          "hex": "0099E6"
+        },
+        {
+          "name": "GREEN",
+          "sku": ["239"],
+          "eans": ["8594196452399"],
+          "hex": "089A45"
+        },
+        {
+          "name": "GREEN Bottle",
+          "sku": ["246"],
+          "eans": ["8594196452467"],
+          "hex": "1E5A4F"
+        },
+        {
+          "name": "GREEN Field",
+          "sku": ["241"],
+          "eans": ["8594196452412"],
+          "hex": "7FE200"
+        },
+        {
+          "name": "MARBLE",
+          "sku": ["231"],
+          "eans": ["8594196452313"],
+          "hex": "E9D1C1"
+        },
+        {
+          "name": "Neon YELLOW",
+          "sku": ["235"],
+          "eans": ["8594196452351"],
+          "hex": "E4FF33"
+        },
+        {
+          "name": "Orange Glass",
+          "sku": ["244"],
+          "eans": ["8594196452443"],
+          "hex": "FF5F2E"
+        },
+        {
+          "name": "RED",
+          "sku": ["236"],
+          "eans": ["8594196452368"],
+          "hex": "E60000"
+        },
+        {
+          "name": "Rubin RED",
+          "sku": ["243"],
+          "eans": ["8594196452436"],
+          "hex": "F14147"
+        },
+        {
+          "name": "Satine white",
+          "sku": ["240"],
+          "eans": ["8594196452405"],
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Silver Shine",
+          "sku": ["233"],
+          "eans": ["8594196452337"],
+          "hex": "88899D"
+        },
+        {
+          "name": "Yellow",
+          "sku": ["234"],
+          "eans": ["8594196452344"],
+          "hex": "E8BD00"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
       "weights": [
         {
           "weight": 750,
@@ -11489,7 +11591,9 @@
         },
         {
           "name": "Metal GREY",
-          "hex": "6A6C6E"
+          "hex": "6A6C6E",
+          "sku": ["285"],
+          "eans": ["8594196452856"]
         },
         {
           "name": "Persian BLUE",
@@ -11531,6 +11635,95 @@
       "extruder_temp_range": [220, 250],
       "bed_temp_range": [70, 90],
       "country_of_origin": "CZ"
+    },
+    {
+      "name": "RE {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [60, 80],
+      "country_of_origin": "CZ",
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "colors": [
+        {
+          "name": "Army GREEN",
+          "sku": ["276"],
+          "eans": ["8594196452764"],
+          "hex": "6E8451"
+        },
+        {
+          "name": "Bronz GOLD",
+          "sku": ["281"],
+          "eans": ["8594196452818"],
+          "hex": "93674B"
+        },
+        {
+          "name": "Canary YELLOW",
+          "sku": ["283"],
+          "eans": ["8594196452832"],
+          "hex": "F2DE00"
+        },
+        {
+          "name": "Coral NEON RED",
+          "sku": ["275"],
+          "eans": ["8594196452757"],
+          "hex": "FF854D"
+        },
+        {
+          "name": "Metal GREY",
+          "sku": ["272"],
+          "eans": ["8594196452726"],
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Persian BLUE",
+          "sku": ["278"],
+          "eans": ["8594196452788"],
+          "hex": "0378D0"
+        },
+        {
+          "name": "Petrol BLUE",
+          "sku": ["277"],
+          "eans": ["8594196452771"],
+          "hex": "178B9F"
+        },
+        {
+          "name": "Pure BLACK",
+          "sku": ["273"],
+          "eans": ["8594196452733"],
+          "hex": "000000"
+        },
+        {
+          "name": "Scarlet RED",
+          "sku": ["274"],
+          "eans": ["8594196452740"],
+          "hex": "A44242"
+        },
+        {
+          "name": "SILVER",
+          "sku": ["280"],
+          "eans": ["8594196452801"],
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Smaragd GREEN",
+          "sku": ["279"],
+          "eans": ["8594196452795"],
+          "hex": "089A45"
+        },
+        {
+          "name": "Sugar PINK",
+          "sku": ["282"],
+          "eans": ["8594196452825"],
+          "hex": "FFCCCD"
+        }
+      ]
     },
     {
       "name": "{color_name}",
