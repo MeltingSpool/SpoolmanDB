@@ -68,19 +68,19 @@ Just want to browse the data? No problem! Access the complete filament database 
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 46,960
+- **Published records**: 46,954
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 387 |
 | Material definitions | 196 |
 | Source filament objects | 10,263 |
-| Color entries | 32,181 |
-| Compiled filament variants | 46,960 |
+| Color entries | 32,175 |
+| Compiled filament variants | 46,954 |
 | Source filaments with country of origin | 7,553 |
 | Source filaments with TDS/product links | 5,247 |
 | Source filaments with SDS links | 1,732 |
-| Manufacturer SKU/identifier entries | 13,477 |
+| Manufacturer SKU/identifier entries | 13,471 |
 | EAN/GTIN entries | 3,522 |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.

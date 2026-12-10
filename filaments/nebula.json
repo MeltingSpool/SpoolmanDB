@@ -589,11 +589,6 @@
           "sku": ["tech-abs-702-orange-fluo-1-75mm-1kg"]
         },
         {
-          "name": "Sample Pack",
-          "hex": "808080",
-          "sku": ["tech-abs-702-sample-pack"]
-        },
-        {
           "name": "Silver",
           "hex": "c0c0c0",
           "sku": ["tech-abs-702-silver-1-75mm-1kg"]
@@ -3433,11 +3428,6 @@
           "sku": ["premium-pet-g-rubin-red-1-75mm-1kg"]
         },
         {
-          "name": "Sample Pack",
-          "hex": "808080",
-          "sku": ["premium-pet-g-sample-pack"]
-        },
-        {
           "name": "Satin Silver",
           "hex": "6D6F6E",
           "sku": ["premium-pet-g-satin-silver-1-75mm-1kg"]
@@ -3446,11 +3436,6 @@
           "name": "Sunset Yellow",
           "hex": "ED9E3F",
           "sku": ["premium-pet-g-sunset-yellow-1-75mm-1kg"]
-        },
-        {
-          "name": "Transition",
-          "hex": "808080",
-          "sku": ["premium-pet-g-transition-1kg"]
         },
         {
           "name": "V0 Fr Black",
@@ -4471,11 +4456,6 @@
           "sku": ["premium-pla-red-fluo-1-75mm-1kg"]
         },
         {
-          "name": "Sample Pack",
-          "hex": "808080",
-          "sku": ["premium-pla-sample-pack"]
-        },
-        {
           "name": "Satin Rose",
           "hex": "D15B73",
           "sku": ["premium-pla-satin-rose-1-75mm-1kg"]
@@ -4504,11 +4484,6 @@
           "name": "Teal",
           "hex": "28A99E",
           "sku": ["pla-teal-1-75mm-1kg"]
-        },
-        {
-          "name": "Transition",
-          "hex": "808080",
-          "sku": ["premium-pla-transition-1kg"]
         },
         {
           "name": "Yellow Fluo",
@@ -5404,11 +5379,6 @@
           "name": "Silk Royal Gold",
           "hex": "E8BE35",
           "sku": ["premium-pla-silk-royal-gold-1-75mm-1kg"]
-        },
-        {
-          "name": "Silk Sample Pack",
-          "hex": "808080",
-          "sku": ["premium-pla-silk-sample-pack"]
         },
         {
           "name": "Silk Sharp Blue",
