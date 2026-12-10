@@ -10,10 +10,9 @@ from playwright.sync_api import sync_playwright
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://localhost:8998/public/")
-    parser.add_argument("--screenshots", type=Path, default=Path(".git/explorer-qa"))
+    parser.add_argument("--screenshot", action="store_true")
     parser.add_argument("--browser", choices=["chromium", "firefox", "webkit"], default="chromium")
     args = parser.parse_args()
-    args.screenshots.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as playwright:
         browser = getattr(playwright, args.browser).launch()
         page = browser.new_page(viewport={"width": 1440, "height": 1000})
@@ -56,7 +55,8 @@ def main():
             page.goto(shared)
             page.wait_for_function("document.querySelector('#load-status').textContent.startsWith('Loaded')")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-            page.screenshot(path=str(args.screenshots / f"explorer-{label}.png"), full_page=False)
+            if args.screenshot and label == "desktop":
+                page.screenshot(path="explorer.png", full_page=False)
             page.locator(".filament-card summary").first.focus()
             page.keyboard.press("Enter")
             assert page.locator(".filament-card details").first.get_attribute("open") is not None
