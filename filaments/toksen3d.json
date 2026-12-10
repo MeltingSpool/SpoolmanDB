@@ -21,7 +21,8 @@
         },
         {
           "name": "Opal Gold Green",
-          "hex": "808080"
+          "hex": "2C3523",
+          "sku": ["PLA-BSL-006"]
         },
         {
           "name": "Twilight Black",
@@ -161,8 +162,9 @@
         },
         {
           "name": "Yellow/Sky Blue",
-          "hex": ["ffff00", "808080"],
-          "multi_color_direction": "longitudinal"
+          "hex": ["ffff00", "3EB6C5"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["PLA-2SMS-030"]
         }
       ],
       "finish": "matte",
@@ -275,8 +277,9 @@
       "colors": [
         {
           "name": "Blue/Purple/Pink",
-          "hex": ["0000ff", "800080", "808080"],
-          "multi_color_direction": "longitudinal"
+          "hex": ["0000ff", "800080", "D8A5D7"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["PLA-3SMS-017"]
         },
         {
           "name": "Sky Blue",
@@ -303,10 +306,6 @@
         {
           "name": "Gold",
           "hex": "ffda24"
-        },
-        {
-          "name": "Golden",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"
