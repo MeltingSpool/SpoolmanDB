@@ -987,18 +987,86 @@
         elements.statMulticolor.textContent = formatNumber(multicolor.length);
         elements.statProductIds.textContent = formatNumber(productIds.length);
         elements.statDocuments.textContent = formatNumber(documents.length);
-        const samples = state.filaments.filter(item => item.manufacturer === "Bambu Lab"
-            && item.material === "TPU-75A" && item.diameter === 2.85 && isHex(item.color_hex));
+        renderSampleBook();
+    }
+
+    function renderSampleBook() {
+        const sampleBook = document.querySelector("#sample-book");
         const sampleList = document.querySelector("#sample-colors");
-        if (sampleList) {
-            sampleList.replaceChildren(...samples.slice(0, 6).map(item => {
-                const row = document.createElement("li");
-                row.style.setProperty("--sample", "#" + item.color_hex);
-                row.textContent = item.name;
-                return row;
-            }));
-            document.querySelector("#sample-book").hidden = samples.length === 0;
+        const caption = sampleBook && sampleBook.querySelector("figcaption");
+        if (!sampleBook || !sampleList || !caption) {
+            return;
         }
+
+        // Group color variants by manufacturer, then by product line (material + diameter).
+        const linesByManufacturer = new Map();
+        state.filaments.forEach(function (item) {
+            if (!item.manufacturer || !isHex(item.color_hex)) {
+                return;
+            }
+            let lines = linesByManufacturer.get(item.manufacturer);
+            if (!lines) {
+                lines = new Map();
+                linesByManufacturer.set(item.manufacturer, lines);
+            }
+            const key = item.material + "|" + item.diameter;
+            let line = lines.get(key);
+            if (!line) {
+                line = [];
+                lines.set(key, line);
+            }
+            line.push(item);
+        });
+
+        // Keep the most colorful line of each manufacturer as a preview candidate.
+        const candidates = [];
+        linesByManufacturer.forEach(function (lines, manufacturer) {
+            let best = null;
+            lines.forEach(function (line) {
+                const unique = new Set(line.map((item) => item.name));
+                if (!best || unique.size > best.unique.size) {
+                    best = { line: line, unique: unique };
+                }
+            });
+            if (best) {
+                candidates.push({ manufacturer: manufacturer, line: best.line, unique: best.unique });
+            }
+        });
+
+        // Prefer manufacturers that can fill the six-swatch grid, but fall back to
+        // any manufacturer with colors so the preview still shows on sparse data.
+        const fullGrid = candidates.filter((candidate) => candidate.unique.size >= 6);
+        const pool = fullGrid.length > 0 ? fullGrid : candidates;
+        if (pool.length === 0) {
+            sampleBook.hidden = true;
+            return;
+        }
+
+        const picked = pool[Math.floor(Math.random() * pool.length)];
+        const seen = new Set();
+        const samples = [];
+        picked.line.forEach(function (item) {
+            if (samples.length < 6 && !seen.has(item.name)) {
+                seen.add(item.name);
+                samples.push(item);
+            }
+        });
+
+        caption.textContent = picked.manufacturer;
+        const detail = document.createElement("span");
+        const first = picked.line[0];
+        detail.textContent = [first.material, first.diameter ? first.diameter + " mm" : ""]
+            .filter(Boolean)
+            .join(" · ");
+        caption.appendChild(detail);
+
+        sampleList.replaceChildren(...samples.map(function (item) {
+            const row = document.createElement("li");
+            row.style.setProperty("--sample", "#" + item.color_hex);
+            row.textContent = item.name;
+            return row;
+        }));
+        sampleBook.hidden = false;
     }
 
     function renderFilteredResults(syncUrl = true) {
