@@ -15,27 +15,7 @@
         getComputedStyle(document.documentElement)
             .getPropertyValue(name)
             .trim();
-    const displayNameApi = window.SpoolmanDisplayName || {
-        getDisplayName: function (item) {
-            return item && item.name ? item.name : "";
-        },
-        buildFilamentSearchText: function (item) {
-            return item && item.name ? String(item.name).toLowerCase() : "";
-        },
-        getSpoolValue: function (item) {
-            if (item && item.is_refill === true) return "refill";
-            const spoolType =
-                item &&
-                item.spool_type &&
-                String(item.spool_type).toLowerCase();
-            if (
-                !spoolType ||
-                ["null", "none", "unknow", "unknown"].includes(spoolType)
-            )
-                return "none";
-            return spoolType;
-        },
-    };
+    const displayNameApi = window.SpoolmanDisplayName;
 
     const state = {
         filaments: [],
@@ -46,7 +26,6 @@
         dashboardMetrics: null,
         homeInitialized: false,
         catalogPage: 0,
-        catalogView: "cards",
         statsAnimated: false,
     };
 
@@ -188,8 +167,8 @@
 
         try {
             const [filaments, materials] = await Promise.all([
-                fetchJson([resourcePath("filaments.json")]),
-                fetchJson([resourcePath("materials.json")]),
+                fetchJson(resourcePath("filaments.json")),
+                fetchJson(resourcePath("materials.json")),
             ]);
 
             state.filaments = Array.isArray(filaments) ? filaments : [];
@@ -512,11 +491,38 @@
         };
     }
 
+    const TOOLTIP_BG = "rgba(24, 24, 28, 0.95)";
+
+    // Charts label untrusted catalog values, so tooltips default to rich text
+    // and never to HTML.
+    function chartTooltip(options) {
+        return {
+            renderMode: "richText",
+            backgroundColor: TOOLTIP_BG,
+            borderColor: cssVar("--chart-line"),
+            textStyle: { color: "#f4f4f5" },
+            ...options,
+        };
+    }
+
+    function barGradient(endColor) {
+        return {
+            type: "linear",
+            x: 0,
+            y: 0,
+            x2: 1,
+            y2: 0,
+            colorStops: [
+                { offset: 0, color: cssVar("--chart-bar-start") },
+                { offset: 1, color: endColor },
+            ],
+        };
+    }
+
     function renderKnowledgeGraphChart(chart, metrics) {
         const option = {
             backgroundColor: "transparent",
-            tooltip: {
-                renderMode: "richText",
+            tooltip: chartTooltip({
                 trigger: "item",
                 formatter: function (params) {
                     if (params.dataType === "node") {
@@ -530,10 +536,7 @@
                     }
                     return `Connection: ${params.data.source.replace(/^\w+_/, "")} → ${params.data.target.replace(/^\w+_/, "")}`;
                 },
-                backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" },
-            },
+            }),
             legend: [
                 {
                     data: [
@@ -626,14 +629,10 @@
                 "#3b82f6",
                 "#6b7280",
             ],
-            tooltip: {
-                renderMode: "richText",
+            tooltip: chartTooltip({
                 trigger: "item",
                 formatter: "{b}: {c} ({d}%)",
-                backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" },
-            },
+            }),
             series: [
                 {
                     name: "Materials",
@@ -667,14 +666,10 @@
 
         const option = {
             backgroundColor: "transparent",
-            tooltip: {
-                renderMode: "richText",
+            tooltip: chartTooltip({
                 trigger: "axis",
                 axisPointer: { type: "shadow" },
-                backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" },
-            },
+            }),
             grid: {
                 left: "3%",
                 right: "4%",
@@ -700,20 +695,7 @@
                     type: "bar",
                     data: seriesData,
                     itemStyle: {
-                        color: {
-                            type: "linear",
-                            x: 0,
-                            y: 0,
-                            x2: 1,
-                            y2: 0,
-                            colorStops: [
-                                {
-                                    offset: 0,
-                                    color: cssVar("--chart-bar-start"),
-                                },
-                                { offset: 1, color: cssVar("--chart-accent") },
-                            ],
-                        },
+                        color: barGradient(cssVar("--chart-accent")),
                         borderRadius: [0, 4, 4, 0],
                     },
                 },
@@ -737,14 +719,10 @@
                 "#10b981",
                 "#6b7280",
             ],
-            tooltip: {
-                renderMode: "richText",
+            tooltip: chartTooltip({
                 trigger: "item",
                 formatter: "{b}: {c} ({d}%)",
-                backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" },
-            },
+            }),
             series: [
                 {
                     name: "Spool Material",
@@ -792,7 +770,7 @@
 
         const option = {
             backgroundColor: "transparent",
-            tooltip: {
+            tooltip: chartTooltip({
                 renderMode: "html",
                 z: 100,
                 trigger: "item",
@@ -813,10 +791,7 @@
                     });
                     return tooltip;
                 },
-                backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" },
-            },
+            }),
             xAxis: {
                 type: "value",
                 min: 0,
@@ -891,8 +866,7 @@
 
         const option = {
             backgroundColor: "transparent",
-            tooltip: {
-                renderMode: "richText",
+            tooltip: chartTooltip({
                 trigger: "axis",
                 axisPointer: { type: "shadow" },
                 formatter: function (params) {
@@ -914,10 +888,7 @@
                         `Coverage: ${val}% (${reversedCounts[idx]} / ${total} variants)`
                     );
                 },
-                backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: cssVar("--chart-line"),
-                textStyle: { color: "#f4f4f5" },
-            },
+            }),
             grid: {
                 left: "3%",
                 right: "10%",
@@ -948,23 +919,7 @@
                     type: "bar",
                     data: seriesData.slice().reverse(),
                     itemStyle: {
-                        color: {
-                            type: "linear",
-                            x: 0,
-                            y: 0,
-                            x2: 1,
-                            y2: 0,
-                            colorStops: [
-                                {
-                                    offset: 0,
-                                    color: cssVar("--chart-bar-start"),
-                                },
-                                {
-                                    offset: 1,
-                                    color: cssVar("--chart-accent-alt"),
-                                },
-                            ],
-                        },
+                        color: barGradient(cssVar("--chart-accent-alt")),
                         borderRadius: [0, 4, 4, 0],
                     },
                     label: {
@@ -979,6 +934,15 @@
         };
         chart.setOption(option);
     }
+
+    const CHART_RENDERERS = [
+        [elements.chartKnowledge, renderKnowledgeGraphChart],
+        [elements.chartMaterial, renderMaterialCompositionChart],
+        [elements.chartManufacturer, renderTopManufacturersChart],
+        [elements.chartSpool, renderSpoolTypeChart],
+        [elements.chartCoverage, renderDatabaseCoverageChart],
+        [elements.chartColor, renderColorSpectrumChart],
+    ];
 
     function initHomeDashboard() {
         if (state.homeInitialized) return;
@@ -997,34 +961,12 @@
         }
         if (!state.dashboardMetrics) buildDashboardMetrics();
 
-        if (elements.chartKnowledge) {
-            const chart = echarts.init(elements.chartKnowledge);
-            renderKnowledgeGraphChart(chart, state.dashboardMetrics);
-            state.homeCharts.push(chart);
-        }
-        if (elements.chartMaterial) {
-            const chart = echarts.init(elements.chartMaterial);
-            renderMaterialCompositionChart(chart, state.dashboardMetrics);
-            state.homeCharts.push(chart);
-        }
-        if (elements.chartManufacturer) {
-            const chart = echarts.init(elements.chartManufacturer);
-            renderTopManufacturersChart(chart, state.dashboardMetrics);
-            state.homeCharts.push(chart);
-        }
-        if (elements.chartSpool) {
-            const chart = echarts.init(elements.chartSpool);
-            renderSpoolTypeChart(chart, state.dashboardMetrics);
-            state.homeCharts.push(chart);
-        }
-        if (elements.chartCoverage) {
-            const chart = echarts.init(elements.chartCoverage);
-            renderDatabaseCoverageChart(chart, state.dashboardMetrics);
-            state.homeCharts.push(chart);
-        }
-        if (elements.chartColor) {
-            const chart = echarts.init(elements.chartColor);
-            renderColorSpectrumChart(chart, state.dashboardMetrics);
+        for (const [panel, render] of CHART_RENDERERS) {
+            if (!panel) {
+                continue;
+            }
+            const chart = echarts.init(panel);
+            render(chart, state.dashboardMetrics);
             state.homeCharts.push(chart);
         }
 
@@ -1039,22 +981,12 @@
         });
     }
 
-    async function fetchJson(paths) {
-        const errors = [];
-
-        for (const path of paths) {
-            try {
-                const response = await fetch(path, { cache: "no-store" });
-                if (!response.ok) {
-                    throw new Error(path + " returned HTTP " + response.status);
-                }
-                return response.json();
-            } catch (error) {
-                errors.push(error.message);
-            }
+    async function fetchJson(path) {
+        const response = await fetch(path, { cache: "no-store" });
+        if (!response.ok) {
+            throw new Error(path + " returned HTTP " + response.status);
         }
-
-        throw new Error(errors.join("; "));
+        return response.json();
     }
 
     function populateFilters() {
@@ -1106,12 +1038,6 @@
             return true;
         });
 
-        // Save currently selected values
-        const currentMaterial = elements.material.value;
-        const currentManufacturer = elements.manufacturer.value;
-        const currentDiameter = elements.diameter.value;
-        const currentSpool = elements.spool.value;
-
         // Repopulate selects
         populateSelect(
             elements.material,
@@ -1139,10 +1065,10 @@
         );
 
         // Restore selected values
-        elements.material.value = currentMaterial;
-        elements.manufacturer.value = currentManufacturer;
-        elements.diameter.value = currentDiameter;
-        elements.spool.value = currentSpool;
+        elements.material.value = material;
+        elements.manufacturer.value = manufacturer;
+        elements.diameter.value = diameter;
+        elements.spool.value = spool;
     }
 
     function populateSelect(select, values, labeler) {
@@ -1477,7 +1403,6 @@
             document
                 .querySelector("#view-" + view)
                 .addEventListener("click", function () {
-                    state.catalogView = view;
                     document.querySelector("#catalog-cards").hidden =
                         view !== "cards";
                     document.querySelector("#catalog-table").hidden =
@@ -1702,16 +1627,12 @@
 
     function searchText(item) {
         if (searchCache.has(item)) return searchCache.get(item);
-        const metadata = [item.tds_url ? "tds datasheet document" : ""]
+        const text = [
+            displayNameApi.buildFilamentSearchText(item),
+            item.tds_url ? "tds datasheet document" : "",
+        ]
             .filter(Boolean)
             .join(" ");
-        const text = (
-            displayNameApi.buildFilamentSearchText(item) +
-            " " +
-            metadata +
-            " " +
-            (item.id || "")
-        ).toLowerCase();
         searchCache.set(item, text);
         return text;
     }
