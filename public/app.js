@@ -34,6 +34,7 @@
         homeInitialized: false,
         catalogPage: 0,
         catalogView: "cards",
+        statsAnimated: false,
     };
 
     const elements = {
@@ -87,6 +88,10 @@
                 sectionEl.style.display = activeHash === id ? "" : "none";
             }
         });
+
+        if (activeHash === "#home" && state.filaments.length && !state.statsAnimated) {
+            playStatsCountUp();
+        }
 
         elements.navLinks.forEach((link) => {
             const linkHash = link.getAttribute("href");
@@ -974,6 +979,16 @@
         select.value = selected;
     }
 
+    const statValues = {
+        filaments: 0,
+        manufacturers: 0,
+        materialsUsed: 0,
+        materialsDefined: 0,
+        multicolor: 0,
+        productIds: 0,
+        documents: 0,
+    };
+
     function renderStats() {
         const manufacturers = new Set(state.filaments.map((item) => item.manufacturer).filter(Boolean));
         const materials = new Set(state.filaments.map((item) => item.material).filter(Boolean));
@@ -981,13 +996,51 @@
         const productIds = state.filaments.filter(hasProductIds);
         const documents = state.filaments.filter(hasDocuments);
 
-        elements.statFilaments.textContent = formatNumber(state.filaments.length);
-        elements.statManufacturers.textContent = formatNumber(manufacturers.size);
-        elements.statMaterials.textContent = formatNumber(materials.size) + " / " + formatNumber(state.materials.length);
-        elements.statMulticolor.textContent = formatNumber(multicolor.length);
-        elements.statProductIds.textContent = formatNumber(productIds.length);
-        elements.statDocuments.textContent = formatNumber(documents.length);
+        statValues.filaments = state.filaments.length;
+        statValues.manufacturers = manufacturers.size;
+        statValues.materialsUsed = materials.size;
+        statValues.materialsDefined = state.materials.length;
+        statValues.multicolor = multicolor.length;
+        statValues.productIds = productIds.length;
+        statValues.documents = documents.length;
+        applyStatValues(1);
         renderSampleBook();
+    }
+
+    function applyStatValues(progress) {
+        const scaled = (value) => formatNumber(Math.round(value * progress));
+
+        elements.statFilaments.textContent = scaled(statValues.filaments);
+        elements.statManufacturers.textContent = scaled(statValues.manufacturers);
+        elements.statMaterials.textContent = scaled(statValues.materialsUsed) + " / " + scaled(statValues.materialsDefined);
+        elements.statMulticolor.textContent = scaled(statValues.multicolor);
+        elements.statProductIds.textContent = scaled(statValues.productIds);
+        elements.statDocuments.textContent = scaled(statValues.documents);
+    }
+
+    // Count the stat cards up from zero the first time the home section is visible.
+    function playStatsCountUp() {
+        if (state.statsAnimated) {
+            return;
+        }
+        state.statsAnimated = true;
+        const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reducedMotion) {
+            return;
+        }
+
+        const duration = 750;
+        const started = performance.now();
+
+        function frame(now) {
+            const progress = Math.min(1, (now - started) / duration);
+            applyStatValues(1 - Math.pow(1 - progress, 3));
+            if (progress < 1) {
+                window.requestAnimationFrame(frame);
+            }
+        }
+
+        window.requestAnimationFrame(frame);
     }
 
     function renderSampleBook() {
