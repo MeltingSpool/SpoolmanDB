@@ -38,7 +38,7 @@
       "colors": [
         {
           "name": "Chameleon Blue",
-          "hex": "808080"
+          "hex": "236277"
         }
       ],
       "country_of_origin": "CN"
@@ -240,17 +240,12 @@
         },
         {
           "name": "Copper/Purple/Green",
-          "hex": ["808080", "800080", "008000"],
-          "multi_color_direction": "longitudinal"
-        },
-        {
-          "name": "Gold/Copper/Black",
-          "hex": ["ffd700", "808080", "000000"],
+          "hex": ["9F4836", "800080", "008000"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Gold/Copper/Blue",
-          "hex": ["ffd700", "808080", "0000ff"],
+          "hex": ["ffd700", "B95D29", "0000ff"],
           "multi_color_direction": "longitudinal"
         },
         {
