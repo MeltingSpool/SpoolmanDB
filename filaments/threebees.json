@@ -174,10 +174,6 @@
           "hex": "000000"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "White",
           "hex": "FFFFFF"
         }
@@ -397,10 +393,6 @@
           "hex": "2E8B57"
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Leaves",
           "hex": "6B8E23"
         },
@@ -610,10 +602,6 @@
           "translucent": true
         },
         {
-          "name": "Grey",
-          "hex": "808080"
-        },
-        {
           "name": "Mint",
           "hex": "98FF98"
         },
@@ -728,10 +716,6 @@
         {
           "name": "Green My Guitar",
           "hex": "2E8B57"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "Mint",
@@ -874,10 +858,6 @@
         {
           "name": "Green My Guitar",
           "hex": "2E8B57"
-        },
-        {
-          "name": "Grey",
-          "hex": "808080"
         },
         {
           "name": "Mint",
